@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "storyboard-assets",
+  "title": "视觉素材整理与比例校准",
+  "description": "依据剧本、分镜和参考图整理视觉素材，制作或复用资产并核对人物、道具与场景的相对尺度。",
+  "work_binding": "optional",
+  "skills": [
+    "organize-storyboard-assets"
+  ],
+  "steps": [
+    {
+      "id": "inventory",
+      "title": "盘点素材与版本",
+      "dependencies": [],
+      "completion": "保存素材清单，登记来源版本、每组资产的编号、剧本或镜头定位、变体状态、现有文件及本次交付范围。"
+    },
+    {
+      "id": "references",
+      "title": "核实参考与尺度依据",
+      "dependencies": ["inventory"],
+      "completion": "每项资产均有参考和尺度记录。缺证据的条目写明待核内容及所需材料，已有依据的条目可继续制作。"
+    },
+    {
+      "id": "assets",
+      "title": "准备单项素材",
+      "dependencies": ["references"],
+      "completion": "在素材清单登记选定原图、提示词和图像状态。复用的图片和本次实际生成的图片均有可读路径。"
+    },
+    {
+      "id": "scale",
+      "title": "制作全素材比例总览",
+      "dependencies": ["assets"],
+      "completion": "保存一张含全部范围内资产的总览原图。按尺度表统一基线或明确缩放分区，保留最终图的实测记录。"
+    },
+    {
+      "id": "validate",
+      "title": "验收素材与可量测比例",
+      "dependencies": ["scale"],
+      "completion": "覆盖、可读性、原作一致性、最终图实测和连续性均按本次范围通过。仍有硬约束待复核时可交付已验收分项和候选图，整包验收保持待复核。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付独立素材包",
+      "dependencies": ["validate"],
+      "completion": "保存交付记录、正式路径、素材编号、总览和交付版本，确认整包可以独立查看及复用。"
+    }
+  ],
+  "run_notes": [
+    "使用本场景独立登记和交付。剧本、已有分镜或素材清单均可作为来源，记录可用的原任务 ID、文件路径和版本。",
+    "只做盘点、局部风格修订或比例校准时复用可读的已有成果，在阶段记录中标明本次范围和采用的证据。",
+    "正式替换前在草稿区完成验收。取消后停止生成和发布，按用户明确的范围处理草稿。",
+    "所用的已有剧本、分镜和素材默认作为只读来源。正式交付采用本任务的素材验收。"
+  ]
+}

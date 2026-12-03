@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "import",
+  "title": "旧稿导入与续写工程",
+  "description": "将作者已有小说整理成可继续创作的项目，按篇幅复用拆解能力并保留续写所需信息。",
+  "work_binding": "required",
+  "skills": [
+    "story-import",
+    "story-long-analyze",
+    "story-short-analyze"
+  ],
+  "steps": [
+    {
+      "id": "scope",
+      "title": "确认原稿来源与导入范围",
+      "dependencies": [],
+      "completion": "确认书名、篇幅、题材、平台、已完成范围和残稿处理，按技能检查写作环境，并将作者确认写入书目录的 .story/work/导入记录.md。"
+    },
+    {
+      "id": "analyze",
+      "title": "按篇幅分析已有原稿",
+      "dependencies": [
+        "scope"
+      ],
+      "completion": "调用相应长篇或短篇拆文管道，在拆文库/同名书目录保存备份与分析，完成本次范围的原生验收。"
+    },
+    {
+      "id": "map",
+      "title": "还原原生作品结构",
+      "dependencies": [
+        "analyze"
+      ],
+      "completion": "按导入技能迁移。长篇按确认卷界恢复设定、正文和卷纲，并逐批反推点名范围的细纲。短篇生成设定.md、小节大纲.md 和正文.md。"
+    },
+    {
+      "id": "verify",
+      "title": "检查续写所需的文件与状态",
+      "dependencies": [
+        "map"
+      ],
+      "completion": "长篇全量核对导入章数和细纲，运行原有追踪初始化与校验。短篇核对三个原生文件。检查原稿分析来源与外部对标的归属。"
+    },
+    {
+      "id": "activate",
+      "title": "激活作品并交接续写",
+      "dependencies": [
+        "verify"
+      ],
+      "completion": "按原技能设置 .active-book，更新导入记录，并报告导入范围、待核实事项和后续写作入口。"
+    }
+  ],
+  "variants": [
+    {
+      "id": "long",
+      "title": "长篇导入",
+      "scope": "保留原文章节与卷结构，完成逐章细纲及截至最后完整章的追踪。"
+    },
+    {
+      "id": "short",
+      "title": "短篇导入",
+      "scope": "恢复三个短篇原生文件，结构迁移后进入汇报前自检。"
+    }
+  ],
+  "run_notes": [
+    "已有导入按原生导入记录续做。仅需分析报告时使用拆文场景。",
+    "本书分析源和作品目录按原技能保持同名。外部对标独立登记，需由作者明确指定。"
+  ]
+}

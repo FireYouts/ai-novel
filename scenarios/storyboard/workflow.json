@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "version": 7,
+  "id": "storyboard",
+  "title": "剧本转 AI 分镜",
+  "description": "把已确认剧本拆成可逐镜生成、校验和交接的 AI 制作包。",
+  "work_binding": "optional",
+  "skills": [
+    "script-to-ai-storyboard"
+  ],
+  "steps": [
+    {
+      "id": "brief",
+      "title": "锁定制作简报",
+      "dependencies": [],
+      "completion": "记录来源剧本、范围、画幅、风格、时长上限、目标模型、文字策略和对白声音一致性方案；明确由 Seedance 原生生成并绑定音频参考，还是统一后期配音。"
+    },
+    {
+      "id": "assets",
+      "title": "建立资产圣经",
+      "dependencies": ["brief"],
+      "completion": "保存人物三视图、场景和核心道具资产提示词。"
+    },
+    {
+      "id": "motion_contract",
+      "title": "建立动画节奏与表演关键姿态契约",
+      "dependencies": ["brief"],
+      "completion": "保存 animation-design.md；声明成片类型、镜头密度、对白反打、动作阶段，并为主要场次明确空间锚点、常态表演幅度和有意强化的叙事拍。"
+    },
+    {
+      "id": "shots",
+      "title": "拆分镜头并写双提示词",
+      "dependencies": ["assets", "motion_contract"],
+      "completion": "保存结构化 shot-list.json 及独立双提示词。每镜包含 edit_role、in_frame、具体 end_state、保留说话人/受话人/视线/声源的 dialogue_cues，以及不把内部资产 ID 当模型标签的 seedance_inputs；并按可见范围写明机位、位置或接触关系、动作幅度。Seedance 2.0 单镜时长由 duration_seconds 和生成参数控制，提示词默认不用 0-3秒 一类精确时间段。"
+    },
+    {
+      "id": "motion_validate",
+      "title": "执行动画适配与镜头密度硬门",
+      "dependencies": ["shots"],
+      "completion": "运行 tools/storyboard_motion_audit.py 并保存通过的 animation-density-report.json；失败时退回 shots，不进入关键帧制作。"
+    },
+    {
+      "id": "package",
+      "title": "生成自包含分镜页面",
+      "dependencies": ["motion_validate"],
+      "completion": "生成可在本地工作区离线打开、带复制按钮、逐镜独立对白框和图片回填插槽的 storyboard.html；资产卡按资产 ID 标记，逐镜卡按镜号标记。"
+    },
+    {
+      "id": "embed_visuals",
+      "title": "回填已完成素材与逐镜关键帧",
+      "dependencies": ["package"],
+      "completion": "确认绑定的 storyboard-assets 与 storyboard-keyframes 两个任务均已结束（各自 task.json 的全部步骤为 completed，delivery 成果可读且任务校验通过）；从素材清单的正式选用图和 keyframe-generation.json 的 selected_file 建立 storyboard-image-bindings.json，将素材图按资产 ID、关键帧按镜号以本地相对路径写入 storyboard.html 对应插槽。"
+    },
+    {
+      "id": "seedance_finalize",
+      "title": "解析 Seedance 素材顺序并定稿视频提示词",
+      "dependencies": ["embed_visuals"],
+      "completion": "生成 seedance-execution.json；逐镜将正式关键帧设为图片1和首帧，按实际提交顺序登记其他人物、核心道具、视频或音频参考的相对路径与单一职责。最终提示词只引用已登记的图片N/视频N/音频N；以起始状态、可见变化、具体结束状态组织动作，不用空泛的‘停在结果姿态’。多人镜明确出镜名单、每人只出现一次和左右关系；对白保留说话人、受话人、视线、声源、口型状态；HTML 同步展示素材映射。"
+    },
+    {
+      "id": "validate",
+      "title": "校验与人工快扫",
+      "dependencies": ["seedance_finalize"],
+      "completion": "保存机器校验报告，确认素材 ID 与镜号的图片覆盖、本地路径、逐镜对白框、HTML、shot-list.json 和 seedance-execution.json 一致；新合同拒绝 Seedance 2.0 精确时间段、空泛结束姿态、多人镜缺少防克隆锁、未登记素材和说话人/受话人/声源错位。人工连读同场镜头，核对机位、空间关系、连续视线、表演强弱、静止镜停顿价值或局部微动作，以及声音一致性方案，将结论记入 animation-design.md。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付 AI 分镜制作包",
+      "dependencies": ["validate"],
+      "completion": "登记制作包路径、规格、镜头总数、总时长与待补参考图。"
+    }
+  ],
+  "run_notes": [
+    "上游剧本只读引用，不回写已完成的漫剧任务。",
+    "默认输出到本任务 results/<作品名>-AI分镜/。",
+    "shot-list.json 是镜头事实源，HTML 必须与其一致。",
+    "最终 Seedance 提示词不得直接引用 A01、B01、SHOT-001 等项目内部 ID；seedance-execution.json 记录图片1、图片2等实际提交顺序、路径和职责。",
+    "正式关键帧存在时默认作为图片1和首帧；人物图只补充身份与服装，道具图只补充结构、材质或数量，不覆盖图片1的构图和动作。",
+    "对白必须保留说话人、声音来源和是否出镜；电话、广播、画外音要明确声源，并声明画面内人物闭口或反应。",
+    "Seedance 2.0 的单镜时长写入 duration_seconds 并在生成端设置；默认用‘起始—随后—最终’描述事件顺序，不在提示词中写 0-3秒 等精确时间段。只有用户明确要求且目标模型实测支持时才覆盖，并在制作简报登记。",
+    "每镜必须写可见、可验证的具体结束状态；不得用‘动作结束后自然停在结果姿态’代替人物手势、道具归属、视线、落点或身体位置。",
+    "多人镜列出准确出镜名单，声明每名角色只出现一次，并写明左右/前后位置；对白写清说话人、受话人和视线，其他可见人物闭口并保持对应反应。",
+    "制作简报必须选定对白声音一致性方案：使用已登记音频参考生成，或 Seedance 只出动作/现场音并统一后期配音；不得让多镜角色声线一致性处于未决状态。",
+    "固定机位和静止插入镜可以保留；若画面没有主状态变化，必须记录停顿的叙事用途，或加入不抢主信息的局部微动作，不用无动机推拉摇移制造假动态。",
+    "embed_visuals 是跨任务硬门：必须在 production-brief.md 或 storyboard-image-bindings.json 明确登记唯一的 storyboard-assets 与 storyboard-keyframes 来源任务 ID；不得只凭同名目录或最新修改时间猜测。",
+    "只有来源任务全部步骤为 completed、delivery 成果存在且 py -3 tools/novel_tasks.py validate <任务ID> 通过，才可执行图片回填；任一来源未结束时将 embed_visuals 保持 waiting，不使用候选图、旧选用版、比例总览或关键帧缩略总览代替正式原图。",
+    "素材图按 asset-manifest.md 的正式选用路径和资产 ID 放入对应资产卡；逐镜图按 keyframe-generation.json 的 selected_file 和镜号放入对应镜头卡。HTML 默认引用经绑定校验的本地相对路径，不写 Base64 或绝对路径；移动交付时保持任务目录相对关系。",
+    "动画型项目必须在 spec.animation_pacing 中声明密度硬门；不以单镜不超过15秒代替成片节奏验收。",
+    "一轮对白原则上一镜只承载一个说话动作；动作段按预备、接触、结果拆出可见姿态，明确允许的长镜头除外。",
+    "拆镜和人工快扫采用 docs/分镜画面与表演验收.md。按场次设计机位与表演强弱，特写以该镜的叙事焦点决定裁切和人物占比。"
+  ]
+}

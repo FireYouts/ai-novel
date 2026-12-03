@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "worldbuilding",
+  "title": "世界观与设定资料整理",
+  "description": "把已有设定整理成可查证的人物、时代、地域、势力和规则条目。",
+  "work_binding": "optional",
+  "skills": [
+    "organize-worldbuilding"
+  ],
+  "steps": [
+    {
+      "id": "inventory",
+      "title": "识别来源与读者需求",
+      "dependencies": [],
+      "completion": "记录采用的权威来源、目标读者、查找任务及待裁定的版本或事实冲突。"
+    },
+    {
+      "id": "design",
+      "title": "用样本设计目录和条目",
+      "dependencies": [
+        "inventory"
+      ],
+      "completion": "通过若干实际条目比较入口与归属规则，记录出处、适用范围和知识可见性。"
+    },
+    {
+      "id": "verify",
+      "title": "验证查找与出处",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "试走典型查询，检查关键事实、归属、交叉引用和适用范围。"
+    },
+    {
+      "id": "deliver",
+      "title": "交付目录或设定资料",
+      "dependencies": [
+        "verify"
+      ],
+      "completion": "按请求交目录、样本或正文条目，保存引用与验证结论。",
+      "output": "results/设定整理记录.md"
+    }
+  ],
+  "run_notes": [
+    "开书时的设定创作使用长篇或短篇创作。已有世界观的目录审计、归档和重建使用本流程。",
+    "试分类和候选条目留在任务内。正式更新沿用作品已有的批准和写入方式。"
+  ]
+}

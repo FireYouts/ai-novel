@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "publish",
+  "title": "发布资料准备",
+  "description": "按平台整理书名、笔名、分类、标签、简介和封面信息，形成可继续补齐的资料。",
+  "work_binding": "optional",
+  "skills": [
+    "story-publish"
+  ],
+  "steps": [
+    {
+      "id": "draft",
+      "title": "保存发布资料草案",
+      "dependencies": [],
+      "completion": "本轮先保存平台资料或通用草案，保护既有手改值，缺项保留为空并列待办。"
+    },
+    {
+      "id": "verify",
+      "title": "核对作品和平台字段",
+      "dependencies": [
+        "draft"
+      ],
+      "completion": "从指定作品取已确认内容，分别标明建议、待作者确认和待平台核实。番茄短故事按原技能省略作品简介。"
+    },
+    {
+      "id": "deliver",
+      "title": "交付资料和待补项",
+      "dependencies": [
+        "verify"
+      ],
+      "completion": "保存可读文件并说明路径和字段确认状态。封面按用户选择处理，暂缓或缺信息时照常保存资料。",
+      "output": "results/发布资料记录.md"
+    }
+  ],
+  "run_notes": [
+    "正式资料仍按原技能保存为书根的 发布资料-<平台>.md。任务记录引用正式路径，存在手改冲突时保留原文件并另存草案。",
+    "用户要求后台操作时进入 fanqie-upload。准备完成只更新本地资料。"
+  ]
+}

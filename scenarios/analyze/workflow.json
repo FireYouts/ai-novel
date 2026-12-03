@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "analyze",
+  "title": "长短篇拆文与对标分析",
+  "description": "按长短篇选择拆文管道，支持黄金三章、完整拆解、续拆和补齐旧成果，也可按需提炼长篇灵感。",
+  "work_binding": "optional",
+  "skills": [
+    "story-long-analyze",
+    "story-short-analyze"
+  ],
+  "steps": [
+    {
+      "id": "scope",
+      "title": "确认拆文对象、篇幅与目标",
+      "dependencies": [],
+      "completion": "定位原文或已有拆文成果，按原技能判断长短篇，锁定分析范围及要新拆、复用、续拆还是补齐。"
+    },
+    {
+      "id": "source",
+      "title": "备份原文或定位已有证据",
+      "dependencies": [
+        "scope"
+      ],
+      "completion": "核对拆文库/对应书目录。长篇按本轮需要建或复用索引、检查已有产物。短篇备份原文并按 _meta.json 确认续跑入口。"
+    },
+    {
+      "id": "analyze",
+      "title": "执行相应阶段并落盘分析",
+      "dependencies": [
+        "source"
+      ],
+      "completion": "按本轮范围提取文本证据和结构。长篇可交黄金三章，完整拆解另做逐批提取、剧情节奏、角色设定、报告和文风。短篇依次完成结构情感、反转手法、人物首尾及综合评估。"
+    },
+    {
+      "id": "verify",
+      "title": "验收范围并保留续拆位置",
+      "dependencies": [
+        "analyze"
+      ],
+      "completion": "按相应技能核验本轮产物和状态。长篇使用既有检查器和原生进度，短篇按输出契约验收结构计数、报告和阻断项后更新 _meta.json。"
+    }
+  ],
+  "variants": [
+    {
+      "id": "long-opening",
+      "title": "长篇黄金三章",
+      "scope": "机械索引、开头三章深度拆解与快速预览，交付后按原技能停靠。"
+    },
+    {
+      "id": "long-full",
+      "title": "长篇完整拆解与续拆",
+      "scope": "按索引和已有进度做逐批摘要、剧情节奏、角色设定、主报告与文风。已有完整成果可直接使用。"
+    },
+    {
+      "id": "short-full",
+      "title": "短篇完整拆解与续拆",
+      "scope": "按原技能顺序运行 Stage 2–6，保留原文、拆文报告、情节节点、写作手法与 _meta.json。"
+    }
+  ],
+  "run_notes": [
+    "保留拆文库的原生文件名与阶段记录。长篇已有成果优先复用，补缺和续跑由原技能检查器决定。",
+    "按作者要求使用长篇灵感库、跨书聚合或短篇追加分析入口。"
+  ]
+}

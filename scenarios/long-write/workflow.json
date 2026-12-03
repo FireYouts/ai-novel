@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "long-write",
+  "title": "长篇小说创作",
+  "description": "从定方向、设定、卷纲和细纲，到指定章写作、日更续写或旧章修订。",
+  "work_binding": "required",
+  "skills": [
+    "story-long-write"
+  ],
+  "steps": [
+    {
+      "id": "scope",
+      "title": "确认作品、任务和停靠点",
+      "dependencies": [],
+      "completion": "锁定本书、作者要求的交付层级和章节范围，确认本轮是规划、写正文还是修订。"
+    },
+    {
+      "id": "prepare",
+      "title": "核对作者约束与前置材料",
+      "dependencies": [
+        "scope"
+      ],
+      "completion": "完成所选时刻的必读材料与作者确认点。正文任务核对点名细纲、卷纲、设定、既有追踪和文风。"
+    },
+    {
+      "id": "produce",
+      "title": "完成本轮大纲、正文或修订",
+      "dependencies": [
+        "prepare"
+      ],
+      "completion": "按请求范围交付设定、卷纲或细纲，或将点名章节写入作品的正文/。仅开书按原流程到细纲停靠。"
+    },
+    {
+      "id": "verify",
+      "title": "验收产物并记录续做位置",
+      "dependencies": [
+        "produce"
+      ],
+      "completion": "规划按原技能核验大纲与细纲。正文经原有章节质检和必要的作者决策后提交追踪，核对提交结果及下一章状态。"
+    }
+  ],
+  "variants": [
+    {
+      "id": "planning",
+      "title": "开书、设定和大纲",
+      "scope": "按定方向、定设定、出卷纲、补细纲中的本轮授权范围完成。"
+    },
+    {
+      "id": "chapter",
+      "title": "指定章与日更",
+      "scope": "按单章或日更流程串行完成写前核对、正文、字数和质量检查、追踪写入。"
+    },
+    {
+      "id": "revision",
+      "title": "旧章修订",
+      "scope": "按原技能留原稿、修订、复检，重算受影响的角色、伏笔和时间线后提交。"
+    }
+  ],
+  "run_notes": [
+    "仅讨论结构或管理作者习惯时直接使用原技能的轻量入口。开书默认到前十章细纲，进入正文需要作者明确提出。",
+    "作品文件沿用设定/、大纲/、正文/、追踪/ 等既有路径。追踪以追踪/_tracking-state.json 为底账，走原有 storyctl 与 tracking_commit 事务。",
+    "规划只做到作者要求的层级，续写和修订按原技能逐章验收。"
+  ]
+}

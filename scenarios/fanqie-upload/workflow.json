@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "fanqie-upload",
+  "title": "番茄长篇章节上传与核对",
+  "description": "作者明确要求时，用既有番茄上传流程做体检、构包、分卷、续传和逐卷核对。",
+  "work_binding": "optional",
+  "skills": [
+    "story-publish"
+  ],
+  "steps": [
+    {
+      "id": "preflight",
+      "title": "核对目标与后台可用性",
+      "dependencies": [],
+      "completion": "绑定目标作品、章节范围及作者已确认的分卷，按原技能核对授权、已登录状态、作品状态及允许操作的范围。"
+    },
+    {
+      "id": "bundle",
+      "title": "构包与内容预检",
+      "dependencies": [
+        "preflight"
+      ],
+      "completion": "原构包工具核对章号、重复标题、空稿和发布包范围。"
+    },
+    {
+      "id": "volume",
+      "title": "准备当前卷",
+      "dependencies": [
+        "bundle"
+      ],
+      "completion": "按实际后台状态复用已存在的卷。需要创建新卷时按原技能逐卷操作并核验。"
+    },
+    {
+      "id": "upload",
+      "title": "按卷上传或续传",
+      "dependencies": [
+        "volume"
+      ],
+      "completion": "以后台实际章节与任务发布账本为依据处理目标章。中断后先对账，再续传确认缺失项。"
+    },
+    {
+      "id": "verify",
+      "title": "逐卷枚举核对",
+      "dependencies": [
+        "upload"
+      ],
+      "completion": "实际核对各卷目标章节和缺号情况，只有目标范围全部通过才记录完成。",
+      "output": "results/逐卷核对.md"
+    }
+  ],
+  "run_notes": [
+    "只做本地预检或只核对现有章节时，按请求范围执行对应子操作。已有章节和审核锁按原技能处理。",
+    "本功能继续使用书根原有上传配置和发布账本。任务状态只保存目标标识、章节与回执路径，以实际后台核对结果为准。"
+  ]
+}

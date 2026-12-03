@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "short-write",
+  "title": "短篇小说创作",
+  "description": "确定读者情绪和题材，完成故事核、人物与小节大纲，按需要推进正文和精修。",
+  "work_binding": "required",
+  "skills": [
+    "story-short-write"
+  ],
+  "steps": [
+    {
+      "id": "scope",
+      "title": "明确目标情绪与交付范围",
+      "dependencies": [],
+      "completion": "确认本篇题材方向、目标读者情绪，以及本轮要交付构思、正文还是精修。"
+    },
+    {
+      "id": "prepare",
+      "title": "核对构思、题材包与交付参数",
+      "dependencies": [
+        "scope"
+      ],
+      "completion": "按所选时刻核对题材、作者约束和既有材料。写正文前，设定.md 与小节大纲.md 通过原有构思验收，并锁定交付参数。"
+    },
+    {
+      "id": "produce",
+      "title": "交付构思、正文或精修稿",
+      "dependencies": [
+        "prepare"
+      ],
+      "completion": "按授权范围写设定.md 与小节大纲.md，或逐场景写作或精修正文.md，兑现批准的情节点和小节安排。"
+    },
+    {
+      "id": "verify",
+      "title": "检查作品并记录交付状态",
+      "dependencies": [
+        "produce"
+      ],
+      "completion": "构思按原有设计验收。正文按所处阶段核验字数、节数、情节点、AI 句式和退化拦截，精修按原有最终验收交付。"
+    }
+  ],
+  "variants": [
+    {
+      "id": "design",
+      "title": "只做构思",
+      "scope": "确定目标情绪，完成故事核和设计文件，交付至小节大纲。"
+    },
+    {
+      "id": "draft",
+      "title": "逐场景写正文",
+      "scope": "使用已经验收的构思，落实各小节的情节点和状态变化。"
+    },
+    {
+      "id": "revision",
+      "title": "精修已有短篇",
+      "scope": "以既有稿件及获准约束为输入，按精修入口查一致性、修订与复检。"
+    }
+  ],
+  "run_notes": [
+    "短篇作品目录保留设定.md、小节大纲.md、正文.md。作者确认的字数、人称、平台和红线写入设定.md。",
+    "只做构思时按构思入口交付。管理作者习惯由原有作者记忆入口处理。"
+  ]
+}
