@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-074512-413e0318",
+  "title": "晴夜有雨 · 漫剧改编",
+  "scene_id": "manju",
+  "created_at": "2026-12-01T07:45:12+00:00",
+  "updated_at": "2026-12-01T07:54:05+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "note": "作者定案为约三分钟横屏单集，温馨日常，保留六节的主要内容。",
+      "updated_at": "2026-12-01T07:46:50+00:00",
+      "output": "results/晴夜有雨-漫剧剧本/project-brief.md"
+    },
+    "source": {
+      "status": "completed",
+      "output": "results/晴夜有雨-漫剧剧本/source-note.md",
+      "note": "读完原稿六节和既有设定，记录了原文指纹与每节保留点。",
+      "updated_at": "2026-12-01T07:51:46+00:00"
+    },
+    "contract": {
+      "status": "completed",
+      "output": "results/晴夜有雨-漫剧剧本/story-spine.md",
+      "note": "保留作者设定的六节、三人关系和回家结尾，另保存人物声音卡及事实表。",
+      "updated_at": "2026-12-01T07:51:46+00:00"
+    },
+    "cutting": {
+      "status": "completed",
+      "output": "results/晴夜有雨-漫剧剧本/cutting-table.md",
+      "note": "全篇一集五场，成片目标约三分钟。",
+      "updated_at": "2026-12-01T07:51:46+00:00"
+    },
+    "outline": {
+      "status": "completed",
+      "output": "results/晴夜有雨-漫剧剧本/outline/ep-01.json",
+      "note": "已记录五场的表演目标、阻力、转向和进出场。",
+      "updated_at": "2026-12-01T07:51:46+00:00"
+    },
+    "draft": {
+      "status": "completed",
+      "output": "results/晴夜有雨-漫剧剧本/ep-01.md",
+      "note": "五场标准格式剧本已落盘，覆盖原稿六节。",
+      "updated_at": "2026-12-01T07:51:46+00:00"
+    },
+    "self-check": {
+      "status": "completed",
+      "output": "results/晴夜有雨-漫剧剧本/审核/format-report.md",
+      "note": "机器门全部通过，估算约 182 秒。",
+      "updated_at": "2026-12-01T07:51:46+00:00"
+    },
+    "revision": {
+      "status": "completed",
+      "output": "results/晴夜有雨-漫剧剧本/审核/revision-notes.md",
+      "note": "已完成六遍自修，并复跑机器检查。",
+      "updated_at": "2026-12-01T07:51:46+00:00"
+    },
+    "audit": {
+      "status": "completed",
+      "note": "独立审读发现的道具衔接已修复。机器门复跑 17/17，五维加权 4.35/5。",
+      "updated_at": "2026-12-01T07:54:05+00:00",
+      "output": "results/晴夜有雨-漫剧剧本/审核/review-ep-01.md"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/剧本交付记录.md",
+      "note": "约三分钟横屏单集已交付。剧本、合集、切集表及审核均已保存。",
+      "updated_at": "2026-12-01T07:54:05+00:00"
+    }
+  },
+  "work_id": "短篇/晴夜有雨"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "t-20261202-065132-8865f95e",
+  "title": "今天也值得庆祝·逐镜关键帧",
+  "scene_id": "storyboard-keyframes",
+  "created_at": "2026-12-02T06:51:32+00:00",
+  "updated_at": "2026-12-02T08:16:03+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "source": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/production-brief.md",
+      "updated_at": "2026-12-02T06:58:01+00:00"
+    },
+    "suitability": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/animation-suitability-report.json",
+      "updated_at": "2026-12-02T06:58:01+00:00"
+    },
+    "bindings": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/keyframe-generation.json",
+      "updated_at": "2026-12-02T08:16:03+00:00",
+      "note": "优化版参考绑定与尝试记录已更新"
+    },
+    "visual_pilot": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/keyframe-review.md",
+      "updated_at": "2026-12-02T07:22:37+00:00"
+    },
+    "generate": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/keyframe-generation.json",
+      "updated_at": "2026-12-02T08:16:03+00:00",
+      "note": "SHOT-005 v002、SHOT-008 v003、SHOT-012 v004 已选用；失败候选保留"
+    },
+    "select": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/keyframe-review.md",
+      "updated_at": "2026-12-02T08:16:03+00:00",
+      "note": "三镜优化版已完成人工原图复核"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/keyframe-validation.json",
+      "updated_at": "2026-12-02T08:16:03+00:00",
+      "note": "13/13 通过，尺寸统一，无错误无警告"
+    },
+    "motion_review": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/motion-review.md",
+      "updated_at": "2026-12-02T08:16:03+00:00",
+      "note": "优化镜序与表演复核完成"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-分镜关键帧/delivery.md",
+      "updated_at": "2026-12-02T08:16:03+00:00",
+      "note": "优化版正式交付已刷新"
+    }
+  },
+  "work_id": "短篇/今天也值得庆祝"
+}

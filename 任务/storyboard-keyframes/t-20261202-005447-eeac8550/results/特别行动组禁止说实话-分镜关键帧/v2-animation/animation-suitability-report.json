@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "shot_list": "D:\\workspace\\ai-novel\\任务\\storyboard-keyframes\\t-20261202-005447-eeac8550\\inputs\\source\\shot-list.json",
+  "profile": "dialogue-animation",
+  "targets": {
+    "shots_per_minute": 20.0,
+    "average_shot_seconds": 3.5,
+    "hold_seconds": 5.0,
+    "dialogue_lines_per_shot": 1
+  },
+  "metrics": {
+    "shot_count": 69,
+    "total_seconds": 180.0,
+    "shots_per_minute": 23.0,
+    "average_shot_seconds": 2.609,
+    "median_shot_seconds": 3.0,
+    "p90_shot_seconds": 3.0,
+    "max_shot_seconds": 4.0,
+    "subtle_camera_shots": 57,
+    "multi_dialogue_shots": 0
+  },
+  "long_shots": [],
+  "multi_dialogue_shots": [],
+  "missing_edit_roles": [],
+  "errors": [],
+  "warnings": [],
+  "passed": true
+}

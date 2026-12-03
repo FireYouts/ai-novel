@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-140008-acd210b8",
+  "title": "今天也值得庆祝 · 横屏AI分镜",
+  "scene_id": "storyboard",
+  "created_at": "2026-12-01T14:00:08+00:00",
+  "updated_at": "2026-12-02T17:13:25+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/production-brief.md",
+      "note": "已登记正式视觉素材任务 t-20261202-004959-4a407cc6 与 v002.3 连续性修订。",
+      "updated_at": "2026-12-02T06:44:53+00:00"
+    },
+    "source": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/production-brief.md",
+      "note": "已绑定上游漫剧任务 t-20261201-122033-ce7489d8 的 EP001 v003 终审剧本。",
+      "updated_at": "2026-12-01T14:02:07+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/asset-prompts.md",
+      "note": "已整理 3 人物、3 场景、C01—C04 四组道具提示词，并同步正式素材样式与数量。",
+      "updated_at": "2026-12-02T06:44:53+00:00"
+    },
+    "shots": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/shot-list.json",
+      "note": "Seedance v7: 13 shots upgraded to event-sequence-v1 with explicit in-frame and concrete end states; shot count and story preserved.",
+      "updated_at": "2026-12-02T17:13:24+00:00"
+    },
+    "prompts": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/shot-list.json",
+      "note": "Seedance v7: timestamp-free prompts, explicit addressee and eyeline, post-dub dialogue strategy, and unique image1 first-frame slot.",
+      "updated_at": "2026-12-02T17:13:24+00:00"
+    },
+    "html": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/storyboard.html",
+      "note": "HTML rebuilt and linked to 11 approved assets plus 13 approved keyframes; three-view assets were not modified.",
+      "updated_at": "2026-12-02T17:13:24+00:00"
+    },
+    "validation": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/validation-report.json",
+      "note": "v7 joint validation passed: 13 shots, 0 errors, 0 warnings; motion-density audit also passed.",
+      "updated_at": "2026-12-02T17:13:24+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/storyboard.html",
+      "note": "Seedance v7 delivery completed; previous result archived under revisions/2026-12-03-before-seedance-v7.",
+      "updated_at": "2026-12-02T17:13:25+00:00"
+    }
+  },
+  "work_id": "短篇/今天也值得庆祝"
+}

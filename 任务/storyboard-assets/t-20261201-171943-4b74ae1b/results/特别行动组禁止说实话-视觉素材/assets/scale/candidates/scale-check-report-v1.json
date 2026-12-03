@@ -1,0 +1,28 @@
+{
+  "image": "candidates\\D01-全素材统一比例总览.png",
+  "width_px": 1774,
+  "height_px": 887,
+  "sha256": "4be28c651986022823534e5d32faeea1bc7a96b95ef01d9431ec1c29d089bca9",
+  "passed": false,
+  "checks": [
+    {
+      "id": "C01.first-board-width",
+      "target_cm": 35,
+      "measured_cm": 17.5406,
+      "error_px": -83.6111,
+      "tolerance_px": 4,
+      "floor_delta_px": null,
+      "passed": false
+    },
+    {
+      "id": "C05.lens-height",
+      "target_cm": 155,
+      "measured_cm": 117.193,
+      "error_px": -53.875,
+      "tolerance_px": 6,
+      "floor_delta_px": 0,
+      "passed": false
+    }
+  ],
+  "comparisons": []
+}

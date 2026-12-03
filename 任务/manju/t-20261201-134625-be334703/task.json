@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-134625-be334703",
+  "title": "特别行动组禁止说实话·横屏漫剧改编",
+  "scene_id": "manju",
+  "created_at": "2026-12-01T13:46:25+00:00",
+  "updated_at": "2026-12-01T13:56:16+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/project-brief.md",
+      "updated_at": "2026-12-01T13:48:58+00:00"
+    },
+    "source": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/source-note.md",
+      "updated_at": "2026-12-01T13:48:58+00:00"
+    },
+    "contract": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/story-spine.md",
+      "updated_at": "2026-12-01T13:48:59+00:00"
+    },
+    "cutting": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/cutting-table.md",
+      "updated_at": "2026-12-01T13:48:59+00:00"
+    },
+    "outline": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/outline/ep-01.json",
+      "updated_at": "2026-12-01T13:51:57+00:00"
+    },
+    "draft": {
+      "status": "completed",
+      "updated_at": "2026-12-01T13:56:16+00:00",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/ep-01.md"
+    },
+    "self-check": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/审核/format-report.md",
+      "updated_at": "2026-12-01T13:56:16+00:00"
+    },
+    "revision": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/审核/revision-log.md",
+      "updated_at": "2026-12-01T13:56:16+00:00"
+    },
+    "audit": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/审核/review-ep-01.md",
+      "updated_at": "2026-12-01T13:56:16+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/剧本交付记录.md",
+      "updated_at": "2026-12-01T13:56:16+00:00"
+    }
+  },
+  "work_id": "短篇/特别行动组禁止说实话"
+}

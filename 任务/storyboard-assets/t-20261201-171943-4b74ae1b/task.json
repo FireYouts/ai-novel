@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-171943-4b74ae1b",
+  "title": "特别行动组禁止说实话·视觉素材整理",
+  "scene_id": "storyboard-assets",
+  "created_at": "2026-12-01T17:19:43+00:00",
+  "updated_at": "2026-12-02T13:48:07+08:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "inventory": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-视觉素材/asset-manifest.md",
+      "note": "收录 14 组正式素材，已按当前 69 镜事实源重算绑定；25 镜旧版明确隔离为 Legacy。",
+      "updated_at": "2026-12-02T13:48:07+08:00"
+    },
+    "references": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-视觉素材/reference-register.md",
+      "note": "9 张参考图职责、证据限制、官方身高、项目尺度和 B01/B02 共同立面均已登记。",
+      "updated_at": "2026-12-02T13:48:07+08:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-视觉素材/asset-prompts.md",
+      "note": "A03 紫色虹膜 v2 已选用，C01 正反面映射已锁定；25 镜关键帧降级为历史资料，现行 69 镜由独立关键帧任务管理。",
+      "updated_at": "2026-12-02T13:48:07+08:00"
+    },
+    "scale": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-视觉素材/assets/scale/D01-全素材统一比例总览.png",
+      "note": "D01 v2 为 2600x2100 最终 PNG；28 个尺寸测点与 2 个关系比较全部通过，旧候选已隔离。",
+      "updated_at": "2026-12-02T13:48:07+08:00"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-视觉素材/asset-validation.md",
+      "note": "14 组覆盖、A03 v2、C01 状态、B01/B02 共同立面、D01 最终实测及版本边界均通过。",
+      "updated_at": "2026-12-02T13:48:07+08:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-视觉素材/delivery.md",
+      "note": "独立素材包 v2 已交付；正式 D01、实测、单项入口、69 镜绑定和 Legacy 边界完整。",
+      "updated_at": "2026-12-02T13:48:07+08:00"
+    }
+  },
+  "work_id": "短篇/特别行动组禁止说实话"
+}

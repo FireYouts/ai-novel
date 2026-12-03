@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "version": 4,
+  "id": "storyboard",
+  "title": "剧本转 AI 分镜",
+  "description": "把已确认剧本拆成可逐镜生成、校验和交接的 AI 制作包。",
+  "work_binding": "optional",
+  "skills": [
+    "script-to-ai-storyboard"
+  ],
+  "steps": [
+    {
+      "id": "brief",
+      "title": "锁定制作简报",
+      "dependencies": [],
+      "completion": "记录来源剧本、范围、画幅、风格、时长上限、目标模型和文字音频策略。"
+    },
+    {
+      "id": "assets",
+      "title": "建立资产圣经",
+      "dependencies": ["brief"],
+      "completion": "保存人物三视图、场景和核心道具资产提示词。"
+    },
+    {
+      "id": "motion_contract",
+      "title": "建立动画节奏与表演关键姿态契约",
+      "dependencies": ["brief"],
+      "completion": "保存 animation-design.md；声明成片类型、镜头密度、对白反打、动作阶段，并为主要场次明确空间锚点、常态表演幅度和有意强化的叙事拍。"
+    },
+    {
+      "id": "shots",
+      "title": "拆分镜头并写双提示词",
+      "dependencies": ["assets", "motion_contract"],
+      "completion": "保存结构化 shot-list.json 及独立双提示词。每镜包含 edit_role，并按可见范围写明机位、位置或接触关系、人物视线和动作幅度；有意强化时写明具体手法与用途。"
+    },
+    {
+      "id": "motion_validate",
+      "title": "执行动画适配与镜头密度硬门",
+      "dependencies": ["shots"],
+      "completion": "运行 tools/storyboard_motion_audit.py 并保存通过的 animation-density-report.json；失败时退回 shots，不进入关键帧制作。"
+    },
+    {
+      "id": "package",
+      "title": "生成自包含分镜页面",
+      "dependencies": ["motion_validate"],
+      "completion": "生成可离线打开、带复制按钮和图片回填插槽的 storyboard.html；资产卡按资产 ID 标记，逐镜卡按镜号标记。"
+    },
+    {
+      "id": "embed_visuals",
+      "title": "回填已完成素材与逐镜关键帧",
+      "dependencies": ["package"],
+      "completion": "确认绑定的 storyboard-assets 与 storyboard-keyframes 两个任务均已结束（各自 task.json 的全部步骤为 completed，delivery 成果可读且任务校验通过）；从素材清单的正式选用图和 keyframe-generation.json 的 selected_file 建立 storyboard-image-bindings.json，将素材图按资产 ID、关键帧按镜号以内嵌 data URI 写入 storyboard.html 对应插槽。"
+    },
+    {
+      "id": "validate",
+      "title": "校验与人工快扫",
+      "dependencies": ["embed_visuals"],
+      "completion": "保存机器校验报告，确认素材 ID 与镜号的图片覆盖、内嵌资源、HTML 和 shot-list.json 一致。人工连读同场镜头，核对机位、空间关系、连续视线、表演强弱和强化手法是否符合本段叙事，将结论记入 animation-design.md。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付 AI 分镜制作包",
+      "dependencies": ["validate"],
+      "completion": "登记制作包路径、规格、镜头总数、总时长与待补参考图。"
+    }
+  ],
+  "run_notes": [
+    "上游剧本只读引用，不回写已完成的漫剧任务。",
+    "默认输出到本任务 results/<作品名>-AI分镜/。",
+    "shot-list.json 是镜头事实源，HTML 必须与其一致。",
+    "embed_visuals 是跨任务硬门：必须在 production-brief.md 或 storyboard-image-bindings.json 明确登记唯一的 storyboard-assets 与 storyboard-keyframes 来源任务 ID；不得只凭同名目录或最新修改时间猜测。",
+    "只有来源任务全部步骤为 completed、delivery 成果存在且 py -3 tools/novel_tasks.py validate <任务ID> 通过，才可执行图片回填；任一来源未结束时将 embed_visuals 保持 waiting，不使用候选图、旧选用版、比例总览或关键帧缩略总览代替正式原图。",
+    "素材图按 asset-manifest.md 的正式选用路径和资产 ID 放入对应资产卡；逐镜图按 keyframe-generation.json 的 selected_file 和镜号放入对应镜头卡。HTML 继续保持单文件自包含，图片使用 data URI，不引用跨任务相对路径。",
+    "动画型项目必须在 spec.animation_pacing 中声明密度硬门；不以单镜不超过15秒代替成片节奏验收。",
+    "一轮对白原则上一镜只承载一个说话动作；动作段按预备、接触、结果拆出可见姿态，明确允许的长镜头除外。",
+    "拆镜和人工快扫采用 docs/分镜画面与表演验收.md。按场次设计机位与表演强弱，特写以该镜的叙事焦点决定裁切和人物占比。"
+  ]
+}

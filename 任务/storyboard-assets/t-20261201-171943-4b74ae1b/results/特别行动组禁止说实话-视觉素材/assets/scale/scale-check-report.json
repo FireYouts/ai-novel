@@ -1,0 +1,279 @@
+{
+  "image": "D01-全素材统一比例总览.png",
+  "width_px": 2600,
+  "height_px": 2100,
+  "sha256": "b2fd76f4d95ad47bce58ebaff4492fcc4c83b37fc0a5736b322c675a9dec41ca",
+  "passed": true,
+  "checks": [
+    {
+      "id": "A01.height",
+      "target_cm": 175,
+      "measured_cm": 175.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "A02.height",
+      "target_cm": 142,
+      "measured_cm": 142.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "A03.height",
+      "target_cm": 174,
+      "measured_cm": 174.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "A03-D.height",
+      "target_cm": 174,
+      "measured_cm": 174.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "A04.height",
+      "target_cm": 170,
+      "measured_cm": 170.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "A05.height",
+      "target_cm": 165,
+      "measured_cm": 165.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "C01.board-width",
+      "target_cm": 35,
+      "measured_cm": 35.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C01.board-height",
+      "target_cm": 20,
+      "measured_cm": 20.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C01.handle-height",
+      "target_cm": 15,
+      "measured_cm": 15.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C02.height",
+      "target_cm": 16,
+      "measured_cm": 16.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C03.envelope-width",
+      "target_cm": 33,
+      "measured_cm": 33.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C03.envelope-height",
+      "target_cm": 24,
+      "measured_cm": 24.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C03.a4-width",
+      "target_cm": 21,
+      "measured_cm": 21.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C03.a4-height",
+      "target_cm": 29.7,
+      "measured_cm": 29.75,
+      "error_px": 0.4,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C06.height",
+      "target_cm": 24,
+      "measured_cm": 24.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": null,
+      "passed": true
+    },
+    {
+      "id": "C04-1.height",
+      "target_cm": 65,
+      "measured_cm": 65.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "C04-2.height",
+      "target_cm": 75,
+      "measured_cm": 75.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "C04-3.height",
+      "target_cm": 85,
+      "measured_cm": 85.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "C05.lens-height",
+      "target_cm": 155,
+      "measured_cm": 155.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "C05.monitor-center",
+      "target_cm": 135,
+      "measured_cm": 135.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B01.ceiling",
+      "target_cm": 320,
+      "measured_cm": 320.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B01.door",
+      "target_cm": 210,
+      "measured_cm": 210.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B01.table",
+      "target_cm": 75,
+      "measured_cm": 75.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B01.sofa-seat",
+      "target_cm": 42,
+      "measured_cm": 42.1429,
+      "error_px": 0.2,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B02.ceiling",
+      "target_cm": 320,
+      "measured_cm": 320.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B02.door",
+      "target_cm": 210,
+      "measured_cm": 210.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B02.table",
+      "target_cm": 75,
+      "measured_cm": 75.0,
+      "error_px": 0.0,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    },
+    {
+      "id": "B02.sofa-seat",
+      "target_cm": 42,
+      "measured_cm": 42.1429,
+      "error_px": 0.2,
+      "tolerance_px": 1,
+      "floor_delta_px": 0,
+      "passed": true
+    }
+  ],
+  "comparisons": [
+    {
+      "first": "A01.height",
+      "second": "A03.height",
+      "relation": "greater",
+      "difference_px": 3,
+      "tolerance_px": 1,
+      "passed": true
+    },
+    {
+      "first": "A03.height",
+      "second": "A03-D.height",
+      "relation": "equal",
+      "difference_px": 0,
+      "tolerance_px": 1,
+      "passed": true
+    }
+  ]
+}

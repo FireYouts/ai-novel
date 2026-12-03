@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-140008-acd210b8",
+  "title": "今天也值得庆祝 · 横屏AI分镜",
+  "scene_id": "storyboard",
+  "created_at": "2026-12-01T14:00:08+00:00",
+  "updated_at": "2026-12-02T13:48:39+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/production-brief.md",
+      "note": "已登记正式视觉素材任务 t-20261202-004959-4a407cc6 与 v002.3 连续性修订。",
+      "updated_at": "2026-12-02T06:44:53+00:00"
+    },
+    "source": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/production-brief.md",
+      "note": "已绑定上游漫剧任务 t-20261201-122033-ce7489d8 的 EP001 v003 终审剧本。",
+      "updated_at": "2026-12-01T14:02:07+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/asset-prompts.md",
+      "note": "已整理 3 人物、3 场景、C01—C04 四组道具提示词，并同步正式素材样式与数量。",
+      "updated_at": "2026-12-02T06:44:53+00:00"
+    },
+    "shots": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/shot-list.json",
+      "note": "13 镜资产引用已显式绑定 C01—C04；餐桌镜头统一为大号庆祝蛋糕。",
+      "updated_at": "2026-12-02T06:44:54+00:00"
+    },
+    "prompts": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/shot-list.json",
+      "note": "13 镜独立生图提示词已去除小蛋糕描述并同步大蛋糕与餐具状态。",
+      "updated_at": "2026-12-02T06:44:54+00:00"
+    },
+    "html": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/storyboard.html",
+      "note": "已在13个Seedance 2.0视频提示词下方新增独立对白框，内容逐镜取自shot-list.json，未改对白事实。",
+      "updated_at": "2026-12-02T13:48:38+00:00"
+    },
+    "validation": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/validation-report.json",
+      "note": "对白框联合校验通过：13/13紧跟视频提示词，内容与镜头表一致，0错误0警告。",
+      "updated_at": "2026-12-02T13:48:38+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-AI分镜/storyboard.html",
+      "note": "已交付含逐镜独立对白框的自包含HTML。",
+      "updated_at": "2026-12-02T13:48:39+00:00"
+    }
+  },
+  "work_id": "短篇/今天也值得庆祝"
+}

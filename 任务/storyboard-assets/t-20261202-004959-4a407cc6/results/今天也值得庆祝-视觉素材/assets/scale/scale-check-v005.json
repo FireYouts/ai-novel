@@ -1,0 +1,13 @@
+{
+  "image": "D01-全素材统一比例总览-v005.png",
+  "panels": {"figures": {"y": {"px": [600, 1500], "cm": 180}, "floor_y": 1500}},
+  "checks": [
+    {"id": "A01.height", "panel": "figures", "axis": "y", "px": [610, 1500], "target_cm": 178, "grounded": true, "tolerance_px": 1},
+    {"id": "A02.height", "panel": "figures", "axis": "y", "px": [680, 1500], "target_cm": 164, "grounded": true, "tolerance_px": 1},
+    {"id": "A03.height", "panel": "figures", "axis": "y", "px": [775, 1500], "target_cm": 145, "grounded": true, "tolerance_px": 1}
+  ],
+  "comparisons": [
+    {"first": "A01.height", "second": "A02.height", "relation": "greater", "tolerance_px": 1},
+    {"first": "A02.height", "second": "A03.height", "relation": "greater", "tolerance_px": 1}
+  ]
+}

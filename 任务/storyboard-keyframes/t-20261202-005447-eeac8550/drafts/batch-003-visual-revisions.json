@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "attempts": [
+    {
+      "id": "SHOT-002",
+      "promote_existing": "legacy-v1",
+      "status": "selected",
+      "reason": "旧版中近景与新版赛斯举牌念话术的单一叙事拍一致；人物、服装、提示牌、口型和背景硬项通过。",
+      "selected": false,
+      "add_references": [
+        {
+          "id": "R05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\inputs\\references\\R05-style-confirmed.png",
+          "role": "锁定已确认的线稿、面部比例、赛璐璐上色和暖灰摄影"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-001",
+      "promote_existing": "v001",
+      "status": "superseded",
+      "reason": "已完成本镜首轮验收。后续针对空间、表演和画面特效的复核确认需返修，保留 v001 作为回退。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-003",
+      "promote_existing": "v001",
+      "status": "superseded",
+      "reason": "已完成本镜首轮验收。后续针对空间、表演和画面特效的复核确认需返修，保留 v001 作为回退。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-007",
+      "promote_existing": "v001",
+      "status": "superseded",
+      "reason": "已完成本镜首轮验收。后续针对空间、表演和画面特效的复核确认需返修，保留 v001 作为回退。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-009",
+      "promote_existing": "v001",
+      "status": "superseded",
+      "reason": "已完成本镜首轮验收。后续针对空间、表演和画面特效的复核确认需返修，保留 v001 作为回退。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-010",
+      "promote_existing": "v001",
+      "status": "superseded",
+      "reason": "已完成本镜首轮验收。后续针对空间、表演和画面特效的复核确认需返修，保留 v001 作为回退。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-012",
+      "promote_existing": "v001",
+      "status": "superseded",
+      "reason": "已完成本镜首轮验收。后续针对空间、表演和画面特效的复核确认需返修，保留 v001 作为回退。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-013",
+      "promote_existing": "v001",
+      "status": "superseded",
+      "reason": "已完成本镜首轮验收。后续针对空间、表演和画面特效的复核确认需返修，保留 v001 作为回退。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-001",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target, the existing SHOT-001 keyframe. Image 2：锁定日间摄影棚门、桌、沙发、摄影机和监视器布局。Image 3：锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链。Image 4：锁定双面提示牌几何、正反状态和空白版式。Image 5：锁定摄影机、监视器和空白界面几何。\n修正建立镜的空间关系。以图2的房间构图与透视为基准，长桌维持原本斜向，沙发、门、灯、摄影机保持空间位置。赛斯站在长桌远端偏左，靠近沙发与短桌边，有自然间距，双脚踩在房间的地板或地毯上，鞋底及接触阴影清楚，鞋子在画面上和桌底横梁、置物层及箱子完全分开。桌子必须仍有正常的完整结构，绝不画成赛斯站到桌板或箱子上。保留摄影机红灯和赛斯举起一块空白提示牌，赛斯身形不过分占画面。\n统一规格为16:9横屏单帧，保留项目的日系二维动画线条、柔和赛璐璐上色、同一演员身份、服装和棚内灯光。以普通对白场景的动画截图为准，人物和背景共享机位、透视与光源。画内无可读文字、字幕、水印、logo或分镜编号。",
+      "reference_ids": [
+        "SHOT-001-v001",
+        "B01",
+        "A03-D",
+        "C01",
+        "C05"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-001/v002.png",
+      "status": "rejected",
+      "reason": "桌子角度已恢复，鞋仍与桌底置物架发生视觉重叠。",
+      "selected": false,
+      "add_references": [
+        {
+          "id": "SHOT-001-v001",
+          "path": "assets/keyframes/candidates/SHOT-001/v001.png",
+          "role": "定向编辑的旧版选用图，供回退和连续性参考"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-001",
+      "version": "v003",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-001: a finished 16:9 cel-animation studio background. Image 2 is the Seth costume identity reference, Image 3 is the blank cue card reference, Image 4 is the recording camera design reference, and Image 5 is the previous keyframe for the raised-card beat only. Keep image 1's exact geometry and framing with the original diagonal table. Add Seth ONLY in the unobstructed aisle between the door and the left end of the sofa. Place his feet clearly together in the open floor area left of the rug and to the left of the entire table silhouette, on the gray tile in front of the tall plant. This aisle has enough empty floor. Frame his entire standing body, two distinct shoes, both shoe soles meeting the gray tiles and a soft floor contact shadow. His full body is approximately 40 percent of image height. Seth wears his black coat, sunglasses and fake gold chain, and naturally lifts one blank cue card by its handle. His body and cue card do not touch or overlap the table in the image. Light the character from the existing studio softboxes. Switch on the small red tally light of the existing camera at the right. Keep the table, sofa, floor, plants and all studio props in their exact positions. Digital cel animation, natural proportions, a single establishing image. No text, no logo, no motion lines.",
+      "reference_ids": [
+        "B01",
+        "A03-D",
+        "C01",
+        "C05",
+        "SHOT-001-v001"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-001/v003.png",
+      "status": "selected",
+      "reason": "以空棚图重建建立镜，桌子保持原角度，赛斯双脚落在无遮挡的地板上。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-001-v001",
+          "path": "assets/keyframes/candidates/SHOT-001/v001.png",
+          "role": "前版关键帧，供表演动作参考"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-003",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target, the existing SHOT-003 keyframe. Image 2：锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链。Image 3：锁定双面提示牌几何、正反状态和空白版式。Image 4：锁定日间摄影棚门、桌、沙发、摄影机和监视器布局。\n修正翻牌插入镜的漫画化动势。近景以赛斯两只戴手套的手和唯一一块提示牌为焦点，双手自然翻动牌柄和侧边，拍在翻到警示面的后半程。牌略倾斜，可见厚度，警示面留白，底部红色横条与斜线延续既有版式。仅保留那一块清晰实体提示牌，完全移除重影、白箭头、轨迹线和速度线。黑外套、金链、嘴部可在后方成为次要元素。\n统一规格为16:9横屏单帧，保留项目的日系二维动画线条、柔和赛璐璐上色、同一演员身份、服装和棚内灯光。以普通对白场景的动画截图为准，人物和背景共享机位、透视与光源。画内无可读文字、字幕、水印、logo或分镜编号。",
+      "reference_ids": [
+        "SHOT-003-v001",
+        "A03-D",
+        "C01",
+        "B01"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-003/v002.png",
+      "status": "selected",
+      "reason": "翻牌由单块提示牌的倾角和双手表现，去除重影与箭头。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-003-v001",
+          "path": "assets/keyframes/candidates/SHOT-003/v001.png",
+          "role": "定向编辑的旧版选用图，供回退和连续性参考"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-007",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target, the existing SHOT-007 keyframe. Image 2：锁定朱鸢身份、发型、制服和体型。Image 3：锁定日间摄影棚门、桌、沙发、摄影机和监视器布局。\n把朱鸢举手插话的表演幅度收回到日常对白。朱鸢单人胸上近景，三分之二侧面看向画面右侧的画外宣传科人员。肘弯着，手抬到肩附近，掌心略朝对方，指尖自然放松，手与脸大致在同一纵深层。嘴微张像认真补充一句，眉头轻蹙。保留她经过轻微侧身、刚加入话题的自然姿态，摄影棚背景有正常景深。\n统一规格为16:9横屏单帧，保留项目的日系二维动画线条、柔和赛璐璐上色、同一演员身份、服装和棚内灯光。以普通对白场景的动画截图为准，人物和背景共享机位、透视与光源。画内无可读文字、字幕、水印、logo或分镜编号。",
+      "reference_ids": [
+        "SHOT-007-v001",
+        "A01",
+        "B01"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-007/v002.png",
+      "status": "selected",
+      "reason": "把挡向镜头的手势改为朝听者的自然举手，减轻表情强度。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-007-v001",
+          "path": "assets/keyframes/candidates/SHOT-007/v001.png",
+          "role": "定向编辑的旧版选用图，供回退和连续性参考"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-009",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target, the existing SHOT-009 keyframe. Image 2：锁定朱鸢身份、发型、制服和体型。Image 3：锁定日间摄影棚门、桌、沙发、摄影机和监视器布局。\n重整三指插入镜的透视。普通焦段，机位在朱鸢侧前方，靠裁切取得手部极近特写，严禁以极端广角或把手伸向镜头来放大手。朱鸢肘自然弯曲，戴黑手套的手在自己的上胸与肩旁，手腕放松，食指、中指、无名指自然伸出，拇指与小指自然收起。手最多约占画面宽四分之一，焦点在手，边缘保留可辨认的朱鸢侧脸、制服肩部和轻微虚化的棚内环境。脸、手和肩之间比例与距离自然，她视线看向画外对话者。\n统一规格为16:9横屏单帧，保留项目的日系二维动画线条、柔和赛璐璐上色、同一演员身份、服装和棚内灯光。以普通对白场景的动画截图为准，人物和背景共享机位、透视与光源。画内无可读文字、字幕、水印、logo或分镜编号。",
+      "reference_ids": [
+        "SHOT-009-v001",
+        "A01",
+        "B01"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-009/v002.png",
+      "status": "selected",
+      "reason": "用近距离裁切交代三指，取消手臂冲镜头的夸张广角。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-009-v001",
+          "path": "assets/keyframes/candidates/SHOT-009/v001.png",
+          "role": "定向编辑的旧版选用图，供回退和连续性参考"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-010",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target, the existing SHOT-010 keyframe. Image 2：锁定宣传科人员身份、单耳耳机和摄影马甲。Image 3：锁定日间摄影棚门、桌、沙发、摄影机和监视器布局。\n把宣传科反驳拍成普通对话反打。单人近景带一角控制台，身体从正面转为略朝画面左侧，视线看画外朱鸢。双肘留在身体附近，双手在胸下或腰前小幅摊开，各有正常五指，远近比例自然。眉毛稍抬或蹙起，嘴只张开到日常说话幅度，表现疲惫且无奈地反驳一句。彻底移除汗滴、放射线和漫画符号，保留单耳通话设备、灰蓝马甲、棕发、摄影棚冷白灯及空白屏幕。\n统一规格为16:9横屏单帧，保留项目的日系二维动画线条、柔和赛璐璐上色、同一演员身份、服装和棚内灯光。以普通对白场景的动画截图为准，人物和背景共享机位、透视与光源。画内无可读文字、字幕、水印、logo或分镜编号。",
+      "reference_ids": [
+        "SHOT-010-v001",
+        "A05",
+        "B01"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-010/v002.png",
+      "status": "selected",
+      "reason": "把大喊和双手扑镜头改为侧身小幅摊手，删除放射线和汗滴。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-010-v001",
+          "path": "assets/keyframes/candidates/SHOT-010/v001.png",
+          "role": "定向编辑的旧版选用图，供回退和连续性参考"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-012",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target, the existing SHOT-012 keyframe. Image 2：锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链。Image 3：锁定朱鸢身份、发型、制服和体型。Image 4：锁定日间摄影棚门、桌、沙发、摄影机和监视器布局。Image 5：锁定双面提示牌几何、正反状态和空白版式。\n修正两人的站位、视线和过强表情。赛斯左侧略靠后，朱鸢右侧略靠前，距离小半步，和摄影棚长桌的同一空间关系清楚，斜向桌沿或桌角进入近前景帮助交代位置。两人身体各有角度，同时明确转头看向画面右侧同一个画外青衣，观众看到三分之二侧面。赛斯用双手把唯一一块空白提示牌握稳在胸前，露警示面（红色横条与斜线），轻抿嘴略尴尬。朱鸢放下计数手，表情认真，轻微顿住。删除惊讶线、汗滴与大面积腮红。画面仅两人，不能像平行站立拍合照。\n统一规格为16:9横屏单帧，保留项目的日系二维动画线条、柔和赛璐璐上色、同一演员身份、服装和棚内灯光。以普通对白场景的动画截图为准，人物和背景共享机位、透视与光源。画内无可读文字、字幕、水印、logo或分镜编号。",
+      "reference_ids": [
+        "SHOT-012-v001",
+        "A03-D",
+        "A01",
+        "B01",
+        "C01"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-012/v002.png",
+      "status": "selected",
+      "reason": "拉开双人纵深，用桌沿和共同视线连接画外青衣，收敛反应符号。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-012-v001",
+          "path": "assets/keyframes/candidates/SHOT-012/v001.png",
+          "role": "定向编辑的旧版选用图，供回退和连续性参考"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-013",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target, the existing SHOT-013 keyframe. Image 2：锁定宣传科人员身份、单耳耳机和摄影马甲。Image 3：锁定日间摄影棚门、桌、沙发、摄影机和监视器布局。\n把合场记板表现为自然的收尾动作。中近插入镜，宣传科人员在原有棚内，三分之二偏侧面。空白黑白场记板在其胸下近身处，画面占比适中，板身可略斜向以交代厚度。两手自然握住板边及上方拍杆，拍杆几乎合下，留一条很窄的缝，合板动作直接由板的物理状态来表达。表情轻微疲惫，眼睛正常睁开或半垂，嘴微张说话。移除全部箭头、放射线、撞击闪光、速度线和汗滴。\n统一规格为16:9横屏单帧，保留项目的日系二维动画线条、柔和赛璐璐上色、同一演员身份、服装和棚内灯光。以普通对白场景的动画截图为准，人物和背景共享机位、透视与光源。画内无可读文字、字幕、水印、logo或分镜编号。",
+      "reference_ids": [
+        "SHOT-013-v001",
+        "A05",
+        "B01"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-013/v002.png",
+      "status": "selected",
+      "reason": "以场记板合拢和双手姿势呈现动作，去除漫画式符号。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-013-v001",
+          "path": "assets/keyframes/candidates/SHOT-013/v001.png",
+          "role": "定向编辑的旧版选用图，供回退和连续性参考"
+        }
+      ]
+    }
+  ]
+}

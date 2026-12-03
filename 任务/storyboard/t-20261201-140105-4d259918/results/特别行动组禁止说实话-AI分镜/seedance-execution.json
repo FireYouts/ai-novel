@@ -1,0 +1,2461 @@
+{
+  "schema_version": 1,
+  "title": "特别行动组禁止说实话",
+  "video_model": "Seedance 2.0",
+  "seedance_prompt_contract": "event-sequence-v1",
+  "dialogue_audio_strategy": "post-dub",
+  "input_order_rule": "图片1为本镜正式关键帧和首帧；其余素材按登记顺序只承担单一职责",
+  "shots": [
+    {
+      "id": "SHOT-001",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-001",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-001.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位；图片4只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯站在布景桌前举起提示牌，摄影机红灯亮起；最终，赛斯把提示牌举在胸前，摄影机红灯保持亮起。镜头只做短促前推后停，本镜不切镜。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-002",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-002",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-002.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "请把存款转入安全账户。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "摄影机",
+          "eyeline": "镜头正前方"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯直视摄影机举牌念出台词；最终，赛斯继续举牌直视摄影机，口型在台词末尾闭合。镜头只做固定机位，本镜不切镜。声音：赛斯看向摄影机说{请把存款转入安全账户。}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-003",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-003",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-003.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯双手快速翻转空白提示牌；最终，提示牌警示面朝向摄影机，赛斯双手仍握住牌柄。镜头只做固定机位，本镜不切镜。声音：<提示牌翻面声>。稳定性：保持手部与道具接触关系、道具数量、结构和空间位置稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-004",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-004",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-004.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "正规治安官绝不会这么做。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "摄影机",
+          "eyeline": "镜头正前方"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯从墨镜上缘露出紫色眼睛并严肃纠错；最终，赛斯露出紫色眼睛直视摄影机，墨镜停在鼻梁下方。镜头只做轻微推近，本镜不切镜。声音：赛斯看向摄影机说{正规治安官绝不会这么做。}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-005",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-005",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-005.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现宣传科人员，人物位置沿用图片1。起始状态沿用图片1；随后，宣传科人员把耳机疲惫地放到控制台；最终，耳机落在控制台上，宣传科人员的手离开耳机。镜头只做固定机位，本镜不切镜。声音：<耳机落桌声>。稳定性：保持手部与道具接触关系、道具数量、结构和空间位置稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-006",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-006",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-006.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        },
+        {
+          "slot": "图片5",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "宣传科人员",
+          "text": "赛斯，你演的是诈骗犯。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯",
+          "eyeline": "画面内赛斯"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位；图片3只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片4只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位；图片5只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现宣传科人员、赛斯，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，宣传科人员隔着摄影机看向仍在举牌的赛斯；最终，宣传科人员视线停在赛斯脸上，赛斯仍举牌闭口。镜头只做固定机位，本镜不切镜。声音：宣传科人员看向赛斯说{赛斯，你演的是诈骗犯。}，只有宣传科人员产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-007",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-007",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-007.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "朱鸢",
+          "text": "他的流程也不完整。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "宣传科人员",
+          "eyeline": "画外宣传科人员"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢，人物位置沿用图片1。起始状态沿用图片1；随后，朱鸢从画外举手进入画面，眉头认真；最终，朱鸢举手停在肩侧，视线落向画外宣传科人员。镜头只做快速切入固定，本镜不切镜。声音：朱鸢看向宣传科人员说{他的流程也不完整。}，只有朱鸢产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-008",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-008",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-008.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "朱鸢",
+          "text": "没有警号、案号、文书。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "宣传科人员",
+          "eyeline": "画外宣传科人员"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢，人物位置沿用图片1。起始状态沿用图片1；随后，朱鸢依次竖起三根手指；最终，朱鸢保持三根手指竖起，视线指向画外宣传科人员。镜头只做固定机位，本镜不切镜。声音：朱鸢看向宣传科人员说{没有警号、案号、文书。}，只有朱鸢产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-009",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-009",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-009.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢，人物位置沿用图片1。起始状态沿用图片1；随后，朱鸢的三根手指占据画面焦点，指节自然清楚；最终，朱鸢的三根手指保持清楚分开并占据画面焦点。镜头只做固定机位，本镜不切镜。稳定性：保持手部与道具接触关系、道具数量、结构和空间位置稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-010",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-010",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-010.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "宣传科人员",
+          "text": "假的不用这么完整！",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "朱鸢与赛斯",
+          "eyeline": "画外朱鸢与赛斯"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现宣传科人员，人物位置沿用图片1。起始状态沿用图片1；随后，宣传科人员双手摊开并提高音量；最终，宣传科人员双手摊开停在身侧，视线指向画外朱鸢和赛斯。镜头只做短促后拉，本镜不切镜。声音：宣传科人员看向朱鸢与赛斯说{假的不用这么完整！}，只有宣传科人员产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-011",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-011",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-011.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C06",
+          "role": "只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C06-青衣保温杯.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "一个不肯骗，一个不肯被骗。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯与朱鸢",
+          "eyeline": "画外赛斯与朱鸢"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣端杯扫视画外的赛斯和朱鸢；最终，青衣端稳保温杯，视线停在画外赛斯与朱鸢之间。镜头只做固定机位，本镜不切镜。声音：青衣看向赛斯与朱鸢说{一个不肯骗，一个不肯被骗。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-012",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-012",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-012.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片4只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、朱鸢，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，赛斯仍举牌，朱鸢放下三根手指，两人短暂停住；最终，赛斯仍举着提示牌，朱鸢放下手指，两人闭口对视。镜头只做固定机位，本镜不切镜。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-013",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-013",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-013.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "宣传科人员",
+          "text": "第十八条，作废。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "现场众人",
+          "eyeline": "画外现场众人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现宣传科人员，人物位置沿用图片1。起始状态沿用图片1；随后，宣传科人员把空白场记板重重合上；最终，场记板保持合拢，宣传科人员的手压在板边。镜头只做固定机位，本镜不切镜。声音：宣传科人员看向现场众人说{第十八条，作废。}，只有宣传科人员产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音；<场记板合拢声>。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-014",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-014",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-014.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面无人物。起始状态沿用图片1；随后，黑色厚边手机在桌面震动，抽象来电图标亮起；最终，手机仍在桌面震动，抽象来电图标保持亮起。镜头只做固定机位，本镜不切镜。声音：<手机铃声>。稳定性：保持道具数量、结构、运动轨迹、最终落点和场景固定物稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-015",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-015",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-015.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位；图片4只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣拿起手机，另一只手向摄影机抬起两指；最终，青衣拿稳手机，另一只手的两根手指停在摄影机方向。镜头只做缓慢上摇，本镜不切镜。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-016",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-016",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-016.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "先别停。会演的来了。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "现场众人",
+          "eyeline": "画外现场众人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣绿色眼睛越过手机看向录制红灯；最终，青衣越过手机看向录制红灯，嘴角保持克制。镜头只做轻微推近，本镜不切镜。声音：青衣看向现场众人说{先别停。会演的来了。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-017",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-017",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-017.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "电话男声",
+          "text": "账户有异常，别通知家人。",
+          "source": "手机免提",
+          "visible": false,
+          "addressee": "青衣",
+          "eyeline": "手机免提声源指向青衣"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣安静听免提，眼神落向手机录音区域；最终，青衣闭口看着手机录音区域，免提通话保持接通。镜头只做固定机位，本镜不切镜。声音：手机免提传出电话男声对白{账户有异常，别通知家人。}，画面内人物闭口并看向声源；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音；<电话免提底噪>。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-018",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-018",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-018.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "哎呀，我不会转账。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "手机免提中的电话男声",
+          "eyeline": "画面内手机"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣肩背弯低，面部装出迟钝无助；最终，青衣肩背弯低，手机靠近嘴边，无助表情保持成立。镜头只做固定机位，本镜不切镜。声音：青衣看向手机免提中的电话男声说{哎呀，我不会转账。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-019",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-019",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-019.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "电话男声",
+          "text": "我们可以指导。",
+          "source": "手机免提",
+          "visible": false,
+          "addressee": "青衣",
+          "eyeline": "手机免提声源指向青衣"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，手机在前景发声，青衣侧脸冷静倾听；最终，手机停在前景，青衣闭口侧脸朝向免提声源。镜头只做固定机位，本镜不切镜。声音：手机免提传出电话男声对白{我们可以指导。}，画面内人物闭口并看向声源；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音；<电话免提底噪>。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-020",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-020",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-020.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯快速抬起红色警示面的提示牌；最终，红色警示面朝向电话方向，赛斯双手握住提示牌。镜头只做固定机位，本镜不切镜。声音：<纸牌轻响>。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-021",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-021",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-021.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片4只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、朱鸢，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，朱鸢从右侧按住牌柄，两人对视，赛斯猫耳向后压；最终，朱鸢按住牌柄，赛斯停止抬牌，两人保持对视。镜头只做短促横移，本镜不切镜。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-022",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-022",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-022.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "要不叫个人来拿？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "手机免提中的电话男声",
+          "eyeline": "画面内手机"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣用老人声对着免提试探；最终，青衣把手机靠近嘴边，视线落在免提通话界面。镜头只做固定机位，本镜不切镜。声音：青衣看向手机免提中的电话男声说{要不叫个人来拿？}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-023",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-023",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-023.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "电话男声",
+          "text": "地址。",
+          "source": "手机免提",
+          "visible": false,
+          "addressee": "青衣",
+          "eyeline": "手机免提声源指向青衣"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面无人物。起始状态沿用图片1；随后，手机抽象通话界面占满画面；最终，手机通话界面保持亮起，免提仍在通话状态。镜头只做固定机位，本镜不切镜。声音：手机免提传出电话男声对白{地址。}，画面内人物闭口并看向声源；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音；<电话免提底噪>。稳定性：保持道具数量、结构、运动轨迹、最终落点和场景固定物稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-024",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-024",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-024.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C06",
+          "role": "只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C06-青衣保温杯.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "门口三盆番茄。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "手机免提中的电话男声",
+          "eyeline": "画面内手机"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣用杯盖指向左侧空荡门口；最终，青衣的杯盖停在门口方向，手机保持免提接通。镜头只做轻微侧移，本镜不切镜。声音：青衣看向手机免提中的电话男声说{门口三盆番茄。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-025",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-025",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-025.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C04",
+          "role": "只锁定三盆塑料番茄的数量、花盆结构与果实分布，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C04-三盆塑料番茄植株.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定三盆塑料番茄的数量、花盆结构与果实分布，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯掀开箱盖并抱起三盆塑料番茄；最终，道具箱保持打开，赛斯怀中抱稳正好三盆塑料番茄。镜头只做固定机位，本镜不切镜。声音：<道具箱开启声>。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-026",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-026",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-026.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片5",
+          "source_type": "asset",
+          "source_id": "C04",
+          "role": "只锁定三盆塑料番茄的数量、花盆结构与果实分布，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C04-三盆塑料番茄植株.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片4只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片5只锁定三盆塑料番茄的数量、花盆结构与果实分布，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、青衣、朱鸢，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，赛斯把正好三盆番茄等距放在门前，青衣与朱鸢看向结果；最终，正好三盆塑料番茄等距落在门前，赛斯双手离开花盆。镜头只做固定机位，本镜不切镜。声音：<花盆落地声>。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-027",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-027",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-027.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "朱鸢",
+          "text": "前辈，这是新演员？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "青衣",
+          "eyeline": "画面内青衣"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢，人物位置沿用图片1。起始状态沿用图片1；随后，朱鸢俯身靠近青衣压低声音；最终，朱鸢俯身停在青衣身侧，视线指向青衣。镜头只做固定机位，本镜不切镜。声音：朱鸢看向青衣说{前辈，这是新演员？}，只有朱鸢产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-028",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-028",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-028.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C06",
+          "role": "只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C06-青衣保温杯.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "确实是新的。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "朱鸢",
+          "eyeline": "画面内朱鸢"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位；图片4只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣看一眼手机后平静举杯；最终，青衣平静举杯，视线停在朱鸢脸上。镜头只做固定机位，本镜不切镜。声音：青衣看向朱鸢说{确实是新的。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-029",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-029",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-029.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "朱鸢",
+          "text": "谁请的？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "青衣",
+          "eyeline": "画外青衣"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢，人物位置沿用图片1。起始状态沿用图片1；随后，朱鸢琥珀眼疑惑，身体微微前倾；最终，朱鸢身体微微前倾，视线停在青衣脸上。镜头只做固定机位，本镜不切镜。声音：朱鸢看向青衣说{谁请的？}，只有朱鸢产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-030",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-030",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-030.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C06",
+          "role": "只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C06-青衣保温杯.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "他自己。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "朱鸢",
+          "eyeline": "画外朱鸢"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣轻抬杯盖，嘴角极轻上扬；最终，青衣的杯盖停在半空，嘴角保持极轻上扬。镜头只做固定机位，本镜不切镜。声音：青衣看向朱鸢说{他自己。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-031",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-031",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-031.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢，人物位置沿用图片1。起始状态沿用图片1；随后，焦点落到朱鸢短暂停顿的眼神；最终，焦点停在朱鸢短暂停顿的眼神上。镜头只做快速拉焦，本镜不切镜。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-032",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-032",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-032.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C02",
+          "role": "只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C02-涉案手机.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定黑色厚边手机的结构与界面留白，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣机械关节手指按亮抽象录音图标；最终，手机录音图标保持亮起，青衣的手指离开屏幕。镜头只做固定机位，本镜不切镜。声音：<录音提示音>。稳定性：保持手部与道具接触关系、道具数量、结构和空间位置稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-033",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-033",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-033.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "电话男声",
+          "text": "二十分钟后到。",
+          "source": "手机免提",
+          "visible": false,
+          "addressee": "青衣",
+          "eyeline": "手机免提声源指向青衣"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣把灰线占位废剧本塞进牛皮纸信封；最终，废剧本完全进入牛皮纸信封，青衣按住信封开口。镜头只做固定机位，本镜不切镜。声音：手机免提传出电话男声对白{二十分钟后到。}，画面内人物闭口并看向声源；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音；<纸张塞入声>。稳定性：保持手部与道具接触关系、道具数量、结构和空间位置稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-034",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-034",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-034.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "各位，继续投入。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "现场众人",
+          "eyeline": "画外现场众人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣从桌面抬眼看向众人；最终，青衣从桌面抬眼看向画外众人，保温杯留在手边。镜头只做快速上摇，本镜不切镜。声音：青衣看向现场众人说{各位，继续投入。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-035",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-035",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-035.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向。横屏都市科幻二次元赛璐璐动画。画面无人物。起始状态沿用图片1；随后，金属门把手在三声敲门后轻微震动；最终，门把手停止震动，金属门保持关闭。镜头只做固定机位，本镜不切镜。声音：<敲门三声>。稳定性：保持道具数量、结构、运动轨迹、最终落点和场景固定物稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-036",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-036",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-036.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，赛斯拉开金属门，取款人站在偏暗走廊；最终，金属门保持打开，赛斯站在门内，取款人停在走廊。镜头只做固定机位，本镜不切镜。声音：<门锁开启声>。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-037",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-037",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-037.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C04",
+          "role": "只锁定三盆塑料番茄的数量、花盆结构与果实分布，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C04-三盆塑料番茄植株.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片4只锁定三盆塑料番茄的数量、花盆结构与果实分布，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，取款人先数正好三盆番茄，再抬眼扫过赛斯金链；最终，取款人的视线从三盆番茄移到赛斯假金链上。镜头只做短促下摇再上摇，本镜不切镜。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-038",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-038",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-038.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "取款人",
+          "text": "同行，钱呢？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯",
+          "eyeline": "画外赛斯"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，取款人压低身体并朝棚内摊出黑手套；最终，取款人摊开的黑手套停在身前，视线指向画外赛斯。镜头只做轻微推近，本镜不切镜。声音：取款人看向赛斯说{同行，钱呢？}，只有取款人产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-039",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-039",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-039.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "您是新演员？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "取款人",
+          "eyeline": "画外取款人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯侧头，猫耳微竖，神情真诚困惑；最终，赛斯猫耳微竖，侧头看向画外取款人。镜头只做固定机位，本镜不切镜。声音：赛斯看向取款人说{您是新演员？}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-040",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-040",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-040.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，取款人侧身挤过，赛斯下意识让路；最终，取款人进入棚内，赛斯让到门侧并回头看他。镜头只做向右短移，本镜不切镜。声音：<衣料擦过声>。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-041",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-041",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-041.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片4只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，镜头跟随取款人越过赛斯接近桌上信封；最终，取款人停在长桌前，赛斯留在后方门口位置。镜头只做向右平移跟拍，本镜不切镜。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-042",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-042",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-042.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "取款人",
+          "text": "演什么？我只管拿钱。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯",
+          "eyeline": "画外赛斯"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片3只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，黑手套一把抓紧牛皮纸信封；最终，牛皮纸信封被取款人的黑手套抓紧并离开桌面。镜头只做固定机位，本镜不切镜。声音：取款人看向赛斯说{演什么？我只管拿钱。}，只有取款人产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音；<信封抓取声>。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-043",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-043",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-043.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "您的账户涉嫌洗钱。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "取款人",
+          "eyeline": "画外取款人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯举起空白提示牌直视取款人；最终，赛斯举着空白提示牌直视画外取款人。镜头只做固定机位，本镜不切镜。声音：赛斯看向取款人说{您的账户涉嫌洗钱。}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-044",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-044",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-044.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "取款人",
+          "text": "流程我懂，别背了。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯",
+          "eyeline": "画外赛斯"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片3只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，取款人夹住信封并不耐烦挥手；最终，取款人夹住信封并停下挥手动作，视线指向画外赛斯。镜头只做固定机位，本镜不切镜。声音：取款人看向赛斯说{流程我懂，别背了。}，只有取款人产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-045",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-045",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-045.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C01",
+          "role": "只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C01-双面诈骗话术提示牌.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定双面提示牌的结构、尺寸与正反面状态，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯举牌的手停住，猫耳缓慢竖直；最终，赛斯举牌的手停在半空，猫耳完全竖直。镜头只做轻微推近，本镜不切镜。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-046",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-046",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-046.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "治安官不会要求转账。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "取款人",
+          "eyeline": "画外取款人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯露出紫色眼睛并严肃提醒；最终，赛斯从墨镜上缘露出紫色眼睛，视线锁定画外取款人。镜头只做固定机位，本镜不切镜。声音：赛斯看向取款人说{治安官不会要求转账。}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-047",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-047",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-047.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "取款人",
+          "text": "废话，我又不是受害者。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯",
+          "eyeline": "画外赛斯"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片3只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，取款人抱信封翻白眼，语气不耐烦；最终，取款人抱紧信封翻白眼，视线仍朝向画外赛斯。镜头只做固定机位，本镜不切镜。声音：取款人看向赛斯说{废话，我又不是受害者。}，只有取款人产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-048",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-048",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-048.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片4只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢、取款人、赛斯，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，朱鸢左手精准扣住取款人伸出的手腕；最终，朱鸢左手扣住取款人手腕，赛斯停在两人后方。镜头只做快速前推后停，本镜不切镜。声音：<手腕被按住声>。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-049",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-049",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-049.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "朱鸢",
+          "text": "道具不能带走。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "取款人",
+          "eyeline": "画面内取款人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片4只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，朱鸢控制手腕并盯住信封；最终，朱鸢保持扣腕，取款人的信封仍由另一只手抱住。镜头只做固定机位，本镜不切镜。声音：朱鸢看向取款人说{道具不能带走。}，只有朱鸢产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-050",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-050",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-050.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "取款人",
+          "text": "什么道具？这是任务款。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "朱鸢",
+          "eyeline": "画外朱鸢"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片3只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，取款人另一只手抱紧信封，神情急躁；最终，取款人用另一只手抱紧信封，视线指向画外朱鸢。镜头只做固定机位，本镜不切镜。声音：取款人看向朱鸢说{什么道具？这是任务款。}，只有取款人产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-051",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-051",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-051.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "取款人",
+          "text": "不然我来反诈吗？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "朱鸢",
+          "eyeline": "画外朱鸢"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，取款人瞪向朱鸢脱口反问；最终，取款人停住反问，视线锁定画外朱鸢。镜头只做短促推近，本镜不切镜。声音：取款人看向朱鸢说{不然我来反诈吗？}，只有取款人产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-052",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-052",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-052.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C06",
+          "role": "只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C06-青衣保温杯.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片4只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、青衣，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，赛斯摘下墨镜回头，青衣把保温杯压向桌面；最终，赛斯完全摘下墨镜回头看青衣，青衣把保温杯压在桌面。镜头只做焦点从赛斯转青衣，本镜不切镜。声音：<保温杯轻压桌面声>。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-053",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-053",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-053.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "我是治安局赛斯。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "取款人",
+          "eyeline": "画外取款人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯完全摘下墨镜，猫耳竖起；最终，赛斯完全摘下墨镜，猫耳竖起，视线指向画外取款人。镜头只做固定机位，本镜不切镜。声音：赛斯看向取款人说{我是治安局赛斯。}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-054",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-054",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-054.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "取款人",
+          "text": "你们不是接应？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯与朱鸢",
+          "eyeline": "画外赛斯与朱鸢"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片3只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，取款人抱着信封僵在原地；最终，取款人抱着信封僵在原地，视线在画外治安官之间移动。镜头只做固定机位，本镜不切镜。声音：取款人看向赛斯与朱鸢说{你们不是接应？}，只有取款人产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-055",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-055",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-055.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位；图片3只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现取款人，人物位置沿用图片1。起始状态沿用图片1；随后，焦点从红色录制灯切到取款人惊恐的眼睛；最终，焦点停在取款人惊恐的眼睛上，红色录制灯仍在前景亮起。镜头只做快速拉焦，本镜不切镜。声音：<急促脚步>。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-056",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-056",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-056.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "朱鸢",
+          "text": "治安局。现在确认了。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "取款人",
+          "eyeline": "画面内取款人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，取款人转身向画面左侧逃跑，朱鸢横移追上，左手扣住他的右腕，右手亮出无文字证件色块；最终，朱鸢左手扣住取款人右腕，右手证件色块朝向他。镜头只做向左短促横移，本镜不切镜。声音：朱鸢看向取款人说{治安局。现在确认了。}，只有朱鸢产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-057",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-057",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-057.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，朱鸢扣腕将取款人引向低矮沙发，无武器无过度暴力；最终，取款人被控制在低矮沙发旁，朱鸢保持规范扣腕姿势。镜头只做固定机位，本镜不切镜。声音：<沙发受力声>。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-058",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-058",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-058.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A04",
+          "role": "只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A04-取款人-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "朱鸢",
+          "text": "涉嫌诈骗，配合调查。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "取款人",
+          "eyeline": "画面内取款人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位；图片3只锁定取款人的脸型、软帽、炭灰夹克与黑手套，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现朱鸢、取款人，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，朱鸢维持规范控制姿势，取款人停止挣扎；最终，朱鸢保持控制姿势，取款人停止挣扎并闭口配合。镜头只做固定机位，本镜不切镜。声音：朱鸢看向取款人说{涉嫌诈骗，配合调查。}，只有朱鸢产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-059",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-059",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-059.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面无人物。起始状态沿用图片1；随后，牛皮纸信封掉落，灰线占位纸张散开；最终，牛皮纸信封落在地面，废剧本纸张散开并停止滑动。镜头只做缓慢下摇，本镜不切镜。声音：<纸张散落声>。稳定性：保持人物左右与前后站位、接触手、受力方向、双手结构、道具归属和最终落点稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-060",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-060",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-060.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C06",
+          "role": "只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C06-青衣保温杯.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "C03",
+          "role": "只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C03-牛皮纸信封与废剧本.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "证物自己摊开了。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "现场众人",
+          "eyeline": "画外现场众人"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片3只锁定深绿色保温杯与杯盖结构，不改变图片1的姿势、构图与站位；图片4只锁定牛皮纸信封、红色色带与废剧本纸张结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣低头看向散开的纸张，神情从容；最终，青衣低头看着散开的纸张，保温杯稳稳留在手中。镜头只做固定机位，本镜不切镜。声音：青衣看向现场众人说{证物自己摊开了。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-061",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-061",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-061.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面无人物。起始状态沿用图片1；随后，宽屏监视器显示无文字抓捕色块，剪辑游标移动；最终，监视器播放游标停在抓捕画面上。镜头只做固定机位，本镜不切镜。声音：<设备低鸣>。稳定性：保持道具数量、结构、运动轨迹、最终落点和场景固定物稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-062",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-062",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-062.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片5",
+          "source_type": "asset",
+          "source_id": "A01",
+          "role": "只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A01-朱鸢-三视图.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位；图片3只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片4只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片5只锁定朱鸢的脸型、发型与治安制服，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现宣传科人员、青衣、赛斯、朱鸢，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，宣传科坐在键盘前，青衣与赛斯分站两侧，朱鸢从远景进门；最终，宣传科人员坐在键盘前，青衣与赛斯分站两侧，朱鸢停在门内。镜头只做缓慢后拉，本镜不切镜。声音：<门开启声>。稳定性：保持人物身份、脸部、服装、人物数量、视线对象和空间方向稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-063",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-063",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-063.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "宣传科人员",
+          "text": "这条能用。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "青衣、赛斯与朱鸢",
+          "eyeline": "画外青衣、赛斯与朱鸢"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位；图片3只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现宣传科人员，人物位置沿用图片1。起始状态沿用图片1；随后，宣传科人员盯着监视器轻轻点头；最终，宣传科人员轻轻点头，视线停在监视器画面上。镜头只做固定机位，本镜不切镜。声音：宣传科人员看向青衣、赛斯与朱鸢说{这条能用。}，只有宣传科人员产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-064",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-064",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-064.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面无人物。起始状态沿用图片1；随后，监视器显示三条无文字身份栏与抽象人物缩略图；最终，三条空白身份栏完整停留在监视器上。镜头只做固定机位，本镜不切镜。声音：<剪辑游标移动声>。稳定性：保持道具数量、结构、运动轨迹、最终落点和场景固定物稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-065",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-065",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-065.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "为什么我没有扮演者？",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "宣传科人员与青衣",
+          "eyeline": "画外宣传科人员与青衣"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯摘下墨镜指向屏幕，表情委屈；最终，赛斯摘下墨镜指向监视器，委屈视线停在画外宣传科人员和青衣之间。镜头只做固定机位，本镜不切镜。声音：赛斯看向宣传科人员与青衣说{为什么我没有扮演者？}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-066",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-066",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-066.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "青衣",
+          "text": "亲口认过的，只有你。",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "赛斯",
+          "eyeline": "画外赛斯"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现青衣，人物位置沿用图片1。起始状态沿用图片1；随后，青衣喝一口水，平静看向赛斯；最终，青衣喝完一口水放低保温杯，平静看向画外赛斯。镜头只做固定机位，本镜不切镜。声音：青衣看向赛斯说{亲口认过的，只有你。}，只有青衣产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-067",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-067",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-067.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [
+        {
+          "speaker": "赛斯",
+          "text": "那是台词！",
+          "source": "现场人物",
+          "visible": true,
+          "addressee": "宣传科人员",
+          "eyeline": "画外宣传科人员"
+        }
+      ],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯，人物位置沿用图片1。起始状态沿用图片1；随后，赛斯指向屏幕提高音量；最终，赛斯指着监视器停下抗议动作，视线锁定画外宣传科人员。镜头只做短促推近，本镜不切镜。声音：赛斯看向宣传科人员说{那是台词！}，只有赛斯产生口型，其他可见人物闭口；对白后期配音，本镜只生成口型与现场音，不生成角色对白声音。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-068",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-068",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-068.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位；图片3只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现宣传科人员，人物位置沿用图片1。起始状态沿用图片1；随后，宣传科人员按下回车，屏幕新增一条宽空白字幕栏；最终，新增的宽空白身份栏停留在监视器底部，宣传科人员的手离开回车键。镜头只做固定机位，本镜不切镜。声音：<键盘回车声>。稳定性：保持手部与道具接触关系、道具数量、结构和空间位置稳定。无水印无logo无文字无字幕无背景音乐。"
+    },
+    {
+      "id": "SHOT-069",
+      "inputs": [
+        {
+          "slot": "图片1",
+          "source_type": "shot_keyframe",
+          "source_id": "SHOT-069",
+          "role": "本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向",
+          "is_first_frame": true,
+          "path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-069.png"
+        },
+        {
+          "slot": "图片2",
+          "source_type": "asset",
+          "source_id": "A03-D",
+          "role": "只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A03-D-赛斯骗子戏服-三视图.png"
+        },
+        {
+          "slot": "图片3",
+          "source_type": "asset",
+          "source_id": "A02",
+          "role": "只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A02-青衣-三视图.png"
+        },
+        {
+          "slot": "图片4",
+          "source_type": "asset",
+          "source_id": "A05",
+          "role": "只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/characters/A05-宣传科人员-三视图.png"
+        },
+        {
+          "slot": "图片5",
+          "source_type": "asset",
+          "source_id": "C05",
+          "role": "只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位",
+          "is_first_frame": false,
+          "path": "../../../../storyboard-assets/t-20261201-171943-4b74ae1b/results/特别行动组禁止说实话-视觉素材/assets/props/C05-摄影机与监视器.png"
+        }
+      ],
+      "dialogue_cues": [],
+      "video_prompt": "素材职责：图片1本镜首帧；锁定构图、机位、人物站位、动作起点、光线与空间方向；图片2只锁定赛斯的脸型、猫耳、灰白短发、骗子戏服与尾巴，不改变图片1的姿势、构图与站位；图片3只锁定青衣的脸型、绿发双束、珠饰、制服与机械关节，不改变图片1的姿势、构图与站位；图片4只锁定宣传科人员的脸型、短棕发、摄影马甲与单耳耳机，不改变图片1的姿势、构图与站位；图片5只锁定摄影机、录制灯与宽屏监视器结构，不改变图片1的姿势、构图与站位。横屏都市科幻二次元赛璐璐动画。画面仅出现赛斯、青衣、宣传科人员，每人只出现一次；所有人物左右与前后位置严格沿用图片1，不交换站位。起始状态沿用图片1；随后，焦点从屏幕转到赛斯僵住的表情，青衣在后景喝水；最终，赛斯僵住直视监视器，青衣在后景喝水，宣传科人员停在键盘前。镜头只做缓慢拉焦，本镜不切镜。声音：<导出提示音>。稳定性：保持人物身份、脸部、服装、视线和口型归属稳定，非说话人物闭口。无水印无logo无文字无字幕无背景音乐。"
+    }
+  ]
+}

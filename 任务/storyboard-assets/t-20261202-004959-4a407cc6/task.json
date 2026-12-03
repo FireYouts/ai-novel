@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "t-20261202-004959-4a407cc6",
+  "title": "今天也值得庆祝·视觉素材",
+  "scene_id": "storyboard-assets",
+  "created_at": "2026-12-02T00:49:59+00:00",
+  "updated_at": "2026-12-02T06:44:52+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "inventory": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-视觉素材/asset-manifest.md",
+      "note": "正式清单更新为连续性修订包 v002.3，旧版全部保留。",
+      "updated_at": "2026-12-02T06:44:50+00:00"
+    },
+    "references": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-视觉素材/reference-register.md",
+      "note": "已登记官方挽昼角色页、代理人档案与罗斯凯利法官方设定图，区分官方锚点和项目原创。",
+      "updated_at": "2026-12-02T01:05:34+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-视觉素材/asset-prompts.md",
+      "note": "正式切换为 B01 v004、B02 v006、C03/C04 v003；门、纸带、终端和道具样式已统一。",
+      "updated_at": "2026-12-02T06:44:51+00:00"
+    },
+    "scale": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-视觉素材/assets/scale/D01-全素材统一比例总览-v005.png",
+      "note": "总览已更新正式场景与道具；人物尺度复测仍为 0 px 误差。",
+      "updated_at": "2026-12-02T06:44:51+00:00"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-视觉素材/asset-validation.md",
+      "note": "v002.3 连续性、数量、透明度和比例验收通过。",
+      "updated_at": "2026-12-02T06:44:52+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-视觉素材/delivery.md",
+      "note": "正式入口更新为 v002.3，旧版与未选候选均保留。",
+      "updated_at": "2026-12-02T06:44:52+00:00"
+    }
+  },
+  "work_id": "短篇/今天也值得庆祝"
+}

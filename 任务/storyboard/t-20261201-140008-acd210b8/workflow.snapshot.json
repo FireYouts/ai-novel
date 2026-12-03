@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "storyboard",
+  "title": "剧本转 AI 制作分镜",
+  "description": "把已确认剧本拆成可独立生成的镜头，制作人物三视图、场景道具资产、逐镜生图与视频提示词，并交付自包含 HTML。",
+  "work_binding": "optional",
+  "skills": [
+    "script-to-ai-storyboard"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "确认分镜制作规格",
+      "dependencies": [],
+      "completion": "继承或确认来源剧本、画幅、美术风格、单镜上限、视频模型、文字与音频策略，保存 production-brief.md。"
+    },
+    {
+      "id": "source",
+      "title": "绑定已确认剧本",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "记录剧本文件、版本、改编范围和上游任务引用；只有小说而无可用剧本时返回 manju 场景。"
+    },
+    {
+      "id": "assets",
+      "title": "建立人物与场景资产",
+      "dependencies": [
+        "source"
+      ],
+      "completion": "完成人物三视图、反复场景和关键道具提示词，保存 asset-prompts.md。"
+    },
+    {
+      "id": "shots",
+      "title": "拆分独立镜头",
+      "dependencies": [
+        "assets"
+      ],
+      "completion": "按单镜时长上限拆镜，记录镜号、场次、景别、机位、动作、对白、道具与来源，保存 shot-list.json。"
+    },
+    {
+      "id": "prompts",
+      "title": "编写逐镜双提示词",
+      "dependencies": [
+        "shots"
+      ],
+      "completion": "每镜完成独立生图提示词和目标视频模型提示词，不使用省略性指代，并处理文字生成冲突。"
+    },
+    {
+      "id": "html",
+      "title": "生成 HTML 分镜表",
+      "dependencies": [
+        "prompts"
+      ],
+      "completion": "依据镜头事实源生成可离线打开、可复制提示词的 storyboard.html。"
+    },
+    {
+      "id": "validation",
+      "title": "执行机器校验与快扫",
+      "dependencies": [
+        "html"
+      ],
+      "completion": "验证镜头数、时长上限、双提示词和视频限制短语，保存 validation-report.json；人工复核剧情、人物、道具与文字策略。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付 AI 分镜制作包",
+      "dependencies": [
+        "validation"
+      ],
+      "completion": "交付 production-brief.md、asset-prompts.md、shot-list.json、storyboard.html 和通过的 validation-report.json。",
+      "output": "results/<作品名>-AI分镜/storyboard.html"
+    }
+  ],
+  "run_notes": [
+    "本场景只接收已确认或可直接拍摄的剧本；需要小说改编时先进入 scenarios/manju/。",
+    "来源可以是既有 manju 任务，但分镜应新建 storyboard 任务，避免修改上游已完成步骤。",
+    "默认输出位于任务目录 results/<作品名>-AI分镜/，HTML 与 shot-list.json 必须保持一致。",
+    "默认单镜不超过 15 秒，默认视频模型为 Seedance 2.0；用户覆盖后以 production-brief.md 为准。"
+  ]
+}

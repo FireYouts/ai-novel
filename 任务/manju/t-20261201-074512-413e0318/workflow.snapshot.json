@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "manju",
+  "title": "小说转漫剧剧本",
+  "description": "从需求确认、原文取材、人物与情节契约到逐集剧本、格式检查和终审。",
+  "skills": [
+    "novel-to-manju-script"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "确认改编需求",
+      "dependencies": [],
+      "completion": "按原技能确认时长、方式、题材与调性、横竖屏和改编建议，保存 project-brief.md。"
+    },
+    {
+      "id": "source",
+      "title": "读原文与确定范围",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "按成片体量选择原文章节并记录因果链、关键事实和不可删内容，保存 source-note.md。"
+    },
+    {
+      "id": "contract",
+      "title": "制定全剧契约",
+      "dependencies": [
+        "source"
+      ],
+      "completion": "保存 story-spine.md、voice-card.md、facts.md，并完成原技能要求的定案。"
+    },
+    {
+      "id": "cutting",
+      "title": "确定切集表",
+      "dependencies": [
+        "contract"
+      ],
+      "completion": "保存 cutting-table.md，落实各集承诺、兑现、钩子和压缩比。"
+    },
+    {
+      "id": "outline",
+      "title": "制作单集契约卡",
+      "dependencies": [
+        "cutting"
+      ],
+      "completion": "保存目标集的 outline/ep-NN.json，逐场填写场景发动机要求。"
+    },
+    {
+      "id": "draft",
+      "title": "逐集精写",
+      "dependencies": [
+        "outline"
+      ],
+      "completion": "按原生相对位置保存目标集 ep-NN.md，落实镜头、动作、对白和节奏。"
+    },
+    {
+      "id": "self-check",
+      "title": "运行机器门自检",
+      "dependencies": [
+        "draft"
+      ],
+      "completion": "用 format-audit.mjs 校验本集所用时长与硬门，检查通过后进入修订。"
+    },
+    {
+      "id": "revision",
+      "title": "按原技能精修六遍",
+      "dependencies": [
+        "self-check"
+      ],
+      "completion": "逐集完成因果、场景、可表演性、细节、声音和扫读修订，保存本轮修订记录。"
+    },
+    {
+      "id": "audit",
+      "title": "执行三层审核",
+      "dependencies": [
+        "revision"
+      ],
+      "completion": "逐集完成原有 M 门、F 关、D 维审核，整季范围按原技能复核连续性并保存审核报告。"
+    },
+    {
+      "id": "delivery",
+      "title": "汇总有效剧本并交付",
+      "dependencies": [
+        "audit"
+      ],
+      "completion": "按请求范围整理剧本及合集，交待成片参数、占用率、审核结果和仍待处理事项。",
+      "output": "results/剧本交付记录.md"
+    }
+  ],
+  "run_notes": [
+    "需要独立体检已有剧本时使用原技能的可选诊断。逐集阶段可在同一集内循环，整单步骤状态按约定交付范围汇总。",
+    "原生改编根放在本任务的 results/<书名>-漫剧剧本/。保留剧本根层 ep-NN.md、outline/ 和 审核/ 的原生结构。",
+    "平行改编各自建立任务。原著及人物约束按选定章节与版本引用，改编事实保存在各自任务内。"
+  ]
+}

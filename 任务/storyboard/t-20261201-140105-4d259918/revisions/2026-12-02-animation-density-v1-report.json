@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "shot_list": "D:\\workspace\\ai-novel\\任务\\storyboard\\t-20261201-140105-4d259918\\revisions\\2026-12-02-animation-density-v1\\shot-list.json",
+  "profile": "dialogue-animation",
+  "targets": {
+    "shots_per_minute": 20.0,
+    "average_shot_seconds": 3.5,
+    "hold_seconds": 5.0,
+    "dialogue_lines_per_shot": 1
+  },
+  "metrics": {
+    "shot_count": 25,
+    "total_seconds": 180.0,
+    "shots_per_minute": 8.333,
+    "average_shot_seconds": 7.2,
+    "median_shot_seconds": 7.0,
+    "p90_shot_seconds": 8.0,
+    "max_shot_seconds": 9.0,
+    "subtle_camera_shots": 22,
+    "multi_dialogue_shots": 15
+  },
+  "long_shots": [
+    "SHOT-001",
+    "SHOT-002",
+    "SHOT-003",
+    "SHOT-004",
+    "SHOT-005",
+    "SHOT-006",
+    "SHOT-007",
+    "SHOT-008",
+    "SHOT-009",
+    "SHOT-010",
+    "SHOT-011",
+    "SHOT-012",
+    "SHOT-013",
+    "SHOT-014",
+    "SHOT-015",
+    "SHOT-016",
+    "SHOT-017",
+    "SHOT-018",
+    "SHOT-019",
+    "SHOT-020",
+    "SHOT-021",
+    "SHOT-022",
+    "SHOT-023",
+    "SHOT-024",
+    "SHOT-025"
+  ],
+  "multi_dialogue_shots": [
+    "SHOT-003",
+    "SHOT-004",
+    "SHOT-005",
+    "SHOT-007",
+    "SHOT-009",
+    "SHOT-011",
+    "SHOT-012",
+    "SHOT-013",
+    "SHOT-015",
+    "SHOT-017",
+    "SHOT-018",
+    "SHOT-019",
+    "SHOT-020",
+    "SHOT-022",
+    "SHOT-024"
+  ],
+  "missing_edit_roles": [],
+  "errors": [
+    "有效画面密度 8.33 镜/分钟，低于目标 20.00",
+    "平均镜长 7.20 秒，超过目标 3.50 秒",
+    "超过单画面停留上限的镜头：SHOT-001、SHOT-002、SHOT-003、SHOT-004、SHOT-005、SHOT-006、SHOT-007、SHOT-008、SHOT-009、SHOT-010、SHOT-011、SHOT-012、SHOT-013、SHOT-014、SHOT-015、SHOT-016、SHOT-017、SHOT-018、SHOT-019、SHOT-020、SHOT-021、SHOT-022、SHOT-023、SHOT-024、SHOT-025",
+    "单镜对白轮次过多的镜头：SHOT-003、SHOT-004、SHOT-005、SHOT-007、SHOT-009、SHOT-011、SHOT-012、SHOT-013、SHOT-015、SHOT-017、SHOT-018、SHOT-019、SHOT-020、SHOT-022、SHOT-024"
+  ],
+  "warnings": [
+    "长镜头中超过 80% 依赖固定或弱运镜；应先增加切镜和表演姿态，而不是只添加镜头运动"
+  ],
+  "passed": false
+}

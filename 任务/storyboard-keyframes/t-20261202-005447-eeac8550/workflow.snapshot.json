@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "version": 2,
+  "id": "storyboard-keyframes",
+  "title": "逐镜分镜关键帧制作",
+  "description": "依据已确认的镜头表和选用视觉资产，实际生成、返修、验收并交付一镜一张的关键帧。",
+  "work_binding": "optional",
+  "skills": [
+    "render-storyboard-keyframes"
+  ],
+  "steps": [
+    {
+      "id": "source",
+      "title": "锁定镜头表、资产版本与制作规格",
+      "dependencies": [],
+      "completion": "保存 production-brief.md，记录 shot-list.json、目标镜号、选用资产版本、画幅、风格、文字策略、生成工具和输出位置。"
+    },
+    {
+      "id": "suitability",
+      "title": "审计镜头表的动画适配与表演密度",
+      "dependencies": ["source"],
+      "completion": "保存 animation-suitability-report.json；镜头密度、平均镜长、单画面停留、对白轮次和 edit_role 全部通过，否则将任务标为 needs_review 并退回 storyboard。"
+    },
+    {
+      "id": "bindings",
+      "title": "建立逐镜参考绑定与生成记录",
+      "dependencies": ["suitability"],
+      "completion": "保存 keyframe-generation.json；每个目标镜头有完整生图提示词、参考图路径与职责，并符合当次工具参考图限制。"
+    },
+    {
+      "id": "generate",
+      "title": "分批生成并保存逐镜候选",
+      "dependencies": ["bindings"],
+      "completion": "每个目标镜头至少有一张可读取候选图；实际调用提示词、参考输入、输出路径和状态已登记。"
+    },
+    {
+      "id": "select",
+      "title": "逐镜快扫、定向返修与选用",
+      "dependencies": ["generate"],
+      "completion": "每个目标镜头有通过硬项检查的 assets/keyframes/SHOT-xxx.png；被替换或未选用稿保存在镜号候选目录，并登记返修原因。"
+    },
+    {
+      "id": "validate",
+      "title": "生成总览并完成机器与人工验收",
+      "dependencies": ["select"],
+      "completion": "保存最终 keyframes-contact-sheet.jpg、通过的 keyframe-validation.json 和 keyframe-review.md；镜号、可读性、画幅、身份、场景、道具、动作和表演姿态均按本次范围检查。"
+    },
+    {
+      "id": "motion_review",
+      "title": "验收剪辑节奏与表演姿态覆盖",
+      "dependencies": ["validate"],
+      "completion": "保存 motion-review.md；按时间顺序检查建立镜、正反打、反应、插入、动作预备/接触/结果与高潮加速，确认总览不会形成连续同构图停留。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付关键帧制作包",
+      "dependencies": ["motion_review"],
+      "completion": "保存 delivery.md，登记来源、选用 PNG、总览、生成记录、验收、候选回退、规格和未完成项，下游可按镜号直接引用。"
+    }
+  ],
+  "run_notes": [
+    "shot-list.json 是镜头事实源；上游分镜和资产任务默认只读引用，不为迁就生图修改镜号、剧情或资产选用版。",
+    "关键帧任务独立于 storyboard-assets 的比例总览步骤；未完成的比例母图只作为已知限制登记，不阻塞本场景无关镜头。",
+    "每镜单独生成；总览只用于人工快扫，生产和下游视频制作引用逐镜 PNG。",
+    "正式替换前保存旧选用版，生成记录保留实际提示词、参考职责、版本和返修原因。",
+    "默认输出到本任务 results/<作品名>-分镜关键帧/。",
+    "source 完成后必须先运行 tools/storyboard_motion_audit.py；适配失败时禁止以生图或慢推镜头掩盖上游拆镜不足。",
+    "连续性硬项通过不等于动画感通过；最终总览必须另做时间顺序和表演姿态覆盖验收。"
+  ]
+}

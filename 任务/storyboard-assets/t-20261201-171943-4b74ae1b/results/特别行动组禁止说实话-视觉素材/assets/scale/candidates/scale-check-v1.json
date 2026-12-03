@@ -1,0 +1,26 @@
+{
+  "image": "candidates/D01-全素材统一比例总览.png",
+  "panels": {
+    "small-props": {"x": {"px": [54, 485], "cm": 90}},
+    "large-props": {"y": {"px": [680, 794], "cm": 80}, "floor_y": 794}
+  },
+  "checks": [
+    {
+      "id": "C01.first-board-width",
+      "panel": "small-props",
+      "axis": "x",
+      "px": [98, 182],
+      "target_cm": 35,
+      "tolerance_px": 4
+    },
+    {
+      "id": "C05.lens-height",
+      "panel": "large-props",
+      "axis": "y",
+      "px": [627, 794],
+      "target_cm": 155,
+      "grounded": true,
+      "tolerance_px": 6
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "attempts": [
+    {
+      "id": "SHOT-002",
+      "promote_existing": "legacy-v1",
+      "status": "selected",
+      "reason": "旧版中近景与新版赛斯举牌念话术的单一叙事拍一致；人物、服装、提示牌、口型和背景硬项通过。",
+      "selected": true
+    },
+    {
+      "id": "SHOT-004",
+      "promote_existing": "legacy-v1",
+      "status": "selected",
+      "reason": "旧版近景与新版严肃纠错镜头一致；赛斯眼神、墨镜、双手和提示牌硬项通过。",
+      "selected": true
+    },
+    {
+      "id": "SHOT-006",
+      "promote_existing": "legacy-v1",
+      "status": "rejected",
+      "reason": "新版要求宣传科对赛斯的过肩中景，旧图额外出现朱鸢且构图焦点分散，需要重生。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-008",
+      "promote_existing": "legacy-v1",
+      "status": "rejected",
+      "reason": "新版要求朱鸢单人胸像近景，旧图额外出现宣传科人员，需要重生。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-011",
+      "promote_existing": "legacy-v1",
+      "status": "rejected",
+      "reason": "新版要求青衣单人近景，旧图同时出现赛斯和宣传科人员，需要重生。",
+      "selected": false
+    }
+  ]
+}

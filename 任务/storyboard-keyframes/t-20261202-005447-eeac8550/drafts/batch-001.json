@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "attempts": [
+    {
+      "id": "SHOT-001",
+      "version": "v001",
+      "mode": "generate",
+      "actual_prompt": "Use case: illustration-story. Asset type: SHOT-001 animation storyboard keyframe, 16:9 landscape. Input images: Image 1 locks Seth identity, cat ears, tail, black coat, sunglasses and fake gold chain; Image 2 locks the anti-fraud studio layout; Image 3 locks the blank double-sided cue card; Image 4 locks the camera and monitor design. Scene: daytime anti-fraud filming studio under cool white lights, metal door, long table, sofa, camera, monitor and softbox clearly arranged. Subject: tall gray-white-haired cat-eared young man Seth in the scammer costume stands behind the set table and raises the blank cue card; the camera recording light is red. Composition: clear establishing wide shot, strong foreground-middle-background depth, Seth readable but not poster-like, designed as a production animation key pose. Style: modern Japanese 2D cel animation, fine clean line art, soft digital cel shading, low-saturation warm-gray photography matching the references. Constraints: exactly one Seth, accurate face, hands, cat ears, tail, costume and props; all signs and screens blank or abstract; no readable text, subtitles, watermark, logo, weapons, blood, duplicate people or extra limbs.",
+      "reference_ids": ["A03-D", "B01", "C01", "C05"],
+      "output": "assets/keyframes/candidates/SHOT-001/v001.png",
+      "status": "selected",
+      "reason": "建立镜头硬项通过：单人、摄影棚布局、提示牌与摄影机红灯正确，画幅统一。",
+      "selected": true
+    },
+    {
+      "id": "SHOT-003",
+      "version": "v001",
+      "mode": "generate",
+      "actual_prompt": "Use case: illustration-story. Asset type: SHOT-003 animation storyboard keyframe, 16:9 landscape. Input images: Image 1 locks Seth identity and scammer costume; Image 2 locks the daytime anti-fraud studio; Image 3 locks the blank double-sided cue card. Primary action: close-up on Seth's natural two hands rapidly flipping the cue card to its red warning-layout side, captured at the decisive mid-flip key pose. Composition: cue card and hands dominate the frame, only enough of Seth's black coat, fake gold chain, lower face and cat-ear silhouette to identify him; background studio lights softly blurred. Style: modern Japanese 2D cel animation, fine clean lines, soft digital cel shading, strong readable action silhouette. Constraints: exactly two hands with five fingers each, one cue card, blank face with no readable text, no duplicate person, no extra fingers or limbs, no subtitle, watermark or logo.",
+      "reference_ids": ["A03-D", "B01", "C01"],
+      "output": "assets/keyframes/candidates/SHOT-003/v001.png",
+      "status": "selected",
+      "reason": "翻牌动作关键姿态、双手、单一提示牌与空白版式通过。",
+      "selected": true
+    },
+    {
+      "id": "SHOT-005",
+      "version": "v001",
+      "mode": "generate",
+      "actual_prompt": "Use case: illustration-story. Asset type: SHOT-005 animation storyboard keyframe, 16:9 landscape. Input images: Image 1 locks the short brown-haired publicity-department crew member, single-ear headset and gray-blue filming vest; Image 2 locks the studio; Image 3 locks the control console and monitor geometry. Primary action: a tired hand has just placed the single-ear headset onto the control desk, the cable settling; the crew member's weary face and vest appear in the upper background. Composition: insert close-up of headset, hand and desk controls, shallow depth with the character still identifiable; a precise animation action key pose, not a posed portrait. Style: modern Japanese 2D cel animation, fine clean line art, soft digital cel shading, cool studio light. Constraints: exactly one headset and one natural hand, blank/abstract screens, no readable text, no extra fingers, subtitle, watermark or logo.",
+      "reference_ids": ["A05", "B01", "C05"],
+      "output": "assets/keyframes/candidates/SHOT-005/v001.png",
+      "status": "rejected",
+      "reason": "人物和构图通过，但耳机错误生成为双耳监听耳机；转定向编辑。",
+      "selected": false
+    },
+    {
+      "id": "SHOT-005",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Use case: precise-object-edit. Image 1 is the edit target for SHOT-005. Image 2 is the character reference and defines the correct compact single-ear communication headset: one small earpiece with a thin boom microphone and coiled cable. Change only the headset lying on the desk from a two-ear over-ear headset into that compact single-ear headset. Keep the crew member's identity, face, hair, hand pose, gray-blue filming vest, tired expression, control desk, monitors, camera, studio lighting, 16:9 framing, perspective, line art and colors unchanged. The resulting headset must have exactly one earpiece and one boom microphone. No readable text, extra fingers, subtitles, watermark or logo.",
+      "reference_ids": ["SHOT-005-v001", "A05"],
+      "output": "assets/keyframes/candidates/SHOT-005/v002.png",
+      "status": "selected",
+      "reason": "只修正耳机为单耳通话结构；人物、手部、控制台、构图与光线保持。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-005-v001",
+          "path": "assets/keyframes/candidates/SHOT-005/v001.png",
+          "role": "v002定向编辑目标，锁定人物、构图、手势、控制台与光线"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-007",
+      "version": "v001",
+      "mode": "generate",
+      "actual_prompt": "Use case: illustration-story. Asset type: SHOT-007 animation storyboard keyframe, 16:9 landscape. Input images: Image 1 strictly locks Zhu Yuan's identity, face, dark blue-black high ponytail with red-orange accents and dark blue security uniform; Image 2 locks the daytime anti-fraud studio. Primary action: Zhu Yuan has just stepped in from outside the frame and raises one hand to interject, brows serious and earnest, eyes aimed toward the off-screen crew member. Composition: expressive reaction close-up from chest up, raised hand clearly visible with natural fingers, slight off-center entry energy and blurred studio background; production animation key pose, not a static character portrait. Style: modern Japanese 2D cel animation, fine clean lines, soft cel shading, low-saturation warm-gray cinematography. Constraints: exactly one Zhu Yuan, correct uniform and hair, one raised natural hand, no weapon, no readable text, subtitle, watermark, logo, duplicate body or extra limbs.",
+      "reference_ids": ["A01", "B01"],
+      "output": "assets/keyframes/candidates/SHOT-007/v001.png",
+      "status": "selected",
+      "reason": "朱鸢身份、制服、举手反应、五指和近景表演姿态通过。",
+      "selected": true
+    }
+  ]
+}

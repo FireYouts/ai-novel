@@ -1,0 +1,16 @@
+{
+  "image": "D01-全素材统一比例总览-v005.png",
+  "width_px": 3200,
+  "height_px": 1800,
+  "sha256": "85b9662f5c4e0d92b343ea2e0ce26382a54721e8c820ce8265722978df84f649",
+  "passed": true,
+  "checks": [
+    {"id": "A01.height", "target_cm": 178, "measured_cm": 178.0, "error_px": 0.0, "tolerance_px": 1, "floor_delta_px": 0, "passed": true},
+    {"id": "A02.height", "target_cm": 164, "measured_cm": 164.0, "error_px": 0.0, "tolerance_px": 1, "floor_delta_px": 0, "passed": true},
+    {"id": "A03.height", "target_cm": 145, "measured_cm": 145.0, "error_px": 0.0, "tolerance_px": 1, "floor_delta_px": 0, "passed": true}
+  ],
+  "comparisons": [
+    {"first": "A01.height", "second": "A02.height", "relation": "greater", "difference_px": 70, "tolerance_px": 1, "passed": true},
+    {"first": "A02.height", "second": "A03.height", "relation": "greater", "difference_px": 95, "tolerance_px": 1, "passed": true}
+  ]
+}

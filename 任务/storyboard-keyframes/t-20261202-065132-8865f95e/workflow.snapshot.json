@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "storyboard-keyframes",
+  "title": "逐镜分镜关键帧制作",
+  "description": "依据已确认的镜头表和选用视觉资产，实际生成、返修、验收并交付一镜一张的关键帧。",
+  "work_binding": "optional",
+  "skills": [
+    "render-storyboard-keyframes"
+  ],
+  "steps": [
+    {
+      "id": "source",
+      "title": "锁定镜头表、资产版本与制作规格",
+      "dependencies": [],
+      "completion": "保存 production-brief.md，记录镜头表、目标范围、选用资产、制作规格、空间参考职责与本项目表演强弱口径。"
+    },
+    {
+      "id": "suitability",
+      "title": "审计镜头表的动画适配与表演密度",
+      "dependencies": [
+        "source"
+      ],
+      "completion": "保存 animation-suitability-report.json；镜头密度、平均镜长、单画面停留、对白轮次和 edit_role 全部通过，否则将任务标为 needs_review 并退回 storyboard。"
+    },
+    {
+      "id": "bindings",
+      "title": "建立逐镜参考绑定与生成记录",
+      "dependencies": [
+        "suitability"
+      ],
+      "completion": "保存 keyframe-generation.json；每镜绑定身份、场景和道具参考职责，并把机位、显眼的接触或遮挡、视线及表演幅度写入实际出图指令。"
+    },
+    {
+      "id": "visual_pilot",
+      "title": "用首批样镜验收空间与表演",
+      "dependencies": [
+        "bindings"
+      ],
+      "completion": "在 keyframe-review.md 登记代表性样镜的原图、相邻镜头对读结论和选用版本。空间、融合、表演、画面强调四项通过后进入批量制作；必要时先修正有问题的共用参考或提示词。"
+    },
+    {
+      "id": "generate",
+      "title": "分批生成并保存逐镜候选",
+      "dependencies": [
+        "visual_pilot"
+      ],
+      "completion": "每个目标镜头至少有一张可读取候选图，逐批按已验收样镜复核空间与表演；实际提示词、参考输入、输出路径和状态已登记。"
+    },
+    {
+      "id": "select",
+      "title": "逐镜快扫、定向返修与选用",
+      "dependencies": [
+        "generate"
+      ],
+      "completion": "每镜选用 PNG 通过身份、道具、透视、人物场景融合和表演幅度复核。被替换或未选用稿保存在镜号候选目录，并登记返修原因。"
+    },
+    {
+      "id": "validate",
+      "title": "生成总览并完成机器与人工验收",
+      "dependencies": [
+        "select"
+      ],
+      "completion": "保存最终总览、通过的 keyframe-validation.json 和 keyframe-review.md。机器核验文件与记录，人工回看原图确认空间透视、接触遮挡、光线融合、动作、表情与符号。"
+    },
+    {
+      "id": "motion_review",
+      "title": "验收剪辑节奏与表演姿态覆盖",
+      "dependencies": [
+        "validate"
+      ],
+      "completion": "保存 motion-review.md；按时间顺序检查建立镜、正反打、反应、插入、动作阶段和高潮变化，确认机位、视线、人物与场景的空间关系及连续镜头的表演强弱合理。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付关键帧制作包",
+      "dependencies": [
+        "motion_review"
+      ],
+      "completion": "保存 delivery.md，登记来源、选用 PNG、总览、生成记录、验收、候选回退、规格和未完成项，下游可按镜号直接引用。"
+    }
+  ],
+  "run_notes": [
+    "shot-list.json 是镜头事实源；上游分镜和资产任务默认只读引用，不为迁就生图修改镜号、剧情或资产选用版。",
+    "关键帧任务独立于 storyboard-assets 的比例总览步骤；未完成的比例母图只作为已知限制登记，不阻塞本场景无关镜头。",
+    "每镜单独生成；总览只用于人工快扫，生产和下游视频制作引用逐镜 PNG。",
+    "正式替换前保存旧选用版，生成记录保留实际提示词、参考职责、版本和返修原因。",
+    "默认输出到本任务 results/<作品名>-分镜关键帧/。",
+    "source 完成后必须先运行 tools/storyboard_motion_audit.py；适配失败时禁止以生图或慢推镜头掩盖上游拆镜不足。",
+    "制作与验收采用 docs/分镜画面与表演验收.md，复用旧图按同一标准检查。",
+    "单图在原尺寸检查透视、接触和表演，整段按时间顺序检查连续构图与强调密度。人工结果写入验收记录。"
+  ]
+}

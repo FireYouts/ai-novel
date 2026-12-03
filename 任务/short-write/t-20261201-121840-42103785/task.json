@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-121840-42103785",
+  "title": "特别行动组禁止说实话",
+  "scene_id": "short-write",
+  "created_at": "2026-12-01T12:18:40+00:00",
+  "updated_at": "2026-12-01T13:33:31+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "scope": {
+      "status": "completed",
+      "output": "results/delivery-handoff.md",
+      "updated_at": "2026-12-01T12:24:12+00:00"
+    },
+    "prepare": {
+      "status": "completed",
+      "output": "results/delivery-handoff.md",
+      "updated_at": "2026-12-01T12:24:12+00:00"
+    },
+    "produce": {
+      "status": "completed",
+      "output": "results/delivery-handoff.md",
+      "updated_at": "2026-12-01T12:24:13+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/delivery-handoff.md",
+      "updated_at": "2026-12-01T12:24:13+00:00"
+    }
+  },
+  "work_id": "短篇/特别行动组禁止说实话"
+}

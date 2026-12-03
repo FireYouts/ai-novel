@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "t-20261202-111918-85800108",
+  "title": "今天也值得庆祝·关键帧精修",
+  "scene_id": "animation-frame-refinement",
+  "created_at": "2026-12-02T11:19:18+00:00",
+  "updated_at": "2026-12-02T11:32:14+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/refinement-brief.md",
+      "note": "锁定13镜、只读来源、保护项与实际编辑授权",
+      "updated_at": "2026-12-02T11:32:13+00:00"
+    },
+    "source_audit": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/source-audit.json",
+      "note": "13张1672x941 RGB PNG，编号连续，无重复、警告或错误",
+      "updated_at": "2026-12-02T11:32:14+00:00"
+    },
+    "diagnosis": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/diagnosis.md",
+      "note": "12镜有依据保留，SHOT-008存在中等动作目标歧义",
+      "updated_at": "2026-12-02T11:32:14+00:00"
+    },
+    "edit_contract": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/edit-contract.md",
+      "note": "只授权SHOT-008腕部/指尖和终端局部对比的最小编辑",
+      "updated_at": "2026-12-02T11:32:14+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/pilot-review.md",
+      "note": "v001因闭眼漂移拒绝，v002通过目标尺寸与100%检查",
+      "updated_at": "2026-12-02T11:32:14+00:00"
+    },
+    "batch_edit": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/edit-log.md",
+      "note": "仅SHOT-008实际编辑，其余12镜不传播、保留原图副本",
+      "updated_at": "2026-12-02T11:32:14+00:00"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/quality-review.md",
+      "note": "13/13导出完整，0错误0警告，仅SHOT-008哈希变化",
+      "updated_at": "2026-12-02T11:32:14+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-动画帧精修/delivery.md",
+      "note": "独立精修包、前后总览、候选与回退记录已交付",
+      "updated_at": "2026-12-02T11:32:14+00:00"
+    }
+  },
+  "work_id": "短篇/今天也值得庆祝"
+}

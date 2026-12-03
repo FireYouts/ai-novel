@@ -1,0 +1,394 @@
+{
+  "image": "D01-全素材统一比例总览.png",
+  "panels": {
+    "characters": {
+      "y": {
+        "px": [
+          80,
+          650
+        ],
+        "cm": 190
+      },
+      "floor_y": 650
+    },
+    "small-props": {
+      "x": {
+        "px": [
+          80,
+          880
+        ],
+        "cm": 100
+      },
+      "y": {
+        "px": [
+          730,
+          1210
+        ],
+        "cm": 60
+      }
+    },
+    "large-props": {
+      "y": {
+        "px": [
+          735,
+          1305
+        ],
+        "cm": 190
+      },
+      "floor_y": 1305
+    },
+    "scenes": {
+      "y": {
+        "px": [
+          1562,
+          2010
+        ],
+        "cm": 320
+      },
+      "floor_y": 2010
+    }
+  },
+  "checks": [
+    {
+      "id": "A01.height",
+      "panel": "characters",
+      "axis": "y",
+      "px": [
+        125,
+        650
+      ],
+      "target_cm": 175,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "A02.height",
+      "panel": "characters",
+      "axis": "y",
+      "px": [
+        224,
+        650
+      ],
+      "target_cm": 142,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "A03.height",
+      "panel": "characters",
+      "axis": "y",
+      "px": [
+        128,
+        650
+      ],
+      "target_cm": 174,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "A03-D.height",
+      "panel": "characters",
+      "axis": "y",
+      "px": [
+        128,
+        650
+      ],
+      "target_cm": 174,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "A04.height",
+      "panel": "characters",
+      "axis": "y",
+      "px": [
+        140,
+        650
+      ],
+      "target_cm": 170,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "A05.height",
+      "panel": "characters",
+      "axis": "y",
+      "px": [
+        155,
+        650
+      ],
+      "target_cm": 165,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C01.board-width",
+      "panel": "small-props",
+      "axis": "x",
+      "px": [
+        100,
+        380
+      ],
+      "target_cm": 35,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C01.board-height",
+      "panel": "small-props",
+      "axis": "y",
+      "px": [
+        835,
+        995
+      ],
+      "target_cm": 20,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C01.handle-height",
+      "panel": "small-props",
+      "axis": "y",
+      "px": [
+        995,
+        1115
+      ],
+      "target_cm": 15,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C02.height",
+      "panel": "small-props",
+      "axis": "y",
+      "px": [
+        987,
+        1115
+      ],
+      "target_cm": 16,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C03.envelope-width",
+      "panel": "small-props",
+      "axis": "x",
+      "px": [
+        600,
+        864
+      ],
+      "target_cm": 33,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C03.envelope-height",
+      "panel": "small-props",
+      "axis": "y",
+      "px": [
+        923,
+        1115
+      ],
+      "target_cm": 24,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C03.a4-width",
+      "panel": "small-props",
+      "axis": "x",
+      "px": [
+        895,
+        1063
+      ],
+      "target_cm": 21,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C03.a4-height",
+      "panel": "small-props",
+      "axis": "y",
+      "px": [
+        877,
+        1115
+      ],
+      "target_cm": 29.7,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C06.height",
+      "panel": "small-props",
+      "axis": "y",
+      "px": [
+        923,
+        1115
+      ],
+      "target_cm": 24,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C04-1.height",
+      "panel": "large-props",
+      "axis": "y",
+      "px": [
+        1110,
+        1305
+      ],
+      "target_cm": 65,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C04-2.height",
+      "panel": "large-props",
+      "axis": "y",
+      "px": [
+        1080,
+        1305
+      ],
+      "target_cm": 75,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C04-3.height",
+      "panel": "large-props",
+      "axis": "y",
+      "px": [
+        1050,
+        1305
+      ],
+      "target_cm": 85,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C05.lens-height",
+      "panel": "large-props",
+      "axis": "y",
+      "px": [
+        840,
+        1305
+      ],
+      "target_cm": 155,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "C05.monitor-center",
+      "panel": "large-props",
+      "axis": "y",
+      "px": [
+        900,
+        1305
+      ],
+      "target_cm": 135,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B01.ceiling",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1562,
+        2010
+      ],
+      "target_cm": 320,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B01.door",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1716,
+        2010
+      ],
+      "target_cm": 210,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B01.table",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1905,
+        2010
+      ],
+      "target_cm": 75,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B01.sofa-seat",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1951,
+        2010
+      ],
+      "target_cm": 42,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B02.ceiling",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1562,
+        2010
+      ],
+      "target_cm": 320,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B02.door",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1716,
+        2010
+      ],
+      "target_cm": 210,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B02.table",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1905,
+        2010
+      ],
+      "target_cm": 75,
+      "grounded": true,
+      "tolerance_px": 1
+    },
+    {
+      "id": "B02.sofa-seat",
+      "panel": "scenes",
+      "axis": "y",
+      "px": [
+        1951,
+        2010
+      ],
+      "target_cm": 42,
+      "grounded": true,
+      "tolerance_px": 1
+    }
+  ],
+  "comparisons": [
+    {
+      "first": "A01.height",
+      "second": "A03.height",
+      "relation": "greater",
+      "tolerance_px": 1
+    },
+    {
+      "first": "A03.height",
+      "second": "A03-D.height",
+      "relation": "equal",
+      "tolerance_px": 1
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "attempts": [
+    {
+      "id": "SHOT-008",
+      "promote_existing": "legacy-v1",
+      "status": "rejected",
+      "reason": "旧图是朱鸢和宣传科双人构图，已用独立近景替换。",
+      "selected": false,
+      "add_references": [
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-011",
+      "promote_existing": "legacy-v1",
+      "status": "rejected",
+      "reason": "旧图是青衣、赛斯和宣传科多人构图，已用沙发单人近景替换。",
+      "selected": false,
+      "add_references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-049",
+      "version": "v003",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-049.  Keep the one clasped brown envelope in the other man's hand at his chest. Zhu Yuan is speaking calmly across the corner of the table and keeps her outstretched left forearm over the edge of the table toward his outstretched free arm, indicating a continued brief interception. The two sleeves converge along the right edge and the actual point of contact may be occluded at the frame edge. Her hand does not dangle unrelated on the tabletop. Keep both identities, heads and expressions, uniform, lighting and studio positions. No demonstration of any restraint technique. 16:9 widescreen cel animation. Preserve clean restrained acting, consistent film-light direction, scale and prop materials. No legible text, subtitles, numbers, logos, watermarks, motion marks or arrows.",
+      "reference_ids": [
+        "SHOT-049-v002"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-049/v003.png",
+      "status": "selected",
+      "reason": "信封持续由取款人抱住，前景双臂自然相接，朱鸢表情克制。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-049-v002",
+          "path": "assets/keyframes/candidates/SHOT-049/v002.png",
+          "role": "现有候选，局部返修目标和身份、光线依据"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-057",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-057.  Change only the table, erasing the duplicate brown envelope from the table in the foreground. Preserve the one and only brown envelope in the cap-wearing man's hand near his chest. Match the smooth metal table where the duplicate was. Keep the two people, posture, arrangement and sofa unchanged. 16:9 widescreen cel animation. Preserve clean restrained acting, consistent film-light direction, scale and prop materials. No legible text, subtitles, numbers, logos, watermarks, motion marks or arrows.",
+      "reference_ids": [
+        "SHOT-057-v001"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-057/v002.png",
+      "status": "selected",
+      "reason": "桌面重复信封已去掉，唯一信封仍由取款人持有，沙发和两人站位清楚。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-057-v001",
+          "path": "assets/keyframes/candidates/SHOT-057/v001.png",
+          "role": "现有候选，局部返修目标和身份、光线依据"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-060",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-060.  Remove the brown envelope and all scattered papers from the tabletop. Keep the tabletop clear. Qingyi stands close to the gray sofa, holding one green thermos against her chest. She looks at the studio floor just off-screen below the frame, mouth slightly open in quiet observation. The previous shot already showed the papers on the floor, so this frame does not need to show them. Keep Qingyi the sole subject in a restrained mid close-up. 16:9 widescreen cel animation. Preserve clean restrained acting, consistent film-light direction, scale and prop materials. No legible text, subtitles, numbers, logos, watermarks, motion marks or arrows.",
+      "reference_ids": [
+        "SHOT-060-v001"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-060/v002.png",
+      "status": "selected",
+      "reason": "桌面无信封或散纸，青衣视线朝画外低处并端杯，接续地面证物。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-060-v001",
+          "path": "assets/keyframes/candidates/SHOT-060/v001.png",
+          "role": "现有候选，局部返修目标和身份、光线依据"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-065",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-065. Image 2 defines the matching adjacent shot's details. Edit only the surface content of the left monitor. Across the upper monitor panel show three stacked identity rows, each with a simple pale-blue head silhouette on the left and a blank blue-gray rectangular bar to its right, matching Image 2. There are exactly three rows. Fit the graphic to perspective, with no text or numbers. Preserve Seth, glasses in his hand, pointing direction, and the night studio. 16:9 widescreen cel animation. Preserve clean restrained acting, consistent film-light direction, scale and prop materials. No legible text, subtitles, numbers, logos, watermarks, motion marks or arrows.",
+      "reference_ids": [
+        "SHOT-065-v001",
+        "LOOK-SHOT-064"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-065/v002.png",
+      "status": "selected",
+      "reason": "夜间监视器沿用三条空白身份栏，赛斯摘下墨镜并侧向指屏。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-065-v001",
+          "path": "assets/keyframes/candidates/SHOT-065/v001.png",
+          "role": "现有候选，局部返修目标和身份、光线依据"
+        },
+        {
+          "id": "LOOK-SHOT-064",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-keyframes\\t-20261202-005447-eeac8550\\results\\特别行动组禁止说实话-分镜关键帧\\v2-animation\\assets\\keyframes\\SHOT-064.png",
+          "role": "相邻选用镜头，锁定道具连续性和环境"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-067",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-067. Image 2 defines the matching adjacent shot's details. Replace the playback window on the left monitor with the exact abstract three identity rows from Image 2, each head silhouette plus a blank blue-gray horizontal bar. Keep all three rows, no text. Preserve the man's identity and position, glasses in one hand and the other hand pointing at the screen. His mouth stays only slightly open, brow expressive but moderate, as he protests a short line. 16:9 widescreen cel animation. Preserve clean restrained acting, consistent film-light direction, scale and prop materials. No legible text, subtitles, numbers, logos, watermarks, motion marks or arrows.",
+      "reference_ids": [
+        "SHOT-067-v001",
+        "LOOK-SHOT-064"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-067/v002.png",
+      "status": "selected",
+      "reason": "保留三条身份栏，赛斯的手势不朝镜头，口型有节制。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-067-v001",
+          "path": "assets/keyframes/candidates/SHOT-067/v001.png",
+          "role": "现有候选，局部返修目标和身份、光线依据"
+        },
+        {
+          "id": "LOOK-SHOT-064",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-keyframes\\t-20261202-005447-eeac8550\\results\\特别行动组禁止说实话-分镜关键帧\\v2-animation\\assets\\keyframes\\SHOT-064.png",
+          "role": "相邻选用镜头，锁定道具连续性和环境"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-068",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-068.  Reframe tightly as an insert shot from a little above the desktop. The keyboard and the bottom half of the big monitor with the distinctive wide BLANK blue strip dominate. Only the crew member's right hand and a little dark sleeve enter at the bottom left, with one finger naturally depressing a key on the right half of the keyboard. Crop out all of the crew member's head and torso. The dark blue room and the real contact between hand and key keep the scene coherent. 16:9 widescreen cel animation. Preserve clean restrained acting, consistent film-light direction, scale and prop materials. No legible text, subtitles, numbers, logos, watermarks, motion marks or arrows.",
+      "reference_ids": [
+        "SHOT-068-v001"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-068/v002.png",
+      "status": "selected",
+      "reason": "键盘按下和屏幕宽栏是明确焦点，画内仅有人手。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-068-v001",
+          "path": "assets/keyframes/candidates/SHOT-068/v001.png",
+          "role": "现有候选，局部返修目标和身份、光线依据"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-069",
+      "version": "v002",
+      "mode": "edit",
+      "actual_prompt": "Image 1 is the edit target for SHOT-069.  Move the camera closer to Seth, with the right side as the visual focus. Seth fills the right half from chest to top of head; he is leaning very lightly on the edge of the console, facing left three-quarters and showing closed mouth, still eyes and a subtle stunned expression. One hand loosely holds the removed sunglasses near the bottom. The screen and seated brown-haired man are partial foreground on the left or lower-left, and behind the display at left of Seth, Qingyi quietly sips from her dark green cup. She is smaller and less sharp in the background. Keep exactly three people. The blue screen glow illuminates Seth's cheeks and softly reflects on the uniform and gold chain. 16:9 widescreen cel animation. Preserve clean restrained acting, consistent film-light direction, scale and prop materials. No legible text, subtitles, numbers, logos, watermarks, motion marks or arrows.",
+      "reference_ids": [
+        "SHOT-069-v001"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-069/v002.png",
+      "status": "selected",
+      "reason": "赛斯闭嘴停住并占反应焦点，宣传科和饮水青衣形成前后景层次。",
+      "selected": true,
+      "add_references": [
+        {
+          "id": "SHOT-069-v001",
+          "path": "assets/keyframes/candidates/SHOT-069/v001.png",
+          "role": "现有候选，局部返修目标和身份、光线依据"
+        }
+      ]
+    }
+  ]
+}

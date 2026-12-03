@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "attempts": [
+    {
+      "id": "SHOT-061",
+      "promote_existing": "legacy-v1",
+      "status": "rejected",
+      "reason": "原候选是四人过肩中景，转用于符合它实际构图的 SHOT-062。监视器插入单独补制。",
+      "selected": false,
+      "add_references": [
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        }
+      ]
+    },
+    {
+      "id": "SHOT-062",
+      "version": "v001",
+      "mode": "reuse_candidate",
+      "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，夜间摄影棚监视器区。前景宽屏监视器显示无文字的抓捕画面色块，短棕发宣传科人员坐在键盘前；绿发青衣捧保温杯、灰白猫耳赛斯穿骗子戏服站在两侧；远景深蓝黑高马尾朱鸢推门进入。蓝色屏光与橙色指示灯对比，过肩中景。屏幕无可读文字，无字幕无水印无logo。",
+      "reference_ids": [
+        "A05",
+        "A02",
+        "A03-D",
+        "A01",
+        "B02"
+      ],
+      "output": "assets/keyframes/candidates/SHOT-062/v001.png",
+      "status": "selected",
+      "reason": "复用原挂在 SHOT-061 下的四人过肩候选。坐姿、左右站位、控制台屏光与朱鸢远景推门完全对应本镜。",
+      "selected": true,
+      "add_references": []
+    }
+  ]
+}

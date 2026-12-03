@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "t-20261202-005447-eeac8550",
+  "title": "特别行动组禁止说实话·EP001逐镜关键帧",
+  "scene_id": "storyboard-keyframes",
+  "created_at": "2026-12-02T00:54:47+00:00",
+  "updated_at": "2026-12-02T04:07:35+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "source": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/production-brief.md",
+      "note": "已切换到69镜动画密度v2；旧25镜输入与交付完整保留。",
+      "updated_at": "2026-12-02T01:21:24+00:00"
+    },
+    "suitability": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/animation-suitability-report.json",
+      "note": "适配硬门通过：69镜、23镜/分钟、平均2.61秒、最长4秒、无多轮对白镜头。",
+      "updated_at": "2026-12-02T01:21:24+00:00"
+    },
+    "bindings": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/keyframe-generation.json",
+      "note": "69镜参考职责已绑定；3个超参考预算镜头登记为分阶段生成；25张旧图作为复用候选。",
+      "updated_at": "2026-12-02T01:21:24+00:00"
+    },
+    "generate": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/keyframe-generation.json",
+      "note": "69/69 镜都有可读取候选及实际提示词和参考记录。",
+      "updated_at": "2026-12-02T04:07:35+00:00"
+    },
+    "select": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/keyframe-review.md",
+      "note": "69 张选用图人工复核通过，原候选可回退。",
+      "updated_at": "2026-12-02T04:07:35+00:00"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/keyframe-validation.json",
+      "note": "最终机器校验通过，69 张 1672×941 PNG，零错误、零警告。",
+      "updated_at": "2026-12-02T04:07:35+00:00"
+    },
+    "motion_review": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/motion-review.md",
+      "note": "四场 180 秒镜序与表演复核通过。",
+      "updated_at": "2026-12-02T04:07:35+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-分镜关键帧/v2-animation/delivery.md",
+      "note": "静态关键帧包、总览、验收及生成记录已交付。",
+      "updated_at": "2026-12-02T04:07:35+00:00"
+    }
+  },
+  "work_id": "短篇/特别行动组禁止说实话"
+}

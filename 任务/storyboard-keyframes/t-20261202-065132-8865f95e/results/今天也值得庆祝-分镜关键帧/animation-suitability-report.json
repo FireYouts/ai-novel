@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "source_shot_list": "../../../../storyboard/t-20261201-140008-acd210b8/results/今天也值得庆祝-AI分镜/shot-list.json",
+  "profile": null,
+  "targets": {
+    "shots_per_minute": null,
+    "average_shot_seconds": null,
+    "hold_seconds": null,
+    "dialogue_lines_per_shot": null
+  },
+  "metrics": {
+    "shot_count": 13,
+    "total_seconds": 128.0,
+    "shots_per_minute": 6.094,
+    "average_shot_seconds": 9.846,
+    "median_shot_seconds": 10.0,
+    "p90_shot_seconds": 12.0,
+    "max_shot_seconds": 12.0,
+    "subtle_camera_shots": 11,
+    "multi_dialogue_shots": 0
+  },
+  "errors": [],
+  "warnings": [
+    "未声明 animation_pacing.profile；本次只给建议，不执行动画密度硬门"
+  ],
+  "passed": true
+}

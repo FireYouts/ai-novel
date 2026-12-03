@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-140105-4d259918",
+  "title": "特别行动组禁止说实话·AI分镜",
+  "scene_id": "storyboard",
+  "created_at": "2026-12-01T14:01:05+00:00",
+  "updated_at": "2026-12-02T14:52:06+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "brief": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/production-brief.md",
+      "updated_at": "2026-12-01T14:03:05+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/asset-prompts.md",
+      "updated_at": "2026-12-01T16:54:16+00:00",
+      "note": "新增D01全素材统一比例母图；官方身高锚点朱鸢175cm、青衣142cm、赛斯174cm，全部14组基础资产已纳入同一尺度参考。"
+    },
+    "motion_contract": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/animation-design.md",
+      "note": "已建立对话动画节奏契约：不少于20镜/分钟、平均镜长不超过3.5秒、单画面不超过5秒、一镜最多一个对白轮次。",
+      "updated_at": "2026-12-02T01:21:24+00:00"
+    },
+    "shots": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/shot-list.json",
+      "note": "Seedance提示词v3完成：69镜均使用图片N真实顺序，保留dialogue_cues说话人与声源，逐镜稳定性约束；不调整时长策略。",
+      "updated_at": "2026-12-02T14:50:28+00:00"
+    },
+    "motion_validate": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/animation-density-report.json",
+      "note": "复跑通过：69镜、23镜/分钟、0个超长或多轮对白镜头。",
+      "updated_at": "2026-12-02T14:50:44+00:00"
+    },
+    "package": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/storyboard.html",
+      "note": "HTML已重建：69镜均展示图片N素材顺序、独立双提示词与对白框。",
+      "updated_at": "2026-12-02T14:50:44+00:00"
+    },
+    "embed_visuals": {
+      "status": "completed",
+      "note": "已重新回填15项资产和69张关键帧，共84条本地相对图片路径。",
+      "updated_at": "2026-12-02T14:51:01+00:00",
+      "output": "results/特别行动组禁止说实话-AI分镜/storyboard-image-bindings.json"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/validation-report.json",
+      "note": "联合校验通过：69镜、84张本地图片、Seedance素材映射、说话人声源、HTML与JSON一致，0错误0警告。",
+      "updated_at": "2026-12-02T14:52:06+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/AI分镜交付记录.md",
+      "note": "Seedance提示词v3交付：新增seedance-execution.json；69镜提示词与素材顺序已重建，时长策略未调整。",
+      "updated_at": "2026-12-02T14:52:06+00:00"
+    }
+  },
+  "work_id": "短篇/特别行动组禁止说实话"
+}

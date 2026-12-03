@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-140105-4d259918",
+  "title": "特别行动组禁止说实话·AI分镜",
+  "scene_id": "storyboard",
+  "created_at": "2026-12-01T14:01:05+00:00",
+  "updated_at": "2026-12-02T17:13:25+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "brief": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/production-brief.md",
+      "updated_at": "2026-12-01T14:03:05+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/asset-prompts.md",
+      "updated_at": "2026-12-01T16:54:16+00:00",
+      "note": "新增D01全素材统一比例母图；官方身高锚点朱鸢175cm、青衣142cm、赛斯174cm，全部14组基础资产已纳入同一尺度参考。"
+    },
+    "motion_contract": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/animation-design.md",
+      "note": "Animation contract retained; Seedance prompt contract upgraded to event-sequence-v1 and dialogue audio strategy set to post-dub.",
+      "updated_at": "2026-12-02T17:13:25+00:00"
+    },
+    "shots": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/shot-list.json",
+      "note": "Seedance v7: all 69 shots upgraded with explicit in-frame, concrete end states, addressee and eyeline; story and timing preserved.",
+      "updated_at": "2026-12-02T17:13:25+00:00"
+    },
+    "motion_validate": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/animation-density-report.json",
+      "note": "Motion-density audit passed: 69 shots, 23 shots/minute, 0 long shots, 0 multi-dialogue shots.",
+      "updated_at": "2026-12-02T17:13:25+00:00"
+    },
+    "package": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/storyboard.html",
+      "note": "HTML rebuilt for v7 prompts, execution slots, dialogue metadata, and concrete terminal states.",
+      "updated_at": "2026-12-02T17:13:25+00:00"
+    },
+    "embed_visuals": {
+      "status": "completed",
+      "note": "Re-linked 15 approved assets and 69 approved keyframes; three-view assets were not modified.",
+      "updated_at": "2026-12-02T17:13:25+00:00",
+      "output": "results/特别行动组禁止说实话-AI分镜/storyboard-image-bindings.json"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-AI分镜/validation-report.json",
+      "note": "v7 joint validation passed: 69 shots, 0 errors, 0 warnings; no timestamp tokens or generic result-pose wording.",
+      "updated_at": "2026-12-02T17:13:25+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/AI分镜交付记录.md",
+      "note": "Seedance v7 delivery completed; previous result archived under revisions/2026-12-03-before-seedance-v7.",
+      "updated_at": "2026-12-02T17:13:25+00:00"
+    }
+  },
+  "work_id": "短篇/特别行动组禁止说实话"
+}

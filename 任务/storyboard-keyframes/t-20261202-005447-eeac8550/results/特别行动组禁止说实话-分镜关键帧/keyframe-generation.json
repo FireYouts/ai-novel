@@ -1,0 +1,1237 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "mode": "backfilled_from_completed_run",
+    "recorded_at": "2026-12-02",
+    "note": "结构化日志依据镜头表、旧提示词记录、现存选用图和候选旧稿重建；actual_prompt 为忠实归档重建文本，不声明为逐字工具载荷。",
+    "source_storyboard_task": "t-20261201-140105-4d259918",
+    "source_asset_task": "t-20261201-171943-4b74ae1b"
+  },
+  "source_shot_list": "../../inputs/source/shot-list.json",
+  "spec": {
+    "aspect_ratio": "16:9",
+    "dimensions": "1672x941",
+    "image_tool": "built-in ImageGen",
+    "text_strategy": "正式中文后期叠加；生成阶段无可读文字、字幕、logo 或水印"
+  },
+  "shots": [
+    {
+      "id": "SHOT-001",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间反诈摄影棚。高挑灰白短发猫耳青年赛斯穿黑外套、墨镜、假金链，灰白尾巴从外套后露出，站在布景桌前举着空白双面提示牌，认真照稿念词；中景平视，摄影机与柔光灯在背景，冷白棚灯，表情过分诚恳。提示牌不生成文字，双手、猫耳、尾巴和金链稳定，无多余人物，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C01-双面诈骗话术提示牌.png",
+          "role": "锁定双面提示牌几何、正反状态和空白版式"
+        },
+        {
+          "id": "R05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\inputs\\references\\R05-style-confirmed.png",
+          "role": "锁定已确认的线稿、面部比例、赛璐璐上色和暖灰摄影"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间反诈摄影棚。高挑灰白短发猫耳青年赛斯穿黑外套、墨镜、假金链，灰白尾巴从外套后露出，站在布景桌前举着空白双面提示牌，认真照稿念词；中景平视，摄影机与柔光灯在背景，冷白棚灯，表情过分诚恳。提示牌不生成文字，双手、猫耳、尾巴和金链稳定，无多余人物，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "B01",
+            "C01",
+            "R05"
+          ],
+          "output": "assets/keyframes/SHOT-001.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-001.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-002",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，反诈摄影棚冷白灯。灰白短发猫耳青年赛斯戴墨镜和假金链，近景双手把提示牌翻到空白红色警示版式一面，嘴型正在严肃纠错，紫色眼睛从墨镜上缘露出；背景虚化为摄影灯和灰墙，画面焦点是翻牌动作与诚恳表情。牌面留空供后期叠字，无额外手指、无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C01-双面诈骗话术提示牌.png",
+          "role": "锁定双面提示牌几何、正反状态和空白版式"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，反诈摄影棚冷白灯。灰白短发猫耳青年赛斯戴墨镜和假金链，近景双手把提示牌翻到空白红色警示版式一面，嘴型正在严肃纠错，紫色眼睛从墨镜上缘露出；背景虚化为摄影灯和灰墙，画面焦点是翻牌动作与诚恳表情。牌面留空供后期叠字，无额外手指、无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "B01",
+            "C01"
+          ],
+          "output": "assets/keyframes/SHOT-002.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-002.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-003",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间摄影棚。前景右侧是灰蓝摄影马甲、短棕发的宣传科人员摘下耳机，疲惫看向布景；中景左侧为深蓝黑高马尾、红橙发束、治安制服的朱鸢认真举手；远景灰白猫耳赛斯仍举空白提示牌。过肩构图，冷白棚灯，人物视线形成三角。无可读屏幕文字，无重复人物，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        },
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间摄影棚。前景右侧是灰蓝摄影马甲、短棕发的宣传科人员摘下耳机，疲惫看向布景；中景左侧为深蓝黑高马尾、红橙发束、治安制服的朱鸢认真举手；远景灰白猫耳赛斯仍举空白提示牌。过肩构图，冷白棚灯，人物视线形成三角。无可读屏幕文字，无重复人物，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A05",
+            "A01",
+            "A03-D",
+            "B01"
+          ],
+          "output": "assets/keyframes/SHOT-003.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-003.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-004",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。反诈摄影棚监视器旁，深蓝黑高马尾带红橙发束的朱鸢穿深蓝治安制服，左侧认真竖起三根手指逐项列程序；右侧短棕发宣传科人员戴单耳耳机、灰蓝摄影马甲，双手摊开、眼神疲惫崩溃。双人中近景平视，冷白光，背景屏幕为空白色块。无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。反诈摄影棚监视器旁，深蓝黑高马尾带红橙发束的朱鸢穿深蓝治安制服，左侧认真竖起三根手指逐项列程序；右侧短棕发宣传科人员戴单耳耳机、灰蓝摄影马甲，双手摊开、眼神疲惫崩溃。双人中近景平视，冷白光，背景屏幕为空白色块。无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A01",
+            "A05",
+            "B01"
+          ],
+          "output": "assets/keyframes/SHOT-004.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-004.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-005",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间摄影棚。娇小绿发双束、珠饰与机械关节清晰的青衣穿蓝黑治安制服，坐在监视器旁捧深绿保温杯，神态从容；中景赛斯举牌站着，宣传科人员合上空白场记板。三人层次构图，冷白棚灯，喜剧性停顿。场记板无文字，无多余人物，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间摄影棚。娇小绿发双束、珠饰与机械关节清晰的青衣穿蓝黑治安制服，坐在监视器旁捧深绿保温杯，神态从容；中景赛斯举牌站着，宣传科人员合上空白场记板。三人层次构图，冷白棚灯，喜剧性停顿。场记板无文字，无多余人物，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A02",
+            "A03-D",
+            "A05",
+            "B01",
+            "C06"
+          ],
+          "output": "assets/keyframes/SHOT-005.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-005.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-006",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。反诈摄影棚长桌前景，黑色厚边涉案手机亮起抽象来电图标；背景娇小绿发构造体青衣伸手拿起手机，另一只手向摄影机抬起两指，绿色眼睛平静锐利，深绿保温杯在桌边。由手机特写向人物近景构图，冷白光与红色录制灯对比。屏幕无文字，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C02-涉案手机.png",
+          "role": "锁定黑色厚边手机外壳和亮灭状态"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。反诈摄影棚长桌前景，黑色厚边涉案手机亮起抽象来电图标；背景娇小绿发构造体青衣伸手拿起手机，另一只手向摄影机抬起两指，绿色眼睛平静锐利，深绿保温杯在桌边。由手机特写向人物近景构图，冷白光与红色录制灯对比。屏幕无文字，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A02",
+            "B01",
+            "C02",
+            "C06"
+          ],
+          "output": "assets/keyframes/SHOT-006.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-006.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-007",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚，娇小绿发双束、珠饰和机械关节清晰的青衣手持黑色手机开免提，身体故意弯低，面部装出年迈无助，绿色眼睛却冷静看向录音键；近景平视，背景虚化为摄影机红灯。手机界面仅抽象色块，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C02-涉案手机.png",
+          "role": "锁定黑色厚边手机外壳和亮灭状态"
+        },
+        {
+          "id": "SHOT-007-v001",
+          "path": "assets/keyframes/candidates/SHOT-007/v001.png",
+          "role": "返修前首稿编辑目标"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚，娇小绿发双束、珠饰和机械关节清晰的青衣手持黑色手机开免提，身体故意弯低，面部装出年迈无助，绿色眼睛却冷静看向录音键；近景平视，背景虚化为摄影机红灯。手机界面仅抽象色块，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A02",
+            "B01",
+            "C02"
+          ],
+          "output": "assets/keyframes/candidates/SHOT-007/v001.png",
+          "status": "replaced",
+          "reason": "误入手杖"
+        },
+        {
+          "version": "v002",
+          "mode": "edit",
+          "actual_prompt": "历史返修：Image 1 为编辑目标；只删除误入的棕色手杖，恢复青衣自然空手姿势；保持身份、手机、表情、构图、光线、裁切和其他内容不变。",
+          "reference_ids": [
+            "SHOT-007-v001",
+            "A02",
+            "B01",
+            "C02"
+          ],
+          "output": "assets/keyframes/SHOT-007.png",
+          "status": "selected",
+          "reason": "定向返修后硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-007.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-008",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，反诈摄影棚。灰白短发猫耳赛斯穿黑外套墨镜假金链，正要举起空白红色警示提示牌；深蓝黑高马尾红橙发束的朱鸢从右侧伸手按住牌柄，神情严肃示意噤声。双人中景，前景突出两只手与牌柄，冷白棚灯。手指自然、牌面空白，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C01-双面诈骗话术提示牌.png",
+          "role": "锁定双面提示牌几何、正反状态和空白版式"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，反诈摄影棚。灰白短发猫耳赛斯穿黑外套墨镜假金链，正要举起空白红色警示提示牌；深蓝黑高马尾红橙发束的朱鸢从右侧伸手按住牌柄，神情严肃示意噤声。双人中景，前景突出两只手与牌柄，冷白棚灯。手指自然、牌面空白，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A01",
+            "B01",
+            "C01"
+          ],
+          "output": "assets/keyframes/SHOT-008.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-008.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-009",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚，绿发双束构造体青衣侧身坐在桌边，手机贴近免提位置，杯盖指向左侧空荡门口，表情故作迟钝又暗藏算计；侧面中近景，背景能看见门与道具箱。冷白灯，手机屏幕无文字，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C02-涉案手机.png",
+          "role": "锁定黑色厚边手机外壳和亮灭状态"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚，绿发双束构造体青衣侧身坐在桌边，手机贴近免提位置，杯盖指向左侧空荡门口，表情故作迟钝又暗藏算计；侧面中近景，背景能看见门与道具箱。冷白灯，手机屏幕无文字，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A02",
+            "B01",
+            "C02",
+            "C06"
+          ],
+          "output": "assets/keyframes/SHOT-009.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-009.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-010",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间反诈摄影棚大全景。左侧金属门前空地，灰白猫耳赛斯穿骗子戏服，从大型道具箱抱出三盆不同果实数量的塑料番茄并等距摆放；中景青衣坐桌边用杯盖指挥，朱鸢站在手机旁观察。门、桌、沙发、摄影机位置清楚，冷白棚灯。严格三盆，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C04-三盆塑料番茄植株.png",
+          "role": "锁定三盆番茄造型和从左到右 3/4/5 颗果实"
+        },
+        {
+          "id": "SHOT-010-v001",
+          "path": "assets/keyframes/candidates/SHOT-010/v001.png",
+          "role": "返修前首稿编辑目标"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，日间反诈摄影棚大全景。左侧金属门前空地，灰白猫耳赛斯穿骗子戏服，从大型道具箱抱出三盆不同果实数量的塑料番茄并等距摆放；中景青衣坐桌边用杯盖指挥，朱鸢站在手机旁观察。门、桌、沙发、摄影机位置清楚，冷白棚灯。严格三盆，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A02",
+            "A01",
+            "B01",
+            "C04"
+          ],
+          "output": "assets/keyframes/candidates/SHOT-010/v001.png",
+          "status": "replaced",
+          "reason": "三盆番茄果实数量漂移"
+        },
+        {
+          "version": "v002",
+          "mode": "edit",
+          "actual_prompt": "历史返修：Image 1 为编辑目标；只校正门边三盆番茄，从画面左到右恰好 3、4、5 颗红果；保持三人、棚内布局、构图和光线不变。",
+          "reference_ids": [
+            "SHOT-010-v001",
+            "C04"
+          ],
+          "output": "assets/keyframes/SHOT-010.png",
+          "status": "selected",
+          "reason": "定向返修后硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-010.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-011",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚桌边，深蓝黑高马尾红橙发束的朱鸢俯身靠近，压低声音、眉头认真；娇小绿发构造体青衣端着深绿保温杯，神态平静含笑。双人近景，冷白灯，黑色手机位于两人之间。无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C02-涉案手机.png",
+          "role": "锁定黑色厚边手机外壳和亮灭状态"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚桌边，深蓝黑高马尾红橙发束的朱鸢俯身靠近，压低声音、眉头认真；娇小绿发构造体青衣端着深绿保温杯，神态平静含笑。双人近景，冷白灯，黑色手机位于两人之间。无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A01",
+            "A02",
+            "B01",
+            "C02",
+            "C06"
+          ],
+          "output": "assets/keyframes/SHOT-011.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-011.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-012",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。朱鸢与青衣面部双人特写，朱鸢琥珀眼疑惑追问，青衣绿色眼睛从容直视镜头外的手机，嘴角极轻上扬；背景虚化为摄影棚冷白灯与红色录制灯，保温杯杯沿在画面下方。无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。朱鸢与青衣面部双人特写，朱鸢琥珀眼疑惑追问，青衣绿色眼睛从容直视镜头外的手机，嘴角极轻上扬；背景虚化为摄影棚冷白灯与红色录制灯，保温杯杯沿在画面下方。无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A01",
+            "A02",
+            "B01",
+            "C06"
+          ],
+          "output": "assets/keyframes/SHOT-012.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-012.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-013",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，摄影棚桌面俯拍近景。青衣带机械关节的双手按亮黑色手机录音图标，同时把灰线占位的废剧本塞进带空白红色色带的牛皮纸信封；深绿保温杯在右上角，背景虚化可见三盆番茄。冷白灯，道具数量准确，所有界面与纸张无可读文字，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C02-涉案手机.png",
+          "role": "锁定黑色厚边手机外壳和亮灭状态"
+        },
+        {
+          "id": "C03",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C03-牛皮纸信封与废剧本.png",
+          "role": "锁定信封红条、开合与废剧本散页状态"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，摄影棚桌面俯拍近景。青衣带机械关节的双手按亮黑色手机录音图标，同时把灰线占位的废剧本塞进带空白红色色带的牛皮纸信封；深绿保温杯在右上角，背景虚化可见三盆番茄。冷白灯，道具数量准确，所有界面与纸张无可读文字，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A02",
+            "B01",
+            "C02",
+            "C03",
+            "C06"
+          ],
+          "output": "assets/keyframes/SHOT-013.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-013.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-014",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚金属门口中景，门内正好三盆塑料番茄等距摆放；灰白猫耳赛斯穿黑外套、墨镜、假金链打开门，门外四十岁偏瘦取款人戴深灰软帽、炭灰夹克和黑手套，先低头数花盆再抬眼扫金链。冷白室内光与走廊偏暗光对比。无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C04-三盆塑料番茄植株.png",
+          "role": "锁定三盆番茄造型和从左到右 3/4/5 颗果实"
+        },
+        {
+          "id": "SHOT-014-v001",
+          "path": "assets/keyframes/candidates/SHOT-014/v001.png",
+          "role": "返修前首稿编辑目标"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚金属门口中景，门内正好三盆塑料番茄等距摆放；灰白猫耳赛斯穿黑外套、墨镜、假金链打开门，门外四十岁偏瘦取款人戴深灰软帽、炭灰夹克和黑手套，先低头数花盆再抬眼扫金链。冷白室内光与走廊偏暗光对比。无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A04",
+            "B01",
+            "C04"
+          ],
+          "output": "assets/keyframes/candidates/SHOT-014/v001.png",
+          "status": "replaced",
+          "reason": "三盆番茄果实数量漂移"
+        },
+        {
+          "version": "v002",
+          "mode": "edit",
+          "actual_prompt": "历史返修：Image 1 为编辑目标；只校正门口三盆番茄，从画面左到右恰好 3、4、5 颗红果；保持赛斯、取款人、门口构图和光线不变。",
+          "reference_ids": [
+            "SHOT-014-v001",
+            "C04"
+          ],
+          "output": "assets/keyframes/SHOT-014.png",
+          "status": "selected",
+          "reason": "定向返修后硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-014.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-015",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚门口双人中近景，左侧取款人深灰软帽和炭灰夹克，压低身体、黑手套朝内摊手索要；右侧灰白猫耳赛斯戴墨镜假金链，礼貌侧头、猫耳微竖，表情真诚困惑。三盆番茄在画面下缘，冷白灯。无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C04-三盆塑料番茄植株.png",
+          "role": "锁定三盆番茄造型和从左到右 3/4/5 颗果实"
+        },
+        {
+          "id": "SHOT-015-v001",
+          "path": "assets/keyframes/candidates/SHOT-015/v001.png",
+          "role": "返修前首稿编辑目标"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚门口双人中近景，左侧取款人深灰软帽和炭灰夹克，压低身体、黑手套朝内摊手索要；右侧灰白猫耳赛斯戴墨镜假金链，礼貌侧头、猫耳微竖，表情真诚困惑。三盆番茄在画面下缘，冷白灯。无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A04",
+            "B01",
+            "C04"
+          ],
+          "output": "assets/keyframes/candidates/SHOT-015/v001.png",
+          "status": "replaced",
+          "reason": "三盆番茄果实数量漂移"
+        },
+        {
+          "version": "v002",
+          "mode": "edit",
+          "actual_prompt": "历史返修：Image 1 为编辑目标；只校正画面下缘三盆番茄，从画面左到右恰好 3、4、5 颗红果；保持赛斯、取款人、构图和光线不变。",
+          "reference_ids": [
+            "SHOT-015-v001",
+            "C04"
+          ],
+          "output": "assets/keyframes/SHOT-015.png",
+          "status": "selected",
+          "reason": "定向返修后硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-015.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-016",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚中景，偏瘦取款人从灰白猫耳赛斯肩边挤过，身体朝右前方长桌倾斜，黑手套抓住带空白红色色带的牛皮纸信封；赛斯回身让路，墨镜和假金链清楚。向右运动构图，沙发与摄影机在背景，冷白棚灯。信封无字，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C03",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C03-牛皮纸信封与废剧本.png",
+          "role": "锁定信封红条、开合与废剧本散页状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。日间摄影棚中景，偏瘦取款人从灰白猫耳赛斯肩边挤过，身体朝右前方长桌倾斜，黑手套抓住带空白红色色带的牛皮纸信封；赛斯回身让路，墨镜和假金链清楚。向右运动构图，沙发与摄影机在背景，冷白棚灯。信封无字，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A04",
+            "B01",
+            "C03"
+          ],
+          "output": "assets/keyframes/SHOT-016.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-016.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-017",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚布景区双人中景，灰白猫耳赛斯穿骗子戏服认真举起空白提示牌，取款人夹着牛皮纸信封、不耐烦挥手打断，黑手套和深灰软帽清楚；长桌与道具沙发在背景，冷白棚灯。提示牌和信封均无可读文字，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C01-双面诈骗话术提示牌.png",
+          "role": "锁定双面提示牌几何、正反状态和空白版式"
+        },
+        {
+          "id": "C03",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C03-牛皮纸信封与废剧本.png",
+          "role": "锁定信封红条、开合与废剧本散页状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚布景区双人中景，灰白猫耳赛斯穿骗子戏服认真举起空白提示牌，取款人夹着牛皮纸信封、不耐烦挥手打断，黑手套和深灰软帽清楚；长桌与道具沙发在背景，冷白棚灯。提示牌和信封均无可读文字，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A04",
+            "B01",
+            "C01",
+            "C03"
+          ],
+          "output": "assets/keyframes/SHOT-017.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-017.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-018",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。双人近景，前景灰白猫耳赛斯摘下一点墨镜，紫色眼睛严肃补充规则；后景取款人抱着信封翻白眼，嘴角不耐烦，深灰软帽与黑手套清楚。摄影棚背景虚化，红色录制灯位于远景。冷白光，信封无字，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C03",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C03-牛皮纸信封与废剧本.png",
+          "role": "锁定信封红条、开合与废剧本散页状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。双人近景，前景灰白猫耳赛斯摘下一点墨镜，紫色眼睛严肃补充规则；后景取款人抱着信封翻白眼，嘴角不耐烦，深灰软帽与黑手套清楚。摄影棚背景虚化，红色录制灯位于远景。冷白光，信封无字，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A04",
+            "B01",
+            "C03"
+          ],
+          "output": "assets/keyframes/SHOT-018.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-018.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-019",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚三人中景，深蓝黑高马尾红橙发束的朱鸢从右侧摄影灯后切入，左手按住取款人伸向镜头的手腕；取款人另一手抱紧牛皮纸信封，神情急躁；灰白猫耳赛斯在左后方困惑看着。强透视前推构图，冷白灯与红录制灯。无武器、无过度暴力、无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C03",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C03-牛皮纸信封与废剧本.png",
+          "role": "锁定信封红条、开合与废剧本散页状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。摄影棚三人中景，深蓝黑高马尾红橙发束的朱鸢从右侧摄影灯后切入，左手按住取款人伸向镜头的手腕；取款人另一手抱紧牛皮纸信封，神情急躁；灰白猫耳赛斯在左后方困惑看着。强透视前推构图，冷白灯与红录制灯。无武器、无过度暴力、无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A01",
+            "A04",
+            "A03-D",
+            "B01",
+            "C03"
+          ],
+          "output": "assets/keyframes/SHOT-019.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-019.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-020",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。前景灰白猫耳赛斯摘下墨镜回头看，紫色眼睛震惊；背景绿发双束构造体青衣坐在桌边，把深绿保温杯稳稳压向桌面作为信号；画面右侧取款人抱信封僵住。反应近景，冷白灯，三人视线相连。无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。前景灰白猫耳赛斯摘下墨镜回头看，紫色眼睛震惊；背景绿发双束构造体青衣坐在桌边，把深绿保温杯稳稳压向桌面作为信号；画面右侧取款人抱信封僵住。反应近景，冷白灯，三人视线相连。无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A02",
+            "A04",
+            "B01",
+            "C06"
+          ],
+          "output": "assets/keyframes/SHOT-020.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-020.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-021",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。取款人扯着牛皮纸信封向左转身逃跑，深蓝黑高马尾红橙发束的朱鸢从右侧追上，一手亮出无文字证件色块，一手精准扣住手腕，把人引向低矮道具沙发；动作中景，摄影机红灯在背景。无武器、无血腥、人体结构清楚，无文字无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "B01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B01-日间反诈宣传摄影棚.png",
+          "role": "锁定日间摄影棚门、桌、沙发、摄影机和监视器布局"
+        },
+        {
+          "id": "C03",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C03-牛皮纸信封与废剧本.png",
+          "role": "锁定信封红条、开合与废剧本散页状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。取款人扯着牛皮纸信封向左转身逃跑，深蓝黑高马尾红橙发束的朱鸢从右侧追上，一手亮出无文字证件色块，一手精准扣住手腕，把人引向低矮道具沙发；动作中景，摄影机红灯在背景。无武器、无血腥、人体结构清楚，无文字无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A01",
+            "A04",
+            "B01",
+            "C03"
+          ],
+          "output": "assets/keyframes/SHOT-021.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-021.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-022",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。低机位中景，朱鸢控制取款人靠在道具沙发边，动作规范无血腥；牛皮纸信封从取款人手中落下，灰线占位的废剧本散在地面，空白红色色带朝上；绿发青衣捧杯站后方，猫耳赛斯仍穿骗子服装愣住。冷白棚灯，摄影机红灯亮。无可读文字，无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "A04",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A04-取款人-三视图.png",
+          "role": "锁定取款人软帽、夹克、黑手套和体型"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "C03",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C03-牛皮纸信封与废剧本.png",
+          "role": "锁定信封红条、开合与废剧本散页状态"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画。低机位中景，朱鸢控制取款人靠在道具沙发边，动作规范无血腥；牛皮纸信封从取款人手中落下，灰线占位的废剧本散在地面，空白红色色带朝上；绿发青衣捧杯站后方，猫耳赛斯仍穿骗子服装愣住。冷白棚灯，摄影机红灯亮。无可读文字，无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A01",
+            "A04",
+            "A02",
+            "A03-D",
+            "C03"
+          ],
+          "output": "assets/keyframes/SHOT-022.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-022.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-023",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，夜间摄影棚监视器区。前景宽屏监视器显示无文字的抓捕画面色块，短棕发宣传科人员坐在键盘前；绿发青衣捧保温杯、灰白猫耳赛斯穿骗子戏服站在两侧；远景深蓝黑高马尾朱鸢推门进入。蓝色屏光与橙色指示灯对比，过肩中景。屏幕无可读文字，无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A01",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A01-朱鸢-三视图.png",
+          "role": "锁定朱鸢身份、发型、制服和体型"
+        },
+        {
+          "id": "B02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B02-夜间监视器区.png",
+          "role": "锁定夜间监视器区布局与蓝色屏光"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，夜间摄影棚监视器区。前景宽屏监视器显示无文字的抓捕画面色块，短棕发宣传科人员坐在键盘前；绿发青衣捧保温杯、灰白猫耳赛斯穿骗子戏服站在两侧；远景深蓝黑高马尾朱鸢推门进入。蓝色屏光与橙色指示灯对比，过肩中景。屏幕无可读文字，无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A05",
+            "A02",
+            "A03-D",
+            "A01",
+            "B02"
+          ],
+          "output": "assets/keyframes/SHOT-023.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-023.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-024",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，夜间监视器蓝光。画面左侧监视器有三条空白身份条版式和无文字人物缩略图；右侧灰白猫耳赛斯仍戴假金链、摘下墨镜指向屏幕，表情委屈；绿发青衣捧深绿保温杯平静看他。双人反应近景，橙色设备灯点缀。屏幕不生成文字，无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "B02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B02-夜间监视器区.png",
+          "role": "锁定夜间监视器区布局与蓝色屏光"
+        },
+        {
+          "id": "C06",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C06-青衣保温杯.png",
+          "role": "锁定深绿色保温杯、杯盖和开合状态"
+        },
+        {
+          "id": "C05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C05-摄影机与监视器.png",
+          "role": "锁定摄影机、监视器和空白界面几何"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，夜间监视器蓝光。画面左侧监视器有三条空白身份条版式和无文字人物缩略图；右侧灰白猫耳赛斯仍戴假金链、摘下墨镜指向屏幕，表情委屈；绿发青衣捧深绿保温杯平静看他。双人反应近景，橙色设备灯点缀。屏幕不生成文字，无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A02",
+            "B02",
+            "C06",
+            "C05"
+          ],
+          "output": "assets/keyframes/SHOT-024.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-024.png",
+      "status": "selected"
+    },
+    {
+      "id": "SHOT-025",
+      "source_image_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，夜间监视器区。前景灰白猫耳赛斯穿黑外套假金链，指着屏幕张口抗议；中景短棕发宣传科人员按下键盘回车；后景绿发青衣举杯从容旁观。监视器上新增一条宽空白字幕栏，供后期叠加最终笑点。蓝色屏光照脸，漫画式喜剧定格。无可读文字，无字幕无水印无logo。",
+      "references": [
+        {
+          "id": "A03-D",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A03-D-赛斯骗子戏服-三视图.png",
+          "role": "锁定赛斯身份、猫耳尾巴、黑外套、墨镜和假金链"
+        },
+        {
+          "id": "A02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A02-青衣-三视图.png",
+          "role": "锁定青衣身份、双束发、珠饰、机械关节和制服"
+        },
+        {
+          "id": "A05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\characters\\A05-宣传科人员-三视图.png",
+          "role": "锁定宣传科人员身份、单耳耳机和摄影马甲"
+        },
+        {
+          "id": "B02",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\scenes\\B02-夜间监视器区.png",
+          "role": "锁定夜间监视器区布局与蓝色屏光"
+        },
+        {
+          "id": "C05",
+          "path": "D:\\workspace\\ai-novel\\任务\\storyboard-assets\\t-20261201-171943-4b74ae1b\\results\\特别行动组禁止说实话-视觉素材\\assets\\props\\C05-摄影机与监视器.png",
+          "role": "锁定摄影机、监视器和空白界面几何"
+        }
+      ],
+      "attempts": [
+        {
+          "version": "v001",
+          "mode": "generate",
+          "actual_prompt": "横屏16:9，都市科幻二次元赛璐璐动画，夜间监视器区。前景灰白猫耳赛斯穿黑外套假金链，指着屏幕张口抗议；中景短棕发宣传科人员按下键盘回车；后景绿发青衣举杯从容旁观。监视器上新增一条宽空白字幕栏，供后期叠加最终笑点。蓝色屏光照脸，漫画式喜剧定格。无可读文字，无字幕无水印无logo。 归档重建的实际生成约束：16:9 动画关键帧；严格参考绑定资产；恰好保留本镜人物和连续性道具；无可读文字、无字幕、无 logo、无水印。",
+          "reference_ids": [
+            "A03-D",
+            "A02",
+            "A05",
+            "B02",
+            "C05"
+          ],
+          "output": "assets/keyframes/SHOT-025.png",
+          "status": "selected",
+          "reason": "首稿硬项通过"
+        }
+      ],
+      "selected_file": "assets/keyframes/SHOT-025.png",
+      "status": "selected"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-122033-ce7489d8",
+  "title": "今天也值得庆祝 · 横屏漫剧改编",
+  "scene_id": "manju",
+  "created_at": "2026-12-01T12:20:33+00:00",
+  "updated_at": "2026-12-01T13:40:49+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-漫剧剧本/project-brief.md",
+      "note": "作者定案为完整改编、单集约2分钟、横屏、喜七成与姐妹温情三成，采用三场推荐方案。",
+      "updated_at": "2026-12-01T12:21:29+00:00"
+    },
+    "source": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-漫剧剧本/source-note.md",
+      "note": "已读取全文三节并记录因果链、必留高光、内心转表演和原文指纹。",
+      "updated_at": "2026-12-01T12:21:30+00:00"
+    },
+    "contract": {
+      "status": "completed",
+      "note": "作者已锁定故事脊柱、人物声音和事实约束。",
+      "updated_at": "2026-12-01T12:23:08+00:00",
+      "output": "results/今天也值得庆祝-漫剧剧本/story-spine.md"
+    },
+    "cutting": {
+      "status": "completed",
+      "note": "作者已确认单集三场切集方案。",
+      "updated_at": "2026-12-01T12:29:40+00:00",
+      "output": "results/今天也值得庆祝-漫剧剧本/cutting-table.md"
+    },
+    "outline": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-漫剧剧本/outline/ep-01.json",
+      "note": "单集契约卡完成并通过JSON解析。",
+      "updated_at": "2026-12-01T12:29:41+00:00"
+    },
+    "draft": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-漫剧剧本/ep-01.md",
+      "note": "横屏两分钟三场剧本完成。",
+      "updated_at": "2026-12-01T12:29:41+00:00"
+    },
+    "self-check": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-漫剧剧本/审核/1-format-report.md",
+      "note": "M01-M17全部通过，F01与F02落入合格带。",
+      "updated_at": "2026-12-01T12:29:41+00:00"
+    },
+    "revision": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-漫剧剧本/审核/revision-notes.md",
+      "note": "完成因果、转向、表演、具体性、声口与快扫六遍修订。",
+      "updated_at": "2026-12-01T12:29:41+00:00"
+    },
+    "audit": {
+      "status": "completed",
+      "output": "results/今天也值得庆祝-漫剧剧本/审核/review-ep-01.md",
+      "note": "三层审核PASS，加权总分4.6。",
+      "updated_at": "2026-12-01T12:29:41+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/剧本交付记录.md",
+      "note": "剧本已交付；新增13镜横屏AI分镜HTML，含人物三视图、场景道具资产、生图提示词与Seedance 2.0视频提示词。",
+      "updated_at": "2026-12-01T13:40:49+00:00"
+    }
+  },
+  "work_id": "短篇/今天也值得庆祝"
+}
