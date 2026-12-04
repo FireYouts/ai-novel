@@ -1,0 +1,2034 @@
+{
+  "schema_version": 1,
+  "timeline_kind": "planning",
+  "groups": [
+    {
+      "id": "LTX-01",
+      "title": "反诈片开机与台词穿帮",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-001",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-001.png"
+        },
+        {
+          "shot_id": "SHOT-002",
+          "start_frame": 72,
+          "frame_count": 96,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-002.png"
+        },
+        {
+          "shot_id": "SHOT-003",
+          "start_frame": 168,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-003.png"
+        },
+        {
+          "shot_id": "SHOT-004",
+          "start_frame": 240,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-004.png"
+        },
+        {
+          "shot_id": "SHOT-005",
+          "start_frame": 312,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-005.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "横屏日间摄影棚，采用干净细线、柔和数字赛璐璐阴影和低饱和暖灰色调，右上冷白棚灯勾出桌沿和三脚架。灰白隔音墙、左侧金属门、道具沙发、长桌及后方监视器保持原位。赛斯保留灰白猫耳和尾巴、黑外套、墨镜与假金链；短棕发宣传科人员穿灰蓝摄影马甲。双面牌只有空白区与红黑色块，保留克制的喜剧反应。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-001",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "大全景从布景与三脚架入画，短推后停。赛斯在布景桌前将提示牌抬到胸口，摄影机的红色录制灯亮起后保持常亮。"
+            },
+            {
+              "shot_id": "SHOT-002",
+              "start_frame": 72,
+              "frame_count": 96,
+              "prompt": "固定中近景。赛斯双手稳住胸前空白牌，隔着墨镜正对摄影机，一本正经念台词；句末嘴唇合上，目光和牌面都留在镜头方向。 按普通话台词的节奏做自然口型，后期配音台词为「请把存款转入安全账户。」"
+            },
+            {
+              "shot_id": "SHOT-003",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "锁定牌面和黑手套特写。赛斯手指一转，迅速把手里的同一块短柄牌翻到红色警示面；牌面朝摄影机定住，双手仍握着。 保留现场音：提示牌翻面声。"
+            },
+            {
+              "shot_id": "SHOT-004",
+              "start_frame": 240,
+              "frame_count": 72,
+              "prompt": "脸部近景小幅推近。赛斯把墨镜往鼻梁下方挪一点，露出紫眼直视摄影机，严肃纠正上一句。结尾墨镜留在鼻梁下方，眼神稳住。 按普通话台词的节奏做自然口型，后期配音台词为「正规治安官绝不会这么做。」"
+            },
+            {
+              "shot_id": "SHOT-005",
+              "start_frame": 312,
+              "frame_count": 48,
+              "prompt": "固定控制台插入近景。宣传科人员低头把单耳监听耳机放到台面，手松开耳机离开画面中心，耳机安稳贴着控制台。 保留现场音：耳机落桌声。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "大全景从布景与三脚架入画，短推后停。赛斯在布景桌前将提示牌抬到胸口，摄影机的红色录制灯亮起后保持常亮。",
+          "固定中近景。赛斯双手稳住胸前空白牌，隔着墨镜正对摄影机，一本正经念台词；句末嘴唇合上，目光和牌面都留在镜头方向。 按普通话台词的节奏做自然口型，后期配音台词为「请把存款转入安全账户。」",
+          "锁定牌面和黑手套特写。赛斯手指一转，迅速把手里的同一块短柄牌翻到红色警示面；牌面朝摄影机定住，双手仍握着。 保留现场音：提示牌翻面声。",
+          "脸部近景小幅推近。赛斯把墨镜往鼻梁下方挪一点，露出紫眼直视摄影机，严肃纠正上一句。结尾墨镜留在鼻梁下方，眼神稳住。 按普通话台词的节奏做自然口型，后期配音台词为「正规治安官绝不会这么做。」",
+          "固定控制台插入近景。宣传科人员低头把单耳监听耳机放到台面，手松开耳机离开画面中心，耳机安稳贴着控制台。 保留现场音：耳机落桌声。"
+        ],
+        "segment_lengths": [
+          72,
+          96,
+          72,
+          72,
+          48
+        ],
+        "max_frames": 360,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "A widescreen daytime soundstage with fine linework, soft cel shading and muted warm grays. Cool white light from the upper right catches the table edge and tripod. Keep the pale acoustic walls, metal door at left, prop sofa, long table and rear monitor in place. Seth keeps his silver-white cat ears and tail, black coat, dark glasses and imitation gold chain. The short brown-haired publicity crew member wears a blue-gray utility vest. Cue-card faces carry blank areas and red and black graphics. Keep the comedy understated. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-001",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "Start wide on the set and tripod, then make a short push and stop. Seth raises the cue card to chest height beside the prop table. The camera’s red tally light comes on and stays lit."
+            },
+            {
+              "shot_id": "SHOT-002",
+              "start_frame": 72,
+              "frame_count": 96,
+              "prompt": "Locked medium close-up. Seth steadies the blank card against his chest and delivers his line dead straight to the camera through dark glasses. His mouth closes at the end while his gaze and card remain facing the lens. Shape natural lip movements to the Mandarin line for dubbing in post: “请把存款转入安全账户。”"
+            },
+            {
+              "shot_id": "SHOT-003",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "Lock on the card and black gloves. Seth twists his fingers to flip the same short-handled card to its red warning side, then holds it facing the camera with both hands still on it. Retain the location sound: soft flip of the cue card."
+            },
+            {
+              "shot_id": "SHOT-004",
+              "start_frame": 240,
+              "frame_count": 72,
+              "prompt": "Ease into a close-up of Seth’s face. He nudges his sunglasses lower on his nose, revealing violet eyes that look straight into the lens as he earnestly corrects the line. The glasses stay lowered and his gaze holds. Shape natural lip movements to the Mandarin line for dubbing in post: “正规治安官绝不会这么做。”"
+            },
+            {
+              "shot_id": "SHOT-005",
+              "start_frame": 312,
+              "frame_count": 48,
+              "prompt": "Locked console insert. The publicity crew member looks down and sets the single-ear headset on the console. The hand lets go and clears the center of frame, leaving the headset resting on the surface. Retain the location sound: a soft tap as the headset meets the console."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Start wide on the set and tripod, then make a short push and stop. Seth raises the cue card to chest height beside the prop table. The camera’s red tally light comes on and stays lit.",
+          "Locked medium close-up. Seth steadies the blank card against his chest and delivers his line dead straight to the camera through dark glasses. His mouth closes at the end while his gaze and card remain facing the lens. Shape natural lip movements to the Mandarin line for dubbing in post: “请把存款转入安全账户。”",
+          "Lock on the card and black gloves. Seth twists his fingers to flip the same short-handled card to its red warning side, then holds it facing the camera with both hands still on it. Retain the location sound: soft flip of the cue card.",
+          "Ease into a close-up of Seth’s face. He nudges his sunglasses lower on his nose, revealing violet eyes that look straight into the lens as he earnestly corrects the line. The glasses stay lowered and his gaze holds. Shape natural lip movements to the Mandarin line for dubbing in post: “正规治安官绝不会这么做。”",
+          "Locked console insert. The publicity crew member looks down and sets the single-ear headset on the console. The hand lets go and clears the center of frame, leaving the headset resting on the surface. Retain the location sound: a soft tap as the headset meets the console."
+        ],
+        "segment_lengths": [
+          72,
+          96,
+          72,
+          72,
+          48
+        ],
+        "max_frames": 360,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-02",
+      "title": "补程序与片场反应",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-006",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-006.png"
+        },
+        {
+          "shot_id": "SHOT-007",
+          "start_frame": 72,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-007.png"
+        },
+        {
+          "shot_id": "SHOT-008",
+          "start_frame": 120,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-008.png"
+        },
+        {
+          "shot_id": "SHOT-009",
+          "start_frame": 192,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-009.png"
+        },
+        {
+          "shot_id": "SHOT-010",
+          "start_frame": 240,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-010.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "同一摄影棚采用平视过肩、单人近景和手势插入，维持布景桌和右侧摄影机的距离与轴线。场灯冷白，暖灰底色上以深蓝制服、朱鸢的红橙发束和赛斯的假金链区分主体。保留三人的原衣着和身形，画内人物各一人，牌面及设备界面留白。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-006",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "固定过宣传科人员肩头取景。从肩侧越过摄影机，看见赛斯还举着牌。短棕发工作人员把目光落在赛斯脸上说话；赛斯握牌闭口，保持原站位。 按普通话台词的节奏做自然口型，后期配音台词为「赛斯，你演的是诈骗犯。」"
+            },
+            {
+              "shot_id": "SHOT-007",
+              "start_frame": 72,
+              "frame_count": 48,
+              "prompt": "剪入固定反应近景。朱鸢手从画面边缘抬入，红橙色发束垂在额前，眉头微收。她向画外宣传科人员补充意见，手停在肩侧。 按普通话台词的节奏做自然口型，后期配音台词为「他的流程也不完整。」"
+            },
+            {
+              "shot_id": "SHOT-008",
+              "start_frame": 120,
+              "frame_count": 72,
+              "prompt": "固定胸像近景。朱鸢望向画外宣传科人员，戴手套的手随着每一项程序缺漏逐根竖起手指，最后三根分开并停住。 按普通话台词的节奏做自然口型，后期配音台词为「没有警号、案号、文书。」"
+            },
+            {
+              "shot_id": "SHOT-009",
+              "start_frame": 192,
+              "frame_count": 48,
+              "prompt": "固定极近景把焦点落在朱鸢的手套指节上，面部和摄影棚退入浅焦。三根手指保持分开，只有很轻的手腕调整，计数姿态清楚停住。"
+            },
+            {
+              "shot_id": "SHOT-010",
+              "start_frame": 240,
+              "frame_count": 48,
+              "prompt": "宣传科人员的近景短促后拉，带出向身侧摊开的双手。宣传科人员对画外的朱鸢、赛斯加重语气，最后手掌停在身侧，视线留在两人的方向。 按普通话台词的节奏做自然口型，后期配音台词为「假的不用这么完整！」"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定过宣传科人员肩头取景。从肩侧越过摄影机，看见赛斯还举着牌。短棕发工作人员把目光落在赛斯脸上说话；赛斯握牌闭口，保持原站位。 按普通话台词的节奏做自然口型，后期配音台词为「赛斯，你演的是诈骗犯。」",
+          "剪入固定反应近景。朱鸢手从画面边缘抬入，红橙色发束垂在额前，眉头微收。她向画外宣传科人员补充意见，手停在肩侧。 按普通话台词的节奏做自然口型，后期配音台词为「他的流程也不完整。」",
+          "固定胸像近景。朱鸢望向画外宣传科人员，戴手套的手随着每一项程序缺漏逐根竖起手指，最后三根分开并停住。 按普通话台词的节奏做自然口型，后期配音台词为「没有警号、案号、文书。」",
+          "固定极近景把焦点落在朱鸢的手套指节上，面部和摄影棚退入浅焦。三根手指保持分开，只有很轻的手腕调整，计数姿态清楚停住。",
+          "宣传科人员的近景短促后拉，带出向身侧摊开的双手。宣传科人员对画外的朱鸢、赛斯加重语气，最后手掌停在身侧，视线留在两人的方向。 按普通话台词的节奏做自然口型，后期配音台词为「假的不用这么完整！」"
+        ],
+        "segment_lengths": [
+          72,
+          48,
+          72,
+          48,
+          48
+        ],
+        "max_frames": 288,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Use eye-level over-the-shoulders, close-ups and a hand insert on the same soundstage, preserving the axis and distance between the prop table and camera at right. Cool white studio lighting falls over muted warm grays. Zhu Yuan’s dark blue uniform and red-orange hair streak, and Seth’s imitation gold chain, distinguish the subjects. Keep established outfits and proportions, one instance of each onscreen character, and blank cue cards and displays. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-006",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "Lock the shot over the publicity crew member’s shoulder, past the camera to Seth still holding his card. The short brown-haired crew member looks at Seth’s face and speaks. Seth stays in place with his card up and lips closed. Shape natural lip movements to the Mandarin line for dubbing in post: “赛斯，你演的是诈骗犯。”"
+            },
+            {
+              "shot_id": "SHOT-007",
+              "start_frame": 72,
+              "frame_count": 48,
+              "prompt": "Cut into a locked reaction close-up. Zhu Yuan’s hand rises in from the edge of frame as her brow tightens beneath her red-orange fringe. She addresses the publicity crew member offscreen and holds her hand at shoulder level. Shape natural lip movements to the Mandarin line for dubbing in post: “他的流程也不完整。”"
+            },
+            {
+              "shot_id": "SHOT-008",
+              "start_frame": 120,
+              "frame_count": 72,
+              "prompt": "Locked chest-up shot. Zhu Yuan looks toward the offscreen crew member and raises one gloved finger for each missing procedure, ending with three distinct fingers held apart. Shape natural lip movements to the Mandarin line for dubbing in post: “没有警号、案号、文书。”"
+            },
+            {
+              "shot_id": "SHOT-009",
+              "start_frame": 192,
+              "frame_count": 48,
+              "prompt": "In a locked extreme close-up, hold focus on the joints of Zhu Yuan’s glove with her face and the studio falling soft. Three fingers stay spread through one small wrist adjustment, then settle in a clear counting pose."
+            },
+            {
+              "shot_id": "SHOT-010",
+              "start_frame": 240,
+              "frame_count": 48,
+              "prompt": "Pull back briskly from the publicity crew member’s close-up to reveal both palms opening to the sides. The crew member addresses Zhu Yuan and Seth offscreen with a sharper delivery, then holds the open palms and gaze in their direction. Shape natural lip movements to the Mandarin line for dubbing in post: “假的不用这么完整！”"
+            }
+          ]
+        },
+        "local_prompts": [
+          "Lock the shot over the publicity crew member’s shoulder, past the camera to Seth still holding his card. The short brown-haired crew member looks at Seth’s face and speaks. Seth stays in place with his card up and lips closed. Shape natural lip movements to the Mandarin line for dubbing in post: “赛斯，你演的是诈骗犯。”",
+          "Cut into a locked reaction close-up. Zhu Yuan’s hand rises in from the edge of frame as her brow tightens beneath her red-orange fringe. She addresses the publicity crew member offscreen and holds her hand at shoulder level. Shape natural lip movements to the Mandarin line for dubbing in post: “他的流程也不完整。”",
+          "Locked chest-up shot. Zhu Yuan looks toward the offscreen crew member and raises one gloved finger for each missing procedure, ending with three distinct fingers held apart. Shape natural lip movements to the Mandarin line for dubbing in post: “没有警号、案号、文书。”",
+          "In a locked extreme close-up, hold focus on the joints of Zhu Yuan’s glove with her face and the studio falling soft. Three fingers stay spread through one small wrist adjustment, then settle in a clear counting pose.",
+          "Pull back briskly from the publicity crew member’s close-up to reveal both palms opening to the sides. The crew member addresses Zhu Yuan and Seth offscreen with a sharper delivery, then holds the open palms and gaze in their direction. Shape natural lip movements to the Mandarin line for dubbing in post: “假的不用这么完整！”"
+        ],
+        "segment_lengths": [
+          72,
+          48,
+          72,
+          48,
+          48
+        ],
+        "max_frames": 288,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-03",
+      "title": "青衣评点与场记板合拢",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-011",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-011.png"
+        },
+        {
+          "shot_id": "SHOT-012",
+          "start_frame": 72,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-012.png"
+        },
+        {
+          "shot_id": "SHOT-013",
+          "start_frame": 144,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-013.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "冷白棚灯下保留灰色道具沙发、长桌和深色摄影机的固定位置，使用柔和赛璐璐阴影和小幅动作处理停顿。青衣的深绿双束长发、珠饰、机械关节和深绿保温杯保持一致；赛斯仍穿骗子戏服，朱鸢仍穿深蓝制服。场记板保留空白面。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-011",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "固定单人近景，青衣坐在沙发上稳稳端杯，目光先扫向画外赛斯，再移向朱鸢。她语气从容，句末杯身不晃，眼神停在两人的方向之间。 按普通话台词的节奏做自然口型，后期配音台词为「一个不肯骗，一个不肯被骗。」"
+            },
+            {
+              "shot_id": "SHOT-012",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "固定双人中景。左边赛斯还举着牌，右边朱鸢慢慢放下计数的手。二人闭口交换一个短促的眼神，末尾保持原站位和对视。"
+            },
+            {
+              "shot_id": "SHOT-013",
+              "start_frame": 144,
+              "frame_count": 48,
+              "prompt": "固定场记板近景。宣传科人员从桌边扣下空白场记板的黑白拍板，接触时一声清脆板响。句末场记板闭合，工作人员的手压在板边。 按普通话台词的节奏做自然口型，后期配音台词为「第十八条，作废。」。 保留现场音：场记板合拢声。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定单人近景，青衣坐在沙发上稳稳端杯，目光先扫向画外赛斯，再移向朱鸢。她语气从容，句末杯身不晃，眼神停在两人的方向之间。 按普通话台词的节奏做自然口型，后期配音台词为「一个不肯骗，一个不肯被骗。」",
+          "固定双人中景。左边赛斯还举着牌，右边朱鸢慢慢放下计数的手。二人闭口交换一个短促的眼神，末尾保持原站位和对视。",
+          "固定场记板近景。宣传科人员从桌边扣下空白场记板的黑白拍板，接触时一声清脆板响。句末场记板闭合，工作人员的手压在板边。 按普通话台词的节奏做自然口型，后期配音台词为「第十八条，作废。」。 保留现场音：场记板合拢声。"
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          48
+        ],
+        "max_frames": 192,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Keep the gray prop sofa, long table and dark camera in fixed positions under cool white studio lighting. Use soft cel shadows and small gestures to carry the pauses. Qingyi retains her dark green twin tails, bead ornaments, articulated joints and dark green thermos. Seth remains in his con-man costume and Zhu Yuan in her dark blue uniform. Leave the slate face blank. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-011",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "Locked solo close-up. Seated on the prop sofa, Qingyi holds her thermos steady and looks from Seth to Zhu Yuan, both offscreen. She delivers the line calmly, keeping the cup still and letting her gaze settle between them. Shape natural lip movements to the Mandarin line for dubbing in post: “一个不肯骗，一个不肯被骗。”"
+            },
+            {
+              "shot_id": "SHOT-012",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "Locked two-shot. Seth on frame left keeps the cue card raised while Zhu Yuan on frame right lowers her counting hand. They exchange a brief, silent look and hold their original positions and eyelines."
+            },
+            {
+              "shot_id": "SHOT-013",
+              "start_frame": 144,
+              "frame_count": 48,
+              "prompt": "Lock on the blank slate. The publicity crew member claps the striped hinged arm shut at the table with a sharp snap. The slate stays closed, with the crew member’s hand pressing its edge as the line ends. Shape natural lip movements to the Mandarin line for dubbing in post: “第十八条，作废。” Retain the location sound: a sharp clap of the slate."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked solo close-up. Seated on the prop sofa, Qingyi holds her thermos steady and looks from Seth to Zhu Yuan, both offscreen. She delivers the line calmly, keeping the cup still and letting her gaze settle between them. Shape natural lip movements to the Mandarin line for dubbing in post: “一个不肯骗，一个不肯被骗。”",
+          "Locked two-shot. Seth on frame left keeps the cue card raised while Zhu Yuan on frame right lowers her counting hand. They exchange a brief, silent look and hold their original positions and eyelines.",
+          "Lock on the blank slate. The publicity crew member claps the striped hinged arm shut at the table with a sharp snap. The slate stays closed, with the crew member’s hand pressing its edge as the line ends. Shape natural lip movements to the Mandarin line for dubbing in post: “第十八条，作废。” Retain the location sound: a sharp clap of the slate."
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          48
+        ],
+        "max_frames": 192,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-04",
+      "title": "来电与不停机手势",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-014",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-014.png"
+        },
+        {
+          "shot_id": "SHOT-015",
+          "start_frame": 72,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-015.png"
+        },
+        {
+          "shot_id": "SHOT-016",
+          "start_frame": 144,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-016.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "白天摄影棚内，金属台面的细长反光、灰沙发和亮红录制灯保持位置。黑色厚边手机只有抽象来电图标；当青衣入画，深绿长发、珠饰、可见机械关节和蓝黑制服与正式关键帧一致。把注意力从手机微震交给青衣压低的动作和绿色眼睛。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-014",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "固定极近特写。厚边黑手机贴在金属台面上轻震，屏幕亮出抽象来电图标。镜头结束时手机仍留在原处震动，图标保持亮起。 保留现场音：手机铃声。"
+            },
+            {
+              "shot_id": "SHOT-015",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "从手部缓慢上摇到青衣中景。她拿稳黑手机，另一只手朝前景摄影机抬起两根手指；镜头停在手机被握稳、两指朝摄影机示意的姿态。"
+            },
+            {
+              "shot_id": "SHOT-016",
+              "start_frame": 144,
+              "frame_count": 72,
+              "prompt": "青衣眼神近景微推。她握着手机越过屏幕望向红色录制灯，对现场众人低声说话。结尾绿色眼睛仍锁定红灯，嘴角克制。 按普通话台词的节奏做自然口型，后期配音台词为「先别停。会演的来了。」"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定极近特写。厚边黑手机贴在金属台面上轻震，屏幕亮出抽象来电图标。镜头结束时手机仍留在原处震动，图标保持亮起。 保留现场音：手机铃声。",
+          "从手部缓慢上摇到青衣中景。她拿稳黑手机，另一只手朝前景摄影机抬起两根手指；镜头停在手机被握稳、两指朝摄影机示意的姿态。",
+          "青衣眼神近景微推。她握着手机越过屏幕望向红色录制灯，对现场众人低声说话。结尾绿色眼睛仍锁定红灯，嘴角克制。 按普通话台词的节奏做自然口型，后期配音台词为「先别停。会演的来了。」"
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          72
+        ],
+        "max_frames": 216,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "On the daytime soundstage, keep the thin reflection across the metal table, the gray sofa and the red tally light in place. The rugged black phone shows a simple incoming-call icon. When Qingyi appears, preserve her dark green hair, beads, visible mechanical joints and blue-black uniform from the selected reference. Shift attention from the vibrating phone to her small gesture and green eyes. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-014",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "Locked extreme close-up of a rugged black phone vibrating lightly against the metal tabletop. The abstract incoming-call icon lights up. The phone is still vibrating in place and the icon remains lit at the end. Retain the location sound: the phone ringing."
+            },
+            {
+              "shot_id": "SHOT-015",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "Tilt slowly up from Qingyi’s hands into a medium shot. She settles the black phone in one hand and lifts two fingers toward the foreground camera with the other. End with a steady grip and the two fingers held toward the camera."
+            },
+            {
+              "shot_id": "SHOT-016",
+              "start_frame": 144,
+              "frame_count": 72,
+              "prompt": "Ease in on Qingyi’s eyes. Holding the phone, she looks past its screen to the red tally light and speaks quietly to the crew. Her green eyes stay on the light at the end and her expression remains measured. Shape natural lip movements to the Mandarin line for dubbing in post: “先别停。会演的来了。”"
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked extreme close-up of a rugged black phone vibrating lightly against the metal tabletop. The abstract incoming-call icon lights up. The phone is still vibrating in place and the icon remains lit at the end. Retain the location sound: the phone ringing.",
+          "Tilt slowly up from Qingyi’s hands into a medium shot. She settles the black phone in one hand and lifts two fingers toward the foreground camera with the other. End with a steady grip and the two fingers held toward the camera.",
+          "Ease in on Qingyi’s eyes. Holding the phone, she looks past its screen to the red tally light and speaks quietly to the crew. Her green eyes stay on the light at the end and her expression remains measured. Shape natural lip movements to the Mandarin line for dubbing in post: “先别停。会演的来了。”"
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          72
+        ],
+        "max_frames": 216,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-05",
+      "title": "免提试探与阻止举牌",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-017",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-017.png"
+        },
+        {
+          "shot_id": "SHOT-018",
+          "start_frame": 72,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-018.png"
+        },
+        {
+          "shot_id": "SHOT-019",
+          "start_frame": 120,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-019.png"
+        },
+        {
+          "shot_id": "SHOT-020",
+          "start_frame": 192,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-020.png"
+        },
+        {
+          "shot_id": "SHOT-021",
+          "start_frame": 264,
+          "frame_count": 96,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-021.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "同一日间冷白灯下，把青衣与免提手机锁在道具沙发和金属桌这一侧，赛斯和朱鸢保持另一侧既有站位。青衣的绿色长发、保温杯、机械关节，赛斯的猫耳、墨镜和金链及朱鸢的红橙发束保持稳定。提示牌红色警示面留空白文字区，口型只给当前画内的说话人。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-017",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "固定倾听近景。青衣在沙发边低眼看着手机录音区域，肩和双手不抢动作。电话男声来自免提，青衣全程闭口；结束时她仍看着亮着的通话界面。 后期从手机免提加入男声「账户有异常，别通知家人。」。 保留现场音：电话免提底噪。"
+            },
+            {
+              "shot_id": "SHOT-018",
+              "start_frame": 72,
+              "frame_count": 48,
+              "prompt": "固定近景。青衣把肩背压低、脸凑向手机，眼神放迟缓，借轻微口型表演无助老人。句末手机靠近她嘴边，弯背和无措的表情都留住。 按普通话台词的节奏做自然口型，后期配音台词为「哎呀，我不会转账。」"
+            },
+            {
+              "shot_id": "SHOT-019",
+              "start_frame": 120,
+              "frame_count": 72,
+              "prompt": "固定侧脸特写，黑手机在前景、青衣的侧脸在后。电话男声从免提传出，她收住表演，安静闭口，侧脸始终朝向手机。 后期从手机免提加入男声「我们可以指导。」。 保留现场音：电话免提底噪。"
+            },
+            {
+              "shot_id": "SHOT-020",
+              "start_frame": 192,
+              "frame_count": 72,
+              "prompt": "固定中景。穿黑外套的赛斯两手迅速抬起提示牌，猫耳随动作微竖。牌的红色警示面朝电话方向停在胸前，手和牌柄接触稳定。 保留现场音：纸牌轻响。"
+            },
+            {
+              "shot_id": "SHOT-021",
+              "start_frame": 264,
+              "frame_count": 96,
+              "prompt": "近景短促横移。赛斯在左，朱鸢从右边及时按住牌柄，截住抬牌动作。赛斯猫耳后压，二人闭口对视，朱鸢的手留在柄上。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定倾听近景。青衣在沙发边低眼看着手机录音区域，肩和双手不抢动作。电话男声来自免提，青衣全程闭口；结束时她仍看着亮着的通话界面。 后期从手机免提加入男声「账户有异常，别通知家人。」。 保留现场音：电话免提底噪。",
+          "固定近景。青衣把肩背压低、脸凑向手机，眼神放迟缓，借轻微口型表演无助老人。句末手机靠近她嘴边，弯背和无措的表情都留住。 按普通话台词的节奏做自然口型，后期配音台词为「哎呀，我不会转账。」",
+          "固定侧脸特写，黑手机在前景、青衣的侧脸在后。电话男声从免提传出，她收住表演，安静闭口，侧脸始终朝向手机。 后期从手机免提加入男声「我们可以指导。」。 保留现场音：电话免提底噪。",
+          "固定中景。穿黑外套的赛斯两手迅速抬起提示牌，猫耳随动作微竖。牌的红色警示面朝电话方向停在胸前，手和牌柄接触稳定。 保留现场音：纸牌轻响。",
+          "近景短促横移。赛斯在左，朱鸢从右边及时按住牌柄，截住抬牌动作。赛斯猫耳后压，二人闭口对视，朱鸢的手留在柄上。"
+        ],
+        "segment_lengths": [
+          72,
+          48,
+          72,
+          72,
+          96
+        ],
+        "max_frames": 360,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Use the same cool white daytime light. Keep Qingyi and the phone on speaker at the sofa and metal table, with Seth and Zhu Yuan in their established positions across the set. Preserve Qingyi’s green hair, thermos and mechanical joints, Seth’s cat ears, sunglasses and chain, and Zhu Yuan’s red-orange streak. The red warning face of the cue card has blank lettering areas. Only the current visible speaker moves their lips. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-017",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "Locked listening close-up. Qingyi lowers her eyes to the phone’s recording area beside the sofa, keeping her shoulders and hands still. The man is heard from the phone speaker while Qingyi keeps her mouth closed. End with her gaze on the active call screen. Add the male voice through the phone speaker in post: “账户有异常，别通知家人。” Retain the location sound: faint hiss from the speakerphone."
+            },
+            {
+              "shot_id": "SHOT-018",
+              "start_frame": 72,
+              "frame_count": 48,
+              "prompt": "Locked close-up. Qingyi folds her shoulders in, leans toward the phone and softens her gaze, using small mouth movements to play a helpless older woman. End with the phone near her mouth and the hunched, unsure posture still in place. Shape natural lip movements to the Mandarin line for dubbing in post: “哎呀，我不会转账。”"
+            },
+            {
+              "shot_id": "SHOT-019",
+              "start_frame": 120,
+              "frame_count": 72,
+              "prompt": "Locked profile close-up with the black phone in the foreground and Qingyi behind it. The man speaks from the phone speaker. Qingyi lets the performance fall away and listens with her mouth closed, her profile still turned toward the phone. Add the male voice through the phone speaker in post: “我们可以指导。” Retain the location sound: faint hiss from the speakerphone."
+            },
+            {
+              "shot_id": "SHOT-020",
+              "start_frame": 192,
+              "frame_count": 72,
+              "prompt": "Locked medium shot. Seth, in his black coat, quickly raises the cue card with both hands, his cat ears lifting slightly. The red warning face stops at chest level, aimed toward the phone, with his grip steady on the handle. Retain the location sound: a light rustle of the cue card."
+            },
+            {
+              "shot_id": "SHOT-021",
+              "start_frame": 264,
+              "frame_count": 96,
+              "prompt": "Make a short lateral slide in close. Seth is on frame left as Zhu Yuan reaches in from the right and catches the handle to stop the card rising. Seth’s ears tilt back. They hold a silent look, with Zhu Yuan’s hand still on the handle."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked listening close-up. Qingyi lowers her eyes to the phone’s recording area beside the sofa, keeping her shoulders and hands still. The man is heard from the phone speaker while Qingyi keeps her mouth closed. End with her gaze on the active call screen. Add the male voice through the phone speaker in post: “账户有异常，别通知家人。” Retain the location sound: faint hiss from the speakerphone.",
+          "Locked close-up. Qingyi folds her shoulders in, leans toward the phone and softens her gaze, using small mouth movements to play a helpless older woman. End with the phone near her mouth and the hunched, unsure posture still in place. Shape natural lip movements to the Mandarin line for dubbing in post: “哎呀，我不会转账。”",
+          "Locked profile close-up with the black phone in the foreground and Qingyi behind it. The man speaks from the phone speaker. Qingyi lets the performance fall away and listens with her mouth closed, her profile still turned toward the phone. Add the male voice through the phone speaker in post: “我们可以指导。” Retain the location sound: faint hiss from the speakerphone.",
+          "Locked medium shot. Seth, in his black coat, quickly raises the cue card with both hands, his cat ears lifting slightly. The red warning face stops at chest level, aimed toward the phone, with his grip steady on the handle. Retain the location sound: a light rustle of the cue card.",
+          "Make a short lateral slide in close. Seth is on frame left as Zhu Yuan reaches in from the right and catches the handle to stop the card rising. Seth’s ears tilt back. They hold a silent look, with Zhu Yuan’s hand still on the handle."
+        ],
+        "segment_lengths": [
+          72,
+          48,
+          72,
+          72,
+          96
+        ],
+        "max_frames": 360,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-06",
+      "title": "约定接头标记与三盆番茄",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-022",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-022.png"
+        },
+        {
+          "shot_id": "SHOT-023",
+          "start_frame": 72,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-023.png"
+        },
+        {
+          "shot_id": "SHOT-024",
+          "start_frame": 120,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-024.png"
+        },
+        {
+          "shot_id": "SHOT-025",
+          "start_frame": 168,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-025.png"
+        },
+        {
+          "shot_id": "SHOT-026",
+          "start_frame": 240,
+          "frame_count": 96,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-026.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "长桌、桌上黑手机、深绿保温杯与左侧金属门在同一日间空间轴线上，冷白棚灯照出金属表面。门边布景只出现三盆塑料番茄，株高与红果疏密沿正式图，花盆不增减。青衣的深绿发束、赛斯的黑外套和朱鸢的蓝制服保持连续。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-022",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "固定侧面中近景。青衣从沙发上倾身靠向桌面手机，再轻轻托起手机，用老人姿态试探。句末手机靠近嘴边，眼神留在免提界面，保温杯仍立在桌上。 按普通话台词的节奏做自然口型，后期配音台词为「要不叫个人来拿？」"
+            },
+            {
+              "shot_id": "SHOT-023",
+              "start_frame": 72,
+              "frame_count": 48,
+              "prompt": "固定俯角插入，黑手机和厚边框占满画面。台面保持平整，通话色块亮着；男声只从免提传来，结尾通话仍接通。 后期从手机免提加入男声「地址。」。 保留现场音：电话免提底噪。"
+            },
+            {
+              "shot_id": "SHOT-024",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "中景轻微侧移，将青衣、桌面黑手机和左边门口连在同一视线上。青衣用深绿杯盖指向空门口，眼神留向免提；杯盖停在指门的方向。 按普通话台词的节奏做自然口型，后期配音台词为「门口三盆番茄。」"
+            },
+            {
+              "shot_id": "SHOT-025",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "固定低机位近景。赛斯蹲在大型道具箱旁掀开箱盖，把塑料番茄盆收拢抱起。结尾箱盖敞开，他把正好三盆稳稳抱在怀里。 保留现场音：道具箱开启声。"
+            },
+            {
+              "shot_id": "SHOT-026",
+              "start_frame": 240,
+              "frame_count": 96,
+              "prompt": "固定摄影棚大全景。赛斯在左侧门前摆稳三盆番茄，青衣和朱鸢在长桌附近看向门口，二人闭口。三盆等距，赛斯两手离开花盆后画面停住。 保留现场音：花盆落地声。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定侧面中近景。青衣从沙发上倾身靠向桌面手机，再轻轻托起手机，用老人姿态试探。句末手机靠近嘴边，眼神留在免提界面，保温杯仍立在桌上。 按普通话台词的节奏做自然口型，后期配音台词为「要不叫个人来拿？」",
+          "固定俯角插入，黑手机和厚边框占满画面。台面保持平整，通话色块亮着；男声只从免提传来，结尾通话仍接通。 后期从手机免提加入男声「地址。」。 保留现场音：电话免提底噪。",
+          "中景轻微侧移，将青衣、桌面黑手机和左边门口连在同一视线上。青衣用深绿杯盖指向空门口，眼神留向免提；杯盖停在指门的方向。 按普通话台词的节奏做自然口型，后期配音台词为「门口三盆番茄。」",
+          "固定低机位近景。赛斯蹲在大型道具箱旁掀开箱盖，把塑料番茄盆收拢抱起。结尾箱盖敞开，他把正好三盆稳稳抱在怀里。 保留现场音：道具箱开启声。",
+          "固定摄影棚大全景。赛斯在左侧门前摆稳三盆番茄，青衣和朱鸢在长桌附近看向门口，二人闭口。三盆等距，赛斯两手离开花盆后画面停住。 保留现场音：花盆落地声。"
+        ],
+        "segment_lengths": [
+          72,
+          48,
+          48,
+          72,
+          96
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Keep the long table, black phone, dark green thermos and metal door at left on one daytime axis. Cool white studio light glints along the metal. The door is marked by exactly three pots of artificial tomatoes, preserving their height and fruit distribution from the approved frames. Qingyi’s dark green hair, Seth’s black coat and Zhu Yuan’s blue uniform remain consistent. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-022",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "Locked side medium close-up. Qingyi leans from the sofa toward the phone on the table, then gently lifts it as she tests the caller in her older woman’s posture. End with the phone near her mouth, her gaze on the speakerphone display, and the thermos upright on the table. Shape natural lip movements to the Mandarin line for dubbing in post: “要不叫个人来拿？”"
+            },
+            {
+              "shot_id": "SHOT-023",
+              "start_frame": 72,
+              "frame_count": 48,
+              "prompt": "Locked high-angle insert filled by the rugged black phone. The metal surface stays still and the abstract call indicators remain lit. The man is heard only through the speaker, and the call stays connected at the end. Add the male voice through the phone speaker in post: “地址。” Retain the location sound: faint hiss from the speakerphone."
+            },
+            {
+              "shot_id": "SHOT-024",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "Make a small lateral move in a medium shot to connect Qingyi, the black phone on the table and the door at frame left. She points her dark green thermos lid toward the empty doorway, keeps her eyes on the active call and holds the lid aimed at the door. Shape natural lip movements to the Mandarin line for dubbing in post: “门口三盆番茄。”"
+            },
+            {
+              "shot_id": "SHOT-025",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "Locked low-angle close-up. Seth crouches beside the large prop case, opens the lid and gathers the potted plastic tomatoes into his arms. End with the lid open and exactly three pots held securely against him. Retain the location sound: the prop case opening."
+            },
+            {
+              "shot_id": "SHOT-026",
+              "start_frame": 240,
+              "frame_count": 96,
+              "prompt": "Locked wide shot of the studio. Seth settles the three pots by the door at left while Qingyi and Zhu Yuan watch silently from near the table. End with the pots evenly spaced and both of Seth’s hands clear of them. Retain the location sound: pots touching down on the floor."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked side medium close-up. Qingyi leans from the sofa toward the phone on the table, then gently lifts it as she tests the caller in her older woman’s posture. End with the phone near her mouth, her gaze on the speakerphone display, and the thermos upright on the table. Shape natural lip movements to the Mandarin line for dubbing in post: “要不叫个人来拿？”",
+          "Locked high-angle insert filled by the rugged black phone. The metal surface stays still and the abstract call indicators remain lit. The man is heard only through the speaker, and the call stays connected at the end. Add the male voice through the phone speaker in post: “地址。” Retain the location sound: faint hiss from the speakerphone.",
+          "Make a small lateral move in a medium shot to connect Qingyi, the black phone on the table and the door at frame left. She points her dark green thermos lid toward the empty doorway, keeps her eyes on the active call and holds the lid aimed at the door. Shape natural lip movements to the Mandarin line for dubbing in post: “门口三盆番茄。”",
+          "Locked low-angle close-up. Seth crouches beside the large prop case, opens the lid and gathers the potted plastic tomatoes into his arms. End with the lid open and exactly three pots held securely against him. Retain the location sound: the prop case opening.",
+          "Locked wide shot of the studio. Seth settles the three pots by the door at left while Qingyi and Zhu Yuan watch silently from near the table. End with the pots evenly spaced and both of Seth’s hands clear of them. Retain the location sound: pots touching down on the floor."
+        ],
+        "segment_lengths": [
+          72,
+          48,
+          48,
+          72,
+          96
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-07",
+      "title": "新演员的误会",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-027",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-027.png"
+        },
+        {
+          "shot_id": "SHOT-028",
+          "start_frame": 72,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-028.png"
+        },
+        {
+          "shot_id": "SHOT-029",
+          "start_frame": 144,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-029.png"
+        },
+        {
+          "shot_id": "SHOT-030",
+          "start_frame": 192,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-030.png"
+        },
+        {
+          "shot_id": "SHOT-031",
+          "start_frame": 240,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-031.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "同一棚灯和金属长桌为背景，朱鸢与青衣沿既有对话轴线做正反打。朱鸢的制服、琥珀色眼睛和红橙发束保持稳定，青衣的深绿发束、绿色眼睛和保温杯一致。黑手机留在桌上，笑点靠收敛的视线变化、轻提杯盖和短暂停顿。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-027",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "固定朱鸢近景。她从长桌一侧俯身靠向青衣所在的方向，压低声量发问，眼神专注。末尾她仍俯身，视线停在青衣的位置。 按普通话台词的节奏做自然口型，后期配音台词为「前辈，这是新演员？」"
+            },
+            {
+              "shot_id": "SHOT-028",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "固定青衣反打近景。沙发上的青衣先扫一眼桌面手机，再把深绿保温杯平稳抬起，向朱鸢说话；句末保持举杯，视线在对方脸上。 按普通话台词的节奏做自然口型，后期配音台词为「确实是新的。」"
+            },
+            {
+              "shot_id": "SHOT-029",
+              "start_frame": 144,
+              "frame_count": 48,
+              "prompt": "固定脸部特写。朱鸢下巴略收，身体前移一点，琥珀眼疑惑地望向画外青衣发问。末尾前倾和视线都保持住，眉头只略紧。 按普通话台词的节奏做自然口型，后期配音台词为「谁请的？」"
+            },
+            {
+              "shot_id": "SHOT-030",
+              "start_frame": 192,
+              "frame_count": 48,
+              "prompt": "固定青衣反打特写。她看着画外朱鸢，轻轻抬高杯盖，嘴角只动一点，说完让杯盖悬在半空，保留极轻的笑意。 按普通话台词的节奏做自然口型，后期配音台词为「他自己。」"
+            },
+            {
+              "shot_id": "SHOT-031",
+              "start_frame": 240,
+              "frame_count": 48,
+              "prompt": "焦点迅速移到朱鸢的眼睛。她闭口停了一拍，目光仍朝青衣，只有眼神里的疑惑加深；结束时焦点停在琥珀眼和顿住的表情上。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定朱鸢近景。她从长桌一侧俯身靠向青衣所在的方向，压低声量发问，眼神专注。末尾她仍俯身，视线停在青衣的位置。 按普通话台词的节奏做自然口型，后期配音台词为「前辈，这是新演员？」",
+          "固定青衣反打近景。沙发上的青衣先扫一眼桌面手机，再把深绿保温杯平稳抬起，向朱鸢说话；句末保持举杯，视线在对方脸上。 按普通话台词的节奏做自然口型，后期配音台词为「确实是新的。」",
+          "固定脸部特写。朱鸢下巴略收，身体前移一点，琥珀眼疑惑地望向画外青衣发问。末尾前倾和视线都保持住，眉头只略紧。 按普通话台词的节奏做自然口型，后期配音台词为「谁请的？」",
+          "固定青衣反打特写。她看着画外朱鸢，轻轻抬高杯盖，嘴角只动一点，说完让杯盖悬在半空，保留极轻的笑意。 按普通话台词的节奏做自然口型，后期配音台词为「他自己。」",
+          "焦点迅速移到朱鸢的眼睛。她闭口停了一拍，目光仍朝青衣，只有眼神里的疑惑加深；结束时焦点停在琥珀眼和顿住的表情上。"
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          48,
+          48,
+          48
+        ],
+        "max_frames": 288,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Keep the same studio lighting and metal table across Zhu Yuan and Qingyi’s shot/reverse-shot axis. Preserve Zhu Yuan’s uniform, amber eyes and red-orange hair streak, and Qingyi’s deep green hair, green eyes and thermos. The handset stays on the table. Let small eyeline changes, a lifted thermos lid and brief pauses carry the joke. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-027",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "Locked close-up. Zhu Yuan leans over the long table toward Qingyi and asks her question quietly, maintaining a focused look. She stays bent forward at the end with her eyes fixed on Qingyi’s position. Shape natural lip movements to the Mandarin line for dubbing in post: “前辈，这是新演员？”"
+            },
+            {
+              "shot_id": "SHOT-028",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "Locked reverse close-up. Seated on the sofa, Qingyi glances at the phone on the table, then raises her dark green thermos smoothly and addresses Zhu Yuan. She ends with the thermos lifted and her eyes on Zhu Yuan’s face. Shape natural lip movements to the Mandarin line for dubbing in post: “确实是新的。”"
+            },
+            {
+              "shot_id": "SHOT-029",
+              "start_frame": 144,
+              "frame_count": 48,
+              "prompt": "Locked facial close-up. Zhu Yuan draws her chin in, leans a little closer and questions Qingyi offscreen with an uncertain look in her amber eyes. She holds the lean and her gaze with only a slight furrow at the end. Shape natural lip movements to the Mandarin line for dubbing in post: “谁请的？”"
+            },
+            {
+              "shot_id": "SHOT-030",
+              "start_frame": 192,
+              "frame_count": 48,
+              "prompt": "Locked reverse close-up. Qingyi looks at Zhu Yuan offscreen, lifts the thermos lid slightly and lets one corner of her mouth rise as she speaks. The lid remains suspended and the faint smile holds after the line. Shape natural lip movements to the Mandarin line for dubbing in post: “他自己。”"
+            },
+            {
+              "shot_id": "SHOT-031",
+              "start_frame": 240,
+              "frame_count": 48,
+              "prompt": "Shift focus quickly onto Zhu Yuan’s eyes. She pauses without speaking and keeps looking toward Qingyi, with the uncertainty registering only in her gaze. End with focus held on the amber eyes and the suspended reaction."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked close-up. Zhu Yuan leans over the long table toward Qingyi and asks her question quietly, maintaining a focused look. She stays bent forward at the end with her eyes fixed on Qingyi’s position. Shape natural lip movements to the Mandarin line for dubbing in post: “前辈，这是新演员？”",
+          "Locked reverse close-up. Seated on the sofa, Qingyi glances at the phone on the table, then raises her dark green thermos smoothly and addresses Zhu Yuan. She ends with the thermos lifted and her eyes on Zhu Yuan’s face. Shape natural lip movements to the Mandarin line for dubbing in post: “确实是新的。”",
+          "Locked facial close-up. Zhu Yuan draws her chin in, leans a little closer and questions Qingyi offscreen with an uncertain look in her amber eyes. She holds the lean and her gaze with only a slight furrow at the end. Shape natural lip movements to the Mandarin line for dubbing in post: “谁请的？”",
+          "Locked reverse close-up. Qingyi looks at Zhu Yuan offscreen, lifts the thermos lid slightly and lets one corner of her mouth rise as she speaks. The lid remains suspended and the faint smile holds after the line. Shape natural lip movements to the Mandarin line for dubbing in post: “他自己。”",
+          "Shift focus quickly onto Zhu Yuan’s eyes. She pauses without speaking and keeps looking toward Qingyi, with the uncertainty registering only in her gaze. End with focus held on the amber eyes and the suspended reaction."
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          48,
+          48,
+          48
+        ],
+        "max_frames": 288,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-08",
+      "title": "录音、装信封与继续拍摄",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-032",
+          "start_frame": 0,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-032.png"
+        },
+        {
+          "shot_id": "SHOT-033",
+          "start_frame": 48,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-033.png"
+        },
+        {
+          "shot_id": "SHOT-034",
+          "start_frame": 96,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-034.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "冷白棚灯投在金属桌上，黑色厚边手机、空白红条牛皮纸信封、灰线占位废剧本和青衣的深绿保温杯形成稳定工作区。俯拍保持物件尺度和机械关节手型，回到人物近景后保留青衣克制的神情；手机图标、纸面和红条全留给后期信息。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-032",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "固定俯拍特写。青衣的机械关节手指按亮手机屏幕上的抽象录音图标，图标变红保持明亮；她把手指抬离屏幕，手机不移位。 保留现场音：录音提示音。"
+            },
+            {
+              "shot_id": "SHOT-033",
+              "start_frame": 48,
+              "frame_count": 48,
+              "prompt": "固定俯拍，青衣用戴手套的手把灰线废剧本顺着开口推入牛皮纸信封。免提男声来自画外手机。末尾纸张全部没入，青衣手指压住信封开口。 后期从手机免提加入男声「二十分钟后到。」。 保留现场音：纸张塞入声。"
+            },
+            {
+              "shot_id": "SHOT-034",
+              "start_frame": 96,
+              "frame_count": 48,
+              "prompt": "由桌面短促上摇到青衣近景。她抬眼扫向画外同伴，简短发出指示；镜头留在她稳住的视线，深绿保温杯仍在手边。 按普通话台词的节奏做自然口型，后期配音台词为「各位，继续投入。」"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定俯拍特写。青衣的机械关节手指按亮手机屏幕上的抽象录音图标，图标变红保持明亮；她把手指抬离屏幕，手机不移位。 保留现场音：录音提示音。",
+          "固定俯拍，青衣用戴手套的手把灰线废剧本顺着开口推入牛皮纸信封。免提男声来自画外手机。末尾纸张全部没入，青衣手指压住信封开口。 后期从手机免提加入男声「二十分钟后到。」。 保留现场音：纸张塞入声。",
+          "由桌面短促上摇到青衣近景。她抬眼扫向画外同伴，简短发出指示；镜头留在她稳住的视线，深绿保温杯仍在手边。 按普通话台词的节奏做自然口型，后期配音台词为「各位，继续投入。」"
+        ],
+        "segment_lengths": [
+          48,
+          48,
+          48
+        ],
+        "max_frames": 144,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Cool white studio light falls across the metal table. Keep the rugged black phone, kraft envelope with a blank red strip, scrap script with pale ruling and Qingyi’s dark green thermos in their established places. Preserve prop scale and articulated hands in overhead shots, then return to Qingyi’s controlled expression in close-up. Leave icons abstract and paper and label areas free of text. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-032",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "Locked overhead close-up. Qingyi taps the abstract recording icon with an articulated finger. The icon lights red and stays on as her finger lifts clear and the phone remains in place. Retain the location sound: a brief recording beep."
+            },
+            {
+              "shot_id": "SHOT-033",
+              "start_frame": 48,
+              "frame_count": 48,
+              "prompt": "Locked overhead shot. Qingyi slides the scrap script with gray ruling into the kraft envelope with her gloved hands. The caller is heard from the offscreen speakerphone. End with the papers fully inside and her fingers resting on the opening. Add the male voice through the phone speaker in post: “二十分钟后到。” Retain the location sound: paper sliding into the envelope."
+            },
+            {
+              "shot_id": "SHOT-034",
+              "start_frame": 96,
+              "frame_count": 48,
+              "prompt": "Tilt up quickly from the table to Qingyi in close-up. She raises her eyes to the others offscreen and gives a brief instruction. Hold on her settled gaze with the dark green thermos still within reach. Shape natural lip movements to the Mandarin line for dubbing in post: “各位，继续投入。”"
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked overhead close-up. Qingyi taps the abstract recording icon with an articulated finger. The icon lights red and stays on as her finger lifts clear and the phone remains in place. Retain the location sound: a brief recording beep.",
+          "Locked overhead shot. Qingyi slides the scrap script with gray ruling into the kraft envelope with her gloved hands. The caller is heard from the offscreen speakerphone. End with the papers fully inside and her fingers resting on the opening. Add the male voice through the phone speaker in post: “二十分钟后到。” Retain the location sound: paper sliding into the envelope.",
+          "Tilt up quickly from the table to Qingyi in close-up. She raises her eyes to the others offscreen and gives a brief instruction. Hold on her settled gaze with the dark green thermos still within reach. Shape natural lip movements to the Mandarin line for dubbing in post: “各位，继续投入。”"
+        ],
+        "segment_lengths": [
+          48,
+          48,
+          48
+        ],
+        "max_frames": 144,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-09",
+      "title": "敲门、接头与误认",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-035",
+          "start_frame": 0,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-035.png"
+        },
+        {
+          "shot_id": "SHOT-036",
+          "start_frame": 48,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-036.png"
+        },
+        {
+          "shot_id": "SHOT-037",
+          "start_frame": 96,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-037.png"
+        },
+        {
+          "shot_id": "SHOT-038",
+          "start_frame": 168,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-038.png"
+        },
+        {
+          "shot_id": "SHOT-039",
+          "start_frame": 240,
+          "frame_count": 96,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-039.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "白天摄影棚门内保持冷白棚光，打开后暗走廊形成明显明暗界线。左侧金属门与橙色把手、门边三盆番茄、长桌和三脚架的位置稳定。赛斯保留灰白猫耳、尾巴、墨镜和假金链；取款人是瘦削的中年男子，戴深灰软帽和薄黑手套。二人的视线跨门槛相接，画面保持朴素、克制。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-035",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "固定极近景只对着关闭的金属门与橙色把手。三声敲门使把手轻颤；震动收住后门仍关闭，画面空留一拍。 保留现场音：敲门三声。"
+            },
+            {
+              "shot_id": "SHOT-036",
+              "start_frame": 48,
+              "frame_count": 48,
+              "prompt": "固定门内外双人中景。赛斯把金属门拉开，冷白棚光停在门槛，偏暗走廊里露出戴软帽的取款人。门保持打开，赛斯留在门内，取款人停在走廊。 保留现场音：门锁开启声。"
+            },
+            {
+              "shot_id": "SHOT-037",
+              "start_frame": 96,
+              "frame_count": 72,
+              "prompt": "从取款人右侧肩后取景，顺视线短促下摇，扫过门边正好三盆番茄，再抬到赛斯胸前的假金链。镜头结束在金链位置，取款人的目光随它定住。"
+            },
+            {
+              "shot_id": "SHOT-038",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "轻推取款人近景。戴帽男子在门边压低身体，向棚内画外赛斯伸出摊开的黑手套，目光警惕。手掌停在胸腹前方，眼神保持向赛斯。 按普通话台词的节奏做自然口型，后期配音台词为「同行，钱呢？」"
+            },
+            {
+              "shot_id": "SHOT-039",
+              "start_frame": 240,
+              "frame_count": 96,
+              "prompt": "固定赛斯反打近景。站在门内的赛斯微微侧头，银白猫耳竖起一点，隔着墨镜疑惑地询问画外取款人。句末侧头和目光都停住。 按普通话台词的节奏做自然口型，后期配音台词为「您是新演员？」"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定极近景只对着关闭的金属门与橙色把手。三声敲门使把手轻颤；震动收住后门仍关闭，画面空留一拍。 保留现场音：敲门三声。",
+          "固定门内外双人中景。赛斯把金属门拉开，冷白棚光停在门槛，偏暗走廊里露出戴软帽的取款人。门保持打开，赛斯留在门内，取款人停在走廊。 保留现场音：门锁开启声。",
+          "从取款人右侧肩后取景，顺视线短促下摇，扫过门边正好三盆番茄，再抬到赛斯胸前的假金链。镜头结束在金链位置，取款人的目光随它定住。",
+          "轻推取款人近景。戴帽男子在门边压低身体，向棚内画外赛斯伸出摊开的黑手套，目光警惕。手掌停在胸腹前方，眼神保持向赛斯。 按普通话台词的节奏做自然口型，后期配音台词为「同行，钱呢？」",
+          "固定赛斯反打近景。站在门内的赛斯微微侧头，银白猫耳竖起一点，隔着墨镜疑惑地询问画外取款人。句末侧头和目光都停住。 按普通话台词的节奏做自然口型，后期配音台词为「您是新演员？」"
+        ],
+        "segment_lengths": [
+          48,
+          48,
+          72,
+          72,
+          96
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "The daytime studio remains cool white, with a clear boundary between the lit interior and dim corridor when the door opens. Keep the metal door at left, its orange handle, the three tomato pots, the long table and tripod in place. Seth retains his silver-white cat ears and tail, sunglasses and imitation gold chain. The lean middle-aged runner wears a charcoal cap and thin black gloves. Their eyelines meet across the threshold in restrained, grounded framing. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-035",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "Lock an extreme close-up on the closed metal door and orange handle. Three knocks make the handle quiver. Hold briefly as the vibration dies out with the door still shut. Retain the location sound: three knocks on the door."
+            },
+            {
+              "shot_id": "SHOT-036",
+              "start_frame": 48,
+              "frame_count": 48,
+              "prompt": "Locked medium two-shot across the threshold. Seth pulls the metal door open and the cool studio light ends at the sill, revealing the capped runner in the dim corridor. Hold the door open with Seth inside and the runner still in the corridor. Retain the location sound: the door latch releasing."
+            },
+            {
+              "shot_id": "SHOT-037",
+              "start_frame": 96,
+              "frame_count": 72,
+              "prompt": "Frame from behind the runner’s right shoulder and dip briefly along his eyeline across exactly three tomato pots by the door. Tilt back up to Seth’s imitation gold chain and let the runner’s eyes settle on it."
+            },
+            {
+              "shot_id": "SHOT-038",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "Make a slight push on the runner. The capped man leans down at the door and extends an open black-gloved palm toward Seth offscreen inside the studio. End with his palm held in front of his torso and his wary gaze on Seth. Shape natural lip movements to the Mandarin line for dubbing in post: “同行，钱呢？”"
+            },
+            {
+              "shot_id": "SHOT-039",
+              "start_frame": 240,
+              "frame_count": 96,
+              "prompt": "Locked reverse close-up on Seth inside the door. He cocks his head slightly, his silver cat ears perk up and he questions the runner offscreen through his dark glasses. Hold the tilted head and the eyeline after the line. Shape natural lip movements to the Mandarin line for dubbing in post: “您是新演员？”"
+            }
+          ]
+        },
+        "local_prompts": [
+          "Lock an extreme close-up on the closed metal door and orange handle. Three knocks make the handle quiver. Hold briefly as the vibration dies out with the door still shut. Retain the location sound: three knocks on the door.",
+          "Locked medium two-shot across the threshold. Seth pulls the metal door open and the cool studio light ends at the sill, revealing the capped runner in the dim corridor. Hold the door open with Seth inside and the runner still in the corridor. Retain the location sound: the door latch releasing.",
+          "Frame from behind the runner’s right shoulder and dip briefly along his eyeline across exactly three tomato pots by the door. Tilt back up to Seth’s imitation gold chain and let the runner’s eyes settle on it.",
+          "Make a slight push on the runner. The capped man leans down at the door and extends an open black-gloved palm toward Seth offscreen inside the studio. End with his palm held in front of his torso and his wary gaze on Seth. Shape natural lip movements to the Mandarin line for dubbing in post: “同行，钱呢？”",
+          "Locked reverse close-up on Seth inside the door. He cocks his head slightly, his silver cat ears perk up and he questions the runner offscreen through his dark glasses. Hold the tilted head and the eyeline after the line. Shape natural lip movements to the Mandarin line for dubbing in post: “您是新演员？”"
+        ],
+        "segment_lengths": [
+          48,
+          48,
+          72,
+          72,
+          96
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-10",
+      "title": "擦肩进棚与桌边取信封",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-040",
+          "start_frame": 0,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-040.png"
+        },
+        {
+          "shot_id": "SHOT-041",
+          "start_frame": 48,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-041.png"
+        },
+        {
+          "shot_id": "SHOT-042",
+          "start_frame": 120,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-042.png"
+        },
+        {
+          "shot_id": "SHOT-043",
+          "start_frame": 168,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-043.png"
+        },
+        {
+          "shot_id": "SHOT-044",
+          "start_frame": 240,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-044.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "保持门口到金属长桌的横向动线，冷白棚灯照出三脚架、灰沙发和台面。取款人的炭灰夹克、深灰软帽和黑手套，赛斯的黑外套、银白猫耳、墨镜、假金链与空白提示牌保持连贯。牛皮纸信封仅一只，空白红条无字，位置随动作从桌面移到取款人手中。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-040",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "门口双人中景向右短移。取款人戴着软帽侧身挤进摄影棚，赛斯顺势让到门边。结尾取款人已越过门槛，赛斯回头向棚里看他。 保留现场音：衣料擦过声。"
+            },
+            {
+              "shot_id": "SHOT-041",
+              "start_frame": 48,
+              "frame_count": 72,
+              "prompt": "中景向右平移跟拍。镜头跟到取款人朝长桌迈进，视线落在桌面牛皮纸信封上；最后取款人在桌前停下，赛斯仍在后方门口。"
+            },
+            {
+              "shot_id": "SHOT-042",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "固定桌边特写。取款人黑手套从前景伸入扣紧牛皮纸信封，和画外赛斯说话的同时把信封提离台面；末尾掌中仍只有一只信封。 按普通话台词的节奏做自然口型，后期配音台词为「演什么？我只管拿钱。」。 保留现场音：信封抓取声。"
+            },
+            {
+              "shot_id": "SHOT-043",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "固定赛斯中近景，桌沿与三脚架退在后景。赛斯双手举起无字提示牌，认真念台词，目光越过牌面直向画外取款人；结束时牌面和站姿都不变。 按普通话台词的节奏做自然口型，后期配音台词为「您的账户涉嫌洗钱。」"
+            },
+            {
+              "shot_id": "SHOT-044",
+              "start_frame": 240,
+              "frame_count": 72,
+              "prompt": "固定取款人反打近景。取款人把牛皮纸信封夹在胸前，空着的黑手套向画外赛斯敷衍一挥。末尾手停止挥动，眼神还朝赛斯，信封始终夹稳。 按普通话台词的节奏做自然口型，后期配音台词为「流程我懂，别背了。」"
+            }
+          ]
+        },
+        "local_prompts": [
+          "门口双人中景向右短移。取款人戴着软帽侧身挤进摄影棚，赛斯顺势让到门边。结尾取款人已越过门槛，赛斯回头向棚里看他。 保留现场音：衣料擦过声。",
+          "中景向右平移跟拍。镜头跟到取款人朝长桌迈进，视线落在桌面牛皮纸信封上；最后取款人在桌前停下，赛斯仍在后方门口。",
+          "固定桌边特写。取款人黑手套从前景伸入扣紧牛皮纸信封，和画外赛斯说话的同时把信封提离台面；末尾掌中仍只有一只信封。 按普通话台词的节奏做自然口型，后期配音台词为「演什么？我只管拿钱。」。 保留现场音：信封抓取声。",
+          "固定赛斯中近景，桌沿与三脚架退在后景。赛斯双手举起无字提示牌，认真念台词，目光越过牌面直向画外取款人；结束时牌面和站姿都不变。 按普通话台词的节奏做自然口型，后期配音台词为「您的账户涉嫌洗钱。」",
+          "固定取款人反打近景。取款人把牛皮纸信封夹在胸前，空着的黑手套向画外赛斯敷衍一挥。末尾手停止挥动，眼神还朝赛斯，信封始终夹稳。 按普通话台词的节奏做自然口型，后期配音台词为「流程我懂，别背了。」"
+        ],
+        "segment_lengths": [
+          48,
+          72,
+          48,
+          72,
+          72
+        ],
+        "max_frames": 312,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Preserve the lateral route from the doorway to the metal table. Cool white light defines the tripod, gray sofa and tabletop. Keep the runner’s charcoal jacket, dark cap and black gloves, and Seth’s black coat, silver cat ears, sunglasses, imitation chain and blank cue card consistent. A single kraft envelope with a blank red strip passes from the table into the runner’s hands. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-040",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "Track a short distance right in a doorway two-shot. The capped runner turns sideways and squeezes into the studio while Seth gives way at the door. End with the runner past the threshold and Seth turning to watch him. Retain the location sound: fabric brushing as the two pass."
+            },
+            {
+              "shot_id": "SHOT-041",
+              "start_frame": 48,
+              "frame_count": 72,
+              "prompt": "Track right in a medium shot as the runner heads for the long table, his eyes on the kraft envelope. End with him stopped at the table and Seth still at the door in the background."
+            },
+            {
+              "shot_id": "SHOT-042",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "Locked table-side close-up. The runner’s black glove reaches into the foreground, grips the kraft envelope and lifts it off the table as he addresses Seth offscreen. End with the single envelope held firmly in that hand. Shape natural lip movements to the Mandarin line for dubbing in post: “演什么？我只管拿钱。” Retain the location sound: a crinkle as the envelope is grabbed."
+            },
+            {
+              "shot_id": "SHOT-043",
+              "start_frame": 168,
+              "frame_count": 72,
+              "prompt": "Locked medium close-up of Seth against the table edge and tripod in the background. He raises the blank cue card with both hands and delivers his line earnestly, looking past the card at the runner offscreen. The card and his stance stay steady at the end. Shape natural lip movements to the Mandarin line for dubbing in post: “您的账户涉嫌洗钱。”"
+            },
+            {
+              "shot_id": "SHOT-044",
+              "start_frame": 240,
+              "frame_count": 72,
+              "prompt": "Locked reverse close-up on the runner. He tucks the kraft envelope against his chest and waves off Seth with his free black-gloved hand. The gesture stops while his eyes remain on Seth and the envelope stays secure. Shape natural lip movements to the Mandarin line for dubbing in post: “流程我懂，别背了。”"
+            }
+          ]
+        },
+        "local_prompts": [
+          "Track a short distance right in a doorway two-shot. The capped runner turns sideways and squeezes into the studio while Seth gives way at the door. End with the runner past the threshold and Seth turning to watch him. Retain the location sound: fabric brushing as the two pass.",
+          "Track right in a medium shot as the runner heads for the long table, his eyes on the kraft envelope. End with him stopped at the table and Seth still at the door in the background.",
+          "Locked table-side close-up. The runner’s black glove reaches into the foreground, grips the kraft envelope and lifts it off the table as he addresses Seth offscreen. End with the single envelope held firmly in that hand. Shape natural lip movements to the Mandarin line for dubbing in post: “演什么？我只管拿钱。” Retain the location sound: a crinkle as the envelope is grabbed.",
+          "Locked medium close-up of Seth against the table edge and tripod in the background. He raises the blank cue card with both hands and delivers his line earnestly, looking past the card at the runner offscreen. The card and his stance stay steady at the end. Shape natural lip movements to the Mandarin line for dubbing in post: “您的账户涉嫌洗钱。”",
+          "Locked reverse close-up on the runner. He tucks the kraft envelope against his chest and waves off Seth with his free black-gloved hand. The gesture stops while his eyes remain on Seth and the envelope stays secure. Shape natural lip movements to the Mandarin line for dubbing in post: “流程我懂，别背了。”"
+        ],
+        "segment_lengths": [
+          48,
+          72,
+          48,
+          72,
+          72
+        ],
+        "max_frames": 312,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-11",
+      "title": "对戏破绽与朱鸢扣腕",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-045",
+          "start_frame": 0,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-045.png"
+        },
+        {
+          "shot_id": "SHOT-046",
+          "start_frame": 48,
+          "frame_count": 96,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-046.png"
+        },
+        {
+          "shot_id": "SHOT-047",
+          "start_frame": 144,
+          "frame_count": 96,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-047.png"
+        },
+        {
+          "shot_id": "SHOT-048",
+          "start_frame": 240,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-048.png"
+        },
+        {
+          "shot_id": "SHOT-049",
+          "start_frame": 288,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-049.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "金属长桌与灰沙发构成同一日间表演区，摄影机录制灯和冷白棚灯维持原位置。赛斯的墨镜可稍下移，银白猫耳和紫眼保留；取款人的黑手套与单只红条信封要清楚区分。朱鸢以深色制服和红橙发束入画，近景手腕接触保持清楚，反应幅度收敛。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-045",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "赛斯无言特写轻轻推近。举着道具牌的手在半空犹豫停住，灰白猫耳从微倾缓缓竖直，嘴唇紧闭。结束时牌没掉，双耳已完全竖起。"
+            },
+            {
+              "shot_id": "SHOT-046",
+              "start_frame": 48,
+              "frame_count": 96,
+              "prompt": "固定脸部近景。赛斯将墨镜压下少许，从镜框上缘露出紫眼，紧盯画外取款人，郑重说出提醒。句末眼睛仍露在墨镜上方。 按普通话台词的节奏做自然口型，后期配音台词为「治安官不会要求转账。」"
+            },
+            {
+              "shot_id": "SHOT-047",
+              "start_frame": 144,
+              "frame_count": 96,
+              "prompt": "固定取款人反打。软帽下的男人把红条信封抱得更紧，给画外赛斯一个不耐烦的白眼。句末信封留在胸前，眼神方向没有离开赛斯。 按普通话台词的节奏做自然口型，后期配音台词为「废话，我又不是受害者。」"
+            },
+            {
+              "shot_id": "SHOT-048",
+              "start_frame": 240,
+              "frame_count": 48,
+              "prompt": "动作中景短推后停。画面从朱鸢自右侧摄影灯后切入、左手刚接触取款人的手腕开始。她稳住接触点，取款人的另一只手抱紧信封，赛斯留在左后方。 保留现场音：手腕被按住声。"
+            },
+            {
+              "shot_id": "SHOT-049",
+              "start_frame": 288,
+              "frame_count": 48,
+              "prompt": "固定朱鸢近景，长桌边缘作为站位参照。她持续扣住取款人伸出的手腕，先扫一眼信封再对他说话；末尾接触点不滑动，取款人闭口，另一只手仍抱着信封。 按普通话台词的节奏做自然口型，后期配音台词为「道具不能带走。」"
+            }
+          ]
+        },
+        "local_prompts": [
+          "赛斯无言特写轻轻推近。举着道具牌的手在半空犹豫停住，灰白猫耳从微倾缓缓竖直，嘴唇紧闭。结束时牌没掉，双耳已完全竖起。",
+          "固定脸部近景。赛斯将墨镜压下少许，从镜框上缘露出紫眼，紧盯画外取款人，郑重说出提醒。句末眼睛仍露在墨镜上方。 按普通话台词的节奏做自然口型，后期配音台词为「治安官不会要求转账。」",
+          "固定取款人反打。软帽下的男人把红条信封抱得更紧，给画外赛斯一个不耐烦的白眼。句末信封留在胸前，眼神方向没有离开赛斯。 按普通话台词的节奏做自然口型，后期配音台词为「废话，我又不是受害者。」",
+          "动作中景短推后停。画面从朱鸢自右侧摄影灯后切入、左手刚接触取款人的手腕开始。她稳住接触点，取款人的另一只手抱紧信封，赛斯留在左后方。 保留现场音：手腕被按住声。",
+          "固定朱鸢近景，长桌边缘作为站位参照。她持续扣住取款人伸出的手腕，先扫一眼信封再对他说话；末尾接触点不滑动，取款人闭口，另一只手仍抱着信封。 按普通话台词的节奏做自然口型，后期配音台词为「道具不能带走。」"
+        ],
+        "segment_lengths": [
+          48,
+          96,
+          96,
+          48,
+          48
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "The metal table and gray sofa define the same daytime set, with the camera tally light and cool studio lighting fixed in place. Seth’s sunglasses may shift down slightly while his silver ears and violet eyes remain recognizable. Keep the runner’s black gloves distinct from the single red-striped envelope. Zhu Yuan enters in her dark uniform with a red-orange hair streak. Keep wrist contact readable and reactions contained. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-045",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "Ease closer on Seth’s silent reaction. His hands hesitate with the cue card suspended in front of him. His silver ears slowly turn upright while his lips stay closed. End with the card still up and both ears fully raised."
+            },
+            {
+              "shot_id": "SHOT-046",
+              "start_frame": 48,
+              "frame_count": 96,
+              "prompt": "Locked facial close-up. Seth lowers his sunglasses just enough for his violet eyes to show above the frames. He holds the offscreen runner’s gaze as he delivers his earnest warning and keeps his eyes visible by the end. Shape natural lip movements to the Mandarin line for dubbing in post: “治安官不会要求转账。”"
+            },
+            {
+              "shot_id": "SHOT-047",
+              "start_frame": 144,
+              "frame_count": 96,
+              "prompt": "Locked reverse on the runner. Under his cap he clutches the red-striped envelope harder and rolls his eyes at Seth offscreen. End with the envelope against his chest and his attention still turned toward Seth. Shape natural lip movements to the Mandarin line for dubbing in post: “废话，我又不是受害者。”"
+            },
+            {
+              "shot_id": "SHOT-048",
+              "start_frame": 240,
+              "frame_count": 48,
+              "prompt": "Push in fast and stop in a medium action shot. Begin at the moment Zhu Yuan comes in from behind the light on frame right and her left hand makes contact with the runner’s wrist. She steadies the contact as he holds the envelope with his other hand, Seth still in the background at left. Retain the location sound: a brief rustle at the wrist contact."
+            },
+            {
+              "shot_id": "SHOT-049",
+              "start_frame": 288,
+              "frame_count": 48,
+              "prompt": "Locked close-up on Zhu Yuan with the table edge fixing the geography. She maintains her grip on the runner’s wrist, checks the envelope and addresses him. End with the contact steady and the runner silent, the envelope still in his other hand. Shape natural lip movements to the Mandarin line for dubbing in post: “道具不能带走。”"
+            }
+          ]
+        },
+        "local_prompts": [
+          "Ease closer on Seth’s silent reaction. His hands hesitate with the cue card suspended in front of him. His silver ears slowly turn upright while his lips stay closed. End with the card still up and both ears fully raised.",
+          "Locked facial close-up. Seth lowers his sunglasses just enough for his violet eyes to show above the frames. He holds the offscreen runner’s gaze as he delivers his earnest warning and keeps his eyes visible by the end. Shape natural lip movements to the Mandarin line for dubbing in post: “治安官不会要求转账。”",
+          "Locked reverse on the runner. Under his cap he clutches the red-striped envelope harder and rolls his eyes at Seth offscreen. End with the envelope against his chest and his attention still turned toward Seth. Shape natural lip movements to the Mandarin line for dubbing in post: “废话，我又不是受害者。”",
+          "Push in fast and stop in a medium action shot. Begin at the moment Zhu Yuan comes in from behind the light on frame right and her left hand makes contact with the runner’s wrist. She steadies the contact as he holds the envelope with his other hand, Seth still in the background at left. Retain the location sound: a brief rustle at the wrist contact.",
+          "Locked close-up on Zhu Yuan with the table edge fixing the geography. She maintains her grip on the runner’s wrist, checks the envelope and addresses him. End with the contact steady and the runner silent, the envelope still in his other hand. Shape natural lip movements to the Mandarin line for dubbing in post: “道具不能带走。”"
+        ],
+        "segment_lengths": [
+          48,
+          96,
+          96,
+          48,
+          48
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-12",
+      "title": "身份揭开与录制灯",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-050",
+          "start_frame": 0,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-050.png"
+        },
+        {
+          "shot_id": "SHOT-051",
+          "start_frame": 48,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-051.png"
+        },
+        {
+          "shot_id": "SHOT-052",
+          "start_frame": 96,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-052.png"
+        },
+        {
+          "shot_id": "SHOT-053",
+          "start_frame": 144,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-053.png"
+        },
+        {
+          "shot_id": "SHOT-054",
+          "start_frame": 216,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-054.png"
+        },
+        {
+          "shot_id": "SHOT-055",
+          "start_frame": 264,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-055.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "日间长桌区维持灰色布景和冷白棚光，红色录制灯在摄影机机身上稳定发亮。取款人戴深灰软帽、黑手套，胸前只有一只牛皮纸信封。赛斯摘下墨镜后紫眼和银白猫耳清楚，青衣的深绿保温杯与机械关节可见时沿既有位置与比例。横屏 16:9。画面无可读文字、无字幕、无水印、无标志，声音保留现场音，普通话对白统一后期配音，音轨无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-050",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "固定取款人反打近景。取款人用未被扣住的手臂把牛皮纸信封紧抱在胸前，急躁地向画外朱鸢解释。末尾不换手，视线仍指向朱鸢。 按普通话台词的节奏做自然口型，后期配音台词为「什么道具？这是任务款。」"
+            },
+            {
+              "shot_id": "SHOT-051",
+              "start_frame": 48,
+              "frame_count": 48,
+              "prompt": "短推到取款人的脸部特写。帽檐下眉间绷紧，他朝画外朱鸢脱口反问；句末合上嘴，视线牢牢停在她的方向。 按普通话台词的节奏做自然口型，后期配音台词为「不然我来反诈吗？」"
+            },
+            {
+              "shot_id": "SHOT-052",
+              "start_frame": 96,
+              "frame_count": 48,
+              "prompt": "双人近景在左前景赛斯和右后方青衣之间移焦。赛斯摘下墨镜回头闭口看她，青衣将深绿保温杯轻压到桌面。焦点定在青衣，杯底稳在桌上。 保留现场音：保温杯轻压桌面声。"
+            },
+            {
+              "shot_id": "SHOT-053",
+              "start_frame": 144,
+              "frame_count": 72,
+              "prompt": "固定赛斯正面近景。赛斯把墨镜完全拿下，紫色眼睛看向画外取款人，猫耳竖起，沉声亮明身份。最后墨镜在手里，目光和立姿保持稳住。 按普通话台词的节奏做自然口型，后期配音台词为「我是治安局赛斯。」"
+            },
+            {
+              "shot_id": "SHOT-054",
+              "start_frame": 216,
+              "frame_count": 48,
+              "prompt": "固定取款人近景。取款人抱着信封僵住，开口确认，眼神在画外赛斯和朱鸢的方向跳移。句末身体没移动，信封仍贴胸。 按普通话台词的节奏做自然口型，后期配音台词为「你们不是接应？」"
+            },
+            {
+              "shot_id": "SHOT-055",
+              "start_frame": 264,
+              "frame_count": 48,
+              "prompt": "摄影机的红色录制灯在前景亮着。快速把焦点从红灯拉到后方取款人的眼睛，帽檐下的惊恐逐渐清楚；结束时焦点停在眼睛，红灯仍在前景发亮。 保留现场音：急促脚步。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定取款人反打近景。取款人用未被扣住的手臂把牛皮纸信封紧抱在胸前，急躁地向画外朱鸢解释。末尾不换手，视线仍指向朱鸢。 按普通话台词的节奏做自然口型，后期配音台词为「什么道具？这是任务款。」",
+          "短推到取款人的脸部特写。帽檐下眉间绷紧，他朝画外朱鸢脱口反问；句末合上嘴，视线牢牢停在她的方向。 按普通话台词的节奏做自然口型，后期配音台词为「不然我来反诈吗？」",
+          "双人近景在左前景赛斯和右后方青衣之间移焦。赛斯摘下墨镜回头闭口看她，青衣将深绿保温杯轻压到桌面。焦点定在青衣，杯底稳在桌上。 保留现场音：保温杯轻压桌面声。",
+          "固定赛斯正面近景。赛斯把墨镜完全拿下，紫色眼睛看向画外取款人，猫耳竖起，沉声亮明身份。最后墨镜在手里，目光和立姿保持稳住。 按普通话台词的节奏做自然口型，后期配音台词为「我是治安局赛斯。」",
+          "固定取款人近景。取款人抱着信封僵住，开口确认，眼神在画外赛斯和朱鸢的方向跳移。句末身体没移动，信封仍贴胸。 按普通话台词的节奏做自然口型，后期配音台词为「你们不是接应？」",
+          "摄影机的红色录制灯在前景亮着。快速把焦点从红灯拉到后方取款人的眼睛，帽檐下的惊恐逐渐清楚；结束时焦点停在眼睛，红灯仍在前景发亮。 保留现场音：急促脚步。"
+        ],
+        "segment_lengths": [
+          48,
+          48,
+          48,
+          72,
+          48,
+          48
+        ],
+        "max_frames": 312,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Keep the gray daytime table area under cool white studio light with a steady red tally light on the camera. The runner wears a charcoal cap and black gloves and holds a single kraft envelope at his chest. Seth’s violet eyes and silver ears stay recognizable after the glasses come off. Where visible, keep Qingyi’s dark green thermos and mechanical joints consistent in scale and position. Widescreen 16:9. Keep the image free of readable lettering, subtitles, watermarks and logos. Keep the location sounds. All Mandarin dialogue is dubbed in post, and the soundtrack is free of background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-050",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "Locked reverse close-up. The runner clamps the kraft envelope to his chest with his free arm and explains himself impatiently to Zhu Yuan offscreen. End without switching hands, his eyes still on Zhu Yuan. Shape natural lip movements to the Mandarin line for dubbing in post: “什么道具？这是任务款。”"
+            },
+            {
+              "shot_id": "SHOT-051",
+              "start_frame": 48,
+              "frame_count": 48,
+              "prompt": "Make a quick push into the runner’s face. His brow tightens beneath the cap as he fires a question at Zhu Yuan offscreen. His lips close at the end and his stare stays fixed in her direction. Shape natural lip movements to the Mandarin line for dubbing in post: “不然我来反诈吗？”"
+            },
+            {
+              "shot_id": "SHOT-052",
+              "start_frame": 96,
+              "frame_count": 48,
+              "prompt": "In a tight two-shot, rack focus from Seth at front left to Qingyi farther back on the right. Seth takes off his glasses and looks back at her without speaking. Qingyi settles the dark green thermos against the table. End in focus on Qingyi with the cup planted. Retain the location sound: a soft tap as the thermos settles on the table."
+            },
+            {
+              "shot_id": "SHOT-053",
+              "start_frame": 144,
+              "frame_count": 72,
+              "prompt": "Locked frontal close-up. Seth brings his sunglasses fully off, fixes the offscreen runner with his violet eyes and identifies himself in an even, firm delivery, ears upright. End with the glasses in his hand and his stance and gaze steady. Shape natural lip movements to the Mandarin line for dubbing in post: “我是治安局赛斯。”"
+            },
+            {
+              "shot_id": "SHOT-054",
+              "start_frame": 216,
+              "frame_count": 48,
+              "prompt": "Locked close-up. The runner freezes with the envelope against him and asks for confirmation, eyes darting between Seth and Zhu Yuan offscreen. His body stays planted and the envelope remains against his chest after the line. Shape natural lip movements to the Mandarin line for dubbing in post: “你们不是接应？”"
+            },
+            {
+              "shot_id": "SHOT-055",
+              "start_frame": 264,
+              "frame_count": 48,
+              "prompt": "The camera’s red tally light glows in the foreground. Rack focus quickly from the light to the runner’s eyes behind it, holding on the fear under his cap brim. End with his eyes sharp and the foreground light still glowing. Retain the location sound: hurried footsteps."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked reverse close-up. The runner clamps the kraft envelope to his chest with his free arm and explains himself impatiently to Zhu Yuan offscreen. End without switching hands, his eyes still on Zhu Yuan. Shape natural lip movements to the Mandarin line for dubbing in post: “什么道具？这是任务款。”",
+          "Make a quick push into the runner’s face. His brow tightens beneath the cap as he fires a question at Zhu Yuan offscreen. His lips close at the end and his stare stays fixed in her direction. Shape natural lip movements to the Mandarin line for dubbing in post: “不然我来反诈吗？”",
+          "In a tight two-shot, rack focus from Seth at front left to Qingyi farther back on the right. Seth takes off his glasses and looks back at her without speaking. Qingyi settles the dark green thermos against the table. End in focus on Qingyi with the cup planted. Retain the location sound: a soft tap as the thermos settles on the table.",
+          "Locked frontal close-up. Seth brings his sunglasses fully off, fixes the offscreen runner with his violet eyes and identifies himself in an even, firm delivery, ears upright. End with the glasses in his hand and his stance and gaze steady. Shape natural lip movements to the Mandarin line for dubbing in post: “我是治安局赛斯。”",
+          "Locked close-up. The runner freezes with the envelope against him and asks for confirmation, eyes darting between Seth and Zhu Yuan offscreen. His body stays planted and the envelope remains against his chest after the line. Shape natural lip movements to the Mandarin line for dubbing in post: “你们不是接应？”",
+          "The camera’s red tally light glows in the foreground. Rack focus quickly from the light to the runner’s eyes behind it, holding on the fear under his cap brim. End with his eyes sharp and the foreground light still glowing. Retain the location sound: hurried footsteps."
+        ],
+        "segment_lengths": [
+          48,
+          48,
+          48,
+          72,
+          48,
+          48
+        ],
+        "max_frames": 312,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-13",
+      "title": "追捕与证物落地",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-056",
+          "start_frame": 0,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-056.png"
+        },
+        {
+          "shot_id": "SHOT-057",
+          "start_frame": 72,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-057.png"
+        },
+        {
+          "shot_id": "SHOT-058",
+          "start_frame": 144,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-058.png"
+        },
+        {
+          "shot_id": "SHOT-059",
+          "start_frame": 216,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-059.png"
+        },
+        {
+          "shot_id": "SHOT-060",
+          "start_frame": 264,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-060.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "16:9 横屏复古未来都市动画，纤细干净线稿、柔和赛璐璐与低饱和暖灰色。冷白棚灯照亮反诈摄影棚，左侧金属门、低矮灰沙发、长桌、摄影机和监视器保持原位。朱鸢穿深蓝治安制服，蓝黑高马尾带红橙发束。取款人是戴深灰软帽、穿炭灰夹克和黑手套的瘦削中年男子。青衣出现时保留绿色双束长发、珠饰、机械关节、蓝黑制服及深绿保温杯。证件保留抽象色块，牛皮纸信封保留空白红条，废剧本以灰线占位。动作克制，无武器和血腥。所标台词做口型供中文后配，保留现场音。无水印、无标志、无可读文字、无字幕、无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-056",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "摄影棚追逐中景，镜头短促向左横移。深灰软帽的取款人带着牛皮纸信封往左冲，又回头看身后的朱鸢。穿深蓝制服的朱鸢从右侧追上，左手控住取款人右腕，右手举起无文字证件，对着取款人做「治安局。现在确认了。」的口型。结尾两人停在原有前后关系，取款人闭口看向她，证件色块朝向他。保持每人只出现一次，台词后配。"
+            },
+            {
+              "shot_id": "SHOT-057",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "低矮灰沙发旁固定低机位中景。取款人位于左前、身体略向沙发倾斜，朱鸢立在右后维持扣腕。取款人空着的手扶住沙发，座垫轻微下陷；两人动作收住，他停在沙发旁，朱鸢仍站在他右后原位。牛皮纸信封仍在取款人身前，桌上纸张不移。两人闭口，保留沙发受力轻响。"
+            },
+            {
+              "shot_id": "SHOT-058",
+              "start_frame": 144,
+              "frame_count": 72,
+              "prompt": "沙发旁固定双人中景。取款人在左侧坐定，朱鸢穿深蓝制服站在右侧，俯视对方并保持控制姿势。取款人肩膀最后一动后停住，抬眼看她，嘴闭合。朱鸢保持视线，做「涉嫌诈骗，配合调查。」的口型，表情平静而严肃。结尾沙发和桌上的信封仍在原位置，两人不再挪动，各只出现一次。台词后配。"
+            },
+            {
+              "shot_id": "SHOT-059",
+              "start_frame": 216,
+              "frame_count": 48,
+              "prompt": "极近特写沿牛皮纸信封方向缓慢下摇。信封带空白红条，开口已经翻开；它落到摄影棚灰地板与地毯交界，几张废剧本沿开口滑出，扇形散开。纸上只有灰线和少量红色块。结尾信封留在后侧，纸张在它前面停止滑动，一张纸角轻伏下去。画面无人，仅留纸张散落声。"
+            },
+            {
+              "shot_id": "SHOT-060",
+              "start_frame": 264,
+              "frame_count": 72,
+              "prompt": "固定近景只拍青衣。冷白棚灯下，她的绿色双束长发与圆珠饰清楚，深绿保温杯握在手中，杯盖独立放在桌面。她先朝画外现场众人的方向一瞥，做「证物自己摊开了。」的口型，再把眼睛放低，望向画外地面散开的纸张。结尾保温杯稳在手中，嘴闭合，表情平静。台词后配。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "摄影棚追逐中景，镜头短促向左横移。深灰软帽的取款人带着牛皮纸信封往左冲，又回头看身后的朱鸢。穿深蓝制服的朱鸢从右侧追上，左手控住取款人右腕，右手举起无文字证件，对着取款人做「治安局。现在确认了。」的口型。结尾两人停在原有前后关系，取款人闭口看向她，证件色块朝向他。保持每人只出现一次，台词后配。",
+          "低矮灰沙发旁固定低机位中景。取款人位于左前、身体略向沙发倾斜，朱鸢立在右后维持扣腕。取款人空着的手扶住沙发，座垫轻微下陷；两人动作收住，他停在沙发旁，朱鸢仍站在他右后原位。牛皮纸信封仍在取款人身前，桌上纸张不移。两人闭口，保留沙发受力轻响。",
+          "沙发旁固定双人中景。取款人在左侧坐定，朱鸢穿深蓝制服站在右侧，俯视对方并保持控制姿势。取款人肩膀最后一动后停住，抬眼看她，嘴闭合。朱鸢保持视线，做「涉嫌诈骗，配合调查。」的口型，表情平静而严肃。结尾沙发和桌上的信封仍在原位置，两人不再挪动，各只出现一次。台词后配。",
+          "极近特写沿牛皮纸信封方向缓慢下摇。信封带空白红条，开口已经翻开；它落到摄影棚灰地板与地毯交界，几张废剧本沿开口滑出，扇形散开。纸上只有灰线和少量红色块。结尾信封留在后侧，纸张在它前面停止滑动，一张纸角轻伏下去。画面无人，仅留纸张散落声。",
+          "固定近景只拍青衣。冷白棚灯下，她的绿色双束长发与圆珠饰清楚，深绿保温杯握在手中，杯盖独立放在桌面。她先朝画外现场众人的方向一瞥，做「证物自己摊开了。」的口型，再把眼睛放低，望向画外地面散开的纸张。结尾保温杯稳在手中，嘴闭合，表情平静。台词后配。"
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          72,
+          48,
+          72
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Widescreen 16:9 retro-future urban animation, with fine clean lines, soft cel coloring, and a muted warm-gray palette. Cool white studio lights illuminate the anti-fraud set. Keep the metal door at left, low gray sofa, long table, camera, and monitors at their established marks. Zhu Yuan wears a navy Public Security uniform and a blue-black high ponytail with an orange-red streak. The runner is a lean middle-aged man in a dark gray cap, charcoal jacket, and black gloves. When Qingyi appears, retain her long green twin tails, beads, mechanical joints, blue-black uniform, and dark green thermos. Keep the badge abstract, the red stripe on the kraft envelope blank, and the discarded script represented by gray line shapes. Keep the action restrained, without weapons or gore. Animate the specified lines for later Mandarin dubbing and retain production sound. No watermark, logo, readable text, subtitles, or background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-056",
+              "start_frame": 0,
+              "frame_count": 72,
+              "prompt": "A medium chase shot in the studio with a brief track left. The runner in the dark gray cap bolts left with the kraft envelope and looks back at Zhu Yuan. In her navy uniform, Zhu Yuan catches up from the right, holds his right wrist with her left hand, and raises the text-free badge in her right. Facing him, she mouths “治安局。现在确认了。” At the end they keep their front-to-back positions. The runner looks at her with his mouth closed, and the abstract badge markings face him. Show each person once and dub the line later."
+            },
+            {
+              "shot_id": "SHOT-057",
+              "start_frame": 72,
+              "frame_count": 72,
+              "prompt": "Locked low-angle medium shot beside the low gray sofa. The runner is in the left foreground, leaning slightly toward the sofa. Zhu Yuan stands behind him to the right, maintaining the hold on his wrist. His free hand comes to rest on the sofa and the upholstery gives slightly. The movement settles with him beside the sofa and Zhu Yuan at her original right-rear mark. The kraft envelope remains in front of him and the papers on the table stay put. Both keep their mouths closed. Retain the soft sound of the sofa taking his weight."
+            },
+            {
+              "shot_id": "SHOT-058",
+              "start_frame": 144,
+              "frame_count": 72,
+              "prompt": "Locked medium two-shot beside the sofa. The runner settles into the seat on the left. Zhu Yuan stands on the right in her navy uniform, looking down at him and maintaining her position of control. His shoulders make one last small movement and settle. He looks up at her with his mouth closed. Calm and firm, Zhu Yuan holds his gaze and mouths “涉嫌诈骗，配合调查。” End with the sofa and envelope on the table unchanged and both figures still. Show each person once and dub the line later."
+            },
+            {
+              "shot_id": "SHOT-059",
+              "start_frame": 216,
+              "frame_count": 48,
+              "prompt": "In extreme close-up, tilt slowly down with the kraft envelope. It has a blank red stripe and its flap is already open. It lands where the gray studio floor meets the rug, and several discarded script pages slide out and fan across the floor. The sheets carry only gray lines and a few red blocks. End with the envelope behind the fanned sheets, the pages no longer sliding as one corner settles flat. No people in frame. Keep only the sound of scattering paper."
+            },
+            {
+              "shot_id": "SHOT-060",
+              "start_frame": 264,
+              "frame_count": 72,
+              "prompt": "Locked close-up of Qingyi alone. Under the cool studio light, her long paired green tails and round beads are clearly visible. She holds her dark green thermos, its detached lid resting on the table. She glances toward the others offscreen, mouths “证物自己摊开了。”, then lowers her eyes toward the scattered pages on the floor out of frame. End with her mouth closed, her expression composed, and the thermos steady in hand. Dub the line later."
+            }
+          ]
+        },
+        "local_prompts": [
+          "A medium chase shot in the studio with a brief track left. The runner in the dark gray cap bolts left with the kraft envelope and looks back at Zhu Yuan. In her navy uniform, Zhu Yuan catches up from the right, holds his right wrist with her left hand, and raises the text-free badge in her right. Facing him, she mouths “治安局。现在确认了。” At the end they keep their front-to-back positions. The runner looks at her with his mouth closed, and the abstract badge markings face him. Show each person once and dub the line later.",
+          "Locked low-angle medium shot beside the low gray sofa. The runner is in the left foreground, leaning slightly toward the sofa. Zhu Yuan stands behind him to the right, maintaining the hold on his wrist. His free hand comes to rest on the sofa and the upholstery gives slightly. The movement settles with him beside the sofa and Zhu Yuan at her original right-rear mark. The kraft envelope remains in front of him and the papers on the table stay put. Both keep their mouths closed. Retain the soft sound of the sofa taking his weight.",
+          "Locked medium two-shot beside the sofa. The runner settles into the seat on the left. Zhu Yuan stands on the right in her navy uniform, looking down at him and maintaining her position of control. His shoulders make one last small movement and settle. He looks up at her with his mouth closed. Calm and firm, Zhu Yuan holds his gaze and mouths “涉嫌诈骗，配合调查。” End with the sofa and envelope on the table unchanged and both figures still. Show each person once and dub the line later.",
+          "In extreme close-up, tilt slowly down with the kraft envelope. It has a blank red stripe and its flap is already open. It lands where the gray studio floor meets the rug, and several discarded script pages slide out and fan across the floor. The sheets carry only gray lines and a few red blocks. End with the envelope behind the fanned sheets, the pages no longer sliding as one corner settles flat. No people in frame. Keep only the sound of scattering paper.",
+          "Locked close-up of Qingyi alone. Under the cool studio light, her long paired green tails and round beads are clearly visible. She holds her dark green thermos, its detached lid resting on the table. She glances toward the others offscreen, mouths “证物自己摊开了。”, then lowers her eyes toward the scattered pages on the floor out of frame. End with her mouth closed, her expression composed, and the thermos steady in hand. Dub the line later."
+        ],
+        "segment_lengths": [
+          72,
+          72,
+          72,
+          48,
+          72
+        ],
+        "max_frames": 336,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-14",
+      "title": "夜间回放",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-061",
+          "start_frame": 0,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-061.png"
+        },
+        {
+          "shot_id": "SHOT-062",
+          "start_frame": 48,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-062.png"
+        },
+        {
+          "shot_id": "SHOT-063",
+          "start_frame": 120,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-063.png"
+        },
+        {
+          "shot_id": "SHOT-064",
+          "start_frame": 168,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-064.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "16:9 横屏复古未来都市动画，细线稿与柔和数字赛璐璐。同一摄影棚转为夜间，蓝色监视器光与少量橙色设备指示灯为主；宽屏监视器、键盘、后方摄影机红灯、沙发与金属门保持原位。屏幕只显示剪辑色块、游标、无文字视频轮廓与空白界面。角色出镜时维持参考图身份：宣传科人员短棕发、灰蓝马甲、单耳耳机；青衣绿发双束、珠饰、机械关节、深绿保温杯；赛斯灰白猫耳、尾巴、黑外套、墨镜与假金链；朱鸢深蓝制服、蓝黑高马尾和红橙发束。表演幅度克制，指定中文台词后配，保留设备与开门现场声。无水印、无标志、无可读文字、无字幕、无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-061",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "夜间固定监视器特写。桌面键盘与设备橙灯在主屏下方，宽屏中央是由蓝橙色块和暗色人物剪影表现的抓捕回放，下方是彩色时间轴。细游标沿时间轴挪动少许后停在抓捕画面，预览定格，蓝色屏光轻微波动。现场没有出镜人物，只有设备低鸣。"
+            },
+            {
+              "shot_id": "SHOT-062",
+              "start_frame": 48,
+              "frame_count": 72,
+              "prompt": "监视器过肩中景缓慢后拉。宣传科人员在中央背对镜头坐在键盘前，左侧青衣握着杯子，右侧黑外套灰白猫耳的赛斯俯身看回放。远处金属门开启，走廊暖光勾出穿深蓝制服的朱鸢，她迈进门内即停。结尾宣传科人员继续坐着，青衣与赛斯留在各自一侧，朱鸢在远处门内；四人各出现一次且全程闭口，只留开门声。"
+            },
+            {
+              "shot_id": "SHOT-063",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "宣传科人员的固定近景。短棕发、灰蓝摄影马甲与单耳耳机清楚，脸和指尖受画面左侧显示器的蓝光。两手停在键盘上，他轻轻点头，视线仍留在抓捕回放上，朝画外青衣、赛斯与朱鸢做「这条能用。」的口型。说完嘴合上，眼睛继续看屏幕。其他人不上画，台词后配。"
+            },
+            {
+              "shot_id": "SHOT-064",
+              "start_frame": 168,
+              "frame_count": 48,
+              "prompt": "夜间编辑台固定插入特写，宽屏主监视器与键盘正对镜头。编辑游标轻移，三条蓝色空白身份栏在屏幕上竖向排开，每条左边一个抽象剪影、右边一块空白长条。画面短暂停在三条完整身份栏上，周围监视器与设备橙灯不动。现场无人出镜，只留游标移动声，框内无需生成字。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "夜间固定监视器特写。桌面键盘与设备橙灯在主屏下方，宽屏中央是由蓝橙色块和暗色人物剪影表现的抓捕回放，下方是彩色时间轴。细游标沿时间轴挪动少许后停在抓捕画面，预览定格，蓝色屏光轻微波动。现场没有出镜人物，只有设备低鸣。",
+          "监视器过肩中景缓慢后拉。宣传科人员在中央背对镜头坐在键盘前，左侧青衣握着杯子，右侧黑外套灰白猫耳的赛斯俯身看回放。远处金属门开启，走廊暖光勾出穿深蓝制服的朱鸢，她迈进门内即停。结尾宣传科人员继续坐着，青衣与赛斯留在各自一侧，朱鸢在远处门内；四人各出现一次且全程闭口，只留开门声。",
+          "宣传科人员的固定近景。短棕发、灰蓝摄影马甲与单耳耳机清楚，脸和指尖受画面左侧显示器的蓝光。两手停在键盘上，他轻轻点头，视线仍留在抓捕回放上，朝画外青衣、赛斯与朱鸢做「这条能用。」的口型。说完嘴合上，眼睛继续看屏幕。其他人不上画，台词后配。",
+          "夜间编辑台固定插入特写，宽屏主监视器与键盘正对镜头。编辑游标轻移，三条蓝色空白身份栏在屏幕上竖向排开，每条左边一个抽象剪影、右边一块空白长条。画面短暂停在三条完整身份栏上，周围监视器与设备橙灯不动。现场无人出镜，只留游标移动声，框内无需生成字。"
+        ],
+        "segment_lengths": [
+          48,
+          72,
+          48,
+          48
+        ],
+        "max_frames": 216,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Widescreen 16:9 retro-future urban animation with fine linework and soft digital cel shading. In the same studio at night, blue monitor light dominates with small amber status lights. Keep the widescreen monitor, keyboard, red camera lamp, sofa, and metal door fixed. Display only colored edit blocks, a playhead, text-free video silhouettes, and blank interface areas. Match on-screen identities to the references: the publicity crew member has short brown hair, a gray-blue vest, and a single-ear headset; Qingyi has long green twin tails, beads, mechanical joints, and a dark green thermos; Seth has gray-white cat ears and tail, black coat, sunglasses, and a fake gold chain; Zhu Yuan has a navy uniform and a blue-black high ponytail with an orange-red streak. Keep performances restrained and dub the specified Mandarin line later. Retain equipment and door sounds. No watermark, logo, readable text, subtitles, or background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-061",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "Locked nighttime monitor close-up. The keyboard and amber status lights sit below the display. The preview shows the arrest as dark silhouettes against abstract blue and orange blocks, with a colored editing timeline beneath. The fine playhead advances a little and stops on the arrest frame. The image holds with a slight pulse of blue screen light. Nobody appears in the studio frame. Keep only the low equipment hum."
+            },
+            {
+              "shot_id": "SHOT-062",
+              "start_frame": 48,
+              "frame_count": 72,
+              "prompt": "Slow pullback in a medium over-the-shoulder shot toward the monitor. The publicity crew member sits centered at the keyboard, back to camera. Qingyi holds a cup on the left. In a black coat with gray-white cat ears, Seth leans in on the right to watch the replay. The distant metal door opens, and warm corridor light outlines Zhu Yuan in her navy uniform. She takes one step inside and stops. End with the editor seated, Qingyi and Seth still on their respective sides, and Zhu Yuan just inside the distant doorway. Show each person once with mouths closed throughout. Keep only the door opening sound."
+            },
+            {
+              "shot_id": "SHOT-063",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "Locked close-up of the publicity crew member. His short brown hair, gray-blue camera vest, and single-ear headset are visible. Blue light from the monitor at frame left touches his face and fingertips. He rests both hands on the keyboard, gives a slight nod, and keeps his eyes on the arrest replay while mouthing “这条能用。” to Qingyi, Seth, and Zhu Yuan offscreen. He closes his mouth at the end and keeps looking at the screen. No one else appears. Dub the line later."
+            },
+            {
+              "shot_id": "SHOT-064",
+              "start_frame": 168,
+              "frame_count": 48,
+              "prompt": "Locked insert of the nighttime editing desk, with the widescreen display and keyboard facing camera. The edit cursor shifts slightly. Three blue blank ID rows stack vertically on the screen, each with an abstract silhouette on the left and a long empty field on the right. Hold on the three completed blank rows as the other monitors and amber indicators stay fixed. Nobody appears in the studio frame. Keep only the subtle cursor movement sound and leave all fields free of lettering."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked nighttime monitor close-up. The keyboard and amber status lights sit below the display. The preview shows the arrest as dark silhouettes against abstract blue and orange blocks, with a colored editing timeline beneath. The fine playhead advances a little and stops on the arrest frame. The image holds with a slight pulse of blue screen light. Nobody appears in the studio frame. Keep only the low equipment hum.",
+          "Slow pullback in a medium over-the-shoulder shot toward the monitor. The publicity crew member sits centered at the keyboard, back to camera. Qingyi holds a cup on the left. In a black coat with gray-white cat ears, Seth leans in on the right to watch the replay. The distant metal door opens, and warm corridor light outlines Zhu Yuan in her navy uniform. She takes one step inside and stops. End with the editor seated, Qingyi and Seth still on their respective sides, and Zhu Yuan just inside the distant doorway. Show each person once with mouths closed throughout. Keep only the door opening sound.",
+          "Locked close-up of the publicity crew member. His short brown hair, gray-blue camera vest, and single-ear headset are visible. Blue light from the monitor at frame left touches his face and fingertips. He rests both hands on the keyboard, gives a slight nod, and keeps his eyes on the arrest replay while mouthing “这条能用。” to Qingyi, Seth, and Zhu Yuan offscreen. He closes his mouth at the end and keeps looking at the screen. No one else appears. Dub the line later.",
+          "Locked insert of the nighttime editing desk, with the widescreen display and keyboard facing camera. The edit cursor shifts slightly. Three blue blank ID rows stack vertically on the screen, each with an abstract silhouette on the left and a long empty field on the right. Hold on the three completed blank rows as the other monitors and amber indicators stay fixed. Nobody appears in the studio frame. Keep only the subtle cursor movement sound and leave all fields free of lettering."
+        ],
+        "segment_lengths": [
+          48,
+          72,
+          48,
+          48
+        ],
+        "max_frames": 216,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    },
+    {
+      "id": "LTX-15",
+      "title": "身份条与赛斯的反应",
+      "keyframes": [
+        {
+          "shot_id": "SHOT-065",
+          "start_frame": 0,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-065.png"
+        },
+        {
+          "shot_id": "SHOT-066",
+          "start_frame": 48,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-066.png"
+        },
+        {
+          "shot_id": "SHOT-067",
+          "start_frame": 120,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-067.png"
+        },
+        {
+          "shot_id": "SHOT-068",
+          "start_frame": 168,
+          "frame_count": 48,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-068.png"
+        },
+        {
+          "shot_id": "SHOT-069",
+          "start_frame": 216,
+          "frame_count": 72,
+          "keyframe_path": "../../../../storyboard-keyframes/t-20261202-005447-eeac8550/results/特别行动组禁止说实话-分镜关键帧/v2-animation/assets/keyframes/SHOT-069.png"
+        }
+      ],
+      "zh": {
+        "global_prompt": "16:9 横屏日系复古未来都市动画，纤细轮廓线、柔和数字赛璐璐及克制暖灰上色。夜间编辑台的蓝屏光勾人物边缘，橙色指示灯弱亮；主监视器、键盘和后方红灯摄影机位置固定。屏幕保留空白身份条、剪影和色块，正式中文留后期。赛斯始终是灰白短发猫耳与尾巴、黑外套和假金链；墨镜摘下后保持在手中。青衣是绿色双束长发、珠饰与机械关节，带深绿色保温杯。宣传科人员着灰蓝马甲及单耳耳机。喜剧反应用眼神、短促指向和停顿。指定中文给后期配音，键盘回车和导出提示保留现场声。无水印、无标志、无可读文字、无字幕、无背景音乐。",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-065",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "固定反应近景，赛斯在画面右侧，左侧蓝色监视器显示三条空白栏。他已摘下墨镜，左手把墨镜收至胸前，右手指向显示器。视线在画外宣传科人员与青衣之间移一下，他略皱眉做「为什么我没有扮演者？」的口型。结尾手指留在半空，墨镜不戴回，嘴合上，委屈地等答。仅赛斯一人出镜，台词后配。"
+            },
+            {
+              "shot_id": "SHOT-066",
+              "start_frame": 48,
+              "frame_count": 72,
+              "prompt": "青衣固定反打近景，电子屏蓝光照过她绿色双束长发与机械手腕，桌上是深绿杯盖。她端着同色保温杯喝完一小口，把杯口放低露出脸，眼睛平静转向画外赛斯，做「亲口认过的，只有你。」的口型。收尾她握稳放低的保温杯，嘴闭合，视线仍落在赛斯身上。画面只见青衣，台词后配。"
+            },
+            {
+              "shot_id": "SHOT-067",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "赛斯正面近景短促推近，屏幕在画面左侧。他右手指着空身份栏，左手握住已摘下的墨镜，假金链仍在胸前。赛斯先看监视器，再把目光钉在画外宣传科人员身上，做「那是台词！」的口型，一次短促抗议后停住。结尾指尖仍指屏幕，他盯着画外对象，嘴合上。画面只见赛斯，台词后配。"
+            },
+            {
+              "shot_id": "SHOT-068",
+              "start_frame": 168,
+              "frame_count": 48,
+              "prompt": "夜间固定键盘与屏幕特写。宣传科人员戴表的手停在回车键上方，手指短按一次再抬开。蓝色剪辑界面底部出现一条宽空白身份栏，上方彩色片段与游标保持原位。结尾手指离开按键，空栏固定，没有字或标志。画内只见宣传科人员手部，保留清楚的一次回车声。"
+            },
+            {
+              "shot_id": "SHOT-069",
+              "start_frame": 216,
+              "frame_count": 72,
+              "prompt": "蓝光监视器与赛斯同框的近景，机位固定，缓慢将焦点从屏幕底部空白身份条拉到右侧赛斯的脸。赛斯握着墨镜，灰白猫耳和胸前假金链不动，眼睛直盯屏幕，欲言又止后嘴闭上。中后方青衣从深绿保温杯喝水，左前的宣传科人员留在键盘前；三人各一。停在赛斯僵住的表情上，其他人无口型，响一声导出提示音。"
+            }
+          ]
+        },
+        "local_prompts": [
+          "固定反应近景，赛斯在画面右侧，左侧蓝色监视器显示三条空白栏。他已摘下墨镜，左手把墨镜收至胸前，右手指向显示器。视线在画外宣传科人员与青衣之间移一下，他略皱眉做「为什么我没有扮演者？」的口型。结尾手指留在半空，墨镜不戴回，嘴合上，委屈地等答。仅赛斯一人出镜，台词后配。",
+          "青衣固定反打近景，电子屏蓝光照过她绿色双束长发与机械手腕，桌上是深绿杯盖。她端着同色保温杯喝完一小口，把杯口放低露出脸，眼睛平静转向画外赛斯，做「亲口认过的，只有你。」的口型。收尾她握稳放低的保温杯，嘴闭合，视线仍落在赛斯身上。画面只见青衣，台词后配。",
+          "赛斯正面近景短促推近，屏幕在画面左侧。他右手指着空身份栏，左手握住已摘下的墨镜，假金链仍在胸前。赛斯先看监视器，再把目光钉在画外宣传科人员身上，做「那是台词！」的口型，一次短促抗议后停住。结尾指尖仍指屏幕，他盯着画外对象，嘴合上。画面只见赛斯，台词后配。",
+          "夜间固定键盘与屏幕特写。宣传科人员戴表的手停在回车键上方，手指短按一次再抬开。蓝色剪辑界面底部出现一条宽空白身份栏，上方彩色片段与游标保持原位。结尾手指离开按键，空栏固定，没有字或标志。画内只见宣传科人员手部，保留清楚的一次回车声。",
+          "蓝光监视器与赛斯同框的近景，机位固定，缓慢将焦点从屏幕底部空白身份条拉到右侧赛斯的脸。赛斯握着墨镜，灰白猫耳和胸前假金链不动，眼睛直盯屏幕，欲言又止后嘴闭上。中后方青衣从深绿保温杯喝水，左前的宣传科人员留在键盘前；三人各一。停在赛斯僵住的表情上，其他人无口型，响一声导出提示音。"
+        ],
+        "segment_lengths": [
+          48,
+          72,
+          48,
+          48,
+          72
+        ],
+        "max_frames": 288,
+        "fps": 24,
+        "time_units": "frames"
+      },
+      "en": {
+        "global_prompt": "Widescreen 16:9 Japanese retro-future urban animation, with fine contours, soft digital cel shading, and restrained warm-gray coloring. Blue editing monitors rim the characters and amber indicators glow faintly. Keep the main monitor, keyboard, and red-lamped camera in the background fixed. The display carries blank ID bars, silhouettes, and color blocks, with Chinese labels added in post. Seth keeps his short silver-gray hair, cat ears and tail, black coat, and fake gold chain. Once removed, his sunglasses stay in his hand. Qingyi has long green twin tails, beads, mechanical joints, and a dark green thermos. The publicity crew member wears a gray-blue vest and single-ear headset. Play the comedy through eyelines, a quick point, and pauses. Dub the specified Mandarin, retaining the Enter-key tap and export chime. No watermark, logo, readable text, subtitles, or background music.",
+        "timeline_data": {
+          "segments": [
+            {
+              "shot_id": "SHOT-065",
+              "start_frame": 0,
+              "frame_count": 48,
+              "prompt": "Locked reaction close-up, with Seth on the right and the blue monitor with three blank bars on the left. His sunglasses are off. He lowers them to chest height in his left hand and points at the display with his right. His gaze shifts between the publicity crew member and Qingyi offscreen. He knits his brows slightly and mouths “为什么我没有扮演者？” End with his finger still raised, sunglasses in hand, and mouth closed as he waits for an answer, looking put out. Only Seth appears. Dub the line later."
+            },
+            {
+              "shot_id": "SHOT-066",
+              "start_frame": 48,
+              "frame_count": 72,
+              "prompt": "Locked reverse close-up on Qingyi. Blue monitor light brushes her long green twin tails and mechanical wrist. A dark green thermos lid rests on the desk. She finishes a small sip from the matching thermos, lowers it enough to show her face, and looks calmly at Seth offscreen as she mouths “亲口认过的，只有你。” End with the thermos steady in her lowered hand, her mouth closed, and her eyes still on Seth. Show Qingyi only. Dub the line later."
+            },
+            {
+              "shot_id": "SHOT-067",
+              "start_frame": 120,
+              "frame_count": 48,
+              "prompt": "Quick push into a frontal close-up of Seth, with the screen on frame left. His right hand points at the blank ID bars, his left holds the sunglasses he removed, and the fake gold chain stays on his chest. Seth looks at the monitor, then fixes his gaze on the publicity crew member offscreen and mouths “那是台词！” in one brief protest. End with his finger still pointed at the screen, his eyes fixed offscreen, and his mouth closed. Show Seth only. Dub the line later."
+            },
+            {
+              "shot_id": "SHOT-068",
+              "start_frame": 168,
+              "frame_count": 48,
+              "prompt": "Locked nighttime close-up of the keyboard and screen. The publicity crew member's watch-wearing hand hovers over Enter. One finger taps the key once, then lifts. A wide blank ID bar appears at the bottom of the blue editing interface. The colored clips and playhead above stay in place. End with the finger off the key and the blank bar holding without lettering or marks. Only the editor's hand is visible. Keep one distinct Enter-key tap."
+            },
+            {
+              "shot_id": "SHOT-069",
+              "start_frame": 216,
+              "frame_count": 72,
+              "prompt": "Close framing on the blue monitor and Seth, with the camera body locked. Slowly rack focus from the blank ID bar at the bottom of the display to Seth's face on the right. He holds his sunglasses. His gray-white ears and fake gold chain stay still as he stares directly at the display, almost speaks, then closes his mouth. Qingyi sips from her dark green thermos in the center background. The publicity crew member stays at the keyboard in the left foreground. Show each person once. Hold on Seth's frozen expression with no one speaking and one export chime."
+            }
+          ]
+        },
+        "local_prompts": [
+          "Locked reaction close-up, with Seth on the right and the blue monitor with three blank bars on the left. His sunglasses are off. He lowers them to chest height in his left hand and points at the display with his right. His gaze shifts between the publicity crew member and Qingyi offscreen. He knits his brows slightly and mouths “为什么我没有扮演者？” End with his finger still raised, sunglasses in hand, and mouth closed as he waits for an answer, looking put out. Only Seth appears. Dub the line later.",
+          "Locked reverse close-up on Qingyi. Blue monitor light brushes her long green twin tails and mechanical wrist. A dark green thermos lid rests on the desk. She finishes a small sip from the matching thermos, lowers it enough to show her face, and looks calmly at Seth offscreen as she mouths “亲口认过的，只有你。” End with the thermos steady in her lowered hand, her mouth closed, and her eyes still on Seth. Show Qingyi only. Dub the line later.",
+          "Quick push into a frontal close-up of Seth, with the screen on frame left. His right hand points at the blank ID bars, his left holds the sunglasses he removed, and the fake gold chain stays on his chest. Seth looks at the monitor, then fixes his gaze on the publicity crew member offscreen and mouths “那是台词！” in one brief protest. End with his finger still pointed at the screen, his eyes fixed offscreen, and his mouth closed. Show Seth only. Dub the line later.",
+          "Locked nighttime close-up of the keyboard and screen. The publicity crew member's watch-wearing hand hovers over Enter. One finger taps the key once, then lifts. A wide blank ID bar appears at the bottom of the blue editing interface. The colored clips and playhead above stay in place. End with the finger off the key and the blank bar holding without lettering or marks. Only the editor's hand is visible. Keep one distinct Enter-key tap.",
+          "Close framing on the blue monitor and Seth, with the camera body locked. Slowly rack focus from the blank ID bar at the bottom of the display to Seth's face on the right. He holds his sunglasses. His gray-white ears and fake gold chain stay still as he stares directly at the display, almost speaks, then closes his mouth. Qingyi sips from her dark green thermos in the center background. The publicity crew member stays at the keyboard in the left foreground. Show each person once. Hold on Seth's frozen expression with no one speaking and one export chime."
+        ],
+        "segment_lengths": [
+          48,
+          72,
+          48,
+          48,
+          72
+        ],
+        "max_frames": 288,
+        "fps": 24,
+        "time_units": "frames"
+      }
+    }
+  ]
+}

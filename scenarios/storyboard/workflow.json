@@ -1,12 +1,13 @@
 {
   "schema_version": 1,
-  "version": 7,
+  "version": 8,
   "id": "storyboard",
   "title": "剧本转 AI 分镜",
   "description": "把已确认剧本拆成可逐镜生成、校验和交接的 AI 制作包。",
   "work_binding": "optional",
   "skills": [
-    "script-to-ai-storyboard"
+    "script-to-ai-storyboard",
+    "ltx-storyboard-director"
   ],
   "steps": [
     {
@@ -68,6 +69,12 @@
       "title": "交付 AI 分镜制作包",
       "dependencies": ["validate"],
       "completion": "登记制作包路径、规格、镜头总数、总时长与待补参考图。"
+    },
+    {
+      "id": "ltx_prompt_relay",
+      "title": "分组并补齐 LTX 2.3 + PromptRelay 双语提示词",
+      "dependencies": ["delivery"],
+      "completion": "加载 .agents/skills/ltx-storyboard-director/SKILL.md 的已定稿分镜接入模式。由该技能按 shot-list.json 镜序对正式关键帧作连续分组、逐组编写中英文全局提示词、逐帧编写中英文帧提示词，保存 ltx-prompt-relay.json。运行 tools/storyboard_ltx.py 将分组和双语提示词写入现有 storyboard.html，生成 ltx-prompt-relay-execution.json；通过 --check 和原分镜联合校验，复核双语与正式关键帧一致后登记成果。"
     }
   ],
   "run_notes": [
