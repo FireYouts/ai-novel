@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "t-20261215-144141-0b0a737a",
+  "title": "《绝区零》放克二创工作流 · 挽昼《逆光》实片验证",
+  "scene_id": "zzz-funk",
+  "created_at": "2026-12-15T14:41:41+00:00",
+  "updated_at": "2026-12-15T14:56:50+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "updated_at": "2026-12-15T14:56:49+00:00",
+      "output": "brief.md"
+    },
+    "music": {
+      "status": "completed",
+      "output": "results/音乐分析.md",
+      "updated_at": "2026-12-15T14:56:49+00:00"
+    },
+    "footage": {
+      "status": "completed",
+      "output": "results/素材取舍.md",
+      "updated_at": "2026-12-15T14:56:49+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "drafts/v001/制作记录.md",
+      "updated_at": "2026-12-15T14:56:50+00:00"
+    },
+    "edit": {
+      "status": "completed",
+      "output": "drafts/v001/cut.json",
+      "updated_at": "2026-12-15T14:56:50+00:00"
+    },
+    "mix": {
+      "status": "completed",
+      "output": "results/声音.md",
+      "updated_at": "2026-12-15T14:56:50+00:00"
+    },
+    "review": {
+      "status": "completed",
+      "output": "results/验收.md",
+      "updated_at": "2026-12-15T14:56:50+00:00"
+    },
+    "package": {
+      "status": "completed",
+      "output": "results/发布准备.md",
+      "updated_at": "2026-12-15T14:56:50+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/交付.md",
+      "updated_at": "2026-12-15T14:56:50+00:00"
+    }
+  }
+}

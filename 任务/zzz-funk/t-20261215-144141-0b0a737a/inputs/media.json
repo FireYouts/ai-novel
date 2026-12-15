@@ -1,0 +1,39 @@
+{
+  "character": "挽昼",
+  "song": {
+    "kind": "song",
+    "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/FUNK MANDALA.m4a",
+    "sha256": "4c20badc7a37d760654cedf813ed7c8aa4ddab74176387e82623355aa4d2f4f3",
+    "duration_s": 106.11525
+  },
+  "videos": {
+    "v1": {
+      "kind": "official",
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "sha256": "23ddbb3d090cca8bb71025e4fd4a82810762b12c956e963f29725e946bc1c78a",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 9088
+    },
+    "v2": {
+      "kind": "reference",
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4",
+      "sha256": "6e67f03260e0acd61a3404610421e2389d30c3d0172cd931ae9585fce0c9831d"
+    },
+    "v3": {
+      "kind": "reference",
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/Triple Threat.mp4",
+      "sha256": "d805f7f4bb64c86738c1d23fea5a07db03fce1834474c4d17857fb93c798a9e7"
+    },
+    "v4": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261215-144141-0b0a737a/inputs/飞鸟-旧版合成.mkv",
+      "sha256": "70a0d7106880c75cb248ec313f899431c92a0c4fcc36dc5e1e954c1cdaa8223f",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 106
+    }
+  }
+}

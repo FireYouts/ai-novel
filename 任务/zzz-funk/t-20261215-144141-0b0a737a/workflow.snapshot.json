@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "zzz-funk",
+  "title": "绝区零 · 放克短片",
+  "description": "从指定音乐和官方素材制作角色混剪，按表演原速、画风和角色气质复核，保留可复剪版本。",
+  "work_binding": "none",
+  "skills": [
+    "zzz-funk-edit"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "确认角色与素材",
+      "dependencies": [],
+      "completion": "登记指定音源、角色与造型、视听偏好、来源路径和缺口。已有工程先读简报和剪辑版本。"
+    },
+    {
+      "id": "music",
+      "title": "听曲与标记乐句",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "保存音乐分析与实听选择，标明原曲时间、首拍、变化、回落和尾音。"
+    },
+    {
+      "id": "footage",
+      "title": "筛选原片与安排补镜",
+      "dependencies": [
+        "music"
+      ],
+      "completion": "核对官方参考、可用镜段、角色神态、构图及风险。补镜记录依据、用途和回退方案。"
+    },
+    {
+      "id": "pilot",
+      "title": "确定情绪与试剪",
+      "dependencies": [
+        "footage"
+      ],
+      "completion": "记录首尾呼应、关键落点和短样判断。已有样片可按时间码回看并复用。"
+    },
+    {
+      "id": "edit",
+      "title": "剪辑与动作检查",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "按版本保存镜表、逐帧来源和可播画面。核验步频、口型、速度、方向、画风和补镜衔接。"
+    },
+    {
+      "id": "mix",
+      "title": "音乐与现场声",
+      "dependencies": [
+        "edit"
+      ],
+      "completion": "核对曲段、同步与尾响。按需加拟音并保留分轨，记录试听选择。"
+    },
+    {
+      "id": "review",
+      "title": "成片验收",
+      "dependencies": [
+        "mix"
+      ],
+      "completion": "核验实际媒体及时间线，原速复看人物、转场、黑边、字样和声音，写明修复或限制。"
+    },
+    {
+      "id": "package",
+      "title": "封面与标题",
+      "dependencies": [
+        "review"
+      ],
+      "completion": "本地保存与成片相符的候选或沿用记录，核对缩图、角色气质、标题依据及待选项。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付与复盘",
+      "dependencies": [
+        "package"
+      ],
+      "completion": "交付可播放文件或原版凭证、剪辑和混音依据、验收、复现方式、发布候选及下次偏好。"
+    }
+  ],
+  "run_notes": [
+    "使用项目技能 .agents/skills/zzz-funk-edit/SKILL.md。仅讨论时不建任务，单项修改按范围复用上游记录。",
+    "以本次明确要求为准。可先做音乐分析和选段。没有可用角色素材时列出缺口，不用无关镜头凑成片。",
+    "每次返修使用新版本目录，保留原文件和已核验版本。成片与发布物仅作本地准备，不代为投稿。"
+  ]
+}
