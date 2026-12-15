@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "t-20261215-073430-5d31b3e7",
+  "title": "挽昼 · FUNK MANDALA 竖屏音乐短片",
+  "scene_id": "storyboard-video",
+  "created_at": "2026-12-15T07:34:30+00:00",
+  "updated_at": "2026-12-15T07:50:04+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "scope": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-15T07:36:49+00:00"
+    },
+    "render": {
+      "status": "completed",
+      "updated_at": "2026-12-15T07:50:04+00:00",
+      "output": "exports/挽昼.mp4",
+      "note": "天体动效版，三种日轮配合姓名，未含人物形象；原速配乐、60 fps、1833 帧。"
+    },
+    "check": {
+      "status": "completed",
+      "output": "results/交付.md",
+      "note": "技术核查通过，已复核 18 镜抽帧、重点切点、标题与音轨。角色画面待作者提供后另作修订。",
+      "updated_at": "2026-12-15T07:50:04+00:00"
+    }
+  }
+}

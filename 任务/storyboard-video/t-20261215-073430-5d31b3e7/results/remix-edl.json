@@ -1,0 +1,999 @@
+{
+  "fps": 60,
+  "frames": 1833,
+  "source_fps": 24,
+  "music_in_sec": 75.575,
+  "picture": "inputs\\Triple Threat.mp4",
+  "music": "inputs\\FUNK MANDALA.m4a",
+  "poster_stills_sec": [
+    154.54,
+    18.79,
+    101.54
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 35,
+      "title": "手柄 · 开局",
+      "in_sec": 0.65,
+      "out_sec": 2.51,
+      "center_x": [
+        0.51,
+        0.51
+      ],
+      "center_y": [
+        0.58,
+        0.58
+      ],
+      "zoom": [
+        1.22,
+        1.02
+      ],
+      "style": 0,
+      "impact": 0.6,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 2,
+      "start": 35,
+      "end": 141,
+      "title": "三个人的沙发",
+      "in_sec": 3.04,
+      "out_sec": 7.97,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 1,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 3,
+      "start": 141,
+      "end": 176,
+      "title": "货架之间",
+      "in_sec": 77.48,
+      "out_sec": 79.23,
+      "center_x": [
+        0.445,
+        0.5
+      ],
+      "center_y": [
+        0.38,
+        0.38
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.25,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 4,
+      "start": 176,
+      "end": 193,
+      "title": "一瞬分神",
+      "in_sec": 79.3,
+      "out_sec": 79.62,
+      "center_x": [
+        0.521,
+        0.521
+      ],
+      "center_y": [
+        0.42,
+        0.42
+      ],
+      "zoom": [
+        1.04,
+        1.04
+      ],
+      "style": 0,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 5,
+      "start": 193,
+      "end": 211,
+      "title": "购物车滑出",
+      "in_sec": 79.68,
+      "out_sec": 80.11,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 2,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 6,
+      "start": 211,
+      "end": 246,
+      "title": "购物车里",
+      "in_sec": 82.41,
+      "out_sec": 83.22,
+      "center_x": [
+        0.464,
+        0.413
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 7,
+      "start": 246,
+      "end": 281,
+      "title": "摇摇欲坠",
+      "in_sec": 83.38,
+      "out_sec": 84.3,
+      "center_x": [
+        0.646,
+        0.705
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 3,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 8,
+      "start": 281,
+      "end": 316,
+      "title": "仰身 · 货架",
+      "in_sec": 85.31,
+      "out_sec": 86.66,
+      "center_x": [
+        0.236,
+        0.236
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 4,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 9,
+      "start": 316,
+      "end": 351,
+      "title": "仰身 · 冷光",
+      "in_sec": 86.67,
+      "out_sec": 88.17,
+      "center_x": [
+        0.234,
+        0.234
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 4,
+      "impact": 0.6,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 10,
+      "start": 351,
+      "end": 386,
+      "title": "腾空",
+      "in_sec": 88.22,
+      "out_sec": 89.0,
+      "center_x": [
+        0.602,
+        0.618
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.72,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 11,
+      "start": 386,
+      "end": 422,
+      "title": "手掌遮挡",
+      "in_sec": 13.42,
+      "out_sec": 14.13,
+      "center_x": [
+        0.306,
+        0.477
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 12,
+      "start": 422,
+      "end": 492,
+      "title": "三色分栏",
+      "in_sec": 14.6,
+      "out_sec": 17.44,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 5,
+      "impact": 0.25,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 13,
+      "start": 492,
+      "end": 527,
+      "title": "异色双瞳",
+      "in_sec": 147.54,
+      "out_sec": 149.95,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 6,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 14,
+      "start": 527,
+      "end": 562,
+      "title": "余光",
+      "in_sec": 149.95,
+      "out_sec": 150.04,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 7,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 15,
+      "start": 562,
+      "end": 632,
+      "title": "德蕾琪娜 · 戴镜",
+      "in_sec": 18.1,
+      "out_sec": 19.28,
+      "center_x": [
+        0.514,
+        0.514
+      ],
+      "center_y": [
+        0.49,
+        0.49
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 8,
+      "impact": 0.95,
+      "label": 0,
+      "ramp": 1.0
+    },
+    {
+      "id": 16,
+      "start": 632,
+      "end": 668,
+      "title": "指尖微光",
+      "in_sec": 29.65,
+      "out_sec": 31.41,
+      "center_x": [
+        0.35,
+        0.47
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 9,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 17,
+      "start": 668,
+      "end": 703,
+      "title": "光点落地",
+      "in_sec": 31.63,
+      "out_sec": 32.9,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.57,
+        0.57
+      ],
+      "zoom": [
+        1.02,
+        1.02
+      ],
+      "style": 0,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 18,
+      "start": 703,
+      "end": 773,
+      "title": "城市升起",
+      "in_sec": 32.98,
+      "out_sec": 35.44,
+      "center_x": [
+        0.345,
+        0.372
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.57,
+      "label": -1,
+      "ramp": 0.72
+    },
+    {
+      "id": 19,
+      "start": 773,
+      "end": 808,
+      "title": "光幕定位",
+      "in_sec": 96.18,
+      "out_sec": 98.35,
+      "center_x": [
+        0.494,
+        0.542
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 10,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 20,
+      "start": 808,
+      "end": 843,
+      "title": "坐标接力",
+      "in_sec": 98.63,
+      "out_sec": 99.49,
+      "center_x": [
+        0.535,
+        0.535
+      ],
+      "center_y": [
+        0.51,
+        0.51
+      ],
+      "zoom": [
+        1.02,
+        1.02
+      ],
+      "style": 0,
+      "impact": 0.35,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 21,
+      "start": 843,
+      "end": 914,
+      "title": "林德薇恩 · 接收",
+      "in_sec": 99.94,
+      "out_sec": 102.19,
+      "center_x": [
+        0.54,
+        0.557
+      ],
+      "center_y": [
+        0.44,
+        0.44
+      ],
+      "zoom": [
+        1.02,
+        1.11
+      ],
+      "style": 0,
+      "impact": 0.95,
+      "label": 1,
+      "ramp": 0.65
+    },
+    {
+      "id": 22,
+      "start": 914,
+      "end": 949,
+      "title": "后视镜",
+      "in_sec": 63.45,
+      "out_sec": 64.22,
+      "center_x": [
+        0.662,
+        0.683
+      ],
+      "center_y": [
+        0.424,
+        0.424
+      ],
+      "zoom": [
+        1.36,
+        1.36
+      ],
+      "style": 11,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 23,
+      "start": 949,
+      "end": 966,
+      "title": "换挡",
+      "in_sec": 64.38,
+      "out_sec": 65.04,
+      "center_x": [
+        0.521,
+        0.326
+      ],
+      "center_y": [
+        0.55,
+        0.55
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 24,
+      "start": 966,
+      "end": 984,
+      "title": "转速",
+      "in_sec": 106.59,
+      "out_sec": 107.35,
+      "center_x": [
+        0.492,
+        0.492
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.25,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 25,
+      "start": 984,
+      "end": 1001,
+      "title": "前灯",
+      "in_sec": 107.84,
+      "out_sec": 108.72,
+      "center_x": [
+        0.583,
+        0.53
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.5,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 26,
+      "start": 1001,
+      "end": 1054,
+      "title": "过弯",
+      "in_sec": 113.54,
+      "out_sec": 115.4,
+      "center_x": [
+        0.53,
+        0.442
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 12,
+      "impact": 0.67,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 27,
+      "start": 1054,
+      "end": 1089,
+      "title": "方向盘",
+      "in_sec": 61.14,
+      "out_sec": 63.3,
+      "center_x": [
+        0.502,
+        0.475
+      ],
+      "center_y": [
+        0.39,
+        0.39
+      ],
+      "zoom": [
+        1.015,
+        1.015
+      ],
+      "style": 0,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 28,
+      "start": 1089,
+      "end": 1124,
+      "title": "尾灯划过",
+      "in_sec": 59.77,
+      "out_sec": 60.94,
+      "center_x": [
+        0.486,
+        0.71
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.3
+    },
+    {
+      "id": 29,
+      "start": 1124,
+      "end": 1195,
+      "title": "艾尔妲 · 俯冲",
+      "in_sec": 41.03,
+      "out_sec": 42.64,
+      "center_x": [
+        0.684,
+        0.634
+      ],
+      "center_y": [
+        0.46,
+        0.46
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.8,
+      "label": 2,
+      "ramp": 1.0
+    },
+    {
+      "id": 30,
+      "start": 1195,
+      "end": 1265,
+      "title": "掠过高楼",
+      "in_sec": 42.75,
+      "out_sec": 46.16,
+      "center_x": [
+        0.541,
+        0.503
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.19,
+      "label": -1,
+      "ramp": 1.36
+    },
+    {
+      "id": 31,
+      "start": 1265,
+      "end": 1300,
+      "title": "破窗",
+      "in_sec": 48.29,
+      "out_sec": 50.02,
+      "center_x": [
+        0.31,
+        0.321
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.9,
+      "label": -1,
+      "ramp": 0.62
+    },
+    {
+      "id": 32,
+      "start": 1300,
+      "end": 1335,
+      "title": "回身",
+      "in_sec": 52.4,
+      "out_sec": 52.7,
+      "center_x": [
+        0.512,
+        0.49
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.45,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 33,
+      "start": 1335,
+      "end": 1406,
+      "title": "凝视",
+      "in_sec": 147.44,
+      "out_sec": 149.99,
+      "center_x": [
+        0.439,
+        0.568
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.02,
+        1.2
+      ],
+      "style": 13,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 34,
+      "start": 1406,
+      "end": 1441,
+      "title": "汽车入画",
+      "in_sec": 150.34,
+      "out_sec": 153.42,
+      "center_x": [
+        0.74,
+        0.718
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 14,
+      "impact": 1.0,
+      "label": -1,
+      "ramp": 0.53
+    },
+    {
+      "id": 35,
+      "start": 1441,
+      "end": 1476,
+      "title": "驾驶室",
+      "in_sec": 115.88,
+      "out_sec": 117.54,
+      "center_x": [
+        0.477,
+        0.45
+      ],
+      "center_y": [
+        0.38,
+        0.38
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 15,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 36,
+      "start": 1476,
+      "end": 1511,
+      "title": "指令",
+      "in_sec": 71.69,
+      "out_sec": 72.84,
+      "center_x": [
+        0.699,
+        0.668
+      ],
+      "center_y": [
+        0.36,
+        0.36
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.49,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 37,
+      "start": 1511,
+      "end": 1546,
+      "title": "冲过街口",
+      "in_sec": 119.04,
+      "out_sec": 120.32,
+      "center_x": [
+        0.621,
+        0.582
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.46,
+      "label": -1,
+      "ramp": 1.24
+    },
+    {
+      "id": 38,
+      "start": 1546,
+      "end": 1581,
+      "title": "桥上会合",
+      "in_sec": 163.38,
+      "out_sec": 166.88,
+      "center_x": [
+        0.609,
+        0.577
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 0,
+      "impact": 0.65,
+      "label": -1,
+      "ramp": 0.72
+    },
+    {
+      "id": 39,
+      "start": 1581,
+      "end": 1616,
+      "title": "打开箱子",
+      "in_sec": 167.2,
+      "out_sec": 167.98,
+      "center_x": [
+        0.391,
+        0.447
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 16,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 40,
+      "start": 1616,
+      "end": 1669,
+      "title": "金光照亮三人",
+      "in_sec": 168.05,
+      "out_sec": 169.58,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 17,
+      "impact": 0.0,
+      "label": -1,
+      "ramp": 1.0
+    },
+    {
+      "id": 41,
+      "start": 1669,
+      "end": 1833,
+      "title": "挽昼 · 三人海报",
+      "in_sec": 168.22,
+      "out_sec": 169.57,
+      "center_x": [
+        0.5,
+        0.5
+      ],
+      "center_y": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "style": 18,
+      "impact": 0.0,
+      "label": 3,
+      "ramp": 1.0
+    }
+  ]
+}
