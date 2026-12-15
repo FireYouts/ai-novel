@@ -4,26 +4,26 @@
   "title": "挽昼 · FUNK MANDALA 全程 2D 横屏剪辑",
   "scene_id": "storyboard-video",
   "created_at": "2026-12-15T07:34:30+00:00",
-  "updated_at": "2026-12-15T12:01:19+00:00",
+  "updated_at": "2026-12-15T12:16:24+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "scope": {
       "status": "completed",
       "output": "brief.md",
-      "updated_at": "2026-12-15T11:56:41+00:00",
-      "note": "按反馈锁定日常表演原速，逐镜核定原片帧段，走路保留 35 帧。"
+      "updated_at": "2026-12-15T12:12:36+00:00",
+      "note": "约40秒版，原速扩展门外同行，单独绘制纪念塔远景。"
     },
     "render": {
       "status": "completed",
-      "updated_at": "2026-12-15T12:00:13+00:00",
-      "output": "exports/挽昼-自然动作-横屏.mp4",
-      "note": "第五版横屏全程2D，两段实片回看，开头闭口后切走，走路恢复原速。并排对比见 exports/挽昼-步频口型对比.mp4。"
+      "updated_at": "2026-12-15T12:15:52+00:00",
+      "output": "exports/挽昼-余晖-横屏.mp4",
+      "note": "2395 帧保留原片二维表演，新增门外相遇和停步段。第 772–877 帧为纪念塔远景与三只飞鸟动画。"
     },
     "check": {
       "status": "completed",
-      "output": "results/自然动作交付.md",
-      "note": "逐帧核对 1833 帧，1306 帧锁定原速，26 秒走路保留 70 个输出帧。五个主落点、配乐同步、两片真峰值和对照短片检查通过。",
-      "updated_at": "2026-12-15T12:01:19+00:00"
+      "output": "results/余晖交付.md",
+      "note": "检查 2289 个原片输出帧、106 个天空镜输出帧与五个重拍，音轨延迟为 0 毫秒，真峰值 −2.6 dBTP。",
+      "updated_at": "2026-12-15T12:16:24+00:00"
     }
   }
 }
