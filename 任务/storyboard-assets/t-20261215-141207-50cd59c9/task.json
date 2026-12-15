@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "t-20261215-141207-50cd59c9",
+  "title": "挽昼《逆光》· D 似笑非笑",
+  "scene_id": "storyboard-assets",
+  "created_at": "2026-12-15T14:12:07+00:00",
+  "updated_at": "2026-12-15T14:15:40+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "inventory": {
+      "status": "completed",
+      "output": "results/逆光-封面D/asset-manifest.md",
+      "updated_at": "2026-12-15T14:14:52+00:00"
+    },
+    "references": {
+      "status": "completed",
+      "output": "results/逆光-封面D/reference-register.md",
+      "updated_at": "2026-12-15T14:14:52+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "results/逆光-封面D/asset-prompts.md",
+      "updated_at": "2026-12-15T14:14:53+00:00"
+    },
+    "scale": {
+      "status": "completed",
+      "output": "results/逆光-封面D/assets/scale/四图对比.png",
+      "updated_at": "2026-12-15T14:15:40+00:00"
+    },
+    "validate": {
+      "status": "completed",
+      "output": "results/逆光-封面D/asset-validation.md",
+      "updated_at": "2026-12-15T14:15:40+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/逆光-封面D/delivery.md",
+      "updated_at": "2026-12-15T14:15:40+00:00"
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "files": [
+    {
+      "file": "assets/covers/A-神性觉醒.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "33c3944c6ab0d1b3591b952c68167e6ef770d18eee4ee70486abab5f0d85c41f"
+    },
+    {
+      "file": "assets/covers/B-昼与夜.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8ff4290425d9ad73d26ca6b30c4ed967d754bd95700bc04d0bc5e4116ac4a81b"
+    },
+    {
+      "file": "assets/covers/C-余晖.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "bfd586e5c594f2f65523d06ea1150f6cb9ffe0e07fee5622802d9fccd05cce0b"
+    },
+    {
+      "file": "assets/covers/D-似笑非笑.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "2a3a70bf042d2e33a9b99a2c7a38960b3001e6c6b7324192d85bea82e3264a32"
+    },
+    {
+      "file": "assets/covers/D-似笑非笑-4x3.jpg",
+      "size": [
+        1440,
+        1080
+      ],
+      "sha256": "9cdedaa83c745f88635ba96bcaffd3aee5bb302d33a535d02c856aa67816d360"
+    },
+    {
+      "file": "assets/covers/D-似笑非笑-3x4.jpg",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "987817702409766a0be9d2c8dddedc39a433ec2e3eba6b9f8d14616da8e10ee8"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "assets/scale/四图对比.png",
+      "size": [
+        1432,
+        953
+      ],
+      "sha256": "237ac90d13807bfd62429cd354ffc11242a68547669a3ef6e5e1f2ac4c820586",
+      "images": [
+        {
+          "file": "assets/covers/A-神性觉醒.jpg",
+          "x": 32,
+          "y": 81,
+          "width": 672,
+          "height": 378
+        },
+        {
+          "file": "assets/covers/B-昼与夜.jpg",
+          "x": 728,
+          "y": 81,
+          "width": 672,
+          "height": 378
+        },
+        {
+          "file": "assets/covers/C-余晖.jpg",
+          "x": 32,
+          "y": 517,
+          "width": 672,
+          "height": 378
+        },
+        {
+          "file": "assets/covers/D-似笑非笑.jpg",
+          "x": 728,
+          "y": 517,
+          "width": 672,
+          "height": 378
+        }
+      ]
+    },
+    {
+      "file": "assets/scale/缩略图对比.png",
+      "size": [
+        996,
+        229
+      ],
+      "sha256": "8cea89e11ae98a5c217c402bb6dfc8d6570abf54009ac9061bfbe2247157f8a0",
+      "images": [
+        {
+          "file": "assets/covers/A-神性觉醒.jpg",
+          "x": 22,
+          "y": 62.5,
+          "width": 220,
+          "height": 123.75
+        },
+        {
+          "file": "assets/covers/B-昼与夜.jpg",
+          "x": 266,
+          "y": 62.5,
+          "width": 220,
+          "height": 123.75
+        },
+        {
+          "file": "assets/covers/C-余晖.jpg",
+          "x": 510,
+          "y": 62.5,
+          "width": 220,
+          "height": 123.75
+        },
+        {
+          "file": "assets/covers/D-似笑非笑.jpg",
+          "x": 754,
+          "y": 62.5,
+          "width": 220,
+          "height": 123.75
+        }
+      ]
+    },
+    {
+      "file": "assets/scale/裁切对比.png",
+      "size": [
+        1496,
+        499
+      ],
+      "sha256": "b7b51b49415bad4d5bf8ecb1c5ecfb097ad21a90ac0aa3449c38355df0c26149",
+      "images": [
+        {
+          "file": "assets/covers/D-似笑非笑.jpg",
+          "x": 32,
+          "y": 81,
+          "width": 640,
+          "height": 360
+        },
+        {
+          "file": "assets/covers/D-似笑非笑-4x3.jpg",
+          "x": 693,
+          "y": 81,
+          "width": 480,
+          "height": 360
+        },
+        {
+          "file": "assets/covers/D-似笑非笑-3x4.jpg",
+          "x": 1194,
+          "y": 81,
+          "width": 270,
+          "height": 360
+        }
+      ]
+    }
+  ],
+  "phoneWidths": [
+    320,
+    390,
+    640
+  ],
+  "keysAndDialog": true,
+  "offline": true,
+  "errors": []
+}
