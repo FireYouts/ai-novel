@@ -1,0 +1,15 @@
+# 取帧与重绘
+
+E 与 F 取自作者提供的《日陨之前》。以 FFmpeg 从 BT.709 视频解码两帧，保存 RGB PNG，再按[取景表](scale-bible.md)选取 16∶9 画面。未给 E 或 F 重画五官、改变颜色或添加特效。
+
+[试稿 E](../../drafts/E-迎战.png) · [试稿 F](../../drafts/F-回望.png) · [试稿 G](../../drafts/G-暮光.png)
+
+## G · 暮光
+
+使用内置 imagegen 生成静态横图。唯一输入为[回望原帧](../../inputs/references/5976.png)，改变天空和边光，保留回望的方向。以下为提交时的完整提示词。
+
+```text
+Use case: identity-preserve. Edit the supplied animation frame into one finished edge-to-edge landscape 16:9 still, a quiet alternate lighting pass for the cover of a hand-animated short called Against the Light. No lettering. The entire image is a single anime cel. Keep this exact woman in this EXACT shot, same face, same head angle, the same soft, slightly wistful look she gives her friends just outside the picture to the lower left, the same unforced, almost imperceptible warmth at her lips. Her gaze goes to someone she loves, far past us. Do not let her make eye contact with the viewer. The emotional message is the silent reassurance “I'll stay.” Preserve the naturally open eyelids and comparatively small pupils, relaxed brows, the unusual shape of the lash lines, tiny gently parted lips, white fringe crossing the bridge of her nose, thin temple braid, flowing white hair, black and crimson high collar. Gold iris on image left and clear sky-blue iris on image right. Do not redesign or beautify her features.
+Reframe into a full bleed cinematic 16:9 close-up with no letterbox. Push in only a little, her luminous ivory hair and face filling the right two-thirds of the frame, crown and shoulder outside the frame, chin inside, open sky on left. The dramatic change is the LIGHT. The last sliver of daylight at the end of a storm, camera looking toward a blade of honey-gold horizon low at left. A large deep ultramarine cloud bank hangs above the streak of gold. Blue-violet reflected shadows in her windblown hair and beneath her chin; a narrow but brilliant run of golden light from the left grazes the flyaway tips, the cheek and both eyes. Keep the face readable and luminous. The warm edge light outlines a few large loose white locks caught by the wind, sweeping off to the right. Keep hair genuinely ivory white. Let graphic value contrast between the ivory silhouette and the inky cobalt sky give energy at thumbnail size. One believable light source across one face.
+Match the reference's understated traditional 2D animation drawing. Sparse delicate ink with confident angular ends, two clean flat cel tones on skin, large coherent silhouettes of hair, beautifully restrained hand-painted sky. Preserve slight natural asymmetry, no glossy or enhanced skin, no 3D, no fantasy-poster rendering, no high-detail AI hair filaments, no makeup or blush, no sparkly eye effects or lens flares. Absolutely no smug expression, no smirk, no seductive look, no sneer, no anger, no arched eyebrow or raised lip corner. No tears. No extra people, scenery objects, new accessories, dust, particles, feathers, petals, birds, text, signature, logos, black bars, or border.
+```

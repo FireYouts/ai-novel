@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>挽昼 · 逆光 ｜ 四款封面对比</title>
+<style>
+:root {
+  color-scheme: dark;
+  background: #101115;
+  color: #f5f4f1;
+  font: 15px/1.5 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+  --gold: #ffcf80;
+  --muted: #aeb0ba;
+  --line: #373842;
+  --gap: 18px;
+}
+* { box-sizing: border-box }
+body,h1,p,figure { margin: 0 }
+body:has(dialog[open]) { overflow: hidden }
+main { width: min(100% - 48px,1480px); margin: 0 auto; padding: 20px 0 }
+main[data-view="grid"] { max-width: max(860px,177.778vh - 324px) }
+main[data-view="mini"] { max-width: 934px }
+header, .heading, .choices, figcaption, .bar, .tools { display: flex; align-items: center }
+header, figcaption, .bar { justify-content: space-between }
+header { gap: 16px; margin-bottom: 18px }
+.heading { gap: 16px; align-items: baseline; flex-wrap: wrap }
+h1 { font-size: 23px; font-weight: 600; letter-spacing: .04em }
+p, figcaption a { color: var(--muted); font-size: 13px }
+button, a { cursor: pointer; touch-action: manipulation; color: inherit; font: inherit; text-decoration: none }
+button { border: 0; background: transparent }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px }
+.choices { border: 1px solid var(--line); background: #1d1e24; padding: 3px; gap: 2px; border-radius: 8px }
+.choices button {
+  white-space: nowrap; color: #c7cad1; padding: 6px 15px; border-radius: 5px; font-size: 13px;
+}
+.choices button:hover, a:hover { color: white }
+.choices [aria-pressed="true"] { background: #f1f1ef; color: #18191d; font-weight: 600 }
+section { display: grid; gap: 12px var(--gap); justify-content: center }
+#covers { grid-template-columns: repeat(2,minmax(0,1fr)) }
+#newart { grid-template-columns: repeat(3,minmax(0,1fr)) }
+[data-view="mini"] #covers { grid-template-columns: repeat(4,minmax(0,220px)) }
+[data-view="newart"] #covers, main:not([data-view="newart"]) #newart { display: none }
+figure { min-width: 0 }
+.frame { display: block; cursor: zoom-in }
+.frame:hover { outline: 1px solid var(--gold); outline-offset: 1px }
+.frame img { display: block; width: 100%; height: auto }
+figcaption { padding-top: 3px; gap: 6px; min-height: 36px; font-size: 14px }
+.code { color: var(--gold); font: 600 14px/1 Consolas,monospace; margin-right: 10px }
+figcaption a { padding: 6px 0 6px 6px; white-space: nowrap; color: var(--muted); font-size: 12px }
+.note { text-align: center; margin-top: 12px; font-size: 12px }
+dialog {
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  padding: 0; border: 0; color: inherit; background: #08090b;
+}
+dialog[open] { display: flex; flex-direction: column }
+dialog::backdrop { background: #08090b }
+.bar { padding: 9px 20px; background: #15161b; gap: 8px }
+.tools { gap: 8px }
+.tools button, .tools a {
+  display: flex; justify-content: center; align-items: center; border-radius: 4px;
+  min-width: 38px; height: 38px; padding: 0 10px; font-size: 14px; white-space: nowrap;
+}
+.tools button { background: #23252c; font: 24px/1 "Segoe UI",sans-serif }
+.tools button:hover,.tools a:hover { background: var(--line) }
+#full { width: 100%; object-fit: contain; flex: 1; min-height: 0; cursor: zoom-out }
+@media (max-width: 981px) {
+  [data-view="mini"] #covers { grid-template-columns: repeat(2,minmax(0,220px)) }
+  .heading { gap: 4px 12px }
+}
+@media (max-width: 750px) {
+  :root { --gap: 12px }
+  main { width: calc(100% - 28px); padding-top: 14px }
+  header { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 14px }
+  .choices { width: 100% }
+  .choices button { padding: 8px 2px; flex: 1 }
+  #covers, #newart { grid-template-columns: 1fr; row-gap: 6px }
+  #newart figure { margin: 0 auto; width: 100% }
+  .code { margin-right: 6px }
+  figcaption { font-size: 13px }
+  .bar { padding: 8px; flex-wrap: wrap; gap: 4px }
+  #caption { font-size: 14px }
+  .tools { gap: 4px }
+  .tools a { font-size: 13px; padding: 0 4px }
+}
+@media (max-width: 475px) {
+  .choices button { font-size: 12px }
+  #newart figcaption { flex-direction: column; gap: 0 }
+  #newart figcaption a { padding-left: 0 }
+}
+@media (max-width: 335px) {
+  [data-view="mini"] #covers { grid-template-columns: minmax(0,220px) }
+}
+</style>
+</head>
+<body>
+<main data-view="grid">
+  <header>
+    <div class="heading">
+      <h1>挽昼 · 逆光</h1>
+      <p id="description" aria-live="polite">上一版与新稿　16∶9</p>
+    </div>
+    <div class="choices" role="group" aria-label="查看方式">
+      <button type="button" data-mode="grid" aria-pressed="true">四图对比</button>
+      <button type="button" data-mode="mini" aria-pressed="false">缩略图</button>
+      <button type="button" data-mode="newart" aria-pressed="false">只看新稿</button>
+    </div>
+  </header>
+  <section id="covers" aria-label="四款横版封面"></section>
+  <section id="newart" aria-label="两张原画与一张重绘"></section>
+  <p class="note">点开封面可放大　·　← → 切换　·　Esc 返回</p>
+</main>
+<dialog aria-labelledby="caption">
+  <div class="bar">
+    <span id="caption" aria-live="polite"></span>
+    <div class="tools">
+      <a id="source" target="_blank" rel="noopener">打开原图 ↗</a>
+      <button type="button" id="previous" aria-label="上一张">‹</button>
+      <button type="button" id="next" aria-label="下一张">›</button>
+      <button type="button" id="close" aria-label="关闭" autofocus>×</button>
+    </div>
+  </div>
+  <img id="full" alt="">
+</dialog>
+<script>
+'use strict';
+const main = document.querySelector('main');
+const choices = document.querySelectorAll('[data-mode]');
+const viewer = document.querySelector('dialog');
+const full = document.getElementById('full');
+const source = document.getElementById('source');
+const caption = document.getElementById('caption');
+const description = document.getElementById('description');
+const covers = [
+  ['D', '似笑非笑', 'D-似笑非笑', 1920, 1080],
+  ['E', '迎战', 'E-迎战', 1920, 1080],
+  ['F', '回望', 'F-回望', 1920, 1080],
+  ['G', '暮光', 'G-暮光', 1920, 1080]
+];
+const newart = [
+  ['E', '迎战　原画 · 19.70 秒', 'E-迎战', 1920, 1080],
+  ['F', '回望　原画 · 29.42 秒', 'F-回望', 1920, 1080],
+  ['G', '暮光　AI 重绘', 'G-暮光', 1920, 1080]
+];
+function fill(id, entries) {
+  const section = document.getElementById(id);
+  for (const [code,name,file,w,h] of entries) {
+    const label = code + ' ' + name;
+    const href = './assets/covers/' + file + '.jpg';
+    const figure = document.createElement('figure');
+    figure.innerHTML = `
+      <a class="frame" href="${href}" aria-label="放大${label}" aria-haspopup="dialog">
+        <img src="${href}" width="${w}" height="${h}" alt="${label}">
+      </a>
+      <figcaption>
+        <span><span class="code">${code}</span>${name}</span>
+        <a href="${href}" target="_blank" rel="noopener" aria-label="打开${label}原图">原图 ↗</a>
+      </figcaption>`;
+    section.append(figure);
+  }
+}
+fill('covers', covers);
+fill('newart', newart);
+function updateTitle() {
+  const width = Math.round(document.querySelector('#covers img').getBoundingClientRect().width);
+  description.textContent = {
+    grid: '上一版与新稿　16∶9',
+    mini: '缩略图对比　每张宽 ' + width + ' px',
+    newart: '迎战与回望　16∶9'
+  }[main.dataset.view];
+}
+for (const button of choices) {
+  button.addEventListener('click', () => {
+    main.dataset.view = button.dataset.mode;
+    for (const other of choices) other.setAttribute('aria-pressed', String(button === other));
+    updateTitle();
+  });
+}
+window.addEventListener('resize', updateTitle);
+let frames, current;
+function display(index) {
+  current = (index + frames.length) % frames.length;
+  const frame = frames[current];
+  caption.textContent = full.alt = frame.querySelector('img').alt;
+  source.href = full.src = frame.href;
+}
+for (const frame of document.querySelectorAll('.frame')) {
+  frame.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !viewer.showModal) return;
+    event.preventDefault();
+    frames = Array.from(frame.closest('section').querySelectorAll('.frame'));
+    display(frames.indexOf(frame));
+    viewer.showModal();
+  });
+}
+document.getElementById('previous').onclick = () => display(current - 1);
+document.getElementById('next').onclick = () => display(current + 1);
+document.getElementById('close').onclick = full.onclick = () => viewer.close();
+viewer.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    display(current + (event.key === 'ArrowLeft' ? -1 : 1));
+  }
+});
+viewer.addEventListener('close', () => frames[current].focus({preventScroll:true}));
+</script>
+</body>
+</html>
