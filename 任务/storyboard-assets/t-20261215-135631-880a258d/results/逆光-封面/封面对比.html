@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>挽昼 · 逆光 ｜ 封面对比</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #101115;
+  --text: #f3f1ec;
+  --muted: #a5a6b1;
+  --edge: #34363f;
+  --accent: #f3cc8d;
+  --gap: 18px;
+  font: 15px/1.5 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+* { box-sizing: border-box }
+body, figure, h1, p { margin: 0 }
+body:has(dialog[open]) { overflow: hidden }
+main {
+  width: min(100% - 48px, 1480px, max(740px, 177.78vh - 332px));
+  margin: 0 auto;
+  padding: 20px 0 24px;
+}
+header, .heading, .options, figcaption, .title, .bar, .tools {
+  display: flex;
+  align-items: center;
+}
+header, figcaption, .bar { justify-content: space-between }
+header { gap: 12px; margin: 0 0 17px }
+.heading { gap: 16px; align-items: baseline; flex-wrap: wrap }
+h1 { font-size: 23px; font-weight: 600; letter-spacing: .04em }
+p { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums }
+button, a {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  text-decoration: none;
+}
+button { background: none; border: 0 }
+button:focus-visible, a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.options { gap: 2px; padding: 3px; background: #1c1e24; border: 1px solid var(--edge); border-radius: 8px }
+.options button {
+  color: #c0c1ca;
+  white-space: nowrap;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 5px;
+}
+.options button:hover, a:hover { color: white }
+.options button[aria-pressed=true] { background: var(--text); color: #18191d; font-weight: 600 }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 14px var(--gap);
+}
+.grid.small { grid-template-columns: repeat(4, minmax(0,220px)); justify-content: center }
+.frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: #050507;
+  cursor: zoom-in;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.frame img { display: block; width: 100%; height: 100%; object-fit: contain }
+.frame:hover { outline: 1px solid var(--accent); outline-offset: 1px }
+figcaption { min-height: 36px; gap: 6px; padding: 3px 1px 0 }
+.title { gap: 10px; font-size: 14px; font-weight: 500; white-space: nowrap }
+.code { color: var(--accent); font: 600 13px/1 Consolas,monospace }
+figcaption a { color: var(--muted); padding: 5px 1px 5px 8px; font-size: 12px; white-space: nowrap }
+.note { text-align: center; font-size: 12px; margin-top: 10px }
+dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%; max-width: none;
+  height: 100%; max-height: none;
+  border: 0; padding: 0;
+  background: #060709;
+  color: var(--text);
+}
+dialog[open] { display: flex; flex-direction: column }
+dialog::backdrop { background: #060709 }
+.bar {
+  flex: none;
+  padding: 10px 22px;
+  min-height: 54px;
+  background: #14151a;
+  gap: 12px;
+}
+#caption { font-size: 16px; font-weight: 500 }
+.tools { gap: 9px; font-size: 14px }
+.tools a, .tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+.tools button { background: #242730; font: 23px/1 "Segoe UI",sans-serif }
+.tools a:hover, .tools button:hover { background: #393c47 }
+#full { display: block; width: 100%; min-height: 0; flex: 1; object-fit: contain; cursor: zoom-out }
+@media (max-width: 985px), (max-height: 710px) {
+  .grid.small { grid-template-columns: repeat(2,minmax(0,220px)) }
+}
+@media (max-width: 730px) {
+  :root { --gap: 12px }
+  main { width: calc(100% - 28px); padding-top: 14px }
+  header { align-items: flex-start; flex-direction: column; margin-bottom: 14px }
+  .heading { gap: 6px 12px }
+  .grid:not(.small) { grid-template-columns: 1fr; row-gap: 8px }
+  .title { gap: 6px; font-size: 13px }
+  .bar { padding: 8px; gap: 4px }
+  .tools { gap: 4px; font-size: 13px }
+  .tools a { padding: 0 6px }
+  #caption { font-size: 14px }
+}
+@media (max-width: 330px) {
+  .grid.small { grid-template-columns: minmax(0,220px) }
+  .bar { flex-wrap: wrap }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="heading">
+      <h1>挽昼 · 逆光</h1>
+      <p>封面对比　31.15 秒版　16∶9</p>
+    </div>
+    <div class="options" role="group" aria-label="对比尺寸">
+      <button type="button" aria-pressed="true" data-size="grid">四图对比</button>
+      <button type="button" aria-pressed="false" data-size="small">缩略图 · 220 px</button>
+    </div>
+  </header>
+  <section class="grid" aria-label="原片截图与三款封面">
+    <figure>
+      <a class="frame" href="./assets/covers/00-原片截图.jpg" aria-label="放大原片截图" aria-haspopup="dialog">
+        <img src="./assets/covers/00-原片截图.jpg" alt="原片截图">
+      </a>
+      <figcaption>
+        <span class="title"><span class="code">00</span>原片截图</span>
+        <a href="./assets/covers/00-原片截图.jpg" target="_blank" rel="noopener" aria-label="打开原片截图原图">原图 ↗</a>
+      </figcaption>
+    </figure>
+    <figure>
+      <a class="frame" href="./assets/covers/A-神性觉醒.jpg" aria-label="放大神性觉醒" aria-haspopup="dialog">
+        <img src="./assets/covers/A-神性觉醒.jpg" alt="神性觉醒">
+      </a>
+      <figcaption>
+        <span class="title"><span class="code">A</span>神性觉醒</span>
+        <a href="./assets/covers/A-神性觉醒.jpg" target="_blank" rel="noopener" aria-label="打开神性觉醒原图">原图 ↗</a>
+      </figcaption>
+    </figure>
+    <figure>
+      <a class="frame" href="./assets/covers/B-昼与夜.jpg" aria-label="放大昼与夜" aria-haspopup="dialog">
+        <img src="./assets/covers/B-昼与夜.jpg" alt="昼与夜">
+      </a>
+      <figcaption>
+        <span class="title"><span class="code">B</span>昼与夜</span>
+        <a href="./assets/covers/B-昼与夜.jpg" target="_blank" rel="noopener" aria-label="打开昼与夜原图">原图 ↗</a>
+      </figcaption>
+    </figure>
+    <figure>
+      <a class="frame" href="./assets/covers/C-余晖.jpg" aria-label="放大余晖" aria-haspopup="dialog">
+        <img src="./assets/covers/C-余晖.jpg" alt="余晖">
+      </a>
+      <figcaption>
+        <span class="title"><span class="code">C</span>余晖</span>
+        <a href="./assets/covers/C-余晖.jpg" target="_blank" rel="noopener" aria-label="打开余晖原图">原图 ↗</a>
+      </figcaption>
+    </figure>
+  </section>
+  <p class="note">点击封面放大 · ← → 切换 · Esc 返回</p>
+</main>
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="bar">
+    <span id="caption" aria-live="polite"></span>
+    <div class="tools">
+      <a id="source" target="_blank" rel="noopener">打开原图 ↗</a>
+      <button type="button" id="previous" aria-label="上一张" title="上一张（←）">‹</button>
+      <button type="button" id="next" aria-label="下一张" title="下一张（→）">›</button>
+      <button type="button" id="close" aria-label="关闭" title="关闭（Esc）" autofocus>×</button>
+    </div>
+  </div>
+  <img id="full" alt="">
+</dialog>
+<script>
+'use strict';
+const grid = document.querySelector('.grid');
+const choices = Array.from(document.querySelectorAll('[data-size]'));
+const frames = Array.from(document.querySelectorAll('.frame'));
+const viewer = document.getElementById('viewer');
+const full = document.getElementById('full');
+const source = document.getElementById('source');
+const caption = document.getElementById('caption');
+let current = 0;
+
+for (const button of choices) {
+  button.addEventListener('click', () => {
+    grid.classList.toggle('small', button.dataset.size === 'small');
+    for (const other of choices) other.setAttribute('aria-pressed', String(button === other));
+  });
+}
+
+function display(index) {
+  current = (index + frames.length) % frames.length;
+  const frame = frames[current];
+  const code = frame.closest('figure').querySelector('.code').textContent;
+  const name = frame.querySelector('img').alt;
+  caption.textContent = code + '　' + name;
+  source.href = frame.href;
+  full.alt = name;
+  full.src = frame.href;
+}
+
+frames.forEach((frame, index) => {
+  frame.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !viewer.showModal) return;
+    event.preventDefault();
+    display(index);
+    viewer.showModal();
+  });
+});
+document.getElementById('previous').addEventListener('click', () => display(current - 1));
+document.getElementById('next').addEventListener('click', () => display(current + 1));
+document.getElementById('close').addEventListener('click', () => viewer.close());
+full.addEventListener('click', () => viewer.close());
+viewer.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    display(current + (event.key === 'ArrowLeft' ? -1 : 1));
+  }
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    viewer.close();
+  }
+});
+viewer.addEventListener('close', () => frames[current].focus({preventScroll:true}));
+</script>
+</body>
+</html>
