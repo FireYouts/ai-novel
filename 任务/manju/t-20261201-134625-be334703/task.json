@@ -4,68 +4,68 @@
   "title": "特别行动组禁止说实话·横屏漫剧改编",
   "scene_id": "manju",
   "created_at": "2026-12-01T13:46:25+00:00",
-  "updated_at": "2026-12-15T12:32:46+00:00",
+  "updated_at": "2026-12-15T12:43:46+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
       "status": "completed",
       "output": "results/特别行动组禁止说实话-漫剧剧本/project-brief.md",
-      "updated_at": "2026-12-15T12:26:24+00:00",
-      "note": "延续150秒横屏，重构中段与代价"
+      "updated_at": "2026-12-15T12:38:34+00:00",
+      "note": "保留约150秒与 v006 喜剧基础"
     },
     "source": {
       "status": "completed",
       "output": "results/特别行动组禁止说实话-漫剧剧本/source-note.md",
-      "updated_at": "2026-12-15T12:26:24+00:00",
-      "note": "标明原著四节与新增内容"
+      "updated_at": "2026-12-15T12:38:35+00:00",
+      "note": "重查四节及前版逻辑漏洞"
     },
     "contract": {
       "status": "completed",
       "output": "results/特别行动组禁止说实话-漫剧剧本/story-spine.md",
-      "updated_at": "2026-12-15T12:27:41+00:00",
-      "note": "明确角色欲望与走廊声画顺序"
+      "updated_at": "2026-12-15T12:39:47+00:00",
+      "note": "三盆番茄和两机时空核对"
     },
     "cutting": {
       "status": "completed",
       "output": "results/特别行动组禁止说实话-漫剧剧本/cutting-table.md",
-      "updated_at": "2026-12-15T12:27:41+00:00",
-      "note": "25+25+78+22秒"
+      "updated_at": "2026-12-15T12:39:47+00:00",
+      "note": "保留150秒、四场"
     },
     "outline": {
       "status": "completed",
       "output": "results/特别行动组禁止说实话-漫剧剧本/outline/ep-01.json",
-      "updated_at": "2026-12-15T12:27:41+00:00",
-      "note": "关键选择集中于换角单上"
+      "updated_at": "2026-12-15T12:39:47+00:00",
+      "note": "喊卡前后分开，新增视频反转"
     },
     "draft": {
       "status": "completed",
-      "updated_at": "2026-12-15T12:32:46+00:00",
+      "updated_at": "2026-12-15T12:43:45+00:00",
       "output": "results/特别行动组禁止说实话-漫剧剧本/ep-01.md",
-      "note": "v006 四场重写，七处钩子，排演约150秒"
+      "note": "v007四场，改为合板后独立来电和番茄变化"
     },
     "self-check": {
       "status": "waiting",
       "output": "results/特别行动组禁止说实话-漫剧剧本/审核/format-report.md",
-      "updated_at": "2026-12-15T12:32:46+00:00",
-      "note": "独立格式、回放与三项反例已核；缺原format-audit.mjs"
+      "updated_at": "2026-12-15T12:43:46+00:00",
+      "note": "独立检查和四项反例通过，原format-audit.mjs仍缺失"
     },
     "revision": {
       "status": "completed",
       "output": "results/特别行动组禁止说实话-漫剧剧本/审核/revision-log.md",
-      "updated_at": "2026-12-15T12:32:46+00:00",
-      "note": "v006六遍精修，原声与回放对应"
+      "updated_at": "2026-12-15T12:43:46+00:00",
+      "note": "六遍精修，消除语序解释与戏内录音"
     },
     "audit": {
       "status": "needs_review",
       "output": "results/特别行动组禁止说实话-漫剧剧本/审核/review-ep-01.md",
-      "updated_at": "2026-12-15T12:32:46+00:00",
-      "note": "六项读稿已做，原M门及F01未核，走廊声画与改字待试读"
+      "updated_at": "2026-12-15T12:43:46+00:00",
+      "note": "六项人工复审已做，原M门和F01待核"
     },
     "delivery": {
       "status": "needs_review",
       "output": "results/剧本交付记录.md",
-      "updated_at": "2026-12-15T12:32:46+00:00",
-      "note": "v006试读稿和合集已提供，未标原生终审通过"
+      "updated_at": "2026-12-15T12:43:46+00:00",
+      "note": "v007稿与合集已提供，原机审未运行"
     }
   },
   "work_id": "短篇/特别行动组禁止说实话"
