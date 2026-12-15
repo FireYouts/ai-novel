@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "t-20261215-073430-5d31b3e7",
+  "title": "挽昼 · FUNK MANDALA 竖屏音乐短片",
+  "scene_id": "storyboard-video",
+  "created_at": "2026-12-15T07:34:30+00:00",
+  "updated_at": "2026-12-15T08:54:26+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "scope": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-15T08:31:48+00:00",
+      "note": "已核对作者两份原素材，沿用定案顺序与配乐，主交竖屏，附横屏。"
+    },
+    "render": {
+      "status": "completed",
+      "updated_at": "2026-12-15T08:54:26+00:00",
+      "output": "exports/挽昼-角色混剪-竖屏.mp4",
+      "note": "完成 41 镜双画幅剪辑。另交 exports/挽昼-角色混剪-横屏.mp4、两版封面及 results/remix-edl.json。仅保留指定 BGM。"
+    },
+    "check": {
+      "status": "completed",
+      "output": "results/混剪交付.md",
+      "note": "复查双版逐镜抽帧、眼神转场、车内分格和片尾。两版各解码 1833 帧，五处主切点通过，配乐偏移 0 毫秒。详见 results/混剪核验.json。",
+      "updated_at": "2026-12-15T08:54:26+00:00"
+    }
+  }
+}
