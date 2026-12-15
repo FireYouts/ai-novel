@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "t-20261201-134625-be334703",
+  "title": "特别行动组禁止说实话·横屏漫剧改编",
+  "scene_id": "manju",
+  "created_at": "2026-12-01T13:46:25+00:00",
+  "updated_at": "2026-12-15T12:16:35+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/project-brief.md",
+      "updated_at": "2026-12-15T12:08:37+00:00",
+      "note": "作者同意先做约150秒紧凑版"
+    },
+    "source": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/source-note.md",
+      "updated_at": "2026-12-15T12:08:37+00:00",
+      "note": "核对原作四节与v004复审"
+    },
+    "contract": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/story-spine.md",
+      "updated_at": "2026-12-15T12:09:35+00:00",
+      "note": "人物声音卡及事实表同步"
+    },
+    "cutting": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/cutting-table.md",
+      "updated_at": "2026-12-15T12:09:35+00:00",
+      "note": "单集25+30+70+25秒"
+    },
+    "outline": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/outline/ep-01.json",
+      "updated_at": "2026-12-15T12:10:05+00:00",
+      "note": "四场衔接，双职字幕回收"
+    },
+    "draft": {
+      "status": "completed",
+      "updated_at": "2026-12-15T12:16:35+00:00",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/ep-01.md",
+      "note": "v005 四场紧凑版，约150秒"
+    },
+    "self-check": {
+      "status": "waiting",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/审核/format-report.md",
+      "updated_at": "2026-12-15T12:16:35+00:00",
+      "note": "独立检查通过，原format-audit.mjs缺失，原M门和F01待核"
+    },
+    "revision": {
+      "status": "completed",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/审核/revision-log.md",
+      "updated_at": "2026-12-15T12:16:35+00:00",
+      "note": "六遍精修和独立脚本复检已做"
+    },
+    "audit": {
+      "status": "needs_review",
+      "output": "results/特别行动组禁止说实话-漫剧剧本/审核/review-ep-01.md",
+      "updated_at": "2026-12-15T12:16:35+00:00",
+      "note": "六项人工复审通过，原生机器门待补核"
+    },
+    "delivery": {
+      "status": "needs_review",
+      "output": "results/剧本交付记录.md",
+      "updated_at": "2026-12-15T12:16:35+00:00",
+      "note": "已提供v005剧本和合集，原生终审结论待核"
+    }
+  },
+  "work_id": "短篇/特别行动组禁止说实话"
+}
