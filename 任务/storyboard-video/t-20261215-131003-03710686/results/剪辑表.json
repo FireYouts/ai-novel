@@ -1,0 +1,493 @@
+{
+  "video": "../t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+  "music": "../t-20261215-073430-5d31b3e7/inputs/FUNK MANDALA.m4a",
+  "frames": 1307,
+  "fps": 60,
+  "source_fps": 30,
+  "song": {
+    "rate": 48000,
+    "start": 3823600,
+    "cut": 478640,
+    "skip": 224882,
+    "crossfade": 576
+  },
+  "convention": "成片起帧含，止帧不含，原片首尾帧均含。音乐按 48 kHz 样本记时，过渡区原曲秒按占比更高的声部记录。",
+  "shots": [
+    {
+      "id": 1,
+      "title": "金瞳迎面而来",
+      "start": 0,
+      "end": 36,
+      "first": 7054,
+      "last": 7071,
+      "rect": [
+        202,
+        157,
+        1472,
+        646
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 2,
+      "title": "暖光睁眼",
+      "start": 36,
+      "end": 70,
+      "first": 5014,
+      "last": 5030,
+      "rect": [
+        286,
+        183,
+        1416,
+        621
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 3,
+      "title": "转身，拉她跑起来",
+      "start": 70,
+      "end": 176,
+      "first": 5123,
+      "last": 5175,
+      "rect": [
+        178,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 4,
+      "title": "背后的红影",
+      "start": 176,
+      "end": 213,
+      "first": 6245,
+      "last": 6262,
+      "rect": [
+        78,
+        138,
+        1624,
+        712
+      ],
+      "natural": false,
+      "speed": 0.972973,
+      "type": "source"
+    },
+    {
+      "id": 5,
+      "title": "回望",
+      "start": 213,
+      "end": 265,
+      "first": 6620,
+      "last": 6645,
+      "rect": [
+        163,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 6,
+      "title": "鞋跟触地",
+      "start": 265,
+      "end": 317,
+      "first": 6695,
+      "last": 6720,
+      "rect": [
+        154,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 7,
+      "title": "蓝光破开",
+      "start": 317,
+      "end": 337,
+      "first": 6721,
+      "last": 6730,
+      "rect": [
+        154,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 8,
+      "title": "光线划过发梢，旋身",
+      "start": 337,
+      "end": 405,
+      "first": 6760,
+      "last": 6793,
+      "rect": [
+        102,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 9,
+      "title": "取势",
+      "start": 405,
+      "end": 423,
+      "first": 6794,
+      "last": 6802,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 10,
+      "title": "星光收束",
+      "start": 423,
+      "end": 458,
+      "first": 6840,
+      "last": 6856,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "natural": false,
+      "speed": 0.971429,
+      "type": "source"
+    },
+    {
+      "id": 11,
+      "title": "白星破开",
+      "start": 458,
+      "end": 476,
+      "first": 6857,
+      "last": 6865,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 12,
+      "title": "蓝焰展开",
+      "start": 476,
+      "end": 510,
+      "first": 6866,
+      "last": 6882,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 13,
+      "title": "蓝焰扫过画面，红色从右侧进入",
+      "start": 510,
+      "end": 574,
+      "first": 6920,
+      "last": 6951,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 14,
+      "title": "红蓝正面相撞",
+      "start": 574,
+      "end": 598,
+      "first": 7030,
+      "last": 7041,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 15,
+      "title": "突围",
+      "start": 598,
+      "end": 626,
+      "first": 7042,
+      "last": 7055,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 16,
+      "title": "抬眼",
+      "start": 626,
+      "end": 670,
+      "first": 7056,
+      "last": 7077,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 17,
+      "title": "金瞳化白",
+      "start": 670,
+      "end": 686,
+      "first": 7078,
+      "last": 7085,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 18,
+      "title": "记起两人推开门的瞬间",
+      "start": 686,
+      "end": 740,
+      "first": 5209,
+      "last": 5235,
+      "rect": [
+        146,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 19,
+      "title": "门缝中的光变成一道蓝光",
+      "start": 740,
+      "end": 756,
+      "first": 7101,
+      "last": 7108,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 20,
+      "title": "光落地面",
+      "start": 756,
+      "end": 790,
+      "first": 7109,
+      "last": 7125,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 21,
+      "title": "红影裂开",
+      "start": 790,
+      "end": 845,
+      "first": 7126,
+      "last": 7151,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "natural": false,
+      "speed": 0.945455,
+      "type": "source"
+    },
+    {
+      "id": 22,
+      "title": "蓝色剪影",
+      "start": 845,
+      "end": 879,
+      "first": 7152,
+      "last": 7166,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "natural": false,
+      "speed": 0.882353,
+      "type": "source"
+    },
+    {
+      "id": 23,
+      "title": "反相",
+      "start": 879,
+      "end": 899,
+      "first": 7167,
+      "last": 7176,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 24,
+      "title": "蓝光迸开",
+      "start": 899,
+      "end": 967,
+      "first": 7177,
+      "last": 7210,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 25,
+      "title": "碎片散开",
+      "start": 967,
+      "end": 1021,
+      "first": 7211,
+      "last": 7237,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 26,
+      "title": "光中回望，走向同伴",
+      "start": 1021,
+      "end": 1091,
+      "first": 6371,
+      "last": 6405,
+      "rect": [
+        132,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 27,
+      "title": "同伴回首",
+      "start": 1091,
+      "end": 1143,
+      "first": 6406,
+      "last": 6431,
+      "rect": [
+        150,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    },
+    {
+      "id": 28,
+      "title": "微笑，挽昼题字",
+      "start": 1143,
+      "end": 1307,
+      "first": 5946,
+      "last": 6027,
+      "rect": [
+        6,
+        138,
+        1624,
+        712
+      ],
+      "natural": true,
+      "speed": 1.0,
+      "type": "source"
+    }
+  ]
+}
