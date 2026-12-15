@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "storyboard-video",
+  "title": "分镜动画样片",
+  "description": "从已交付的镜头表与选用原画制作可播放的动画片段。",
+  "work_binding": "optional",
+  "skills": [
+    "ltx-storyboard-director"
+  ],
+  "steps": [
+    {
+      "id": "scope",
+      "title": "核定选段",
+      "dependencies": [],
+      "completion": "记录来源、镜号、对白、画幅、帧率和制作方式。"
+    },
+    {
+      "id": "render",
+      "title": "逐镜制作与混音",
+      "dependencies": [
+        "scope"
+      ],
+      "completion": "交付按原镜序剪辑、带对白及现场声的样片。"
+    },
+    {
+      "id": "check",
+      "title": "回看与交付",
+      "dependencies": [
+        "render"
+      ],
+      "completion": "复查动作、切点、文字、音轨和视频解码，登记成片及限制。"
+    }
+  ]
+}

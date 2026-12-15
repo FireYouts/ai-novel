@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "timeline_kind": "planning",
+  "fps": 60,
+  "time_units": "frames",
+  "max_frames": 1833,
+  "source_audio": "../inputs/FUNK MANDALA.m4a",
+  "audio_in_seconds": 75.575,
+  "groups": [
+    {
+      "id": "LTX-01",
+      "title": "海上的黑日",
+      "global_prompt_zh": "竖幅天体动画。海天深蓝近黑，星光细小稀疏。日轮背光勾出清晰的金边，轨道带有镂空金属纹。三色预告沿用黑色圆心，暗部保留空间层次。画面内无人物和文字。",
+      "global_prompt_en": "Vertical celestial animation. The sea and sky are nearly black with a deep blue cast and sparse, tiny stars. Backlighting gives the sun a crisp gold rim. Its orbits have a pierced metal finish. The three color previews share a black core and layered shadows. No people or lettering.",
+      "start_frame": 0,
+      "fps": 60,
+      "time_units": "frames",
+      "max_frames": 562,
+      "segment_lengths": [
+        141,
+        140,
+        141,
+        105,
+        35
+      ],
+      "frames": [
+        {
+          "shot_id": "SHOT-001",
+          "title": "潮光",
+          "start_frame": 0,
+          "frame_count": 141,
+          "prompt_zh": "平视远景缓推。深蓝星空下，日食悬在海上，水纹把金光打碎，暗日渐大，倒影仍与日轮对齐。",
+          "prompt_en": "Slow push in a level wide shot. An eclipse hangs over the sea under a deep blue star field. Ripples break the golden light into flecks. The dark disc grows while its reflection stays aligned below it."
+        },
+        {
+          "shot_id": "SHOT-002",
+          "title": "日缘",
+          "start_frame": 141,
+          "frame_count": 140,
+          "prompt_zh": "斜构图极近特写。日缘斜穿画面，镜头贴弧线掠过，金焰从黑暗边界涌出，留下明亮弧边。",
+          "prompt_en": "Extreme close-up on a diagonal solar limb. Skim along the curve as gold flares rise from the dark boundary, leaving a luminous arc."
+        },
+        {
+          "shot_id": "SHOT-003",
+          "title": "三轨",
+          "start_frame": 281,
+          "frame_count": 141,
+          "prompt_zh": "正面全景，机位稳定。小黑日居中，三道倾斜金轨绕它旋转，前后交错，最后围成一组镂空椭圆。",
+          "prompt_en": "Steady frontal wide shot. Three tilted gold tracks orbit a small central black sun, crossing in front and behind to form a set of openwork ellipses."
+        },
+        {
+          "shot_id": "SHOT-004",
+          "title": "并昼",
+          "start_frame": 422,
+          "frame_count": 105,
+          "prompt_zh": "固定正面中景。三条竖屏并排，白金、赤金、黑金日轮各占一栏，亮边转动，三颗暗核保持分离。",
+          "prompt_en": "Locked frontal medium shot. Three vertical panels each hold a sun in platinum, red gold or black and gold. Their bright rims turn while the three dark cores stay separate."
+        },
+        {
+          "shot_id": "SHOT-005",
+          "title": "余火",
+          "start_frame": 527,
+          "frame_count": 35,
+          "prompt_zh": "正对画心固定特写。金光向中心收束，周围迅速变暗，最后仅留一粒金色光点。",
+          "prompt_en": "Locked head-on close-up. Gold light contracts toward the center as the surroundings rapidly darken. A single golden point remains."
+        }
+      ],
+      "timeline_data_zh": {
+        "segments": [
+          {
+            "shot_id": "SHOT-001",
+            "start_frame": 0,
+            "frame_count": 141,
+            "prompt": "平视远景缓推。深蓝星空下，日食悬在海上，水纹把金光打碎，暗日渐大，倒影仍与日轮对齐。"
+          },
+          {
+            "shot_id": "SHOT-002",
+            "start_frame": 141,
+            "frame_count": 140,
+            "prompt": "斜构图极近特写。日缘斜穿画面，镜头贴弧线掠过，金焰从黑暗边界涌出，留下明亮弧边。"
+          },
+          {
+            "shot_id": "SHOT-003",
+            "start_frame": 281,
+            "frame_count": 141,
+            "prompt": "正面全景，机位稳定。小黑日居中，三道倾斜金轨绕它旋转，前后交错，最后围成一组镂空椭圆。"
+          },
+          {
+            "shot_id": "SHOT-004",
+            "start_frame": 422,
+            "frame_count": 105,
+            "prompt": "固定正面中景。三条竖屏并排，白金、赤金、黑金日轮各占一栏，亮边转动，三颗暗核保持分离。"
+          },
+          {
+            "shot_id": "SHOT-005",
+            "start_frame": 527,
+            "frame_count": 35,
+            "prompt": "正对画心固定特写。金光向中心收束，周围迅速变暗，最后仅留一粒金色光点。"
+          }
+        ]
+      },
+      "timeline_data_en": {
+        "segments": [
+          {
+            "shot_id": "SHOT-001",
+            "start_frame": 0,
+            "frame_count": 141,
+            "prompt": "Slow push in a level wide shot. An eclipse hangs over the sea under a deep blue star field. Ripples break the golden light into flecks. The dark disc grows while its reflection stays aligned below it."
+          },
+          {
+            "shot_id": "SHOT-002",
+            "start_frame": 141,
+            "frame_count": 140,
+            "prompt": "Extreme close-up on a diagonal solar limb. Skim along the curve as gold flares rise from the dark boundary, leaving a luminous arc."
+          },
+          {
+            "shot_id": "SHOT-003",
+            "start_frame": 281,
+            "frame_count": 141,
+            "prompt": "Steady frontal wide shot. Three tilted gold tracks orbit a small central black sun, crossing in front and behind to form a set of openwork ellipses."
+          },
+          {
+            "shot_id": "SHOT-004",
+            "start_frame": 422,
+            "frame_count": 105,
+            "prompt": "Locked frontal medium shot. Three vertical panels each hold a sun in platinum, red gold or black and gold. Their bright rims turn while the three dark cores stay separate."
+          },
+          {
+            "shot_id": "SHOT-005",
+            "start_frame": 527,
+            "frame_count": 35,
+            "prompt": "Locked head-on close-up. Gold light contracts toward the center as the surroundings rapidly darken. A single golden point remains."
+          }
+        ]
+      },
+      "local_prompts_zh": [
+        "平视远景缓推。深蓝星空下，日食悬在海上，水纹把金光打碎，暗日渐大，倒影仍与日轮对齐。",
+        "斜构图极近特写。日缘斜穿画面，镜头贴弧线掠过，金焰从黑暗边界涌出，留下明亮弧边。",
+        "正面全景，机位稳定。小黑日居中，三道倾斜金轨绕它旋转，前后交错，最后围成一组镂空椭圆。",
+        "固定正面中景。三条竖屏并排，白金、赤金、黑金日轮各占一栏，亮边转动，三颗暗核保持分离。",
+        "正对画心固定特写。金光向中心收束，周围迅速变暗，最后仅留一粒金色光点。"
+      ],
+      "local_prompts_en": [
+        "Slow push in a level wide shot. An eclipse hangs over the sea under a deep blue star field. Ripples break the golden light into flecks. The dark disc grows while its reflection stays aligned below it.",
+        "Extreme close-up on a diagonal solar limb. Skim along the curve as gold flares rise from the dark boundary, leaving a luminous arc.",
+        "Steady frontal wide shot. Three tilted gold tracks orbit a small central black sun, crossing in front and behind to form a set of openwork ellipses.",
+        "Locked frontal medium shot. Three vertical panels each hold a sun in platinum, red gold or black and gold. Their bright rims turn while the three dark cores stay separate.",
+        "Locked head-on close-up. Gold light contracts toward the center as the surroundings rapidly darken. A single golden point remains."
+      ]
+    },
+    {
+      "id": "LTX-02",
+      "title": "白金破晓",
+      "global_prompt_zh": "竖幅深空中，白金色六瓣晶盘带有透亮棱面，冷白星芒从圆心透出，纤细金线分开内外两层。边缘反光清晰，黑底衬出晶体厚度。画面内无人物和文字。",
+      "global_prompt_en": "Vertical deep space. A platinum six-petaled disc has translucent facets, cool white rays from its center and fine gold lines separating its inner and outer layers. Crisp edge reflections against black give the crystal depth. No people or lettering.",
+      "start_frame": 562,
+      "fps": 60,
+      "time_units": "frames",
+      "max_frames": 281,
+      "segment_lengths": [
+        141,
+        70,
+        70
+      ],
+      "frames": [
+        {
+          "shot_id": "SHOT-006",
+          "title": "初绽",
+          "start_frame": 0,
+          "frame_count": 141,
+          "prompt_zh": "正面全景，固定机位。白金星芒从中心跳亮，六瓣冰晶向外伸展，停成完整的放射形星盘。",
+          "prompt_en": "Locked frontal wide shot. A platinum star lights up at the center. Six ice-crystal petals stretch outward and settle into a complete radial disc."
+        },
+        {
+          "shot_id": "SHOT-007",
+          "title": "折光",
+          "start_frame": 141,
+          "frame_count": 70,
+          "prompt_zh": "斜向微距。镜头贴着白金盘缘旋过，晶棱依次反光，最后一条亮边掠过画心。",
+          "prompt_en": "Oblique macro view. Sweep around the platinum rim as its facets catch the light one after another. A last bright edge crosses the center of the frame."
+        },
+        {
+          "shot_id": "SHOT-008",
+          "title": "星爆",
+          "start_frame": 211,
+          "frame_count": 70,
+          "prompt_zh": "正面近景快速拉远。六瓣晶盘从局部露出全貌，白光沿尖端向外迸发，完整星芒留在中央。",
+          "prompt_en": "Pull back quickly from a frontal close shot to reveal the full six-petaled disc. White light bursts from its tips, leaving the complete starburst in the center."
+        }
+      ],
+      "timeline_data_zh": {
+        "segments": [
+          {
+            "shot_id": "SHOT-006",
+            "start_frame": 0,
+            "frame_count": 141,
+            "prompt": "正面全景，固定机位。白金星芒从中心跳亮，六瓣冰晶向外伸展，停成完整的放射形星盘。"
+          },
+          {
+            "shot_id": "SHOT-007",
+            "start_frame": 141,
+            "frame_count": 70,
+            "prompt": "斜向微距。镜头贴着白金盘缘旋过，晶棱依次反光，最后一条亮边掠过画心。"
+          },
+          {
+            "shot_id": "SHOT-008",
+            "start_frame": 211,
+            "frame_count": 70,
+            "prompt": "正面近景快速拉远。六瓣晶盘从局部露出全貌，白光沿尖端向外迸发，完整星芒留在中央。"
+          }
+        ]
+      },
+      "timeline_data_en": {
+        "segments": [
+          {
+            "shot_id": "SHOT-006",
+            "start_frame": 0,
+            "frame_count": 141,
+            "prompt": "Locked frontal wide shot. A platinum star lights up at the center. Six ice-crystal petals stretch outward and settle into a complete radial disc."
+          },
+          {
+            "shot_id": "SHOT-007",
+            "start_frame": 141,
+            "frame_count": 70,
+            "prompt": "Oblique macro view. Sweep around the platinum rim as its facets catch the light one after another. A last bright edge crosses the center of the frame."
+          },
+          {
+            "shot_id": "SHOT-008",
+            "start_frame": 211,
+            "frame_count": 70,
+            "prompt": "Pull back quickly from a frontal close shot to reveal the full six-petaled disc. White light bursts from its tips, leaving the complete starburst in the center."
+          }
+        ]
+      },
+      "local_prompts_zh": [
+        "正面全景，固定机位。白金星芒从中心跳亮，六瓣冰晶向外伸展，停成完整的放射形星盘。",
+        "斜向微距。镜头贴着白金盘缘旋过，晶棱依次反光，最后一条亮边掠过画心。",
+        "正面近景快速拉远。六瓣晶盘从局部露出全貌，白光沿尖端向外迸发，完整星芒留在中央。"
+      ],
+      "local_prompts_en": [
+        "Locked frontal wide shot. A platinum star lights up at the center. Six ice-crystal petals stretch outward and settle into a complete radial disc.",
+        "Oblique macro view. Sweep around the platinum rim as its facets catch the light one after another. A last bright edge crosses the center of the frame.",
+        "Pull back quickly from a frontal close shot to reveal the full six-petaled disc. White light bursts from its tips, leaving the complete starburst in the center."
+      ]
+    },
+    {
+      "id": "LTX-03",
+      "title": "赤金裂日",
+      "global_prompt_zh": "竖幅高反差天体动画。猩红光带照亮暗红烟雾，断弧与尖瓣带有金色轮廓。硬边和暗隙分明，火光从盘内透出。画面内无人物和文字。",
+      "global_prompt_en": "High-contrast vertical celestial animation. Scarlet bands light up deep red haze. Broken arcs and pointed petals have gold edges. Crisp outlines frame dark gaps, with firelight shining from inside the disc. No people or lettering.",
+      "start_frame": 843,
+      "fps": 60,
+      "time_units": "frames",
+      "max_frames": 281,
+      "segment_lengths": [
+        71,
+        70,
+        140
+      ],
+      "frames": [
+        {
+          "shot_id": "SHOT-009",
+          "title": "分日",
+          "start_frame": 0,
+          "frame_count": 71,
+          "prompt_zh": "正面近景，固定机位。暗日占据画心，一道猩红亮线斜掠过圆面，留下明亮的分界。",
+          "prompt_en": "Locked frontal close shot. A dark sun fills the center. A scarlet line streaks diagonally across the disc and leaves a bright divide."
+        },
+        {
+          "shot_id": "SHOT-010",
+          "title": "断环",
+          "start_frame": 71,
+          "frame_count": 70,
+          "prompt_zh": "斜向微距掠过盘面。多重赤红断弧先后滑入画面，弧间露出暗隙，末端的金边分开。",
+          "prompt_en": "Skim the disc in an oblique macro shot. Layers of broken red arcs slip into view in succession. Dark gaps open between them as the gold edges at their ends separate."
+        },
+        {
+          "shot_id": "SHOT-011",
+          "title": "焰冠",
+          "start_frame": 141,
+          "frame_count": 140,
+          "prompt_zh": "正面全景，机位稳定。红金日冕围住黑心，尖瓣逐层张开，最终形成一整圈炽亮的外缘。",
+          "prompt_en": "Steady frontal wide shot. A red-gold corona surrounds a black core. Pointed petals unfold in layers until a blazing rim encircles the entire disc."
+        }
+      ],
+      "timeline_data_zh": {
+        "segments": [
+          {
+            "shot_id": "SHOT-009",
+            "start_frame": 0,
+            "frame_count": 71,
+            "prompt": "正面近景，固定机位。暗日占据画心，一道猩红亮线斜掠过圆面，留下明亮的分界。"
+          },
+          {
+            "shot_id": "SHOT-010",
+            "start_frame": 71,
+            "frame_count": 70,
+            "prompt": "斜向微距掠过盘面。多重赤红断弧先后滑入画面，弧间露出暗隙，末端的金边分开。"
+          },
+          {
+            "shot_id": "SHOT-011",
+            "start_frame": 141,
+            "frame_count": 140,
+            "prompt": "正面全景，机位稳定。红金日冕围住黑心，尖瓣逐层张开，最终形成一整圈炽亮的外缘。"
+          }
+        ]
+      },
+      "timeline_data_en": {
+        "segments": [
+          {
+            "shot_id": "SHOT-009",
+            "start_frame": 0,
+            "frame_count": 71,
+            "prompt": "Locked frontal close shot. A dark sun fills the center. A scarlet line streaks diagonally across the disc and leaves a bright divide."
+          },
+          {
+            "shot_id": "SHOT-010",
+            "start_frame": 71,
+            "frame_count": 70,
+            "prompt": "Skim the disc in an oblique macro shot. Layers of broken red arcs slip into view in succession. Dark gaps open between them as the gold edges at their ends separate."
+          },
+          {
+            "shot_id": "SHOT-011",
+            "start_frame": 141,
+            "frame_count": 140,
+            "prompt": "Steady frontal wide shot. A red-gold corona surrounds a black core. Pointed petals unfold in layers until a blazing rim encircles the entire disc."
+          }
+        ]
+      },
+      "local_prompts_zh": [
+        "正面近景，固定机位。暗日占据画心，一道猩红亮线斜掠过圆面，留下明亮的分界。",
+        "斜向微距掠过盘面。多重赤红断弧先后滑入画面，弧间露出暗隙，末端的金边分开。",
+        "正面全景，机位稳定。红金日冕围住黑心，尖瓣逐层张开，最终形成一整圈炽亮的外缘。"
+      ],
+      "local_prompts_en": [
+        "Locked frontal close shot. A dark sun fills the center. A scarlet line streaks diagonally across the disc and leaves a bright divide.",
+        "Skim the disc in an oblique macro shot. Layers of broken red arcs slip into view in succession. Dark gaps open between them as the gold edges at their ends separate.",
+        "Steady frontal wide shot. A red-gold corona surrounds a black core. Pointed petals unfold in layers until a blazing rim encircles the entire disc."
+      ]
+    },
+    {
+      "id": "LTX-04",
+      "title": "黑金临海",
+      "global_prompt_zh": "竖幅天体动画。黑色日心由细金边勾勒，金属高光集中在盘缘，远处沉入蓝黑色。海面与天空共用这一处金色光源。保持重心稳定，画面内无人物和文字。",
+      "global_prompt_en": "Vertical celestial animation. A slender gold rim outlines a black solar core. Metallic highlights stay near the rim, with blue-black depths beyond. The same gold light illuminates sea and sky. Keep a steady visual center. No people or lettering.",
+      "start_frame": 1124,
+      "fps": 60,
+      "time_units": "frames",
+      "max_frames": 282,
+      "segment_lengths": [
+        141,
+        141
+      ],
+      "frames": [
+        {
+          "shot_id": "SHOT-012",
+          "title": "静轨",
+          "start_frame": 0,
+          "frame_count": 141,
+          "prompt_zh": "正面全景，固定机位。暗日居中，黑金星盘围着它缓转，光沿刻纹移动，日心始终沉静。",
+          "prompt_en": "Locked frontal wide shot. A black-and-gold astrolabe turns slowly around a central dark sun. Light travels along its engraved lines while the core stays still."
+        },
+        {
+          "shot_id": "SHOT-013",
+          "title": "映海",
+          "start_frame": 141,
+          "frame_count": 141,
+          "prompt_zh": "平视远景缓推。金色日食悬在海上，水面映出圆弧，细波扰动倒影，日轮渐大，金光仍在正下方。",
+          "prompt_en": "Push in slowly from a level wide shot. A golden eclipse hangs above the sea. A reflected arc trembles on fine ripples as the disc grows, with its light still directly below."
+        }
+      ],
+      "timeline_data_zh": {
+        "segments": [
+          {
+            "shot_id": "SHOT-012",
+            "start_frame": 0,
+            "frame_count": 141,
+            "prompt": "正面全景，固定机位。暗日居中，黑金星盘围着它缓转，光沿刻纹移动，日心始终沉静。"
+          },
+          {
+            "shot_id": "SHOT-013",
+            "start_frame": 141,
+            "frame_count": 141,
+            "prompt": "平视远景缓推。金色日食悬在海上，水面映出圆弧，细波扰动倒影，日轮渐大，金光仍在正下方。"
+          }
+        ]
+      },
+      "timeline_data_en": {
+        "segments": [
+          {
+            "shot_id": "SHOT-012",
+            "start_frame": 0,
+            "frame_count": 141,
+            "prompt": "Locked frontal wide shot. A black-and-gold astrolabe turns slowly around a central dark sun. Light travels along its engraved lines while the core stays still."
+          },
+          {
+            "shot_id": "SHOT-013",
+            "start_frame": 141,
+            "frame_count": 141,
+            "prompt": "Push in slowly from a level wide shot. A golden eclipse hangs above the sea. A reflected arc trembles on fine ripples as the disc grows, with its light still directly below."
+          }
+        ]
+      },
+      "local_prompts_zh": [
+        "正面全景，固定机位。暗日居中，黑金星盘围着它缓转，光沿刻纹移动，日心始终沉静。",
+        "平视远景缓推。金色日食悬在海上，水面映出圆弧，细波扰动倒影，日轮渐大，金光仍在正下方。"
+      ],
+      "local_prompts_en": [
+        "Locked frontal wide shot. A black-and-gold astrolabe turns slowly around a central dark sun. Light travels along its engraved lines while the core stays still.",
+        "Push in slowly from a level wide shot. A golden eclipse hangs above the sea. A reflected arc trembles on fine ripples as the disc grows, with its light still directly below."
+      ]
+    },
+    {
+      "id": "LTX-05",
+      "title": "三轮合昼",
+      "global_prompt_zh": "竖屏深空构图。白金晶瓣、赤金尖冠和黑金圆盘保持各自轮廓，光沿同一个画心聚集。暗底衬出三重明度，金色高光贯穿三种材质。画面内无人物和文字。",
+      "global_prompt_en": "Vertical deep space. Platinum crystal petals, a pointed red-gold crown and a black-and-gold disc keep their distinct contours. Light converges on one center. A dark field separates their three brightness levels. Gold highlights link the materials. No people or lettering.",
+      "start_frame": 1406,
+      "fps": 60,
+      "time_units": "frames",
+      "max_frames": 263,
+      "segment_lengths": [
+        35,
+        35,
+        70,
+        123
+      ],
+      "frames": [
+        {
+          "shot_id": "SHOT-014",
+          "title": "收晶",
+          "start_frame": 0,
+          "frame_count": 35,
+          "prompt_zh": "正面固定全景。白金六瓣轮展开在画心，晶尖急速内收，留下紧凑的亮核。",
+          "prompt_en": "Locked frontal wide shot. A platinum six-petaled wheel spans the center. Its crystal tips rush inward and leave a compact bright core."
+        },
+        {
+          "shot_id": "SHOT-015",
+          "title": "收焰",
+          "start_frame": 35,
+          "frame_count": 35,
+          "prompt_zh": "正面固定全景。赤金尖瓣环绕日心，外缘迅速向内缩拢，红光聚在中央。",
+          "prompt_en": "Locked frontal wide shot. Pointed red-gold petals ring the solar core. The rim contracts rapidly until the red light gathers at the center."
+        },
+        {
+          "shot_id": "SHOT-016",
+          "title": "收环",
+          "start_frame": 70,
+          "frame_count": 70,
+          "prompt_zh": "正面固定全景。黑金星盘围着暗核，金环向中心收紧，末尾只占画心一小块。",
+          "prompt_en": "Locked frontal wide shot. A black-and-gold disc surrounds a dark core. Its gold ring tightens inward until it occupies only a small area at the center."
+        },
+        {
+          "shot_id": "SHOT-017",
+          "title": "合昼",
+          "start_frame": 140,
+          "frame_count": 123,
+          "prompt_zh": "正面广角全景，机位稳定。三颗小日相互绕行，轨道逐渐缩小，三点重合时强光向外绽开。",
+          "prompt_en": "Steady frontal wide-angle view. Three small suns circle each other on shrinking orbits. As all three points coincide, intense light blooms outward."
+        }
+      ],
+      "timeline_data_zh": {
+        "segments": [
+          {
+            "shot_id": "SHOT-014",
+            "start_frame": 0,
+            "frame_count": 35,
+            "prompt": "正面固定全景。白金六瓣轮展开在画心，晶尖急速内收，留下紧凑的亮核。"
+          },
+          {
+            "shot_id": "SHOT-015",
+            "start_frame": 35,
+            "frame_count": 35,
+            "prompt": "正面固定全景。赤金尖瓣环绕日心，外缘迅速向内缩拢，红光聚在中央。"
+          },
+          {
+            "shot_id": "SHOT-016",
+            "start_frame": 70,
+            "frame_count": 70,
+            "prompt": "正面固定全景。黑金星盘围着暗核，金环向中心收紧，末尾只占画心一小块。"
+          },
+          {
+            "shot_id": "SHOT-017",
+            "start_frame": 140,
+            "frame_count": 123,
+            "prompt": "正面广角全景，机位稳定。三颗小日相互绕行，轨道逐渐缩小，三点重合时强光向外绽开。"
+          }
+        ]
+      },
+      "timeline_data_en": {
+        "segments": [
+          {
+            "shot_id": "SHOT-014",
+            "start_frame": 0,
+            "frame_count": 35,
+            "prompt": "Locked frontal wide shot. A platinum six-petaled wheel spans the center. Its crystal tips rush inward and leave a compact bright core."
+          },
+          {
+            "shot_id": "SHOT-015",
+            "start_frame": 35,
+            "frame_count": 35,
+            "prompt": "Locked frontal wide shot. Pointed red-gold petals ring the solar core. The rim contracts rapidly until the red light gathers at the center."
+          },
+          {
+            "shot_id": "SHOT-016",
+            "start_frame": 70,
+            "frame_count": 70,
+            "prompt": "Locked frontal wide shot. A black-and-gold disc surrounds a dark core. Its gold ring tightens inward until it occupies only a small area at the center."
+          },
+          {
+            "shot_id": "SHOT-017",
+            "start_frame": 140,
+            "frame_count": 123,
+            "prompt": "Steady frontal wide-angle view. Three small suns circle each other on shrinking orbits. As all three points coincide, intense light blooms outward."
+          }
+        ]
+      },
+      "local_prompts_zh": [
+        "正面固定全景。白金六瓣轮展开在画心，晶尖急速内收，留下紧凑的亮核。",
+        "正面固定全景。赤金尖瓣环绕日心，外缘迅速向内缩拢，红光聚在中央。",
+        "正面固定全景。黑金星盘围着暗核，金环向中心收紧，末尾只占画心一小块。",
+        "正面广角全景，机位稳定。三颗小日相互绕行，轨道逐渐缩小，三点重合时强光向外绽开。"
+      ],
+      "local_prompts_en": [
+        "Locked frontal wide shot. A platinum six-petaled wheel spans the center. Its crystal tips rush inward and leave a compact bright core.",
+        "Locked frontal wide shot. Pointed red-gold petals ring the solar core. The rim contracts rapidly until the red light gathers at the center.",
+        "Locked frontal wide shot. A black-and-gold disc surrounds a dark core. Its gold ring tightens inward until it occupies only a small area at the center.",
+        "Steady frontal wide-angle view. Three small suns circle each other on shrinking orbits. As all three points coincide, intense light blooms outward."
+      ]
+    },
+    {
+      "id": "LTX-06",
+      "title": "余晖",
+      "global_prompt_zh": "竖幅深色背景，日食边缘有柔金色光晕，前景金尘细疏。构图简洁，背景明暗平缓，预留片名空间。画面内无人物和文字。",
+      "global_prompt_en": "Dark vertical composition. Soft gold light rims an eclipse, with sparse flecks of gold dust in front. Keep the background tonal changes gentle and reserve clean space for a title. No people or lettering.",
+      "start_frame": 1669,
+      "fps": 60,
+      "time_units": "frames",
+      "max_frames": 164,
+      "segment_lengths": [
+        164
+      ],
+      "frames": [
+        {
+          "shot_id": "SHOT-018",
+          "title": "挽昼",
+          "start_frame": 0,
+          "frame_count": 164,
+          "prompt_zh": "正面固定远景。强光退去，日食停稳，金尘逐渐隐没，画面留给后期片名。",
+          "prompt_en": "Locked frontal wide shot. The glare subsides and the eclipse settles into place. Gold dust gradually disappears, leaving room for the title in post."
+        }
+      ],
+      "timeline_data_zh": {
+        "segments": [
+          {
+            "shot_id": "SHOT-018",
+            "start_frame": 0,
+            "frame_count": 164,
+            "prompt": "正面固定远景。强光退去，日食停稳，金尘逐渐隐没，画面留给后期片名。"
+          }
+        ]
+      },
+      "timeline_data_en": {
+        "segments": [
+          {
+            "shot_id": "SHOT-018",
+            "start_frame": 0,
+            "frame_count": 164,
+            "prompt": "Locked frontal wide shot. The glare subsides and the eclipse settles into place. Gold dust gradually disappears, leaving room for the title in post."
+          }
+        ]
+      },
+      "local_prompts_zh": [
+        "正面固定远景。强光退去，日食停稳，金尘逐渐隐没，画面留给后期片名。"
+      ],
+      "local_prompts_en": [
+        "Locked frontal wide shot. The glare subsides and the eclipse settles into place. Gold dust gradually disappears, leaving room for the title in post."
+      ]
+    }
+  ]
+}
