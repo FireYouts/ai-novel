@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "t-20261215-125232-d97945df",
+  "title": "挽昼 × FUNK MANDALA · 逆光",
+  "scene_id": "storyboard-video",
+  "created_at": "2026-12-15T12:52:32+00:00",
+  "updated_at": "2026-12-15T13:01:55+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "scope": {
+      "status": "completed",
+      "updated_at": "2026-12-15T12:57:49+00:00",
+      "output": "results/剪辑表.json"
+    },
+    "render": {
+      "status": "completed",
+      "updated_at": "2026-12-15T13:00:43+00:00",
+      "output": "exports/挽昼-逆光-高燃反差版.mp4"
+    },
+    "check": {
+      "status": "completed",
+      "updated_at": "2026-12-15T13:01:55+00:00",
+      "output": "results/交付.md"
+    }
+  }
+}
