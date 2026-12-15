@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
   "id": "t-20261215-073430-5d31b3e7",
-  "title": "挽昼 · FUNK MANDALA 原皮横屏音乐短片",
+  "title": "挽昼 · FUNK MANDALA 全程 2D 横屏剪辑",
   "scene_id": "storyboard-video",
   "created_at": "2026-12-15T07:34:30+00:00",
-  "updated_at": "2026-12-15T09:41:16+00:00",
+  "updated_at": "2026-12-15T10:16:22+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "scope": {
       "status": "completed",
       "output": "brief.md",
-      "updated_at": "2026-12-15T09:20:38+00:00",
-      "note": "只做 16∶9 横屏，原皮造型，改用重拍与暗场衔接。"
+      "updated_at": "2026-12-15T10:03:54+00:00",
+      "note": "审看两条作者新素材，只使用《日陨之前》的二维段落。"
     },
     "render": {
       "status": "completed",
-      "updated_at": "2026-12-15T09:41:16+00:00",
-      "output": "exports/挽昼-原皮-横屏.mp4",
-      "note": "第三版只输出 1920 × 1080 横屏。42 镜，原皮造型动态漫画，保留原 EP 眼部动作。"
+      "updated_at": "2026-12-15T10:16:22+00:00",
+      "output": "exports/挽昼-全程2D-横屏.mp4",
+      "note": "仅用《日陨之前》二维段落，40 个剪辑与变速区间，主动作连续保留 523 个源帧。横屏 30.55 秒。"
     },
     "check": {
       "status": "completed",
-      "output": "results/原皮横屏交付.md",
-      "note": "复核人物、落地与回身，减少高光，修正光轨过脸。解码 1833 帧，五项重拍实测峰值命中，BGM 延迟 0 毫秒。",
-      "updated_at": "2026-12-15T09:41:16+00:00"
+      "output": "results/全程2D交付.md",
+      "note": "逐段回看画风和动作，核查 1833 帧来源及解码画面，五个重拍峰值命中，配乐延迟 0 毫秒。",
+      "updated_at": "2026-12-15T10:16:22+00:00"
     }
   }
 }
