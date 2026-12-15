@@ -4,7 +4,7 @@
   "title": "会演的来了·v007 日式动画全篇",
   "scene_id": "storyboard-video",
   "created_at": "2026-12-15T12:51:30+00:00",
-  "updated_at": "2026-12-15T13:19:38+00:00",
+  "updated_at": "2026-12-15T14:05:04+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "scope": {
@@ -14,13 +14,15 @@
     },
     "render": {
       "status": "completed",
-      "updated_at": "2026-12-15T13:17:47+00:00",
-      "output": "exports/EP001.mp4"
+      "updated_at": "2026-12-15T14:05:04+00:00",
+      "output": "exports/EP001-v2.mp4",
+      "note": "保留初版，新增三主角参考音配音版，49句重混与口型重算"
     },
     "check": {
       "status": "completed",
-      "updated_at": "2026-12-15T13:19:38+00:00",
-      "output": "results/回看.md"
+      "updated_at": "2026-12-15T14:05:04+00:00",
+      "output": "results/配音第二版.md",
+      "note": "逐句校验通过，150秒音画完整解码，保留旧版"
     }
   },
   "work_id": "短篇/特别行动组禁止说实话"

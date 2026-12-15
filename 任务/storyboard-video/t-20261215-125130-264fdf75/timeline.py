@@ -1,6 +1,16 @@
 """Shot sheet, dialogue edit and subtitle export, in seconds on the 24 fps grid."""
 import json, soundfile as sf
 from voice import lines,script
+import os
+from pathlib import Path
+v2=os.environ.get('EP001_DUB')=='2'
+suffix='-v2' if v2 else ''
+def take(i):
+ candidate=Path(f'inputs/voice-v2/{i:02}.wav')
+ if v2:
+    assert candidate.exists(),candidate
+    return candidate
+ return Path(f'inputs/voice/{i:02}.wav')
 FPS=24
 cut="""0 slate 第十八条落板|Clap take eighteen
 1.35 A1 捋链摆架势|Straighten the chain
@@ -103,7 +113,8 @@ for row in cut.splitlines():
 for i,s in enumerate(shots):s['end']=shots[i+1]['start'] if i<len(shots)-1 else 3600
 cues=[]
 for i,(role,state,words) in enumerate(lines[1:],1):
- f=fr(starts[i]);end=f+int(sf.info(f'inputs/voice/{i:02}.wav').duration*FPS+.95)
+ f=fr(starts[i]);end=f+int(sf.info(take(i)).duration*FPS+.95)
+ if v2:end=max(end,f+fr(sf.info(f'inputs/voice/{i:02}.wav').duration))
  if i+1<len(starts):assert end<fr(starts[i+1]),(i,end)
  cues.append(dict(id=i,role=role,state=state,text=words,start=f,end=end))
 def tc(f):
@@ -112,6 +123,6 @@ def tc(f):
 if __name__=='__main__':
  from pathlib import Path
  assert len(cues)==49
- Path('exports/EP001.srt').write_text(''.join(f"{i['id']}\n{tc(i['start'])} --> {tc(i['end']+2)}\n{i['text']}\n\n" for i in cues).rstrip()+chr(10),encoding='utf-8-sig')
- Path('results/cut.json').write_text(json.dumps(dict(script=str(script),version='v007',fps=24,width=1280,height=720,method='新绘日式赛璐璐有限动画、程序摄影、分轨混音',shots=shots,cues=cues),ensure_ascii=False,indent=2),encoding='utf8')
+ Path(f'exports/EP001{suffix}.srt').write_text(''.join(f"{i['id']}\n{tc(i['start'])} --> {tc(i['end']+2)}\n{i['text']}\n\n" for i in cues).rstrip()+chr(10),encoding='utf-8-sig')
+ Path(f'results/cut{suffix}.json').write_text(json.dumps(dict(script=str(script),version='v007',fps=24,width=1280,height=720,method='新绘日式赛璐璐有限动画、程序摄影、分轨混音',shots=shots,cues=cues),ensure_ascii=False,indent=2),encoding='utf8')
  print(len(shots),len(cues))

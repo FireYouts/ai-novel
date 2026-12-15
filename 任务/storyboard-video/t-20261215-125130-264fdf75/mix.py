@@ -61,14 +61,21 @@ for t,notes in [(13,[77,72,65]),(67.93,[64,60]),(77,[71,78]),(91.65,[67,66]),(10
 for n in [33,45,57,64,69,73]:instrument(149.09,n,.88,.042,'bass' if n<46 else 'pluck')
 # Mix recorded cues with narrow-band phone treatment, room reflections, controlled dynamics.
 for c in cues:
- i=c['id'];x,sr=sf.read('inputs/voice/%02d.wav'%i)
- if i in (9,11):x=resample_poly(x,106,100)
+ i=c['id'];x,sr=sf.read(take(i))
+ new_voice=v2 and c['role'] in ('赛斯','朱鸢','青衣')
+ if v2:pass
+ elif i in (9,11):x=resample_poly(x,106,100)
  elif c['role']=='赛斯':x=resample_poly(x,100,105 if i in (3,5,17,24,29,45,46,47) else 103)
  elif c['role']=='朱鸢':x=resample_poly(x,104,100)
  elif c['role']=='取款人':x=resample_poly(x,103,100)
  phone=i in [8,10,12,34,35,37,38,41,43,46]
- x=filt(x,[340,3650] if phone else [95,9800])
- x=np.tanh(x*.165/max(.0001,np.sqrt(np.mean(x*x))))
+ x=filt(x,([215,5900] if new_voice else [340,3650]) if phone else [80,10600]) if v2 else filt(x,[340,3650] if phone else [95,9800])
+ if v2:
+    blocks=x[:len(x)//480*480].reshape(-1,480)
+    rms=np.sqrt(np.mean(blocks**2,axis=1))
+    level=np.sqrt(np.mean(rms[rms>.09*np.max(rms)]**2))
+    x=.88*np.tanh(x*(.167 if new_voice else .145)/max(.001,level))
+ else:x=np.tanh(x*.165/max(.0001,np.sqrt(np.mean(x*x))))
  x[:120]*=np.linspace(0,1,120);x[-240:]*=np.linspace(1,0,240)
  t=c['start']/24
  gain=1.23 if i in (3,5,24,26,29,45) else .83 if i==36 else .99
@@ -76,5 +83,5 @@ for c in cues:
  for j,p in enumerate([-.5,.35,.2,-.4]):put(t+.022+j*.021,x,gain*.057*(.72**j),p)
 mix[-4900:]*=np.linspace(1,0,4900)[:,None]
 mix=.94*np.tanh(mix*1.43)
-sf.write('results/mix.flac',mix,r)
+sf.write(f'results/mix{suffix}.flac',mix,r)
 print('mix',len(mix)/r,'peak',np.max(abs(mix)))

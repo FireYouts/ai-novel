@@ -21,7 +21,7 @@ if __name__=='__main__':
         cv.imwrite(str(temp/f'sheet{h}.jpg'),out)
         print('sheet',h,time.time()-start,flush=True)
  else:
-    p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','bgr24','-s','1280x720','-r','24','-i','-','-i','results/mix.flac','-c:v','libx264','-pix_fmt','yuv420p','-threads','8','-crf','16','-preset','fast','-maxrate','4600k','-bufsize','6800k','-vf','scale=out_color_matrix=bt709','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart','-c:a','aac','-b:a','160k','-ar','48000','exports/EP001.mp4'],stdin=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','bgr24','-s','1280x720','-r','24','-i','-','-i',f'results/mix{suffix}.flac','-c:v','libx264','-pix_fmt','yuv420p','-threads','8','-crf','16','-preset','fast','-maxrate','4600k','-bufsize','6800k','-vf','scale=out_color_matrix=bt709','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart','-c:a','aac','-b:a','160k','-ar','48000',f'exports/EP001{suffix}.mp4'],stdin=subprocess.PIPE)
     for i,s in enumerate(shots):
         for f in range(s['start'],s['end']):p.stdin.write(render(s,f).tobytes())
         if not i%10:print(i,round(time.time()-start),flush=True)
