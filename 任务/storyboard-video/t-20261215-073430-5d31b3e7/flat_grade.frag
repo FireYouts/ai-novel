@@ -6,6 +6,7 @@ uniform sampler2D frameTex, typeTex;
 uniform vec4 crop;
 uniform float time;
 uniform int original;
+uniform bool soften;
 const vec2 size=vec2(1920,1080);
 const vec3 navy=vec3(.036,.049,.107);
 #define S smoothstep
@@ -58,6 +59,16 @@ void main(){
         if(original>=6721 && original<=6724) c*=vec3(.875,.923,.968);
         if(original>=6857 && original<=6865) c*=vec3(.813,.887,.941);
         if(original>=7167 && original<=7176) c*=vec3(.693,.794,.886);
+        // V5: shape the two brief inversions on their original drawings.
+        // A cool floor in the darkest ink carries the preceding blue through the cut.
+        if(soften){
+            if(original>=6721 && original<=6723) c*=vec3(.83,.86,.90);
+            if(original==6724) c=mix(c,vec3(.54,.66,.82),.27);
+            if(original==6725) c*=vec3(.84,.88,.94);
+            if(original>=7170 && original<=7171) c*=vec3(.83,.86,.91);
+            if(original>=7172 && original<=7174) c=mix(c,vec3(.45,.55,.74),.34);
+            if(original>=7175 && original<=7176) c*=vec3(.80,.84,.89);
+        }
         c=title(c,px);
     }
     outColor=vec4(c*(1.-S(30.025,30.53,time)),1.);

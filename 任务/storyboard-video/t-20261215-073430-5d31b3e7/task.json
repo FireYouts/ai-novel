@@ -4,26 +4,26 @@
   "title": "挽昼 · FUNK MANDALA 全程 2D 横屏剪辑",
   "scene_id": "storyboard-video",
   "created_at": "2026-12-15T07:34:30+00:00",
-  "updated_at": "2026-12-15T10:16:22+00:00",
+  "updated_at": "2026-12-15T12:01:19+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "scope": {
       "status": "completed",
       "output": "brief.md",
-      "updated_at": "2026-12-15T10:03:54+00:00",
-      "note": "审看两条作者新素材，只使用《日陨之前》的二维段落。"
+      "updated_at": "2026-12-15T11:56:41+00:00",
+      "note": "按反馈锁定日常表演原速，逐镜核定原片帧段，走路保留 35 帧。"
     },
     "render": {
       "status": "completed",
-      "updated_at": "2026-12-15T10:16:22+00:00",
-      "output": "exports/挽昼-全程2D-横屏.mp4",
-      "note": "仅用《日陨之前》二维段落，40 个剪辑与变速区间，主动作连续保留 523 个源帧。横屏 30.55 秒。"
+      "updated_at": "2026-12-15T12:00:13+00:00",
+      "output": "exports/挽昼-自然动作-横屏.mp4",
+      "note": "第五版横屏全程2D，两段实片回看，开头闭口后切走，走路恢复原速。并排对比见 exports/挽昼-步频口型对比.mp4。"
     },
     "check": {
       "status": "completed",
-      "output": "results/全程2D交付.md",
-      "note": "逐段回看画风和动作，核查 1833 帧来源及解码画面，五个重拍峰值命中，配乐延迟 0 毫秒。",
-      "updated_at": "2026-12-15T10:16:22+00:00"
+      "output": "results/自然动作交付.md",
+      "note": "逐帧核对 1833 帧，1306 帧锁定原速，26 秒走路保留 70 个输出帧。五个主落点、配乐同步、两片真峰值和对照短片检查通过。",
+      "updated_at": "2026-12-15T12:01:19+00:00"
     }
   }
 }

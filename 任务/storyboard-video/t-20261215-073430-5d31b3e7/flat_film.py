@@ -9,7 +9,8 @@ import av
 import moderngl as gl
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-from flat_cut import SRC, MP4, COVER, shots, source_index, plan
+import flat_cut
+from flat_cut import SRC, source_index
 from verify import SOURCE, ROOT, FPS, FRAMES, START_MS
 
 SIZE=(1920,1080)
@@ -71,7 +72,7 @@ class Stock:
         raise ValueError(i)
 
 class Film:
-    def __init__(self):
+    def __init__(self, soften=False):
         self.story=Stock()
         self.c=c=gl.create_standalone_context(require=330)
         self.p=p=c.program(vertex_shader=VERT,fragment_shader=(ROOT/'flat_grade.frag').read_text(encoding='utf8'))
@@ -84,6 +85,7 @@ class Film:
         self.tt.build_mipmaps(0,3)
         p['frameTex']=0
         p['typeTex']=1
+        p['soften']=soften
         self.current=-1
         self.fb.use()
         self.ft.use(0)
@@ -100,9 +102,10 @@ class Film:
         self.surface.render(vertices=3)
         return self.fb.read(components=3,alignment=1)
 
-def export(proof=None,phase=.48,cpu=False):
-    plan()
-    film=Film()
+def export(proof=None,phase=.48,cpu=False,cut=flat_cut):
+    cut.plan()
+    shots, MP4, COVER = cut.shots, cut.MP4, cut.COVER
+    film=Film(getattr(cut, 'SOFTEN', False))
     cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080',
          '-framerate','60','-i','pipe:0']
     if proof:
@@ -113,6 +116,8 @@ def export(proof=None,phase=.48,cpu=False):
              '-c:v','h264_nvenc','-preset','p7','-tune','hq','-rc','vbr','-cq','15','-b:v','15M','-bf','3']
         af=(f'asetpts=N/SR/TB,atrim=start={START_MS/1000}:duration={FRAMES/FPS},asetpts=N/SR/TB,'
             'apad=whole_dur=30.55,afade=t=in:d=0.006,afade=t=out:st=30.48:d=0.07')
+        if getattr(cut, 'GAIN_DB', 0):
+            af+=f',volume={cut.GAIN_DB}dB'
         cmd+=['-i',SOURCE,'-map','0:v:0','-map','1:a:0','-filter_threads','4',
               '-vf','scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p',
               *enc,'-maxrate','21M','-bufsize','24M','-g','120','-colorspace','bt709',

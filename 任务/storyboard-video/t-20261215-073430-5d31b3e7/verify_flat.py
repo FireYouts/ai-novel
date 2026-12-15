@@ -1,7 +1,9 @@
-"""Verify the fourth cut against the uploaded episode, frame ledger and music."""
+"""Verify the fourth cut or --natural fifth cut against the episode, ledger and music."""
+import argparse
 import csv
 import hashlib
 import json
+import re
 from fractions import Fraction
 from unittest.mock import patch
 
@@ -11,7 +13,8 @@ from PIL import Image
 
 import verify as base
 import verify_eclipse as previous
-from flat_cut import CHECK, EDL, MAP, MP4, SHEET, SRC
+import flat_cut
+from flat_cut import SRC
 from verify import FPS, FRAMES, ROOT, SOURCE, START_MS, frame, run
 
 ORIGINAL = "23ddbb3d090cca8bb71025e4fd4a82810762b12c956e963f29725e946bc1c78a"
@@ -23,7 +26,7 @@ def digest(file):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def ledger(layout):
+def ledger(layout, EDL, MAP):
     plan = json.loads(EDL.read_text(encoding="utf-8-sig"))
     if (plan["video"], plan["music"], plan["source_fps"], plan["fps"], plan["frames"],
             plan["music_offset_ms"]) != (SRC.relative_to(ROOT).as_posix(),
@@ -86,7 +89,7 @@ def samples(path, rate, layout, source):
     return result
 
 
-def compare(layout):
+def compare(layout, MP4):
     source = samples(SRC, 30, layout, True)
     movie = samples(MP4, FPS, layout, False)
     values = []
@@ -102,7 +105,7 @@ def compare(layout):
     return min(values), float(np.mean(values))
 
 
-def compare_all(keys, layout):
+def compare_all(keys, layout, MP4, soften):
     """Independently decode both files and check every source correspondence, including holds."""
     markers = []
     for q in layout:
@@ -123,31 +126,84 @@ def compare_all(keys, layout):
             gain *= .875
         elif 7167 <= keys[i] <= 7176:
             gain *= .779
-        residual.append(float(np.abs(a*gain-b).mean()))
+        expected = a*gain
+        if soften:
+            k = keys[i]
+            # Luma approximations of the cool ink and restrained flash levels.
+            if 6721 <= k <= 6723:
+                expected *= .856
+            elif k == 6724:
+                expected = expected*.73 + 219*.646*.27
+            elif k == 6725:
+                expected *= .876
+            elif 7170 <= k <= 7171:
+                expected *= .857
+            elif 7172 <= k <= 7174:
+                expected = expected*.66 + 219*.543*.34
+            elif 7175 <= k <= 7176:
+                expected *= .835
+        residual.append(float(np.abs(expected-b).mean()))
     return {"核对帧数": len(markers), "不同源帧号数": len(set(keys)),
             "平均灰阶绝对误差": round(float(np.mean(residual)),3),
             "最大单帧平均绝对误差": round(max(residual),3), "最大误差帧": int(np.argmax(residual)),
             "方法": "取原片逐帧裁切区、成片中央有效区域，缩至192×84比较亮度。校正片尾渐隐及冲击帧亮度，题字处仅比右侧。"}
 
-def main():
+def loudness(path):
+    proc = run('ffmpeg','-nostats','-hide_banner','-xerror','-i',path,'-vn',
+               '-af','ebur128=peak=true:framelog=verbose','-f','null','-')
+    integrated = re.findall(rb'\bI:\s+([-\d.]+) LUFS', proc.stderr)
+    peak = re.findall(rb'Peak:\s+([-\d.]+) dBFS', proc.stderr)
+    return {'综合响度LUFS': float(integrated[-1]), '真峰值dBTP': float(peak[-1])}
+
+
+def natural_tests(keys, cut, checks):
+    import compare_natural as pair
+    # Independently specify all passages with real-time performance in the edit.
+    windows = [(0,34,5014), (34,68,5045), (68,210,5117), (210,246,5217),
+               (246,280,5286), (280,310,5748), (310,350,5819), (350,410,6227),
+               (410,428,6316), (428,480,6620), (480,510,6646), (510,776,6695),
+               (843,927,6857), (1124,1196,7042), (1406,1494,7167),
+               (1547,1617,6371), (1617,1669,6406), (1669,1833,5946)]
+    checks["原速段每个源帧连续显示两帧"] = all(
+        np.array_equal(keys[a:b], first + np.arange(b-a)//2) for a,b,first in windows)
+    levels = loudness(cut.MP4)
+    comparison = loudness(pair.OUTPUT)
+    info = json.loads(run("ffprobe","-v","error","-count_frames","-show_streams",
+                          "-of","json",pair.OUTPUT).stdout)["streams"]
+    v, a = [next(x for x in info if x["codec_type"] == k) for k in ("video","audio")]
+    frames = pair.CUT+pair.END-pair.IN
+    checks["两片真峰值留有余量"] = max(levels["真峰值dBTP"],comparison["真峰值dBTP"]) <= -1
+    checks["对比片画幅与帧数"] = (int(v["nb_read_frames"]) == frames and
+          (v['width'],v['height'],Fraction(v['avg_frame_rate'])) == (1920,480,FPS)
+          and max(abs(float(x['duration'])-frames/FPS) for x in (a,v)) < .001)
+    return {"原速核验": {"区间_输出入帧_出帧不含_源首帧": windows,
+                        "原速输出帧数": sum(b-a for a,b,_ in windows)},
+            "成片响度": levels, "对比片": {"文件": pair.OUTPUT.name,
+                "sha256": digest(pair.OUTPUT), "帧数": int(v["nb_read_frames"]), **comparison}}
+
+
+def main(cut=flat_cut):
+    MP4, EDL, MAP, SHEET, CHECK = cut.MP4, cut.EDL, cut.MAP, cut.SHEET, cut.CHECK
+    natural = cut is not flat_cut
     streams = json.loads(run("ffprobe", "-v", "error", "-show_streams", "-of", "json",
                              MP4).stdout)["streams"]
     v, a = [next(s for s in streams if s["codec_type"] == k) for k in ("video", "audio")]
     vd, ad = float(v["duration"]), float(a["duration"])
     with patch.multiple(previous, MOVIE=MP4, EDL=EDL, SHEET=SHEET, COLS=5):
         layout = previous.read_layout()
-        keys = ledger(layout)
+        keys = ledger(layout, EDL, MAP)
         visual = previous.inspect(layout)
     with patch.object(base, "MOVIE", MP4):
         sound = base.audio(float(a["start_time"]) - float(v["start_time"]))
     selected = np.flatnonzero((keys >= ACTION[0]) & (keys <= ACTION[1]))
     first, last = int(selected[0]), int(selected[-1])
     action = keys[first:last+1]
-    monotone = (first == frame(9370)-1 and keys[frame(9370)] == 6721 and last+1 == frame(25770) and
+    monotone = (first == (560 if natural else frame(9370)-1) and keys[frame(9370)] == 6721
+                and last+1 == (1547 if natural else frame(25770)) and
                 np.array_equal(np.unique(action), np.arange(ACTION[0], ACTION[1]+1)) and
                 bool(np.all(np.diff(action) >= 0)))
-    low, mean = compare(layout)
-    every = compare_all(keys, layout)
+    low, mean = compare(layout, MP4)
+    every = compare_all(keys, layout, MP4, getattr(cut, 'SOFTEN', False))
     beats = visual["主切点"]
     sha = digest(SRC)
     checks = {
@@ -166,6 +222,7 @@ def main():
         "每帧画面与来源相符": every["核对帧数"] == FRAMES and every["最大单帧平均绝对误差"] < 12,
         "各段中点灰度相关系数达0.85": low >= .85,
     }
+    extra = natural_tests(keys, cut, checks) if natural else {}
     report = {
         "通过": all(checks.values()), "检查": checks, "文件": MP4.name, "sha256": digest(MP4),
         "原曲起点秒": START_MS/1000, "镜数": len(layout), "抽帧顺序_帧号从零起": layout,
@@ -180,7 +237,7 @@ def main():
         "中点抽检": {"样本数": len(layout), "最低灰度相关系数": round(low, 6),
                    "平均灰度相关系数": round(mean, 6),
                    "方法": "逐段比对裁切后的源帧和成片有效画面。排除片尾左侧题字。"},
-        **visual, **sound,
+        **visual, **sound, **extra,
     }
     CHECK.write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     print("全程二维", [k for k, ok in checks.items() if not ok] or "通过",
@@ -189,4 +246,9 @@ def main():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--natural", action="store_true")
+    if parser.parse_args().natural:
+        import natural_cut
+        raise SystemExit(main(natural_cut))
     raise SystemExit(main())

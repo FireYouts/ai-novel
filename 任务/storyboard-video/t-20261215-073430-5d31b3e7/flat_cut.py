@@ -73,21 +73,24 @@ def source_index(q,n):
     out=q['end']-q['start']-1
     return q['first']+((n-q['start'])*(q['last']-q['first'])+out//2)//out
 
-def plan():
+def write_plan(shots, edl, ledger):
     assert shots[0]['start']==0 and shots[-1]['end']==FRAMES
     assert all(4965<=s['first']<=s['last']<=7242 for s in shots)
     data=dict(video=SRC.relative_to(ROOT).as_posix(),music='inputs/FUNK MANDALA.m4a',
               fps=FPS,frames=FRAMES,music_offset_ms=START_MS,source_fps=30,
               convention='帧号从零起。输出 start 含、end 不含，输入 first、last 均含。rect 为图像区的 x、y、宽、高。',
               shots=shots)
-    EDL.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
-    with MAP.open('w',encoding='utf-8-sig',newline='') as f:
+    edl.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    with ledger.open('w',encoding='utf-8-sig',newline='') as f:
         out=csv.writer(f,lineterminator='\n')
         out.writerow(['输出帧','成片秒','段号','源片','源帧','源片秒','原曲秒'])
         for s in shots:
             for i in range(s['start'],s['end']):
                 k=source_index(s,i)
                 out.writerow([i,f'{i/60:.6f}',s['id'],SRC.name,k,f'{k/30:.6f}',f'{START_MS/1000+i/60:.6f}'])
+
+def plan():
+    write_plan(shots, EDL, MAP)
 
 if __name__=='__main__':
     plan()
