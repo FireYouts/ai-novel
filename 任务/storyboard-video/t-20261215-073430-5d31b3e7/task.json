@@ -4,26 +4,26 @@
   "title": "挽昼 · FUNK MANDALA 全程 2D 横屏剪辑",
   "scene_id": "storyboard-video",
   "created_at": "2026-12-15T07:34:30+00:00",
-  "updated_at": "2026-12-15T12:16:24+00:00",
+  "updated_at": "2026-12-15T12:30:10+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "scope": {
       "status": "completed",
       "output": "brief.md",
-      "updated_at": "2026-12-15T12:12:36+00:00",
-      "note": "约40秒版，原速扩展门外同行，单独绘制纪念塔远景。"
+      "updated_at": "2026-12-15T12:23:47+00:00",
+      "note": "保留视频，沿用配乐时间轴。已核对动作落点和干净的非对白声源。"
     },
     "render": {
       "status": "completed",
-      "updated_at": "2026-12-15T12:15:52+00:00",
-      "output": "exports/挽昼-余晖-横屏.mp4",
-      "note": "2395 帧保留原片二维表演，新增门外相遇和停步段。第 772–877 帧为纪念塔远景与三只飞鸟动画。"
+      "updated_at": "2026-12-15T12:29:40+00:00",
+      "output": "exports/挽昼-余晖-音效版.mp4",
+      "note": "复制视频流，16组拟音与氛围，导出AAC及48kHz/24位混音、配乐与音效分轨。"
     },
     "check": {
       "status": "completed",
-      "output": "results/余晖交付.md",
-      "note": "检查 2289 个原片输出帧、106 个天空镜输出帧与五个重拍，音轨延迟为 0 毫秒，真峰值 −2.6 dBTP。",
-      "updated_at": "2026-12-15T12:16:24+00:00"
+      "output": "results/余晖音效交付.md",
+      "note": "逐包核验 2395 帧与时间戳，原曲与混音偏移均为 0 样本，AAC 真峰值 −2.0 dBTP，分轨相加误差不超过 1 个量化单位。",
+      "updated_at": "2026-12-15T12:30:10+00:00"
     }
   }
 }
