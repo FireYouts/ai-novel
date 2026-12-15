@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "manju",
+  "title": "漫剧剧本创作技能维护·六项剧情检查",
+  "work_binding": "none",
+  "skills": [
+    "skill-creator",
+    "novel-to-manju-script"
+  ],
+  "steps": [
+    {
+      "id": "update",
+      "title": "接入六项剧情检查",
+      "dependencies": [],
+      "completion": "项目技能和漫剧流程均能定位六项规则，前两项逐场必查。"
+    },
+    {
+      "id": "verify",
+      "title": "验证规则与交付",
+      "dependencies": [
+        "update"
+      ],
+      "completion": "校验技能、流程和示例，登记文件及验证结果。"
+    }
+  ]
+}

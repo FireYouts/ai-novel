@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": 1,
+  "version": 2,
   "id": "manju",
   "title": "小说转漫剧剧本",
   "description": "从需求确认、原文取材、人物与情节契约到逐集剧本、格式检查和终审。",
@@ -29,7 +29,7 @@
       "dependencies": [
         "source"
       ],
-      "completion": "保存 story-spine.md、voice-card.md、facts.md，并完成原技能要求的定案。"
+      "completion": "保存 story-spine.md、voice-card.md、facts.md，明确人物的惯用策略、底线和知情范围，并完成原技能要求的定案。"
     },
     {
       "id": "cutting",
@@ -37,7 +37,7 @@
       "dependencies": [
         "contract"
       ],
-      "completion": "保存 cutting-table.md，落实各集承诺、兑现、钩子和压缩比。"
+      "completion": "保存 cutting-table.md，落实各集承诺、兑现、钩子和压缩比，标明跨集伏笔的回收安排。"
     },
     {
       "id": "outline",
@@ -45,7 +45,7 @@
       "dependencies": [
         "cutting"
       ],
-      "completion": "保存目标集的 outline/ep-NN.json，逐场填写场景发动机要求。"
+      "completion": "保存目标集的 outline/ep-NN.json，逐场填写场景发动机要求，说明删场损失、人物选择依据、转折及其后果。"
     },
     {
       "id": "draft",
@@ -53,7 +53,7 @@
       "dependencies": [
         "outline"
       ],
-      "completion": "按原生相对位置保存目标集 ep-NN.md，落实镜头、动作、对白和节奏。"
+      "completion": "按原生相对位置保存目标集 ep-NN.md，落实镜头、动作、对白和节奏。逐句逐秒试删查剧情密度，逐个关键选择换人试演查人物驱动。"
     },
     {
       "id": "self-check",
@@ -69,7 +69,7 @@
       "dependencies": [
         "self-check"
       ],
-      "completion": "逐集完成因果、场景、可表演性、细节、声音和扫读修订，保存本轮修订记录。"
+      "completion": "逐集完成因果、场景、可表演性、细节、声音和扫读修订，按技能分遍复核六项剧情要求，记录改动和复查结果。"
     },
     {
       "id": "audit",
@@ -77,7 +77,7 @@
       "dependencies": [
         "revision"
       ],
-      "completion": "逐集完成原有 M 门、F 关、D 维审核，整季范围按原技能复核连续性并保存审核报告。"
+      "completion": "逐集完成原有 M 门、F 关、D 维审核，整季范围按原技能复核连续性。审核报告逐场列出剧情密度、人物驱动两项证据，任一不通过或待核均不得通过。逐集核对强因果、连续反转、信息差、伏笔回收。"
     },
     {
       "id": "delivery",
@@ -90,6 +90,7 @@
     }
   ],
   "run_notes": [
+    "创作、精修、终审和独立诊断均读取 .agents/skills/novel-to-manju-script/SKILL.md。六项剧情检查由读稿判断，机器门通过不能替代。",
     "需要独立体检已有剧本时使用原技能的可选诊断。逐集阶段可在同一集内循环，整单步骤状态按约定交付范围汇总。",
     "原生改编根放在本任务的 results/<书名>-漫剧剧本/。保留剧本根层 ep-NN.md、outline/ 和 审核/ 的原生结构。",
     "平行改编各自建立任务。原著及人物约束按选定章节与版本引用，改编事实保存在各自任务内。"
