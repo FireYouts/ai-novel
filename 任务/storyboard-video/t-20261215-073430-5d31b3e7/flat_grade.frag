@@ -7,6 +7,7 @@ uniform vec4 crop;
 uniform float time;
 uniform int original;
 uniform bool soften;
+uniform bool plainBars;
 const vec2 size=vec2(1920,1080);
 const vec3 navy=vec3(.036,.049,.107);
 #define S smoothstep
@@ -49,8 +50,8 @@ void main(){
     vec2 outPos=vec2(uv.x,(px.y-119.)/842.);
     vec3 c;
     if(outPos.y<0.||outPos.y>=1.){
-        // Keep the original publisher identifier in the upper letterbox.
-        c=outPos.y<0.?texture(frameTex,uv).rgb:vec3(0.);
+        // Earlier cuts retain the source's top strip. The clean cut uses two matte bars.
+        c=(!plainBars && outPos.y<0.) ? texture(frameTex,uv).rgb : vec3(0.);
     }else{
         vec2 q=(crop.xy+outPos*crop.zw)/size;
         c=colorPass(sampleFootage(q));

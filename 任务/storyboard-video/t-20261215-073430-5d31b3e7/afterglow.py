@@ -9,6 +9,8 @@ import natural_cut as short
 from verify import FPS, ROOT, OUT, SOURCE
 
 VIDEO = ROOT/'exports/挽昼-余晖-横屏.mp4'
+SOUND = ROOT/'exports/挽昼-余晖-音效版.mp4'
+CLEAN = ROOT/'exports/挽昼-余晖-无水印音效版.mp4'
 SKY = ROOT/'inputs/afterglow/余晖天空.png'
 EDL = OUT/'余晖剪辑表.json'
 MAP = OUT/'余晖逐帧来源.csv'
@@ -68,24 +70,28 @@ def plan():
                 out.writerow([n,f'{n/FPS:.6f}',s['id'],asset.name,k,f'{k/rate:.6f}',f'{FIRST+n/FPS:.6f}'])
 
 
-def export(cpu=False):
+def export(cpu=False, clean=False):
     from flat_film import Film
     from afterglow_flight import Flight
     film=Film(soften=True)
+    film.p['plainBars']=clean
     flight=Flight(film, SKY)
     enc=(['-c:v','libx264','-preset','fast','-crf','15'] if cpu else
          ['-c:v','h264_nvenc','-preset','p7','-tune','hq','-rc','vbr','-cq','15','-b:v','14M','-bf','3'])
     af=(f'asetpts=N/SR/TB,atrim=start={FIRST}:duration={LENGTH/FPS:.9f},asetpts=N/SR/TB,'
         f'apad=whole_dur={LENGTH/FPS:.9f},afade=t=in:d=0.006,afade=t=out:st={LENGTH/FPS-.07:.9f}:d=0.07,'
         f'volume={GAIN}dB')
+    dest = CLEAN if clean else VIDEO
+    audio = (['-c:a','copy','-metadata:s:a:0','title=FUNK MANDALA · 立体声混音']
+             if clean else ['-af',af,'-c:a','aac','-b:a','256k'])
     cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-framerate','60',
-         '-i','pipe:0','-i',SOURCE,'-map','0:v:0','-map','1:a:0','-filter_threads','4',
+         '-i','pipe:0','-i',SOUND if clean else SOURCE,'-map','0:v:0','-map','1:a:0','-filter_threads','4',
          '-vf','scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p',
          *enc,'-maxrate','20M','-bufsize','24M','-g','120','-colorspace','bt709',
-         '-color_trc','bt709','-color_primaries','bt709','-af',af,'-c:a','aac','-b:a','256k',
-         '-metadata','title=挽昼 × FUNK MANDALA · 余晖',
+         '-color_trc','bt709','-color_primaries','bt709',*audio,
+         '-metadata','title=挽昼 × FUNK MANDALA · 余晖'+('（无水印音效版）' if clean else ''),
          '-metadata','comment=非官方二创。人物来自绝区零《日陨之前》二维片段。纪念塔远景用 AI 背景和手工飞鸟动画合成。',
-         '-movflags','+faststart',VIDEO]
+         '-movflags','+faststart',dest]
     with subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:
         for s in shots:
             # Let the existing time-based title and fade use the short cut's clock.
@@ -96,14 +102,17 @@ def export(cpu=False):
                 proc.stdin.write(rgb)
     if proc.returncode:
         raise RuntimeError(proc.returncode)
-    print(VIDEO, LENGTH, 'frames', VIDEO.stat().st_size, 'bytes')
+    print(dest, LENGTH, 'frames', dest.stat().st_size, 'bytes')
 
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--cpu-encode',action='store_true')
-    parser.add_argument('--plan',action='store_true')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--plan',action='store_true')
+    mode.add_argument('--clean',action='store_true',help='Plain letterbox and unchanged audio from cut seven')
     opts=parser.parse_args()
-    plan()
+    if not opts.clean:
+        plan()
     if not opts.plan:
-        export(opts.cpu_encode)
+        export(opts.cpu_encode,opts.clean)
