@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import sys
 from fractions import Fraction
+from tempfile import TemporaryDirectory
 
 from tools import funk_cut, funk_media, funk_music, funk_review, novel_tasks as tasks
 from tools.funk_cut import require
@@ -121,10 +122,12 @@ def start(args):
         tasks.write_json(catalog, dict(character=args.character, song=song, videos=videos))
         with (task/"brief.md").open("a", encoding="utf-8") as fh:
             fh.write(f"\n## 本片起点\n\n{args.character} × {args.music.name}，{args.style}，{args.skin}。"
-                     "默认横屏。按实际选段修改 [v001](drafts/v001/edit.json)。\n\n"
+                     "默认横屏。先在[制作记录](drafts/v001/制作记录.md)中按乐句安排连续动作和切法，"
+                     "再排[草稿镜表](drafts/v001/edit.json)，有分歧时先用 pilot 试剪。\n\n"
                      "[媒体清单](inputs/media.json) · [回听表](results/音乐分析.md)\n")
     return {"task": task.name, "edit": relative(version/"edit.json"), "bpm_hint": result["bpm_hint"],
-            "videos": list(videos), "next": "实听选段并核对素材范围" if videos else "实听选段，待补角色素材"}
+            "videos": list(videos), "next": ("实听乐句，按动作看清的时刻安排镜长和接法。锁表前可用 pilot 试剪"
+                                            if videos else "实听乐句，先定哪里蓄力、哪里释放，待补角色素材")}
 
 
 def add(args):
@@ -177,8 +180,9 @@ def revise(args):
     return {"edit": relative(new/"edit.json"), "from": old.name, "recheck": args.stage}
 
 
-def load_plan(task, folder):
-    edit = tasks.read_json(folder/"edit.json")
+def load_plan(task, folder, *, edit=None):
+    if edit is None:
+        edit = tasks.read_json(folder/"edit.json")
     media = tasks.read_json(task/"inputs/media.json")
     plan = funk_cut.compile_cut(edit, media)
     for item in [media["song"], *(media["videos"][k] for k in {s["src"] for s in plan["shots"]})]:
@@ -267,7 +271,58 @@ def audition(args):
         folder = tasks.local_path(task, task/"results"/"listen")
         clip = funk_review.audition(source, folder, args.from_s, args.to_s, song["duration_s"])
     return dict(task=task.name, file=relative(clip), source=song["path"], from_s=args.from_s,
-                to_s=args.to_s, next="实听后填写乐句和备选入点")
+                to_s=args.to_s, next="选乐句，先决定哪一拍让镜内动作完成、哪一处换镜更有力")
+
+
+def pilot(args):
+    """Keep each audible draft and its exact edit together, without locking the timeline."""
+    from tools.funk_render import SR, render
+
+    task = locate(args.task, args.scene)
+    with tasks.edit_lock(task):
+        folder = current(task, args.version)
+        require(not (folder/"cut.json").exists() and not (folder/"frames.csv").exists(),
+                "镜表已锁。请用 revise --stage pilot 建新版再试剪")
+        edit = tasks.read_json(folder/"edit.json")
+        plan = load_plan(task, folder, edit=edit)
+        start = args.from_frame
+        end = plan["frames"] if args.to_frame is None else args.to_frame
+        require(0 <= start < end <= plan["frames"], f"试剪区间须在 [0, {plan['frames']}) 内且非空")
+        # Slice the existing exposures. Recompiling partial shots would restart the cadence.
+        shots = []
+        for shot in plan["shots"]:
+            a, b = max(start, shot["start"]), min(end, shot["end"])
+            if a < b:
+                indices = shot["indices"][a-shot["start"]:b-shot["start"]]
+                shots.append(dict(shot, indices=indices, start=a-start, end=b-start,
+                                  first=indices[0], last=indices[-1]))
+        fps = plan["fps"]
+        sample = round(plan["audio_in_s"] * SR) + round(start * SR / fps)
+        clip = dict(width=plan["width"], height=plan["height"], fps=fps, frames=end-start,
+                    shots=shots, audio=plan["audio"], audio_in_s=sample / SR)
+        target = tasks.local_path(task, folder/"pilot"/f"f{start}-{end}-{plan['signature'][:12]}")
+        target.parent.mkdir(exist_ok=True)
+        movie = tasks.local_path(task, target/"preview.mp4")
+        snapshot = tasks.local_path(task, target/"edit.json")
+        record = tasks.local_path(task, target/"take.json")
+        timing = dict(frames=end-start, fps=fps, start_frame=start, end_frame=end,
+                      audio=plan["audio"], audio_start_sample=sample)
+        if target.exists():
+            require(movie.is_file() and snapshot.is_file() and record.is_file()
+                    and tasks.read_json(snapshot) == edit
+                    and tasks.read_json(record) == dict(timing, signature=plan["signature"], sha256=sha(movie)),
+                    "试剪文件与原记录不符，请保留原样并检查目录")
+        else:
+            with TemporaryDirectory(dir=target.parent) as tmp:
+                stage = Path(tmp)/"pilot"
+                render(clip, ROOT, stage/movie.name, preview=True)
+                tasks.write_json(stage/snapshot.name, edit)
+                tasks.write_json(stage/record.name, dict(timing, signature=plan["signature"],
+                                                        sha256=sha(stage/movie.name)))
+                stage.rename(target)
+        return dict(task=task.name, version=folder.name, file=relative(movie), edit=relative(snapshot),
+                    **timing, warnings=plan["warnings"],
+                    next="草稿未锁。连听前后乐句，选择留镜或切换。可继续改原草稿，定稿后再 check")
 
 
 def verified_export(task, folder, mode):
@@ -356,12 +411,16 @@ def main(scene, game):
     p.add_argument("task")
     p.add_argument("--from-s", type=float, required=True)
     p.add_argument("--to-s", type=float, required=True)
-    for key, label in [("check", "检查并锁定该版镜表"), ("render", "渲染预剪或正式横片"),
+    for key, label in [("pilot", "锁表前按草稿原速试剪，可取一段有声乐句"),
+                       ("check", "检查并锁定该版镜表"), ("render", "渲染预剪或正式横片"),
                        ("verify", "实测导出成片"), ("review", "生成声画回看清单或版本对照"),
                        ("revise", "从选定版本创建返修版本")]:
         p = cmds.add_parser(key, help=label)
         p.add_argument("task")
         p.add_argument("--version", type=int, help="默认最新版本，可传 1、2 等数字")
+        if key == "pilot":
+            p.add_argument("--from-frame", type=int, default=0, help="草稿起始输出帧，含此帧，默认 0")
+            p.add_argument("--to-frame", type=int, help="草稿结束输出帧，不含此帧，默认至末尾")
         if key in ("render", "verify", "review"):
             p.add_argument("--master", action="store_true", help="全尺寸，默认半尺寸试剪")
         if key == "review":
@@ -381,7 +440,7 @@ def main(scene, game):
         ap.error("--seen 需要 --focus")
     try:
         handler = {"start": start, "add": add, "revise": revise,
-                   "audition": audition, "review": review}.get(args.cmd, execute)
+                   "audition": audition, "pilot": pilot, "review": review}.get(args.cmd, execute)
         tasks.emit(handler(args))
     except (ValueError, OSError, KeyError, TypeError, AttributeError, IndexError, ZeroDivisionError,
             subprocess.CalledProcessError) as exc:

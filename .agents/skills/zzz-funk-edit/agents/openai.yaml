@@ -1,4 +1,4 @@
 interface:
   display_name: "绝区零 · 放克短片"
-  short_description: "实听选段，对比绝区零角色动作与重拍，原速复核步频、口型和混音并返修"
-  default_prompt: "用 $zzz-funk-edit 按我给的绝区零素材和音乐做横屏混剪，比较停步和转身的落点，回看并修正错拍。"
+  short_description: "按乐句和绝区零角色动作安排镜长与转场，原速试剪后选定组接方式"
+  default_prompt: "用 $zzz-funk-edit 按我给的绝区零素材和音乐做横屏放克短片，让转身和停步看得清，按乐句决定哪里切。"

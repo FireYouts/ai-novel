@@ -1,4 +1,4 @@
-"""Exercise V2 review on isolated, verified exports without editing real tasks."""
+"""Exercise pre-lock pilots and verified exports without editing real tasks."""
 import hashlib
 import json
 from pathlib import Path
@@ -106,7 +106,8 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         return json.loads(result.stdout)
 
-    def project(self, game, *, legacy=False):
+    def project(self, game, *, legacy=False, audio="sine=duration=2",
+                video="testsrc2=size=128x72:duration=2:rate=30"):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.repo = Path(tmp.name)
@@ -123,8 +124,8 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual([step["id"] for step in definition["steps"]], STEPS)
         if legacy:
             manifest.write_text(json.dumps(dict(definition, version=1)), encoding="utf-8")
-        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=duration=2",
-                        "-f", "lavfi", "-i", "testsrc2=size=128x72:duration=2:rate=30",
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", audio,
+                        "-f", "lavfi", "-i", video,
                         "-map", "0:a", "配乐.wav", "-map", "1:v", "-c:v", "libx264", "测试卡.mp4"],
                        cwd=self.repo, check=True)
         started = self.cli("start", "--music", "配乐.wav", "--video", "测试卡.mp4")
@@ -139,6 +140,74 @@ class ReviewTest(unittest.TestCase):
                     shots=[dict(title="起势", src="v1", first=0, last=14),
                            dict(title="反应", src="v1", first=30, last=44)])
         path.write_text(json.dumps(edit), encoding="utf-8")
+        self.cli("check", self.key)
+
+    def test_pilot_crosses_cut_without_restarting_frame_cadence_or_music(self):
+        # The music enters at .25 s. Its first tone at .75 s should coincide with output f30.
+        self.project("zzz", audio="sine=duration=1.25:sample_rate=48000,adelay=750:all=1",
+                     video="nullsrc=size=128x72:duration=2:rate=30,geq=lum='24+6*min(N,34)':cb=128:cr=128")
+        path = self.repo/self.cli("revise", self.key, "--stage", "pilot", "--reason", "换乐句")["edit"]
+        edit = read(path)
+        edit["music"][0]["song_s"] = .25
+        edit["beats"][0]["song_s"] = .75
+        path.write_text(json.dumps(edit), encoding="utf-8")
+        out = self.cli("pilot", self.key, "--version", "2", "--from-frame", "27", "--to-frame", "35")
+        self.assertEqual((out["start_frame"], out["end_frame"], out["frames"]), (27, 35, 8))
+        self.assertEqual(out["audio_start_sample"], 12000 + 27*800)
+        movie = self.repo/out["file"]
+        self.assertEqual(funk_cli.probe_video(movie), dict(width=64, height=36, fps=60, frames=8))
+        decode = ["ffmpeg", "-v", "error", "-i", movie]
+        raw = subprocess.check_output([*decode, "-an", "-pix_fmt", "yuv420p", "-f", "rawvideo", "-"])
+        # f27 is the second exposure of source frame 13. The next shot begins on source frame 30.
+        levels = raw[::64*36*3//2]
+        self.assertEqual([round((y-24)/6) for y in levels], [13, 14, 14, 30, 30, 31, 31, 32])
+        pcm = subprocess.check_output([*decode, "-vn", "-ac", "1", "-f", "u8", "-"])
+        self.assertAlmostEqual(next(i for i, sample in enumerate(pcm) if sample > 131), 3*800, delta=120)
+
+    def test_pilot_spliced_music_uses_mix_clock_and_preserves_24fps_exposures(self):
+        # Leave enough space between grey levels to survive both lossy encodes.
+        self.project("genshin", video="nullsrc=size=128x72:duration=2.5:rate=24,"
+                                      "geq=lum='32+20*clip(N-20,0,9)':cb=128:cr=128")
+        path = self.repo/self.cli("revise", self.key, "--stage", "pilot", "--reason", "试接两句")["edit"]
+        edit = read(path)
+        edit.update(shots=[dict(title="连续跟拍", src="v1", first=0, last=47)], mix="配乐.wav",
+                    music=[dict(frame=0, song_s=.25), dict(frame=60, song_s=.1)], beats=[])
+        path.write_text(json.dumps(edit), encoding="utf-8")
+        take = self.cli("pilot", self.key, "--from-frame", "58", "--to-frame", "64")
+        self.assertEqual(take["audio_start_sample"], 58*800)
+        raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", self.repo/take["file"],
+                                       "-an", "-pix_fmt", "yuv420p", "-f", "rawvideo", "-"])
+        self.assertEqual([20+round((y-32)/20) for y in raw[::64*36*3//2]], [23, 23, 24, 24, 24, 25])
+
+    def test_pilot_variants_keep_drafts_unlocked_and_previous_takes_intact(self):
+        self.project("genshin")
+        args = ("pilot", self.key)
+        path = self.repo/self.cli("revise", self.key, "--stage", "pilot", "--reason", "换反应镜")["edit"]
+        before = read(self.task/"task.json")
+        self.cli(*args, "--version", "1", reject=True)
+        for a, b in [(-1, 10), (30, 30), (40, 30), (30, 61)]:
+            self.cli(*args, "--from-frame", str(a), "--to-frame", str(b), reject=True)
+        original = read(path)
+        first = self.cli(*args)
+        self.assertEqual((first["start_frame"], first["end_frame"], first["frames"]), (0, 60, 60))
+        movie = self.repo/first["file"]
+        saved = movie.read_bytes()
+        self.assertEqual(self.cli(*args)["file"], first["file"])
+        edit = read(path)
+        edit["shots"][1].update(first=45, last=59)
+        path.write_text(json.dumps(edit), encoding="utf-8")
+        second = self.cli(*args)
+        self.assertNotEqual(first["file"], second["file"])
+        self.assertTrue((self.repo/second["file"]).is_file())
+        self.assertEqual(movie.read_bytes(), saved)
+        self.assertEqual(read(self.repo/first["edit"]), original)
+        self.assertEqual(read(self.repo/second["edit"]), edit)
+        self.assertEqual(read(path), edit)
+        self.assertEqual(read(self.task/"task.json"), before)
+        for name in ("cut.json", "frames.csv"):
+            self.assertFalse((path.parent/name).exists())
+        (self.repo/second["file"]).write_bytes(saved)
+        self.cli(*args, reject=True)
         self.cli("check", self.key)
 
     def test_master_review_keeps_v1_snapshot_and_task_state(self):

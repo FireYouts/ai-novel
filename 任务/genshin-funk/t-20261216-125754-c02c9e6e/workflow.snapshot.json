@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "version": 2,
+  "id": "genshin-funk",
+  "title": "原神 Funk V2.2 · 设计连续运镜时长与乐句转场",
+  "description": "工作流维护，保留历史成片与任务。",
+  "work_binding": "none",
+  "skills": [
+    "skill-creator",
+    "genshin-funk-edit"
+  ],
+  "steps": [
+    {
+      "id": "update",
+      "title": "更新剪辑方法和锁表前试剪入口",
+      "dependencies": [],
+      "completion": "从乐句与动作安排镜长、接法和取舍，允许按原速做草稿。"
+    },
+    {
+      "id": "verify",
+      "title": "验证设计和兼容性",
+      "dependencies": [
+        "update"
+      ],
+      "completion": "复测新建、试剪与原项目兼容性，说明实际验证范围。"
+    }
+  ],
+  "revision": "2.2"
+}
