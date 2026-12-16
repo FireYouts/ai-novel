@@ -1,0 +1,93 @@
+{
+  "schema": "tv-cel/1",
+  "style": "现代日系 TV 动画赛璐璐",
+  "title": "站台失物",
+  "look": {
+    "model": "成年女站务员，栗棕齐颌短发，蓝瞳下缘青亮，藏青制服、白领。近景保留两级眼光和发束断续亮带。",
+    "line": "暖棕细线、深色上睫、发锋收尖，制服线偏蓝紫。",
+    "palette": "亮暖肤色 #F6E9DE，颈影 #E3B5A4，藏青制服 #344869，蓝票夹 #438FDE。",
+    "shadow": "下颌、鬓角、袖口硬边一影，眼睛和颊红局部柔色。",
+    "light": "晴天下午，主光左上，站台暖柱远景低对比柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "pilot": "S01",
+  "edit_frames": 240,
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "反应先于回答，确认失主。",
+      "layout": "固定腰上中景，人物居左，右侧留白。",
+      "start": "站务员略朝画左，右手持蓝票夹。",
+      "action": "听见画右叫声，眼先向右，头肩随后，发梢晚停，闭口笑并垂眼。",
+      "end": "右手捏住合拢蓝票夹的下角，斜带朝上，视线落向票夹，失主位于画右外。",
+      "refs": {
+        "identity": {
+          "use": "按近景基准核发缝、眼色、发束亮带与颌影。",
+          "file": "inputs/look.png"
+        },
+        "space": {
+          "use": "站台透视和光向固定，立柱在左。"
+        },
+        "layout": {
+          "use": "画右留空，保持腰前可见票夹。"
+        }
+      },
+      "first": "inputs/S01.png",
+      "keys_ok": false,
+      "key_review": "",
+      "frames": 124,
+      "use": [
+        0,
+        120
+      ],
+      "seed": 1712,
+      "lines": [
+        {
+          "speaker": "D01 画右外成年旅客",
+          "text": "等一下！",
+          "frames": [
+            12,
+            34
+          ]
+        }
+      ],
+      "description": "Modern Japanese 2D TV anime, fine tapered lines, flat cel colors and crisp shadow shapes. A locked eye-level waist-up shot frames an adult female station attendant on the left of a sunlit platform after school. Her chestnut bob has broken peach shine bands. Her blue eyes have cyan lower arcs and clear catchlights. Thin colored outlines, warm ivory skin, hard neck shadow and a soft background. She faces slightly left in a navy jacket and white collar. Her right hand holds the lower corner of a closed blue ticket wallet with a pale diagonal stripe at waist level. Half a second in, an adult traveler off screen right (S1) calls once in a clear, hurried Mandarin voice: <d>[Chinese] 等一下！</d> The attendant's eyes dart right. Her head turns, then her shoulders follow. Her hair tips settle against her cheek. She smiles with closed lips and lowers her gaze to the wallet, her grip steady.",
+      "soundscape": "Distant train wheels and a soft breeze underlie a brief rustle of her collar."
+    },
+    {
+      "id": "S02",
+      "purpose": "观众看清交还完成。",
+      "layout": "同轴切固定手部近景，物体往画右出框。",
+      "start": "右手捏住合拢蓝票夹的下角，斜带朝上，视线落向票夹，失主位于画右外。",
+      "action": "稳住握点，递出画外，停顿交接后再空手收回。",
+      "end": "右手放松、空手回画，袖口可见。",
+      "refs": {
+        "action": {
+          "use": "右手拇指、食指同一握点，出框前不松开。"
+        },
+        "state": {
+          "use": "始终一条浅色斜带，票夹完全出框后才交还。"
+        },
+        "continuity": {
+          "use": "对照 S01 选段末帧的握点、光向和蓝色斜带。"
+        }
+      },
+      "first": "inputs/S02.png",
+      "last": "inputs/S02-end.png",
+      "keys_ok": false,
+      "key_review": "",
+      "frames": 124,
+      "use": [
+        4,
+        124
+      ],
+      "seed": 1713,
+      "lines": [],
+      "description": "Modern Japanese 2D TV anime with thin ink contours and hard-edged cel shading. A fixed close-up on the sunny platform shows the attendant's navy cuff entering from the lower left. Her right thumb and index finger hold the lower corner of a closed blue ticket wallet marked by one pale diagonal stripe. Sunlight falls from the upper left. After a brief hold, her forearm extends toward screen right, carrying the rigid wallet in one smooth arc. The entire wallet clears the right edge. Her hand pauses beyond the edge for the exchange. Her empty right hand returns to the lower left with relaxed fingers and comes to rest. The traveler stays outside the frame. The exchange is wordless.",
+      "soundscape": "A light breeze and distant train wheels continue. Her sleeve rustles as her arm extends, followed by a soft leather scuff off screen right."
+    }
+  ]
+}

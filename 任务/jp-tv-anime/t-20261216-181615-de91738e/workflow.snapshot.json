@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "jp-tv-anime",
+  "title": "建立现代日系 TV 赛璐璐动画生产流程",
+  "description": "独立场景和技能的开发、验证及交接。",
+  "work_binding": "none",
+  "skills": [
+    "skill-creator"
+  ],
+  "steps": [
+    {
+      "id": "research",
+      "title": "原作研究与环境核实",
+      "dependencies": [],
+      "completion": "区分作者实测、复盘和本机输入差异。"
+    },
+    {
+      "id": "build",
+      "title": "场景、技能与工具",
+      "dependencies": [
+        "research"
+      ],
+      "completion": "完成风格指引、工作流、适配、检查和交付工具。"
+    },
+    {
+      "id": "verify",
+      "title": "验证与交接",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "运行工具、技能与实例验证，记录真实验证边界。"
+    }
+  ]
+}

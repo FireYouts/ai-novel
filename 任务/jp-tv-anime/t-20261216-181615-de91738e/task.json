@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-181615-de91738e",
+  "title": "研究日本作者 GPT-6.3 与本机 MiniMax H3 并建立独立 TV 赛璐璐制片技能",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-16T18:16:15+00:00",
+  "updated_at": "2026-12-16T18:44:07+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "research": {
+      "status": "completed",
+      "updated_at": "2026-12-16T18:29:06+00:00",
+      "output": "results/调研与适配.md"
+    },
+    "build": {
+      "status": "completed",
+      "updated_at": "2026-12-16T18:32:02+00:00",
+      "output": "results/制片工具.md"
+    },
+    "verify": {
+      "status": "completed",
+      "updated_at": "2026-12-16T18:44:07+00:00",
+      "output": "results/验证记录.md"
+    }
+  }
+}
