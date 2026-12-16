@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-132048-24de5228",
+  "title": "菲欧妮的好心帮忙｜腹黑串子 · 动画短剧",
+  "scene_id": "zzz-shorts",
+  "created_at": "2026-12-16T13:20:48+00:00",
+  "updated_at": "2026-12-16T14:27:52+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-16T14:27:52+00:00",
+      "note": "更换题材，沿用菲欧妮腹黑串子与 90–120 秒要求，r03 已留档。"
+    },
+    "script": {
+      "status": "completed",
+      "output": "results/剧本-r04.md",
+      "note": "《我什么时候结的婚？》新编慰问会黑色喜剧，已审读。配音稿见 results/台词-r04.md。",
+      "updated_at": "2026-12-16T14:27:52+00:00"
+    },
+    "handoff": {
+      "status": "completed",
+      "output": "drafts/r04/handoff.json",
+      "note": "r04 估时 116.5 秒，30 镜、36 句、2796 帧。交接与配音配置预检通过。",
+      "updated_at": "2026-12-16T14:27:52+00:00"
+    },
+    "assets": {
+      "status": "waiting",
+      "note": "本轮换稿。续制需作者上传菲欧妮原皮源图或视频，另需两名原创配角造型和四个声部。尚未试拍。",
+      "updated_at": "2026-12-16T14:27:52+00:00"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "production": {
+      "status": "pending"
+    },
+    "review": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

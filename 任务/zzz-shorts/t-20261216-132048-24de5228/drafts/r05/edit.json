@@ -1,0 +1,521 @@
+{
+  "kind": "fan",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "style_ref": "",
+  "cast_ref": "",
+  "location_ref": "",
+  "handoff": "handoff.json",
+  "trial_review": "trial.json",
+  "review": "review.json",
+  "cast": {
+    "琉音": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "菲欧妮": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "照": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    }
+  },
+  "voice_refs": [],
+  "shots": [
+    {
+      "id": "S81",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S81.mp4"
+    },
+    {
+      "id": "S82",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S82.mp4"
+    },
+    {
+      "id": "S83",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S83.mp4"
+    },
+    {
+      "id": "S84",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S84.mp4"
+    },
+    {
+      "id": "S85",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S85.mp4"
+    },
+    {
+      "id": "S86",
+      "frames": 114,
+      "route": "wan",
+      "file": "shots/S86.mp4"
+    },
+    {
+      "id": "S87",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S87.mp4"
+    },
+    {
+      "id": "S88",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S88.mp4"
+    },
+    {
+      "id": "S89",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S89.mp4"
+    },
+    {
+      "id": "S90",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S90.mp4"
+    },
+    {
+      "id": "S91",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S91.mp4"
+    },
+    {
+      "id": "S92",
+      "frames": 108,
+      "route": "wan",
+      "file": "shots/S92.mp4"
+    },
+    {
+      "id": "S93",
+      "frames": 60,
+      "route": "wan",
+      "file": "shots/S93.mp4"
+    },
+    {
+      "id": "S94",
+      "frames": 114,
+      "route": "wan",
+      "file": "shots/S94.mp4"
+    },
+    {
+      "id": "S95",
+      "frames": 132,
+      "route": "wan",
+      "file": "shots/S95.mp4"
+    },
+    {
+      "id": "S96",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S96.mp4"
+    },
+    {
+      "id": "S97",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S97.mp4"
+    },
+    {
+      "id": "S98",
+      "frames": 126,
+      "route": "wan",
+      "file": "shots/S98.mp4"
+    },
+    {
+      "id": "S99",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S99.mp4"
+    },
+    {
+      "id": "S100",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S100.mp4"
+    },
+    {
+      "id": "S101",
+      "frames": 114,
+      "route": "wan",
+      "file": "shots/S101.mp4"
+    },
+    {
+      "id": "S102",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S102.mp4"
+    },
+    {
+      "id": "S103",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S103.mp4"
+    },
+    {
+      "id": "S104",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S104.mp4"
+    },
+    {
+      "id": "S105",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S105.mp4"
+    },
+    {
+      "id": "S106",
+      "frames": 114,
+      "route": "wan",
+      "file": "shots/S106.mp4"
+    },
+    {
+      "id": "S107",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S107.mp4"
+    },
+    {
+      "id": "S108",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S108.mp4"
+    },
+    {
+      "id": "S109",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S109.mp4"
+    }
+  ],
+  "lines": [
+    {
+      "id": "D102",
+      "actor": "琉音",
+      "text": "来，一、二……",
+      "at": 0.05,
+      "end": 1.45,
+      "file": "vo/D102.wav"
+    },
+    {
+      "id": "D103",
+      "actor": "菲欧妮",
+      "text": "等一下。",
+      "at": 1.55,
+      "end": 2.55,
+      "file": "vo/D103.wav"
+    },
+    {
+      "id": "D104",
+      "actor": "菲欧妮",
+      "text": "琉音，我要投诉。",
+      "at": 3.1,
+      "end": 4.95,
+      "file": "vo/D104.wav"
+    },
+    {
+      "id": "D105",
+      "actor": "菲欧妮",
+      "text": "小照打我。",
+      "at": 5.4,
+      "end": 6.65,
+      "file": "vo/D105.wav"
+    },
+    {
+      "id": "D106",
+      "actor": "照",
+      "text": "我手都没抬。",
+      "at": 7.05,
+      "end": 8.65,
+      "file": "vo/D106.wav"
+    },
+    {
+      "id": "D107",
+      "actor": "菲欧妮",
+      "text": "哎哟。又一下。",
+      "at": 9.05,
+      "end": 10.4,
+      "file": "vo/D107.wav"
+    },
+    {
+      "id": "D108",
+      "actor": "琉音",
+      "text": "噢，是耳朵动的手。",
+      "at": 11.2,
+      "end": 13.6,
+      "file": "vo/D108.wav"
+    },
+    {
+      "id": "D109",
+      "actor": "照",
+      "text": "好，我不动了。",
+      "at": 13.8,
+      "end": 15.3,
+      "file": "vo/D109.wav"
+    },
+    {
+      "id": "D110",
+      "actor": "菲欧妮",
+      "text": "第三下。",
+      "at": 16.55,
+      "end": 17.55,
+      "file": "vo/D110.wav"
+    },
+    {
+      "id": "D111",
+      "actor": "琉音",
+      "text": "小照前辈，三次了哦。您有异议吗？",
+      "at": 18.35,
+      "end": 22.25,
+      "file": "vo/D111.wav"
+    },
+    {
+      "id": "D112",
+      "actor": "照",
+      "text": "有。第三下她自己凑过来的。",
+      "at": 22.5,
+      "end": 25.85,
+      "file": "vo/D112.wav"
+    },
+    {
+      "id": "D113",
+      "actor": "菲欧妮",
+      "text": "我又没出线。琉音，你说我哪儿动了？",
+      "at": 26.1,
+      "end": 30.1,
+      "file": "vo/D113.wav"
+    },
+    {
+      "id": "D114",
+      "actor": "琉音",
+      "text": "这儿，您的脸刚才还在……",
+      "at": 30.25,
+      "end": 33.2,
+      "file": "vo/D114.wav"
+    },
+    {
+      "id": "D115",
+      "actor": "照",
+      "text": "琉音，手！",
+      "at": 33.25,
+      "end": 34.3,
+      "file": "vo/D115.wav"
+    },
+    {
+      "id": "D116",
+      "actor": "菲欧妮",
+      "text": "小照，你看，客服也动手了。",
+      "at": 35.4,
+      "end": 38.2,
+      "file": "vo/D116.wav"
+    },
+    {
+      "id": "D117",
+      "actor": "照",
+      "text": "琉音，刚才那一下，你有异议吗？",
+      "at": 38.5,
+      "end": 42.05,
+      "file": "vo/D117.wav"
+    },
+    {
+      "id": "D118",
+      "actor": "琉音",
+      "text": "有！把蜡烛一吹，影子不就没了嘛。",
+      "at": 42.4,
+      "end": 46.5,
+      "file": "vo/D118.wav"
+    },
+    {
+      "id": "D119",
+      "actor": "菲欧妮",
+      "text": "先别。",
+      "at": 46.85,
+      "end": 47.6,
+      "file": "vo/D119.wav"
+    },
+    {
+      "id": "D120",
+      "actor": "菲欧妮",
+      "text": "以前在医院，护士给我讲过一个故事。",
+      "at": 49.45,
+      "end": 53.8,
+      "file": "vo/D120.wav"
+    },
+    {
+      "id": "D121",
+      "actor": "菲欧妮",
+      "text": "云上有个镇子。那儿的稻草人，都没有影子。",
+      "at": 54.1,
+      "end": 59.4,
+      "file": "vo/D121.wav"
+    },
+    {
+      "id": "D122",
+      "actor": "菲欧妮",
+      "text": "它们从来都不知道疼。",
+      "at": 59.7,
+      "end": 63.15,
+      "file": "vo/D122.wav"
+    },
+    {
+      "id": "D123",
+      "actor": "琉音",
+      "text": "用影子换的？",
+      "at": 64,
+      "end": 65.95,
+      "file": "vo/D123.wav"
+    },
+    {
+      "id": "D124",
+      "actor": "菲欧妮",
+      "text": "还得搭上一颗心。",
+      "at": 66.75,
+      "end": 69,
+      "file": "vo/D124.wav"
+    },
+    {
+      "id": "D125",
+      "actor": "菲欧妮",
+      "text": "我没舍得。太亏啦。",
+      "at": 69.4,
+      "end": 71.7,
+      "file": "vo/D125.wav"
+    },
+    {
+      "id": "D126",
+      "actor": "照",
+      "text": "嗯。不换。",
+      "at": 71.8,
+      "end": 73.2,
+      "file": "vo/D126.wav"
+    },
+    {
+      "id": "D127",
+      "actor": "照",
+      "text": "琉音，手。",
+      "at": 73.8,
+      "end": 74.75,
+      "file": "vo/D127.wav"
+    },
+    {
+      "id": "D128",
+      "actor": "琉音",
+      "text": "还伸呀？",
+      "at": 75.2,
+      "end": 76.3,
+      "file": "vo/D128.wav"
+    },
+    {
+      "id": "D129",
+      "actor": "照",
+      "text": "摊开，等她自己来。",
+      "at": 76.6,
+      "end": 78.65,
+      "file": "vo/D129.wav"
+    },
+    {
+      "id": "D130",
+      "actor": "菲欧妮",
+      "text": "琉音，这回是我先动的手。",
+      "at": 79.3,
+      "end": 82.75,
+      "file": "vo/D130.wav"
+    },
+    {
+      "id": "D131",
+      "actor": "照",
+      "text": "嗯。我作证。",
+      "at": 85.1,
+      "end": 86.85,
+      "file": "vo/D131.wav"
+    },
+    {
+      "id": "D132",
+      "actor": "菲欧妮",
+      "text": "琉音，接着数吧。",
+      "at": 88.3,
+      "end": 90.7,
+      "file": "vo/D132.wav"
+    },
+    {
+      "id": "D133",
+      "actor": "琉音",
+      "text": "三！",
+      "at": 91.95,
+      "end": 92.45,
+      "file": "vo/D133.wav"
+    },
+    {
+      "id": "D134",
+      "actor": "琉音",
+      "text": "菲欧妮前辈，您对这次服务还满意吗？",
+      "at": 95.05,
+      "end": 98.95,
+      "file": "vo/D134.wav"
+    },
+    {
+      "id": "D135",
+      "actor": "菲欧妮",
+      "text": "要是我说不满意……你们会回访吗？",
+      "at": 99.2,
+      "end": 103.6,
+      "file": "vo/D135.wav"
+    },
+    {
+      "id": "D136",
+      "actor": "琉音",
+      "text": "会呀。",
+      "at": 104.1,
+      "end": 104.8,
+      "file": "vo/D136.wav"
+    },
+    {
+      "id": "D137",
+      "actor": "菲欧妮",
+      "text": "那我不满意。",
+      "at": 104.9,
+      "end": 106.5,
+      "file": "vo/D137.wav"
+    },
+    {
+      "id": "D138",
+      "actor": "琉音",
+      "text": "您约哪天？",
+      "at": 107.3,
+      "end": 108.6,
+      "file": "vo/D138.wav"
+    },
+    {
+      "id": "D139",
+      "actor": "菲欧妮",
+      "text": "明年今天。",
+      "at": 109.25,
+      "end": 110.9,
+      "file": "vo/D139.wav"
+    },
+    {
+      "id": "D140",
+      "actor": "照",
+      "text": "上门。我们俩都来。",
+      "at": 111.85,
+      "end": 114.2,
+      "file": "vo/D140.wav"
+    }
+  ],
+  "beds": []
+}
