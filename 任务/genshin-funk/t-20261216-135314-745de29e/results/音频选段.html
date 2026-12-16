@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUNA BALA · 乐句试听</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101b2b;color:#edf7fd;font:16px/1.65 system-ui,sans-serif}
+main{max-width:810px;margin:auto;padding:6vh 5vw}h1{font:600 clamp(32px,6vw,56px)/1.15 Georgia;margin:16px 0}
+small,p{color:#b8cadd}small{letter-spacing:2px}a{color:#94dded}section{background:#182a40;border:1px solid #314862;padding:22px;border-radius:16px;margin:24px 0}
+button,input{font:inherit;color:inherit;border:1px solid #63829a;border-radius:7px;padding:8px;background:#233b55;max-width:100%}input[type=number]{width:6em}
+button{cursor:pointer;padding:9px 16px}button:disabled{opacity:.5;cursor:default}button:first-child{background:#ace6f2;color:#132334}
+nav,label{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+b{color:#a4dfef;font-variant-numeric:tabular-nums}ol{list-style:none;padding:0}li{border-bottom:1px solid #314862;padding:10px 0}
+</style>
+<main>
+<small>原神　/　冰之女皇　·　选段 01</small>
+<h1>LUNA BALA <i>(Slowed)</i></h1>
+<p>Yb Wasg'ood &amp; Ariis　·　02:04　·　110 BPM</p>
+<a href="https://www.youtube.com/watch?v=dukNdSgaLtc&amp;t=39s">在线从 00:39 听起 ↗</a>　<a href="https://www.beatport.com/track/luna-bala/26600072">发行版 ↗</a>
+<section>
+<label>本机完整音源 <input id="file" type="file" accept="audio/*"></label>
+<p id="status" role="status">载入同版音频后即可试听。文件仅在本机处理。</p>
+<label>整体偏移（秒）<input id="shift" type="number" step="0.01" min="-5" max="5" value="0"></label>
+<nav><button id="long" disabled>长版 · 26.18 秒</button><button id="short" disabled>短版 · 17.45 秒</button><button id="stop" disabled>停止</button></nav>
+<output id="range"></output>
+<nav><button disabled id="save">导出所选段落 WAV</button></nav>
+</section>
+<small>原曲参考时间　/　落点待校准</small>
+<ol><li><b>00:39</b>　保留低鼓的最后一轮</li><li><b>00:44</b>　呼声逐渐靠近</li><li><b>00:52</b>　女声接过主旋律</li><li><b>01:01</b>　低鼓回归，短版在这里结束</li><li><b>01:05</b>　长版再留两小节</li></ol>
+<p>按四拍一小节估算。若重拍实际更晚，请增加偏移。导出保留原速，不加淡化，供比较切口。</p>
+</main>
+<script>
+const el=id=>document.getElementById(id), say=s=>el('status').textContent=s;
+let ctx,buf,src,version='long',serial=0;
+function stop(){if(src){src.stop();src=null}}
+function bounds(rate,key,delta){
+  return (key==='long'?[18,30]:[20,28]).map(n=>Math.round((n*240/110+delta)*rate));
+}
+function update(){
+  const rate=buf?.sampleRate||48000;
+  const [a,b]=bounds(rate,version,el('shift').valueAsNumber);
+  const valid=buf && a>=0 && b<=buf.length && el('shift').checkValidity();
+  for(const k of ['long','short','save','stop'])el(k).disabled=!valid;
+  el('range').textContent=(version==='long'?'长版':'短版')+'　'+(a/rate).toFixed(2)+' – '+(b/rate).toFixed(2)+' 秒';
+  return valid?[a,b]:null
+}
+el('file').onchange=async e=>{
+  const id=++serial,f=e.target.files[0];stop();buf=null;update();if(!f)return;
+  try{
+    ctx??=new AudioContext({sampleRate:48000});say('正在解码…');
+    const data=await ctx.decodeAudioData(await f.arrayBuffer());if(id!==serial)return;
+    if(data.numberOfChannels>2||data.duration<71)throw Error();
+    buf=data;update();say('音频长 '+buf.duration.toFixed(2)+' 秒。'+(Math.abs(buf.duration-124)>2?'时长与发行版有差异，请核对版本。':'请选择长版或短版。'));
+  }catch{if(id===serial)say('无法载入，请用完整的单声道或双声道 WAV、MP3 文件。')}
+};
+el('shift').oninput=()=>{stop();update()};
+el('stop').onclick=stop;
+for(const key of ['long','short'])el(key).onclick=async()=>{
+  await ctx.resume();stop();version=key;const r=update();if(!r)return;
+  const [a,b]=r;src=ctx.createBufferSource();src.buffer=buf;src.connect(ctx.destination);
+  src.start(0,a/buf.sampleRate,(b-a)/buf.sampleRate);
+};
+function wave(data,a,b){
+  const c=data.numberOfChannels,hz=data.sampleRate,bytes=(b-a)*c*2;
+  const arr=new ArrayBuffer(44+bytes),v=new DataView(arr);
+  const str=(i,s)=>[...s].forEach((x,j)=>v.setUint8(i+j,x.charCodeAt(0)));
+  const u=(i,x)=>v.setUint32(i,x,true),w=(i,x)=>v.setUint16(i,x,true);
+  str(0,'RIFF');u(4,36+bytes);str(8,'WAVEfmt ');u(16,16);w(20,1);w(22,c);
+  u(24,hz);u(28,hz*c*2);w(32,c*2);w(34,16);str(36,'data');u(40,bytes);
+  for(let ch=0;ch<c;ch++){
+    const pcm=data.getChannelData(ch);
+    for(let i=a;i<b;i++)v.setInt16(44+2*((i-a)*c+ch),Math.max(-32768,Math.min(32767,Math.round(pcm[i]*32768))),true)
+  }
+  return arr
+}
+el('save').onclick=()=>{
+  const r=update();if(!r)return;
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([wave(buf,...r)],{type:'audio/wav'}));
+  link.download='Luna-Bala-'+version+'-'+r[0]+'.wav';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+};
+update()
+</script></html>
