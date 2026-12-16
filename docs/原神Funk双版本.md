@@ -99,3 +99,24 @@ py -3 $tool review $id --master --focus
 py -3 tools/novel_tasks.py step $id --id intake --status completed --output brief.md
 py -3 tools/novel_tasks.py validate $id
 ```
+
+## Windows 本机运行记录
+
+2026-12-17 的[同声预览](../任务/genshin-direct-claw/t-20261216-172001-7427b0ce/exports/v001/AB-同步对照.mp4)用项目已有《一夜安眠》《破晓》和 LUNA BALA (Ultra Slowed)。[A](../任务/genshin-motionui/t-20261216-171928-8c1d27ce/drafts/v001/制作记录.md) 只到本地预剪，已装 Creative Cloud 和 MotionUI 2.0.20，缺 Premiere 和付费授权，CCX 未能装入宿主。[B](../任务/genshin-direct-claw/t-20261216-172001-7427b0ce/drafts/v001/制作记录.md) 按下列环境实际运行。
+
+本机 E:/AI/GenshinFunkRuntime 中的 DIRECT-Claw 固定在 57cae5e57e8e28fd481e67d3e3b1119dfa0f9385。gpu 环境用 Python 3.11 和 localgpu.pth 引用现有 ComfyUI 的 PyTorch 2.7 CUDA 12.8。OpenCLIP ViT-B-32 权重在运行目录 clip.safetensors，U²-Net 在 DIRECT-Claw/U-2-Net/saved_models/u2net，RAFT Large 在 torch/hub/checkpoints。llama.cpp b12977 Vulkan 加载 E:/VidoToStoryModel/models 中的 Qwen3-VL-4B Instruct Q4_K_M 和 Q8_0 投影。软件和模型保留在本机运行目录。
+
+新任务先按上文 prepare，按选段复听并另写乐句文件，结构见[示例](../任务/genshin-direct-claw/t-20261216-172001-7427b0ce/drafts/v001/乐句.json)。beats 从片内 0 秒起，不写结束点，sections 末段 end 对齐音频时长。该配置替换 allin1 分段，保留原 RMS、规划、检索、编辑及验证。每次检索最长四拍，每条验证视频等距抽取至多八帧。仅使用自己生成的本机特征缓存。已出结果的任务勿原位重跑。
+
+```powershell
+$base = 'E:/AI/GenshinFunkRuntime'
+$env:PYTHONUTF8 = '1'
+$env:TORCH_HOME = "$base/torch"
+$env:HF_HOME = "$base/hf"
+$env:OMP_NUM_THREADS = '4'
+$env:OPENBLAS_NUM_THREADS = '2'
+$server = & ./tools/start_direct_qwen.ps1 -Runtime $base
+$map = "任务/genshin-direct-claw/$id/drafts/v001/乐句.json"
+py -3 tools/genshin_direct_claw.py run-direct $id --repo "$base/DIRECT-Claw" --python "$base/gpu/Scripts/python.exe" --windows-runtime $base --music-map $map
+if ($server -is [System.Diagnostics.Process] -and !$server.HasExited) { Stop-Process -InputObject $server }
+```

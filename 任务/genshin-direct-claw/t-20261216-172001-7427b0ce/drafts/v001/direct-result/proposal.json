@@ -1,0 +1,222 @@
+{
+  "song_s": 107.0,
+  "frames": 1898,
+  "target_frames": 1898,
+  "missing_ranges": [
+    [
+      1602,
+      1749
+    ],
+    [
+      1749,
+      1898
+    ]
+  ],
+  "shots": [
+    {
+      "src": "v1",
+      "first": 3613,
+      "last": 3669,
+      "candidate": [
+        0,
+        140
+      ],
+      "proxy": "range00001",
+      "length_delta": 3,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 4091,
+      "last": 4149,
+      "candidate": [
+        140,
+        287
+      ],
+      "proxy": "range00005",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 4719,
+      "last": 4777,
+      "candidate": [
+        287,
+        433
+      ],
+      "proxy": "range00008",
+      "length_delta": 2,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6115,
+      "last": 6151,
+      "candidate": [
+        433,
+        506
+      ],
+      "proxy": "range00014",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6177,
+      "last": 6213,
+      "candidate": [
+        506,
+        579
+      ],
+      "proxy": "range00015",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6998,
+      "last": 7034,
+      "candidate": [
+        579,
+        652
+      ],
+      "proxy": "range00019",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6221,
+      "last": 6257,
+      "candidate": [
+        652,
+        725
+      ],
+      "proxy": "range00015",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6829,
+      "last": 6865,
+      "candidate": [
+        725,
+        798
+      ],
+      "proxy": "range00017",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6874,
+      "last": 6910,
+      "candidate": [
+        798,
+        871
+      ],
+      "proxy": "range00018",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 5853,
+      "last": 5889,
+      "candidate": [
+        871,
+        944
+      ],
+      "proxy": "range00011",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6035,
+      "last": 6071,
+      "candidate": [
+        944,
+        1018
+      ],
+      "proxy": "range00013",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 4520,
+      "last": 4548,
+      "candidate": [
+        1018,
+        1091
+      ],
+      "proxy": "range00007",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 3949,
+      "last": 3977,
+      "candidate": [
+        1091,
+        1164
+      ],
+      "proxy": "range00004",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 4626,
+      "last": 4655,
+      "candidate": [
+        1164,
+        1237
+      ],
+      "proxy": "range00007",
+      "length_delta": 2,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 3842,
+      "last": 3871,
+      "candidate": [
+        1237,
+        1310
+      ],
+      "proxy": "range00003",
+      "length_delta": 2,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 4355,
+      "last": 4413,
+      "candidate": [
+        1310,
+        1456
+      ],
+      "proxy": "range00006",
+      "length_delta": 2,
+      "cadence_changed": true
+    },
+    {
+      "src": "v2",
+      "first": 6305,
+      "last": 6377,
+      "candidate": [
+        1456,
+        1602
+      ],
+      "proxy": "range00016",
+      "length_delta": 0,
+      "cadence_changed": false
+    }
+  ],
+  "note": "先补黑场，复看舍入和节奏差异，再按原画填写镜表"
+}

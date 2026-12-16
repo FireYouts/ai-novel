@@ -1,0 +1,361 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "skin": "原皮",
+  "style": "2d",
+  "approved": {
+    "v1": {
+      "skin": "原皮",
+      "style": "2d",
+      "ranges": [
+        [
+          3612,
+          3767
+        ],
+        [
+          3780,
+          3836
+        ],
+        [
+          3841,
+          3896
+        ],
+        [
+          3949,
+          4020
+        ],
+        [
+          4034,
+          4152
+        ],
+        [
+          4314,
+          4460
+        ],
+        [
+          4520,
+          4663
+        ],
+        [
+          4679,
+          4838
+        ]
+      ]
+    },
+    "v2": {
+      "skin": "原皮",
+      "style": "2d",
+      "ranges": [
+        [
+          5727,
+          5787
+        ],
+        [
+          5788,
+          5838
+        ],
+        [
+          5839,
+          5904
+        ],
+        [
+          5905,
+          6028
+        ],
+        [
+          6029,
+          6084
+        ],
+        [
+          6085,
+          6174
+        ],
+        [
+          6175,
+          6280
+        ],
+        [
+          6290,
+          6380
+        ],
+        [
+          6735,
+          6865
+        ],
+        [
+          6866,
+          6933
+        ],
+        [
+          6934,
+          7045
+        ]
+      ]
+    }
+  },
+  "music": [
+    {
+      "frame": 0,
+      "song_s": 107
+    }
+  ],
+  "beats": [
+    {
+      "frame": 4,
+      "song_s": 107.07,
+      "event": "发饰入画",
+      "action_frame": 0
+    },
+    {
+      "frame": 150,
+      "song_s": 109.5,
+      "event": "眼神落向画外",
+      "action_frame": 145
+    },
+    {
+      "frame": 296,
+      "song_s": 111.94,
+      "event": "冰手迎接",
+      "action_frame": 288
+    },
+    {
+      "frame": 445,
+      "song_s": 114.42,
+      "event": "加冕",
+      "action_frame": 426
+    },
+    {
+      "frame": 516,
+      "song_s": 115.6,
+      "event": "交替落冠",
+      "action_frame": 504
+    },
+    {
+      "frame": 579,
+      "song_s": 116.65,
+      "event": "回眸露瞳",
+      "action_frame": 578
+    },
+    {
+      "frame": 726,
+      "song_s": 119.1,
+      "event": "花瓣过画",
+      "action_frame": 734
+    },
+    {
+      "frame": 872,
+      "song_s": 121.54,
+      "event": "旋身",
+      "action_frame": 884
+    },
+    {
+      "frame": 1020,
+      "song_s": 124.0,
+      "event": "冰面亮起",
+      "action_frame": 1024
+    },
+    {
+      "frame": 1165,
+      "song_s": 126.41,
+      "event": "星海",
+      "action_frame": 1094
+    },
+    {
+      "frame": 1311,
+      "song_s": 128.85,
+      "event": "胸前凝光",
+      "action_frame": 1274
+    },
+    {
+      "frame": 1557,
+      "song_s": 132.95,
+      "event": "折光中回望",
+      "action_frame": 1560
+    },
+    {
+      "frame": 1667,
+      "song_s": 134.78,
+      "event": "女皇定格",
+      "action_frame": 1674
+    },
+    {
+      "frame": 1748,
+      "song_s": 136.14,
+      "event": "尾音",
+      "action_frame": 1750
+    }
+  ],
+  "mix": "任务/genshin-funk/t-20261216-135314-745de29e/drafts/v001/尾段配乐.flac",
+  "shots": [
+    {
+      "src": "v1",
+      "first": 3617,
+      "last": 3674,
+      "title": "冰蝶发饰，向光侧转",
+      "rect": [
+        224,
+        104,
+        1664,
+        936
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "低眸凝视",
+      "src": "v1",
+      "first": 3780,
+      "last": 3836,
+      "kind": "expression",
+      "rect": [
+        384,
+        108,
+        1536,
+        864
+      ]
+    },
+    {
+      "src": "v1",
+      "first": 3841,
+      "last": 3895,
+      "title": "手心相触",
+      "rect": [
+        160,
+        108,
+        1600,
+        900
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 5727,
+      "last": 5787,
+      "title": "加冕",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 5812,
+      "last": 5838,
+      "title": "回眸亮眼",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 5839,
+      "last": 5904,
+      "title": "冰花散开",
+      "rect": [
+        260,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 5905,
+      "last": 6028,
+      "title": "旋身俯拍",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6029,
+      "last": 6084,
+      "title": "足尖破冰",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6085,
+      "last": 6174,
+      "title": "星海收势",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6175,
+      "last": 6265,
+      "title": "心口冰光转暗",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6290,
+      "last": 6341,
+      "title": "冰环展开",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6877,
+      "last": 6933,
+      "title": "棱镜里睁眼",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6934,
+      "last": 7045,
+      "title": "光中加冕",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    }
+  ]
+}

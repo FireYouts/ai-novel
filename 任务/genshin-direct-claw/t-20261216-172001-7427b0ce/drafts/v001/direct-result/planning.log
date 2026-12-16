@@ -1,0 +1,41 @@
+2026-12-17 01:27:10,400 - INFO - [planner] - Global Narrative Flow: The video begins with a serene, introspective close-up of Anastasya’s face, glowing softly as her spirit awakens. It builds through a coronation sequence — a radiant, flowing transformation — culminating in a fast, icy ballet that mirrors her power and grace. The final moment returns to stillness, her eyes calm and crystalline, as if the world has paused to honor her inner light. The narrative arc mirrors a spiritual awakening: from quiet stillness to divine ascension, then to controlled, ethereal motion, ending in transcendent peace.
+2026-12-17 01:27:14,593 - INFO - [director] - Retrieval query for segment: Close-up of still face
+2026-12-17 01:27:14,594 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 01:27:14,594 - INFO - [director] - pacing_control: [4, 4]
+2026-12-17 01:27:26,637 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 is the best due to superior composition similarity and motion continuity, despite lower energy alignment.
+2026-12-17 01:27:29,090 - INFO - [director] - Retrieval query for segment: Close-up intense still face
+2026-12-17 01:27:29,090 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 01:27:29,090 - INFO - [director] - pacing_control: [4]
+2026-12-17 01:27:30,674 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best matches the query with strong composition similarity and energy alignment, despite moderate motion continuity.
+2026-12-17 01:27:33,462 - INFO - [director] - Retrieval query for segment: Focused gaze in quiet light
+2026-12-17 01:27:33,462 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 01:27:33,462 - INFO - [director] - pacing_control: [2, 2]
+2026-12-17 01:27:35,209 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best matches the 'Focused gaze in quiet light' query with strong composition and motion continuity.
+2026-12-17 01:27:38,331 - INFO - [director] - Retrieval query for segment: Radiant figure flowing through light
+2026-12-17 01:27:38,331 - INFO - [director] - weight_profile: Motion_Continuity_Priority
+2026-12-17 01:27:38,331 - INFO - [director] - pacing_control: [2, 2, 2, 2]
+2026-12-17 01:27:41,443 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 1 best matches the 'Radiant figure flowing through light' query with superior motion continuity and energy alignment.
+2026-12-17 01:27:44,699 - INFO - [director] - Retrieval query for segment: Celestial figure dancing with light
+2026-12-17 01:27:44,699 - INFO - [director] - weight_profile: Visual_Complexity_Priority
+2026-12-17 01:27:44,699 - INFO - [director] - pacing_control: [2, 2, 2, 2]
+2026-12-17 01:27:47,259 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best balances query alignment, energy, and visual coherence with consistent pacing.
+2026-12-17 01:27:50,358 - INFO - [director] - Retrieval query for segment: Celestial figure moving with light
+2026-12-17 01:27:50,358 - INFO - [director] - weight_profile: Motion_Continuity_Priority
+2026-12-17 01:27:50,358 - INFO - [director] - pacing_control: [2, 2]
+2026-12-17 01:27:51,826 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best balances motion continuity and query alignment with a cohesive visual flow.
+2026-12-17 01:27:55,548 - INFO - [director] - Retrieval query for segment: Still figure in glowing light
+2026-12-17 01:27:55,548 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 01:27:55,548 - INFO - [director] - pacing_control: [4, 4]
+2026-12-17 01:27:57,143 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 is selected for its superior composition similarity and visual coherence with the query.
+2026-12-17 01:28:00,487 - INFO - [director] - Retrieval query for segment: Silhouette in glowing light
+2026-12-17 01:28:00,487 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 01:28:00,487 - INFO - [director] - pacing_control: [4, 4]
+2026-12-17 01:28:02,191 - INFO - [director_validation] - LLM validation failed. Verdict: All candidates fail to meet the query's core requirement of a silhouette in glowing light.
+2026-12-17 01:28:05,065 - INFO - [director] - Retrieval query for segment: Static figure in glowing light
+2026-12-17 01:28:05,065 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 01:28:05,065 - INFO - [director] - pacing_control: [4]
+2026-12-17 01:28:06,371 - INFO - [director_validation] - LLM validation failed. Verdict: All candidates fail to meet the query's core requirement of a static figure in glowing light.
+2026-12-17 01:28:09,599 - INFO - [director] - Retrieval query for segment: Static silhouette in glowing light
+2026-12-17 01:28:09,599 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 01:28:09,599 - INFO - [director] - pacing_control: [4, 4]
+2026-12-17 01:28:09,611 - WARNING - [main] - Validation disabled or max attempts reached. Automatically selecting the top candidate.

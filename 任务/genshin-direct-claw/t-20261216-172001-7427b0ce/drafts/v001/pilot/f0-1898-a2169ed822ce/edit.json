@@ -1,0 +1,439 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "skin": "原皮",
+  "style": "2d",
+  "approved": {
+    "v1": {
+      "skin": "原皮",
+      "style": "2d",
+      "ranges": [
+        [
+          3612,
+          3767
+        ],
+        [
+          3780,
+          3836
+        ],
+        [
+          3841,
+          3896
+        ],
+        [
+          3949,
+          4020
+        ],
+        [
+          4034,
+          4152
+        ],
+        [
+          4314,
+          4460
+        ],
+        [
+          4520,
+          4663
+        ],
+        [
+          4679,
+          4838
+        ]
+      ]
+    },
+    "v2": {
+      "skin": "原皮",
+      "style": "2d",
+      "ranges": [
+        [
+          5727,
+          5787
+        ],
+        [
+          5788,
+          5838
+        ],
+        [
+          5839,
+          5904
+        ],
+        [
+          5905,
+          6028
+        ],
+        [
+          6029,
+          6084
+        ],
+        [
+          6085,
+          6174
+        ],
+        [
+          6175,
+          6280
+        ],
+        [
+          6290,
+          6380
+        ],
+        [
+          6735,
+          6865
+        ],
+        [
+          6866,
+          6933
+        ],
+        [
+          6934,
+          7045
+        ]
+      ]
+    }
+  },
+  "music": [
+    {
+      "frame": 0,
+      "song_s": 107
+    }
+  ],
+  "beats": [
+    {
+      "frame": 4,
+      "song_s": 107.07,
+      "event": "第一声，发饰入画",
+      "action_frame": 0
+    },
+    {
+      "frame": 150,
+      "song_s": 109.5,
+      "event": "摊手低眸",
+      "action_frame": 288
+    },
+    {
+      "frame": 296,
+      "song_s": 111.94,
+      "event": "星空入画",
+      "action_frame": 433
+    },
+    {
+      "frame": 445,
+      "song_s": 114.42,
+      "event": "捧光",
+      "action_frame": 507
+    },
+    {
+      "frame": 516,
+      "song_s": 115.6,
+      "event": "强拍切亮面",
+      "action_frame": 579
+    },
+    {
+      "frame": 579,
+      "song_s": 116.65,
+      "event": "侧移至冰柱",
+      "action_frame": 725
+    },
+    {
+      "frame": 726,
+      "song_s": 119.1,
+      "event": "指尖与花瓣",
+      "action_frame": 871
+    },
+    {
+      "frame": 872,
+      "song_s": 121.54,
+      "event": "星芒转花海",
+      "action_frame": 1019
+    },
+    {
+      "frame": 1020,
+      "song_s": 124.0,
+      "event": "拉至洞顶",
+      "action_frame": 1165
+    },
+    {
+      "frame": 1165,
+      "song_s": 126.41,
+      "event": "花海远景",
+      "action_frame": 1311
+    },
+    {
+      "frame": 1311,
+      "song_s": 128.85,
+      "event": "冰环张开",
+      "action_frame": 1456
+    },
+    {
+      "frame": 1557,
+      "song_s": 132.95,
+      "event": "旋身留镜",
+      "action_frame": 1602
+    },
+    {
+      "frame": 1667,
+      "song_s": 134.78,
+      "event": "尾响转近景",
+      "action_frame": 1748
+    },
+    {
+      "frame": 1748,
+      "song_s": 136.14,
+      "event": "鼓声消退，留尾响",
+      "action_frame": 1750
+    }
+  ],
+  "mix": "任务/genshin-funk/t-20261216-135314-745de29e/drafts/v001/尾段配乐.flac",
+  "shots": [
+    {
+      "src": "v1",
+      "first": 3614,
+      "last": 3669,
+      "title": "发饰侧转",
+      "rect": [
+        192,
+        96,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 4091,
+      "last": 4149,
+      "title": "微光贴近脸颊",
+      "rect": [
+        192,
+        96,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 4720,
+      "last": 4777,
+      "title": "摊开双手",
+      "rect": [
+        192,
+        96,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6115,
+      "last": 6151,
+      "title": "星海迎光",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6177,
+      "last": 6212,
+      "title": "光抵心口",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6998,
+      "last": 7034,
+      "title": "棱镜正面",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6221,
+      "last": 6256,
+      "title": "暗处凝光",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6829,
+      "last": 6865,
+      "title": "穿过冰柱",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6874,
+      "last": 6909,
+      "title": "从棱镜走出",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 5853,
+      "last": 5889,
+      "title": "指尖化瓣",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6035,
+      "last": 6071,
+      "title": "足尖星芒",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 4530,
+      "last": 4558,
+      "title": "花海俯拍",
+      "rect": [
+        30,
+        60,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 3990,
+      "last": 4018,
+      "title": "侧身抱住微光",
+      "rect": [
+        0,
+        0,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 4626,
+      "last": 4654,
+      "title": "洞顶白光",
+      "rect": [
+        192,
+        96,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 3842,
+      "last": 3870,
+      "title": "手心相接",
+      "rect": [
+        192,
+        96,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 4355,
+      "last": 4412,
+      "title": "花海拉远",
+      "rect": [
+        192,
+        96,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 6305,
+      "last": 6377,
+      "title": "冰环升起",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v2",
+      "first": 5905,
+      "last": 5977,
+      "title": "俯拍旋身",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ],
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 4779,
+      "last": 4838,
+      "title": "睁眼落幅",
+      "rect": [
+        192,
+        96,
+        1536,
+        864
+      ],
+      "kind": "performance"
+    }
+  ]
+}

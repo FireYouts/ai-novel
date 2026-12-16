@@ -1,0 +1,5 @@
+# Preserve the exact bytes referenced by the pilot and engine receipts.
+*.json -text
+*.csv -text
+*.yaml -text
+*.log -text

@@ -1,0 +1,41 @@
+{
+  "errors": [],
+  "warnings": [],
+  "decoded": true,
+  "video": {
+    "codec": "h264",
+    "frames": 1898,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "pix_fmt": "yuv420p",
+    "sample_aspect_ratio": null,
+    "rotation": 0,
+    "start_s": 0.0,
+    "end_s": 31.6333333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0
+  },
+  "audio": {
+    "codec": "aac",
+    "frames": 1483,
+    "sample_rate": 48000,
+    "channels": 2,
+    "start_s": 0.0,
+    "end_s": 31.6333333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0,
+    "mono_lufs": -15.7,
+    "mono_true_peak_dbtp": -5.3,
+    "mono_silent": false,
+    "integrated_lufs": -12.3,
+    "true_peak_dbtp": -4.9,
+    "silent": false
+  },
+  "av_start_ms": 0.0,
+  "av_end_ms": 0.0,
+  "file": "任务/genshin-motionui/t-20261216-171928-8c1d27ce/exports/v001/A-冰冠回声-本地预剪.mp4",
+  "sha256": "dcbc33c534dbf57ce2dc6ffaecd7c0eab98c1119d89047ba33e1da371e5da50a",
+  "signature": "78d999a3a95e71f5d814cc698d7081e31afc38ff949f6dcff2f9d82d723ddaf0",
+  "engine": "local preview, no Premiere"
+}

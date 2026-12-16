@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "revision": "3.0",
+  "id": "genshin-direct-claw",
+  "title": "原神 · Funk DIRECT-Claw 版",
+  "description": "指定 DIRECT-Claw 的原神音乐混剪。只处理本场景任务。",
+  "work_binding": "none",
+  "skills": [
+    "genshin-direct-claw-edit"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "登记版本与素材",
+      "dependencies": [],
+      "completion": "独立登记 DIRECT-Claw 任务、角色造型、画风、指定音源和授权片源。明确停止点与可用环境。"
+    },
+    {
+      "id": "music",
+      "title": "原速听歌定乐句",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "标出原曲秒、重音、跨拍动作和尾响，区分实听与机器候选。只有音乐时可交选段与缺镜清单。"
+    },
+    {
+      "id": "footage",
+      "title": "按形态核准原片",
+      "dependencies": [
+        "music"
+      ],
+      "completion": "逐段查二维、过场、实机、服装、元素光和界面，记录可用连续帧区间和前后余量。"
+    },
+    {
+      "id": "prepare",
+      "title": "生成 DIRECT-Claw 输入",
+      "dependencies": [
+        "footage"
+      ],
+      "completion": "按核准范围生成无声代理、原片索引、选段 WAV 和任务配置，确认模型能读取本地媒体。"
+    },
+    {
+      "id": "search",
+      "title": "运行 DIRECT-Claw 检索和编排",
+      "dependencies": [
+        "prepare"
+      ],
+      "completion": "执行预处理、全局规划、分段指导、候选搜索和验证，保存真实候选、评分与粗样。"
+    },
+    {
+      "id": "conform",
+      "title": "按原画还原候选",
+      "dependencies": [
+        "search"
+      ],
+      "completion": "逐镜回查原片与接缝，记录黑场、帧率舍入和原速修正，解决缺镜后采纳草稿。"
+    },
+    {
+      "id": "pilot",
+      "title": "同声试剪",
+      "dependencies": [
+        "conform"
+      ],
+      "completion": "连前后镜原速听看，按需比留镜和切镜，记录选用依据。"
+    },
+    {
+      "id": "edit",
+      "title": "锁定原速剪辑",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "核准源帧、取景、切点、动作与音乐，保存 edit.json、cut.json、frames.csv。"
+    },
+    {
+      "id": "mix",
+      "title": "复听选用混音",
+      "dependencies": [
+        "edit"
+      ],
+      "completion": "保留原曲人声、尾响和所用分轨，比较元素声开关。混音映射有变另存锁表。"
+    },
+    {
+      "id": "master",
+      "title": "从核准原片渲染",
+      "dependencies": [
+        "mix"
+      ],
+      "completion": "按选定镜表从原片输出母版，保留版本与重现命令。"
+    },
+    {
+      "id": "review",
+      "title": "逐镜声画复核",
+      "dependencies": [
+        "master"
+      ],
+      "completion": "核验成片，先独立听看再复查逐镜样本、动作和音轨，补查遗漏并复验返修。"
+    },
+    {
+      "id": "package",
+      "title": "封面与标题",
+      "dependencies": [
+        "review"
+      ],
+      "completion": "从选用版回查来源帧、形态和缩图，保留标题出处、署名与选择。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付与复盘",
+      "dependencies": [
+        "package"
+      ],
+      "completion": "保存成片、版本、来源、核心工具凭据、复现方法与未决项，仅作本地发布准备。"
+    }
+  ],
+  "run_notes": [
+    "读取 .agents/skills/genshin-direct-claw-edit/SKILL.md 和 docs/原神Funk双版本.md。沿用任务快照，跳过无 intake 的维护任务。",
+    "按作者指定范围执行。缺少核心依赖时保留可验证的上游成果，标明等待项，禁止将模拟或替代结果登记为该引擎的成片。"
+  ]
+}

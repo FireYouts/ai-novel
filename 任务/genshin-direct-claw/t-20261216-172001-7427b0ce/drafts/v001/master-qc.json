@@ -1,0 +1,41 @@
+{
+  "errors": [],
+  "warnings": [],
+  "decoded": true,
+  "video": {
+    "codec": "h264",
+    "frames": 1898,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "pix_fmt": "yuv420p",
+    "sample_aspect_ratio": null,
+    "rotation": 0,
+    "start_s": 0.0,
+    "end_s": 31.6333333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0
+  },
+  "audio": {
+    "codec": "aac",
+    "frames": 1483,
+    "sample_rate": 48000,
+    "channels": 2,
+    "start_s": 0.0,
+    "end_s": 31.6333333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0,
+    "mono_lufs": -15.7,
+    "mono_true_peak_dbtp": -5.3,
+    "mono_silent": false,
+    "integrated_lufs": -12.3,
+    "true_peak_dbtp": -4.9,
+    "silent": false
+  },
+  "av_start_ms": 0.0,
+  "av_end_ms": 0.0,
+  "file": "任务/genshin-direct-claw/t-20261216-172001-7427b0ce/exports/v001/master.mp4",
+  "sha256": "1f1f40369be67ea9370869e8923392829e9d5dbb9605e2fa6eed7d3f3009b29a",
+  "signature": "a2169ed822ce5744479afc0b8ca69e668501d247dac68f380e4b2ca4f09990a5",
+  "external": false
+}

@@ -140,6 +140,17 @@ def stage_upstream(repo, root):
           "labels = np.zeros(len(shots), dtype=int) if small_bank else clusterer.fit_predict(reduced)")
 
 
+def windows_models(root, runtime):
+    """Adapt the isolated upstream copy to a single Windows GPU with offline weights."""
+    for filename in ["preprocess/calc/clip_embed.py", "preprocess/calc/saliency.py",
+                     "preprocess/calc/optical_flow.py", "agent/interaction_utils.py"]:
+        p = root / "src" / filename
+        body = p.read_text(encoding="utf-8").replace("num_workers=4", "num_workers=0")
+        body = body.replace("batch_size = 32", "batch_size = 4")
+        body = body.replace('pretrained="laion2b-s34b-b79k"', f'pretrained={str(runtime / "clip.safetensors")!r}')
+        p.write_text(body, encoding="utf-8")
+
+
 def run_direct(args, bundle, out):
     repo = args.repo.resolve(strict=True)
     revision = subprocess.check_output(["git", "-C", repo, "rev-parse", "HEAD"], text=True).strip()
@@ -154,6 +165,23 @@ def run_direct(args, bundle, out):
         stage_upstream(repo, root)
         shutil.copytree(bundle / "data", root / "data")
         shutil.copyfile(bundle / "task.yaml", root / "task.yaml")
+        runtime = getattr(args, "windows_runtime", None)
+        if runtime:
+            from tools.direct_windows import adapt
+            import os
+            runtime = runtime.resolve(strict=True)
+            os.environ["TORCH_HOME"] = str(runtime / "torch")
+            windows_models(root, runtime)
+            adapt(root, args.music_map)
+            work = runtime / "work"
+            marker = work / "manifest.sha"
+            if marker.exists() and marker.read_text().strip() == core.sha(bundle / "ranges.json"):
+                # Only reuse local, trusted feature caches from the same prepared input.
+                for vid in manifest["ranges"]:
+                    source = work / "output" / f"{vid}.pkl"
+                    if source.exists():
+                        (root / "output").mkdir(exist_ok=True)
+                        shutil.copyfile(source, root / "output" / source.name)
         for cmd in (["-m", "src.main_preprocess", "--csv", "data/ranges.csv"],
                     [Path(__file__).with_name("direct_capture.py").resolve(), "--yaml_path",
                      "task.yaml", "--result_path", "rough.mp4"]):
@@ -167,6 +195,12 @@ def run_direct(args, bundle, out):
         tasks.write_json(out / "proposal.json", result)
         log = (root / "output/out.log").read_text(encoding="utf-8", errors="replace")
         fallback = log.count("Validation disabled or max attempts reached")
+        if runtime:
+            shutil.copyfile(root / "music-map.json", out / "music-map.json")
+            lines = [line for line in log.splitlines() if any(key in line for key in
+                     ("Retrieval query for segment", "pacing_control:", "LLM validation", "weight_profile:",
+                      "Validation disabled or max attempts", "Global Narrative Flow:"))]
+            (out / "planning.log").write_text("\n".join(lines), encoding="utf-8")
         tasks.write_json(out / "run.json", dict(rev=revision, validation_fallbacks=fallback,
                                                manifest=core.sha(bundle / "ranges.json"),
                                                selection=core.sha(out / "selection.json"),
@@ -227,7 +261,11 @@ def main():
     else:
         parser.add_argument("--repo", type=Path, required=True)
         parser.add_argument("--python", type=Path, required=True)
+        parser.add_argument("--windows-runtime", type=Path, help="本机可信离线权重与特征缓存目录")
+        parser.add_argument("--music-map", type=Path, help="已复听的分段和拍点，配合本地 Qwen3-VL")
     args = parser.parse_args()
+    if args.cmd == "run-direct" and bool(args.windows_runtime) != bool(args.music_map):
+        parser.error("--windows-runtime 与 --music-map 需一同提供")
     try:
         task = core.locate(args.task, SCENE)
         with tasks.edit_lock(task):
