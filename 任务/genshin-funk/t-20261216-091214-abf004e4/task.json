@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-091214-abf004e4",
+  "title": "原神放克短片工作流与项目技能建设",
+  "scene_id": "genshin-funk",
+  "created_at": "2026-12-16T09:12:14+00:00",
+  "updated_at": "2026-12-16T09:18:14+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "update": {
+      "status": "completed",
+      "updated_at": "2026-12-16T09:18:14+00:00",
+      "output": "results/工作流核验.md"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/工作流核验.md",
+      "updated_at": "2026-12-16T09:18:14+00:00"
+    }
+  }
+}

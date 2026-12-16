@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "genshin-funk",
+  "title": "原神 · 放克短片",
+  "description": "用指定音乐和用户提供的《原神》素材剪辑角色 GMV，按原速核对表演、角色形态与元素光效，保留可复剪版本。",
+  "work_binding": "none",
+  "skills": [
+    "genshin-funk-edit"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "确认角色与素材",
+      "dependencies": [],
+      "completion": "登记指定音乐、角色、服装与形态、画风、画幅、可用文件和缺口。续做先核对原简报和版本。"
+    },
+    {
+      "id": "music",
+      "title": "听曲与标记乐句",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "保存源曲分析和实际试听选择，标明原曲秒、起势、重拍、转折、余响与拟对齐的动作。"
+    },
+    {
+      "id": "footage",
+      "title": "按镜段筛选原片与补镜",
+      "dependencies": [
+        "music"
+      ],
+      "completion": "分清二维动画、渲染过场和实机。登记来源、核准源帧、造型、元素光效、界面与排除理由，补镜另留依据和回退方案。"
+    },
+    {
+      "id": "pilot",
+      "title": "试剪关键转折",
+      "dependencies": [
+        "footage"
+      ],
+      "completion": "将最难的动作与音乐落点做成短样，原速对照表情、运动和光效，记录首尾关系与取舍。"
+    },
+    {
+      "id": "edit",
+      "title": "剪辑与动作检查",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "按版本保存镜表、逐帧来源和可播放的画面。核验步频、视线、口型、角色形态、画风和光效衔接。"
+    },
+    {
+      "id": "mix",
+      "title": "配乐与现场声",
+      "dependencies": [
+        "edit"
+      ],
+      "completion": "记录乐段起止、同步和尾响。按需试听元素声、环境声或拟音，保留实际使用的分轨与混音依据。"
+    },
+    {
+      "id": "review",
+      "title": "成片验收",
+      "dependencies": [
+        "mix"
+      ],
+      "completion": "核对导出参数与时间线，原速连看画面与声音，复查闪白、遮脸、游戏界面和字幕。记录证据、修复与限制。"
+    },
+    {
+      "id": "package",
+      "title": "封面与标题",
+      "dependencies": [
+        "review"
+      ],
+      "completion": "保存符合本版造型与剧情的封面标题候选或沿用记录，复查缩图、标题出处、署名和待选项。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付与复盘",
+      "dependencies": [
+        "package"
+      ],
+      "completion": "登记可播放文件或原版凭证、来源、版本、制作与复现方式、验收、发布候选、反馈和未决项。"
+    }
+  ],
+  "run_notes": [
+    "按 .agents/skills/genshin-funk-edit/SKILL.md 执行。讨论时不建任务，单项返修复用已核验的上游成果。",
+    "可只给音乐先选乐句。角色镜头及其改编以用户提供的对应素材为依据，缺镜列出具体需求。",
+    "本次明确要求优先。每次返修另存版本，保留原文件。封面标题只作发布准备，不代为投稿。"
+  ]
+}

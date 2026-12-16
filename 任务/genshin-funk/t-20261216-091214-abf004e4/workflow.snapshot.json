@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "genshin-funk",
+  "title": "原神放克短片工作流与项目技能建设",
+  "work_binding": "none",
+  "skills": [
+    "skill-creator",
+    "genshin-funk-edit"
+  ],
+  "steps": [
+    {
+      "id": "update",
+      "title": "接入原神放克短片工作流",
+      "dependencies": [],
+      "completion": "接入场景、项目技能、命令入口、操作指南和模板，保留绝区零独立入口。"
+    },
+    {
+      "id": "verify",
+      "title": "验证流程与工具",
+      "dependencies": [
+        "update"
+      ],
+      "completion": "验证技能、流程与链接，检查试剪、版本与场景隔离并登记核验凭证。"
+    }
+  ]
+}
