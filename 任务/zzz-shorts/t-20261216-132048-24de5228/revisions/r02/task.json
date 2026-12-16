@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-132048-24de5228",
+  "title": "菲欧妮的好心帮忙｜腹黑串子 · 动画短剧",
+  "scene_id": "zzz-shorts",
+  "created_at": "2026-12-16T13:20:48+00:00",
+  "updated_at": "2026-12-16T13:38:19+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-16T13:38:19+00:00",
+      "note": "r02 更换题材，正片须超过 60 秒，拟 90 秒。保留 r01 快照。"
+    },
+    "script": {
+      "status": "completed",
+      "output": "results/剧本-r02.md",
+      "note": "《她说你学得不像》已审读修订，正片估时 90 秒，独立配音稿 results/台词-r02.md。",
+      "updated_at": "2026-12-16T13:38:19+00:00"
+    },
+    "handoff": {
+      "status": "completed",
+      "output": "drafts/r02/handoff.json",
+      "note": "r02 交接与配音配置预检通过，22 镜、31 句、2160 帧与台本比对一致。试拍镜 S19。",
+      "updated_at": "2026-12-16T13:38:19+00:00"
+    },
+    "assets": {
+      "status": "waiting",
+      "note": "r02 三人均出镜，待用户上传菲欧妮、照和铃的原皮参考图或视频及三人实录或授权样音，未试拍。",
+      "updated_at": "2026-12-16T13:38:19+00:00"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "production": {
+      "status": "pending"
+    },
+    "review": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

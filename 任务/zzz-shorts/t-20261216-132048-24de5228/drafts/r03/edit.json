@@ -1,0 +1,543 @@
+{
+  "kind": "fan",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "style_ref": "",
+  "cast_ref": "",
+  "location_ref": "",
+  "handoff": "handoff.json",
+  "trial_review": "trial.json",
+  "review": "review.json",
+  "cast": {
+    "铃": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "菲欧妮": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "照": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    }
+  },
+  "voice_refs": [],
+  "shots": [
+    {
+      "id": "S31",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S31.mp4"
+    },
+    {
+      "id": "S32",
+      "frames": 66,
+      "route": "wan",
+      "file": "shots/S32.mp4"
+    },
+    {
+      "id": "S33",
+      "frames": 108,
+      "route": "wan",
+      "file": "shots/S33.mp4"
+    },
+    {
+      "id": "S09",
+      "frames": 108,
+      "route": "wan",
+      "file": "shots/S09.mp4"
+    },
+    {
+      "id": "S10",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S10.mp4"
+    },
+    {
+      "id": "S34",
+      "frames": 144,
+      "route": "wan",
+      "file": "shots/S34.mp4"
+    },
+    {
+      "id": "S13",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S13.mp4"
+    },
+    {
+      "id": "S14",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S14.mp4"
+    },
+    {
+      "id": "S15",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S15.mp4"
+    },
+    {
+      "id": "S16",
+      "frames": 108,
+      "route": "wan",
+      "file": "shots/S16.mp4"
+    },
+    {
+      "id": "S17",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S17.mp4"
+    },
+    {
+      "id": "S18",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S18.mp4"
+    },
+    {
+      "id": "S19",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S19.mp4"
+    },
+    {
+      "id": "S20",
+      "frames": 114,
+      "route": "wan",
+      "file": "shots/S20.mp4"
+    },
+    {
+      "id": "S35",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S35.mp4"
+    },
+    {
+      "id": "S36",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S36.mp4"
+    },
+    {
+      "id": "S37",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S37.mp4"
+    },
+    {
+      "id": "S38",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S38.mp4"
+    },
+    {
+      "id": "S39",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S39.mp4"
+    },
+    {
+      "id": "S40",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S40.mp4"
+    },
+    {
+      "id": "S41",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S41.mp4"
+    },
+    {
+      "id": "S42",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S42.mp4"
+    },
+    {
+      "id": "S43",
+      "frames": 126,
+      "route": "wan",
+      "file": "shots/S43.mp4"
+    },
+    {
+      "id": "S44",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S44.mp4"
+    },
+    {
+      "id": "S45",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S45.mp4"
+    },
+    {
+      "id": "S46",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S46.mp4"
+    },
+    {
+      "id": "S47",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S47.mp4"
+    },
+    {
+      "id": "S48",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S48.mp4"
+    },
+    {
+      "id": "S49",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S49.mp4"
+    },
+    {
+      "id": "S50",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S50.mp4"
+    }
+  ],
+  "lines": [
+    {
+      "id": "D42",
+      "actor": "铃",
+      "text": "一个人的恐怖片，拍这么宽干吗？",
+      "at": 0.1,
+      "end": 3.9,
+      "file": "vo/D42.wav"
+    },
+    {
+      "id": "D43",
+      "actor": "菲欧妮",
+      "text": "给鬼留的呀。",
+      "at": 4.8,
+      "end": 6.5,
+      "file": "vo/D43.wav"
+    },
+    {
+      "id": "D44",
+      "actor": "铃",
+      "text": "没开录啊。我只管拍，小照也不演。",
+      "at": 6.85,
+      "end": 10.95,
+      "file": "vo/D44.wav"
+    },
+    {
+      "id": "D11",
+      "actor": "菲欧妮",
+      "text": "铃，小照说你学我晕倒，一点都不像。",
+      "at": 11.35,
+      "end": 15.55,
+      "file": "vo/D11.wav"
+    },
+    {
+      "id": "D12",
+      "actor": "铃",
+      "text": "她又没看过。",
+      "at": 15.85,
+      "end": 17.3,
+      "file": "vo/D12.wav"
+    },
+    {
+      "id": "D13",
+      "actor": "菲欧妮",
+      "text": "我学给她看了呀。",
+      "at": 17.6,
+      "end": 19.65,
+      "file": "vo/D13.wav"
+    },
+    {
+      "id": "D45",
+      "actor": "菲欧妮",
+      "text": "她说，太假了。",
+      "at": 19.75,
+      "end": 21.25,
+      "file": "vo/D45.wav"
+    },
+    {
+      "id": "D16",
+      "actor": "铃",
+      "text": "那是你学得不像！",
+      "at": 21.4,
+      "end": 23.3,
+      "file": "vo/D16.wav"
+    },
+    {
+      "id": "D17",
+      "actor": "铃",
+      "text": "小照，你自己看！",
+      "at": 23.9,
+      "end": 25.55,
+      "file": "vo/D17.wav"
+    },
+    {
+      "id": "D18",
+      "actor": "菲欧妮",
+      "text": "小照，铃说你学我，一点都不像。",
+      "at": 25.9,
+      "end": 29.55,
+      "file": "vo/D18.wav"
+    },
+    {
+      "id": "D19",
+      "actor": "照",
+      "text": "原话。",
+      "at": 29.85,
+      "end": 30.55,
+      "file": "vo/D19.wav"
+    },
+    {
+      "id": "D20",
+      "actor": "菲欧妮",
+      "text": "那是你学得不像！",
+      "at": 30.95,
+      "end": 33,
+      "file": "vo/D20.wav"
+    },
+    {
+      "id": "D21",
+      "actor": "照",
+      "text": "她这句“你”，说谁呢？",
+      "at": 33.25,
+      "end": 35.4,
+      "file": "vo/D21.wav"
+    },
+    {
+      "id": "D22",
+      "actor": "菲欧妮",
+      "text": "嘘，开始了。",
+      "at": 35.5,
+      "end": 36.7,
+      "file": "vo/D22.wav"
+    },
+    {
+      "id": "D23",
+      "actor": "铃",
+      "text": "小照……我好像有点……",
+      "at": 37.1,
+      "end": 40.2,
+      "file": "vo/D23.wav"
+    },
+    {
+      "id": "D24",
+      "actor": "照",
+      "text": "不像。",
+      "at": 41.45,
+      "end": 42.2,
+      "file": "vo/D24.wav"
+    },
+    {
+      "id": "D25",
+      "actor": "铃",
+      "text": "哪儿不像？",
+      "at": 42.85,
+      "end": 44.05,
+      "file": "vo/D25.wav"
+    },
+    {
+      "id": "D26",
+      "actor": "照",
+      "text": "她不找靠垫。她找我。",
+      "at": 44.35,
+      "end": 47.25,
+      "file": "vo/D26.wav"
+    },
+    {
+      "id": "D27",
+      "actor": "菲欧妮",
+      "text": "小照……我好像有点困。",
+      "at": 48.2,
+      "end": 52.05,
+      "file": "vo/D27.wav"
+    },
+    {
+      "id": "D28",
+      "actor": "铃",
+      "text": "她装的你也接啊？",
+      "at": 52.35,
+      "end": 54.4,
+      "file": "vo/D28.wav"
+    },
+    {
+      "id": "D29",
+      "actor": "照",
+      "text": "万一有一次是真的呢？",
+      "at": 54.65,
+      "end": 56.95,
+      "file": "vo/D29.wav"
+    },
+    {
+      "id": "D46",
+      "actor": "铃",
+      "text": "她也跟你说，我嫌你学得不像？",
+      "at": 57.15,
+      "end": 60.65,
+      "file": "vo/D46.wav"
+    },
+    {
+      "id": "D47",
+      "actor": "照",
+      "text": "连手势都一样。",
+      "at": 61.15,
+      "end": 63,
+      "file": "vo/D47.wav"
+    },
+    {
+      "id": "D48",
+      "actor": "铃",
+      "text": "小照……你手里托着什么？",
+      "at": 64.15,
+      "end": 67.2,
+      "file": "vo/D48.wav"
+    },
+    {
+      "id": "D49",
+      "actor": "照",
+      "text": "菲欧……",
+      "at": 67.75,
+      "end": 68.65,
+      "file": "vo/D49.wav"
+    },
+    {
+      "id": "D50",
+      "actor": "照",
+      "text": "铃……你数数。",
+      "at": 69.2,
+      "end": 70.7,
+      "file": "vo/D50.wav"
+    },
+    {
+      "id": "D51",
+      "actor": "铃",
+      "text": "一个我，一个你。",
+      "at": 71.1,
+      "end": 73.15,
+      "file": "vo/D51.wav"
+    },
+    {
+      "id": "D52",
+      "actor": "铃",
+      "text": "中间是空的。",
+      "at": 73.45,
+      "end": 74.95,
+      "file": "vo/D52.wav"
+    },
+    {
+      "id": "D53",
+      "actor": "菲欧妮",
+      "text": "小照？你摸得到我的吧？",
+      "at": 75.25,
+      "end": 78.55,
+      "file": "vo/D53.wav"
+    },
+    {
+      "id": "D54",
+      "actor": "照",
+      "text": "铃……它刚才蹭了我一下。",
+      "at": 79.05,
+      "end": 82.2,
+      "file": "vo/D54.wav"
+    },
+    {
+      "id": "D55",
+      "actor": "菲欧妮",
+      "text": "我！是我蹭的！",
+      "at": 82.55,
+      "end": 84.1,
+      "file": "vo/D55.wav"
+    },
+    {
+      "id": "D56",
+      "actor": "铃",
+      "text": "还是我那句吓人吧？",
+      "at": 84.45,
+      "end": 86.45,
+      "file": "vo/D56.wav"
+    },
+    {
+      "id": "D57",
+      "actor": "照",
+      "text": "她听见“它”才跳起来的。",
+      "at": 86.8,
+      "end": 89.25,
+      "file": "vo/D57.wav"
+    },
+    {
+      "id": "D58",
+      "actor": "菲欧妮",
+      "text": "好。正式拍也这么演。",
+      "at": 89.6,
+      "end": 91.9,
+      "file": "vo/D58.wav"
+    },
+    {
+      "id": "D59",
+      "actor": "铃",
+      "text": "我俩刚才在给你试戏？",
+      "at": 92.8,
+      "end": 95.4,
+      "file": "vo/D59.wav"
+    },
+    {
+      "id": "D60",
+      "actor": "铃",
+      "text": "没录。别想骗我俩再演。",
+      "at": 95.8,
+      "end": 98.95,
+      "file": "vo/D60.wav"
+    },
+    {
+      "id": "D61",
+      "actor": "菲欧妮",
+      "text": "小照，别告诉铃，你刚才让着她了。",
+      "at": 99.35,
+      "end": 103.1,
+      "file": "vo/D61.wav"
+    },
+    {
+      "id": "D62",
+      "actor": "照",
+      "text": "我没让。",
+      "at": 103.4,
+      "end": 104.3,
+      "file": "vo/D62.wav"
+    },
+    {
+      "id": "D63",
+      "actor": "铃",
+      "text": "停。她又在挑拨。",
+      "at": 104.65,
+      "end": 106.75,
+      "file": "vo/D63.wav"
+    },
+    {
+      "id": "D64",
+      "actor": "铃",
+      "text": "……那你到底让没让？",
+      "at": 108.45,
+      "end": 110.7,
+      "file": "vo/D64.wav"
+    },
+    {
+      "id": "D65",
+      "actor": "照",
+      "text": "开录。我让你一回，你对比一下。",
+      "at": 111.15,
+      "end": 114.8,
+      "file": "vo/D65.wav"
+    }
+  ],
+  "beds": []
+}
