@@ -1,0 +1,163 @@
+{
+  "kind": "fan",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "style_ref": "",
+  "cast_ref": "",
+  "location_ref": "",
+  "handoff": "handoff.json",
+  "trial_review": "trial.json",
+  "review": "review.json",
+  "cast": {
+    "铃": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "菲欧妮": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "照": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    }
+  },
+  "voice_refs": [],
+  "shots": [
+    {
+      "id": "S01",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S01.mp4"
+    },
+    {
+      "id": "S02",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S02.mp4"
+    },
+    {
+      "id": "S03",
+      "frames": 66,
+      "route": "wan",
+      "file": "shots/S03.mp4"
+    },
+    {
+      "id": "S04",
+      "frames": 42,
+      "route": "wan",
+      "file": "shots/S04.mp4"
+    },
+    {
+      "id": "S05",
+      "frames": 48,
+      "route": "wan",
+      "file": "shots/S05.mp4"
+    },
+    {
+      "id": "S06",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S06.mp4"
+    },
+    {
+      "id": "S07",
+      "frames": 66,
+      "route": "wan",
+      "file": "shots/S07.mp4"
+    },
+    {
+      "id": "S08",
+      "frames": 48,
+      "route": "wan",
+      "file": "shots/S08.mp4"
+    }
+  ],
+  "lines": [
+    {
+      "id": "D01",
+      "actor": "铃",
+      "text": "定位发给小照啊，我就在你对面！",
+      "at": 0.25,
+      "end": 3.45,
+      "file": "vo/D01.wav"
+    },
+    {
+      "id": "D02",
+      "actor": "菲欧妮",
+      "text": "哦。这回对了。",
+      "at": 3.65,
+      "end": 5.2,
+      "file": "vo/D02.wav"
+    },
+    {
+      "id": "D03",
+      "actor": "铃",
+      "text": "又是我！",
+      "at": 5.75,
+      "end": 6.55,
+      "file": "vo/D03.wav"
+    },
+    {
+      "id": "D04",
+      "actor": "菲欧妮",
+      "text": "那我再试一次？",
+      "at": 6.95,
+      "end": 8.65,
+      "file": "vo/D04.wav"
+    },
+    {
+      "id": "D05",
+      "actor": "铃",
+      "text": "你好烦啊！",
+      "at": 9.35,
+      "end": 10.55,
+      "file": "vo/D05.wav"
+    },
+    {
+      "id": "D06",
+      "actor": "照",
+      "text": "我还没说话呢。",
+      "at": 11.15,
+      "end": 12.95,
+      "file": "vo/D06.wav"
+    },
+    {
+      "id": "D07",
+      "actor": "铃",
+      "text": "小照？！你故意的吧！",
+      "at": 13.25,
+      "end": 15.55,
+      "file": "vo/D07.wav"
+    },
+    {
+      "id": "D08",
+      "actor": "照",
+      "text": "我？",
+      "at": 15.8,
+      "end": 16.15,
+      "file": "vo/D08.wav"
+    },
+    {
+      "id": "D09",
+      "actor": "铃",
+      "text": "不是！就拿手机那个！",
+      "at": 16.35,
+      "end": 18.45,
+      "file": "vo/D09.wav"
+    },
+    {
+      "id": "D10",
+      "actor": "菲欧妮",
+      "text": "小照，快放下。",
+      "at": 19.15,
+      "end": 20.8,
+      "file": "vo/D10.wav"
+    }
+  ],
+  "beds": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-132048-24de5228",
+  "title": "菲欧妮的好心帮忙｜腹黑串子 · 动画短剧",
+  "scene_id": "zzz-shorts",
+  "created_at": "2026-12-16T13:20:48+00:00",
+  "updated_at": "2026-12-16T13:26:31+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-16T13:26:23+00:00"
+    },
+    "script": {
+      "status": "completed",
+      "output": "results/剧本-r01.md",
+      "note": "首稿已复核，8 镜 10 句，估时 21 秒。独立对白见 results/台词-r01.md。",
+      "updated_at": "2026-12-16T13:26:31+00:00"
+    },
+    "handoff": {
+      "status": "completed",
+      "output": "drafts/r01/handoff.json",
+      "note": "inputs/story-r01.json 已冻结并建工程。逐句比对与 504 帧核验通过，指定 S07 为试拍镜。",
+      "updated_at": "2026-12-16T13:26:31+00:00"
+    },
+    "assets": {
+      "status": "waiting",
+      "note": "待上传菲欧妮和铃的原皮参考图或视频、三人对白干声或授权样音。照只出声。",
+      "updated_at": "2026-12-16T13:26:24+00:00"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "production": {
+      "status": "pending"
+    },
+    "review": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}
