@@ -1,4 +1,4 @@
 interface:
   display_name: "原神 · 放克短片"
-  short_description: "用指定音乐剪辑原神角色短片，核对造型、元素光效、动作和混音"
-  default_prompt: "用 $genshin-funk-edit 按我提供的原神角色素材和音乐剪一条横屏放克短片。"
+  short_description: "实听选段，试剪对比原神角色表情与元素光效，回看成片并按时间码返修"
+  default_prompt: "用 $genshin-funk-edit 按我给的原神素材和音乐做横屏放克短片，比较第一处重拍的两种剪法并复核声画。"

@@ -91,6 +91,9 @@ def compile_cut(edit, media):
                 f"重拍标记无效 {beat}")
         delta = (times[n]-beat["song_s"])*fps
         require(abs(delta) <= 1.00001, f"{beat['event']} 指定的原曲时间与映射相差 {delta:+.2f} 帧")
+        if "action_frame" in beat:
+            action = beat["action_frame"]
+            require(integer(action) and 0 <= action < cursor, f"{beat['event']} 的动作帧超出成片范围")
     if not edit["beats"]:
         warnings.append("未标记要对齐的重拍，需人工回听")
     return {"width": width, "height": height, "fps": fps, "frames": cursor,

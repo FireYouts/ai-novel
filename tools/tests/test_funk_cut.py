@@ -47,6 +47,14 @@ class CutTest(unittest.TestCase):
                 self.source["fps"] = rate
                 self.plan()
 
+    def test_optional_action_frame_is_in_output_range(self):
+        for value in (-1, 70, True, 4.5):
+            self.edit["beats"][0]["action_frame"] = value
+            with self.assertRaisesRegex(ValueError, "动作帧"):
+                self.plan()
+        self.edit["beats"][0]["action_frame"] = 69
+        self.assertEqual(self.plan()["frames"], 70)
+
     def test_unavailable_sources(self):
         self.edit["shots"] = []
         with self.assertRaisesRegex(ValueError, "尚无镜头"):

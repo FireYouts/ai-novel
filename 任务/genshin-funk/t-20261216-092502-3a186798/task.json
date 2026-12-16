@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-092502-3a186798",
+  "title": "原神 Funk 短片 V2 · 声画复核工作流升级",
+  "scene_id": "genshin-funk",
+  "created_at": "2026-12-16T09:25:02+00:00",
+  "updated_at": "2026-12-16T09:33:35+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "update": {
+      "status": "completed",
+      "updated_at": "2026-12-16T09:33:35+00:00",
+      "output": "results/V2核验.md"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/V2核验.md",
+      "updated_at": "2026-12-16T09:33:35+00:00"
+    }
+  }
+}

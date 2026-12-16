@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": 2,
+  "id": "genshin-funk",
+  "title": "原神 Funk 短片 V2 · 声画复核工作流升级",
+  "work_binding": "none",
+  "skills": [
+    "skill-creator",
+    "genshin-funk-edit"
+  ],
+  "steps": [
+    {
+      "id": "update",
+      "title": "升级工作流、技能及工具",
+      "dependencies": [],
+      "completion": "接入 V2 场景、制作记录、操作规范和回听与复核命令。"
+    },
+    {
+      "id": "verify",
+      "title": "验证声画工作流与兼容性",
+      "dependencies": [
+        "update"
+      ],
+      "completion": "检查技能、任务兼容性、实际媒体和回看依据，记录证据与限制。"
+    }
+  ]
+}

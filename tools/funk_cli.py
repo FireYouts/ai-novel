@@ -9,7 +9,7 @@ import subprocess
 import sys
 from fractions import Fraction
 
-from tools import funk_cut, funk_media, funk_music, novel_tasks as tasks
+from tools import funk_cut, funk_media, funk_music, funk_review, novel_tasks as tasks
 from tools.funk_cut import require
 
 ROOT = tasks.ROOT
@@ -195,9 +195,7 @@ def load_plan(task, folder):
     return plan
 
 
-def execute(args):
-    task = locate(args.task, args.scene)
-    folder = current(task, args.version)
+def locked_plan(task, folder, *, create=False):
     plan = load_plan(task, folder)
     sig = plan["signature"]
     summary = {k: plan[k] for k in ("width", "height", "fps", "frames", "signature", "warnings")}
@@ -208,11 +206,19 @@ def execute(args):
     if lock.exists():
         require(tasks.read_json(lock)["signature"] == sig, "已锁定的镜表发生变化。恢复原表并用 revise 建新版")
         funk_cut.check_ledger(ledger, plan)
-    elif args.cmd != "check":
+    elif not create:
         raise ValueError("先运行 check，确认拍点与时长，锁定该版镜表")
     else:
         funk_cut.write_ledger(ledger, plan)
         tasks.write_json(lock, summary)
+    return plan, summary
+
+
+def execute(args):
+    task = locate(args.task, args.scene)
+    folder = current(task, args.version)
+    plan, summary = locked_plan(task, folder, create=args.cmd == "check")
+    sig = plan["signature"]
     status = dict(task=task.name, version=folder.name, shots=len(plan["shots"]),
                   frames=plan["frames"], duration_s=summary["duration_s"], warnings=plan["warnings"])
     if args.cmd == "check":
@@ -246,6 +252,64 @@ def execute(args):
     return {**status, "report": relative(target), "media_warnings": report["warnings"]}
 
 
+def audition(args):
+    task = locate(args.task, args.scene)
+    song = tasks.read_json(task/"inputs/media.json")["song"]
+    source = stored(song["path"])
+    require(sha(source) == song["sha256"], "指定音源已被替换，请核对入库记录")
+    with tasks.edit_lock(task):
+        folder = tasks.local_path(task, task/"results"/"listen")
+        clip = funk_review.audition(source, folder, args.from_s, args.to_s, song["duration_s"])
+    return dict(task=task.name, file=relative(clip), source=song["path"], from_s=args.from_s,
+                to_s=args.to_s, next="实听后填写乐句和备选入点")
+
+
+def verified_export(task, folder, mode):
+    qc_file = tasks.local_path(task, folder/f"{mode}-qc.json")
+    require(qc_file.is_file(), f"{folder.name} 缺少 {mode} 核验报告，请先 verify")
+    qc = tasks.read_json(qc_file)
+    plan, _ = locked_plan(task, folder)
+    require(qc["decoded"] and not qc["errors"] and qc["signature"] == plan["signature"]
+            and qc["external"] == mode.startswith("external-"), "核验未通过或与锁定镜表不符")
+    scale = 2 if mode.endswith("preview") else 1
+    video = qc["video"]
+    require(video["frames"] == plan["frames"] and abs(video["fps"] - plan["fps"]) <= .001
+            and all(video[k] * scale == plan[k] for k in ("width", "height")),
+            "核验报告的尺寸、帧数或帧率与本次复核不符")
+    movie = stored(qc["file"])
+    require(sha(movie) == qc["sha256"], f"{folder.name} 待复核视频与核验记录不一致")
+    if not qc["external"]:
+        ref = tasks.read_json(folder/f"{mode}.json")
+        require(all(ref[k] == qc[k] for k in ("file", "sha256", "signature")), "渲染记录与核验记录不符")
+    info = dict(version=folder.name, file=qc["file"], sha256=qc["sha256"], signature=qc["signature"],
+                qc=relative(qc_file), fps=plan["fps"], frames=plan["frames"],
+                warnings=plan["warnings"] + qc["warnings"])
+    return info, plan, tasks.read_json(folder/"edit.json")
+
+
+def review(args):
+    task = locate(args.task, args.scene)
+    mode = ("external-" if args.external else "") + ("master" if args.master else "preview")
+    with tasks.edit_lock(task):
+        folder = current(task, args.version)
+        info, plan, edit = verified_export(task, folder, mode)
+        other = old_plan = old_edit = None
+        name = f"review-{mode}"
+        if args.against is not None:
+            old = current(task, args.against)
+            require(old != folder, "请对照另一个已核验的版本")
+            other, old_plan, old_edit = verified_export(task, old, mode)
+            name += f"-vs-{old.name}"
+        windows = funk_review.windows(plan, edit, old_plan, old_edit)
+        data = dict(schema_version=1, task=task.name, mode=mode, current=info, baseline=other,
+                    windows=windows)
+        target = tasks.local_path(task, folder/(name + ("-clips" if args.clips else "")))
+        funk_review.write_pack(ROOT, target, data, clips=args.clips)
+    return dict(task=task.name, version=folder.name, review=relative(target/"review.json"),
+                guide=relative(target/"review.md"), windows=len(windows),
+                next="按时间码实际看听并填写本版制作记录，尚未登记审看结论")
+
+
 def main(scene, game):
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
@@ -265,13 +329,22 @@ def main(scene, game):
     p.add_argument("file", type=Path)
     p.add_argument("--kind", choices=["official", "capture", "ai", "composite", "reference"],
                    default="reference", help="用户自录实机用 capture，官方片源用 official")
+    p = cmds.add_parser("audition", help="按原曲秒数导出原速回听 WAV")
+    p.add_argument("task")
+    p.add_argument("--from-s", type=float, required=True)
+    p.add_argument("--to-s", type=float, required=True)
     for key, label in [("check", "检查并锁定该版镜表"), ("render", "渲染预剪或正式横片"),
-                       ("verify", "实测导出成片"), ("revise", "从选定版本创建返修版本")]:
+                       ("verify", "实测导出成片"), ("review", "生成声画回看清单或版本对照"),
+                       ("revise", "从选定版本创建返修版本")]:
         p = cmds.add_parser(key, help=label)
         p.add_argument("task")
         p.add_argument("--version", type=int, help="默认最新版本，可传 1、2 等数字")
-        if key in ("render", "verify"):
+        if key in ("render", "verify", "review"):
             p.add_argument("--master", action="store_true", help="全尺寸，默认半尺寸试剪")
+        if key == "review":
+            p.add_argument("--external", action="store_true", help="使用 verify --movie 的外部成片报告")
+            p.add_argument("--against", type=int, help="按原曲时间对照另一已核验版本")
+            p.add_argument("--clips", action="store_true", help="另存拍点附近的原速声画片段")
         if key == "verify":
             p.add_argument("--movie", type=Path, help="项目中的外部精剪文件，只核参数和解码，需另对剪辑内容")
         if key == "revise":
@@ -279,7 +352,8 @@ def main(scene, game):
             p.add_argument("--stage", default="edit", help="需复核的最早步骤")
     args = ap.parse_args()
     try:
-        handler = {"start": start, "add": add, "revise": revise}.get(args.cmd, execute)
+        handler = {"start": start, "add": add, "revise": revise,
+                   "audition": audition, "review": review}.get(args.cmd, execute)
         tasks.emit(handler(args))
     except (ValueError, OSError, KeyError, TypeError, AttributeError, IndexError, ZeroDivisionError,
             subprocess.CalledProcessError) as exc:
