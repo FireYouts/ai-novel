@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "version": 1,
+  "version": 2,
   "id": "jp-tv-anime",
-  "title": "日式 AI 动画 · 现代日系 TV 动画赛璐璐",
-  "description": "Codex / GPT-6.3 Astra 导演与声画复核，本机 MiniMax H3 首帧或首尾帧生成。从点子、小说、漫画、定稿或原画起步，支持只做分镜、试拍、续制与定向返修。",
+  "title": "日式 AI 动画 V2.0 · 现代日系 TV 动画赛璐璐",
+  "description": "以 Codex / GPT-6.3 为导演和作监，按镜设计原画和多模态参考，本机 H3 分档实拍、盲看诊断、逐轮返修，独立对白、拟音和剪辑复审。",
   "work_binding": "optional",
   "skills": ["jp-tv-anime"],
   "steps": [
-    {"id":"intake","title":"确定原作与制片范围","dependencies":[],"completion":"记录来源、交付范围、声音语言与用途、画幅、时长、原作不可改动处和可用资源。"},
-    {"id":"direction","title":"演出与色彩设计","dependencies":["intake"],"completion":"可读剧本、角色与场景基准、色板、线影规则和对白节奏明确。复用已定稿，保留出处。"},
-    {"id":"board","title":"分镜与连续性检查","dependencies":["direction"],"completion":"镜头表含画面目的、姿势、视线、轴线、必要的六类参考、承接、声音与剪辑帧段。check 通过并复看节奏。"},
-    {"id":"keys","title":"制备试拍原画","dependencies":["board"],"completion":"最难镜的首帧及适用尾帧已看原图核准，prepare 通过，核清 FL2VA 真实输入。"},
-    {"id":"pilot","title":"本机试拍与审听","dependencies":["keys"],"completion":"保存真实试拍和实看实听的时间码意见，确认试拍镜的动作、画风及声音。select 通过。"},
-    {"id":"takes","title":"逐镜制作与返修","dependencies":["pilot"],"completion":"其余镜逐一完成原画预检、实际生成、复核与选用；不合格版及修订依据留存。"},
-    {"id":"cut","title":"剪辑和声音合成","dependencies":["takes"],"completion":"按选用版本和帧段输出候选片，记录声音取舍、剪辑表和视频校验值。"},
-    {"id":"delivery","title":"整片复审与交接","dependencies":["cut"],"completion":"实看实听、跨镜复核与 verify 完整解码均通过；保存交付凭证、复盘和未决限制。"}
+    {"id":"intake","title":"原作与交付范围","dependencies":[],"completion":"记录来源、限制、对白、画幅、片长、可用模型与验收目标。"},
+    {"id":"direction","title":"演出、表演与色彩设计","dependencies":["intake"],"completion":"以样帧定线色、人物、光源、表演节拍和声音分工，定位旧版失效帧。"},
+    {"id":"board","title":"分镜与轴线","dependencies":["direction"],"completion":"按动作拆镜并明确各镜首尾、参考分工、轴线和入出帧，check 通过。"},
+    {"id":"keys","title":"原画与多参预检","dependencies":["board"],"completion":"目检关键姿势、表情、手势、背景和同一角色跨角度一致性，试拍镜 prepare 通过并核对真实模型输入。"},
+    {"id":"pilot","title":"高风险镜试拍与比较","dependencies":["keys"],"completion":"保留真实对照片，逐段实看实听，记录取舍及返修依据，选用试拍镜。"},
+    {"id":"takes","title":"逐镜导演复核与返修","dependencies":["pilot"],"completion":"逐镜审看声画和危险帧段，按问题做局部修订，保存每轮证据、取舍和选用片段。"},
+    {"id":"cut","title":"剪辑、摄影和独立声音","dependencies":["takes"],"completion":"按镜核色和处理切点，按动作对齐对白、现场底声与拟音，记录混音和剪辑表。"},
+    {"id":"delivery","title":"整片审看、验片和复盘","dependencies":["cut"],"completion":"静音、只听、合看复审通过，完整解码并核验版本，保存交付记录、未决限制和后续修订入口。"}
   ],
   "run_notes": [
-    "入口 .agents/skills/jp-tv-anime/SKILL.md，工程命令见 docs/日式TV动画制作.md。只做部分时登记到实际阶段。",
-    "每次读取任务快照和简报，跳过无 intake 的维护记录。更换上游后只重做受影响镜及其衔接，旧版本留存。",
-    "本机 FL2VA 的参考资料先用于原画。doctor 不推理，技术验证不替代声画验收。"
+    "入口 .agents/skills/jp-tv-anime/SKILL.md，命令见 docs/日式TV动画制作.md。部分委托只登记实际阶段。",
+    "续制沿用任务快照。区分外部作者已展示的方法、作者后续设想和本地实现。严禁以生成成功代替主观审片。",
+    "显式选择 FL2VA 或 Ref2VA 并预检。换模型、换图、变更选段后重新复核对应版本和接镜。"
   ]
 }

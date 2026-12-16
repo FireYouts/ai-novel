@@ -1,0 +1,58 @@
+{
+  "schema": "tv-cel/2",
+  "title": "站台失物 · 共持动作六步与八步试拍",
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "成年女站务员，栗棕齐颌短发，蓝瞳下缘青亮，藏青制服、白领。近景保留两级眼光和发束断续亮带。",
+    "line": "暖棕细线、深色上睫、发锋收尖，制服线偏蓝紫。",
+    "palette": "亮暖肤色 #F6E9DE，颈影 #E3B5A4，藏青制服 #344869，蓝票夹 #438FDE。",
+    "shadow": "下颌、鬓角、袖口硬边一影，眼睛和颊红局部柔色。",
+    "light": "晴天下午，主光左上，站台暖柱远景低对比柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "pilot": "S13",
+  "edit_frames": 47,
+  "shots": [
+    {
+      "id": "S13",
+      "purpose": "让递出、接住在同一镜头内明确可见。",
+      "layout": "固定手部近景，蓝夹向右平移，失主从画右伸手。",
+      "start": "右手捏住合拢蓝票夹的下角，斜带朝上，视线落向票夹，失主位于画右外。",
+      "action": "右手伸出，右侧的失主接住票夹的对角。",
+      "end": "藏青袖站务员仍持左下，右侧米白袖失主已经抓住右上角。",
+      "refs": {
+        "action": {
+          "use": "固定握点，平递。"
+        },
+        "state": {
+          "use": "只一条斜带。"
+        },
+        "continuity": {
+          "file": "inputs/S01.png",
+          "use": "站务员持物手与胸前中景一致。"
+        }
+      },
+      "first": "inputs/S02.png",
+      "last": "inputs/S02-grip.png",
+      "keys_ok": true,
+      "key_review": "左下同一握点，斜带朝右上，右侧来手指腹压在前面，画右有白袖。",
+      "frames": 56,
+      "use": [
+        0,
+        47
+      ],
+      "seed": 1713,
+      "lines": [],
+      "description": "Modern Japanese 2D TV anime, clean delicate contours and flat cel colors. Locked close-up of a single blue pass case held by a navy-sleeved station attendant on the left. The attendant extends her arm smoothly to the right while holding the bottom left corner firmly. The stiff rectangular blue case moves horizontally across the frame at a constant height, its pale diagonal stripe clearly visible. From the right, a traveler wearing a cream sleeve reaches in and takes hold of the upper right corner. Both hands briefly hold the same wallet steady. The camera is fixed, sunlit station soft and still.",
+      "soundscape": "Soft sleeve rustle, a soft leather tap and a distant breeze.",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 8
+      }
+    }
+  ]
+}

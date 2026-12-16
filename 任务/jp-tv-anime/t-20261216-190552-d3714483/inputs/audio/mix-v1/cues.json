@@ -1,0 +1,35 @@
+{
+  "fps": 24,
+  "frames": 155,
+  "sample_rate": 48000,
+  "seed": 731,
+  "cues": {
+    "call": 8,
+    "turn": 20,
+    "reach": 87,
+    "handoff": 104,
+    "returning": 133
+  },
+  "source": "D01.wav",
+  "source_sha256": "e6a08c8d21389d32fa92d9b34a7f5efccff9ebfb7ef607dac2600643da24bd5f",
+  "dry_frames": 16,
+  "gain": 0.9705054544652258,
+  "tracks": {
+    "station": {
+      "peak": 0.07939226759309026,
+      "rms": 0.013488062807314433
+    },
+    "foley": {
+      "peak": 0.11289452974175063,
+      "rms": 0.005451382804320861
+    },
+    "voice": {
+      "peak": 0.8056588376705981,
+      "rms": 0.04483690034829149
+    },
+    "mix": {
+      "peak": 0.81,
+      "rms": 0.04711623649434826
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "sha256": "eca9caf2a42eeb5a7b6daed59b4d4ccead8035dfdf7b3d69b1e3f0edac508e5b",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "米白袖口的拇指压在前面，藏青制服松手。",
+    "line_shadow": "斜带为一条，指缘不再双线。",
+    "acting": "先放开下角，蓝夹平移，出右框。",
+    "contact": "F4 站务员仍以指尖碰夹边，F7 失主独自持有。",
+    "space": "右侧留白，铁轨和柱不移动。",
+    "speech": "无对白。",
+    "sound": "原硬响只作参照。"
+  },
+  "evidence": [
+    {
+      "frame": 4,
+      "seen": "指尖尚碰夹边。",
+      "heard": "硬响尾部。"
+    },
+    {
+      "frame": 7,
+      "seen": "失主抓牢上角，夹子不下滑。",
+      "heard": "接近无声。"
+    },
+    {
+      "frame": 14,
+      "seen": "完全出画右，留下空手。",
+      "heard": "无台词。"
+    }
+  ],
+  "repair": "仅用 [2,19)，后接回收镜。",
+  "use": [
+    2,
+    19
+  ]
+}

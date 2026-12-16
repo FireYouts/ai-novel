@@ -1,0 +1,37 @@
+{
+  "sha256": "bb814f4cfb63df783d3d0a01f80ec0bc0631a0b0699d4e754ddf03574310afc9",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "同一发色、两级蓝瞳和浅暖肤，接中景的笑。",
+    "line_shadow": "选段五张清稿，睫毛线和眼光一致，颌影完整。",
+    "acting": "F10 降睑，F13 闭眼点头，F16 睁一线，F19 垂眼定住。",
+    "contact": "手在画外，视线向右下。",
+    "space": "身后柱子在左，远景柔焦。",
+    "speech": "闭口。",
+    "sound": "原片微弱和弦及呼吸，仅对照。"
+  },
+  "evidence": [
+    {
+      "frame": 4,
+      "seen": "仍面向画右。",
+      "heard": "和弦声。"
+    },
+    {
+      "frame": 13,
+      "seen": "闭眼一拍。",
+      "heard": "轻气声。"
+    },
+    {
+      "frame": 19,
+      "seen": "睁眼看票夹。",
+      "heard": "尾音渐弱。"
+    }
+  ],
+  "repair": "用 [0,35)，完整采用清稿以免高光在中间变软。",
+  "use": [
+    0,
+    35
+  ]
+}

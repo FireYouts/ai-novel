@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S01/v002/take.mp4",
+    "sha256": "d4f7405fd7c0f989748de9fef20119337ffb025940302a72ce2e65f7b7e26359",
+    "use": [
+      0,
+      73
+    ],
+    "anchor": 30,
+    "shown": [
+      21,
+      73
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 24,
+        "seen": "闭眼，仍朝左。",
+        "heard": "风声。"
+      },
+      {
+        "frame": 30,
+        "seen": "正脸瞳孔双层、发际断线。",
+        "heard": "渐强的沙响。"
+      },
+      {
+        "frame": 38,
+        "seen": "眼缘重叠。",
+        "heard": "布料摩擦声。"
+      },
+      {
+        "frame": 72,
+        "seen": "脸几乎全侧，票夹侧转。",
+        "heard": "余下细底噪。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.505,
+      "peaks": [
+        {
+          "frame": 38,
+          "delta": 8.573
+        },
+        {
+          "frame": 35,
+          "delta": 4.885
+        },
+        {
+          "frame": 26,
+          "delta": 4.461
+        },
+        {
+          "frame": 68,
+          "delta": 3.827
+        },
+        {
+          "frame": 32,
+          "delta": 3.789
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S01/v003/take.mp4",
+    "sha256": "6abd35580d947384a07874c6f6d01ba0f821d11d347ff40d4a6a0004bb0c6853",
+    "use": [
+      0,
+      73
+    ],
+    "anchor": 9,
+    "shown": [
+      0,
+      52
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.048,
+      "peaks": [
+        {
+          "frame": 51,
+          "delta": 3.798
+        },
+        {
+          "frame": 34,
+          "delta": 3.785
+        },
+        {
+          "frame": 17,
+          "delta": 3.544
+        },
+        {
+          "frame": 18,
+          "delta": 3.313
+        },
+        {
+          "frame": 5,
+          "delta": 2.927
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 52,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "3683d9e8b6d8efd3ac8d42fb4e12934d267549ab29a565bbe8c7f74f388228e4"
+  },
+  "anchor_in_preview": 9,
+  "alignment": "指定动作帧",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "哪一版先读懂动作？写下前后证据、改善、退步与保留项。两版均可退修。"
+}

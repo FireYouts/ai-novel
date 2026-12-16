@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from fractions import Fraction
 from pathlib import Path
 
@@ -22,6 +23,7 @@ STYLE = "现代日系 TV 动画赛璐璐"
 FPS = 24
 ROLES = {"identity", "space", "layout", "action", "state", "continuity"}
 EXAMPLE = tasks.ROOT / ".agents/skills" / SCENE / "assets/station.json"
+EXAMPLE_V2 = EXAMPLE.with_name("station-v2.json")
 READ, WRITE = tasks.read_json, tasks.write_json
 
 
@@ -58,8 +60,8 @@ def project(ident):
     task = READ(root / "task.json")
     flow = tasks.task_workflow(root, task)
     require(root.parent.name == task["scene_id"] == flow["id"] == SCENE and
-            task["id"] == ident and "intake" in task["steps"] and flow["version"] == 1,
-            "需要 jp-tv-anime v1 制片任务，不能使用维护任务")
+            task["id"] == ident and "intake" in task["steps"] and flow["version"] in (1, 2),
+            "需要 jp-tv-anime v1/v2 制片任务，不能使用维护任务")
     return root
 
 
@@ -72,12 +74,45 @@ def alignment(shot):
 
 
 def prompt(shot):
+    if shot.get("engine", {}).get("mode") == "Ref2VA":
+        return "\n\n".join(f"{k}: {v.strip()}" for k, v in (
+            ("subject_definitions", shot["subject_definitions"]), ("summary", shot["summary"]),
+            ("retention_analysis", shot["retention_analysis"]),
+            ("detailed_description", "[Shot 1] " + shot["description"].strip()),
+            ("overall_soundscape", shot["soundscape"]), ("non_diegetic_music", "N/A")))
     return (alignment(shot) + "\n\nintegrated_multimodal_description: [Shot 1] " + shot["description"].strip()
             + "\noverall_soundscape: " + shot["soundscape"].strip() + "\nnon_diegetic_music: N/A")
 
 
+GROUPS = ("ref_images", "ref_videos", "ref_audios")
+
+
+def cels():
+    if __package__:
+        from . import tv_anime_cels
+    else:
+        import tv_anime_cels
+    return tv_anime_cels
+
+
+def inputs(s, root=None):
+    """Map explicit, numbered model inputs. Artistic refs stay outside this graph."""
+    def resolve(name):
+        asset(root if root is not None else Path("."), name)
+        return asset(root, name) if root is not None else Path(name).name
+
+    engine = h3.profile(**s.get("engine", {}))
+    for key in GROUPS:
+        require(isinstance(s.get(key, []), list), f"{key} 需要文件路径列表")
+    return dict(**engine, first=resolve(s["first"]) if "first" in s else None,
+                last=resolve(s["last"]) if "last" in s else None,
+                **{k: [resolve(f) for f in s.get(k, [])] for k in GROUPS})
+
+
 def check(board):
-    require(board["schema"] == "tv-cel/1" and board["style"] == STYLE, "需要 tv-cel/1 和现代日系 TV 动画赛璐璐")
+    v2 = board["schema"] == "tv-cel/2"
+    require((v2 or board["schema"] == "tv-cel/1") and board["style"] == STYLE,
+            "需要 tv-cel/1 或 tv-cel/2 和现代日系 TV 动画赛璐璐")
     require(isinstance(board["shots"], list), "shots 需要按镜序排列的列表")
     described(board["look"], "model line palette shadow light", "美术基准")
     width, height = board["canvas"]
@@ -88,7 +123,19 @@ def check(board):
     for s in board["shots"]:
         sid = s["id"]
         require(re.fullmatch("S[0-9]{2,}", sid) and sid not in shots, f"镜号无效或重复 {sid}")
-        described(s, "purpose layout start action end first description soundscape", sid)
+        described(s, "purpose layout start action end description soundscape", sid)
+        if v2:
+            described(s["engine"], "mode", sid)
+        else:
+            require(not any(k in s for k in ("engine", *GROUPS)), "多参和选档须使用 tv-cel/2")
+        multi = s.get("engine", {}).get("mode") == "Ref2VA"
+        if multi:
+            described(s, "subject_definitions summary retention_analysis", sid)
+            require(re.match(r"^\[[a-zA-Z -]+\]", s["summary"]), "Ref2VA summary 需以任务类型方括号开头")
+        else:
+            described(s, "first", sid)
+            require(not re.search(r"<(?:Picture|Video|Audio)\b", s["description"] + s["soundscape"], re.I),
+                    f"{sid} FL2VA 不要手填参考标签")
         if shots:
             prev = next(reversed(shots.values()))
             require(prev["end"] == s["start"], f"{sid} 接镜状态与上镜不一致，跳时或换场请写明同一过渡事件")
@@ -101,11 +148,13 @@ def check(board):
             if key in s:
                 asset(Path("."), s[key])
         n = s["frames"]
-        require(type(n) is int and 124 <= n <= 362 and (n - 5) % 17 == 0, f"{sid} 按本机预设取 124、141、158…362 帧")
+        minimum = 56 if v2 and not multi else 124
+        require(type(n) is int and minimum <= n <= 362 and (n - 5) % 17 == 0,
+                f"{sid} 按本机预设取 {minimum} 至 362 帧，步长 17")
         a, b = s["use"]
         require(type(a) is type(b) is int and 0 <= a < b <= n, f"{sid} 选段须为 [入帧,出帧) 且不越界")
         require(type(s["seed"]) is int and 0 <= s["seed"] < 2**63, f"{sid} 无效种子")
-        require(not re.search(r"\[Shot \d+\]|<Picture |integrated_multimodal_description:|overall_soundscape:|non_diegetic_music:", s["description"] + s["soundscape"]),
+        require(not re.search(r"\[Shot \d+\]|integrated_multimodal_description:|overall_soundscape:|non_diegetic_music:|detailed_description:", s["description"] + s["soundscape"]),
                 f"{sid} 每镜只填单镜正文和声音，勿添加图像标签或二次包装")
         require(not re.search(r"</?d>", s["soundscape"], re.I), f"{sid} 台词只能写在单镜正文中")
         require(re.search(r"\bcel[- ](?:shad|color)\w+", s["description"], re.I) and "2d" in s["description"].lower(),
@@ -121,10 +170,19 @@ def check(board):
                 f"{sid} 对白标记内的原文或顺序与 lines 不符")
         require(len(lines) == s["description"].count("<d>") == s["description"].count("</d>"),
                 f"{sid} 请逐句配对 <d> 与 lines")
+        if v2:
+            h3.build_graph(**inputs(s), prompt=prompt(s), width=width, height=height, frames=n, seed=s["seed"])
+        if "correction" in s:
+            require(v2, "摄影表需要 V2")
+            cels().timeline(s)
         shots[sid] = s
         total += b - a
     require(board["pilot"] in shots, "请指定真实试拍镜号")
     require(board["edit_frames"] == total, f"实际剪辑共 {total} 帧，检查目标片长及选段")
+    for cue in board.get("dub", []):
+        described(cue, "speaker text", "后配对白")
+        a, b = cue["frames"]
+        require(v2 and type(a) is type(b) is int and 0 <= a < b <= total, "后配台词超出成片")
     return shots
 
 
@@ -144,12 +202,25 @@ def prepare(root, board, shot):
             w, h = board["canvas"]
             require(im.format == "PNG" and im.mode == "RGB" and im.n_frames == 1,
                     f"{path} 需单张不透明 RGB PNG")
-            require(abs(im.width * h / w - im.height) <= 1 and im.width >= w and im.height >= h,
-                    f"{path} 分辨率不足或比例与画布不符，仅允许整数取整的 1 像素误差")
+            tolerance = 2 if board.get("schema") == "tv-cel/2" else 1
+            require(abs(im.width * h / w - im.height) <= tolerance and im.width >= w and im.height >= h,
+                    f"{path} 分辨率不足或比例与画布不符，仅允许取整误差 {tolerance} 像素")
             im.load()
         files[shot[key]] = digest(path)
     if shot.get("last"):
         require(files[shot["first"]] != files[shot["last"]], "首尾图相同，请检查尾帧或改用首帧模式")
+    if shot.get("engine", {}).get("mode") == "Ref2VA":
+        params = inputs(shot, root)
+        for group in GROUPS:
+            for name, path in zip(shot.get(group, []), params[group]):
+                files[name] = digest(path)
+                if group == "ref_images":
+                    with Image.open(path) as im:
+                        require(im.n_frames == 1 and im.mode == "RGB", f"{name} 需单张 RGB 参考图")
+                        im.load()
+        h3.check_media(params["ref_videos"], params["ref_audios"], shot["frames"])
+    if "correction" in shot:
+        files.update(cels().basis(root, board, shot))
     return dict(style=board["style"], look=board["look"], canvas=board["canvas"],
                 shot=shot, prompt=prompt(shot), sha256=files)
 
@@ -185,16 +256,22 @@ def review_form(media, items):
                 checks=dict.fromkeys(items.split(), ""), evidence=[], repair="")
 
 
-def review(path, media, items):
+def review(path, media, items, *, use=None, verdict="pass"):
     data = READ(path)
     require(data["sha256"] == media["sha256"], "审片对象已更换")
-    require(data["watched"] is True and data["listened"] is True and data["verdict"] == "pass",
-            "尚未实看实听并通过")
+    require(verdict in ("pass", "repair") and data["watched"] is True and data["listened"] is True
+            and data["verdict"] == verdict, "尚未实看实听或结论不符")
+    if verdict == "repair":
+        described(data, "repair", "返修原因")
     described(data["checks"], items, "审片意见")
     require(data["evidence"], "需记录实看片段和具体所见所闻")
     for entry in data["evidence"]:
         described(entry, "seen heard", "审片证据")
         require(type(entry["frame"]) is int and 0 <= entry["frame"] < media["frames"], "证据帧越界")
+    if use is not None:
+        require(data.get("use") == use, "审片选段与当前剪辑不同，请复核入出帧")
+        if verdict == "pass":
+            require(any(use[0] <= e["frame"] < use[1] for e in data["evidence"]), "缺少选段内的审片证据")
     return data
 
 
@@ -202,7 +279,16 @@ TAKE_CHECKS = "identity line_shadow acting contact space speech sound"
 FILM_CHECKS = "continuity palette rhythm dialogue mix mute audio_only"
 
 
-def shoot(root, board, shot):
+def shoot(root, board, shot, *, correction=False):
+    # Lock GPU work per scene. Offline exposure work uses its own task lock.
+    if not correction and root.parent.name == SCENE and root.is_relative_to(tasks.ROOT):
+        with tasks.edit_lock(root.parent):
+            return _produce(root, board, shot, correction=False)
+    return _produce(root, board, shot, correction=correction)
+
+
+def _produce(root, board, shot, *, correction):
+    require(correction == ("correction" in shot), "已有修正表，请用 tv_anime_cels.py 曝光，重拍须先移除修正表")
     sid = shot["id"]
     ready = prepare(root, board, shot)
     if sid != board["pilot"]:
@@ -213,9 +299,11 @@ def shoot(root, board, shot):
     width, height = board["canvas"]
     movie = path / "take.mp4"
     try:
-        run = h3.render(first=asset(root, shot["first"]), prompt=ready["prompt"], output=movie,
-                        last=asset(root, shot["last"]) if shot.get("last") else None,
-                        width=width, height=height, frames=shot["frames"], seed=shot["seed"])
+        if correction:
+            run = cels().expose(root, board, shot, movie)
+        else:
+            run = h3.render(**inputs(shot, root), prompt=ready["prompt"], output=movie,
+                            width=width, height=height, frames=shot["frames"], seed=shot["seed"])
         WRITE(path / "render.json", run)
         media = probe(movie, board["canvas"], shot["frames"])
         require(ready == prepare(root, board, shot), f"{sid} 拍摄中原画发生变化")
@@ -223,7 +311,10 @@ def shoot(root, board, shot):
         WRITE(path / "failure.json", dict(type=type(exc).__name__, reason=str(exc)[-1800:]))
         raise
     WRITE(path / "media.json", media)
-    WRITE(path / "review.json", review_form(media, TAKE_CHECKS))
+    form = review_form(media, TAKE_CHECKS)
+    if board.get("schema") == "tv-cel/2":
+        form["use"] = shot["use"]
+    WRITE(path / "review.json", form)
     return dict(take=str(path), media=media)
 
 
@@ -238,7 +329,8 @@ def selection(root, board, shot, v):
     require(ready == recorded, f"{sid} 生成依据已变化，请复核版本")
     media = READ(path / "media.json")
     require(media["sha256"] == digest(path / "take.mp4"), f"{sid} 样片已变化")
-    data = review(path / "review.json", media, TAKE_CHECKS)
+    data = review(path / "review.json", media, TAKE_CHECKS,
+                  use=shot["use"] if board.get("schema") == "tv-cel/2" else None)
     return dict(id=sid, version=v, use=shot["use"], input_hash=signature(ready),
                 sha256=media["sha256"], review_hash=signature(data))
 
@@ -258,6 +350,9 @@ def edl(root, board):
         item = selected(root, board, s)
         rows.append(item)
     mix = board.get("mix")
+    require(not board.get("dub") or mix is not None, "有后配对白，剪辑前须准备覆盖整片的 mix")
+    if any("correction" in s for s in board["shots"]):
+        require(mix and mix.get("mode") == "replace", "有修正摄影表，请按动作重新对齐独立整片混音")
     if mix is not None:
         described(mix, "mode file source", "整片外部声音")
         require(mix["mode"] in ("replace", "bed"), "mix.mode 仅 replace 或 bed")
@@ -269,20 +364,69 @@ def edl(root, board):
         require(info["streams"] and float(info["streams"][0]["duration"]) + 0.01 >= board["edit_frames"]/FPS,
                 "请准备从成片零点对齐、覆盖完整时长的混音轨")
         mix = dict(mix, sha256=digest(file))
-    return dict(shots=rows, board_hash=signature(board), mix=mix, frames=board["edit_frames"])
+    edit = dict(shots=rows, board_hash=signature(board), mix=mix, frames=board["edit_frames"])
+    if "master" in board:
+        master = board["master"]
+        w, h = master["canvas"]
+        x, y = board["canvas"]
+        require(board["schema"] == "tv-cel/2" and
+                all(type(n) is int and 32 <= n <= 4096 and n % 2 == 0 for n in (w, h))
+                and w*y == h*x, "母版需同一比例、偶数边长且不超过 4096")
+        corrections = {s["id"] for s in board["shots"] if "correction" in s}
+        for sid, matrix in master.get("source_rgb", {}).items():
+            require(sid in corrections, "只给修正表里的模型源片校色")
+            cels().color_filter(matrix)
+        areas = master.get("static_areas", {})
+        require(isinstance(areas, dict), "固定背景按镜号列矩形")
+        for sid, rects in areas.items():
+            require(sid in {r["id"] for r in rows} and isinstance(rects, list) and rects,
+                    "固定背景需要有效镜号与矩形")
+            for rect in rects:
+                require(isinstance(rect, list) and len(rect) == 4 and
+                        all(type(n) is int and n % 2 == 0 for n in rect) and
+                        0 <= rect[0] < rect[2] <= w and 0 <= rect[1] < rect[3] <= h,
+                        "背景区域按母版像素填左上、右下坐标，均为偶数且不能越界")
+        edit["master"] = master
+    return edit
 
 
 def cut(root, board):
     edit = edl(root, board)
+    with tempfile.TemporaryDirectory(prefix="tv-master-") as tmp:
+        return _encode(root, board, edit, Path(tmp))
+
+
+def _encode(root, board, edit, work):
+    master = edit.get("master", {})
+    canvas = master.get("canvas", board["canvas"])
     args = ["ffmpeg", "-v", "error", "-nostdin", "-n"]
     filters, streams = [], []
     for i, item in enumerate(edit["shots"]):
         file = asset(root, f"results/{item['id']}/{item['version']}/take.mp4")
+        shot = board["shots"][i]
+        if master and "correction" in shot:
+            # Re-expose the selected originals directly at master resolution. Only H3 frames upscale.
+            file = work / f"{item['id']}.mp4"
+            cels().expose(root, board, shot, file, canvas=canvas, color=master.get("source_rgb", {}).get(item["id"]))
         args.extend(["-i", str(file)])
         a, b = item["use"]
         samples = (b-a)*2000
+        scale = f",scale={canvas[0]}:{canvas[1]}:flags=lanczos,setsar=1" if master else ""
+        # Lock only empty space in a fixed composition, using the selected in-point as the plate.
+        for j, (x, y, right, bottom) in enumerate(master.get("static_areas", {}).get(item["id"], [])):
+            prefix = f"area{i}_{j}"
+            # Feather inward. Never borrow pixels outside a declared empty area.
+            margin = max(1, min(min(canvas)//18, (right-x)//4, (bottom-y)//4))
+            distance = str(margin)
+            for boundary, gap in ((x, "X"), (y, "Y"), (canvas[0]-right, "W-1-X"), (canvas[1]-bottom, "H-1-Y")):
+                if boundary:
+                    distance = f"min({distance},{gap})"
+            scale += (f",split[base{prefix}][ref{prefix}];[ref{prefix}]trim=end_frame=1,"
+                      f"crop={right-x}:{bottom-y}:{x}:{y},format=yuva420p,"
+                      f"geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='255*{distance}/{margin}':i=nearest[still{prefix}];"
+                      f"[base{prefix}][still{prefix}]overlay={x}:{y}:eof_action=repeat")
         filters += [
-            f"[{i}:v]trim=start_frame={a}:end_frame={b},setpts=PTS-STARTPTS[v{i}]",
+            f"[{i}:v]trim=start_frame={a}:end_frame={b},setpts=PTS-STARTPTS{scale}[v{i}]",
             f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=start_sample={a*2000}:end_sample={b*2000},"
             f"asetpts=PTS-STARTPTS,apad=whole_len={samples},atrim=end_sample={samples}[a{i}]",
         ]
@@ -307,7 +451,8 @@ def cut(root, board):
     subprocess.run([*args, "-filter_complex", ";".join(filters), "-map", "[v]", "-map", f"[{track}]",
                     "-c:v", "libx264", "-crf", "15", "-r", str(FPS), "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(movie)], check=True)
-    media = probe(movie, board["canvas"], edit["frames"])
+    media = probe(movie, canvas, edit["frames"])
+    require(edl(root, board) == edit, "合成过程中输入发生变化，请复核后重出")
     WRITE(path / "media.json", media)
     WRITE(path / "review.json", review_form(media, FILM_CHECKS))
     return dict(candidate=str(movie), media=media)
@@ -318,7 +463,7 @@ def verify(root, board, v):
     path = asset(root, f"exports/{v}")
     edit = edl(root, board)
     require(READ(path / "edit.json") == edit, "剪辑依据已经变化，重新出片并验收")
-    media = probe(path / "film.mp4", board["canvas"], edit["frames"])
+    media = probe(path / "film.mp4", edit.get("master", {}).get("canvas", board["canvas"]), edit["frames"])
     require(media == READ(path / "media.json"), "成片已经变化，请重新出片")
     data = review(path / "review.json", media, FILM_CHECKS)
     receipt = dict(film=f"exports/{v}/film.mp4", media=media, review_hash=signature(data), edit=edit)
@@ -330,11 +475,18 @@ def verify(root, board, v):
     return receipt
 
 
-def sample(root):
+def sample(root, *, v2=False):
     """Populate only a fresh, explicitly chosen sample task. Never submit a job here."""
-    pairs = [(EXAMPLE, asset(root, "drafts/board.json"))]
-    for name in ("look.png", "S01.png", "S02.png", "S02-end.png"):
-        pairs.append((EXAMPLE.parent / name, asset(root, "inputs/" + name)))
+    source = EXAMPLE_V2 if v2 else EXAMPLE
+    board = READ(source)
+    check(board)
+    pairs = [(source, asset(root, "drafts/board.json"))]
+    files = set()
+    for s in board["shots"]:
+        files.update(s[k] for k in ("first", "last") if k in s)
+        files.update(r["file"] for r in s["refs"].values() if "file" in r)
+    for name in sorted(files):
+        pairs.append((source.parent / Path(name).name, asset(root, name)))
     require(not any(dst.exists() for _, dst in pairs), "样例目标已存在，保留现有文件")
     for src, dst in pairs:
         dst.parent.mkdir(exist_ok=True)
@@ -377,13 +529,23 @@ def main():
     sys.stderr.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     cmds = parser.add_subparsers(dest="action", required=True)
-    cmds.add_parser("doctor").add_argument("--nodes", action="store_true", help="用本机 ComfyUI 验图，不采样")
-    cmds.add_parser("example", help="校验站台样例并打印可提交的正向文本")
+    doctor = cmds.add_parser("doctor")
+    group = doctor.add_mutually_exclusive_group()
+    group.add_argument("--nodes", action="store_true", help="用本机 ComfyUI 验图，不采样")
+    group.add_argument("--ref-inputs", action="store_true", help="仅验多参输入节点，不载入主权重")
+    doctor.add_argument("--mode", choices=("FL2VA", "Ref2VA"))
+    doctor.add_argument("--sampler", choices=("turbo", "standard"))
+    doctor.add_argument("--steps", type=int)
+    cmds.add_parser("example", help="校验站台样例并打印可提交的正向文本").add_argument("--v1", action="store_true")
     view = cmds.add_parser("inspect", help="生成带索引的审片图及整段声音，不自动判定")
     view.add_argument("task")
     view.add_argument("target", help="S01 等镜号或 film")
     view.add_argument("version")
     view.add_argument("--focus", nargs=2, type=int, metavar=("START", "STOP"))
+    trial = cmds.add_parser("trial", help="隔离参数试验，仅用分支镜号拍一镜，保留正式板和选片")
+    trial.add_argument("task")
+    trial.add_argument("board", help="任务下的独立单镜 V2 板，如 drafts/ref2va.json")
+    trial.add_argument("--run", action="store_true", help="默认只核对输入，指定后才实际拍摄")
     for key in ("sample", "check", "prepare", "shoot", "select", "cut", "verify"):
         p = cmds.add_parser(key)
         p.add_argument("task")
@@ -394,7 +556,12 @@ def main():
     args = parser.parse_args()
     cmd = args.action
     if cmd == "doctor":
-        info = h3.validate_local() if args.nodes else h3.doctor()
+        config = h3.profile(args.mode or ("Ref2VA" if args.ref_inputs else "FL2VA"), args.sampler, args.steps)
+        if args.ref_inputs:
+            require(config["mode"] == "Ref2VA", "--ref-inputs 仅检查 Ref2VA")
+            info = h3.validate_ref_nodes()
+        else:
+            info = h3.validate_local(**config) if args.nodes else h3.doctor(**config)
         for name in ("ffmpeg", "ffprobe"):
             info[name] = shutil.which(name)
             if not info[name]:
@@ -406,15 +573,26 @@ def main():
         from importlib.util import find_spec
         if not find_spec("PIL"):
             info["errors"].append("缺少 Pillow")
-        info["ok"] = not info["errors"]
+        info["ok"] = not args.ref_inputs and not info["errors"]
         tasks.emit(info)
-        return 0 if info["ok"] else 1
+        return 0 if info["ok"] or info.get("input_nodes_ok") else 1
     if cmd == "example":
-        board = READ(EXAMPLE)
+        board = READ(EXAMPLE if args.v1 else EXAMPLE_V2)
     else:
         root = project(args.task)
+        if cmd == "trial":
+            with tasks.edit_lock(root):
+                production = check(READ(asset(root, "drafts/board.json")))
+                board = READ(asset(root, args.board))
+                shots = check(board)
+                require(board["schema"] == "tv-cel/2" and len(shots) == 1 and board["pilot"] not in production,
+                        "独立试验须使用单独的 V2 镜号，不能覆盖主板")
+                shot = shots[board["pilot"]]
+            tasks.emit(shoot(root, board, shot) if args.run else prepare(root, board, shot))
+            return 0
         if cmd == "sample":
-            tasks.emit(sample(root))
+            flow = tasks.task_workflow(root, READ(root / "task.json"))
+            tasks.emit(sample(root, v2=flow["version"] == 2))
             return 0
         if cmd == "inspect":
             tasks.emit(inspect(root, args.target, args.version, args.focus))

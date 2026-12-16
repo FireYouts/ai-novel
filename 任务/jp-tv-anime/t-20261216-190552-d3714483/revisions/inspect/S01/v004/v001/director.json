@@ -1,0 +1,134 @@
+{
+  "source": "results/S01/v004/take.mp4",
+  "media": {
+    "frames": 73,
+    "fps": 24,
+    "canvas": [
+      1024,
+      576
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "88b162ec941cc102eeb90657b4288c79789d47584906c036e0d3e274fcc307ad"
+  },
+  "use": [
+    0,
+    51
+  ],
+  "review": "results/S01/v004/review.json",
+  "basis": "results/S01/v004/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S01",
+    "purpose": "反应先于回答，确认失主。",
+    "layout": "固定腰上中景，人物居左，右侧留白。",
+    "start": "站务员略朝画左，右手持蓝票夹。",
+    "action": "转向画右找失主，发梢跟随。台词另轨。",
+    "end": "站务员仍持票夹，看向画右失主。",
+    "refs": {
+      "identity": {
+        "use": "按近景基准核发缝、眼色、发束亮带与颌影。",
+        "file": "inputs/look.png"
+      },
+      "space": {
+        "use": "站台透视和光向固定，立柱在左。"
+      },
+      "layout": {
+        "use": "画右留空，保持腰前可见票夹。"
+      }
+    },
+    "first": "inputs/S01.png",
+    "keys_ok": true,
+    "key_review": "实看 S01 与 look。栗棕齐颌发、青蓝亮瞳、白领藏青制服一致。画右有留白，右手固定握蓝夹左下角。",
+    "frames": 73,
+    "use": [
+      0,
+      51
+    ],
+    "seed": 1712,
+    "lines": [],
+    "description": "Modern hand-drawn Japanese 2D TV anime, delicate tapered outlines, clean cel-shaded colors, sharp edges. In a locked waist-up medium shot, the adult station attendant standing at the left of the frame notices someone approaching from offscreen right. First her bright blue eyes dart toward screen right. She quickly turns her head to look to the right, past the right side of the frame. The ends of her short chestnut bob swing and settle as she stops, alert. Lips stay closed. Her torso stays still, her right hand firmly holds the blue pass case with a diagonal stripe at her waist throughout. Station background is softly defocused with warm sunlight and a breeze. Continuous single shot.",
+    "soundscape": "Distant train wheels and a soft breeze underlie a brief rustle of her collar.",
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "turbo",
+      "steps": 6
+    },
+    "last": "inputs/S01-turn.png",
+    "correction": {
+      "parent": "v003",
+      "reason": "给画外声让出反应时间，用清稿补眼先动、正脸闭眼和侧脸睁眼。保留 H3 侧脸和发梢余动。",
+      "windows": [
+        {
+          "range": [
+            0,
+            27
+          ],
+          "cells": [
+            [
+              "inputs/S01.png",
+              16
+            ],
+            [
+              "inputs/turn-eyes.png",
+              4
+            ],
+            [
+              "inputs/turn-front.png",
+              2
+            ],
+            [
+              "inputs/turn-half.png",
+              2
+            ],
+            [
+              "inputs/S01-turn.png",
+              3
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "look": {
+    "model": "成年女站务员，栗棕齐颌短发，蓝瞳下缘青亮，藏青制服、白领。近景保留两级眼光和发束断续亮带。",
+    "line": "暖棕细线、深色上睫、发锋收尖，制服线偏蓝紫。",
+    "palette": "亮暖肤色 #F6E9DE，颈影 #E3B5A4，藏青制服 #344869，蓝票夹 #438FDE。",
+    "shadow": "下颌、鬓角、袖口硬边一影，眼睛和颊红局部柔色。",
+    "light": "晴天下午，主光左上，站台暖柱远景低对比柔焦。"
+  },
+  "diagnostic": {
+    "mean_delta": 0.807,
+    "peaks": [
+      {
+        "frame": 27,
+        "delta": 8.82
+      },
+      {
+        "frame": 20,
+        "delta": 4.625
+      },
+      {
+        "frame": 16,
+        "delta": 4.224
+      },
+      {
+        "frame": 34,
+        "delta": 3.701
+      },
+      {
+        "frame": 22,
+        "delta": 2.851
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

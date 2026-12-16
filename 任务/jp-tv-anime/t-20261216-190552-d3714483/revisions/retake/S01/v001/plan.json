@@ -1,0 +1,62 @@
+{
+  "id": "S01",
+  "parent": "v002",
+  "parent_sha256": "d4f7405fd7c0f989748de9fef20119337ffb025940302a72ce2e65f7b7e26359",
+  "parent_input": "10c09547a37164612c50d6b2d54bfe4db41c02bafb8e7a8841122b2965180b15",
+  "parent_review": {
+    "sha256": "d4f7405fd7c0f989748de9fef20119337ffb025940302a72ce2e65f7b7e26359",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "栗发和蓝瞳尚在，头肩转到全侧过多。",
+      "line_shadow": "F26–31 与 F35–40 眼睫和刘海双线碎裂。",
+      "acting": "能听出风声，能看出回身，眨眼后有持续重影。",
+      "contact": "F72 夹子侧向，下一镜接不上正面。",
+      "space": "棚架和柱子基本静止。",
+      "speech": "已闭口，D01 后配。",
+      "sound": "细风、沙沙拖响和短促衣物声，无可辨字词。"
+    },
+    "evidence": [
+      {
+        "frame": 24,
+        "seen": "闭眼，仍朝左。",
+        "heard": "风声。"
+      },
+      {
+        "frame": 30,
+        "seen": "正脸瞳孔双层、发际断线。",
+        "heard": "渐强的沙响。"
+      },
+      {
+        "frame": 38,
+        "seen": "眼缘重叠。",
+        "heard": "布料摩擦声。"
+      },
+      {
+        "frame": 72,
+        "seen": "脸几乎全侧，票夹侧转。",
+        "heard": "余下细底噪。"
+      }
+    ],
+    "repair": "正脸过渡出现重影，身体也转得过多。先只加定向终姿控制角度，之后再判断中割。",
+    "use": [
+      0,
+      73
+    ]
+  },
+  "purpose": "repair",
+  "change": "增加朝右斜侧闭口且持物稳定的终姿，限制头肩转角",
+  "keep": "相同首帧、文字、1712种子、73帧、1024×576和Turbo六步",
+  "changed": {
+    "last": {
+      "before": null,
+      "after": "c777e9bb1b2a5cf6be35a1d30771f8e971de98aaa33cbb063b89b91a780a6c52"
+    },
+    "prompt": {
+      "before": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern hand-drawn Japanese 2D TV anime, delicate tapered outlines, clean cel-shaded colors, sharp edges. In a locked waist-up medium shot, the adult station attendant standing at the left of the frame notices someone approaching from offscreen right. First her bright blue eyes dart toward screen right. She quickly turns her head to look to the right, past the right side of the frame. The ends of her short chestnut bob swing and settle as she stops, alert. Lips stay closed. Her torso stays still, her right hand firmly holds the blue pass case with a diagonal stripe at her waist throughout. Station background is softly defocused with warm sunlight and a breeze. Continuous single shot.\noverall_soundscape: Distant train wheels and a soft breeze underlie a brief rustle of her collar.\nnon_diegetic_music: N/A",
+      "after": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 3.04-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Modern hand-drawn Japanese 2D TV anime, delicate tapered outlines, clean cel-shaded colors, sharp edges. In a locked waist-up medium shot, the adult station attendant standing at the left of the frame notices someone approaching from offscreen right. First her bright blue eyes dart toward screen right. She quickly turns her head to look to the right, past the right side of the frame. The ends of her short chestnut bob swing and settle as she stops, alert. Lips stay closed. Her torso stays still, her right hand firmly holds the blue pass case with a diagonal stripe at her waist throughout. Station background is softly defocused with warm sunlight and a breeze. Continuous single shot.\noverall_soundscape: Distant train wheels and a soft breeze underlie a brief rustle of her collar.\nnon_diegetic_music: N/A"
+    }
+  },
+  "input_hash": "da6f232c574063308900ff715bba7f497e88b274e53d9445c1795d0dcbfc5e6d"
+}

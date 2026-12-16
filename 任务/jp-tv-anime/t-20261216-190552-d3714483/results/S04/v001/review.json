@@ -1,0 +1,42 @@
+{
+  "sha256": "38bee6dd12af8235c9fcb06677f875f8845fede4976c981f9e36f5253515c263",
+  "watched": true,
+  "listened": true,
+  "verdict": "repair",
+  "checks": {
+    "identity": "同一双袖、米色袖和缩回右手。",
+    "line_shadow": "F14 斜带断开，F16 又多出一道。",
+    "acting": "F10 分开后偏右下，后半手悬空。",
+    "contact": "对方拿住了，未见手指穿过票夹。",
+    "space": "出右下角时像掉落。",
+    "speech": "无对白。",
+    "sound": "开头重咔声偏硬，余下几乎无声。"
+  },
+  "evidence": [
+    {
+      "frame": 8,
+      "seen": "乘客抓牢。",
+      "heard": "短咔声。"
+    },
+    {
+      "frame": 14,
+      "seen": "夹子斜带断裂。",
+      "heard": "接近无声。"
+    },
+    {
+      "frame": 18,
+      "seen": "夹子向右下落。",
+      "heard": "弱底声。"
+    },
+    {
+      "frame": 32,
+      "seen": "空手仍旧悬停。",
+      "heard": "无句子。"
+    }
+  ],
+  "repair": "补夹子平行出右框和腕部回落。",
+  "use": [
+    3,
+    56
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "sha256": "eb881c96cd71a906ccdc54fd88aea2df28e6120f6437c7a2c7c27b10ac2f00b4",
+  "watched": true,
+  "listened": true,
+  "verdict": "repair",
+  "checks": {
+    "identity": "白衬衫袖和扣子可认。",
+    "line_shadow": "F22–24 和 F26 手指成重线。",
+    "acting": "先屈指再降腕，但 F23 前还没收回。",
+    "contact": "空手，无新道具。",
+    "space": "手朝画左下运动，方向正确。",
+    "speech": "片尾有非定稿的低声嘟囔。",
+    "sound": "听见短促气声及末尾疑似人声，须整条换掉。"
+  },
+  "evidence": [
+    {
+      "frame": 16,
+      "seen": "指尖放松。",
+      "heard": "有极轻的沙声。"
+    },
+    {
+      "frame": 23,
+      "seen": "指尖有双线。",
+      "heard": "衣料摩擦。"
+    },
+    {
+      "frame": 45,
+      "seen": "手已经缩回。",
+      "heard": "意外人声音节，无法确认具体字。"
+    }
+  ],
+  "repair": "用清晰屈指与落腕姿势重排，补腕部回程画，移除原声。",
+  "use": [
+    0,
+    23
+  ]
+}

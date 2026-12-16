@@ -1,0 +1,37 @@
+{
+  "sha256": "d54df0c50c8c283a2f5c82b1520e12d88fb9ec7d66df84fd3a024880055b4aac",
+  "watched": true,
+  "listened": true,
+  "verdict": "repair",
+  "checks": {
+    "identity": "袖口和双手仍然易区分。",
+    "line_shadow": "8 步没有消除 F22–23 和 F26–27 指尖重影。",
+    "acting": "比 6 步晚约 8 帧接住，动作更分段。",
+    "contact": "F32 后接触正确。",
+    "space": "固定轴线，斜带完整。",
+    "speech": "无对白。",
+    "sound": "摩擦后短促轻响。"
+  },
+  "evidence": [
+    {
+      "frame": 19,
+      "seen": "右边还没有失主的手。",
+      "heard": "衣袖擦动。"
+    },
+    {
+      "frame": 23,
+      "seen": "失主指尖重线。",
+      "heard": "气声减弱。"
+    },
+    {
+      "frame": 32,
+      "seen": "右拇指压住。",
+      "heard": "短促咔声。"
+    }
+  ],
+  "repair": "留作八步试验对照，本片采用六步修正片，不对所有镜头推广。",
+  "use": [
+    0,
+    47
+  ]
+}

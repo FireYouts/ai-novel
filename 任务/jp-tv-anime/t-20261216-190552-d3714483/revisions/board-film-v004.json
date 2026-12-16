@@ -1,0 +1,461 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "title": "站台失物",
+  "look": {
+    "model": "成年女站务员，栗棕齐颌短发，蓝瞳下缘青亮，藏青制服、白领。近景保留两级眼光和发束断续亮带。",
+    "line": "暖棕细线、深色上睫、发锋收尖，制服线偏蓝紫。",
+    "palette": "亮暖肤色 #F6E9DE，颈影 #E3B5A4，藏青制服 #344869，蓝票夹 #438FDE。",
+    "shadow": "下颌、鬓角、袖口硬边一影，眼睛和颊红局部柔色。",
+    "light": "晴天下午，主光左上，站台暖柱远景低对比柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "pilot": "S01",
+  "edit_frames": 160,
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "反应先于回答，确认失主。",
+      "layout": "固定腰上中景，人物居左，右侧留白。",
+      "start": "站务员略朝画左，右手持蓝票夹。",
+      "action": "转向画右找失主，发梢跟随。台词另轨。",
+      "end": "站务员仍持票夹，看向画右失主。",
+      "refs": {
+        "identity": {
+          "use": "按近景基准核发缝、眼色、发束亮带与颌影。",
+          "file": "inputs/look.png"
+        },
+        "space": {
+          "use": "站台透视和光向固定，立柱在左。"
+        },
+        "layout": {
+          "use": "画右留空，保持腰前可见票夹。"
+        }
+      },
+      "first": "inputs/S01.png",
+      "keys_ok": true,
+      "key_review": "实看 S01 与 look。栗棕齐颌发、青蓝亮瞳、白领藏青制服一致。画右有留白，右手固定握蓝夹左下角。",
+      "frames": 73,
+      "use": [
+        0,
+        48
+      ],
+      "seed": 1712,
+      "lines": [],
+      "description": "Modern hand-drawn Japanese 2D TV anime, delicate tapered outlines, clean cel-shaded colors, sharp edges. In a locked waist-up medium shot, the adult station attendant standing at the left of the frame notices someone approaching from offscreen right. First her bright blue eyes dart toward screen right. She quickly turns her head to look to the right, past the right side of the frame. The ends of her short chestnut bob swing and settle as she stops, alert. Lips stay closed. Her torso stays still, her right hand firmly holds the blue pass case with a diagonal stripe at her waist throughout. Station background is softly defocused with warm sunlight and a breeze. Continuous single shot.",
+      "soundscape": "Distant train wheels and a soft breeze underlie a brief rustle of her collar.",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 6
+      },
+      "last": "inputs/S01-turn.png",
+      "correction": {
+        "parent": "v003",
+        "reason": "保留试拍右转方向，补齐收发与笑颜。选段全用重绘的 7 个姿势逐张曝光，避免模型段接回时色温和线重变化。",
+        "windows": [
+          {
+            "range": [
+              0,
+              48
+            ],
+            "cells": [
+              [
+                "inputs/S01.png",
+                16
+              ],
+              [
+                "inputs/turn-eyes.png",
+                4
+              ],
+              [
+                "inputs/turn-front.png",
+                2
+              ],
+              [
+                "inputs/turn-half.png",
+                2
+              ],
+              [
+                "inputs/S01-turn.png",
+                4
+              ],
+              [
+                "inputs/turn-wind.png",
+                6
+              ],
+              [
+                "inputs/turn-settle.png",
+                14
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "purpose": "她认出失主，笑意加深，看向手中待还的失物。",
+      "layout": "左侧脸部大近景，画右为视线方向。",
+      "start": "站务员仍持票夹，看向画右失主。",
+      "action": "闭口微笑，轻轻低头，眼神下落。",
+      "end": "右手捏住合拢蓝票夹的下角，斜带朝上，视线落向票夹，失主位于画右外。",
+      "refs": {
+        "identity": {
+          "file": "inputs/look.png",
+          "use": "同一发色、细眼光和暖肤色。"
+        },
+        "continuity": {
+          "file": "inputs/S01-turn.png",
+          "use": "画右三分之二脸，白领、屋檐和阳光保持。"
+        }
+      },
+      "first": "inputs/look-R.png",
+      "keys_ok": true,
+      "key_review": "已看双端，眼光、视线、白领和耳侧发型一致，向右微笑后低下头，光向未变。",
+      "frames": 56,
+      "use": [
+        0,
+        35
+      ],
+      "seed": 1722,
+      "lines": [],
+      "description": "A modern Japanese 2D TV anime close-up with clean tapered lines, lustrous two-tone blue irises, a hard-edged single cel shadow and flat cel colors. The adult station attendant is already looking to the right. She recognizes the person, her expression softens into a closed-lip smile. She gently dips her chin, lowering her eyes to the pass below the frame. Chestnut hair tips catch a tiny breeze and settle. Crisp facial lines, warm bright skin tones, very subtle cheek hatching. The camera stays locked. The softly defocused railway station stays still.",
+      "soundscape": "A very light breeze in the foliage and a faint rustle of hair.",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 6
+      },
+      "last": "inputs/look-down.png",
+      "correction": {
+        "parent": "v001",
+        "reason": "以首轮低头表演为参照，对照清稿，保留原画的双层眼光和脸部细彩线。",
+        "windows": [
+          {
+            "range": [
+              0,
+              35
+            ],
+            "cells": [
+              [
+                "inputs/look-R.png",
+                10
+              ],
+              [
+                "inputs/look-start.png",
+                3
+              ],
+              [
+                "inputs/look-blink.png",
+                3
+              ],
+              [
+                "inputs/look-lids.png",
+                3
+              ],
+              [
+                "inputs/look-down.png",
+                16
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "S03",
+      "purpose": "让递出、接住在同一镜头内明确可见。",
+      "layout": "固定手部近景，蓝夹向右平移，失主从画右伸手。",
+      "start": "右手捏住合拢蓝票夹的下角，斜带朝上，视线落向票夹，失主位于画右外。",
+      "action": "右手伸出，右侧的失主接住票夹的对角。",
+      "end": "藏青袖站务员仍持左下，右侧米白袖失主已经抓住右上角。",
+      "refs": {
+        "action": {
+          "use": "固定握点，平递。"
+        },
+        "state": {
+          "use": "只一条斜带。"
+        },
+        "continuity": {
+          "file": "inputs/S01.png",
+          "use": "站务员持物手与胸前中景一致。"
+        }
+      },
+      "first": "inputs/S02.png",
+      "last": "inputs/S02-grip.png",
+      "keys_ok": true,
+      "key_review": "左下同一握点，斜带朝右上，右侧来手指腹压在前面，画右有白袖。",
+      "frames": 56,
+      "use": [
+        0,
+        32
+      ],
+      "seed": 1713,
+      "lines": [],
+      "description": "Modern Japanese 2D TV anime, clean delicate contours and flat cel colors. Locked close-up of a single blue pass case held by a navy-sleeved station attendant on the left. The attendant extends her arm smoothly to the right while holding the bottom left corner firmly. The stiff rectangular blue case moves horizontally across the frame at a constant height, its pale diagonal stripe clearly visible. From the right, a traveler wearing a cream sleeve reaches in and takes hold of the upper right corner. Both hands briefly hold the same wallet steady. The camera is fixed, sunlit station soft and still.",
+      "soundscape": "Soft sleeve rustle, a soft leather tap and a distant breeze.",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 6
+      },
+      "correction": {
+        "parent": "v001",
+        "reason": "用本身清晰的右伸姿势替代发虚帧，稍留共持时间，维持向右速度。",
+        "source_saturation": 0.93,
+        "windows": [
+          {
+            "range": [
+              0,
+              27
+            ],
+            "cells": [
+              [
+                0,
+                5
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                21,
+                3
+              ],
+              [
+                24,
+                2
+              ],
+              [
+                26,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "S04",
+      "purpose": "让观众亲眼看见失主带走票夹。",
+      "layout": "接上一镜，右手松开，左侧空手留在框内。",
+      "start": "藏青袖站务员仍持左下，右侧米白袖失主已经抓住右上角。",
+      "action": "失主向右拿走票夹，站务员松手，指尖放松。",
+      "end": "右手放松、空手回画，袖口可见。",
+      "refs": {
+        "action": {
+          "use": "先右侧持稳才放开左侧，边缘先出画。"
+        },
+        "continuity": {
+          "file": "inputs/S02-grip.png",
+          "use": "以两只手握紧同一票夹为转折。"
+        }
+      },
+      "first": "inputs/S02-grip.png",
+      "last": "inputs/S02-away.png",
+      "keys_ok": true,
+      "key_review": "已看接触与放开后的同轴终点，藏青袖口扣子、白衬衫袖口和站台木柱在同一侧。",
+      "frames": 56,
+      "use": [
+        2,
+        19
+      ],
+      "seed": 1733,
+      "lines": [],
+      "description": "A locked close-up in modern Japanese 2D TV anime with fine outlines and flat cel colors. The traveler on the right grips the blue rectangular pass case by its upper right corner and smoothly pulls it straight out through the RIGHT edge of the screen. The entire rigid case travels together with the cream-sleeved hand. The navy-sleeved hand on the left releases the case and remains visible with relaxed empty fingers. The traveler takes the case away to the right. Sunlit background is softly out of focus and still.",
+      "soundscape": "A light leather scuff, a sleeve brushing and soft wind in the trees.",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 6
+      },
+      "correction": {
+        "parent": "v001",
+        "reason": "保留共持，追加松指与脱手的独立原画，斜带单一，失主拇指保持抓住右上角。",
+        "windows": [
+          {
+            "range": [
+              0,
+              21
+            ],
+            "cells": [
+              [
+                "inputs/S02-grip.png",
+                4
+              ],
+              [
+                "inputs/wallet-loose.png",
+                3
+              ],
+              [
+                "inputs/wallet-release.png",
+                3
+              ],
+              [
+                "inputs/wallet-travel.png",
+                2
+              ],
+              [
+                "inputs/wallet-exit.png",
+                2
+              ],
+              [
+                "inputs/S02-away.png",
+                7
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "S05",
+      "purpose": "补足手腕放松与回收。",
+      "layout": "同轴接上一个手部特写。",
+      "start": "右手放松、空手回画，袖口可见。",
+      "action": "站务员在失主离开后收回手。",
+      "end": "空手落回画左下，手指自然弯曲。",
+      "refs": {
+        "continuity": {
+          "file": "inputs/hand-back.png",
+          "use": "检查腕部放松及收回方向。"
+        }
+      },
+      "first": "inputs/S02-away.png",
+      "last": "inputs/S02-end.png",
+      "keys_ok": true,
+      "key_review": "两张均为空手，单一站务员的藏青制服袖口，手指从伸直到自然下垂，全程背景连续。",
+      "frames": 56,
+      "use": [
+        0,
+        28
+      ],
+      "seed": 1734,
+      "lines": [],
+      "description": "Modern Japanese 2D television anime, crisp delicate ink outlines and flat cel colors. A still close-up of a slender relaxed empty right hand extended from a navy blue uniform sleeve and a white cuff at the left side of the picture. She slowly draws her empty hand BACK toward the LOWER LEFT corner by bending the elbow and relaxing her wrist. The fingers gently curl down as her hand comes to rest beside her waist in the bottom left. Clean shapes, hard cel shadow on the wrist. Locked camera, very soft sunlit railway station in the background. A single uninterrupted motion.",
+      "soundscape": "A short soft rustle of fabric. Gentle outdoor air.",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 6
+      },
+      "correction": {
+        "parent": "v001",
+        "reason": "F25、27 原片手指有叠线。按试拍的卷指、下垂、收回顺序，画出两张中割，在同一 28 帧内排成五张清稿。",
+        "windows": [
+          {
+            "range": [
+              0,
+              28
+            ],
+            "cells": [
+              [
+                "inputs/S02-away.png",
+                5
+              ],
+              [
+                "inputs/hand-curl.png",
+                4
+              ],
+              [
+                "inputs/hand-back.png",
+                3
+              ],
+              [
+                "inputs/hand-fall.png",
+                3
+              ],
+              [
+                "inputs/S02-end.png",
+                13
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "dub": [
+    {
+      "speaker": "D01 画右外成年旅客",
+      "text": "等一下！",
+      "frames": [
+        8,
+        24
+      ]
+    }
+  ],
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/audio/mix-v2/mix.wav",
+    "source": "本站台原创拟音和空间声，IndexTTS 2 离线 D01，使用微软系统合成底稿。参数见同目录 cues.json。"
+  },
+  "master": {
+    "canvas": [
+      1664,
+      936
+    ],
+    "source_rgb": {
+      "S03": [
+        [
+          0.855,
+          0.042,
+          0.06,
+          7
+        ],
+        [
+          0.056,
+          0.779,
+          0.082,
+          7
+        ],
+        [
+          -0.023,
+          0.038,
+          0.946,
+          4
+        ]
+      ]
+    },
+    "static_areas": {
+      "S05": [
+        [
+          288,
+          0,
+          1664,
+          466
+        ],
+        [
+          970,
+          466,
+          1664,
+          936
+        ]
+      ]
+    }
+  }
+}

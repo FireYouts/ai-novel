@@ -1,0 +1,115 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "version": "v006",
+      "use": [
+        0,
+        48
+      ],
+      "input_hash": "13e27e2b580dc39541e981f74231d23ce3c9046f79c2760c1d7a18bb65971ae8",
+      "sha256": "f4b90ec350533b950ff6256c1d9baf419a38d7e3816a0d21cac13045f21d4af8",
+      "review_hash": "408e4fcac9a1b23da1450282d8e91fb7a5df14aa53065a95e1f78d259c85e21c"
+    },
+    {
+      "id": "S02",
+      "version": "v004",
+      "use": [
+        0,
+        35
+      ],
+      "input_hash": "3fde5935b4cbc82c54a088efe930a2ff100aef87838232bafad4cbfaacc5b67c",
+      "sha256": "bb814f4cfb63df783d3d0a01f80ec0bc0631a0b0699d4e754ddf03574310afc9",
+      "review_hash": "38abe271e1e9a31e0f8a2929e088b59a2fa0814f072612450d069b48e027e36f"
+    },
+    {
+      "id": "S03",
+      "version": "v002",
+      "use": [
+        0,
+        32
+      ],
+      "input_hash": "8bee7923b6c6a456d762537d7cc3c48fcd72dd73fc3d469768f9b6ebd9272a5d",
+      "sha256": "260a2fc8df4a52ffe6620e8860bde33d22d75aa76e68aff46aa45beb020f0e11",
+      "review_hash": "ff0ef2cbb1cfbac4c3931044ad0f8ddaa684f6c8b718858ef151f868a328f2e0"
+    },
+    {
+      "id": "S04",
+      "version": "v004",
+      "use": [
+        2,
+        19
+      ],
+      "input_hash": "03089e92b3e976b97fe5a5bf09e049460c8bc8057e69a40429913977f70410fc",
+      "sha256": "eca9caf2a42eeb5a7b6daed59b4d4ccead8035dfdf7b3d69b1e3f0edac508e5b",
+      "review_hash": "d4be1f72b8915b6775615a961e3cb8aaf7714d3e607df74bd1cf8bb4b7a471bc"
+    },
+    {
+      "id": "S05",
+      "version": "v002",
+      "use": [
+        0,
+        28
+      ],
+      "input_hash": "af3880e3edf2860eb9e2d32865b5e6f56a1b43dce8c1ad723d962744a13bf9f7",
+      "sha256": "1d6fb8ce16d5512f9f6abee7a6da7a1ce40d3a50262f9ca9e76dc35f0e886097",
+      "review_hash": "fd4cccdfbaf7f5b558ce311e39e4d65184bb1d152bc3de2b2c870559010992e4"
+    }
+  ],
+  "board_hash": "622be28cb79de1b852db3e255fbdb4a1ab408b51432e4389d1ba27f65aefa89b",
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/audio/mix-v2/mix.wav",
+    "source": "本站台原创拟音和空间声，IndexTTS 2 离线 D01，使用微软系统合成底稿。参数见同目录 cues.json。",
+    "sha256": "5255c0e1509066ab0114f624494bc1810da972fb9ce76275b8f8e219effac420"
+  },
+  "frames": 160,
+  "master": {
+    "canvas": [
+      1664,
+      936
+    ],
+    "source_rgb": {
+      "S03": [
+        [
+          0.855,
+          0.042,
+          0.06,
+          7
+        ],
+        [
+          0.056,
+          0.779,
+          0.082,
+          7
+        ],
+        [
+          -0.023,
+          0.038,
+          0.946,
+          4
+        ]
+      ],
+      "S05": [
+        [
+          0.895,
+          -0.007,
+          0.073,
+          4
+        ],
+        [
+          0.049,
+          0.775,
+          0.091,
+          6
+        ],
+        [
+          -0.022,
+          -0.006,
+          0.973,
+          4
+        ]
+      ]
+    }
+  }
+}

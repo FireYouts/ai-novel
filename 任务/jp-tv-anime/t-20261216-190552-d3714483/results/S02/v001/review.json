@@ -1,0 +1,37 @@
+{
+  "sha256": "1661a251ecdc3b155aa78fbad0f7ad83df640eef16399321a05943159a435b47",
+  "watched": true,
+  "listened": true,
+  "verdict": "repair",
+  "checks": {
+    "identity": "蓝眼与栗发一致，原片较原画红。",
+    "line_shadow": "上眼睫闭合时有杂色，脸下颌线和鼻尖稳。",
+    "acting": "F9–16 低头眨眼有明确转折，后半等待过长。",
+    "contact": "手不在近景。",
+    "space": "脸偏左，视线向右下。",
+    "speech": "微笑闭口。",
+    "sound": "有极弱乐音和一口轻气声，成片替换。"
+  },
+  "evidence": [
+    {
+      "frame": 8,
+      "seen": "睁眼看向画右。",
+      "heard": "有和弦底音。"
+    },
+    {
+      "frame": 10,
+      "seen": "闭眼处远眼留一道蓝。",
+      "heard": "细气声。"
+    },
+    {
+      "frame": 20,
+      "seen": "眼光已经向下。",
+      "heard": "尾音渐弱。"
+    }
+  ],
+  "repair": "补闭眼清稿，缩短垂眼后的等待，向设定色收敛。",
+  "use": [
+    0,
+    45
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "S01-turn": {
+    "inputs": [
+      "S01",
+      "look"
+    ],
+    "prompt": "Create one new key drawing, exact full-frame 16:9 landscape, for the SAME locked-off animation shot as reference 1. Edit reference 1 in place. Only redraw the head, neck and upper shoulders of this same original adult station attendant in this same spot. The next pose is clearly looking toward the RIGHT EDGE of the picture. Turn her head the other way, three-quarter face, nose points RIGHT towards the empty tracks, viewer sees her ear on the LEFT side of her face, clear blue irises shifted to the right seeing a traveler beyond frame. A moment of surprised recognition, closed small mouth. Bangs and ends of her smooth short bob flick out just a little from turning, same shape and length and peach broken highlights. Reference 2 ONLY for identity and detail of her blue irises. Maintain EXACT scale and registration of reference 1, same jacket, name badge, buttons, hand and blue pass holder pinned at waist exactly in place. Preserve all station background without any change. Modern Japanese TV animation clean cel frame, immaculate fine tapered ink lines and flat hard shadow shapes, matching color. Do not flip image, do not zoom, no text, no watermark or second person."
+  },
+  "look-R": {
+    "inputs": [
+      "look",
+      "S01"
+    ],
+    "prompt": "For the next cut of the same Japanese TV anime, make a new 16:9 LANDSCAPE CLOSEUP key drawing of this exact same original adult station attendant. Recreate the same beautiful close up as image 1 including her thin warm brown tapered hair lines, luminous two-tone azure blue eyes with pale aqua lower reflections, tiny blush hatching, thick upper eyelashes with elegant tips, her broken salmon hair highlights, fine hard cel shadow under her jaw. CRUCIAL CHANGE: her nose, head and eyes now point to the RIGHT edge of the frame; viewer can see her ear on the LEFT side. Framing reversed: her face is on the left-centre of the screen, looking to the RIGHT toward the unseen traveler with a warm, subtle closed-lip smile, a sliver of her white collar visible at bottom. Shallow focus soft sunlit Japanese train station background with post and awning still on the LEFT and sky, distant lime trees on the right as seen in reference 2. Lovely breeze catching the tips of her hair. Full screen single animation cel straight from broadcast episode. Match character colors exactly. No face accessories, text, subtitles or watermarks. Do not include other people."
+  },
+  "look-down": {
+    "inputs": [
+      "look-R"
+    ],
+    "prompt": "Edit a single frame into a second key pose for the exact same shot. Keep the background (including EVERYTHING outside her silhouette) fixed and exactly pixel aligned. Same character in same three-quarter profile to screen RIGHT. Her chin now dips a little and her blue eyes shift to DOWN-RIGHT, down toward her hands below the frame. Upper eyelids gently lower and cut across the upper third of each deep blue iris, sparkling pale cyan lower reflection and small white glints still visible. A more tender graceful smile of recognition, mouth closed. Her bob tips fall forward a little beside her cheek. No hands, props or added elements. Make her adult, sweet, wonderfully expressive yet understated. Same size of head and luminous skin. Preserve the pristine thin warm linework, peach bands of hair highlights, cel shadow under chin, perfect Japanese modern TV broadcast anime. Full frame 16:9 widescreen landscape, no text or effects."
+  },
+  "S02-grip": {
+    "inputs": [
+      "S02"
+    ],
+    "prompt": "Edit this image into the next full-frame 16:9 widescreen key drawing of this exact same Japanese television animation. Same locked camera; absolutely identical soft-focus sunlit platform background. Only the hands and blue wallet move. THIS IS THE EXACT MOMENT OF HANDOVER: the station attendant has extended her navy sleeved forearm with white cuff horizontally from left to center. Her hand, with its exact existing pose gripping the lower left corner, and the same blue ticket wallet have moved horizontally to the RIGHT by around one third the width of the canvas. Keep the wallet the identical size (31% frame width), straight, rigid, with the same pale diagonal stripe going up to top right, same dashed dark stitching, now centered at x=67%, y=48%. A second adult passenger's bare hand from the RIGHT edge has just made firm contact taking the wallet by the UPPER RIGHT CORNER with thumb on the visible front surface and fingers behind. Differentiate that hand with slightly warmer tanned skin, and a pale cream casual cuff. Keep the left grip, two anatomically precise elegant anime hands visibly meeting on OPPOSITE corners of one rectangular wallet. No faces. Delicate colored tapered outlines and single decisive warm peach cel shadow just like the original, crisp clean production cel. No labels or text. No close crop."
+  },
+  "S02-away": {
+    "inputs": [
+      "S02-grip"
+    ],
+    "prompt": "Generate a new key pose for the SAME exact closeup animation shot. 16:9 landscape. Keep the blurred station background EXACTLY STATIC including perspective, positions and colors. Complete the hand-off to the right. The passenger on screen right has taken the blue wallet completely offscreen to the right. NO trace of passenger, cream cuff, wallet, blue object or any other hand remains. Only show the single original navy sleeved arm coming from screen LEFT with its two sleeve buttons and white cuff, in the act of relaxing the now EMPTY delicate hand. Her forearm has drawn back slightly and her relaxed wrist is near x=0.26 y=0.68. Gracefully extend her fine fingers slightly open to the right, softly curved in natural foreshortening, after releasing the wallet. Back of hand toward the camera, anatomically correct, careful index fingertip and knuckles. Preserve clean, crisp thin ink lines, warm flat ivory skin and peach hard-edged shadows. Perfect modern Japanese TV anime production cel as in original. No text."
+  },
+  "turn-eyes": {
+    "inputs": [
+      "S01"
+    ],
+    "prompt": "Precisely edit ONLY the eyes and eyebrows on this scene, absolutely nothing else changes. This is a transition drawing for traditional Japanese animation. Keep the head and face outlines EXACTLY in this same position and angle pointing left, but the gaze darts distinctly toward SCREEN RIGHT, looking to our right across the tracks (iris close to the RIGHT edge of each visible white of the eye). Catch the moment of surprise when she hears a sound behind her. Upper eyelids and eyebrows lift slightly, small silent raised breath expression. Both eyes open, same beautiful large deep blue irises with aqua lower highlights, crisp double pinpoints of white. Mouth closed. Keep every other pixel at the same place. Identical scale, bright color and weight of line. Clean modern TV anime cel, 16:9 widescreen full landscape. No text."
+  },
+  "turn-front": {
+    "inputs": [
+      "S01",
+      "S01-turn"
+    ],
+    "prompt": "Create ONE new clean hand-drawn Japanese TV anime in-between cel, widescreen 16:9. Reference 1 and reference 2 are keyframes of the EXACT SAME locked-off shot. You must produce the precise MIDDLE drawing, at 50% of her head turn. All pixels outside her head must stay the same as image 1, keep background, throat, uniform, arms, thumb and card rigidly registered in place. The station attendant's head is at the exact midpoint x=405 of the 1672 wide image, chin height and silhouette height unchanged. NEW POSE: her head is facing EXACTLY FRONT, symmetric, nose facing the camera dead center, eyes CLOSED mid-blink (clean fine arched, tapered lashes) while whipping her head toward screen RIGHT. Hair lags a bit to the left. Bangs as before, same red chestnut bob haircut with broken peach highlight. Lips closed, tiny neutral fine mouth. Top hair in frame same scale. Preserve size, light direction, matching colors, sharp flat cel paint and elegant tapered outlines. Deliver the complete single full-color finished broadcast frame. No overlays, no text."
+  },
+  "turn-half": {
+    "inputs": [
+      "turn-front",
+      "S01-turn"
+    ],
+    "prompt": "Draw the precise in-between key for a single shot of a modern Japanese TV anime. Both images are successive drawings of the same exact locked composition. Only redraw head and hair. Keep everything else outside her head as in image 1. The new face angle MUST BE HALFWAY BETWEEN the fully frontal face of image 1 and the angled one in image 2, nose just to right of center, the ear partially visible on viewer's left. Action is a rapid head turn to the right. Upper eyelids midway rising from the blink, both eyes HALF-OPEN with her blue irises peeking out towards the right. Her lips are closed. Hair tips on the left fan out a little more from sudden rotation, bright bands of hair shine stay. Do not blend, produce a clear new drawing of the single character. Keep her in the exact same spot, face same size, no movement of body, background, tracks or the blue ticket wallet. Same quality, color registration and fine clean line weight. Full-frame 16:9 landscape, no text."
+  },
+  "turn-wind": {
+    "inputs": [
+      "S01-turn",
+      "turn-settle"
+    ],
+    "prompt": "Make a single new full-frame 16:9 in-between animation cel. Identical background and everything in image 1, pixel accurate registration. ONLY THE BOB HAIR TIPS CHANGE: allow the weight of the lower half of the hair, below the ears, to settle 45 per cent toward the second drawing. No long flying strands on screen right. Bob tips on the LEFT side of her face are still blowing outward a little to the left, much less than in image 1. Her cheek strand curves slightly inward. Absolutely preserve her neutral closed mouth from image 1, luminous blue eyes looking to screen RIGHT, same face lines, color details, expression and direction. Identical head size and body, hand and ticket wallet positions. Precision modern Japanese TV anime artwork, fine clean lines, keep exactly same warm colors. One drawing only, unmarked, no text."
+  },
+  "turn-settle": {
+    "inputs": [
+      "S01-turn",
+      "look-R"
+    ],
+    "prompt": "Only change the dangling outer tips of her hair and her expression in reference 1. This is the next cel for this same full widescreen 16:9 medium shot. Keep all else pixel-perfect, locked camera. The movement of her head turning has just ended. Her chestnut hair is now at rest in a smooth chin length bob with tips in a graceful inward curl, no remaining flying strands. Clear warm friendly recognition in her face, small closed-lip smile starting, calm eyes. Her brilliant blue eyes stay directed at the same unseen person off frame to the RIGHT. Reference 2 is expression/eye detail only. Keep the exact same composition, background, direction, position of face, uniform and pass of reference 1. No text, no person added, no zoom, identical clean delicate line weight, colors, cel shadows and style of modern Japanese TV anime. Full landscape 16:9."
+  },
+  "look-blink": {
+    "inputs": [
+      "look-R",
+      "look-down"
+    ],
+    "prompt": "Create one pristine full frame Japanese TV anime drawing, 16:9 landscape. This is the MIDPOINT between reference 1 and 2. The woman is gently lowering her head to the right, halfway between these angles. Both her eyelids are completely CLOSED for a blink, beautiful elegant tapered dark eyelashes, no blue showing, relaxed with a tiny warm closed-lip smile. Face angle, nose height, tips of bangs and chin position exactly halfway between the two keys. Same scale and placement. Keep the upper eyelash thickness, rosy hatching, fine delicate clean colored linework, peach break highlights and single crisp cel shadow under the chin. Same soft-focus station background in exactly the same position. Change only the action of her eyelids and gentle head dip. Single cel, no words, no panels."
+  },
+  "wallet-travel": {
+    "inputs": [
+      "wallet-exit",
+      "S02-grip"
+    ],
+    "prompt": "Draw one clean animation cel, the in-between BEFORE image 1. Edit image 1 (not the pose): move the entire blue pass LEFT by exactly 12% of the frame width. The same horizontal blue wallet as image 2 is exiting on the far RIGHT but MORE of the wallet can be seen, about 75% of its body is inside the picture. Its left edge should now be at x=76% of the frame, top at y=31%, bottom at y=70%. The matching single white stripe rises diagonally from the bottom left of the wallet to the upper right, cut off by the edge of the frame. Keep the dark dashed stitching. The passenger is gripping outside the frame on the right, no new hands. Do not change the station attendant’s open, empty hand on the left, the navy sleeve with white cuff or any background pixels of image 1. No text. Full frame single widescreen 16:9 cel in the identical TV anime color and crisp line style."
+  },
+  "wallet-exit": {
+    "inputs": [
+      "S02-away",
+      "S02-grip"
+    ],
+    "prompt": "Edit image 1 ONLY in the narrow strip at the extreme right of the frame. This is the exposure just before the wallet fully exits the right edge. Keep image 1's background, outstretched empty hand, sleeve, arm and framing IDENTICAL. At the FAR RIGHT edge a SMALL PORTION of the SAME rigid BLUE ticket wallet from image 2 is still visible as the passenger takes it out to the right. The blue wallet has travelled horizontally and 65 percent of it is now cropped outside the RIGHT frame boundary, including the passenger's hand. Its visible left edge starts at 89 percent of frame width, travelling offscreen right. Top y=31 percent, bottom y=70 percent, its height and perspective exactly match image 2, straight horizontal edges. A little bit of the same diagonal stripe extends towards the upper right from near the bottom-left corner of the blue wallet, rounded left corners and stitched border. No new person, no more hands, do not extend the station attendant's hand to reach it. A large gap of empty space between fingers and wallet. Clean traditional Japanese TV anime full-color cel matching the references. No text or markings, 16:9 full landscape frame."
+  },
+  "hand-back": {
+    "inputs": [
+      "S02-away",
+      "S02-end"
+    ],
+    "prompt": "One single new in-between animation cel. The same exact modern Japanese TV anime full screen view as in both input frames. The empty slender hand is retreating down and left, halfway between its start in image one and its end in image two. Draw the pose EXACTLY in the middle of the motion, the white cuff at 18% of the width, index fingertip around 45% of the picture width and 73% of the picture height, relaxed elegant fingers mid curl, a navy cuff with a hint of one small button sliding out to left. No object held. Maintain anatomically correct fingers. Same scale, clean warm hard cel shadow, fine crisp linework. Keep the exact soft focus railway station background locked in place as in image 1, identical color. No faces. Full frame 16:9. No text."
+  },
+  "wallet-release": {
+    "inputs": [
+      "S02-grip",
+      "wallet-travel"
+    ],
+    "prompt": "A single clean in-between animation cel from these two exact consecutive poses, 16:9 widescreen. Start with image 1. The navy-sleeved station attendant on left has now JUST released and opened her fingers as in image 2. KEEP THE PASSENGER'S GRIP VERY VISIBLE at far RIGHT. The blue wallet and the passenger's thumb (still pressing on front at upper right corner with bent forefinger behind) have travelled to screen RIGHT by only 15% of the screen width from image 1. Its left edge is at 62 percent of the frame width, right edge at 94 percent, with the passenger's hand entering cropped by the right frame edge. The wallet is level and rigid as in image 1, top y=31%, bottom y=70%, same size, same single white diagonal stripe and blue stitched outline. A narrow visible gap between the now empty fingertips of the attendant on the left and its lower left corner. Preserve the composition, fixed soft background, pristine delicate lines, clean cel shadows. Do not change any other details. Full color modern Japanese TV anime cel, no writing."
+  },
+  "look-lids": {
+    "inputs": [
+      "look-R",
+      "look-blink"
+    ],
+    "prompt": "Single 16:9 animation in-between of this SAME close-up shot from a modern Japanese TV anime. Her eyes are BOTH exactly HALF CLOSED, upper eyelids on their way down across the blue pupils with the blue and turquoise lower iris visible under the dark eyelashes. A subtle relaxed, warm closed smile. Begin with the first image, only dip the nose and chin VERY SLIGHTLY as she starts to lower her gaze, at about one-third of the way to the pose in image 2. Her pose should still be closer to image 1 than to image 2, head facing right, eyes down to the lower right. The chestnut bob still moves in the breeze. Same proportion and registration, cheek hatches, delicate colored tapered linework, crisp cel shadows, no change to camera or background or style. Full color clean single widescreen TV production drawing. No text or markings."
+  },
+  "look-start": {
+    "inputs": [
+      "look-R"
+    ],
+    "prompt": "Single precise edit of one close-up television anime cel. Lower the upper eyelids halfway DOWN over each blue iris. The eyes are closing slowly. She begins to look down. Tilt her face DOWN JUST FIVE DEGREES, her nose just 4 percent lower on the canvas, a tiny nod, keeping the same scale and height of her left ear. The nose remains on the right and she still faces right. Same mouth and subtle closed smile; gently shift the tips of the hair with that movement. Keep every other detail perfectly still. Perfectly registered nearly identical frame. Keep the warm skin tone, elegant colored ink, sharp cel shadow, broken peach shine bands and the exact matching blurred station background. Same whole frame 16:9 landscape composition. No additions, no text."
+  },
+  "wallet-loose": {
+    "inputs": [
+      "S02-grip",
+      "wallet-release"
+    ],
+    "prompt": "This is one new clean Japanese television anime animation in-between drawing exactly HALF WAY between these two drawings. Keep the navy cuff advancing to the same point. Her left-of-screen fingers are just opening while STILL touching the lower left corner of the pass, index finger stretching to its right. The passenger's thumb still visibly grips the top right corner. The blue wallet and passenger's hand have moved right together 6% of screen width from image 1 so the wallet is centered at 69% x of the screen. Same size as original, level, top at 31% y, bottom at 70% y. Keep its dashed stitching, blue edge, one pale diagonal stripe. Precise, elegant finger anatomy, four fingers gently uncurling, warm hard cel shadows and clean thin outline. Keep all the sunlit Japanese station background static. No text, 16:9, identical flat colors and ink weight."
+  },
+  "hand-curl": {
+    "inputs": [
+      "S02-away",
+      "hand-back"
+    ],
+    "prompt": "A single full-bleed 16:9 modern Japanese TV anime cel. Draw the one intermediate frame of the same shot halfway BETWEEN these two consecutive frames. Same empty adult right hand from a navy suit, gently beginning to curl and relax with slightly bent fingertips, elbow drawing back very slightly. Place white shirt cuff halfway between the two references at x=20%, y=72%, and upper visible index fingertip at x=52%, y=64%. Hand is palm down, back of hand visible, 4 slender fingers in view and the thumb hides behind, no object held. Keep BOTH navy sleeve buttons just visible. Preserve crisp tapered fine outlines, exact palette, warm peach under-shadow with flat cel edges, precisely the same background of sunny station, same camera and exact same proportions. No blur on hand. No text, no effects. Just one drawing."
+  },
+  "hand-fall": {
+    "inputs": [
+      "hand-back",
+      "S02-end"
+    ],
+    "prompt": "Make ONE new in-between cel for Japanese TV animation. It's the precise half-way drawing BETWEEN attached consecutive drawings, not one of them. The empty navy-sleeved adult hand is withdrawing downwards and to the left; white cuff is at 13% of frame width, tips of the fingers with graceful slight curl at 40% of frame width and 80% height. Same slim fingers and anatomical pose with back of hand toward camera, 4 fingers on display, thumb hidden behind. Just a little less curled than second reference. No buttons on sleeve visible now. Light peach hard cel edges and crisp fine uniform tapered outlines on fingers, same colors as first. Preserve scale and camera registration, keep the exact same out-of-focus station background, this is the next frame of animation. NO text, no effects. Only one FULL SCREEN landscape cel, widescreen 16:9."
+  }
+}

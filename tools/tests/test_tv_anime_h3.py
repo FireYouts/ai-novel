@@ -1,15 +1,148 @@
 """H3 graph contract. Set TV_ANIME_TEST_COMFY=1 to import the real nodes."""
+import contextlib
+import hashlib
+import io
 import json
 import os
 from pathlib import Path
+import shutil
 import tempfile
 import unittest
 from unittest.mock import patch
 
 from tools import tv_anime_h3 as h3
+from tools import tv_anime_weights as weights
 
 
 class H3Test(unittest.TestCase):
+    def test_ref_loader_choice_never_changes_fl2va(self):
+        for value in ("0", "1"):
+            with patch.dict(os.environ, {"TV_ANIME_REF_MMAP": value}):
+                self.assertEqual(h3._read_only_ref("Ref2VA"), value == "1")
+                self.assertFalse(h3._read_only_ref("FL2VA"))
+        with patch.dict(os.environ, {"TV_ANIME_REF_MMAP": "bad"}), self.assertRaises(ValueError):
+            h3._read_only_ref("Ref2VA")
+
+    def test_step_and_seed_changes_are_isolated(self):
+        common = dict(first="a.png", prompt="hold")
+        base = h3.build_graph(**common)
+        self.assertEqual(base, h3.build_graph(**common, mode="FL2VA", sampler="turbo", steps=6, seed=1))
+        eight = h3.build_graph(**common, steps=8)
+        self.assertEqual(eight["11"]["inputs"]["steps"], 8)
+        self.assertEqual([k for k in eight if eight[k] != base[k]], ["11"])
+        new_seed = h3.build_graph(**common, seed=1357)
+        self.assertEqual(new_seed["12"]["inputs"]["noise_seed"], 1357)
+        self.assertEqual([k for k in base if base[k] != new_seed[k]], ["12"])
+        for bad in ({"sampler": "standard", "steps": 6}, {"steps": 6.0}, {"steps": 4},
+                    {"sampler": "unknown"}, {"steps": True}, {"mode": "Ref2VA", "sampler": "turbo"}):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                h3.profile(**bad)
+
+    def test_standard_graph_and_preflight_do_not_require_turbo(self):
+        g = h3.build_graph(first="one.png", last="two.png", prompt="turn", sampler="standard")
+        self.assertFalse(any("Turbo" in n["class_type"] for n in g.values()))
+        self.assertEqual(g["13"]["inputs"]["sampler_name"], "res_multistep")
+        self.assertEqual(g["11"]["inputs"]["steps"], 20)
+        self.assertEqual(g["10"]["inputs"]["model"], ["1", 0])
+        self.assertEqual(g["11"]["inputs"]["model"], ["1", 0])
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"TV_ANIME_COMFY_DIR": tmp}):
+            status = h3.doctor(sampler="standard")
+        self.assertNotIn("turbo", status["models"])
+        self.assertNotIn("time_grid", status["models"])
+        self.assertTrue(all("Turbo" not in s for s in status["errors"]))
+
+    def test_ref_modalities_are_wired_to_correct_autogrow_ports(self):
+        with patch.dict(os.environ, {"TV_ANIME_REF_DIT": "local_ref2va.safetensors",
+                                     "TV_ANIME_REF_ENCODER": "native32b"}):
+            g = h3.build_graph(mode="Ref2VA", ref_images=["A.png", "B.png"],
+                               ref_videos=["walk.mp4"], ref_audios=["voice.wav"],
+                               prompt="<Picture 2> <Picture 1> <Video 1> <Audio 1>")
+        self.assertEqual(g["1"]["inputs"]["unet_name"], "local_ref2va.safetensors")
+        self.assertEqual(g["2"]["inputs"]["type"], "minimax")
+        self.assertEqual(g["7"]["class_type"], "MiniMaxH3ReferenceToVideo")
+        self.assertEqual(g["13"]["class_type"], "KSamplerSelect")
+        cond = g["7"]["inputs"]
+        def source(port):
+            key, slot = cond[port]
+            self.assertEqual(slot, 0)
+            return g[key]
+        self.assertEqual(source("ref_images.ref_image_0")["inputs"]["image"], "A.png")
+        self.assertEqual(source("ref_images.ref_image_1")["inputs"]["image"], "B.png")
+        frames = source("ref_videos.ref_video_0")
+        self.assertEqual(frames["class_type"], "GetVideoComponents")
+        self.assertEqual(g[frames["inputs"]["video"][0]]["inputs"]["file"], "walk.mp4")
+        self.assertEqual(source("ref_audios.ref_audio_0")["inputs"]["audio"], "voice.wav")
+        self.assertFalse(any("ref_video_audio" in key for key in cond))
+        self.assertIn("audio_vae", cond)
+        self.assertIn("vae", cond)
+        self.assertNotIn("first_frame", cond)
+
+    def test_ref_projected_encoder_w6a8_uses_no_turbo(self):
+        with patch.dict(os.environ, {"TV_ANIME_REF_DIT": weights.NAME, "TV_ANIME_REF_ENCODER": "clipproj4b"}):
+            g = h3.build_graph(mode="Ref2VA", ref_images=["a.png"], prompt="<Picture 1>")
+            self.assertEqual(g["1"]["inputs"]["unet_name"], weights.NAME)
+            self.assertEqual(g["2"]["class_type"], "ClipProjLoader")
+            self.assertEqual(g["2"]["inputs"]["mode"], "streaming")
+            self.assertNotIn("8", g)
+            self.assertEqual(g["7"]["inputs"]["clip"], ["2", 0])
+            self.assertIn("ref_images.ref_image_0", g["7"]["inputs"])
+            self.assertEqual(h3._extensions(h3.profile("Ref2VA")), ("ComfyUI-ClipProj",))
+
+    def test_official_ref_digest_cannot_be_overridden(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "models/diffusion_models"
+            root.mkdir(parents=True)
+            p = root / weights.NAME
+            p.write_bytes(b"pretend FL2VA")
+            actual = weights._hash(p)
+            state = dict(mode="Ref2VA", comfy=tmp, models=dict(ref_dit=p.name))
+            with patch.dict(os.environ, {"TV_ANIME_REF_SHA256": actual}):
+                with self.assertRaisesRegex(ValueError, "mismatch"):
+                    h3._ref_identity(state)
+
+    def test_ref_inputs_reject_incompatible_modes_and_dangling_labels(self):
+        base = dict(mode="Ref2VA", prompt="<Picture 1>", ref_images=["a.png"])
+        for bad in ({"mode": "FL2VA", "first": "b.png"}, {"first": "oops.png"},
+                    {"last": "oops.png"}, {"ref_images": []}, {"ref_images": "a.png"},
+                    {"ref_images": ["../outside.png"]}, {"prompt": "<Picture 2>"},
+                    {"prompt": "<Picture 1> <Audio 1>"}, {"ref_images": ["a.png"]*10},
+                    {"ref_images": ["a.png"]*9, "ref_videos": ["b.mp4"]*3, "ref_audios": ["x.wav"]},
+                    {"ref_videos": ["b.mp4"]*4}, {"ref_audios": ["x.wav"]*4}):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                h3.build_graph(**(base | bad))
+        for invalid in ("../ref2va.safetensors", h3.MODELS["dit"][1], "ref2va.safetensors.part"):
+            with patch.dict(os.environ, {"TV_ANIME_REF_DIT": invalid}), self.assertRaises(ValueError):
+                h3.build_graph(**base)
+
+    def test_missing_ref_dit_cannot_start_or_silently_substitute(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {
+            "TV_ANIME_COMFY_DIR": tmp, "TV_ANIME_REF_DIT": h3.REF_DIT
+        }), patch.object(h3, "_launch") as launch:
+            state = h3.doctor(mode="Ref2VA")
+            self.assertFalse(state["ok"])
+            self.assertTrue(any(error.startswith("ref_dit:") for error in state["errors"]))
+            with self.assertRaisesRegex(RuntimeError, "ref_dit"):
+                h3.validate_local(mode="Ref2VA")
+            with self.assertRaisesRegex(RuntimeError, "ref_dit"):
+                h3.render(mode="Ref2VA", ref_images=["a.png"], prompt="<Picture 1>",
+                          output=Path(tmp) / "v.mp4")
+            launch.assert_not_called()
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "needs local FFmpeg")
+    def test_reference_video_and_sound_durations(self):
+        with tempfile.TemporaryDirectory() as d:
+            work = Path(d)
+            h3._check_job(work, h3.profile("Ref2VA"))
+            video, audio = work / "clip.mp4", work / "sound.wav"
+            result = h3.check_media([video], [audio], 124)
+            self.assertEqual(result["video_1"]["used_frames"], 39)
+            self.assertFalse(result["video_1"]["soundtrack"])
+            self.assertAlmostEqual(result["audio_1"]["seconds"], 2)
+            with self.assertRaisesRegex(ValueError, "missing video stream"):
+                h3.check_media([audio], [], 124)
+            with patch.object(h3.subprocess, "check_output", return_value=b'{"streams":[{"duration":"8"}]}'):
+                with self.assertRaisesRegex(ValueError, "total"):
+                    h3.check_media([], [audio, audio], 124)
     def test_reserve_is_scoped_and_bounded(self):
         with patch.dict(os.environ, {"TV_ANIME_RESERVE_GIB": "6.5"}):
             self.assertEqual(h3.reserve_gib(), 6.5)
@@ -110,6 +243,41 @@ class H3Test(unittest.TestCase):
     @unittest.skipUnless(os.getenv("TV_ANIME_TEST_COMFY") == "1", "optional ComfyUI integration")
     def test_installed_comfy_validates_without_sampling(self):
         self.assertTrue(h3.validate_local()["ok"])
+        self.assertTrue(h3.validate_local(steps=8)["ok"])
+        self.assertTrue(h3.validate_local(sampler="standard")["ok"])
+        result = h3.validate_ref_nodes()
+        self.assertTrue(result["input_nodes_ok"])
+        self.assertFalse(result["ok"])
+        if h3.doctor(mode="Ref2VA")["ok"]:
+            self.assertTrue(h3.validate_local(mode="Ref2VA")["ok"])
+
+
+class WeightDownloadTest(unittest.TestCase):
+    def test_partial_retry_checksum_and_no_clobber(self):
+        payload = b"head" + bytes(range(85))
+        digest = hashlib.sha256(payload).hexdigest()
+        def fetch(offset):
+            return payload[offset:offset + weights.BLOCK]
+        with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()), \
+                patch.multiple(weights, SIZE=len(payload), BLOCK=4, WORKERS=2,
+                               SHA256=digest, _fetch=fetch):
+            folder = Path(tmp)
+            part = folder / (weights.NAME + ".part")
+            part.write_bytes(payload[:7])
+            with self.assertRaises(FileExistsError):
+                weights.install(folder)
+            target = weights.install(folder, resume=True)
+            self.assertEqual(target.read_bytes(), payload)
+            self.assertFalse(part.exists())
+            with self.assertRaises(FileExistsError):
+                weights.install(folder)
+            self.assertEqual(target.read_bytes(), payload)
+            bad = folder / "broken"
+            bad.mkdir()
+            with patch.object(weights, "SHA256", "0"*64), self.assertRaises(ValueError):
+                weights.install(bad)
+            self.assertFalse((bad / weights.NAME).exists())
+            self.assertTrue((bad / part.name).exists())
 
 
 if __name__ == "__main__":

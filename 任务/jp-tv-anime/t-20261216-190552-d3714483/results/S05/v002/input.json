@@ -1,0 +1,113 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "成年女站务员，栗棕齐颌短发，蓝瞳下缘青亮，藏青制服、白领。近景保留两级眼光和发束断续亮带。",
+    "line": "暖棕细线、深色上睫、发锋收尖，制服线偏蓝紫。",
+    "palette": "亮暖肤色 #F6E9DE，颈影 #E3B5A4，藏青制服 #344869，蓝票夹 #438FDE。",
+    "shadow": "下颌、鬓角、袖口硬边一影，眼睛和颊红局部柔色。",
+    "light": "晴天下午，主光左上，站台暖柱远景低对比柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "shot": {
+    "id": "S05",
+    "purpose": "补足手腕放松与回收。",
+    "layout": "同轴接上一个手部特写。",
+    "start": "右手放松、空手回画，袖口可见。",
+    "action": "站务员在失主离开后收回手。",
+    "end": "空手落回画左下，手指自然弯曲。",
+    "refs": {
+      "continuity": {
+        "file": "inputs/hand-back.png",
+        "use": "检查腕部放松及收回方向。"
+      }
+    },
+    "first": "inputs/S02-away.png",
+    "last": "inputs/S02-end.png",
+    "keys_ok": true,
+    "key_review": "两张均为空手，单一站务员的藏青制服袖口，手指从伸直到自然下垂，全程背景连续。",
+    "frames": 56,
+    "use": [
+      0,
+      28
+    ],
+    "seed": 1734,
+    "lines": [],
+    "description": "Modern Japanese 2D television anime, crisp delicate ink outlines and flat cel colors. A still close-up of a slender relaxed empty right hand extended from a navy blue uniform sleeve and a white cuff at the left side of the picture. She slowly draws her empty hand BACK toward the LOWER LEFT corner by bending the elbow and relaxing her wrist. The fingers gently curl down as her hand comes to rest beside her waist in the bottom left. Clean shapes, hard cel shadow on the wrist. Locked camera, very soft sunlit railway station in the background. A single uninterrupted motion.",
+    "soundscape": "A short soft rustle of fabric. Gentle outdoor air.",
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "turbo",
+      "steps": 6
+    },
+    "correction": {
+      "parent": "v001",
+      "reason": "从实拍选择手指弯曲、腕部先落、手臂回收的清楚帧，中段补一张画。",
+      "source_saturation": 0.88,
+      "windows": [
+        {
+          "range": [
+            0,
+            28
+          ],
+          "cells": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              "inputs/hand-back.png",
+              2
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              32,
+              3
+            ],
+            [
+              40,
+              3
+            ],
+            [
+              50,
+              4
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 2.33-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Modern Japanese 2D television anime, crisp delicate ink outlines and flat cel colors. A still close-up of a slender relaxed empty right hand extended from a navy blue uniform sleeve and a white cuff at the left side of the picture. She slowly draws her empty hand BACK toward the LOWER LEFT corner by bending the elbow and relaxing her wrist. The fingers gently curl down as her hand comes to rest beside her waist in the bottom left. Clean shapes, hard cel shadow on the wrist. Locked camera, very soft sunlit railway station in the background. A single uninterrupted motion.\noverall_soundscape: A short soft rustle of fabric. Gentle outdoor air.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/hand-back.png": "d5127bc708a542213740ca26b6432659129a51a921bfd112609e92442973655c",
+    "inputs/S02-away.png": "afbded41008cb16568cc1be752f4b26081fdb62b4e61dac9aba5052485f710f3",
+    "inputs/S02-end.png": "df4554bee3ff6219963d977cfdc29a85775636c38dfbe7869ae57d3d723ad45e",
+    "results/S05/v001/take.mp4": "eb881c96cd71a906ccdc54fd88aea2df28e6120f6437c7a2c7c27b10ac2f00b4",
+    "results/S05/v001/review.json": "54857546b31d967e18f0ae3169ff6167bf2fa8e0f21efcba4040298d087486c2"
+  }
+}

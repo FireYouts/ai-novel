@@ -1,0 +1,56 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "version": "v006",
+      "use": [
+        0,
+        48
+      ],
+      "input_hash": "13e27e2b580dc39541e981f74231d23ce3c9046f79c2760c1d7a18bb65971ae8",
+      "sha256": "f4b90ec350533b950ff6256c1d9baf419a38d7e3816a0d21cac13045f21d4af8",
+      "review_hash": "408e4fcac9a1b23da1450282d8e91fb7a5df14aa53065a95e1f78d259c85e21c"
+    },
+    {
+      "id": "S02",
+      "version": "v002",
+      "use": [
+        0,
+        35
+      ],
+      "input_hash": "8fde5eae7793c54885bf187c294a0598f019699abb72916f00ff37fb2a40eb30",
+      "sha256": "0bb578fdad56f6ae842b67a1e9d967c40670be0fec1e9c6378a5c03bd6073b8b",
+      "review_hash": "56e9645c6bc2cfbeefe1ba7a8c0ee2040cd4014602074d35a64aff17803d90c6"
+    },
+    {
+      "id": "S03",
+      "version": "v002",
+      "use": [
+        0,
+        32
+      ],
+      "input_hash": "8bee7923b6c6a456d762537d7cc3c48fcd72dd73fc3d469768f9b6ebd9272a5d",
+      "sha256": "260a2fc8df4a52ffe6620e8860bde33d22d75aa76e68aff46aa45beb020f0e11",
+      "review_hash": "ff0ef2cbb1cfbac4c3931044ad0f8ddaa684f6c8b718858ef151f868a328f2e0"
+    },
+    {
+      "id": "S04",
+      "version": "v002",
+      "use": [
+        2,
+        42
+      ],
+      "input_hash": "c4a3d1a19c6cf2617989ef3bdc6d2a458e1e62e42999202501edb332dacf0e2c",
+      "sha256": "225b5e66acc76cb53e33443a0b67c8e8f2bd1b758b05d4594ec4e5abb2132686",
+      "review_hash": "cbe867d525a3c548b7ea84b8135a8bbacad5ebb07568fd6adfcb5554786d4234"
+    }
+  ],
+  "board_hash": "75cae3d7ed809ca2e80119f00730d71ecec4e1a68bc4bc2a2dff3bebe9fa1791",
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/audio/mix-v1/mix.wav",
+    "source": "本站台原创拟音和空间声，IndexTTS 2 离线 D01，使用微软系统合成底稿。参数见同目录 cues.json。",
+    "sha256": "73475f3708d26b5b0c42bf877e279867a2c92f0d378de5e3dfbc6dc5b57f4194"
+  },
+  "frames": 155
+}
