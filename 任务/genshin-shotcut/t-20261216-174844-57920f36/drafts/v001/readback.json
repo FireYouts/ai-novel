@@ -1,0 +1,855 @@
+{
+  "path": "E:\\AI\\ai-novel\\任务\\genshin-shotcut\\t-20261216-174844-57920f36\\drafts\\v001\\Shotcut-79a7a50d4d25.mlt",
+  "revision": "e98b82bd6163c9bb777d20d4ef93627875e6b6d1e2bd20344b44ec2428b53723",
+  "shotcut_editable": true,
+  "profile": {
+    "description": "1920x1080 60.000 fps",
+    "width": "1920",
+    "height": "1080",
+    "progressive": "1",
+    "sample_aspect_num": "1",
+    "sample_aspect_den": "1",
+    "display_aspect_num": "16",
+    "display_aspect_den": "9",
+    "frame_rate_num": "60",
+    "frame_rate_den": "1",
+    "colorspace": "709",
+    "fps": 60.0
+  },
+  "color_workflow": {
+    "processing_mode": "Native8Cpu",
+    "color_transfer": null,
+    "colorspace": "709",
+    "dynamic_range": "sdr"
+  },
+  "notes": "",
+  "duration_frames": 1898,
+  "tracks": [
+    {
+      "track_id": "playlist_v1",
+      "name": "V1",
+      "kind": "video",
+      "xml_index": 1,
+      "duration_frames": 1898,
+      "properties": {
+        "shotcut:video": "1",
+        "shotcut:name": "V1",
+        "hide": "2"
+      },
+      "filters": [],
+      "items": [
+        {
+          "item_index": 0,
+          "item_ref": "item:2fe17535ab771e5cab1bdab5",
+          "type": "clip",
+          "start_frame": 0,
+          "duration_frames": 145,
+          "end_frame": 144,
+          "producer_id": "producer_8c624ffdb2af",
+          "in_frame": 9043,
+          "out_frame": 9187,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+          "caption": "冰蝶发饰，向光侧转",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_416a907b755c",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "224",
+                "top": "104",
+                "right": "32",
+                "bottom": "40"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 1,
+          "item_ref": "item:375130d858a559f92a6d7944",
+          "type": "clip",
+          "start_frame": 145,
+          "duration_frames": 143,
+          "end_frame": 287,
+          "producer_id": "producer_9e24cc6ef01c",
+          "in_frame": 9450,
+          "out_frame": 9592,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+          "caption": "低眸凝视",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_16057574a244",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "384",
+                "top": "108",
+                "right": "0",
+                "bottom": "108"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 2,
+          "item_ref": "item:e2a46f21c141d49711a4b660",
+          "type": "clip",
+          "start_frame": 288,
+          "duration_frames": 138,
+          "end_frame": 425,
+          "producer_id": "producer_9148977f8d66",
+          "in_frame": 9603,
+          "out_frame": 9740,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+          "caption": "手心相触",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_02963277cd28",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "160",
+                "top": "108",
+                "right": "160",
+                "bottom": "72"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 3,
+          "item_ref": "item:4ca1342c3bff5b2c715a558e",
+          "type": "clip",
+          "start_frame": 426,
+          "duration_frames": 122,
+          "end_frame": 547,
+          "producer_id": "producer_57e22d02b539",
+          "in_frame": 11454,
+          "out_frame": 11575,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "加冕",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_47acbe788581",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 4,
+          "item_ref": "item:f40be94257440ee39d545b85",
+          "type": "clip",
+          "start_frame": 548,
+          "duration_frames": 54,
+          "end_frame": 601,
+          "producer_id": "producer_fac609a5044d",
+          "in_frame": 11624,
+          "out_frame": 11677,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "回眸亮眼",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_cd510481c7fd",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 5,
+          "item_ref": "item:b6265d59c1ce6d9b7e06c3c7",
+          "type": "clip",
+          "start_frame": 602,
+          "duration_frames": 132,
+          "end_frame": 733,
+          "producer_id": "producer_95f6a6f7624e",
+          "in_frame": 11678,
+          "out_frame": 11809,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "冰花散开",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_8b8d45a469ea",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "260",
+                "top": "0",
+                "right": "220",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 6,
+          "item_ref": "item:a00a511255ec8febc10c3091",
+          "type": "clip",
+          "start_frame": 734,
+          "duration_frames": 248,
+          "end_frame": 981,
+          "producer_id": "producer_e487f3b6d930",
+          "in_frame": 11810,
+          "out_frame": 12057,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "旋身俯拍",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_92884bef216d",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 7,
+          "item_ref": "item:d2c2284fd37f476d90a640d3",
+          "type": "clip",
+          "start_frame": 982,
+          "duration_frames": 112,
+          "end_frame": 1093,
+          "producer_id": "producer_dbf6f894cb38",
+          "in_frame": 12058,
+          "out_frame": 12169,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "足尖破冰",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_2bdfb212bc1a",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 8,
+          "item_ref": "item:dea471181b1d39c227a6efda",
+          "type": "clip",
+          "start_frame": 1094,
+          "duration_frames": 180,
+          "end_frame": 1273,
+          "producer_id": "producer_7b1c055279b9",
+          "in_frame": 12170,
+          "out_frame": 12349,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "星海收势",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_e5a4a3dc5351",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 9,
+          "item_ref": "item:9883873f2427825215bb52b0",
+          "type": "clip",
+          "start_frame": 1274,
+          "duration_frames": 182,
+          "end_frame": 1455,
+          "producer_id": "producer_7fb034168f69",
+          "in_frame": 12350,
+          "out_frame": 12531,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "心口冰光转暗",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_e56abaa37fe2",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 10,
+          "item_ref": "item:efbdd37d099e03191c109215",
+          "type": "clip",
+          "start_frame": 1456,
+          "duration_frames": 104,
+          "end_frame": 1559,
+          "producer_id": "producer_fc3284793e80",
+          "in_frame": 12580,
+          "out_frame": 12683,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "冰环展开",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_3679c77e06c2",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 11,
+          "item_ref": "item:c083adf4893e30346a146e08",
+          "type": "clip",
+          "start_frame": 1560,
+          "duration_frames": 114,
+          "end_frame": 1673,
+          "producer_id": "producer_b99d9e8f8b23",
+          "in_frame": 13754,
+          "out_frame": 13867,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "棱镜里睁眼",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_2c106f265524",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 12,
+          "item_ref": "item:613ca97c6ea8f44516628f4d",
+          "type": "clip",
+          "start_frame": 1674,
+          "duration_frames": 74,
+          "end_frame": 1747,
+          "producer_id": "producer_16cde4adefcb",
+          "in_frame": 13868,
+          "out_frame": 13941,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+          "caption": "光中加冕",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_af1a6f2de797",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "240",
+                "top": "0",
+                "right": "240",
+                "bottom": "0"
+              }
+            }
+          ]
+        },
+        {
+          "item_index": 13,
+          "item_ref": "item:ca4b9581fc999863e4d0c240",
+          "type": "clip",
+          "start_frame": 1748,
+          "duration_frames": 150,
+          "end_frame": 1897,
+          "producer_id": "producer_f5786aee5ead",
+          "in_frame": 11948,
+          "out_frame": 12097,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+          "caption": "尾响中抬眼",
+          "filters": [
+            {
+              "filter_index": 0,
+              "filter_id": "filter_443ca2fda8d7",
+              "service": "crop",
+              "shotcut_filter": null,
+              "enabled": true,
+              "properties": {
+                "mlt_service": "crop",
+                "left": "192",
+                "top": "96",
+                "right": "192",
+                "bottom": "120"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track_id": "playlist_b459b01e7707",
+      "name": "A1",
+      "kind": "audio",
+      "xml_index": 2,
+      "duration_frames": 1898,
+      "properties": {
+        "shotcut:audio": "1",
+        "shotcut:name": "A1",
+        "hide": "1"
+      },
+      "filters": [],
+      "items": [
+        {
+          "item_index": 0,
+          "item_ref": "item:c37cc6a5b6b55dbd29857970",
+          "type": "clip",
+          "start_frame": 0,
+          "duration_frames": 1898,
+          "end_frame": 1897,
+          "producer_id": "producer_0a2cb5386944",
+          "in_frame": 0,
+          "out_frame": 1897,
+          "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/drafts/v001/尾段配乐.flac",
+          "caption": "音乐",
+          "filters": []
+        }
+      ]
+    }
+  ],
+  "filters": [],
+  "links": [],
+  "markers": [
+    {
+      "marker_id": "0",
+      "text": "发饰入画",
+      "start_frame": 4,
+      "end_frame": 4,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "1",
+      "text": "眼神落向画外",
+      "start_frame": 150,
+      "end_frame": 150,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "2",
+      "text": "冰手迎接",
+      "start_frame": 296,
+      "end_frame": 296,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "3",
+      "text": "加冕",
+      "start_frame": 445,
+      "end_frame": 445,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "4",
+      "text": "交替落冠",
+      "start_frame": 516,
+      "end_frame": 516,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "5",
+      "text": "回眸露瞳",
+      "start_frame": 579,
+      "end_frame": 579,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "6",
+      "text": "花瓣过画",
+      "start_frame": 726,
+      "end_frame": 726,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "7",
+      "text": "旋身",
+      "start_frame": 872,
+      "end_frame": 872,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "8",
+      "text": "冰面亮起",
+      "start_frame": 1020,
+      "end_frame": 1020,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "9",
+      "text": "星海",
+      "start_frame": 1165,
+      "end_frame": 1165,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "10",
+      "text": "胸前凝光",
+      "start_frame": 1311,
+      "end_frame": 1311,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "11",
+      "text": "折光中回望",
+      "start_frame": 1557,
+      "end_frame": 1557,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "12",
+      "text": "迎光展开",
+      "start_frame": 1667,
+      "end_frame": 1667,
+      "color": "#00A0FF"
+    },
+    {
+      "marker_id": "13",
+      "text": "尾响切回近景",
+      "start_frame": 1748,
+      "end_frame": 1748,
+      "color": "#00A0FF"
+    }
+  ],
+  "subtitles": [],
+  "resources": [
+    {
+      "reference_id": "producer_8c624ffdb2af:resource",
+      "owner_id": "producer_8c624ffdb2af",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\fa49ab21277e1d74\\《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "exists": true,
+      "shotcut_hash": "5acd02914b9af101080ea675e516bd3f",
+      "expected_media": {
+        "duration_seconds": 289.48333333333335,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_9e24cc6ef01c:resource",
+      "owner_id": "producer_9e24cc6ef01c",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\fa49ab21277e1d74\\《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "exists": true,
+      "shotcut_hash": "5acd02914b9af101080ea675e516bd3f",
+      "expected_media": {
+        "duration_seconds": 289.48333333333335,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_9148977f8d66:resource",
+      "owner_id": "producer_9148977f8d66",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\fa49ab21277e1d74\\《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "exists": true,
+      "shotcut_hash": "5acd02914b9af101080ea675e516bd3f",
+      "expected_media": {
+        "duration_seconds": 289.48333333333335,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_57e22d02b539:resource",
+      "owner_id": "producer_57e22d02b539",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_fac609a5044d:resource",
+      "owner_id": "producer_fac609a5044d",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_95f6a6f7624e:resource",
+      "owner_id": "producer_95f6a6f7624e",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_e487f3b6d930:resource",
+      "owner_id": "producer_e487f3b6d930",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_dbf6f894cb38:resource",
+      "owner_id": "producer_dbf6f894cb38",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_7b1c055279b9:resource",
+      "owner_id": "producer_7b1c055279b9",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_7fb034168f69:resource",
+      "owner_id": "producer_7fb034168f69",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_fc3284793e80:resource",
+      "owner_id": "producer_fc3284793e80",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_b99d9e8f8b23:resource",
+      "owner_id": "producer_b99d9e8f8b23",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_16cde4adefcb:resource",
+      "owner_id": "producer_16cde4adefcb",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\8141db22ca12ab53\\《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4",
+      "exists": true,
+      "shotcut_hash": "6e594e2a605dd5d1d60d0b5438430934",
+      "expected_media": {
+        "duration_seconds": 246.16666666666666,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_f5786aee5ead:resource",
+      "owner_id": "producer_f5786aee5ead",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\inputs\\fa49ab21277e1d74\\《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4",
+      "exists": true,
+      "shotcut_hash": "5acd02914b9af101080ea675e516bd3f",
+      "expected_media": {
+        "duration_seconds": 289.48333333333335,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "reference_id": "producer_0a2cb5386944:resource",
+      "owner_id": "producer_0a2cb5386944",
+      "owner_tag": "producer",
+      "property": "resource",
+      "resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/drafts/v001/尾段配乐.flac",
+      "decoded_resource": "E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/drafts/v001/尾段配乐.flac",
+      "resolved_path": "E:\\AI\\ai-novel\\任务\\genshin-funk\\t-20261216-135314-745de29e\\drafts\\v001\\尾段配乐.flac",
+      "exists": true,
+      "shotcut_hash": "aa0424ce069d90b6fa2b3c7bf47162ef",
+      "expected_media": {
+        "duration_seconds": 31.633333333333333,
+        "width": null,
+        "height": null
+      }
+    }
+  ],
+  "network_resources": [],
+  "missing_resources": [],
+  "counts": {
+    "producer": 16,
+    "chain": 0,
+    "playlist": 3,
+    "tractor": 1,
+    "filter": 14,
+    "transition": 3,
+    "link": 0
+  },
+  "pagination": {
+    "detail": "full",
+    "offset": 0,
+    "limit": 500,
+    "totals": {
+      "items": 15,
+      "tracks": 2,
+      "filters": 0,
+      "links": 0,
+      "markers": 14,
+      "subtitles": 0,
+      "resources": 15,
+      "network_resources": 0,
+      "missing_resources": 0
+    },
+    "next_offset": null,
+    "track_id": null,
+    "in_frame": null,
+    "out_frame": null
+  }
+}

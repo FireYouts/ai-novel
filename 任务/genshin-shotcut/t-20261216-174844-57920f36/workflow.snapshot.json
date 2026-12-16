@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "revision": "3.1",
+  "id": "genshin-shotcut",
+  "title": "原神 · Funk A 版 · Shotcut MCP",
+  "description": "原神 Funk A 版，使用 Shotcut MCP 创建、试剪、回读和导出可编辑的 MLT 工程。",
+  "work_binding": "none",
+  "skills": [
+    "genshin-shotcut-edit"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "登记版本与素材",
+      "dependencies": [],
+      "completion": "独立登记 Shotcut MCP 任务、角色造型、画风、指定音源和授权片源。明确停止点与可用环境。"
+    },
+    {
+      "id": "music",
+      "title": "原速听歌定乐句",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "标出原曲秒、重音、跨拍动作和尾响，区分实听与机器候选。只有音乐时可交选段与缺镜清单。"
+    },
+    {
+      "id": "footage",
+      "title": "按形态核准原片",
+      "dependencies": [
+        "music"
+      ],
+      "completion": "逐段查二维、过场、实机、服装、元素光和界面，记录可用连续帧区间和前后余量。"
+    },
+    {
+      "id": "connect",
+      "title": "连接 Shotcut MCP",
+      "dependencies": [
+        "footage"
+      ],
+      "completion": "验证本机 MCP、Shotcut 和 MLT 版本，核准输入素材与项目帧率。"
+    },
+    {
+      "id": "assembly",
+      "title": "用 Shotcut MCP 组接",
+      "dependencies": [
+        "connect"
+      ],
+      "completion": "创建独立 .mlt 工程。按原速源帧组接主轨，检查配乐、取景与事件标记。"
+    },
+    {
+      "id": "pilot",
+      "title": "同声试剪",
+      "dependencies": [
+        "assembly"
+      ],
+      "completion": "连前后镜原速听看，按需比留镜和切镜，记录选用依据。"
+    },
+    {
+      "id": "edit",
+      "title": "锁定原速剪辑",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "核准源帧、取景、切点、动作与音乐，保存 edit.json、cut.json、frames.csv。"
+    },
+    {
+      "id": "mix",
+      "title": "复听选用混音",
+      "dependencies": [
+        "edit"
+      ],
+      "completion": "保留原曲人声、尾响和所用分轨，比较元素声开关。混音映射有变另存锁表。"
+    },
+    {
+      "id": "conform",
+      "title": "回读并导出 Shotcut 工程",
+      "dependencies": [
+        "mix"
+      ],
+      "completion": "用 MCP 重新读取磁盘工程，与锁表核对轨道、源片、时间、裁切和标记。由 Shotcut MLT 渲染并验证输出。"
+    },
+    {
+      "id": "review",
+      "title": "逐镜声画复核",
+      "dependencies": [
+        "conform"
+      ],
+      "completion": "核验成片，先独立听看再复查逐镜样本、动作和音轨，补查遗漏并复验返修。"
+    },
+    {
+      "id": "package",
+      "title": "封面与标题",
+      "dependencies": [
+        "review"
+      ],
+      "completion": "从选用版回查来源帧、形态和缩图，保留标题出处、署名与选择。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付与复盘",
+      "dependencies": [
+        "package"
+      ],
+      "completion": "保存成片、版本、来源、核心工具凭据、复现方法与未决项，仅作本地发布准备。"
+    }
+  ],
+  "run_notes": [
+    "读取 .agents/skills/genshin-shotcut-edit/SKILL.md 和 docs/原神Funk双版本.md。沿用任务快照，跳过无 intake 的维护任务。",
+    "按作者指定范围执行。缺少核心依赖时保留可验证的上游成果，标明等待项，禁止将模拟或替代结果登记为该引擎的成片。"
+  ]
+}

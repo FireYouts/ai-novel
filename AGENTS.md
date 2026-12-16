@@ -18,8 +18,8 @@
 | 小说改编漫剧、切集或诊断已有剧本 | `scenarios/manju/` |
 | 《绝区零》剧情动画短视频，从角色创意或批准稿到分镜、配音、试拍、成片和返修 | [动画短视频](scenarios/zzz-shorts/workflow.json) · [统一技能](.agents/skills/zzz-animation-shorts/SKILL.md) |
 | 指定音乐制作《绝区零》放克二创、角色 GMV，续剪、返修、混音或配套封面标题 | [绝区零放克短片](scenarios/zzz-funk/workflow.json) · [项目技能](.agents/skills/zzz-funk-edit/SKILL.md) |
-| 明确指定 MotionUI、Premiere Pro 或 PR 版的《原神》Funk 新剪或返修 | [原神 MotionUI 版](scenarios/genshin-motionui/workflow.json) · [项目技能](.agents/skills/genshin-motionui-edit/SKILL.md) |
-| 明确指定 DIRECT-Claw 的《原神》Funk 新剪或返修 | [原神 DIRECT-Claw 版](scenarios/genshin-direct-claw/workflow.json) · [项目技能](.agents/skills/genshin-direct-claw-edit/SKILL.md) |
+| 《原神》Funk A 版、Shotcut 精剪或返修 | [原神 Shotcut A 版](scenarios/genshin-shotcut/workflow.json) · [项目技能](.agents/skills/genshin-shotcut-edit/SKILL.md) |
+| 《原神》Funk B 版或 DIRECT-Claw 新剪或返修 | [原神 DIRECT-Claw 版](scenarios/genshin-direct-claw/workflow.json) · [项目技能](.agents/skills/genshin-direct-claw-edit/SKILL.md) |
 | 指定音乐制作《原神》Funk、Phonk、放克卡点短片或角色 GMV，续剪、返修、混音或配套封面标题 | [原神放克短片](scenarios/genshin-funk/workflow.json) · [项目技能](.agents/skills/genshin-funk-edit/SKILL.md) |
 | 已有剧本转 AI 分镜、人物三视图、场景资产或 Seedance 提示词 | `scenarios/storyboard/` |
 | 已有镜头表和选用资产，实际生成、返修并验收每镜关键帧 | `scenarios/storyboard-keyframes/` |
@@ -29,7 +29,7 @@
 
 ## 登记和续做
 
-- [原神 Funk 两个独立新版](docs/原神Funk双版本.md)各自使用 V3.0。指定引擎的新剪或其任务 ID 优先进入对应场景，续做按快照，跳过没有 intake 的维护任务。只说“原神新版”且无法从上下文判定时请作者选择。两个版本都要时分开建项，未指定新版时仍沿用下方 V2.2。
+- [原神 Funk 两个独立新版](docs/原神Funk双版本.md)的 A 版使用 Shotcut MCP V3.1，B 版使用 DIRECT-Claw V3.0。历史 genshin-motionui 任务保留原快照，转入新 A 版时另建任务。指定引擎的新剪或其任务 ID 优先进入对应场景，续做按快照，跳过没有 intake 的维护任务。只说“原神新版”且无法从上下文判定时请作者选择。两个版本都要时分开建项，未指定新版时仍沿用下方 V2.2。
 
 - 《绝区零》剧情短片按[动画制作指南](docs/绝区零动画短视频.md)进入。只写剧本按 write-zzz-shorts 交稿。制片用 zzz-animation-shorts 接续 produce-cn-shorts，已有定稿不重写。续做只查 zzz-shorts 中含 intake 的任务。指定音乐剪辑 GMV 仍走 zzz-funk。
 

@@ -1,0 +1,41 @@
+{
+  "errors": [],
+  "warnings": [],
+  "decoded": true,
+  "video": {
+    "codec": "h264",
+    "frames": 1898,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "pix_fmt": "yuv420p",
+    "sample_aspect_ratio": "1:1",
+    "rotation": 0,
+    "start_s": 0.0,
+    "end_s": 31.6333333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0
+  },
+  "audio": {
+    "codec": "aac",
+    "frames": 1483,
+    "sample_rate": 48000,
+    "channels": 2,
+    "start_s": 0.0,
+    "end_s": 31.6373333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0,
+    "mono_lufs": -15.7,
+    "mono_true_peak_dbtp": -5.4,
+    "mono_silent": false,
+    "integrated_lufs": -12.3,
+    "true_peak_dbtp": -5.0,
+    "silent": false
+  },
+  "av_start_ms": 0.0,
+  "av_end_ms": 4.0,
+  "file": "任务/genshin-shotcut/t-20261216-174844-57920f36/exports/v001/master.mp4",
+  "sha256": "2fa5dd69173814b0c1f4d0ae215c94a065309b60a2a44baff1f1602028f71561",
+  "signature": "79a7a50d4d25757ceb379ba0bbffec2f476b12abc61dca2ac63f35e20211c59e",
+  "external": true
+}

@@ -1,6 +1,6 @@
 ---
 name: genshin-motionui-edit
-description: 作者指定 MotionUI、Premiere Pro 或 PR 版时，用 Codex 在 Premiere 中剪辑和返修《原神》Funk 角色短片。未指定引擎的原神混剪沿用原入口。
+description: 仅用于已登记的原神 MotionUI 与 Premiere Pro 历史任务。A 版新剪走 genshin-shotcut-edit。
 ---
 
 # 原神 Funk · MotionUI + Premiere Pro

@@ -1,0 +1,389 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mlt LC_NUMERIC="C" version="7.41.0" title="Shotcut version 26.8.1" producer="tractor0" root="E:/AI/GenshinFunkRuntime">
+  <profile description="1920x1080 60.000 fps" width="1920" height="1080" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="60" frame_rate_den="1" colorspace="709" />
+  <producer id="black" in="0" out="1897">
+    <property name="length">1898</property>
+    <property name="eof">pause</property>
+    <property name="resource">0</property>
+    <property name="mlt_service">color</property>
+    <property name="mlt_image_format">rgba</property>
+    <property name="set.test_audio">0</property>
+  </producer>
+  <producer id="producer_252d7b6cb540" in="0" out="17368">
+    <property name="length">17369</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">冰蝶发饰，向光侧转</property>
+    <property name="shotcut:hash">5acd02914b9af101080ea675e516bd3f</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_baa54d229f48">
+      <property name="mlt_service">crop</property>
+      <property name="left">224</property>
+      <property name="top">104</property>
+      <property name="right">32</property>
+      <property name="bottom">40</property>
+    </filter>
+  </producer>
+  <producer id="producer_06c16481b10b" in="0" out="17368">
+    <property name="length">17369</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">低眸凝视</property>
+    <property name="shotcut:hash">5acd02914b9af101080ea675e516bd3f</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_49e4dea1c0f4">
+      <property name="mlt_service">crop</property>
+      <property name="left">384</property>
+      <property name="top">108</property>
+      <property name="right">0</property>
+      <property name="bottom">108</property>
+    </filter>
+  </producer>
+  <producer id="producer_8ec6eec0ae33" in="0" out="17368">
+    <property name="length">17369</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/fa49ab21277e1d74/《原神》安娜丝塔夏角色PV——「一夜安眠」 - P1 《原神》安娜丝塔夏角色PV——「一夜安眠」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">手心相触</property>
+    <property name="shotcut:hash">5acd02914b9af101080ea675e516bd3f</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_cee2ec20153e">
+      <property name="mlt_service">crop</property>
+      <property name="left">160</property>
+      <property name="top">108</property>
+      <property name="right">160</property>
+      <property name="bottom">72</property>
+    </filter>
+  </producer>
+  <producer id="producer_fad0e68af11d" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">加冕</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_19c59afe6601">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_d39beae67425" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">回眸亮眼</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_62939c7528e7">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_9689ae4760b1" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">冰花散开</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_10201a641e31">
+      <property name="mlt_service">crop</property>
+      <property name="left">260</property>
+      <property name="top">0</property>
+      <property name="right">220</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_4280f8195ea2" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">旋身俯拍</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_a08cdd2cdb8c">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_3343d0bb7c4d" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">足尖破冰</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_0bde009016cc">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_448ac1afcd78" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">星海收势</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_d12c9dec2032">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_a5fc3df4d885" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">心口冰光转暗</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_f0977239a5a3">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_5a1119281404" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">冰环展开</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_7fd5c31c8739">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_9bcea6076ce5" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">棱镜里睁眼</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_38500aeb0aef">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_3f17d3d03abe" in="0" out="14769">
+    <property name="length">14770</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/inputs/8141db22ca12ab53/《原神》角色预告-「安娜丝塔夏_破晓」 - P1 《原神》角色预告-「安娜丝塔夏_破晓」.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">光中加冕</property>
+    <property name="shotcut:hash">6e594e2a605dd5d1d60d0b5438430934</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_34e0b02c6c16">
+      <property name="mlt_service">crop</property>
+      <property name="left">240</property>
+      <property name="top">0</property>
+      <property name="right">240</property>
+      <property name="bottom">0</property>
+    </filter>
+  </producer>
+  <producer id="producer_ee3ea026d7d7" in="0" out="1897">
+    <property name="length">1898</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-funk/t-20261216-135314-745de29e/drafts/v001/尾段配乐.flac</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">音乐</property>
+    <property name="shotcut:hash">aa0424ce069d90b6fa2b3c7bf47162ef</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="0" out="1897" />
+  </playlist>
+  <playlist id="playlist_v1">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1</property>
+    <property name="hide">2</property>
+    <entry producer="producer_252d7b6cb540" in="9043" out="9187" />
+    <entry producer="producer_06c16481b10b" in="9450" out="9592" />
+    <entry producer="producer_8ec6eec0ae33" in="9603" out="9740" />
+    <entry producer="producer_fad0e68af11d" in="11454" out="11575" />
+    <entry producer="producer_d39beae67425" in="11624" out="11677" />
+    <entry producer="producer_9689ae4760b1" in="11678" out="11809" />
+    <entry producer="producer_4280f8195ea2" in="11810" out="12057" />
+    <entry producer="producer_3343d0bb7c4d" in="12058" out="12169" />
+    <entry producer="producer_448ac1afcd78" in="12170" out="12349" />
+    <entry producer="producer_a5fc3df4d885" in="12350" out="12531" />
+    <entry producer="producer_5a1119281404" in="12580" out="12683" />
+    <entry producer="producer_9bcea6076ce5" in="13754" out="13867" />
+    <entry producer="producer_3f17d3d03abe" in="13868" out="14091" />
+  </playlist>
+  <playlist id="playlist_b76ce81ebc48">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">A1</property>
+    <property name="hide">1</property>
+    <entry producer="producer_ee3ea026d7d7" in="0" out="1897" />
+  </playlist>
+  <tractor id="tractor0" in="0" out="1897">
+    <property name="shotcut">1</property>
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:processingMode">Native8Cpu</property>
+    <property name="shotcut:projectNote" />
+    <properties name="shotcut:markers">
+      <properties name="0">
+        <property name="text">发饰入画</property>
+        <property name="start">00:00:00.067</property>
+        <property name="end">00:00:00.067</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="1">
+        <property name="text">眼神落向画外</property>
+        <property name="start">00:00:02.500</property>
+        <property name="end">00:00:02.500</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="2">
+        <property name="text">冰手迎接</property>
+        <property name="start">00:00:04.933</property>
+        <property name="end">00:00:04.933</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="3">
+        <property name="text">加冕</property>
+        <property name="start">00:00:07.417</property>
+        <property name="end">00:00:07.417</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="4">
+        <property name="text">交替落冠</property>
+        <property name="start">00:00:08.600</property>
+        <property name="end">00:00:08.600</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="5">
+        <property name="text">回眸露瞳</property>
+        <property name="start">00:00:09.650</property>
+        <property name="end">00:00:09.650</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="6">
+        <property name="text">花瓣过画</property>
+        <property name="start">00:00:12.100</property>
+        <property name="end">00:00:12.100</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="7">
+        <property name="text">旋身</property>
+        <property name="start">00:00:14.533</property>
+        <property name="end">00:00:14.533</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="8">
+        <property name="text">冰面亮起</property>
+        <property name="start">00:00:17.000</property>
+        <property name="end">00:00:17.000</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="9">
+        <property name="text">星海</property>
+        <property name="start">00:00:19.417</property>
+        <property name="end">00:00:19.417</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="10">
+        <property name="text">胸前凝光</property>
+        <property name="start">00:00:21.850</property>
+        <property name="end">00:00:21.850</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="11">
+        <property name="text">折光中回望</property>
+        <property name="start">00:00:25.950</property>
+        <property name="end">00:00:25.950</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="12">
+        <property name="text">女皇定格</property>
+        <property name="start">00:00:27.783</property>
+        <property name="end">00:00:27.783</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="13">
+        <property name="text">尾音</property>
+        <property name="start">00:00:29.133</property>
+        <property name="end">00:00:29.133</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+    </properties>
+    <track producer="background" />
+    <track producer="playlist_v1" hide="audio" />
+    <track producer="playlist_b76ce81ebc48" />
+    <transition id="transition_bd5560751959">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="shotcut:mcpDefault">1</property>
+    </transition>
+    <transition id="transition_35fd5b89b962">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="threads">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="disable">1</property>
+      <property name="shotcut:mcpDefault">1</property>
+    </transition>
+    <transition id="transition_1e26daa40697">
+      <property name="a_track">0</property>
+      <property name="b_track">2</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="shotcut:mcpDefault">1</property>
+    </transition>
+  </tractor>
+</mlt>
