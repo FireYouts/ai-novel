@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "revision": "3.0",
+  "id": "genshin-motionui",
+  "title": "原神 MotionUI 工作流建设",
+  "description": "仅维护任务，不包含成片。",
+  "work_binding": "none",
+  "skills": [
+    "skill-creator",
+    "genshin-motionui-edit"
+  ],
+  "steps": [
+    {
+      "id": "build",
+      "title": "新增独立流程",
+      "dependencies": [],
+      "completion": "提供技能、可运行入口及核心接口。"
+    },
+    {
+      "id": "verify",
+      "title": "隔离测试和交付",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "验证新旧入口及外部依赖边界。"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "revision": "3.0",
+  "id": "genshin-motionui",
+  "title": "原神 · Funk MotionUI + Premiere Pro 版",
+  "description": "指定 MotionUI + Premiere Pro 的原神音乐混剪。只处理本场景任务。",
+  "work_binding": "none",
+  "skills": [
+    "genshin-motionui-edit"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "登记版本与素材",
+      "dependencies": [],
+      "completion": "独立登记 MotionUI + Premiere Pro 任务、角色造型、画风、指定音源和授权片源。明确停止点与可用环境。"
+    },
+    {
+      "id": "music",
+      "title": "原速听歌定乐句",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "标出原曲秒、重音、跨拍动作和尾响，区分实听与机器候选。只有音乐时可交选段与缺镜清单。"
+    },
+    {
+      "id": "footage",
+      "title": "按形态核准原片",
+      "dependencies": [
+        "music"
+      ],
+      "completion": "逐段查二维、过场、实机、服装、元素光和界面，记录可用连续帧区间和前后余量。"
+    },
+    {
+      "id": "connect",
+      "title": "连接 MotionUI 与 Premiere",
+      "dependencies": [
+        "footage"
+      ],
+      "completion": "读回活动工程、序列、分轨和片源帧率。确认操作目标，保留原工程。"
+    },
+    {
+      "id": "assembly",
+      "title": "用 MotionUI 组接",
+      "dependencies": [
+        "connect"
+      ],
+      "completion": "从草稿生成交接单，按实时工具能力新建序列，放置核准片段、原曲与独立事件标记。"
+    },
+    {
+      "id": "pilot",
+      "title": "同声试剪",
+      "dependencies": [
+        "assembly"
+      ],
+      "completion": "连前后镜原速听看，按需比留镜和切镜，记录选用依据。"
+    },
+    {
+      "id": "edit",
+      "title": "锁定原速剪辑",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "核准源帧、取景、切点、动作与音乐，保存 edit.json、cut.json、frames.csv。"
+    },
+    {
+      "id": "mix",
+      "title": "复听选用混音",
+      "dependencies": [
+        "edit"
+      ],
+      "completion": "保留原曲人声、尾响和所用分轨，比较元素声开关。混音映射有变另存锁表。"
+    },
+    {
+      "id": "conform",
+      "title": "比对 Premiere 序列并导出",
+      "dependencies": [
+        "mix"
+      ],
+      "completion": "从 MotionUI 读回实际片段和配乐入点，核对锁表后保留工程、序列名与外部母版。"
+    },
+    {
+      "id": "review",
+      "title": "逐镜声画复核",
+      "dependencies": [
+        "conform"
+      ],
+      "completion": "核验成片，先独立听看再复查逐镜样本、动作和音轨，补查遗漏并复验返修。"
+    },
+    {
+      "id": "package",
+      "title": "封面与标题",
+      "dependencies": [
+        "review"
+      ],
+      "completion": "从选用版回查来源帧、形态和缩图，保留标题出处、署名与选择。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付与复盘",
+      "dependencies": [
+        "package"
+      ],
+      "completion": "保存成片、版本、来源、核心工具凭据、复现方法与未决项，仅作本地发布准备。"
+    }
+  ],
+  "run_notes": [
+    "读取 .agents/skills/genshin-motionui-edit/SKILL.md 和 docs/原神Funk双版本.md。沿用任务快照，跳过无 intake 的维护任务。",
+    "按作者指定范围执行。缺少核心依赖时保留可验证的上游成果，标明等待项，禁止将模拟或替代结果登记为该引擎的成片。"
+  ]
+}
