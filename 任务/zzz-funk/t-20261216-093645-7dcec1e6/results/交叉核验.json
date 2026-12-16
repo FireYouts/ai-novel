@@ -1,0 +1,43 @@
+{
+  "picture": {
+    "matte_luma_delta": {
+      "n": 1869,
+      "mean": 0.0,
+      "max": 0.009,
+      "max_frame": 1458
+    },
+    "top_old": {
+      "n": 1869,
+      "mean": 0.871,
+      "max": 2.182,
+      "max_frame": 610
+    },
+    "bottom_new": {
+      "n": 1869,
+      "mean": 0.869,
+      "max": 2.198,
+      "max_frame": 610
+    },
+    "source": {
+      "n": 1837,
+      "mean": 5.08,
+      "max": 60.662,
+      "max_frame": 1451
+    },
+    "active_y": {
+      "n": 1869,
+      "mean": 114.92,
+      "max": 200.934,
+      "max_frame": 1651
+    }
+  },
+  "audio": {
+    "flac_sample_pairs": 1495200,
+    "peak_stem_residual": 1.1920928955078125e-07,
+    "aac_adts_sha256_both": "6db0e1a506ee72c3e8c322c1d442a633928c1ba575ce085bc7dc8017fb29905a",
+    "aac_offset_samples_first_last_10s": [
+      0,
+      0
+    ]
+  }
+}

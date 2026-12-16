@@ -1,0 +1,1965 @@
+{
+  "schema_version": 1,
+  "task": "t-20261216-093645-7dcec1e6",
+  "mode": "external-master",
+  "current": {
+    "version": "v003",
+    "file": "任务/zzz-funk/t-20261216-093645-7dcec1e6/exports/挽昼-逆光-V2重剪.mp4",
+    "sha256": "046fbef3b9b494c7cc30d76c6175b59b94d1cd425b4966613bfd91e69b2ae14b",
+    "signature": "6da64bf4cff85d0c228ab881a5ae18f11ac68e967eefc19101a0772c462a70ee",
+    "qc": "任务/zzz-funk/t-20261216-093645-7dcec1e6/drafts/v003/external-master-qc.json",
+    "fps": 60,
+    "frames": 1869,
+    "warnings": [
+      "第 21 镜 身后星光聚成一点 特效变速 0.817×，需复看",
+      "第 24 镜 蓝色拖尾掠过 特效变速 1.565×，需复看",
+      "第 35 镜 红影沿裂纹断开 特效变速 0.867×，需复看",
+      "第 39 镜 碎片飞散 特效变速 1.208×，需复看"
+    ]
+  },
+  "baseline": {
+    "version": "v001",
+    "file": "任务/storyboard-video/t-20261215-125232-d97945df/exports/挽昼-逆光-高燃反差版.mp4",
+    "sha256": "06b35d82e786f91551318942901ac52b01911405c8b6f067ee5d47a7e1a74b40",
+    "signature": "c8ec59c488c987a679a4d96fff9d64071d04ebb6a85090b98df539febba5a900",
+    "qc": "任务/zzz-funk/t-20261216-093645-7dcec1e6/drafts/v001/external-master-qc.json",
+    "fps": 60,
+    "frames": 1869,
+    "warnings": [
+      "第 17 镜 星光收束 特效变速 0.866×，需复看",
+      "第 20 镜 蓝焰横扫 特效变速 1.346×，需复看",
+      "第 21 镜 由蓝至红 特效变速 1.388×，需复看",
+      "第 22 镜 红潮 特效变速 1.542×，需复看",
+      "第 23 镜 两色相遇 特效变速 1.542×，需复看",
+      "第 30 镜 红影裂开 特效变速 0.945×，需复看",
+      "第 31 镜 蓝色剪影 特效变速 0.857×，需复看",
+      "第 34 镜 碎片散开 特效变速 1.208×，需复看"
+    ]
+  },
+  "windows": [
+    {
+      "frame": 0,
+      "at_s": 0.0,
+      "song_s": 74.975,
+      "shot": 1,
+      "title": "暗红 · 那些眼睛",
+      "src": "v1",
+      "source_frame": 6340,
+      "source_s": 211.3333333,
+      "beats": [
+        {
+          "frame": 0,
+          "song_s": 74.975,
+          "event": "首拍 · 红眼",
+          "action_frame": 0,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "开场",
+        "首拍 · 红眼"
+      ],
+      "baseline": {
+        "frame": 0,
+        "at_s": 0.0,
+        "song_s": 74.975,
+        "shot": 1,
+        "title": "战斗中的金瞳",
+        "src": "v1",
+        "source_frame": 7058,
+        "source_s": 235.2666667,
+        "beats": [],
+        "start_frame": 0,
+        "end_frame": 60,
+        "start_s": 0.0,
+        "end_s": 1.0,
+        "clip_anchor_s": 0.0
+      },
+      "start_frame": 0,
+      "end_frame": 60,
+      "start_s": 0.0,
+      "end_s": 1.0,
+      "clip_anchor_s": 0.0
+    },
+    {
+      "frame": 18,
+      "at_s": 0.3,
+      "song_s": 75.27499999999999,
+      "shot": 2,
+      "title": "冷蓝 · 目光穿过发丝",
+      "src": "v1",
+      "source_frame": 6772,
+      "source_s": 225.7333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 18,
+        "at_s": 0.3,
+        "song_s": 75.27499999999999,
+        "shot": 1,
+        "title": "战斗中的金瞳",
+        "src": "v1",
+        "source_frame": 7067,
+        "source_s": 235.5666667,
+        "beats": [],
+        "start_frame": 0,
+        "end_frame": 78,
+        "start_s": 0.0,
+        "end_s": 1.3,
+        "clip_anchor_s": 0.3
+      },
+      "start_frame": 0,
+      "end_frame": 78,
+      "start_s": 0.0,
+      "end_s": 1.3,
+      "clip_anchor_s": 0.3
+    },
+    {
+      "frame": 44,
+      "at_s": 0.7333333,
+      "song_s": 75.70833333333333,
+      "shot": 3,
+      "title": "晨光 · 暖色里睁眼",
+      "src": "v1",
+      "source_frame": 5016,
+      "source_s": 167.2,
+      "beats": [
+        {
+          "frame": 44,
+          "song_s": 75.708333,
+          "event": "切分 · 睁眼",
+          "action_frame": 50,
+          "offset_frames": 6,
+          "offset_ms": 100.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "切分 · 睁眼"
+      ],
+      "baseline": {
+        "frame": 44,
+        "at_s": 0.7333333,
+        "song_s": 75.70833333333333,
+        "shot": 2,
+        "title": "暖光，睁开蓝眼",
+        "src": "v1",
+        "source_frame": 5018,
+        "source_s": 167.2666667,
+        "beats": [],
+        "start_frame": 0,
+        "end_frame": 104,
+        "start_s": 0.0,
+        "end_s": 1.7333333,
+        "clip_anchor_s": 0.7333333
+      },
+      "start_frame": 0,
+      "end_frame": 104,
+      "start_s": 0.0,
+      "end_s": 1.7333333,
+      "clip_anchor_s": 0.7333333
+    },
+    {
+      "frame": 50,
+      "at_s": 0.8333333,
+      "song_s": 75.80833333333332,
+      "shot": 3,
+      "title": "晨光 · 暖色里睁眼",
+      "src": "v1",
+      "source_frame": 5019,
+      "source_s": 167.3,
+      "beats": [],
+      "labels": [
+        "动作 · 切分 · 睁眼"
+      ],
+      "baseline": {
+        "frame": 50,
+        "at_s": 0.8333333,
+        "song_s": 75.80833333333332,
+        "shot": 2,
+        "title": "暖光，睁开蓝眼",
+        "src": "v1",
+        "source_frame": 5021,
+        "source_s": 167.3666667,
+        "beats": [],
+        "start_frame": 0,
+        "end_frame": 110,
+        "start_s": 0.0,
+        "end_s": 1.8333333,
+        "clip_anchor_s": 0.8333333
+      },
+      "start_frame": 0,
+      "end_frame": 110,
+      "start_s": 0.0,
+      "end_s": 1.8333333,
+      "clip_anchor_s": 0.8333333
+    },
+    {
+      "frame": 78,
+      "at_s": 1.3,
+      "song_s": 76.27499999999999,
+      "shot": 4,
+      "title": "同伴俯身叫醒她",
+      "src": "v1",
+      "source_frame": 5051,
+      "source_s": 168.3666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 78,
+        "at_s": 1.3,
+        "song_s": 76.27499999999999,
+        "shot": 3,
+        "title": "同伴俯身",
+        "src": "v1",
+        "source_frame": 5049,
+        "source_s": 168.3,
+        "beats": [],
+        "start_frame": 18,
+        "end_frame": 138,
+        "start_s": 0.3,
+        "end_s": 2.3,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 18,
+      "end_frame": 138,
+      "start_s": 0.3,
+      "end_s": 2.3,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 106,
+      "at_s": 1.7666667,
+      "song_s": 76.74166666666666,
+      "shot": 5,
+      "title": "回身对上视线",
+      "src": "v1",
+      "source_frame": 5127,
+      "source_s": 170.9,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 106,
+        "at_s": 1.7666667,
+        "song_s": 76.74166666666666,
+        "shot": 4,
+        "title": "对视，转身",
+        "src": "v1",
+        "source_frame": 5118,
+        "source_s": 170.6,
+        "beats": [],
+        "start_frame": 46,
+        "end_frame": 166,
+        "start_s": 0.7666667,
+        "end_s": 2.7666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 46,
+      "end_frame": 166,
+      "start_s": 0.7666667,
+      "end_s": 2.7666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 156,
+      "at_s": 2.6,
+      "song_s": 77.57499999999999,
+      "shot": 6,
+      "title": "同伴牵住手把她拉出画面",
+      "src": "v1",
+      "source_frame": 5152,
+      "source_s": 171.7333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 156,
+        "at_s": 2.6,
+        "song_s": 77.57499999999999,
+        "shot": 5,
+        "title": "拉住手跑起来",
+        "src": "v1",
+        "source_frame": 5143,
+        "source_s": 171.4333333,
+        "beats": [],
+        "start_frame": 96,
+        "end_frame": 216,
+        "start_s": 1.6,
+        "end_s": 3.6,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 96,
+      "end_frame": 216,
+      "start_s": 1.6,
+      "end_s": 3.6,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 182,
+      "at_s": 3.0333333,
+      "song_s": 78.00833333333333,
+      "shot": 6,
+      "title": "同伴牵住手把她拉出画面",
+      "src": "v1",
+      "source_frame": 5165,
+      "source_s": 172.1666667,
+      "beats": [],
+      "labels": [
+        "动作 · 手套摩擦 · 牵住她"
+      ],
+      "baseline": {
+        "frame": 182,
+        "at_s": 3.0333333,
+        "song_s": 78.00833333333333,
+        "shot": 5,
+        "title": "拉住手跑起来",
+        "src": "v1",
+        "source_frame": 5156,
+        "source_s": 171.8666667,
+        "beats": [],
+        "start_frame": 122,
+        "end_frame": 242,
+        "start_s": 2.0333333,
+        "end_s": 4.0333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 122,
+      "end_frame": 242,
+      "start_s": 2.0333333,
+      "end_s": 4.0333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 186,
+      "at_s": 3.1,
+      "song_s": 78.07499999999999,
+      "shot": 6,
+      "title": "同伴牵住手把她拉出画面",
+      "src": "v1",
+      "source_frame": 5167,
+      "source_s": 172.2333333,
+      "beats": [
+        {
+          "frame": 186,
+          "song_s": 78.075,
+          "event": "手套摩擦 · 牵住她",
+          "action_frame": 182,
+          "offset_frames": -4,
+          "offset_ms": -66.667
+        }
+      ],
+      "labels": [
+        "手套摩擦 · 牵住她"
+      ],
+      "baseline": {
+        "frame": 186,
+        "at_s": 3.1,
+        "song_s": 78.07499999999999,
+        "shot": 5,
+        "title": "拉住手跑起来",
+        "src": "v1",
+        "source_frame": 5158,
+        "source_s": 171.9333333,
+        "beats": [],
+        "start_frame": 126,
+        "end_frame": 246,
+        "start_s": 2.1,
+        "end_s": 4.1,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 126,
+      "end_frame": 246,
+      "start_s": 2.1,
+      "end_s": 4.1,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 208,
+      "at_s": 3.4666667,
+      "song_s": 78.44166666666666,
+      "shot": 7,
+      "title": "广场 · 一道影子始终跟着她",
+      "src": "v1",
+      "source_frame": 5740,
+      "source_s": 191.3333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 208,
+        "at_s": 3.4666667,
+        "song_s": 78.44166666666666,
+        "shot": 5,
+        "title": "拉住手跑起来",
+        "src": "v1",
+        "source_frame": 5169,
+        "source_s": 172.3,
+        "beats": [],
+        "start_frame": 148,
+        "end_frame": 268,
+        "start_s": 2.4666667,
+        "end_s": 4.4666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 148,
+      "end_frame": 268,
+      "start_s": 2.4666667,
+      "end_s": 4.4666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 244,
+      "at_s": 4.0666667,
+      "song_s": 79.04166666666666,
+      "shot": 8,
+      "title": "人群擦肩，只有她没往前走",
+      "src": "v1",
+      "source_frame": 5822,
+      "source_s": 194.0666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 244,
+        "at_s": 4.0666667,
+        "song_s": 79.04166666666666,
+        "shot": 6,
+        "title": "身影由右往左掠过",
+        "src": "v1",
+        "source_frame": 5825,
+        "source_s": 194.1666667,
+        "beats": [],
+        "start_frame": 184,
+        "end_frame": 304,
+        "start_s": 3.0666667,
+        "end_s": 5.0666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 184,
+      "end_frame": 304,
+      "start_s": 3.0666667,
+      "end_s": 5.0666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 290,
+      "at_s": 4.8333333,
+      "song_s": 79.80833333333332,
+      "shot": 9,
+      "title": "脚步停在广场边",
+      "src": "v1",
+      "source_frame": 5897,
+      "source_s": 196.5666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 290,
+        "at_s": 4.8333333,
+        "song_s": 79.80833333333332,
+        "shot": 7,
+        "title": "她停在原地",
+        "src": "v1",
+        "source_frame": 5901,
+        "source_s": 196.7,
+        "beats": [],
+        "start_frame": 230,
+        "end_frame": 350,
+        "start_s": 3.8333333,
+        "end_s": 5.8333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 230,
+      "end_frame": 350,
+      "start_s": 3.8333333,
+      "end_s": 5.8333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 316,
+      "at_s": 5.2666667,
+      "song_s": 80.24166666666666,
+      "shot": 10,
+      "title": "两只先行，第三只追上",
+      "src": "v2",
+      "source_frame": 0,
+      "source_s": 0.0,
+      "beats": [
+        {
+          "frame": 316,
+          "song_s": 80.241667,
+          "event": "振翅",
+          "action_frame": 316,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "振翅"
+      ],
+      "baseline": {
+        "frame": 316,
+        "at_s": 5.2666667,
+        "song_s": 80.24166666666666,
+        "shot": 8,
+        "title": "两只先行，第三只追上",
+        "src": "v2",
+        "source_frame": 0,
+        "source_s": 0.0,
+        "beats": [],
+        "start_frame": 256,
+        "end_frame": 376,
+        "start_s": 4.2666667,
+        "end_s": 6.2666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 256,
+      "end_frame": 376,
+      "start_s": 4.2666667,
+      "end_s": 6.2666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 422,
+      "at_s": 7.0333333,
+      "song_s": 82.00833333333333,
+      "shot": 11,
+      "title": "回过头来，视线离开天空",
+      "src": "v1",
+      "source_frame": 6227,
+      "source_s": 207.5666667,
+      "beats": [
+        {
+          "frame": 422,
+          "song_s": 82.008333,
+          "event": "女声领入 · 回头",
+          "action_frame": 422,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "女声领入 · 回头"
+      ],
+      "baseline": {
+        "frame": 422,
+        "at_s": 7.0333333,
+        "song_s": 82.00833333333333,
+        "shot": 9,
+        "title": "红影逼近",
+        "src": "v1",
+        "source_frame": 6245,
+        "source_s": 208.1666667,
+        "beats": [],
+        "start_frame": 362,
+        "end_frame": 482,
+        "start_s": 6.0333333,
+        "end_s": 8.0333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 362,
+      "end_frame": 482,
+      "start_s": 6.0333333,
+      "end_s": 8.0333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 458,
+      "at_s": 7.6333333,
+      "song_s": 82.60833333333333,
+      "shot": 12,
+      "title": "红色影子跟了上来",
+      "src": "v1",
+      "source_frame": 6245,
+      "source_s": 208.1666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 458,
+        "at_s": 7.6333333,
+        "song_s": 82.60833333333333,
+        "shot": 10,
+        "title": "逆光回身",
+        "src": "v1",
+        "source_frame": 6617,
+        "source_s": 220.5666667,
+        "beats": [],
+        "start_frame": 398,
+        "end_frame": 518,
+        "start_s": 6.6333333,
+        "end_s": 8.6333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 398,
+      "end_frame": 518,
+      "start_s": 6.6333333,
+      "end_s": 8.6333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 480,
+      "at_s": 8.0,
+      "song_s": 82.975,
+      "shot": 13,
+      "title": "侧脸转向光源",
+      "src": "v1",
+      "source_frame": 6625,
+      "source_s": 220.8333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 480,
+        "at_s": 8.0,
+        "song_s": 82.975,
+        "shot": 10,
+        "title": "逆光回身",
+        "src": "v1",
+        "source_frame": 6628,
+        "source_s": 220.9333333,
+        "beats": [],
+        "start_frame": 420,
+        "end_frame": 540,
+        "start_s": 7.0,
+        "end_s": 9.0,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 420,
+      "end_frame": 540,
+      "start_s": 7.0,
+      "end_s": 9.0,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 522,
+      "at_s": 8.7,
+      "song_s": 83.675,
+      "shot": 14,
+      "title": "眼中一点青光",
+      "src": "v1",
+      "source_frame": 6646,
+      "source_s": 221.5333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 522,
+        "at_s": 8.7,
+        "song_s": 83.675,
+        "shot": 11,
+        "title": "瞳孔收紧",
+        "src": "v1",
+        "source_frame": 6649,
+        "source_s": 221.6333333,
+        "beats": [],
+        "start_frame": 462,
+        "end_frame": 582,
+        "start_s": 7.7,
+        "end_s": 9.7,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 462,
+      "end_frame": 582,
+      "start_s": 7.7,
+      "end_s": 9.7,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 546,
+      "at_s": 9.1,
+      "song_s": 84.07499999999999,
+      "shot": 15,
+      "title": "抬脚与踏地",
+      "src": "v1",
+      "source_frame": 6695,
+      "source_s": 223.1666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 546,
+        "at_s": 9.1,
+        "song_s": 84.07499999999999,
+        "shot": 12,
+        "title": "提步，踏地",
+        "src": "v1",
+        "source_frame": 6695,
+        "source_s": 223.1666667,
+        "beats": [],
+        "start_frame": 486,
+        "end_frame": 606,
+        "start_s": 8.1,
+        "end_s": 10.1,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 486,
+      "end_frame": 606,
+      "start_s": 8.1,
+      "end_s": 10.1,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 590,
+      "at_s": 9.8333333,
+      "song_s": 84.80833333333332,
+      "shot": 15,
+      "title": "抬脚与踏地",
+      "src": "v1",
+      "source_frame": 6717,
+      "source_s": 223.9,
+      "beats": [],
+      "labels": [
+        "动作 · 蓝光爆发 · 鞋底先落"
+      ],
+      "baseline": {
+        "frame": 590,
+        "at_s": 9.8333333,
+        "song_s": 84.80833333333332,
+        "shot": 12,
+        "title": "提步，踏地",
+        "src": "v1",
+        "source_frame": 6717,
+        "source_s": 223.9,
+        "beats": [],
+        "start_frame": 530,
+        "end_frame": 650,
+        "start_s": 8.8333333,
+        "end_s": 10.8333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 530,
+      "end_frame": 650,
+      "start_s": 8.8333333,
+      "end_s": 10.8333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 598,
+      "at_s": 9.9666667,
+      "song_s": 84.94166666666666,
+      "shot": 16,
+      "title": "蓝白光破开",
+      "src": "v1",
+      "source_frame": 6721,
+      "source_s": 224.0333333,
+      "beats": [
+        {
+          "frame": 598,
+          "song_s": 84.945,
+          "event": "蓝光爆发 · 鞋底先落",
+          "action_frame": 590,
+          "offset_frames": -8,
+          "offset_ms": -133.333
+        }
+      ],
+      "labels": [
+        "切镜",
+        "蓝光爆发 · 鞋底先落"
+      ],
+      "baseline": {
+        "frame": 598,
+        "at_s": 9.9666667,
+        "song_s": 84.94166666666666,
+        "shot": 13,
+        "title": "蓝白笔触破开",
+        "src": "v1",
+        "source_frame": 6721,
+        "source_s": 224.0333333,
+        "beats": [
+          {
+            "frame": 598,
+            "song_s": 84.945,
+            "event": "蓝光爆发"
+          }
+        ],
+        "start_frame": 538,
+        "end_frame": 658,
+        "start_s": 8.9666667,
+        "end_s": 10.9666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 538,
+      "end_frame": 658,
+      "start_s": 8.9666667,
+      "end_s": 10.9666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 626,
+      "at_s": 10.4333333,
+      "song_s": 85.40833333333333,
+      "shot": 17,
+      "title": "笔锋变成发丝",
+      "src": "v1",
+      "source_frame": 6754,
+      "source_s": 225.1333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 626,
+        "at_s": 10.4333333,
+        "song_s": 85.40833333333333,
+        "shot": 13,
+        "title": "蓝白笔触破开",
+        "src": "v1",
+        "source_frame": 6735,
+        "source_s": 224.5,
+        "beats": [],
+        "start_frame": 566,
+        "end_frame": 686,
+        "start_s": 9.4333333,
+        "end_s": 11.4333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 566,
+      "end_frame": 686,
+      "start_s": 9.4333333,
+      "end_s": 11.4333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 654,
+      "at_s": 10.9,
+      "song_s": 85.875,
+      "shot": 18,
+      "title": "发间亮起的眼睛，手臂指向画左",
+      "src": "v1",
+      "source_frame": 6768,
+      "source_s": 225.6,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 654,
+        "at_s": 10.9,
+        "song_s": 85.875,
+        "shot": 13,
+        "title": "蓝白笔触破开",
+        "src": "v1",
+        "source_frame": 6749,
+        "source_s": 224.9666667,
+        "beats": [],
+        "start_frame": 594,
+        "end_frame": 714,
+        "start_s": 9.9,
+        "end_s": 11.9,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 594,
+      "end_frame": 714,
+      "start_s": 9.9,
+      "end_s": 11.9,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 706,
+      "at_s": 11.7666667,
+      "song_s": 86.74166666666666,
+      "shot": 19,
+      "title": "回忆一 · 手心曾被握住",
+      "src": "v1",
+      "source_frame": 5155,
+      "source_s": 171.8333333,
+      "beats": [
+        {
+          "frame": 706,
+          "song_s": 86.741667,
+          "event": "铜管停顿 · 拉手",
+          "action_frame": 706,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "铜管停顿 · 拉手"
+      ],
+      "baseline": {
+        "frame": 706,
+        "at_s": 11.7666667,
+        "song_s": 86.74166666666666,
+        "shot": 15,
+        "title": "从暗面转身",
+        "src": "v1",
+        "source_frame": 6775,
+        "source_s": 225.8333333,
+        "beats": [],
+        "start_frame": 646,
+        "end_frame": 766,
+        "start_s": 10.7666667,
+        "end_s": 12.7666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 646,
+      "end_frame": 766,
+      "start_s": 10.7666667,
+      "end_s": 12.7666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 740,
+      "at_s": 12.3333333,
+      "song_s": 87.30833333333332,
+      "shot": 20,
+      "title": "接回伸出的手，在塔前站定",
+      "src": "v1",
+      "source_frame": 6794,
+      "source_s": 226.4666667,
+      "beats": [
+        {
+          "frame": 740,
+          "song_s": 87.308333,
+          "event": "低鼓回来 · 伸手",
+          "action_frame": 740,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "低鼓回来 · 伸手"
+      ],
+      "baseline": {
+        "frame": 740,
+        "at_s": 12.3333333,
+        "song_s": 87.30833333333332,
+        "shot": 15,
+        "title": "从暗面转身",
+        "src": "v1",
+        "source_frame": 6792,
+        "source_s": 226.4,
+        "beats": [],
+        "start_frame": 680,
+        "end_frame": 800,
+        "start_s": 11.3333333,
+        "end_s": 13.3333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 680,
+      "end_frame": 800,
+      "start_s": 11.3333333,
+      "end_s": 13.3333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 808,
+      "at_s": 13.4666667,
+      "song_s": 88.44166666666666,
+      "shot": 21,
+      "title": "身后星光聚成一点",
+      "src": "v1",
+      "source_frame": 6828,
+      "source_s": 227.6,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 808,
+        "at_s": 13.4666667,
+        "song_s": 88.44166666666666,
+        "shot": 16,
+        "title": "侧身站定",
+        "src": "v1",
+        "source_frame": 6826,
+        "source_s": 227.5333333,
+        "beats": [],
+        "start_frame": 748,
+        "end_frame": 868,
+        "start_s": 12.4666667,
+        "end_s": 14.4666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 748,
+      "end_frame": 868,
+      "start_s": 12.4666667,
+      "end_s": 14.4666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 879,
+      "at_s": 14.65,
+      "song_s": 89.625,
+      "shot": 22,
+      "title": "黑白星爆",
+      "src": "v1",
+      "source_frame": 6857,
+      "source_s": 228.5666667,
+      "beats": [
+        {
+          "frame": 879,
+          "song_s": 89.63,
+          "event": "白星破开",
+          "action_frame": 879,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "白星破开"
+      ],
+      "baseline": {
+        "frame": 879,
+        "at_s": 14.65,
+        "song_s": 89.625,
+        "shot": 18,
+        "title": "黑白冲击",
+        "src": "v1",
+        "source_frame": 6857,
+        "source_s": 228.5666667,
+        "beats": [
+          {
+            "frame": 879,
+            "song_s": 89.63,
+            "event": "白星破开"
+          }
+        ],
+        "start_frame": 819,
+        "end_frame": 939,
+        "start_s": 13.65,
+        "end_s": 15.65,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 819,
+      "end_frame": 939,
+      "start_s": 13.65,
+      "end_s": 15.65,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 897,
+      "at_s": 14.95,
+      "song_s": 89.925,
+      "shot": 23,
+      "title": "白色光焰铺开",
+      "src": "v1",
+      "source_frame": 6866,
+      "source_s": 228.8666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 897,
+        "at_s": 14.95,
+        "song_s": 89.925,
+        "shot": 19,
+        "title": "蓝焰展开",
+        "src": "v1",
+        "source_frame": 6866,
+        "source_s": 228.8666667,
+        "beats": [],
+        "start_frame": 837,
+        "end_frame": 957,
+        "start_s": 13.95,
+        "end_s": 15.95,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 837,
+      "end_frame": 957,
+      "start_s": 13.95,
+      "end_s": 15.95,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 963,
+      "at_s": 16.05,
+      "song_s": 91.02499999999999,
+      "shot": 24,
+      "title": "蓝色拖尾掠过",
+      "src": "v1",
+      "source_frame": 6917,
+      "source_s": 230.5666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 963,
+        "at_s": 16.05,
+        "song_s": 91.02499999999999,
+        "shot": 20,
+        "title": "蓝焰横扫",
+        "src": "v1",
+        "source_frame": 6899,
+        "source_s": 229.9666667,
+        "beats": [],
+        "start_frame": 903,
+        "end_frame": 1023,
+        "start_s": 15.05,
+        "end_s": 17.05,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 903,
+      "end_frame": 1023,
+      "start_s": 15.05,
+      "end_s": 17.05,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 986,
+      "at_s": 16.4333333,
+      "song_s": 91.40833333333333,
+      "shot": 25,
+      "title": "回忆二 · 她身旁的人",
+      "src": "v1",
+      "source_frame": 5402,
+      "source_s": 180.0666667,
+      "beats": [
+        {
+          "frame": 986,
+          "song_s": 91.408333,
+          "event": "铜管留白 · 同伴",
+          "action_frame": 986,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "铜管留白 · 同伴"
+      ],
+      "baseline": {
+        "frame": 986,
+        "at_s": 16.4333333,
+        "song_s": 91.40833333333333,
+        "shot": 20,
+        "title": "蓝焰横扫",
+        "src": "v1",
+        "source_frame": 6914,
+        "source_s": 230.4666667,
+        "beats": [],
+        "start_frame": 926,
+        "end_frame": 1046,
+        "start_s": 15.4333333,
+        "end_s": 17.4333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 926,
+      "end_frame": 1046,
+      "start_s": 15.4333333,
+      "end_s": 17.4333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1020,
+      "at_s": 17.0,
+      "song_s": 91.975,
+      "shot": 26,
+      "title": "红色涌入，遮住人影",
+      "src": "v1",
+      "source_frame": 6949,
+      "source_s": 231.6333333,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 低鼓 · 红潮"
+      ],
+      "baseline": {
+        "frame": 1020,
+        "at_s": 17.0,
+        "song_s": 91.975,
+        "shot": 21,
+        "title": "由蓝至红",
+        "src": "v1",
+        "source_frame": 6937,
+        "source_s": 231.2333333,
+        "beats": [],
+        "start_frame": 960,
+        "end_frame": 1080,
+        "start_s": 16.0,
+        "end_s": 18.0,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 960,
+      "end_frame": 1080,
+      "start_s": 16.0,
+      "end_s": 18.0,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1021,
+      "at_s": 17.0166667,
+      "song_s": 91.99166666666666,
+      "shot": 26,
+      "title": "红色涌入，遮住人影",
+      "src": "v1",
+      "source_frame": 6949,
+      "source_s": 231.6333333,
+      "beats": [
+        {
+          "frame": 1021,
+          "song_s": 91.991667,
+          "event": "低鼓 · 红潮",
+          "action_frame": 1020,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "低鼓 · 红潮"
+      ],
+      "baseline": {
+        "frame": 1021,
+        "at_s": 17.0166667,
+        "song_s": 91.99166666666666,
+        "shot": 21,
+        "title": "由蓝至红",
+        "src": "v1",
+        "source_frame": 6938,
+        "source_s": 231.2666667,
+        "beats": [],
+        "start_frame": 961,
+        "end_frame": 1081,
+        "start_s": 16.0166667,
+        "end_s": 18.0166667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 961,
+      "end_frame": 1081,
+      "start_s": 16.0166667,
+      "end_s": 18.0166667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1090,
+      "at_s": 18.1666667,
+      "song_s": 93.14166666666667,
+      "shot": 27,
+      "title": "眼神的来处 · 红影列队",
+      "src": "v1",
+      "source_frame": 6317,
+      "source_s": 210.5666667,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 人声回应 · 红眼"
+      ],
+      "baseline": {
+        "frame": 1090,
+        "at_s": 18.1666667,
+        "song_s": 93.14166666666667,
+        "shot": 22,
+        "title": "红潮",
+        "src": "v1",
+        "source_frame": 6988,
+        "source_s": 232.9333333,
+        "beats": [],
+        "start_frame": 1030,
+        "end_frame": 1150,
+        "start_s": 17.1666667,
+        "end_s": 19.1666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1030,
+      "end_frame": 1150,
+      "start_s": 17.1666667,
+      "end_s": 19.1666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1091,
+      "at_s": 18.1833333,
+      "song_s": 93.15833333333333,
+      "shot": 27,
+      "title": "眼神的来处 · 红影列队",
+      "src": "v1",
+      "source_frame": 6317,
+      "source_s": 210.5666667,
+      "beats": [
+        {
+          "frame": 1091,
+          "song_s": 93.158333,
+          "event": "人声回应 · 红眼",
+          "action_frame": 1090,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "人声回应 · 红眼"
+      ],
+      "baseline": {
+        "frame": 1091,
+        "at_s": 18.1833333,
+        "song_s": 93.15833333333333,
+        "shot": 22,
+        "title": "红潮",
+        "src": "v1",
+        "source_frame": 6989,
+        "source_s": 232.9666667,
+        "beats": [],
+        "start_frame": 1031,
+        "end_frame": 1151,
+        "start_s": 17.1833333,
+        "end_s": 19.1833333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1031,
+      "end_frame": 1151,
+      "start_s": 17.1833333,
+      "end_s": 19.1833333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1126,
+      "at_s": 18.7666667,
+      "song_s": 93.74166666666666,
+      "shot": 28,
+      "title": "蓝光从右冲进红潮",
+      "src": "v1",
+      "source_frame": 7025,
+      "source_s": 234.1666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1126,
+        "at_s": 18.7666667,
+        "song_s": 93.74166666666666,
+        "shot": 23,
+        "title": "两色相遇",
+        "src": "v1",
+        "source_frame": 7016,
+        "source_s": 233.8666667,
+        "beats": [],
+        "start_frame": 1066,
+        "end_frame": 1186,
+        "start_s": 17.7666667,
+        "end_s": 19.7666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1066,
+      "end_frame": 1186,
+      "start_s": 17.7666667,
+      "end_s": 19.7666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1160,
+      "at_s": 19.3333333,
+      "song_s": 94.30833333333332,
+      "shot": 29,
+      "title": "穿过红潮",
+      "src": "v1",
+      "source_frame": 7042,
+      "source_s": 234.7333333,
+      "beats": [
+        {
+          "frame": 1160,
+          "song_s": 94.315,
+          "event": "冲出红潮",
+          "action_frame": 1160,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "冲出红潮"
+      ],
+      "baseline": {
+        "frame": 1160,
+        "at_s": 19.3333333,
+        "song_s": 94.30833333333332,
+        "shot": 24,
+        "title": "突围",
+        "src": "v1",
+        "source_frame": 7042,
+        "source_s": 234.7333333,
+        "beats": [
+          {
+            "frame": 1160,
+            "song_s": 94.315,
+            "event": "冲出红潮"
+          }
+        ],
+        "start_frame": 1100,
+        "end_frame": 1220,
+        "start_s": 18.3333333,
+        "end_s": 20.3333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1100,
+      "end_frame": 1220,
+      "start_s": 18.3333333,
+      "end_s": 20.3333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1188,
+      "at_s": 19.8,
+      "song_s": 94.77499999999999,
+      "shot": 30,
+      "title": "金瞳 · 第一次完整看见她的脸",
+      "src": "v1",
+      "source_frame": 7056,
+      "source_s": 235.2,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1188,
+        "at_s": 19.8,
+        "song_s": 94.77499999999999,
+        "shot": 25,
+        "title": "抬眼",
+        "src": "v1",
+        "source_frame": 7056,
+        "source_s": 235.2,
+        "beats": [],
+        "start_frame": 1128,
+        "end_frame": 1248,
+        "start_s": 18.8,
+        "end_s": 20.8,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1128,
+      "end_frame": 1248,
+      "start_s": 18.8,
+      "end_s": 20.8,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1232,
+      "at_s": 20.5333333,
+      "song_s": 95.50833333333333,
+      "shot": 31,
+      "title": "金光填满眼睛",
+      "src": "v1",
+      "source_frame": 7078,
+      "source_s": 235.9333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1232,
+        "at_s": 20.5333333,
+        "song_s": 95.50833333333333,
+        "shot": 26,
+        "title": "金瞳化白",
+        "src": "v1",
+        "source_frame": 7078,
+        "source_s": 235.9333333,
+        "beats": [],
+        "start_frame": 1172,
+        "end_frame": 1292,
+        "start_s": 19.5333333,
+        "end_s": 21.5333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1172,
+      "end_frame": 1292,
+      "start_s": 19.5333333,
+      "end_s": 21.5333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1248,
+      "at_s": 20.8,
+      "song_s": 95.77499999999999,
+      "shot": 32,
+      "title": "回忆三 · 一起打开那扇门",
+      "src": "v1",
+      "source_frame": 5208,
+      "source_s": 173.6,
+      "beats": [
+        {
+          "frame": 1248,
+          "song_s": 95.775,
+          "event": "推门回忆",
+          "action_frame": 1248,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "推门回忆"
+      ],
+      "baseline": {
+        "frame": 1248,
+        "at_s": 20.8,
+        "song_s": 95.77499999999999,
+        "shot": 27,
+        "title": "记起两人推开门的瞬间",
+        "src": "v1",
+        "source_frame": 5209,
+        "source_s": 173.6333333,
+        "beats": [],
+        "start_frame": 1188,
+        "end_frame": 1308,
+        "start_s": 19.8,
+        "end_s": 21.8,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1188,
+      "end_frame": 1308,
+      "start_s": 19.8,
+      "end_s": 21.8,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1302,
+      "at_s": 21.7,
+      "song_s": 96.675,
+      "shot": 33,
+      "title": "门缝落成一道竖光",
+      "src": "v1",
+      "source_frame": 7101,
+      "source_s": 236.7,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1302,
+        "at_s": 21.7,
+        "song_s": 96.675,
+        "shot": 28,
+        "title": "门缝中的光变成一道蓝光",
+        "src": "v1",
+        "source_frame": 7101,
+        "source_s": 236.7,
+        "beats": [],
+        "start_frame": 1242,
+        "end_frame": 1362,
+        "start_s": 20.7,
+        "end_s": 22.7,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1242,
+      "end_frame": 1362,
+      "start_s": 20.7,
+      "end_s": 22.7,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1318,
+      "at_s": 21.9666667,
+      "song_s": 96.94166666666666,
+      "shot": 34,
+      "title": "光落地面",
+      "src": "v1",
+      "source_frame": 7109,
+      "source_s": 236.9666667,
+      "beats": [
+        {
+          "frame": 1318,
+          "song_s": 96.941667,
+          "event": "竖光落下",
+          "action_frame": 1318,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "竖光落下"
+      ],
+      "baseline": {
+        "frame": 1318,
+        "at_s": 21.9666667,
+        "song_s": 96.94166666666666,
+        "shot": 29,
+        "title": "光落地面",
+        "src": "v1",
+        "source_frame": 7109,
+        "source_s": 236.9666667,
+        "beats": [],
+        "start_frame": 1258,
+        "end_frame": 1378,
+        "start_s": 20.9666667,
+        "end_s": 22.9666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1258,
+      "end_frame": 1378,
+      "start_s": 20.9666667,
+      "end_s": 22.9666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1352,
+      "at_s": 22.5333333,
+      "song_s": 97.50833333333333,
+      "shot": 35,
+      "title": "红影沿裂纹断开",
+      "src": "v1",
+      "source_frame": 7126,
+      "source_s": 237.5333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1352,
+        "at_s": 22.5333333,
+        "song_s": 97.50833333333333,
+        "shot": 30,
+        "title": "红影裂开",
+        "src": "v1",
+        "source_frame": 7126,
+        "source_s": 237.5333333,
+        "beats": [],
+        "start_frame": 1292,
+        "end_frame": 1412,
+        "start_s": 21.5333333,
+        "end_s": 23.5333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1292,
+      "end_frame": 1412,
+      "start_s": 21.5333333,
+      "end_s": 23.5333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1412,
+      "at_s": 23.5333333,
+      "song_s": 98.50833333333333,
+      "shot": 36,
+      "title": "蓝色剪影站定",
+      "src": "v1",
+      "source_frame": 7152,
+      "source_s": 238.4,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1412,
+        "at_s": 23.5333333,
+        "song_s": 98.50833333333333,
+        "shot": 31,
+        "title": "蓝色剪影",
+        "src": "v1",
+        "source_frame": 7154,
+        "source_s": 238.4666667,
+        "beats": [],
+        "start_frame": 1352,
+        "end_frame": 1472,
+        "start_s": 22.5333333,
+        "end_s": 24.5333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1352,
+      "end_frame": 1472,
+      "start_s": 22.5333333,
+      "end_s": 24.5333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1442,
+      "at_s": 24.0333333,
+      "song_s": 99.00833333333333,
+      "shot": 37,
+      "title": "黑白反相",
+      "src": "v1",
+      "source_frame": 7167,
+      "source_s": 238.9,
+      "beats": [
+        {
+          "frame": 1442,
+          "song_s": 99.0,
+          "event": "反相",
+          "action_frame": 1442,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "反相"
+      ],
+      "baseline": {
+        "frame": 1442,
+        "at_s": 24.0333333,
+        "song_s": 99.00833333333333,
+        "shot": 32,
+        "title": "反相",
+        "src": "v1",
+        "source_frame": 7167,
+        "source_s": 238.9,
+        "beats": [
+          {
+            "frame": 1442,
+            "song_s": 99.0,
+            "event": "反相"
+          }
+        ],
+        "start_frame": 1382,
+        "end_frame": 1502,
+        "start_s": 23.0333333,
+        "end_s": 25.0333333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1382,
+      "end_frame": 1502,
+      "start_s": 23.0333333,
+      "end_s": 25.0333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1462,
+      "at_s": 24.3666667,
+      "song_s": 99.34166666666667,
+      "shot": 38,
+      "title": "脚下碎光向外迸开",
+      "src": "v1",
+      "source_frame": 7177,
+      "source_s": 239.2333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1462,
+        "at_s": 24.3666667,
+        "song_s": 99.34166666666667,
+        "shot": 33,
+        "title": "蓝光迸开",
+        "src": "v1",
+        "source_frame": 7177,
+        "source_s": 239.2333333,
+        "beats": [],
+        "start_frame": 1402,
+        "end_frame": 1522,
+        "start_s": 23.3666667,
+        "end_s": 25.3666667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1402,
+      "end_frame": 1522,
+      "start_s": 23.3666667,
+      "end_s": 25.3666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1530,
+      "at_s": 25.5,
+      "song_s": 100.475,
+      "shot": 39,
+      "title": "碎片飞散",
+      "src": "v1",
+      "source_frame": 7211,
+      "source_s": 240.3666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1530,
+        "at_s": 25.5,
+        "song_s": 100.475,
+        "shot": 34,
+        "title": "碎片散开",
+        "src": "v1",
+        "source_frame": 7211,
+        "source_s": 240.3666667,
+        "beats": [],
+        "start_frame": 1470,
+        "end_frame": 1590,
+        "start_s": 24.5,
+        "end_s": 26.5,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1470,
+      "end_frame": 1590,
+      "start_s": 24.5,
+      "end_s": 26.5,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1583,
+      "at_s": 26.3833333,
+      "song_s": 101.35833333333332,
+      "shot": 40,
+      "title": "走向光里的同伴",
+      "src": "v1",
+      "source_frame": 6371,
+      "source_s": 212.3666667,
+      "beats": [
+        {
+          "frame": 1583,
+          "song_s": 101.358333,
+          "event": "回到暖光",
+          "action_frame": 1583,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "回到暖光"
+      ],
+      "baseline": {
+        "frame": 1583,
+        "at_s": 26.3833333,
+        "song_s": 101.35833333333332,
+        "shot": 35,
+        "title": "光中回望，走向同伴",
+        "src": "v1",
+        "source_frame": 6371,
+        "source_s": 212.3666667,
+        "beats": [],
+        "start_frame": 1523,
+        "end_frame": 1643,
+        "start_s": 25.3833333,
+        "end_s": 27.3833333,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1523,
+      "end_frame": 1643,
+      "start_s": 25.3833333,
+      "end_s": 27.3833333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1653,
+      "at_s": 27.55,
+      "song_s": 102.52499999999999,
+      "shot": 41,
+      "title": "同伴回头",
+      "src": "v1",
+      "source_frame": 6406,
+      "source_s": 213.5333333,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": {
+        "frame": 1653,
+        "at_s": 27.55,
+        "song_s": 102.52499999999999,
+        "shot": 36,
+        "title": "同伴回首",
+        "src": "v1",
+        "source_frame": 6406,
+        "source_s": 213.5333333,
+        "beats": [],
+        "start_frame": 1593,
+        "end_frame": 1713,
+        "start_s": 26.55,
+        "end_s": 28.55,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1593,
+      "end_frame": 1713,
+      "start_s": 26.55,
+      "end_s": 28.55,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1705,
+      "at_s": 28.4166667,
+      "song_s": 103.39166666666667,
+      "shot": 42,
+      "title": "微笑 · 逆光",
+      "src": "v1",
+      "source_frame": 5946,
+      "source_s": 198.2,
+      "beats": [
+        {
+          "frame": 1705,
+          "song_s": 103.395,
+          "event": "回眸与题字",
+          "action_frame": 1705,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "回眸与题字"
+      ],
+      "baseline": {
+        "frame": 1705,
+        "at_s": 28.4166667,
+        "song_s": 103.39166666666667,
+        "shot": 37,
+        "title": "微笑，挽昼题字",
+        "src": "v1",
+        "source_frame": 5946,
+        "source_s": 198.2,
+        "beats": [
+          {
+            "frame": 1705,
+            "song_s": 103.395,
+            "event": "回眸与题字"
+          }
+        ],
+        "start_frame": 1645,
+        "end_frame": 1765,
+        "start_s": 27.4166667,
+        "end_s": 29.4166667,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1645,
+      "end_frame": 1765,
+      "start_s": 27.4166667,
+      "end_s": 29.4166667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1868,
+      "at_s": 31.1333333,
+      "song_s": 106.10833333333332,
+      "shot": 42,
+      "title": "微笑 · 逆光",
+      "src": "v1",
+      "source_frame": 6027,
+      "source_s": 200.9,
+      "beats": [],
+      "labels": [
+        "收尾"
+      ],
+      "baseline": {
+        "frame": 1868,
+        "at_s": 31.1333333,
+        "song_s": 106.10833333333332,
+        "shot": 37,
+        "title": "微笑，挽昼题字",
+        "src": "v1",
+        "source_frame": 6027,
+        "source_s": 200.9,
+        "beats": [],
+        "start_frame": 1808,
+        "end_frame": 1869,
+        "start_s": 30.1333333,
+        "end_s": 31.15,
+        "clip_anchor_s": 1.0
+      },
+      "start_frame": 1808,
+      "end_frame": 1869,
+      "start_s": 30.1333333,
+      "end_s": 31.15,
+      "clip_anchor_s": 1.0
+    }
+  ]
+}
