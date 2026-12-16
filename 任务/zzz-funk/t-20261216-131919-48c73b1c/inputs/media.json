@@ -1,0 +1,65 @@
+{
+  "character": "挽昼",
+  "song": {
+    "kind": "song",
+    "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/FUNK MANDALA.m4a",
+    "sha256": "4c20badc7a37d760654cedf813ed7c8aa4ddab74176387e82623355aa4d2f4f3",
+    "duration_s": 106.11525
+  },
+  "videos": {
+    "v1": {
+      "kind": "official",
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "sha256": "23ddbb3d090cca8bb71025e4fd4a82810762b12c956e963f29725e946bc1c78a",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 9088
+    },
+    "v2": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261215-144141-0b0a737a/inputs/飞鸟-旧版合成.mkv",
+      "sha256": "70a0d7106880c75cb248ec313f899431c92a0c4fcc36dc5e1e954c1cdaa8223f",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 106
+    },
+    "v3": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/对视-双瞳.mkv",
+      "sha256": "8706567e0198c900c20c56d7cffe6d50b46692c3cf685fac010972ca62ff3f9a",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 34
+    },
+    "v4": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/红潮-眼神.mkv",
+      "sha256": "f9aa6b9d6f78c0ceef3f61443fadded78821958e0185dcfd6f3f34bc6b7230fe",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 34
+    },
+    "v5": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-131919-48c73b1c/inputs/碎光入日.mkv",
+      "sha256": "7709c898816b3c3625e82ab1c971af1f2b2baf992f2f4a094dce37d57a4ae187",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 18
+    },
+    "v6": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-131919-48c73b1c/inputs/门隙落光.mkv",
+      "sha256": "4c339e63706f4e353200ab811254cc0fd5b1632e98c3495bdb8db5354669f4fa",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 16
+    }
+  }
+}

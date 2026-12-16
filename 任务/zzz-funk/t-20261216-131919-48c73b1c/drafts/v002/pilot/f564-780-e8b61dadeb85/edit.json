@@ -1,0 +1,769 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "style": "2d",
+  "skin": "原皮",
+  "approved": {
+    "v3": {
+      "style": "2d",
+      "skin": "原皮",
+      "ranges": [
+        [
+          0,
+          33
+        ]
+      ],
+      "evidence": "任务/zzz-funk/t-20261216-131919-48c73b1c/results/素材取舍.md"
+    },
+    "v1": {
+      "style": "2d",
+      "skin": "原皮",
+      "ranges": [
+        [
+          5019,
+          5036
+        ],
+        [
+          5052,
+          5069
+        ],
+        [
+          5113,
+          5191
+        ],
+        [
+          5810,
+          5858
+        ],
+        [
+          6045,
+          6074
+        ],
+        [
+          6227,
+          6244
+        ],
+        [
+          6245,
+          6262
+        ],
+        [
+          6620,
+          6645
+        ],
+        [
+          6695,
+          6720
+        ],
+        [
+          6721,
+          6749
+        ],
+        [
+          6750,
+          6764
+        ],
+        [
+          6765,
+          6856
+        ],
+        [
+          6857,
+          6865
+        ],
+        [
+          6898,
+          6959
+        ],
+        [
+          6960,
+          6986
+        ],
+        [
+          7010,
+          7041
+        ],
+        [
+          7042,
+          7055
+        ],
+        [
+          7056,
+          7085
+        ],
+        [
+          5205,
+          5231
+        ],
+        [
+          7109,
+          7125
+        ],
+        [
+          7126,
+          7151
+        ],
+        [
+          7152,
+          7166
+        ],
+        [
+          7167,
+          7176
+        ],
+        [
+          7177,
+          7210
+        ],
+        [
+          6371,
+          6405
+        ],
+        [
+          5946,
+          6035
+        ]
+      ],
+      "evidence": "任务/zzz-funk/t-20261216-131919-48c73b1c/results/素材取舍.md"
+    },
+    "v4": {
+      "style": "2d",
+      "skin": "原皮",
+      "ranges": [
+        [
+          0,
+          33
+        ]
+      ],
+      "evidence": "任务/zzz-funk/t-20261216-131919-48c73b1c/results/素材取舍.md"
+    },
+    "v6": {
+      "style": "2d",
+      "skin": "原皮",
+      "ranges": [
+        [
+          0,
+          15
+        ]
+      ],
+      "evidence": "任务/zzz-funk/t-20261216-131919-48c73b1c/results/素材取舍.md"
+    },
+    "v5": {
+      "style": "2d",
+      "skin": "原皮",
+      "ranges": [
+        [
+          0,
+          17
+        ]
+      ],
+      "evidence": "任务/zzz-funk/t-20261216-131919-48c73b1c/results/素材取舍.md"
+    },
+    "v2": {
+      "style": "2d",
+      "skin": "无角色",
+      "ranges": [
+        [
+          20,
+          90
+        ]
+      ],
+      "evidence": "任务/zzz-funk/t-20261216-131919-48c73b1c/results/素材取舍.md"
+    }
+  },
+  "music": [
+    {
+      "frame": 0,
+      "song_s": 74.975
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "song_s": 74.975,
+      "event": "首拍 · 两双眼",
+      "action_frame": 0
+    },
+    {
+      "frame": 35,
+      "song_s": 75.558333,
+      "event": "醒来 · 眼睛睁开",
+      "action_frame": 36
+    },
+    {
+      "frame": 182,
+      "song_s": 78.008333,
+      "event": "牵手 · 手套摩擦",
+      "action_frame": 182
+    },
+    {
+      "frame": 205,
+      "song_s": 78.391667,
+      "event": "手臂被牵动，接她的反应",
+      "action_frame": 208
+    },
+    {
+      "frame": 264,
+      "song_s": 79.375,
+      "event": "眼睛接暖色广场",
+      "action_frame": 264
+    },
+    {
+      "frame": 318,
+      "song_s": 80.275,
+      "event": "擦身的人让开",
+      "action_frame": 320
+    },
+    {
+      "frame": 362,
+      "song_s": 81.008333,
+      "event": "视线转向高塔",
+      "action_frame": 362
+    },
+    {
+      "frame": 422,
+      "song_s": 82.008333,
+      "event": "女声领入 · 回头",
+      "action_frame": 422
+    },
+    {
+      "frame": 458,
+      "song_s": 82.608333,
+      "event": "红色影子",
+      "action_frame": 458
+    },
+    {
+      "frame": 494,
+      "song_s": 83.208333,
+      "event": "侧脸转过来",
+      "action_frame": 494
+    },
+    {
+      "frame": 523,
+      "song_s": 83.691667,
+      "event": "青色从发丝间露出",
+      "action_frame": 522
+    },
+    {
+      "frame": 598,
+      "song_s": 84.941667,
+      "event": "鞋底先落，再爆发",
+      "action_frame": 590
+    },
+    {
+      "frame": 704,
+      "song_s": 86.708333,
+      "event": "鼓点让开，剪影出现",
+      "action_frame": 705
+    },
+    {
+      "frame": 740,
+      "song_s": 87.308333,
+      "event": "肩膀回撤，手臂横过",
+      "action_frame": 739
+    },
+    {
+      "frame": 845,
+      "song_s": 89.058333,
+      "event": "蓄光继续",
+      "action_frame": 845
+    },
+    {
+      "frame": 879,
+      "song_s": 89.625,
+      "event": "白星破开",
+      "action_frame": 879
+    },
+    {
+      "frame": 986,
+      "song_s": 91.408333,
+      "event": "从蓝焰转向红色",
+      "action_frame": 986
+    },
+    {
+      "frame": 1021,
+      "song_s": 91.991667,
+      "event": "低鼓 · 红潮卷回",
+      "action_frame": 1021
+    },
+    {
+      "frame": 1062,
+      "song_s": 92.675,
+      "event": "视线从红潮里穿过",
+      "action_frame": 1064
+    },
+    {
+      "frame": 1096,
+      "song_s": 93.241667,
+      "event": "蓝色重新出现",
+      "action_frame": 1096
+    },
+    {
+      "frame": 1160,
+      "song_s": 94.308333,
+      "event": "穿出红潮",
+      "action_frame": 1160
+    },
+    {
+      "frame": 1248,
+      "song_s": 95.775,
+      "event": "推开门",
+      "action_frame": 1248
+    },
+    {
+      "frame": 1302,
+      "song_s": 96.675,
+      "event": "门缝先开，再接竖光",
+      "action_frame": 1312
+    },
+    {
+      "frame": 1318,
+      "song_s": 96.941667,
+      "event": "竖光落下",
+      "action_frame": 1318
+    },
+    {
+      "frame": 1442,
+      "song_s": 99.008333,
+      "event": "反相",
+      "action_frame": 1442
+    },
+    {
+      "frame": 1548,
+      "song_s": 100.775,
+      "event": "日光里看见飞鸟",
+      "action_frame": 1548
+    },
+    {
+      "frame": 1566,
+      "song_s": 101.075,
+      "event": "翅膀下拍",
+      "action_frame": 1567
+    },
+    {
+      "frame": 1618,
+      "song_s": 101.941667,
+      "event": "由鸟飞向同伴",
+      "action_frame": 1619
+    },
+    {
+      "frame": 1688,
+      "song_s": 103.108333,
+      "event": "回到她脸上",
+      "action_frame": 1689
+    }
+  ],
+  "mix": "任务/zzz-funk/t-20261216-131919-48c73b1c/exports/逆光V2.2-混音.flac",
+  "shots": [
+    {
+      "title": "同一瞬间 · 红影与蓝瞳",
+      "src": "v3",
+      "first": 0,
+      "last": 33,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "expression"
+    },
+    {
+      "title": "从冷光中醒来",
+      "src": "v1",
+      "first": 5019,
+      "last": 5036,
+      "rect": [
+        336,
+        154,
+        1480,
+        649
+      ],
+      "kind": "expression"
+    },
+    {
+      "title": "同伴俯身叫她",
+      "src": "v1",
+      "first": 5052,
+      "last": 5069,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "speech"
+    },
+    {
+      "title": "同伴回身牵起她，她被拉动，瞳孔亮起",
+      "src": "v1",
+      "first": 5113,
+      "last": 5191,
+      "rect": [
+        178,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "人群经过，留下她独自站在广场",
+      "src": "v1",
+      "first": 5810,
+      "last": 5858,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "她面前的塔",
+      "src": "v1",
+      "first": 6045,
+      "last": 6074,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "回过头来，视线离开天空",
+      "src": "v1",
+      "first": 6227,
+      "last": 6244,
+      "rect": [
+        152,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression"
+    },
+    {
+      "title": "让红影在身后显出来",
+      "src": "v1",
+      "first": 6245,
+      "last": 6262,
+      "rect": [
+        72,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "转头，目光离开身后",
+      "src": "v1",
+      "first": 6620,
+      "last": 6645,
+      "rect": [
+        163,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression"
+    },
+    {
+      "title": "抬脚与踏地",
+      "src": "v1",
+      "first": 6695,
+      "last": 6720,
+      "rect": [
+        154,
+        138,
+        1624,
+        712
+      ],
+      "kind": "walk"
+    },
+    {
+      "title": "从落脚到蓝光卷起",
+      "src": "v1",
+      "first": 6721,
+      "last": 6749,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "蓝白笔触扫过画面",
+      "src": "v1",
+      "first": 6750,
+      "last": 6764,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "fx",
+      "frames": 39,
+      "reason": "纯色笔触撑过鼓前空隙，下一段从现身起连续原速。"
+    },
+    {
+      "title": "她从光里转身，自己伸手，星芒蓄起",
+      "src": "v1",
+      "first": 6765,
+      "last": 6856,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "白星破开",
+      "src": "v1",
+      "first": 6857,
+      "last": 6865,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "转场后蓝焰卷起再向左，与红潮相撞",
+      "src": "v1",
+      "first": 6898,
+      "last": 6959,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "红色漩涡翻卷",
+      "src": "v1",
+      "first": 6960,
+      "last": 6986,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "fx",
+      "frames": 41,
+      "reason": "只压缩红色流体与眼形笔触，从蓝光重新闯入前恢复原速。"
+    },
+    {
+      "title": "红潮中 · 她的眼睛",
+      "src": "v4",
+      "first": 0,
+      "last": 33,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "expression"
+    },
+    {
+      "title": "蓝色从右侧穿回",
+      "src": "v1",
+      "first": 7010,
+      "last": 7041,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "穿过红潮",
+      "src": "v1",
+      "first": 7042,
+      "last": 7055,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "金色眼睛",
+      "src": "v1",
+      "first": 7056,
+      "last": 7085,
+      "rect": [
+        228,
+        147,
+        1458,
+        640
+      ],
+      "kind": "expression"
+    },
+    {
+      "title": "回到一起推开门的瞬间",
+      "src": "v1",
+      "first": 5205,
+      "last": 5231,
+      "rect": [
+        146,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "门隙收成一道竖光",
+      "src": "v6",
+      "first": 0,
+      "last": 15,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "fx"
+    },
+    {
+      "title": "光落地面",
+      "src": "v1",
+      "first": 7109,
+      "last": 7125,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "红影沿裂纹断开",
+      "src": "v1",
+      "first": 7126,
+      "last": 7151,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "fx",
+      "frames": 60,
+      "reason": "裂纹多留八帧，让蓝色剪影按原速回到反相重拍。"
+    },
+    {
+      "title": "蓝色剪影站定",
+      "src": "v1",
+      "first": 7152,
+      "last": 7166,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "黑白反相",
+      "src": "v1",
+      "first": 7167,
+      "last": 7176,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "脚下碎光向外迸开",
+      "src": "v1",
+      "first": 7177,
+      "last": 7210,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance"
+    },
+    {
+      "title": "碎片透出塔尖的天光",
+      "src": "v5",
+      "first": 0,
+      "last": 17,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "fx"
+    },
+    {
+      "title": "飞鸟从右侧掠向塔尖",
+      "src": "v2",
+      "first": 20,
+      "last": 90,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "fx"
+    },
+    {
+      "title": "她回过头看见同伴们",
+      "src": "v1",
+      "first": 6371,
+      "last": 6405,
+      "rect": [
+        237,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression"
+    },
+    {
+      "title": "微笑 · 逆光",
+      "src": "v1",
+      "first": 5946,
+      "last": 6035,
+      "rect": [
+        6,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression"
+    }
+  ]
+}

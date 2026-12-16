@@ -1,0 +1,610 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 1869,
+  "signature": "2d3b0303a43d68b061b4b759e12a1355a1977beceb2fb0c1ef0071162f7382a5",
+  "warnings": [
+    "第 12 镜 蓝白笔触扫过画面 特效变速 0.769×，需复看",
+    "第 16 镜 红色漩涡翻卷 特效变速 1.317×，需复看",
+    "第 24 镜 红影沿裂纹断开 特效变速 0.867×，需复看"
+  ],
+  "duration_s": 31.15,
+  "shots": [
+    {
+      "title": "同一瞬间 · 红影与蓝瞳",
+      "src": "v3",
+      "first": 0,
+      "last": 33,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "expression",
+      "id": 1,
+      "start": 0,
+      "end": 34,
+      "source_fps": 60.0,
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/对视-双瞳.mkv",
+      "natural": true
+    },
+    {
+      "title": "从冷光中醒来",
+      "src": "v1",
+      "first": 5019,
+      "last": 5036,
+      "rect": [
+        336,
+        154,
+        1480,
+        649
+      ],
+      "kind": "expression",
+      "id": 2,
+      "start": 34,
+      "end": 70,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "同伴俯身叫她",
+      "src": "v1",
+      "first": 5052,
+      "last": 5069,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "speech",
+      "id": 3,
+      "start": 70,
+      "end": 106,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "同伴回身牵起她，她被拉动，瞳孔亮起",
+      "src": "v1",
+      "first": 5113,
+      "last": 5191,
+      "rect": [
+        178,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 4,
+      "start": 106,
+      "end": 264,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "人群经过，留下她独自站在广场",
+      "src": "v1",
+      "first": 5810,
+      "last": 5858,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 5,
+      "start": 264,
+      "end": 362,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "她面前的塔",
+      "src": "v1",
+      "first": 6045,
+      "last": 6074,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance",
+      "id": 6,
+      "start": 362,
+      "end": 422,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "回过头来，视线离开天空",
+      "src": "v1",
+      "first": 6227,
+      "last": 6244,
+      "rect": [
+        152,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression",
+      "id": 7,
+      "start": 422,
+      "end": 458,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "让红影在身后显出来",
+      "src": "v1",
+      "first": 6245,
+      "last": 6262,
+      "rect": [
+        72,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 8,
+      "start": 458,
+      "end": 494,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "转头，目光离开身后",
+      "src": "v1",
+      "first": 6620,
+      "last": 6645,
+      "rect": [
+        163,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression",
+      "id": 9,
+      "start": 494,
+      "end": 546,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "抬脚与踏地",
+      "src": "v1",
+      "first": 6695,
+      "last": 6720,
+      "rect": [
+        154,
+        138,
+        1624,
+        712
+      ],
+      "kind": "walk",
+      "id": 10,
+      "start": 546,
+      "end": 598,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "从落脚到蓝光卷起",
+      "src": "v1",
+      "first": 6721,
+      "last": 6749,
+      "rect": [
+        154,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 11,
+      "start": 598,
+      "end": 656,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "蓝白笔触扫过画面",
+      "src": "v1",
+      "first": 6750,
+      "last": 6764,
+      "rect": [
+        154,
+        138,
+        1624,
+        712
+      ],
+      "kind": "fx",
+      "frames": 39,
+      "reason": "纯色笔触撑过鼓前空隙，下一段从现身起连续原速。",
+      "id": 12,
+      "start": 656,
+      "end": 695,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": false
+    },
+    {
+      "title": "她从光里转身，自己伸手，星芒蓄起",
+      "src": "v1",
+      "first": 6765,
+      "last": 6856,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 13,
+      "start": 695,
+      "end": 879,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "白星破开",
+      "src": "v1",
+      "first": 6857,
+      "last": 6865,
+      "rect": [
+        55,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 14,
+      "start": 879,
+      "end": 897,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "转场后蓝焰卷起再向左，与红潮相撞",
+      "src": "v1",
+      "first": 6898,
+      "last": 6959,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 15,
+      "start": 897,
+      "end": 1021,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "红色漩涡翻卷",
+      "src": "v1",
+      "first": 6960,
+      "last": 6986,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "fx",
+      "frames": 41,
+      "reason": "只压缩红色流体与眼形笔触，从蓝光重新闯入前恢复原速。",
+      "id": 16,
+      "start": 1021,
+      "end": 1062,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": false
+    },
+    {
+      "title": "红潮中 · 她的眼睛",
+      "src": "v4",
+      "first": 0,
+      "last": 33,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "expression",
+      "id": 17,
+      "start": 1062,
+      "end": 1096,
+      "source_fps": 60.0,
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/红潮-眼神.mkv",
+      "natural": true
+    },
+    {
+      "title": "蓝色从右侧穿回",
+      "src": "v1",
+      "first": 7010,
+      "last": 7041,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 18,
+      "start": 1096,
+      "end": 1160,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "穿过红潮",
+      "src": "v1",
+      "first": 7042,
+      "last": 7055,
+      "rect": [
+        148,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 19,
+      "start": 1160,
+      "end": 1188,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "金色眼睛",
+      "src": "v1",
+      "first": 7056,
+      "last": 7085,
+      "rect": [
+        228,
+        147,
+        1458,
+        640
+      ],
+      "kind": "expression",
+      "id": 20,
+      "start": 1188,
+      "end": 1248,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "回到一起推开门的瞬间",
+      "src": "v1",
+      "first": 5205,
+      "last": 5231,
+      "rect": [
+        146,
+        138,
+        1624,
+        712
+      ],
+      "kind": "performance",
+      "id": 21,
+      "start": 1248,
+      "end": 1302,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "门隙收成一道竖光",
+      "src": "v6",
+      "first": 0,
+      "last": 15,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "fx",
+      "id": 22,
+      "start": 1302,
+      "end": 1318,
+      "source_fps": 60.0,
+      "path": "任务/zzz-funk/t-20261216-131919-48c73b1c/inputs/门隙落光.mkv",
+      "natural": true
+    },
+    {
+      "title": "光落地面",
+      "src": "v1",
+      "first": 7109,
+      "last": 7125,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance",
+      "id": 23,
+      "start": 1318,
+      "end": 1352,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "红影沿裂纹断开",
+      "src": "v1",
+      "first": 7126,
+      "last": 7151,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "fx",
+      "frames": 60,
+      "reason": "裂纹多留八帧，让蓝色剪影按原速回到反相重拍。",
+      "id": 24,
+      "start": 1352,
+      "end": 1412,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": false
+    },
+    {
+      "title": "蓝色剪影站定",
+      "src": "v1",
+      "first": 7152,
+      "last": 7166,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance",
+      "id": 25,
+      "start": 1412,
+      "end": 1442,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "黑白反相",
+      "src": "v1",
+      "first": 7167,
+      "last": 7176,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance",
+      "id": 26,
+      "start": 1442,
+      "end": 1462,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "脚下碎光向外迸开",
+      "src": "v1",
+      "first": 7177,
+      "last": 7210,
+      "rect": [
+        52,
+        138,
+        1816,
+        796
+      ],
+      "kind": "performance",
+      "id": 27,
+      "start": 1462,
+      "end": 1530,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "碎片透出塔尖的天光",
+      "src": "v5",
+      "first": 0,
+      "last": 17,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "fx",
+      "id": 28,
+      "start": 1530,
+      "end": 1548,
+      "source_fps": 60.0,
+      "path": "任务/zzz-funk/t-20261216-131919-48c73b1c/inputs/碎光入日.mkv",
+      "natural": true
+    },
+    {
+      "title": "飞鸟从右侧掠向塔尖",
+      "src": "v2",
+      "first": 20,
+      "last": 90,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "kind": "fx",
+      "id": 29,
+      "start": 1548,
+      "end": 1619,
+      "source_fps": 60.0,
+      "path": "任务/zzz-funk/t-20261215-144141-0b0a737a/inputs/飞鸟-旧版合成.mkv",
+      "natural": true
+    },
+    {
+      "title": "她回过头看见同伴们",
+      "src": "v1",
+      "first": 6371,
+      "last": 6405,
+      "rect": [
+        237,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression",
+      "id": 30,
+      "start": 1619,
+      "end": 1689,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    },
+    {
+      "title": "微笑 · 逆光",
+      "src": "v1",
+      "first": 5946,
+      "last": 6035,
+      "rect": [
+        6,
+        138,
+        1624,
+        712
+      ],
+      "kind": "expression",
+      "id": 31,
+      "start": 1689,
+      "end": 1869,
+      "source_fps": 30.0,
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "natural": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "picture": {
+    "matte_luma_delta": {
+      "n": 1869,
+      "mean": 0.001,
+      "max": 0.084,
+      "max_frame": 670
+    },
+    "top_old": {
+      "n": 1869,
+      "mean": 1.013,
+      "max": 2.652,
+      "max_frame": 613
+    },
+    "bottom_new": {
+      "n": 1869,
+      "mean": 0.976,
+      "max": 2.573,
+      "max_frame": 609
+    },
+    "source": {
+      "n": 1837,
+      "mean": 4.855,
+      "max": 60.655,
+      "max_frame": 1450
+    },
+    "active_y": {
+      "n": 1869,
+      "mean": 115.838,
+      "max": 196.021,
+      "max_frame": 262
+    }
+  },
+  "audio": {
+    "pilot_aac_hash": {
+      "f1190-1382": "cd965c0c03e3eb72202e778d5ee2c6a4bc12679852da289a130107d0ca3fd72a",
+      "f1496-1754": "2a7fbf9bb84617403be5edf939317c0b2f05bb2f50fdfeeb461fe1f75f7be19c",
+      "f174-568": "a82d1b376ef7a7ae346fd22c89879ff0f4877904b9a2b5bab4a6f0f34d9e2c34",
+      "f568-1008": "930086afc964849233ca895e87fdab7c1448d72f32529e125e05dde91fb5e981"
+    },
+    "flac_sample_pairs": 1495200,
+    "peak_stem_residual": 0.0,
+    "aac_adts_sha256_both": "a4f2c6275391d766d10f7a7af0dc48ea64006d33d28d57535b1cb21d052881bd",
+    "aac_offset_samples_first_last_10s": [
+      0,
+      0
+    ]
+  },
+  "comparison": {
+    "errors": [],
+    "warnings": [],
+    "decoded": true,
+    "video": {
+      "codec": "h264",
+      "frames": 1869,
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "pix_fmt": "yuv420p",
+      "sample_aspect_ratio": "1:1",
+      "rotation": 0,
+      "start_s": 0.0,
+      "end_s": 31.15,
+      "max_drift_ms": 0.0,
+      "max_step_error_ms": 0.0
+    },
+    "audio": {
+      "codec": "aac",
+      "frames": 1461,
+      "sample_rate": 48000,
+      "channels": 2,
+      "start_s": 0.0,
+      "end_s": 31.15,
+      "max_drift_ms": 0.0,
+      "max_step_error_ms": 0.0,
+      "mono_lufs": -14.2,
+      "mono_true_peak_dbtp": -2.4,
+      "mono_silent": false,
+      "integrated_lufs": -10.7,
+      "true_peak_dbtp": -2.2,
+      "silent": false
+    },
+    "av_start_ms": 0.0,
+    "av_end_ms": 0.0,
+    "sha256": "79507f0be625c183b012b0b29ce10ffa6443cc7f035c8a34a4a9d6dd5e3ac83f"
+  }
+}
