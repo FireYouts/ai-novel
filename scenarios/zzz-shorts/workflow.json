@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "zzz-shorts",
+  "title": "绝区零 · 动画短视频制作",
+  "description": "从角色、创意或已有剧本到中文动画短片，支持本机 Wan 试拍、IndexTTS 2 或实录、混音字幕、复核与返修。",
+  "work_binding": "none",
+  "skills": [
+    "zzz-animation-shorts",
+    "write-zzz-shorts",
+    "produce-cn-shorts"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "确认制作范围和素材",
+      "dependencies": [],
+      "completion": "记录选题、人物与时间线、已有批准稿、可用来源、声源、规格和本次交付范围。"
+    },
+    {
+      "id": "script",
+      "title": "编剧与审稿",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "保存原稿或新剧本、必要的设定依据和演出检查。复用批准稿时不重写。"
+    },
+    {
+      "id": "handoff",
+      "title": "冻结逐镜交接表",
+      "dependencies": [
+        "script"
+      ],
+      "completion": "核对 S 镜号、D 台词号、关键动作和试拍镜。shorts/2 校验通过并在独立版本建工程。"
+    },
+    {
+      "id": "assets",
+      "title": "准备声音与关键帧",
+      "dependencies": [
+        "handoff"
+      ],
+      "completion": "按路线检查本机环境，核准来源和关键帧，按完整干声重排并对齐镜长。无声时记录依据。"
+    },
+    {
+      "id": "pilot",
+      "title": "试拍与复核",
+      "dependencies": [
+        "assets"
+      ],
+      "completion": "看听最高风险镜头并核对动作、接触、口型和收势。trial.json 通过版本检查。"
+    },
+    {
+      "id": "production",
+      "title": "逐镜制作与剪辑",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "保存实际选用单镜及出处、剪辑表、分轨和字幕设置，复看接缝和逐句对白。"
+    },
+    {
+      "id": "review",
+      "title": "审片与导出",
+      "dependencies": [
+        "production"
+      ],
+      "completion": "完成逐镜逐句复核并检查 review.json。正式导出 MP4、适用字幕和版本凭证。"
+    },
+    {
+      "id": "delivery",
+      "title": "验片与交付",
+      "dependencies": [
+        "review"
+      ],
+      "completion": "解码核验，原速、静音、单听和慢放复查。final-check 通过，登记选用版本、声音来源、限制和复现方式。"
+    }
+  ],
+  "run_notes": [
+    "入口 .agents/skills/zzz-animation-shorts/SKILL.md，按需加载编剧与制作技能。指定音乐剪辑 GMV 走 zzz-funk。",
+    "已有任务使用快照。仅写稿或试拍按约定范围停，不登记未做的阶段。保留每次修订。",
+    "本机操作见 docs/绝区零动画短视频.md。预检不推理，正式制作先验证难镜，技术检查不替代实际听看。"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "zzz-shorts",
+  "title": "安装双技能并接通绝区零动画短视频工作流",
+  "description": "安装双技能并接通绝区零动画短视频工作流。",
+  "work_binding": "none",
+  "skills": [
+    "skill-installer",
+    "skill-creator",
+    "zzz-animation-shorts",
+    "write-zzz-shorts",
+    "produce-cn-shorts"
+  ],
+  "steps": [
+    {
+      "id": "install",
+      "title": "安装与集成",
+      "dependencies": [],
+      "completion": "安装两套原技能，创建总入口、场景清单和本机适配。"
+    },
+    {
+      "id": "verify",
+      "title": "验证本机工具与交接",
+      "dependencies": [
+        "install"
+      ],
+      "completion": "检查任务、技能、影音工具与交付边界，记录验证范围。"
+    }
+  ]
+}

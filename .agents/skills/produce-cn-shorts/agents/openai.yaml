@@ -1,0 +1,13 @@
+interface:
+  display_name: 剧本转 AI 动画短视频
+  short_description: 按剧本校准关键帧、角色对白与口型，用本机 Wan 试拍和分镜制作，独立验片
+  default_prompt: 用 $produce-cn-shorts 把上面的剧本做成中文动画短片，先验证关键动作和声音，再逐镜制作、审片。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

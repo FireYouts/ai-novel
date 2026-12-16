@@ -1,0 +1,13 @@
+interface:
+  display_name: 绝区零二创短视频编剧
+  short_description: 围绕角色最吸引人的瞬间写短剧，核对原作和演出，按需生成制片交接表
+  default_prompt: 用 $write-zzz-shorts 给安比写一条绝区零二创短片，抓住一个反差，写到笑点成立就切。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

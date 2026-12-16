@@ -1,0 +1,55 @@
+{
+  "kind": "original",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "handoff": "handoff.json",
+  "trial_review": "trial.json",
+  "review": "review.json",
+  "cast": {
+    "阿夏": {
+      "type": "original",
+      "voice": "cast",
+      "ref": "阿夏本片新录，示例，使用时替换为实际声源依据"
+    },
+    "小雨": {
+      "type": "original",
+      "voice": "cast",
+      "ref": "小雨本片新录，示例，使用时替换为实际声源依据"
+    }
+  },
+  "voice_refs": [],
+  "shots": [
+    {
+      "id": "S01",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S01.mp4"
+    },
+    {
+      "id": "S02",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S02.mp4"
+    }
+  ],
+  "lines": [
+    {
+      "id": "D01",
+      "actor": "阿夏",
+      "text": "你的肩都湿了。",
+      "at": 1.35,
+      "end": 3.28,
+      "file": "vo/D01.wav"
+    },
+    {
+      "id": "D02",
+      "actor": "小雨",
+      "text": "那你离我近点。",
+      "at": 3.72,
+      "end": 5.58,
+      "file": "vo/D02.wav"
+    }
+  ],
+  "beds": []
+}

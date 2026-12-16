@@ -16,6 +16,7 @@
 | 整理平台书名、笔名、简介、标签和封面信息 | `scenarios/publish/` |
 | 经作者授权的番茄长篇建卷、上传、续传和核对 | `scenarios/fanqie-upload/` |
 | 小说改编漫剧、切集或诊断已有剧本 | `scenarios/manju/` |
+| 《绝区零》剧情动画短视频，从角色创意或批准稿到分镜、配音、试拍、成片和返修 | [动画短视频](scenarios/zzz-shorts/workflow.json) · [统一技能](.agents/skills/zzz-animation-shorts/SKILL.md) |
 | 指定音乐制作《绝区零》放克二创、角色 GMV，续剪、返修、混音或配套封面标题 | [绝区零放克短片](scenarios/zzz-funk/workflow.json) · [项目技能](.agents/skills/zzz-funk-edit/SKILL.md) |
 | 指定音乐制作《原神》Funk、Phonk、放克卡点短片或角色 GMV，续剪、返修、混音或配套封面标题 | [原神放克短片](scenarios/genshin-funk/workflow.json) · [项目技能](.agents/skills/genshin-funk-edit/SKILL.md) |
 | 已有剧本转 AI 分镜、人物三视图、场景资产或 Seedance 提示词 | `scenarios/storyboard/` |
@@ -25,6 +26,8 @@
 作者记忆、多书切换、角色和进度查询、原生 Dashboard、技能更新和项目环境维护，按已安装的 `story` 路由与 `story-setup` 处理。首次从零开书按原路由检查项目部署。导入旧稿保留技能自己的环境检查与串行入口。只要一个封面提示词、简单诊断、扫榜或讨论一段结构时，沿技能对应入口直接交付即可。
 
 ## 登记和续做
+
+- 《绝区零》剧情短片按[动画制作指南](docs/绝区零动画短视频.md)进入。只写剧本按 write-zzz-shorts 交稿。制片用 zzz-animation-shorts 接续 produce-cn-shorts，已有定稿不重写。续做只查 zzz-shorts 中含 intake 的任务。指定音乐剪辑 GMV 仍走 zzz-funk。
 
 - 《原神》和《绝区零》Funk 短片新任务使用 V2.2（主版本 2）。按[共用指南](docs/Funk短片V2声画复核.md)先听乐句，按观众看清连续动作所需的时间安排镜长，结合动势与音乐选择留镜或切换。两秒仅作例子。锁表前可用 `pilot` 试剪，正式版沿用 `review --focus`。续做保留原快照，跳过无 `intake` 的维护任务。
 - 《绝区零》音乐混剪按 [放克短片指南](docs/绝区零放克短片.md) 进入。沿用作者已表达的横屏、原皮、二维、自然表演偏好，具体要求以当次为准。只有音乐时也可以先定乐句，已有视频或封面任务保留原路径。只讨论标题、封面或思路时直接回答。

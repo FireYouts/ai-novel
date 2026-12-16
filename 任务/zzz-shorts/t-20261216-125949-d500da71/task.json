@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-125949-d500da71",
+  "title": "安装双技能并接通绝区零动画短视频工作流",
+  "scene_id": "zzz-shorts",
+  "created_at": "2026-12-16T12:59:49+00:00",
+  "updated_at": "2026-12-16T13:17:42+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "install": {
+      "status": "completed",
+      "output": "results/安装记录.md",
+      "updated_at": "2026-12-16T13:08:23+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "updated_at": "2026-12-16T13:17:42+00:00",
+      "output": "results/验证记录.md"
+    }
+  }
+}
