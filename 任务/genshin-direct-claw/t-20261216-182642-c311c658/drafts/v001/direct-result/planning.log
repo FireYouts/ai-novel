@@ -1,0 +1,81 @@
+2026-12-17 02:44:08,077 - INFO - [planner] - Global Narrative Flow: The montage opens with a quiet, intense close-up of Wan Zhou, establishing her focused, composed demeanor. As the music builds, she transitions into a high-octane sequence of energy-based combat — rapid evasions, glowing weapon discharges, and explosive impacts — mirroring the music’s rising energy. The chorus peaks with a cinematic surge of blue light and mirrored action, symbolizing her power and control. The bridge introduces aerial assaults and tech arena combat, emphasizing scale and tactical precision. The outro resolves with a slow, clean close-up, echoing her calm finality — a visual echo of the opening, now resolved and victorious.
+2026-12-17 02:44:12,076 - INFO - [director] - Retrieval query for segment: Close-up of intense face
+2026-12-17 02:44:12,076 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:12,076 - INFO - [director] - pacing_control: [4]
+2026-12-17 02:44:13,910 - INFO - [director_validation] - LLM validation failed. Verdict: Neither candidate meets the core requirement of a close-up intense face shot.
+2026-12-17 02:44:16,898 - INFO - [director] - Retrieval query for segment: Close-up face still
+2026-12-17 02:44:16,898 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:16,898 - INFO - [director] - pacing_control: [4]
+2026-12-17 02:44:18,509 - INFO - [director_validation] - LLM validation failed. Verdict: Neither candidate meets the query's core requirement for a close-up face still.
+2026-12-17 02:44:21,375 - INFO - [director] - Retrieval query for segment: Close-up face intense
+2026-12-17 02:44:21,375 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:21,375 - INFO - [director] - pacing_control: [2, 4]
+2026-12-17 02:44:21,408 - WARNING - [main] - Validation disabled or max attempts reached. Automatically selecting the top candidate.
+2026-12-17 02:44:24,249 - INFO - [director] - Retrieval query for segment: Character standing still, focused gaze
+2026-12-17 02:44:24,249 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:24,249 - INFO - [director] - pacing_control: [4, 4]
+2026-12-17 02:44:26,079 - INFO - [director_validation] - LLM validation failed. Verdict: Candidate 0 fails to meet core query alignment and pacing requirements despite visual appeal.
+2026-12-17 02:44:29,019 - INFO - [director] - Retrieval query for segment: Character staring ahead
+2026-12-17 02:44:29,019 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:29,019 - INFO - [director] - pacing_control: [4, 4]
+2026-12-17 02:44:29,955 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best matches the query with consistent composition and pacing.
+2026-12-17 02:44:32,828 - INFO - [director] - Retrieval query for segment: Static face focused
+2026-12-17 02:44:32,828 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:32,828 - INFO - [director] - pacing_control: [2]
+2026-12-17 02:44:34,813 - INFO - [director_validation] - LLM validation failed. Verdict: All candidates fail to meet core criteria for static face focus and composition similarity.
+2026-12-17 02:44:37,640 - INFO - [director] - Retrieval query for segment: Face still intense
+2026-12-17 02:44:37,640 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:37,640 - INFO - [director] - pacing_control: [2]
+2026-12-17 02:44:39,745 - INFO - [director_validation] - LLM validation failed. Verdict: All candidates fail to meet core narrative and visual coherence requirements for 'Face still intense' with Composition_Similarity_Priority.
+2026-12-17 02:44:42,714 - INFO - [director] - Retrieval query for segment: Still face close-up
+2026-12-17 02:44:42,714 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:44:42,714 - INFO - [director] - pacing_control: [2]
+2026-12-17 02:44:42,724 - WARNING - [main] - Validation disabled or max attempts reached. Automatically selecting the top candidate.
+2026-12-17 02:44:46,544 - INFO - [director] - Retrieval query for segment: Character dodging energy blast
+2026-12-17 02:44:46,544 - INFO - [director] - weight_profile: Visual_Complexity_Priority
+2026-12-17 02:44:46,544 - INFO - [director] - pacing_control: [1, 1, 1, 1, 2, 2]
+2026-12-17 02:44:49,704 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 is the best due to superior motion continuity and energy alignment, matching the visual complexity priority.
+2026-12-17 02:44:52,285 - INFO - [director] - Retrieval query for segment: Fighter dodging blast
+2026-12-17 02:44:52,285 - INFO - [director] - weight_profile: Visual_Complexity_Priority
+2026-12-17 02:44:52,285 - INFO - [director] - pacing_control: [2, 2, 4]
+2026-12-17 02:44:54,905 - INFO - [director_validation] - LLM validation failed. Verdict: All candidates fail to meet visual complexity and pacing requirements for the 'Fighter dodging blast' query.
+2026-12-17 02:44:58,232 - INFO - [director] - Retrieval query for segment: Aerial combat in glowing arena
+2026-12-17 02:44:58,232 - INFO - [director] - weight_profile: Visual_Complexity_Priority
+2026-12-17 02:44:58,232 - INFO - [director] - pacing_control: [2, 2, 1, 1, 2, 2]
+2026-12-17 02:45:00,875 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best matches the aerial combat and glowing arena theme with optimal pacing and visual continuity.
+2026-12-17 02:45:04,085 - INFO - [director] - Retrieval query for segment: Fast character dodging blast
+2026-12-17 02:45:04,085 - INFO - [director] - weight_profile: Motion_Continuity_Priority
+2026-12-17 02:45:04,085 - INFO - [director] - pacing_control: [1, 1, 1, 1, 2, 2]
+2026-12-17 02:45:07,241 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best matches the query with optimal motion continuity and pacing alignment.
+2026-12-17 02:45:10,884 - INFO - [director] - Retrieval query for segment: Tech fighter firing weapon
+2026-12-17 02:45:10,884 - INFO - [director] - weight_profile: Visual_Complexity_Priority
+2026-12-17 02:45:10,884 - INFO - [director] - pacing_control: [2, 2]
+2026-12-17 02:45:12,234 - INFO - [director_validation] - LLM validation failed. Verdict: No candidate meets the query requirements due to complete absence of visual content.
+2026-12-17 02:45:16,004 - INFO - [director] - Retrieval query for segment: Energy weapon firing
+2026-12-17 02:45:16,004 - INFO - [director] - weight_profile: Visual_Complexity_Priority
+2026-12-17 02:45:16,004 - INFO - [director] - pacing_control: [1, 1, 1, 1]
+2026-12-17 02:45:17,718 - INFO - [director_validation] - LLM validation passed. Verdict: Candidate 0 best matches the energy weapon firing query with optimal visual complexity and pacing.
+2026-12-17 02:45:20,686 - INFO - [director] - Retrieval query for segment: Close-up of mirrored face
+2026-12-17 02:45:20,686 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:45:20,686 - INFO - [director] - pacing_control: [4, 2]
+2026-12-17 02:45:22,120 - INFO - [director_validation] - LLM validation failed. Verdict: All candidates fail to meet basic visual requirements for the query.
+2026-12-17 02:45:25,204 - INFO - [director] - Retrieval query for segment: Face in glowing tunnel
+2026-12-17 02:45:25,204 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:45:25,204 - INFO - [director] - pacing_control: [2, 4, 1]
+2026-12-17 02:45:27,372 - INFO - [director_validation] - LLM validation failed. Verdict: Neither candidate meets the query's core visual requirement of a 'face in glowing tunnel'.
+2026-12-17 02:45:30,768 - INFO - [director] - Retrieval query for segment: Face in glowing corridor
+2026-12-17 02:45:30,768 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:45:30,768 - INFO - [director] - pacing_control: [4, 2]
+2026-12-17 02:45:30,778 - WARNING - [main] - Validation disabled or max attempts reached. Automatically selecting the top candidate.
+2026-12-17 02:45:34,034 - INFO - [director] - Retrieval query for segment: Close-up face in light tunnel
+2026-12-17 02:45:34,034 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:45:34,034 - INFO - [director] - pacing_control: [1]
+2026-12-17 02:45:35,423 - INFO - [director_validation] - LLM validation failed. Verdict: Neither candidate meets the query's core requirement of a close-up face in a light tunnel.
+2026-12-17 02:45:38,614 - INFO - [director] - Retrieval query for segment: Face in glowing passage
+2026-12-17 02:45:38,614 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:45:38,614 - INFO - [director] - pacing_control: [1]
+2026-12-17 02:45:39,906 - INFO - [director_validation] - LLM validation failed. Verdict: Neither candidate meets the query's core requirement of a 'face in glowing passage' due to poor alignment and lack of visual coherence.
+2026-12-17 02:45:43,669 - INFO - [director] - Retrieval query for segment: Mirror face in light tunnel
+2026-12-17 02:45:43,669 - INFO - [director] - weight_profile: Composition_Similarity_Priority
+2026-12-17 02:45:43,669 - INFO - [director] - pacing_control: [1]
+2026-12-17 02:45:43,678 - WARNING - [main] - Validation disabled or max attempts reached. Automatically selecting the top candidate.

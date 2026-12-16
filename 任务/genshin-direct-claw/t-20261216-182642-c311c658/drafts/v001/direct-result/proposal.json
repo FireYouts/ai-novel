@@ -1,0 +1,334 @@
+{
+  "song_s": 75.55,
+  "frames": 1800,
+  "target_frames": 1800,
+  "missing_ranges": [
+    [
+      354,
+      495
+    ],
+    [
+      1549,
+      1689
+    ],
+    [
+      1689,
+      1760
+    ]
+  ],
+  "shots": [
+    {
+      "src": "v1",
+      "first": 1615,
+      "last": 1651,
+      "candidate": [
+        0,
+        73
+      ],
+      "proxy": "range00012",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 303,
+      "last": 373,
+      "candidate": [
+        73,
+        214
+      ],
+      "proxy": "range00003",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 69,
+      "last": 138,
+      "candidate": [
+        214,
+        354
+      ],
+      "proxy": "range00001",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 572,
+      "last": 606,
+      "candidate": [
+        495,
+        565
+      ],
+      "proxy": "range00004",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 166,
+      "last": 183,
+      "candidate": [
+        565,
+        600
+      ],
+      "proxy": "range00002",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1261,
+      "last": 1278,
+      "candidate": [
+        600,
+        635
+      ],
+      "proxy": "range00008",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 265,
+      "last": 282,
+      "candidate": [
+        635,
+        670
+      ],
+      "proxy": "range00002",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 228,
+      "last": 245,
+      "candidate": [
+        670,
+        705
+      ],
+      "proxy": "range00002",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 385,
+      "last": 420,
+      "candidate": [
+        705,
+        776
+      ],
+      "proxy": "range00003",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1129,
+      "last": 1163,
+      "candidate": [
+        776,
+        846
+      ],
+      "proxy": "range00008",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 913,
+      "last": 947,
+      "candidate": [
+        846,
+        916
+      ],
+      "proxy": "range00006",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 1021,
+      "last": 1056,
+      "candidate": [
+        916,
+        987
+      ],
+      "proxy": "range00007",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 809,
+      "last": 826,
+      "candidate": [
+        987,
+        1022
+      ],
+      "proxy": "range00005",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 888,
+      "last": 905,
+      "candidate": [
+        1022,
+        1057
+      ],
+      "proxy": "range00006",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1556,
+      "last": 1590,
+      "candidate": [
+        1057,
+        1127
+      ],
+      "proxy": "range00011",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 768,
+      "last": 785,
+      "candidate": [
+        1127,
+        1162
+      ],
+      "proxy": "range00005",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 962,
+      "last": 979,
+      "candidate": [
+        1162,
+        1197
+      ],
+      "proxy": "range00006",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1212,
+      "last": 1229,
+      "candidate": [
+        1197,
+        1233
+      ],
+      "proxy": "range00008",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 1337,
+      "last": 1354,
+      "candidate": [
+        1233,
+        1268
+      ],
+      "proxy": "range00009",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1851,
+      "last": 1885,
+      "candidate": [
+        1268,
+        1338
+      ],
+      "proxy": "range00014",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 1941,
+      "last": 1975,
+      "candidate": [
+        1338,
+        1408
+      ],
+      "proxy": "range00015",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 1465,
+      "last": 1482,
+      "candidate": [
+        1408,
+        1443
+      ],
+      "proxy": "range00010",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1778,
+      "last": 1795,
+      "candidate": [
+        1443,
+        1478
+      ],
+      "proxy": "range00013",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1187,
+      "last": 1204,
+      "candidate": [
+        1478,
+        1514
+      ],
+      "proxy": "range00008",
+      "length_delta": 0,
+      "cadence_changed": false
+    },
+    {
+      "src": "v1",
+      "first": 998,
+      "last": 1015,
+      "candidate": [
+        1514,
+        1549
+      ],
+      "proxy": "range00007",
+      "length_delta": 1,
+      "cadence_changed": true
+    },
+    {
+      "src": "v1",
+      "first": 1830,
+      "last": 1849,
+      "candidate": [
+        1760,
+        1800
+      ],
+      "proxy": "range00014",
+      "length_delta": 0,
+      "cadence_changed": false
+    }
+  ],
+  "note": "先补黑场，复看舍入和节奏差异，再按原画填写镜表"
+}

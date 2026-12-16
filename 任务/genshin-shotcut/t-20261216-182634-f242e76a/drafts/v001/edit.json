@@ -1,0 +1,344 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "style": "实机演示",
+  "skin": "原皮",
+  "approved": {
+    "v1": {
+      "style": "实机演示",
+      "skin": "原皮",
+      "ranges": [
+        [
+          7,
+          145
+        ],
+        [
+          154,
+          282
+        ],
+        [
+          283,
+          453
+        ],
+        [
+          548,
+          630
+        ],
+        [
+          717,
+          827
+        ],
+        [
+          842,
+          984
+        ],
+        [
+          985,
+          1073
+        ],
+        [
+          1074,
+          1279
+        ],
+        [
+          1335,
+          1375
+        ],
+        [
+          1429,
+          1484
+        ],
+        [
+          1520,
+          1608
+        ],
+        [
+          1609,
+          1719
+        ],
+        [
+          1720,
+          1808
+        ],
+        [
+          1809,
+          1903
+        ],
+        [
+          1904,
+          2004
+        ]
+      ]
+    }
+  },
+  "music": [
+    {
+      "frame": 0,
+      "song_s": 75.55
+    }
+  ],
+  "beats": [
+    {
+      "frame": 3,
+      "song_s": 75.6,
+      "event": "人声入场",
+      "action_frame": 0
+    },
+    {
+      "frame": 108,
+      "song_s": 77.35,
+      "event": "转入场中起势",
+      "action_frame": 110
+    },
+    {
+      "frame": 143,
+      "song_s": 77.93333,
+      "event": "紫光落地",
+      "action_frame": 144
+    },
+    {
+      "frame": 284,
+      "song_s": 80.28333,
+      "event": "转入红色弧光",
+      "action_frame": 286
+    },
+    {
+      "frame": 425,
+      "song_s": 82.63333,
+      "event": "错身红光",
+      "action_frame": 424
+    },
+    {
+      "frame": 565,
+      "song_s": 84.96667,
+      "event": "主鼓切蓝色近景",
+      "action_frame": 564
+    },
+    {
+      "frame": 653,
+      "song_s": 86.43333,
+      "event": "双影相接",
+      "action_frame": 654
+    },
+    {
+      "frame": 706,
+      "song_s": 87.31667,
+      "event": "红蓝对峙拉远",
+      "action_frame": 706
+    },
+    {
+      "frame": 846,
+      "song_s": 89.65,
+      "event": "两道光交错",
+      "action_frame": 844
+    },
+    {
+      "frame": 934,
+      "song_s": 91.11667,
+      "event": "交错突进",
+      "action_frame": 936
+    },
+    {
+      "frame": 1057,
+      "song_s": 93.16667,
+      "event": "蓝光上挑",
+      "action_frame": 1062
+    },
+    {
+      "frame": 1127,
+      "song_s": 94.33333,
+      "event": "闪身腾空",
+      "action_frame": 1122
+    },
+    {
+      "frame": 1268,
+      "song_s": 96.68333,
+      "event": "地面放光",
+      "action_frame": 1264
+    },
+    {
+      "frame": 1408,
+      "song_s": 99.01667,
+      "event": "进入回廊",
+      "action_frame": 1402
+    },
+    {
+      "frame": 1549,
+      "song_s": 101.36667,
+      "event": "空间收紧",
+      "action_frame": 1548
+    },
+    {
+      "frame": 1654,
+      "song_s": 103.11667,
+      "event": "最后重鼓冲破镜面",
+      "action_frame": 1658
+    },
+    {
+      "frame": 1672,
+      "song_s": 103.41667,
+      "event": "人声收束回到起势",
+      "action_frame": 1682
+    }
+  ],
+  "mix": "任务/genshin-shotcut/t-20261216-182634-f242e76a/drafts/v001/MANDALA-30s.flac",
+  "shots": [
+    {
+      "src": "v1",
+      "first": 20,
+      "last": 74,
+      "rect": [
+        172,
+        16,
+        1408,
+        792
+      ],
+      "title": "双影转身",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 295,
+      "last": 365,
+      "rect": [
+        272,
+        186,
+        1280,
+        720
+      ],
+      "title": "紫光落地接红弧",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 366,
+      "last": 443,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "红弧环绕",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 907,
+      "last": 984,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "闪避接追身",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 1075,
+      "last": 1145,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "蓝影切换与回眸",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 1146,
+      "last": 1250,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "交叉光束破开空间",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 1530,
+      "last": 1599,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "迎光突进与双人交错",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 1659,
+      "last": 1719,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "竖光反打与双瞳亮起",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 1730,
+      "last": 1793,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "地面流光扩散",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 1814,
+      "last": 1903,
+      "rect": [
+        172,
+        74,
+        1408,
+        792
+      ],
+      "title": "倒影分裂转入回廊",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 1904,
+      "last": 2001,
+      "rect": [
+        192,
+        148,
+        1536,
+        864
+      ],
+      "title": "蓝色旋涡冲破镜面",
+      "kind": "performance"
+    },
+    {
+      "src": "v1",
+      "first": 86,
+      "last": 144,
+      "rect": [
+        128,
+        8,
+        1440,
+        810
+      ],
+      "title": "亮光后回到起势",
+      "kind": "performance"
+    }
+  ]
+}

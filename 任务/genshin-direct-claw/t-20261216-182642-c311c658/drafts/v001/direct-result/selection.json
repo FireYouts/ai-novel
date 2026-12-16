@@ -1,0 +1,426 @@
+{
+  "video_candidates": [
+    {
+      "video_id": "BLACK_SCREEN",
+      "shot_idx": -1,
+      "start_frame": 0,
+      "end_frame": -1,
+      "score": {
+        "prompt": 0,
+        "semantic": 0,
+        "saliency": 0,
+        "motion": 0,
+        "energy": 0,
+        "combined": 0
+      }
+    },
+    {
+      "video_id": "range00012",
+      "shot_idx": 0,
+      "start_frame": 12,
+      "end_frame": 84,
+      "score": {
+        "prompt": 0.12852753698825836,
+        "semantic": 0.0,
+        "saliency": 0.0,
+        "motion": 0.0,
+        "energy": 0.9385879519030933,
+        "combined": 5.810792399424507
+      }
+    },
+    {
+      "video_id": "range00003",
+      "shot_idx": 1,
+      "start_frame": 40,
+      "end_frame": 180,
+      "score": {
+        "prompt": 0.09506180882453918,
+        "semantic": 0.8777118921279907,
+        "saliency": 0.8581376447733295,
+        "motion": 0.8725488786108144,
+        "energy": 0.8593649448625428,
+        "combined": 17.87891010727237
+      }
+    },
+    {
+      "video_id": "range00001",
+      "shot_idx": 0,
+      "start_frame": 124,
+      "end_frame": 263,
+      "score": {
+        "prompt": 0.22595864534378052,
+        "semantic": 0.8678390383720398,
+        "saliency": 0.8564534475445653,
+        "motion": 0.5495679249049401,
+        "energy": 3.360235903602722e-08,
+        "combined": 15.859754718626629
+      }
+    },
+    {
+      "video_id": "BLACK_SCREEN",
+      "shot_idx": -1,
+      "start_frame": 0,
+      "end_frame": 140,
+      "score": {
+        "prompt": 0,
+        "semantic": 0,
+        "saliency": 0,
+        "motion": 0,
+        "energy": 0,
+        "combined": 0
+      }
+    },
+    {
+      "video_id": "range00004",
+      "shot_idx": 1,
+      "start_frame": 48,
+      "end_frame": 117,
+      "score": {
+        "prompt": 0.18961413204669952,
+        "semantic": 0.0,
+        "saliency": 0.0,
+        "motion": 0.0,
+        "energy": 0.9324389629247316,
+        "combined": 6.763581964446119
+      }
+    },
+    {
+      "video_id": "range00002",
+      "shot_idx": 0,
+      "start_frame": 24,
+      "end_frame": 58,
+      "score": {
+        "prompt": 0.26863688230514526,
+        "semantic": 0.9151724576950073,
+        "saliency": 0.9198368260498575,
+        "motion": 0.7383970896044049,
+        "energy": 0.9901291497985901,
+        "combined": 20.96295631979698
+      }
+    },
+    {
+      "video_id": "range00008",
+      "shot_idx": 9,
+      "start_frame": 374,
+      "end_frame": 408,
+      "score": {
+        "prompt": 0.2955367863178253,
+        "semantic": 0.920853853225708,
+        "saliency": 0.8715363779322056,
+        "motion": 0.9679604603717562,
+        "energy": 0.9762850354040101,
+        "combined": 22.334636361615136
+      }
+    },
+    {
+      "video_id": "range00002",
+      "shot_idx": 5,
+      "start_frame": 222,
+      "end_frame": 256,
+      "score": {
+        "prompt": 0.2691171169281006,
+        "semantic": 0.8564054369926453,
+        "saliency": 0.8715915499889988,
+        "motion": 0.7270753021235146,
+        "energy": 0.9999988448422903,
+        "combined": 20.49745889986449
+      }
+    },
+    {
+      "video_id": "range00002",
+      "shot_idx": 3,
+      "start_frame": 148,
+      "end_frame": 182,
+      "score": {
+        "prompt": 0.2890486717224121,
+        "semantic": 0.8210731148719788,
+        "saliency": 0.9260781887137534,
+        "motion": 0.8569119244347596,
+        "energy": 0.9976943580053184,
+        "combined": 21.986726350770432
+      }
+    },
+    {
+      "video_id": "range00003",
+      "shot_idx": 3,
+      "start_frame": 204,
+      "end_frame": 274,
+      "score": {
+        "prompt": 0.2944965660572052,
+        "semantic": 0.9228453040122986,
+        "saliency": 0.8577285246772443,
+        "motion": 0.8928027981840477,
+        "energy": 0.973380028456844,
+        "combined": 21.746955461277196
+      }
+    },
+    {
+      "video_id": "range00008",
+      "shot_idx": 2,
+      "start_frame": 110,
+      "end_frame": 179,
+      "score": {
+        "prompt": 0.26267558336257935,
+        "semantic": 0.8567190766334534,
+        "saliency": 0.7459559013509975,
+        "motion": 0.5690066350223459,
+        "energy": 0.9974254417483199,
+        "combined": 18.43091719837006
+      }
+    },
+    {
+      "video_id": "range00006",
+      "shot_idx": 2,
+      "start_frame": 142,
+      "end_frame": 211,
+      "score": {
+        "prompt": 0.299128919839859,
+        "semantic": 0.8006552457809448,
+        "saliency": 0.8848378017700942,
+        "motion": 0.6665610658565208,
+        "energy": 8.578917943319359e-05,
+        "combined": 16.6651299292363
+      }
+    },
+    {
+      "video_id": "range00007",
+      "shot_idx": 2,
+      "start_frame": 72,
+      "end_frame": 142,
+      "score": {
+        "prompt": 0.3293773829936981,
+        "semantic": 0.8812220096588135,
+        "saliency": 0.962686122222635,
+        "motion": 0.7048521714162884,
+        "energy": 0.35146363893468774,
+        "combined": 19.487716699575547
+      }
+    },
+    {
+      "video_id": "range00005",
+      "shot_idx": 6,
+      "start_frame": 184,
+      "end_frame": 218,
+      "score": {
+        "prompt": 0.30361616611480713,
+        "semantic": 0.9064581990242004,
+        "saliency": 0.9473604101025104,
+        "motion": 0.6997416192601098,
+        "energy": 0.7070294827966497,
+        "combined": 20.369767784428454
+      }
+    },
+    {
+      "video_id": "range00006",
+      "shot_idx": 1,
+      "start_frame": 92,
+      "end_frame": 126,
+      "score": {
+        "prompt": 0.2838762104511261,
+        "semantic": 0.861065685749054,
+        "saliency": 0.9274600316167761,
+        "motion": 0.8793669206984848,
+        "energy": 0.9877628197891477,
+        "combined": 22.050018109248782
+      }
+    },
+    {
+      "video_id": "range00011",
+      "shot_idx": 2,
+      "start_frame": 72,
+      "end_frame": 141,
+      "score": {
+        "prompt": 0.3216434717178345,
+        "semantic": 0.8000444769859314,
+        "saliency": 0.8797619721568027,
+        "motion": 0.604855596924562,
+        "energy": 0.20588068727261255,
+        "combined": 17.437092132363528
+      }
+    },
+    {
+      "video_id": "range00005",
+      "shot_idx": 5,
+      "start_frame": 102,
+      "end_frame": 136,
+      "score": {
+        "prompt": 0.2974098324775696,
+        "semantic": 0.8802317380905151,
+        "saliency": 0.7622575898645334,
+        "motion": 0.5783599442902743,
+        "energy": 0.989997312655822,
+        "combined": 15.750173042406177
+      }
+    },
+    {
+      "video_id": "range00006",
+      "shot_idx": 3,
+      "start_frame": 240,
+      "end_frame": 274,
+      "score": {
+        "prompt": 0.3058246076107025,
+        "semantic": 0.93767249584198,
+        "saliency": 0.9360439608039872,
+        "motion": 0.9312079124503863,
+        "energy": 0.33225279512571154,
+        "combined": 16.481628619327132
+      }
+    },
+    {
+      "video_id": "range00008",
+      "shot_idx": 6,
+      "start_frame": 276,
+      "end_frame": 311,
+      "score": {
+        "prompt": 0.2670935392379761,
+        "semantic": 0.8418399095535278,
+        "saliency": 0.8167880174930702,
+        "motion": 0.7922713536770651,
+        "energy": 0.9037350612091314,
+        "combined": 16.70202364660033
+      }
+    },
+    {
+      "video_id": "range00009",
+      "shot_idx": 0,
+      "start_frame": 4,
+      "end_frame": 38,
+      "score": {
+        "prompt": 0.2959059178829193,
+        "semantic": 0.8528579473495483,
+        "saliency": 0.8752647325194849,
+        "motion": 0.7013634681706548,
+        "energy": 0.997955207985133,
+        "combined": 16.940610675821
+      }
+    },
+    {
+      "video_id": "range00014",
+      "shot_idx": 3,
+      "start_frame": 84,
+      "end_frame": 153,
+      "score": {
+        "prompt": 0.26079899072647095,
+        "semantic": 0.8040560483932495,
+        "saliency": 0.8961913731999078,
+        "motion": 0.5134222747706972,
+        "energy": 0.01671129716410105,
+        "combined": 10.943446033238583
+      }
+    },
+    {
+      "video_id": "range00015",
+      "shot_idx": 3,
+      "start_frame": 74,
+      "end_frame": 143,
+      "score": {
+        "prompt": 0.2586478292942047,
+        "semantic": 0.899118185043335,
+        "saliency": 0.8339523071403595,
+        "motion": 0.7752023556317529,
+        "energy": 0.0032735705044360853,
+        "combined": 12.920101195103097
+      }
+    },
+    {
+      "video_id": "range00010",
+      "shot_idx": 3,
+      "start_frame": 72,
+      "end_frame": 106,
+      "score": {
+        "prompt": 0.24953202903270721,
+        "semantic": 0.7179974317550659,
+        "saliency": 0.8184229418454725,
+        "motion": 0.570388577697756,
+        "energy": 0.400160200579909,
+        "combined": 16.280865699548333
+      }
+    },
+    {
+      "video_id": "range00013",
+      "shot_idx": 4,
+      "start_frame": 116,
+      "end_frame": 150,
+      "score": {
+        "prompt": 0.2415020763874054,
+        "semantic": 0.7421541213989258,
+        "saliency": 0.9322689620293346,
+        "motion": 0.7761662038770835,
+        "energy": 0.9974535186506437,
+        "combined": 20.711150337697163
+      }
+    },
+    {
+      "video_id": "range00008",
+      "shot_idx": 4,
+      "start_frame": 226,
+      "end_frame": 261,
+      "score": {
+        "prompt": 0.27304577827453613,
+        "semantic": 0.8423486948013306,
+        "saliency": 0.8813914033848549,
+        "motion": 0.610751949701966,
+        "energy": 0.8710867561487063,
+        "combined": 19.41107109707937
+      }
+    },
+    {
+      "video_id": "range00007",
+      "shot_idx": 1,
+      "start_frame": 26,
+      "end_frame": 60,
+      "score": {
+        "prompt": 0.2714097201824188,
+        "semantic": 0.7493369579315186,
+        "saliency": 0.9436940069074595,
+        "motion": 0.4936577007864174,
+        "energy": 0.9832978167164118,
+        "combined": 19.536582007694047
+      }
+    },
+    {
+      "video_id": "BLACK_SCREEN",
+      "shot_idx": -1,
+      "start_frame": 0,
+      "end_frame": 139,
+      "score": {
+        "prompt": 0,
+        "semantic": 0,
+        "saliency": 0,
+        "motion": 0,
+        "energy": 0,
+        "combined": 0
+      }
+    },
+    {
+      "video_id": "BLACK_SCREEN",
+      "shot_idx": -1,
+      "start_frame": 0,
+      "end_frame": 70,
+      "score": {
+        "prompt": 0,
+        "semantic": 0,
+        "saliency": 0,
+        "motion": 0,
+        "energy": 0,
+        "combined": 0
+      }
+    },
+    {
+      "video_id": "range00014",
+      "shot_idx": 2,
+      "start_frame": 42,
+      "end_frame": 81,
+      "score": {
+        "prompt": 0.2030879259109497,
+        "semantic": 0.0,
+        "saliency": 0.0,
+        "motion": 0.0,
+        "energy": 3.43124128585216e-123,
+        "combined": 3.2494068145751953
+      }
+    }
+  ],
+  "total_frames": 1800,
+  "total_score": 437.20947360540697
+}

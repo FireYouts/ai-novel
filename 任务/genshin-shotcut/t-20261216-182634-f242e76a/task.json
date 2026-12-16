@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-182634-f242e76a",
+  "title": "《绝区零》挽昼 × FUNK MANDALA · A 版",
+  "scene_id": "genshin-shotcut",
+  "created_at": "2026-12-16T18:26:34+00:00",
+  "updated_at": "2026-12-16T18:51:09+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-16T18:51:08+00:00"
+    },
+    "music": {
+      "status": "completed",
+      "output": "drafts/v001/制作记录.md",
+      "updated_at": "2026-12-16T18:51:08+00:00"
+    },
+    "footage": {
+      "status": "completed",
+      "output": "drafts/v001/edit.json",
+      "updated_at": "2026-12-16T18:51:08+00:00"
+    },
+    "connect": {
+      "status": "completed",
+      "output": "drafts/v001/readback.json",
+      "updated_at": "2026-12-16T18:51:08+00:00"
+    },
+    "assembly": {
+      "status": "completed",
+      "output": "drafts/v001/Shotcut-dc6e9d80163a.mlt",
+      "updated_at": "2026-12-16T18:51:08+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "drafts/v001/Shotcut-dc6e9d80163a-0-288.mp4",
+      "updated_at": "2026-12-16T18:51:08+00:00"
+    },
+    "edit": {
+      "status": "completed",
+      "output": "drafts/v001/cut.json",
+      "updated_at": "2026-12-16T18:51:08+00:00"
+    },
+    "mix": {
+      "status": "completed",
+      "output": "drafts/v001/制作记录.md",
+      "updated_at": "2026-12-16T18:51:09+00:00"
+    },
+    "conform": {
+      "status": "completed",
+      "output": "drafts/v001/shotcut-export.json",
+      "updated_at": "2026-12-16T18:51:09+00:00"
+    },
+    "review": {
+      "status": "completed",
+      "output": "drafts/v001/review-external-master-focus/focus.md",
+      "updated_at": "2026-12-16T18:51:09+00:00"
+    },
+    "package": {
+      "status": "completed",
+      "output": "exports/v001/封面.jpg",
+      "updated_at": "2026-12-16T18:51:09+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "exports/v001/master.mp4",
+      "updated_at": "2026-12-16T18:51:09+00:00"
+    }
+  }
+}

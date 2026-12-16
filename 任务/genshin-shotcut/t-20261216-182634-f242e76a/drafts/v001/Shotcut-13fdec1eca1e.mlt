@@ -1,0 +1,383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mlt LC_NUMERIC="C" version="7.41.0" title="Shotcut version 26.8.1" producer="tractor0" root="E:/AI/GenshinFunkRuntime/tmpf03b1lk9">
+  <profile description="1920x1080 60.000 fps" width="1920" height="1080" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="60" frame_rate_den="1" colorspace="709" />
+  <producer id="black" in="0" out="1799">
+    <property name="length">1800</property>
+    <property name="eof">pause</property>
+    <property name="resource">0</property>
+    <property name="mlt_service">color</property>
+    <property name="mlt_image_format">rgba</property>
+    <property name="set.test_audio">0</property>
+  </producer>
+  <producer id="producer_28b5e59811e0" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">双影转身</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_2ade3d55bb25">
+      <property name="mlt_service">crop</property>
+      <property name="left">172</property>
+      <property name="top">16</property>
+      <property name="right">340</property>
+      <property name="bottom">272</property>
+    </filter>
+  </producer>
+  <producer id="producer_39423769eb6d" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">紫色落圈转红光</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_8515f02e592c">
+      <property name="mlt_service">crop</property>
+      <property name="left">272</property>
+      <property name="top">186</property>
+      <property name="right">368</property>
+      <property name="bottom">174</property>
+    </filter>
+  </producer>
+  <producer id="producer_5ea8e94f3b00" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">红弧环绕</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_3328ba8a17c2">
+      <property name="mlt_service">crop</property>
+      <property name="left">192</property>
+      <property name="top">156</property>
+      <property name="right">192</property>
+      <property name="bottom">60</property>
+    </filter>
+  </producer>
+  <producer id="producer_ea2d66285830" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">闪避接追身</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_6efca94398fd">
+      <property name="mlt_service">crop</property>
+      <property name="left">192</property>
+      <property name="top">162</property>
+      <property name="right">192</property>
+      <property name="bottom">54</property>
+    </filter>
+  </producer>
+  <producer id="producer_643ec77a3653" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">蓝影切换与回眸</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_5931816e94e6">
+      <property name="mlt_service">crop</property>
+      <property name="left">192</property>
+      <property name="top">156</property>
+      <property name="right">192</property>
+      <property name="bottom">60</property>
+    </filter>
+  </producer>
+  <producer id="producer_54f24723660a" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">交叉光束破开空间</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_770652acc916">
+      <property name="mlt_service">crop</property>
+      <property name="left">160</property>
+      <property name="top">134</property>
+      <property name="right">160</property>
+      <property name="bottom">46</property>
+    </filter>
+  </producer>
+  <producer id="producer_68375605a31f" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">迎光突进与双人交错</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_a1f3ab68b93f">
+      <property name="mlt_service">crop</property>
+      <property name="left">192</property>
+      <property name="top">154</property>
+      <property name="right">192</property>
+      <property name="bottom">62</property>
+    </filter>
+  </producer>
+  <producer id="producer_4cfcec95a710" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">竖光反打与双瞳亮起</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_b279ec320fff">
+      <property name="mlt_service">crop</property>
+      <property name="left">160</property>
+      <property name="top">134</property>
+      <property name="right">160</property>
+      <property name="bottom">46</property>
+    </filter>
+  </producer>
+  <producer id="producer_bb5e4239e8a2" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">地面流光扩散</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_74898b394cf9">
+      <property name="mlt_service">crop</property>
+      <property name="left">192</property>
+      <property name="top">156</property>
+      <property name="right">192</property>
+      <property name="bottom">60</property>
+    </filter>
+  </producer>
+  <producer id="producer_3306ab8d1ce9" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">倒影分裂转入回廊</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_12e0ecf55de1">
+      <property name="mlt_service">crop</property>
+      <property name="left">172</property>
+      <property name="top">74</property>
+      <property name="right">340</property>
+      <property name="bottom">214</property>
+    </filter>
+  </producer>
+  <producer id="producer_753ad6587ae7" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">蓝色旋涡冲破镜面</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_995dd3915d00">
+      <property name="mlt_service">crop</property>
+      <property name="left">160</property>
+      <property name="top">136</property>
+      <property name="right">160</property>
+      <property name="bottom">44</property>
+    </filter>
+  </producer>
+  <producer id="producer_c92a51abfd83" in="0" out="4929">
+    <property name="length">4930</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/先导演示.mp4</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">亮光后回到起势</property>
+    <property name="shotcut:hash">6ecafab8e7d60e0b237541e7d34191aa</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+    <filter id="filter_e40ffa1210b5">
+      <property name="mlt_service">crop</property>
+      <property name="left">128</property>
+      <property name="top">8</property>
+      <property name="right">352</property>
+      <property name="bottom">262</property>
+    </filter>
+  </producer>
+  <producer id="producer_6d334d32976c" in="0" out="1799">
+    <property name="length">1800</property>
+    <property name="eof">pause</property>
+    <property name="resource">E:/AI/ai-novel/任务/genshin-shotcut/t-20261216-182634-f242e76a/drafts/v001/MANDALA-30s.flac</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="shotcut:caption">音乐</property>
+    <property name="shotcut:hash">3f950374f471aedc5c28f168c2e113d3</property>
+    <property name="seekable">1</property>
+    <property name="shotcut:skipConvert">1</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="0" out="1799" />
+  </playlist>
+  <playlist id="playlist_v1">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1</property>
+    <property name="hide">2</property>
+    <entry producer="producer_28b5e59811e0" in="19" out="160" />
+    <entry producer="producer_39423769eb6d" in="589" out="730" />
+    <entry producer="producer_5ea8e94f3b00" in="747" out="886" />
+    <entry producer="producer_ea2d66285830" in="1829" out="1968" />
+    <entry producer="producer_643ec77a3653" in="2149" out="2290" />
+    <entry producer="producer_54f24723660a" in="2291" out="2500" />
+    <entry producer="producer_68375605a31f" in="3059" out="3198" />
+    <entry producer="producer_4cfcec95a710" in="3317" out="3438" />
+    <entry producer="producer_bb5e4239e8a2" in="3459" out="3586" />
+    <entry producer="producer_3306ab8d1ce9" in="3627" out="3806" />
+    <entry producer="producer_753ad6587ae7" in="3807" out="4002" />
+    <entry producer="producer_c92a51abfd83" in="171" out="288" />
+  </playlist>
+  <playlist id="playlist_ebc64fd48f06">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">A1</property>
+    <property name="hide">1</property>
+    <entry producer="producer_6d334d32976c" in="0" out="1799" />
+  </playlist>
+  <tractor id="tractor0" in="0" out="1799">
+    <property name="shotcut">1</property>
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:processingMode">Native8Cpu</property>
+    <property name="shotcut:projectNote">游戏 · 绝区零</property>
+    <properties name="shotcut:markers">
+      <properties name="0">
+        <property name="text">人声入场</property>
+        <property name="start">00:00:00.050</property>
+        <property name="end">00:00:00.050</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="1">
+        <property name="text">紫色落圈</property>
+        <property name="start">00:00:02.383</property>
+        <property name="end">00:00:02.383</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="2">
+        <property name="text">转入红色弧光</property>
+        <property name="start">00:00:04.733</property>
+        <property name="end">00:00:04.733</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="3">
+        <property name="text">错身闪避</property>
+        <property name="start">00:00:07.083</property>
+        <property name="end">00:00:07.083</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="4">
+        <property name="text">主鼓切蓝色近景</property>
+        <property name="start">00:00:09.417</property>
+        <property name="end">00:00:09.417</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="5">
+        <property name="text">回眸拉开空间</property>
+        <property name="start">00:00:10.883</property>
+        <property name="end">00:00:10.883</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="6">
+        <property name="text">交叉光线掠过</property>
+        <property name="start">00:00:11.767</property>
+        <property name="end">00:00:11.767</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="7">
+        <property name="text">强光撞开</property>
+        <property name="start">00:00:14.100</property>
+        <property name="end">00:00:14.100</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="8">
+        <property name="text">交错突进</property>
+        <property name="start">00:00:15.567</property>
+        <property name="end">00:00:15.567</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="9">
+        <property name="text">蓝光上挑</property>
+        <property name="start">00:00:17.617</property>
+        <property name="end">00:00:17.617</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="10">
+        <property name="text">转身亮眼</property>
+        <property name="start">00:00:18.783</property>
+        <property name="end">00:00:18.783</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="11">
+        <property name="text">地面放光</property>
+        <property name="start">00:00:21.133</property>
+        <property name="end">00:00:21.133</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="12">
+        <property name="text">进入回廊</property>
+        <property name="start">00:00:23.467</property>
+        <property name="end">00:00:23.467</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="13">
+        <property name="text">空间收紧</property>
+        <property name="start">00:00:25.817</property>
+        <property name="end">00:00:25.817</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="14">
+        <property name="text">最后重鼓冲破镜面</property>
+        <property name="start">00:00:27.567</property>
+        <property name="end">00:00:27.567</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+      <properties name="15">
+        <property name="text">人声收束回到起势</property>
+        <property name="start">00:00:27.867</property>
+        <property name="end">00:00:27.867</property>
+        <property name="color">#00A0FF</property>
+      </properties>
+    </properties>
+    <track producer="background" />
+    <track producer="playlist_v1" hide="audio" />
+    <track producer="playlist_ebc64fd48f06" />
+    <transition id="transition_4fd5127de98b">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="shotcut:mcpDefault">1</property>
+    </transition>
+    <transition id="transition_34f41280cad3">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="threads">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="disable">1</property>
+      <property name="shotcut:mcpDefault">1</property>
+    </transition>
+    <transition id="transition_eca8615ed4a7">
+      <property name="a_track">0</property>
+      <property name="b_track">2</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="shotcut:mcpDefault">1</property>
+    </transition>
+  </tractor>
+</mlt>

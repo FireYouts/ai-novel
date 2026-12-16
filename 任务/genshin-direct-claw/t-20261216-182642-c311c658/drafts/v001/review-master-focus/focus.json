@@ -1,0 +1,3157 @@
+{
+  "schema_version": 1,
+  "task": "t-20261216-182642-c311c658",
+  "mode": "master",
+  "current": {
+    "version": "v001",
+    "file": "任务/genshin-direct-claw/t-20261216-182642-c311c658/exports/v001/master.mp4",
+    "sha256": "d9547f6ee5bf4e473698e86d55bdd34d19dd6ed1c6a03708000e25f33ff0e7a2",
+    "signature": "1c25b1243f641da9ba1f2f8e652aa295eaacb4785adaf42d83c17d940f6c23a4",
+    "qc": "任务/genshin-direct-claw/t-20261216-182642-c311c658/drafts/v001/master-qc.json",
+    "fps": 60,
+    "frames": 1800,
+    "warnings": []
+  },
+  "baseline": null,
+  "windows": [
+    {
+      "frame": 0,
+      "at_s": 0.0,
+      "song_s": 75.55,
+      "shot": 1,
+      "title": "蓝光突起",
+      "src": "v1",
+      "source_frame": 1615,
+      "source_s": 53.8333333,
+      "beats": [],
+      "labels": [
+        "开场",
+        "动作 · 蓝光起身"
+      ],
+      "baseline": null,
+      "start_frame": 0,
+      "end_frame": 60,
+      "start_s": 0.0,
+      "end_s": 1.0,
+      "clip_anchor_s": 0.0
+    },
+    {
+      "frame": 3,
+      "at_s": 0.05,
+      "song_s": 75.6,
+      "shot": 1,
+      "title": "蓝光突起",
+      "src": "v1",
+      "source_frame": 1616,
+      "source_s": 53.8666667,
+      "beats": [
+        {
+          "frame": 3,
+          "song_s": 75.6,
+          "event": "蓝光起身",
+          "action_frame": 0,
+          "offset_frames": -3,
+          "offset_ms": -50.0
+        }
+      ],
+      "labels": [
+        "蓝光起身"
+      ],
+      "baseline": null,
+      "start_frame": 0,
+      "end_frame": 63,
+      "start_s": 0.0,
+      "end_s": 1.05,
+      "clip_anchor_s": 0.05
+    },
+    {
+      "frame": 73,
+      "at_s": 1.2166667,
+      "song_s": 76.76666666666667,
+      "shot": 1,
+      "title": "蓝光突起",
+      "src": "v1",
+      "source_frame": 1651,
+      "source_s": 55.0333333,
+      "beats": [
+        {
+          "frame": 73,
+          "song_s": 76.76667,
+          "event": "紫光入场",
+          "action_frame": 74,
+          "offset_frames": 1,
+          "offset_ms": 16.667
+        }
+      ],
+      "labels": [
+        "紫光入场"
+      ],
+      "baseline": null,
+      "start_frame": 13,
+      "end_frame": 133,
+      "start_s": 0.2166667,
+      "end_s": 2.2166667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 74,
+      "at_s": 1.2333333,
+      "song_s": 76.78333333333333,
+      "shot": 2,
+      "title": "紫光落地追到红圈",
+      "src": "v1",
+      "source_frame": 303,
+      "source_s": 10.1,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 紫光入场"
+      ],
+      "baseline": null,
+      "start_frame": 14,
+      "end_frame": 134,
+      "start_s": 0.2333333,
+      "end_s": 2.2333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 214,
+      "at_s": 3.5666667,
+      "song_s": 79.11666666666666,
+      "shot": 3,
+      "title": "回眸接甩镜再转身",
+      "src": "v1",
+      "source_frame": 69,
+      "source_s": 2.3,
+      "beats": [
+        {
+          "frame": 214,
+          "song_s": 79.11667,
+          "event": "回望",
+          "action_frame": 214,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "回望"
+      ],
+      "baseline": null,
+      "start_frame": 154,
+      "end_frame": 274,
+      "start_s": 2.5666667,
+      "end_s": 4.5666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 354,
+      "at_s": 5.9,
+      "song_s": 81.45,
+      "shot": 4,
+      "title": "蓝影中回望",
+      "src": "v1",
+      "source_frame": 1075,
+      "source_s": 35.8333333,
+      "beats": [
+        {
+          "frame": 354,
+          "song_s": 81.45,
+          "event": "蓝色近景",
+          "action_frame": 354,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "蓝色近景"
+      ],
+      "baseline": null,
+      "start_frame": 294,
+      "end_frame": 414,
+      "start_s": 4.9,
+      "end_s": 6.9,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 460,
+      "at_s": 7.6666667,
+      "song_s": 83.21666666666667,
+      "shot": 4,
+      "title": "蓝影中回望",
+      "src": "v1",
+      "source_frame": 1128,
+      "source_s": 37.6,
+      "beats": [
+        {
+          "frame": 460,
+          "song_s": 83.21667,
+          "event": "回到场中",
+          "action_frame": 462,
+          "offset_frames": 2,
+          "offset_ms": 33.333
+        }
+      ],
+      "labels": [
+        "回到场中"
+      ],
+      "baseline": null,
+      "start_frame": 400,
+      "end_frame": 520,
+      "start_s": 6.6666667,
+      "end_s": 8.6666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 462,
+      "at_s": 7.7,
+      "song_s": 83.25,
+      "shot": 5,
+      "title": "闪身接两道蓝光",
+      "src": "v1",
+      "source_frame": 555,
+      "source_s": 18.5,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 回到场中"
+      ],
+      "baseline": null,
+      "start_frame": 402,
+      "end_frame": 522,
+      "start_s": 6.7,
+      "end_s": 8.7,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 564,
+      "at_s": 9.4,
+      "song_s": 84.95,
+      "shot": 6,
+      "title": "主鼓划出蓝弧",
+      "src": "v1",
+      "source_frame": 177,
+      "source_s": 5.9,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": null,
+      "start_frame": 504,
+      "end_frame": 624,
+      "start_s": 8.4,
+      "end_s": 10.4,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 565,
+      "at_s": 9.4166667,
+      "song_s": 84.96666666666667,
+      "shot": 6,
+      "title": "主鼓划出蓝弧",
+      "src": "v1",
+      "source_frame": 177,
+      "source_s": 5.9,
+      "beats": [
+        {
+          "frame": 565,
+          "song_s": 84.96667,
+          "event": "主鼓接蓝弧",
+          "action_frame": 566,
+          "offset_frames": 1,
+          "offset_ms": 16.667
+        }
+      ],
+      "labels": [
+        "主鼓接蓝弧"
+      ],
+      "baseline": null,
+      "start_frame": 505,
+      "end_frame": 625,
+      "start_s": 8.4166667,
+      "end_s": 10.4166667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 566,
+      "at_s": 9.4333333,
+      "song_s": 84.98333333333333,
+      "shot": 6,
+      "title": "主鼓划出蓝弧",
+      "src": "v1",
+      "source_frame": 178,
+      "source_s": 5.9333333,
+      "beats": [],
+      "labels": [
+        "动作 · 主鼓接蓝弧"
+      ],
+      "baseline": null,
+      "start_frame": 506,
+      "end_frame": 626,
+      "start_s": 8.4333333,
+      "end_s": 10.4333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 600,
+      "at_s": 10.0,
+      "song_s": 85.55,
+      "shot": 7,
+      "title": "蓝光踏圈",
+      "src": "v1",
+      "source_frame": 1261,
+      "source_s": 42.0333333,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 蓝色光圈"
+      ],
+      "baseline": null,
+      "start_frame": 540,
+      "end_frame": 660,
+      "start_s": 9.0,
+      "end_s": 11.0,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 601,
+      "at_s": 10.0166667,
+      "song_s": 85.56666666666666,
+      "shot": 7,
+      "title": "蓝光踏圈",
+      "src": "v1",
+      "source_frame": 1261,
+      "source_s": 42.0333333,
+      "beats": [
+        {
+          "frame": 601,
+          "song_s": 85.56667,
+          "event": "蓝色光圈",
+          "action_frame": 600,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "蓝色光圈"
+      ],
+      "baseline": null,
+      "start_frame": 541,
+      "end_frame": 661,
+      "start_s": 9.0166667,
+      "end_s": 11.0166667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 636,
+      "at_s": 10.6,
+      "song_s": 86.14999999999999,
+      "shot": 8,
+      "title": "横扫穿透",
+      "src": "v1",
+      "source_frame": 265,
+      "source_s": 8.8333333,
+      "beats": [
+        {
+          "frame": 636,
+          "song_s": 86.15,
+          "event": "横扫",
+          "action_frame": 636,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "横扫"
+      ],
+      "baseline": null,
+      "start_frame": 576,
+      "end_frame": 696,
+      "start_s": 9.6,
+      "end_s": 11.6,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 670,
+      "at_s": 11.1666667,
+      "song_s": 86.71666666666667,
+      "shot": 9,
+      "title": "红蓝光碰撞",
+      "src": "v1",
+      "source_frame": 228,
+      "source_s": 7.6,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 挡住红光"
+      ],
+      "baseline": null,
+      "start_frame": 610,
+      "end_frame": 730,
+      "start_s": 10.1666667,
+      "end_s": 12.1666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 671,
+      "at_s": 11.1833333,
+      "song_s": 86.73333333333333,
+      "shot": 9,
+      "title": "红蓝光碰撞",
+      "src": "v1",
+      "source_frame": 228,
+      "source_s": 7.6,
+      "beats": [
+        {
+          "frame": 671,
+          "song_s": 86.73333,
+          "event": "挡住红光",
+          "action_frame": 670,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "挡住红光"
+      ],
+      "baseline": null,
+      "start_frame": 611,
+      "end_frame": 731,
+      "start_s": 10.1833333,
+      "end_s": 12.1833333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 704,
+      "at_s": 11.7333333,
+      "song_s": 87.28333333333333,
+      "shot": 10,
+      "title": "红弧旋转",
+      "src": "v1",
+      "source_frame": 385,
+      "source_s": 12.8333333,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 红弧转起"
+      ],
+      "baseline": null,
+      "start_frame": 644,
+      "end_frame": 764,
+      "start_s": 10.7333333,
+      "end_s": 12.7333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 706,
+      "at_s": 11.7666667,
+      "song_s": 87.31666666666666,
+      "shot": 10,
+      "title": "红弧旋转",
+      "src": "v1",
+      "source_frame": 386,
+      "source_s": 12.8666667,
+      "beats": [
+        {
+          "frame": 706,
+          "song_s": 87.31667,
+          "event": "红弧转起",
+          "action_frame": 704,
+          "offset_frames": -2,
+          "offset_ms": -33.333
+        }
+      ],
+      "labels": [
+        "红弧转起"
+      ],
+      "baseline": null,
+      "start_frame": 646,
+      "end_frame": 766,
+      "start_s": 10.7666667,
+      "end_s": 12.7666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 776,
+      "at_s": 12.9333333,
+      "song_s": 88.48333333333333,
+      "shot": 11,
+      "title": "交错后拉远",
+      "src": "v1",
+      "source_frame": 1129,
+      "source_s": 37.6333333,
+      "beats": [
+        {
+          "frame": 776,
+          "song_s": 88.48333,
+          "event": "双影交错",
+          "action_frame": 776,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "双影交错"
+      ],
+      "baseline": null,
+      "start_frame": 716,
+      "end_frame": 836,
+      "start_s": 11.9333333,
+      "end_s": 13.9333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 846,
+      "at_s": 14.1,
+      "song_s": 89.64999999999999,
+      "shot": 12,
+      "title": "红弧逼近与退避",
+      "src": "v1",
+      "source_frame": 913,
+      "source_s": 30.4333333,
+      "beats": [
+        {
+          "frame": 846,
+          "song_s": 89.65,
+          "event": "红光错身",
+          "action_frame": 846,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "红光错身"
+      ],
+      "baseline": null,
+      "start_frame": 786,
+      "end_frame": 906,
+      "start_s": 13.1,
+      "end_s": 15.1,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 916,
+      "at_s": 15.2666667,
+      "song_s": 90.81666666666666,
+      "shot": 13,
+      "title": "原地蓝光爆发",
+      "src": "v1",
+      "source_frame": 1021,
+      "source_s": 34.0333333,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 腾起蓝光"
+      ],
+      "baseline": null,
+      "start_frame": 856,
+      "end_frame": 976,
+      "start_s": 14.2666667,
+      "end_s": 16.2666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 917,
+      "at_s": 15.2833333,
+      "song_s": 90.83333333333333,
+      "shot": 13,
+      "title": "原地蓝光爆发",
+      "src": "v1",
+      "source_frame": 1021,
+      "source_s": 34.0333333,
+      "beats": [
+        {
+          "frame": 917,
+          "song_s": 90.83333,
+          "event": "腾起蓝光",
+          "action_frame": 916,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "腾起蓝光"
+      ],
+      "baseline": null,
+      "start_frame": 857,
+      "end_frame": 977,
+      "start_s": 14.2833333,
+      "end_s": 16.2833333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 986,
+      "at_s": 16.4333333,
+      "song_s": 91.98333333333333,
+      "shot": 14,
+      "title": "蓝焰扩散",
+      "src": "v1",
+      "source_frame": 809,
+      "source_s": 26.9666667,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 蓝焰铺开"
+      ],
+      "baseline": null,
+      "start_frame": 926,
+      "end_frame": 1046,
+      "start_s": 15.4333333,
+      "end_s": 17.4333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 987,
+      "at_s": 16.45,
+      "song_s": 92.0,
+      "shot": 14,
+      "title": "蓝焰扩散",
+      "src": "v1",
+      "source_frame": 809,
+      "source_s": 26.9666667,
+      "beats": [
+        {
+          "frame": 987,
+          "song_s": 92.0,
+          "event": "蓝焰铺开",
+          "action_frame": 986,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "蓝焰铺开"
+      ],
+      "baseline": null,
+      "start_frame": 927,
+      "end_frame": 1047,
+      "start_s": 15.45,
+      "end_s": 17.45,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1022,
+      "at_s": 17.0333333,
+      "song_s": 92.58333333333333,
+      "shot": 15,
+      "title": "反身避开红光",
+      "src": "v1",
+      "source_frame": 888,
+      "source_s": 29.6,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": null,
+      "start_frame": 962,
+      "end_frame": 1082,
+      "start_s": 16.0333333,
+      "end_s": 18.0333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1057,
+      "at_s": 17.6166667,
+      "song_s": 93.16666666666666,
+      "shot": 15,
+      "title": "反身避开红光",
+      "src": "v1",
+      "source_frame": 905,
+      "source_s": 30.1666667,
+      "beats": [
+        {
+          "frame": 1057,
+          "song_s": 93.16667,
+          "event": "飞身反打",
+          "action_frame": 1058,
+          "offset_frames": 1,
+          "offset_ms": 16.667
+        }
+      ],
+      "labels": [
+        "飞身反打"
+      ],
+      "baseline": null,
+      "start_frame": 997,
+      "end_frame": 1117,
+      "start_s": 16.6166667,
+      "end_s": 18.6166667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1058,
+      "at_s": 17.6333333,
+      "song_s": 93.18333333333334,
+      "shot": 16,
+      "title": "双影追击",
+      "src": "v1",
+      "source_frame": 1556,
+      "source_s": 51.8666667,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 飞身反打"
+      ],
+      "baseline": null,
+      "start_frame": 998,
+      "end_frame": 1118,
+      "start_s": 16.6333333,
+      "end_s": 18.6333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1126,
+      "at_s": 18.7666667,
+      "song_s": 94.31666666666666,
+      "shot": 17,
+      "title": "落地星芒",
+      "src": "v1",
+      "source_frame": 768,
+      "source_s": 25.6,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 落地"
+      ],
+      "baseline": null,
+      "start_frame": 1066,
+      "end_frame": 1186,
+      "start_s": 17.7666667,
+      "end_s": 19.7666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1127,
+      "at_s": 18.7833333,
+      "song_s": 94.33333333333333,
+      "shot": 17,
+      "title": "落地星芒",
+      "src": "v1",
+      "source_frame": 768,
+      "source_s": 25.6,
+      "beats": [
+        {
+          "frame": 1127,
+          "song_s": 94.33333,
+          "event": "落地",
+          "action_frame": 1126,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "落地"
+      ],
+      "baseline": null,
+      "start_frame": 1067,
+      "end_frame": 1187,
+      "start_s": 17.7833333,
+      "end_s": 19.7833333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1162,
+      "at_s": 19.3666667,
+      "song_s": 94.91666666666666,
+      "shot": 18,
+      "title": "红光中侧闪",
+      "src": "v1",
+      "source_frame": 962,
+      "source_s": 32.0666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": null,
+      "start_frame": 1102,
+      "end_frame": 1222,
+      "start_s": 18.3666667,
+      "end_s": 20.3666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1196,
+      "at_s": 19.9333333,
+      "song_s": 95.48333333333333,
+      "shot": 19,
+      "title": "上下错身",
+      "src": "v1",
+      "source_frame": 1212,
+      "source_s": 40.4,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 上下错身"
+      ],
+      "baseline": null,
+      "start_frame": 1136,
+      "end_frame": 1256,
+      "start_s": 18.9333333,
+      "end_s": 20.9333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1198,
+      "at_s": 19.9666667,
+      "song_s": 95.51666666666667,
+      "shot": 19,
+      "title": "上下错身",
+      "src": "v1",
+      "source_frame": 1213,
+      "source_s": 40.4333333,
+      "beats": [
+        {
+          "frame": 1198,
+          "song_s": 95.51667,
+          "event": "上下错身",
+          "action_frame": 1196,
+          "offset_frames": -2,
+          "offset_ms": -33.333
+        }
+      ],
+      "labels": [
+        "上下错身"
+      ],
+      "baseline": null,
+      "start_frame": 1138,
+      "end_frame": 1258,
+      "start_s": 18.9666667,
+      "end_s": 20.9666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1232,
+      "at_s": 20.5333333,
+      "song_s": 96.08333333333333,
+      "shot": 20,
+      "title": "蓝线滑行",
+      "src": "v1",
+      "source_frame": 1337,
+      "source_s": 44.5666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": null,
+      "start_frame": 1172,
+      "end_frame": 1292,
+      "start_s": 19.5333333,
+      "end_s": 21.5333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1268,
+      "at_s": 21.1333333,
+      "song_s": 96.68333333333334,
+      "shot": 21,
+      "title": "转入镜廊",
+      "src": "v1",
+      "source_frame": 1851,
+      "source_s": 61.7,
+      "beats": [
+        {
+          "frame": 1268,
+          "song_s": 96.68333,
+          "event": "镜廊",
+          "action_frame": 1268,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "镜廊"
+      ],
+      "baseline": null,
+      "start_frame": 1208,
+      "end_frame": 1328,
+      "start_s": 20.1333333,
+      "end_s": 22.1333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1338,
+      "at_s": 22.3,
+      "song_s": 97.85,
+      "shot": 22,
+      "title": "旋涡推进",
+      "src": "v1",
+      "source_frame": 1941,
+      "source_s": 64.7,
+      "beats": [
+        {
+          "frame": 1338,
+          "song_s": 97.85,
+          "event": "旋涡",
+          "action_frame": 1338,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "旋涡"
+      ],
+      "baseline": null,
+      "start_frame": 1278,
+      "end_frame": 1398,
+      "start_s": 21.3,
+      "end_s": 23.3,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1408,
+      "at_s": 23.4666667,
+      "song_s": 99.01666666666667,
+      "shot": 23,
+      "title": "蓝光沿地掠过",
+      "src": "v1",
+      "source_frame": 1465,
+      "source_s": 48.8333333,
+      "beats": [
+        {
+          "frame": 1408,
+          "song_s": 99.01667,
+          "event": "冲出旋涡",
+          "action_frame": 1408,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "冲出旋涡"
+      ],
+      "baseline": null,
+      "start_frame": 1348,
+      "end_frame": 1468,
+      "start_s": 22.4666667,
+      "end_s": 24.4666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1444,
+      "at_s": 24.0666667,
+      "song_s": 99.61666666666666,
+      "shot": 24,
+      "title": "晶格铺开",
+      "src": "v1",
+      "source_frame": 1778,
+      "source_s": 59.2666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": null,
+      "start_frame": 1384,
+      "end_frame": 1504,
+      "start_s": 23.0666667,
+      "end_s": 25.0666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1478,
+      "at_s": 24.6333333,
+      "song_s": 100.18333333333334,
+      "shot": 25,
+      "title": "星线交错",
+      "src": "v1",
+      "source_frame": 1187,
+      "source_s": 39.5666667,
+      "beats": [
+        {
+          "frame": 1478,
+          "song_s": 100.18333,
+          "event": "交错光线",
+          "action_frame": 1478,
+          "offset_frames": 0,
+          "offset_ms": 0.0
+        }
+      ],
+      "labels": [
+        "切镜",
+        "交错光线"
+      ],
+      "baseline": null,
+      "start_frame": 1418,
+      "end_frame": 1538,
+      "start_s": 23.6333333,
+      "end_s": 25.6333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1514,
+      "at_s": 25.2333333,
+      "song_s": 100.78333333333333,
+      "shot": 26,
+      "title": "对撞抬升",
+      "src": "v1",
+      "source_frame": 998,
+      "source_s": 33.2666667,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": null,
+      "start_frame": 1454,
+      "end_frame": 1574,
+      "start_s": 24.2333333,
+      "end_s": 26.2333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1548,
+      "at_s": 25.8,
+      "song_s": 101.35,
+      "shot": 27,
+      "title": "回到开场后续的竖光与回身",
+      "src": "v1",
+      "source_frame": 1652,
+      "source_s": 55.0666667,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 接回开场"
+      ],
+      "baseline": null,
+      "start_frame": 1488,
+      "end_frame": 1608,
+      "start_s": 24.8,
+      "end_s": 26.8,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1549,
+      "at_s": 25.8166667,
+      "song_s": 101.36666666666666,
+      "shot": 27,
+      "title": "回到开场后续的竖光与回身",
+      "src": "v1",
+      "source_frame": 1652,
+      "source_s": 55.0666667,
+      "beats": [
+        {
+          "frame": 1549,
+          "song_s": 101.36667,
+          "event": "接回开场",
+          "action_frame": 1548,
+          "offset_frames": -1,
+          "offset_ms": -16.667
+        }
+      ],
+      "labels": [
+        "接回开场"
+      ],
+      "baseline": null,
+      "start_frame": 1489,
+      "end_frame": 1609,
+      "start_s": 24.8166667,
+      "end_s": 26.8166667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1654,
+      "at_s": 27.5666667,
+      "song_s": 103.11666666666666,
+      "shot": 27,
+      "title": "回到开场后续的竖光与回身",
+      "src": "v1",
+      "source_frame": 1705,
+      "source_s": 56.8333333,
+      "beats": [
+        {
+          "frame": 1654,
+          "song_s": 103.11667,
+          "event": "转身显影",
+          "action_frame": 1656,
+          "offset_frames": 2,
+          "offset_ms": 33.333
+        }
+      ],
+      "labels": [
+        "转身显影"
+      ],
+      "baseline": null,
+      "start_frame": 1594,
+      "end_frame": 1714,
+      "start_s": 26.5666667,
+      "end_s": 28.5666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1656,
+      "at_s": 27.6,
+      "song_s": 103.15,
+      "shot": 27,
+      "title": "回到开场后续的竖光与回身",
+      "src": "v1",
+      "source_frame": 1706,
+      "source_s": 56.8666667,
+      "beats": [],
+      "labels": [
+        "动作 · 转身显影"
+      ],
+      "baseline": null,
+      "start_frame": 1596,
+      "end_frame": 1716,
+      "start_s": 26.6,
+      "end_s": 28.6,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1672,
+      "at_s": 27.8666667,
+      "song_s": 103.41666666666666,
+      "shot": 27,
+      "title": "回到开场后续的竖光与回身",
+      "src": "v1",
+      "source_frame": 1714,
+      "source_s": 57.1333333,
+      "beats": [
+        {
+          "frame": 1672,
+          "song_s": 103.41667,
+          "event": "抬眼收势",
+          "action_frame": 1680,
+          "offset_frames": 8,
+          "offset_ms": 133.333
+        }
+      ],
+      "labels": [
+        "抬眼收势"
+      ],
+      "baseline": null,
+      "start_frame": 1612,
+      "end_frame": 1732,
+      "start_s": 26.8666667,
+      "end_s": 28.8666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1680,
+      "at_s": 28.0,
+      "song_s": 103.55,
+      "shot": 27,
+      "title": "回到开场后续的竖光与回身",
+      "src": "v1",
+      "source_frame": 1718,
+      "source_s": 57.2666667,
+      "beats": [],
+      "labels": [
+        "动作 · 抬眼收势"
+      ],
+      "baseline": null,
+      "start_frame": 1620,
+      "end_frame": 1740,
+      "start_s": 27.0,
+      "end_s": 29.0,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1684,
+      "at_s": 28.0666667,
+      "song_s": 103.61666666666666,
+      "shot": 28,
+      "title": "白色十字爆开",
+      "src": "v1",
+      "source_frame": 1976,
+      "source_s": 65.8666667,
+      "beats": [],
+      "labels": [
+        "切镜",
+        "动作 · 白光转入尾响"
+      ],
+      "baseline": null,
+      "start_frame": 1624,
+      "end_frame": 1744,
+      "start_s": 27.0666667,
+      "end_s": 29.0666667,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1689,
+      "at_s": 28.15,
+      "song_s": 103.69999999999999,
+      "shot": 28,
+      "title": "白色十字爆开",
+      "src": "v1",
+      "source_frame": 1978,
+      "source_s": 65.9333333,
+      "beats": [
+        {
+          "frame": 1689,
+          "song_s": 103.7,
+          "event": "白光转入尾响",
+          "action_frame": 1684,
+          "offset_frames": -5,
+          "offset_ms": -83.333
+        }
+      ],
+      "labels": [
+        "白光转入尾响"
+      ],
+      "baseline": null,
+      "start_frame": 1629,
+      "end_frame": 1749,
+      "start_s": 27.15,
+      "end_s": 29.15,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1736,
+      "at_s": 28.9333333,
+      "song_s": 104.48333333333333,
+      "shot": 29,
+      "title": "镜中正脸",
+      "src": "v1",
+      "source_frame": 1812,
+      "source_s": 60.4,
+      "beats": [],
+      "labels": [
+        "切镜"
+      ],
+      "baseline": null,
+      "start_frame": 1676,
+      "end_frame": 1796,
+      "start_s": 27.9333333,
+      "end_s": 29.9333333,
+      "clip_anchor_s": 1.0
+    },
+    {
+      "frame": 1799,
+      "at_s": 29.9833333,
+      "song_s": 105.53333333333333,
+      "shot": 29,
+      "title": "镜中正脸",
+      "src": "v1",
+      "source_frame": 1843,
+      "source_s": 61.4333333,
+      "beats": [],
+      "labels": [
+        "收尾"
+      ],
+      "baseline": null,
+      "start_frame": 1739,
+      "end_frame": 1800,
+      "start_s": 28.9833333,
+      "end_s": 30.0,
+      "clip_anchor_s": 1.0
+    }
+  ],
+  "blocks": [
+    {
+      "first": 0,
+      "stop": 214,
+      "start_s": 0.0,
+      "end_s": 3.5666667
+    },
+    {
+      "first": 214,
+      "stop": 462,
+      "start_s": 3.5666667,
+      "end_s": 7.7
+    },
+    {
+      "first": 462,
+      "stop": 704,
+      "start_s": 7.7,
+      "end_s": 11.7333333
+    },
+    {
+      "first": 704,
+      "stop": 916,
+      "start_s": 11.7333333,
+      "end_s": 15.2666667
+    },
+    {
+      "first": 916,
+      "stop": 1162,
+      "start_s": 15.2666667,
+      "end_s": 19.3666667
+    },
+    {
+      "first": 1162,
+      "stop": 1408,
+      "start_s": 19.3666667,
+      "end_s": 23.4666667
+    },
+    {
+      "first": 1408,
+      "stop": 1684,
+      "start_s": 23.4666667,
+      "end_s": 28.0666667
+    },
+    {
+      "first": 1684,
+      "stop": 1800,
+      "start_s": 28.0666667,
+      "end_s": 30.0
+    }
+  ],
+  "reverse": [],
+  "samples": [
+    {
+      "frame": 0,
+      "shot": 1,
+      "src": "v1",
+      "source_frame": 1615,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 2.13
+    },
+    {
+      "frame": 2,
+      "shot": 1,
+      "src": "v1",
+      "source_frame": 1616,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.89
+    },
+    {
+      "frame": 3,
+      "shot": 1,
+      "src": "v1",
+      "source_frame": 1616,
+      "labels": [
+        "蓝光起身"
+      ],
+      "luma_mae": 2.87
+    },
+    {
+      "frame": 36,
+      "shot": 1,
+      "src": "v1",
+      "source_frame": 1633,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.45
+    },
+    {
+      "frame": 53,
+      "shot": 1,
+      "src": "v1",
+      "source_frame": 1641,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 2.36
+    },
+    {
+      "frame": 54,
+      "shot": 1,
+      "src": "v1",
+      "source_frame": 1642,
+      "labels": [
+        "变化后"
+      ],
+      "luma_mae": 2.25
+    },
+    {
+      "frame": 73,
+      "shot": 1,
+      "src": "v1",
+      "source_frame": 1651,
+      "labels": [
+        "出",
+        "紫光入场"
+      ],
+      "luma_mae": 2.31
+    },
+    {
+      "frame": 74,
+      "shot": 2,
+      "src": "v1",
+      "source_frame": 303,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 4.13
+    },
+    {
+      "frame": 76,
+      "shot": 2,
+      "src": "v1",
+      "source_frame": 304,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 4.03
+    },
+    {
+      "frame": 143,
+      "shot": 2,
+      "src": "v1",
+      "source_frame": 337,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 4.24
+    },
+    {
+      "frame": 213,
+      "shot": 2,
+      "src": "v1",
+      "source_frame": 372,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.21
+    },
+    {
+      "frame": 214,
+      "shot": 3,
+      "src": "v1",
+      "source_frame": 69,
+      "labels": [
+        "入",
+        "动作标记",
+        "回望"
+      ],
+      "luma_mae": 3.78
+    },
+    {
+      "frame": 216,
+      "shot": 3,
+      "src": "v1",
+      "source_frame": 70,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 4.04
+    },
+    {
+      "frame": 283,
+      "shot": 3,
+      "src": "v1",
+      "source_frame": 103,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.36
+    },
+    {
+      "frame": 353,
+      "shot": 3,
+      "src": "v1",
+      "source_frame": 138,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.95
+    },
+    {
+      "frame": 354,
+      "shot": 4,
+      "src": "v1",
+      "source_frame": 1075,
+      "labels": [
+        "入",
+        "动作标记",
+        "蓝色近景"
+      ],
+      "luma_mae": 2.59
+    },
+    {
+      "frame": 355,
+      "shot": 4,
+      "src": "v1",
+      "source_frame": 1075,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 2.59
+    },
+    {
+      "frame": 356,
+      "shot": 4,
+      "src": "v1",
+      "source_frame": 1076,
+      "labels": [
+        "变化后",
+        "相邻源画"
+      ],
+      "luma_mae": 2.79
+    },
+    {
+      "frame": 407,
+      "shot": 4,
+      "src": "v1",
+      "source_frame": 1101,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 1.98
+    },
+    {
+      "frame": 460,
+      "shot": 4,
+      "src": "v1",
+      "source_frame": 1128,
+      "labels": [
+        "回到场中"
+      ],
+      "luma_mae": 2.53
+    },
+    {
+      "frame": 461,
+      "shot": 4,
+      "src": "v1",
+      "source_frame": 1128,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 2.53
+    },
+    {
+      "frame": 462,
+      "shot": 5,
+      "src": "v1",
+      "source_frame": 555,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 3.73
+    },
+    {
+      "frame": 464,
+      "shot": 5,
+      "src": "v1",
+      "source_frame": 556,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.73
+    },
+    {
+      "frame": 512,
+      "shot": 5,
+      "src": "v1",
+      "source_frame": 580,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.59
+    },
+    {
+      "frame": 563,
+      "shot": 5,
+      "src": "v1",
+      "source_frame": 605,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.81
+    },
+    {
+      "frame": 564,
+      "shot": 6,
+      "src": "v1",
+      "source_frame": 177,
+      "labels": [
+        "入"
+      ],
+      "luma_mae": 4.09
+    },
+    {
+      "frame": 565,
+      "shot": 6,
+      "src": "v1",
+      "source_frame": 177,
+      "labels": [
+        "主鼓接蓝弧",
+        "相邻源画"
+      ],
+      "luma_mae": 4.09
+    },
+    {
+      "frame": 566,
+      "shot": 6,
+      "src": "v1",
+      "source_frame": 178,
+      "labels": [
+        "动作标记"
+      ],
+      "luma_mae": 3.93
+    },
+    {
+      "frame": 568,
+      "shot": 6,
+      "src": "v1",
+      "source_frame": 179,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 4.33
+    },
+    {
+      "frame": 581,
+      "shot": 6,
+      "src": "v1",
+      "source_frame": 185,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.46
+    },
+    {
+      "frame": 599,
+      "shot": 6,
+      "src": "v1",
+      "source_frame": 194,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 4.64
+    },
+    {
+      "frame": 600,
+      "shot": 7,
+      "src": "v1",
+      "source_frame": 1261,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 3.64
+    },
+    {
+      "frame": 601,
+      "shot": 7,
+      "src": "v1",
+      "source_frame": 1261,
+      "labels": [
+        "蓝色光圈"
+      ],
+      "luma_mae": 3.64
+    },
+    {
+      "frame": 602,
+      "shot": 7,
+      "src": "v1",
+      "source_frame": 1262,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.89
+    },
+    {
+      "frame": 617,
+      "shot": 7,
+      "src": "v1",
+      "source_frame": 1269,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 4.02
+    },
+    {
+      "frame": 635,
+      "shot": 7,
+      "src": "v1",
+      "source_frame": 1278,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.19
+    },
+    {
+      "frame": 636,
+      "shot": 8,
+      "src": "v1",
+      "source_frame": 265,
+      "labels": [
+        "入",
+        "动作标记",
+        "横扫"
+      ],
+      "luma_mae": 2.28
+    },
+    {
+      "frame": 638,
+      "shot": 8,
+      "src": "v1",
+      "source_frame": 266,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.44
+    },
+    {
+      "frame": 652,
+      "shot": 8,
+      "src": "v1",
+      "source_frame": 273,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.22
+    },
+    {
+      "frame": 669,
+      "shot": 8,
+      "src": "v1",
+      "source_frame": 281,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 1.82
+    },
+    {
+      "frame": 670,
+      "shot": 9,
+      "src": "v1",
+      "source_frame": 228,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 4.53
+    },
+    {
+      "frame": 671,
+      "shot": 9,
+      "src": "v1",
+      "source_frame": 228,
+      "labels": [
+        "挡住红光"
+      ],
+      "luma_mae": 4.53
+    },
+    {
+      "frame": 672,
+      "shot": 9,
+      "src": "v1",
+      "source_frame": 229,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 4.73
+    },
+    {
+      "frame": 686,
+      "shot": 9,
+      "src": "v1",
+      "source_frame": 236,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.94
+    },
+    {
+      "frame": 703,
+      "shot": 9,
+      "src": "v1",
+      "source_frame": 244,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.19
+    },
+    {
+      "frame": 704,
+      "shot": 10,
+      "src": "v1",
+      "source_frame": 385,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 2.84
+    },
+    {
+      "frame": 706,
+      "shot": 10,
+      "src": "v1",
+      "source_frame": 386,
+      "labels": [
+        "相邻源画",
+        "红弧转起"
+      ],
+      "luma_mae": 2.56
+    },
+    {
+      "frame": 739,
+      "shot": 10,
+      "src": "v1",
+      "source_frame": 402,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.47
+    },
+    {
+      "frame": 775,
+      "shot": 10,
+      "src": "v1",
+      "source_frame": 420,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 1.73
+    },
+    {
+      "frame": 776,
+      "shot": 11,
+      "src": "v1",
+      "source_frame": 1129,
+      "labels": [
+        "入",
+        "动作标记",
+        "双影交错"
+      ],
+      "luma_mae": 2.91
+    },
+    {
+      "frame": 778,
+      "shot": 11,
+      "src": "v1",
+      "source_frame": 1130,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.42
+    },
+    {
+      "frame": 779,
+      "shot": 11,
+      "src": "v1",
+      "source_frame": 1130,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 2.42
+    },
+    {
+      "frame": 780,
+      "shot": 11,
+      "src": "v1",
+      "source_frame": 1131,
+      "labels": [
+        "变化后"
+      ],
+      "luma_mae": 2.4
+    },
+    {
+      "frame": 810,
+      "shot": 11,
+      "src": "v1",
+      "source_frame": 1146,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.15
+    },
+    {
+      "frame": 845,
+      "shot": 11,
+      "src": "v1",
+      "source_frame": 1163,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 1.78
+    },
+    {
+      "frame": 846,
+      "shot": 12,
+      "src": "v1",
+      "source_frame": 913,
+      "labels": [
+        "入",
+        "动作标记",
+        "红光错身"
+      ],
+      "luma_mae": 2.37
+    },
+    {
+      "frame": 848,
+      "shot": 12,
+      "src": "v1",
+      "source_frame": 914,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.72
+    },
+    {
+      "frame": 880,
+      "shot": 12,
+      "src": "v1",
+      "source_frame": 930,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.67
+    },
+    {
+      "frame": 915,
+      "shot": 12,
+      "src": "v1",
+      "source_frame": 947,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.0
+    },
+    {
+      "frame": 916,
+      "shot": 13,
+      "src": "v1",
+      "source_frame": 1021,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 2.85
+    },
+    {
+      "frame": 917,
+      "shot": 13,
+      "src": "v1",
+      "source_frame": 1021,
+      "labels": [
+        "腾起蓝光"
+      ],
+      "luma_mae": 2.85
+    },
+    {
+      "frame": 918,
+      "shot": 13,
+      "src": "v1",
+      "source_frame": 1022,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.04
+    },
+    {
+      "frame": 950,
+      "shot": 13,
+      "src": "v1",
+      "source_frame": 1038,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.41
+    },
+    {
+      "frame": 985,
+      "shot": 13,
+      "src": "v1",
+      "source_frame": 1055,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.6
+    },
+    {
+      "frame": 986,
+      "shot": 14,
+      "src": "v1",
+      "source_frame": 809,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 3.1
+    },
+    {
+      "frame": 987,
+      "shot": 14,
+      "src": "v1",
+      "source_frame": 809,
+      "labels": [
+        "蓝焰铺开"
+      ],
+      "luma_mae": 3.11
+    },
+    {
+      "frame": 988,
+      "shot": 14,
+      "src": "v1",
+      "source_frame": 810,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.31
+    },
+    {
+      "frame": 1003,
+      "shot": 14,
+      "src": "v1",
+      "source_frame": 817,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.59
+    },
+    {
+      "frame": 1021,
+      "shot": 14,
+      "src": "v1",
+      "source_frame": 826,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 2.8
+    },
+    {
+      "frame": 1022,
+      "shot": 15,
+      "src": "v1",
+      "source_frame": 888,
+      "labels": [
+        "入"
+      ],
+      "luma_mae": 3.68
+    },
+    {
+      "frame": 1039,
+      "shot": 15,
+      "src": "v1",
+      "source_frame": 896,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.93
+    },
+    {
+      "frame": 1057,
+      "shot": 15,
+      "src": "v1",
+      "source_frame": 905,
+      "labels": [
+        "出",
+        "飞身反打"
+      ],
+      "luma_mae": 3.58
+    },
+    {
+      "frame": 1058,
+      "shot": 16,
+      "src": "v1",
+      "source_frame": 1556,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 2.62
+    },
+    {
+      "frame": 1060,
+      "shot": 16,
+      "src": "v1",
+      "source_frame": 1557,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.48
+    },
+    {
+      "frame": 1091,
+      "shot": 16,
+      "src": "v1",
+      "source_frame": 1572,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 1.75
+    },
+    {
+      "frame": 1125,
+      "shot": 16,
+      "src": "v1",
+      "source_frame": 1589,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 4.24
+    },
+    {
+      "frame": 1126,
+      "shot": 17,
+      "src": "v1",
+      "source_frame": 768,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 3.0
+    },
+    {
+      "frame": 1127,
+      "shot": 17,
+      "src": "v1",
+      "source_frame": 768,
+      "labels": [
+        "落地"
+      ],
+      "luma_mae": 3.0
+    },
+    {
+      "frame": 1128,
+      "shot": 17,
+      "src": "v1",
+      "source_frame": 769,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.82
+    },
+    {
+      "frame": 1143,
+      "shot": 17,
+      "src": "v1",
+      "source_frame": 776,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.96
+    },
+    {
+      "frame": 1161,
+      "shot": 17,
+      "src": "v1",
+      "source_frame": 785,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.08
+    },
+    {
+      "frame": 1162,
+      "shot": 18,
+      "src": "v1",
+      "source_frame": 962,
+      "labels": [
+        "入"
+      ],
+      "luma_mae": 2.22
+    },
+    {
+      "frame": 1178,
+      "shot": 18,
+      "src": "v1",
+      "source_frame": 970,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.92
+    },
+    {
+      "frame": 1195,
+      "shot": 18,
+      "src": "v1",
+      "source_frame": 978,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.04
+    },
+    {
+      "frame": 1196,
+      "shot": 19,
+      "src": "v1",
+      "source_frame": 1212,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 3.56
+    },
+    {
+      "frame": 1198,
+      "shot": 19,
+      "src": "v1",
+      "source_frame": 1213,
+      "labels": [
+        "上下错身",
+        "相邻源画"
+      ],
+      "luma_mae": 3.73
+    },
+    {
+      "frame": 1213,
+      "shot": 19,
+      "src": "v1",
+      "source_frame": 1220,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.01
+    },
+    {
+      "frame": 1219,
+      "shot": 19,
+      "src": "v1",
+      "source_frame": 1223,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 2.41
+    },
+    {
+      "frame": 1220,
+      "shot": 19,
+      "src": "v1",
+      "source_frame": 1224,
+      "labels": [
+        "变化后"
+      ],
+      "luma_mae": 1.55
+    },
+    {
+      "frame": 1231,
+      "shot": 19,
+      "src": "v1",
+      "source_frame": 1229,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.61
+    },
+    {
+      "frame": 1232,
+      "shot": 20,
+      "src": "v1",
+      "source_frame": 1337,
+      "labels": [
+        "入"
+      ],
+      "luma_mae": 3.02
+    },
+    {
+      "frame": 1249,
+      "shot": 20,
+      "src": "v1",
+      "source_frame": 1345,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.1
+    },
+    {
+      "frame": 1267,
+      "shot": 20,
+      "src": "v1",
+      "source_frame": 1354,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.19
+    },
+    {
+      "frame": 1268,
+      "shot": 21,
+      "src": "v1",
+      "source_frame": 1851,
+      "labels": [
+        "入",
+        "动作标记",
+        "镜廊"
+      ],
+      "luma_mae": 3.51
+    },
+    {
+      "frame": 1270,
+      "shot": 21,
+      "src": "v1",
+      "source_frame": 1852,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.37
+    },
+    {
+      "frame": 1302,
+      "shot": 21,
+      "src": "v1",
+      "source_frame": 1868,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.66
+    },
+    {
+      "frame": 1329,
+      "shot": 21,
+      "src": "v1",
+      "source_frame": 1881,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 2.79
+    },
+    {
+      "frame": 1330,
+      "shot": 21,
+      "src": "v1",
+      "source_frame": 1882,
+      "labels": [
+        "变化后"
+      ],
+      "luma_mae": 1.9
+    },
+    {
+      "frame": 1337,
+      "shot": 21,
+      "src": "v1",
+      "source_frame": 1885,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 2.22
+    },
+    {
+      "frame": 1338,
+      "shot": 22,
+      "src": "v1",
+      "source_frame": 1941,
+      "labels": [
+        "入",
+        "动作标记",
+        "旋涡"
+      ],
+      "luma_mae": 3.43
+    },
+    {
+      "frame": 1340,
+      "shot": 22,
+      "src": "v1",
+      "source_frame": 1942,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.03
+    },
+    {
+      "frame": 1372,
+      "shot": 22,
+      "src": "v1",
+      "source_frame": 1958,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.24
+    },
+    {
+      "frame": 1407,
+      "shot": 22,
+      "src": "v1",
+      "source_frame": 1975,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 2.88
+    },
+    {
+      "frame": 1408,
+      "shot": 23,
+      "src": "v1",
+      "source_frame": 1465,
+      "labels": [
+        "入",
+        "冲出旋涡",
+        "动作标记"
+      ],
+      "luma_mae": 3.58
+    },
+    {
+      "frame": 1410,
+      "shot": 23,
+      "src": "v1",
+      "source_frame": 1466,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.72
+    },
+    {
+      "frame": 1425,
+      "shot": 23,
+      "src": "v1",
+      "source_frame": 1473,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.6
+    },
+    {
+      "frame": 1443,
+      "shot": 23,
+      "src": "v1",
+      "source_frame": 1482,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.59
+    },
+    {
+      "frame": 1444,
+      "shot": 24,
+      "src": "v1",
+      "source_frame": 1778,
+      "labels": [
+        "入"
+      ],
+      "luma_mae": 3.18
+    },
+    {
+      "frame": 1460,
+      "shot": 24,
+      "src": "v1",
+      "source_frame": 1786,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 4.42
+    },
+    {
+      "frame": 1477,
+      "shot": 24,
+      "src": "v1",
+      "source_frame": 1794,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 2.4
+    },
+    {
+      "frame": 1478,
+      "shot": 25,
+      "src": "v1",
+      "source_frame": 1187,
+      "labels": [
+        "交错光线",
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 3.49
+    },
+    {
+      "frame": 1480,
+      "shot": 25,
+      "src": "v1",
+      "source_frame": 1188,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.5
+    },
+    {
+      "frame": 1495,
+      "shot": 25,
+      "src": "v1",
+      "source_frame": 1195,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.78
+    },
+    {
+      "frame": 1513,
+      "shot": 25,
+      "src": "v1",
+      "source_frame": 1204,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.09
+    },
+    {
+      "frame": 1514,
+      "shot": 26,
+      "src": "v1",
+      "source_frame": 998,
+      "labels": [
+        "入"
+      ],
+      "luma_mae": 3.61
+    },
+    {
+      "frame": 1530,
+      "shot": 26,
+      "src": "v1",
+      "source_frame": 1006,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 4.15
+    },
+    {
+      "frame": 1547,
+      "shot": 26,
+      "src": "v1",
+      "source_frame": 1014,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 3.41
+    },
+    {
+      "frame": 1548,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1652,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 4.01
+    },
+    {
+      "frame": 1549,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1652,
+      "labels": [
+        "接回开场"
+      ],
+      "luma_mae": 4.01
+    },
+    {
+      "frame": 1550,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1653,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.74
+    },
+    {
+      "frame": 1585,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1670,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 3.95
+    },
+    {
+      "frame": 1586,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1671,
+      "labels": [
+        "变化后"
+      ],
+      "luma_mae": 4.0
+    },
+    {
+      "frame": 1615,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1685,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.87
+    },
+    {
+      "frame": 1654,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1705,
+      "labels": [
+        "转身显影"
+      ],
+      "luma_mae": 1.41
+    },
+    {
+      "frame": 1655,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1705,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 1.41
+    },
+    {
+      "frame": 1656,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1706,
+      "labels": [
+        "动作标记"
+      ],
+      "luma_mae": 1.66
+    },
+    {
+      "frame": 1658,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1707,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.18
+    },
+    {
+      "frame": 1672,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1714,
+      "labels": [
+        "抬眼收势"
+      ],
+      "luma_mae": 3.28
+    },
+    {
+      "frame": 1679,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1717,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.86
+    },
+    {
+      "frame": 1680,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1718,
+      "labels": [
+        "动作标记"
+      ],
+      "luma_mae": 2.82
+    },
+    {
+      "frame": 1682,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1719,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 2.84
+    },
+    {
+      "frame": 1683,
+      "shot": 27,
+      "src": "v1",
+      "source_frame": 1719,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 2.84
+    },
+    {
+      "frame": 1684,
+      "shot": 28,
+      "src": "v1",
+      "source_frame": 1976,
+      "labels": [
+        "入",
+        "动作标记"
+      ],
+      "luma_mae": 2.84
+    },
+    {
+      "frame": 1686,
+      "shot": 28,
+      "src": "v1",
+      "source_frame": 1977,
+      "labels": [
+        "相邻源画"
+      ],
+      "luma_mae": 3.21
+    },
+    {
+      "frame": 1689,
+      "shot": 28,
+      "src": "v1",
+      "source_frame": 1978,
+      "labels": [
+        "白光转入尾响"
+      ],
+      "luma_mae": 3.14
+    },
+    {
+      "frame": 1709,
+      "shot": 28,
+      "src": "v1",
+      "source_frame": 1988,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 2.71
+    },
+    {
+      "frame": 1731,
+      "shot": 28,
+      "src": "v1",
+      "source_frame": 1999,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 2.49
+    },
+    {
+      "frame": 1732,
+      "shot": 28,
+      "src": "v1",
+      "source_frame": 2000,
+      "labels": [
+        "变化后"
+      ],
+      "luma_mae": 2.11
+    },
+    {
+      "frame": 1735,
+      "shot": 28,
+      "src": "v1",
+      "source_frame": 2001,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 2.34
+    },
+    {
+      "frame": 1736,
+      "shot": 29,
+      "src": "v1",
+      "source_frame": 1812,
+      "labels": [
+        "入"
+      ],
+      "luma_mae": 2.89
+    },
+    {
+      "frame": 1767,
+      "shot": 29,
+      "src": "v1",
+      "source_frame": 1827,
+      "labels": [
+        "中"
+      ],
+      "luma_mae": 3.67
+    },
+    {
+      "frame": 1785,
+      "shot": 29,
+      "src": "v1",
+      "source_frame": 1836,
+      "labels": [
+        "变化前"
+      ],
+      "luma_mae": 2.18
+    },
+    {
+      "frame": 1786,
+      "shot": 29,
+      "src": "v1",
+      "source_frame": 1837,
+      "labels": [
+        "变化后"
+      ],
+      "luma_mae": 2.57
+    },
+    {
+      "frame": 1799,
+      "shot": 29,
+      "src": "v1",
+      "source_frame": 1843,
+      "labels": [
+        "出"
+      ],
+      "luma_mae": 4.33
+    }
+  ],
+  "changes": [
+    {
+      "frame": 356,
+      "delta": 109.74
+    },
+    {
+      "frame": 1732,
+      "delta": 93.97
+    },
+    {
+      "frame": 1220,
+      "delta": 87.28
+    },
+    {
+      "frame": 1586,
+      "delta": 86.85
+    },
+    {
+      "frame": 1786,
+      "delta": 86.44
+    },
+    {
+      "frame": 780,
+      "delta": 55.54
+    },
+    {
+      "frame": 1330,
+      "delta": 55.0
+    },
+    {
+      "frame": 54,
+      "delta": 52.76
+    }
+  ],
+  "sync": {
+    "sample_rate": 48000,
+    "reference": "任务/genshin-shotcut/t-20261216-182634-f242e76a/drafts/v001/MANDALA-30s.flac",
+    "audio_in_s": 0,
+    "max_lag_ms": 250.0,
+    "windows": [
+      {
+        "start_s": 0.0,
+        "end_s": 2.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999698,
+        "reason": null
+      },
+      {
+        "start_s": 2.0,
+        "end_s": 4.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999778,
+        "reason": null
+      },
+      {
+        "start_s": 4.0,
+        "end_s": 6.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999835,
+        "reason": null
+      },
+      {
+        "start_s": 6.0,
+        "end_s": 8.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999787,
+        "reason": null
+      },
+      {
+        "start_s": 8.0,
+        "end_s": 10.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999751,
+        "reason": null
+      },
+      {
+        "start_s": 10.0,
+        "end_s": 12.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999654,
+        "reason": null
+      },
+      {
+        "start_s": 12.0,
+        "end_s": 14.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999461,
+        "reason": null
+      },
+      {
+        "start_s": 14.0,
+        "end_s": 16.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999579,
+        "reason": null
+      },
+      {
+        "start_s": 16.0,
+        "end_s": 18.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.99958,
+        "reason": null
+      },
+      {
+        "start_s": 18.0,
+        "end_s": 20.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999679,
+        "reason": null
+      },
+      {
+        "start_s": 20.0,
+        "end_s": 22.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999726,
+        "reason": null
+      },
+      {
+        "start_s": 22.0,
+        "end_s": 24.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.99974,
+        "reason": null
+      },
+      {
+        "start_s": 24.0,
+        "end_s": 26.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999646,
+        "reason": null
+      },
+      {
+        "start_s": 26.0,
+        "end_s": 28.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999488,
+        "reason": null
+      },
+      {
+        "start_s": 28.0,
+        "end_s": 30.0,
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "correlation": 0.999867,
+        "reason": null
+      }
+    ],
+    "reliable_windows": 15,
+    "max_abs_lag_ms": 0.0
+  },
+  "pages": [
+    {
+      "file": "frames-001.jpg",
+      "frames": [
+        0,
+        2,
+        3,
+        36,
+        53,
+        54,
+        73,
+        74,
+        76,
+        143,
+        213,
+        214
+      ],
+      "sha256": "6a3f0d31e2ac7c49b8db9cc5547c747a481c29240ffddd28d47f0f90b4fea686"
+    },
+    {
+      "file": "frames-002.jpg",
+      "frames": [
+        216,
+        283,
+        353,
+        354,
+        355,
+        356,
+        407,
+        460,
+        461,
+        462,
+        464,
+        512
+      ],
+      "sha256": "338a634609d578b7756a036f258837bd4ef4e67d6f1466dcb55c335de76bda7c"
+    },
+    {
+      "file": "frames-003.jpg",
+      "frames": [
+        563,
+        564,
+        565,
+        566,
+        568,
+        581,
+        599,
+        600,
+        601,
+        602,
+        617,
+        635
+      ],
+      "sha256": "8892fce715ea6991a5a37b1462a4bd3f11749ff63013ed28cb08b35719be673d"
+    },
+    {
+      "file": "frames-004.jpg",
+      "frames": [
+        636,
+        638,
+        652,
+        669,
+        670,
+        671,
+        672,
+        686,
+        703,
+        704,
+        706,
+        739
+      ],
+      "sha256": "104d1111442efb5a4af39ef09f500ac44f9c6188a549a9e595e8be0933c308c2"
+    },
+    {
+      "file": "frames-005.jpg",
+      "frames": [
+        775,
+        776,
+        778,
+        779,
+        780,
+        810,
+        845,
+        846,
+        848,
+        880,
+        915,
+        916
+      ],
+      "sha256": "396e3aa57056f655c2d077bd09209c89944f9c8ea8d6615d850dfce08c117806"
+    },
+    {
+      "file": "frames-006.jpg",
+      "frames": [
+        917,
+        918,
+        950,
+        985,
+        986,
+        987,
+        988,
+        1003,
+        1021,
+        1022,
+        1039,
+        1057
+      ],
+      "sha256": "d82dada42a8d9e97b0656038a00874b78eaf7a06b307a7aa1f41cc482ff7b232"
+    },
+    {
+      "file": "frames-007.jpg",
+      "frames": [
+        1058,
+        1060,
+        1091,
+        1125,
+        1126,
+        1127,
+        1128,
+        1143,
+        1161,
+        1162,
+        1178,
+        1195
+      ],
+      "sha256": "741b6cc7d9c14603c20092110ba9038b6368817ad3da551ff29cca022fda1250"
+    },
+    {
+      "file": "frames-008.jpg",
+      "frames": [
+        1196,
+        1198,
+        1213,
+        1219,
+        1220,
+        1231,
+        1232,
+        1249,
+        1267,
+        1268,
+        1270,
+        1302
+      ],
+      "sha256": "fd0c466c021d8e110b0260edb55012d4b9dc4ed0a5e52d43abf97dd442c1e001"
+    },
+    {
+      "file": "frames-009.jpg",
+      "frames": [
+        1329,
+        1330,
+        1337,
+        1338,
+        1340,
+        1372,
+        1407,
+        1408,
+        1410,
+        1425,
+        1443,
+        1444
+      ],
+      "sha256": "cee510089fe1e3de9ebfd2e57677f1f707d5f805b8a16c319239298884160e89"
+    },
+    {
+      "file": "frames-010.jpg",
+      "frames": [
+        1460,
+        1477,
+        1478,
+        1480,
+        1495,
+        1513,
+        1514,
+        1530,
+        1547,
+        1548,
+        1549,
+        1550
+      ],
+      "sha256": "ddebae18c331351c7ce63b397d98f3b367da57b78b6dd9d8395f36a08d233669"
+    },
+    {
+      "file": "frames-011.jpg",
+      "frames": [
+        1585,
+        1586,
+        1615,
+        1654,
+        1655,
+        1656,
+        1658,
+        1672,
+        1679,
+        1680,
+        1682,
+        1683
+      ],
+      "sha256": "37b13d99da1cf170ca377a74a31f499fe80446da27d3f495b8bc8b417f48778c"
+    },
+    {
+      "file": "frames-012.jpg",
+      "frames": [
+        1684,
+        1686,
+        1689,
+        1709,
+        1731,
+        1732,
+        1735,
+        1736,
+        1767,
+        1785,
+        1786,
+        1799
+      ],
+      "sha256": "6f581f3e85a996cf3f54bca3dda86fdcd839905f7a47aebc565074248e2e6afe"
+    }
+  ]
+}
