@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-132048-24de5228",
+  "title": "菲欧妮的好心帮忙｜腹黑串子 · 动画短剧",
+  "scene_id": "zzz-shorts",
+  "created_at": "2026-12-16T13:20:48+00:00",
+  "updated_at": "2026-12-16T14:12:52+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-16T14:12:51+00:00",
+      "note": "r03 腹黑串子方向，正片 90–120 秒。旧版已保留。"
+    },
+    "script": {
+      "status": "completed",
+      "output": "results/剧本-r03.md",
+      "note": "《说好都不演的》已审读并修订，强化动机、联手反击和两页反转。独立配音稿 results/台词-r03.md。",
+      "updated_at": "2026-12-16T14:12:52+00:00"
+    },
+    "handoff": {
+      "status": "completed",
+      "output": "drafts/r03/handoff.json",
+      "note": "r03 估时 118 秒，30 镜、41 句、2832 帧。交接与配音配置预检通过。",
+      "updated_at": "2026-12-16T14:12:52+00:00"
+    },
+    "assets": {
+      "status": "waiting",
+      "note": "本轮修订剧本。续制待三人角色源图或视频及实录或授权样音，未试拍。",
+      "updated_at": "2026-12-16T14:12:52+00:00"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "production": {
+      "status": "pending"
+    },
+    "review": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

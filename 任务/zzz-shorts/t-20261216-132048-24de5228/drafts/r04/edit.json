@@ -1,0 +1,508 @@
+{
+  "kind": "fan",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "style_ref": "",
+  "cast_ref": "",
+  "location_ref": "",
+  "handoff": "handoff.json",
+  "trial_review": "trial.json",
+  "review": "review.json",
+  "cast": {
+    "照": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "菲欧妮": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "经理": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    },
+    "阿杰": {
+      "type": "canon",
+      "voice": "pending",
+      "ref": ""
+    }
+  },
+  "voice_refs": [],
+  "shots": [
+    {
+      "id": "S51",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S51.mp4"
+    },
+    {
+      "id": "S52",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S52.mp4"
+    },
+    {
+      "id": "S53",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S53.mp4"
+    },
+    {
+      "id": "S54",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S54.mp4"
+    },
+    {
+      "id": "S55",
+      "frames": 108,
+      "route": "wan",
+      "file": "shots/S55.mp4"
+    },
+    {
+      "id": "S56",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S56.mp4"
+    },
+    {
+      "id": "S57",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S57.mp4"
+    },
+    {
+      "id": "S58",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S58.mp4"
+    },
+    {
+      "id": "S59",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S59.mp4"
+    },
+    {
+      "id": "S60",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S60.mp4"
+    },
+    {
+      "id": "S61",
+      "frames": 114,
+      "route": "wan",
+      "file": "shots/S61.mp4"
+    },
+    {
+      "id": "S62",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S62.mp4"
+    },
+    {
+      "id": "S63",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S63.mp4"
+    },
+    {
+      "id": "S64",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S64.mp4"
+    },
+    {
+      "id": "S65",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S65.mp4"
+    },
+    {
+      "id": "S66",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S66.mp4"
+    },
+    {
+      "id": "S67",
+      "frames": 114,
+      "route": "wan",
+      "file": "shots/S67.mp4"
+    },
+    {
+      "id": "S68",
+      "frames": 102,
+      "route": "wan",
+      "file": "shots/S68.mp4"
+    },
+    {
+      "id": "S69",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S69.mp4"
+    },
+    {
+      "id": "S70",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S70.mp4"
+    },
+    {
+      "id": "S71",
+      "frames": 90,
+      "route": "wan",
+      "file": "shots/S71.mp4"
+    },
+    {
+      "id": "S72",
+      "frames": 108,
+      "route": "wan",
+      "file": "shots/S72.mp4"
+    },
+    {
+      "id": "S73",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S73.mp4"
+    },
+    {
+      "id": "S74",
+      "frames": 78,
+      "route": "wan",
+      "file": "shots/S74.mp4"
+    },
+    {
+      "id": "S75",
+      "frames": 126,
+      "route": "wan",
+      "file": "shots/S75.mp4"
+    },
+    {
+      "id": "S76",
+      "frames": 108,
+      "route": "wan",
+      "file": "shots/S76.mp4"
+    },
+    {
+      "id": "S77",
+      "frames": 96,
+      "route": "wan",
+      "file": "shots/S77.mp4"
+    },
+    {
+      "id": "S78",
+      "frames": 84,
+      "route": "wan",
+      "file": "shots/S78.mp4"
+    },
+    {
+      "id": "S79",
+      "frames": 120,
+      "route": "wan",
+      "file": "shots/S79.mp4"
+    },
+    {
+      "id": "S80",
+      "frames": 72,
+      "route": "wan",
+      "file": "shots/S80.mp4"
+    }
+  ],
+  "lines": [
+    {
+      "id": "D66",
+      "actor": "照",
+      "text": "菲欧妮，遇难名单上有你。",
+      "at": 0.1,
+      "end": 3.2,
+      "file": "vo/D66.wav"
+    },
+    {
+      "id": "D67",
+      "actor": "菲欧妮",
+      "text": "上周三？日子倒没记错。",
+      "at": 3.6,
+      "end": 6.35,
+      "file": "vo/D67.wav"
+    },
+    {
+      "id": "D68",
+      "actor": "照",
+      "text": "你丈夫来领慰问金了。一百万丁尼。",
+      "at": 6.5,
+      "end": 10.6,
+      "file": "vo/D68.wav"
+    },
+    {
+      "id": "D69",
+      "actor": "菲欧妮",
+      "text": "小照……我什么时候结的婚？",
+      "at": 11,
+      "end": 14.1,
+      "file": "vo/D69.wav"
+    },
+    {
+      "id": "D70",
+      "actor": "经理",
+      "text": "照语音里教的哭。三千丁尼，散场结。",
+      "at": 14.35,
+      "end": 18.6,
+      "file": "vo/D70.wav"
+    },
+    {
+      "id": "D71",
+      "actor": "阿杰",
+      "text": "箱子呢？",
+      "at": 18.85,
+      "end": 19.7,
+      "file": "vo/D71.wav"
+    },
+    {
+      "id": "D72",
+      "actor": "经理",
+      "text": "领了拿回后台，全交给我。",
+      "at": 19.85,
+      "end": 22.65,
+      "file": "vo/D72.wav"
+    },
+    {
+      "id": "D73",
+      "actor": "菲欧妮",
+      "text": "先生，您拿三千，要签收一百万呀？",
+      "at": 22.9,
+      "end": 26.7,
+      "file": "vo/D73.wav"
+    },
+    {
+      "id": "D74",
+      "actor": "阿杰",
+      "text": "您是？",
+      "at": 26.8,
+      "end": 27.55,
+      "file": "vo/D74.wav"
+    },
+    {
+      "id": "D75",
+      "actor": "菲欧妮",
+      "text": "女方这边的。",
+      "at": 27.75,
+      "end": 29.45,
+      "file": "vo/D75.wav"
+    },
+    {
+      "id": "D76",
+      "actor": "阿杰",
+      "text": "我就演个家属。箱子得还他！",
+      "at": 29.85,
+      "end": 33.2,
+      "file": "vo/D76.wav"
+    },
+    {
+      "id": "D77",
+      "actor": "菲欧妮",
+      "text": "他收钱，给您打收条吗？",
+      "at": 33.65,
+      "end": 36.65,
+      "file": "vo/D77.wav"
+    },
+    {
+      "id": "D78",
+      "actor": "阿杰",
+      "text": "他哪肯啊。",
+      "at": 36.8,
+      "end": 37.95,
+      "file": "vo/D78.wav"
+    },
+    {
+      "id": "D79",
+      "actor": "菲欧妮",
+      "text": "明天黑枝来问，这钱谁拿的？",
+      "at": 38.25,
+      "end": 41.35,
+      "file": "vo/D79.wav"
+    },
+    {
+      "id": "D80",
+      "actor": "阿杰",
+      "text": "可我排了三天了。不上台，一分都没。",
+      "at": 41.55,
+      "end": 45.45,
+      "file": "vo/D80.wav"
+    },
+    {
+      "id": "D81",
+      "actor": "阿杰",
+      "text": "那我找谁作证？",
+      "at": 45.5,
+      "end": 47.25,
+      "file": "vo/D81.wav"
+    },
+    {
+      "id": "D82",
+      "actor": "菲欧妮",
+      "text": "您挑。",
+      "at": 48.25,
+      "end": 48.95,
+      "file": "vo/D82.wav"
+    },
+    {
+      "id": "D83",
+      "actor": "经理",
+      "text": "一百万丁尼，请收好。节哀。",
+      "at": 49.8,
+      "end": 53.25,
+      "file": "vo/D83.wav"
+    },
+    {
+      "id": "D84",
+      "actor": "阿杰",
+      "text": "我替我老婆……谢谢您。",
+      "at": 54.15,
+      "end": 56.85,
+      "file": "vo/D84.wav"
+    },
+    {
+      "id": "D85",
+      "actor": "阿杰",
+      "text": "经理，劳您打个收条。",
+      "at": 57.2,
+      "end": 59.95,
+      "file": "vo/D85.wav"
+    },
+    {
+      "id": "D86",
+      "actor": "经理",
+      "text": "我收你什么了？",
+      "at": 60.25,
+      "end": 61.9,
+      "file": "vo/D86.wav"
+    },
+    {
+      "id": "D87",
+      "actor": "阿杰",
+      "text": "待会儿还您的那一百万呀。",
+      "at": 62,
+      "end": 64.75,
+      "file": "vo/D87.wav"
+    },
+    {
+      "id": "D88",
+      "actor": "菲欧妮",
+      "text": "经理，这钱发完……还得退呀？",
+      "at": 65.75,
+      "end": 69.05,
+      "file": "vo/D88.wav"
+    },
+    {
+      "id": "D89",
+      "actor": "经理",
+      "text": "怎么可能！全是他的。一分都不用退！",
+      "at": 69.3,
+      "end": 73.1,
+      "file": "vo/D89.wav"
+    },
+    {
+      "id": "D90",
+      "actor": "菲欧妮",
+      "text": "姐夫，回家走正门呀。",
+      "at": 73.45,
+      "end": 76.15,
+      "file": "vo/D90.wav"
+    },
+    {
+      "id": "D91",
+      "actor": "经理",
+      "text": "站住！",
+      "at": 77.85,
+      "end": 78.45,
+      "file": "vo/D91.wav"
+    },
+    {
+      "id": "D92",
+      "actor": "经理",
+      "text": "这人……根本就不是她丈夫！",
+      "at": 80.95,
+      "end": 84.3,
+      "file": "vo/D92.wav"
+    },
+    {
+      "id": "D93",
+      "actor": "菲欧妮",
+      "text": "这回他说得对。我能作证。",
+      "at": 84.8,
+      "end": 87.9,
+      "file": "vo/D93.wav"
+    },
+    {
+      "id": "D94",
+      "actor": "经理",
+      "text": "请问您跟遇难者什么关系？",
+      "at": 88.05,
+      "end": 91.15,
+      "file": "vo/D94.wav"
+    },
+    {
+      "id": "D95",
+      "actor": "菲欧妮",
+      "text": "本人。",
+      "at": 91.45,
+      "end": 92.2,
+      "file": "vo/D95.wav"
+    },
+    {
+      "id": "D96",
+      "actor": "菲欧妮",
+      "text": "坎卜斯黑枝，裁决官菲欧妮。",
+      "at": 93.15,
+      "end": 96.35,
+      "file": "vo/D96.wav"
+    },
+    {
+      "id": "D97",
+      "actor": "经理",
+      "text": "我也是受害者！我压根儿就不认识他！",
+      "at": 96.6,
+      "end": 100.85,
+      "file": "vo/D97.wav"
+    },
+    {
+      "id": "D98",
+      "actor": "菲欧妮",
+      "text": "老公……他说他不认识你哎。",
+      "at": 101.35,
+      "end": 104.75,
+      "file": "vo/D98.wav"
+    },
+    {
+      "id": "D99",
+      "actor": "阿杰",
+      "text": "老婆，我有语音！",
+      "at": 105.05,
+      "end": 107.05,
+      "file": "vo/D99.wav"
+    },
+    {
+      "id": "D100",
+      "actor": "经理",
+      "text": "三千丁尼请你演她老公！老婆叫亲热点！",
+      "at": 108.55,
+      "end": 113.35,
+      "file": "vo/D100.wav"
+    },
+    {
+      "id": "D101",
+      "actor": "菲欧妮",
+      "text": "经理，这声行吗？",
+      "at": 113.9,
+      "end": 115.7,
+      "file": "vo/D101.wav"
+    }
+  ],
+  "beds": []
+}
