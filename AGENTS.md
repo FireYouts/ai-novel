@@ -17,10 +17,10 @@
 | 经作者授权的番茄长篇建卷、上传、续传和核对 | `scenarios/fanqie-upload/` |
 | 小说改编漫剧、切集或诊断已有剧本 | `scenarios/manju/` |
 | 《绝区零》剧情动画短视频，从角色创意或批准稿到分镜、配音、试拍、成片和返修 | [动画短视频](scenarios/zzz-shorts/workflow.json) · [统一技能](.agents/skills/zzz-animation-shorts/SKILL.md) |
-| 指定音乐制作《绝区零》放克二创、角色 GMV，续剪、返修、混音或配套封面标题 | [绝区零放克短片](scenarios/zzz-funk/workflow.json) · [项目技能](.agents/skills/zzz-funk-edit/SKILL.md) |
-| 《原神》Funk A 版、Shotcut 精剪或返修 | [原神 Shotcut A 版](scenarios/genshin-shotcut/workflow.json) · [项目技能](.agents/skills/genshin-shotcut-edit/SKILL.md) |
-| 《原神》Funk B 版或 DIRECT-Claw 新剪或返修 | [原神 DIRECT-Claw 版](scenarios/genshin-direct-claw/workflow.json) · [项目技能](.agents/skills/genshin-direct-claw-edit/SKILL.md) |
-| 指定音乐制作《原神》Funk、Phonk、放克卡点短片或角色 GMV，续剪、返修、混音或配套封面标题 | [原神放克短片](scenarios/genshin-funk/workflow.json) · [项目技能](.agents/skills/genshin-funk-edit/SKILL.md) |
+| 任意游戏音乐剪辑指定 A 版或 Shotcut，包括《原神》《绝区零》 | [游戏 Funk A 版](scenarios/genshin-shotcut/workflow.json) · [项目技能](.agents/skills/genshin-shotcut-edit/SKILL.md) |
+| 任意游戏音乐剪辑指定 B 版或 DIRECT-Claw，包括《原神》《绝区零》 | [游戏 Funk B 版](scenarios/genshin-direct-claw/workflow.json) · [项目技能](.agents/skills/genshin-direct-claw-edit/SKILL.md) |
+| 未指定 A/B 引擎的《绝区零》放克二创、角色 GMV，续剪、返修、混音或配套封面标题 | [绝区零放克短片](scenarios/zzz-funk/workflow.json) · [项目技能](.agents/skills/zzz-funk-edit/SKILL.md) |
+| 未指定 A/B 引擎的《原神》Funk、Phonk、放克卡点短片或角色 GMV，续剪、返修、混音或配套封面标题 | [原神放克短片](scenarios/genshin-funk/workflow.json) · [项目技能](.agents/skills/genshin-funk-edit/SKILL.md) |
 | 已有剧本转 AI 分镜、人物三视图、场景资产或 Seedance 提示词 | `scenarios/storyboard/` |
 | 已有镜头表和选用资产，实际生成、返修并验收每镜关键帧 | `scenarios/storyboard-keyframes/` |
 | 独立制作或整理视觉素材、修订素材画风、核对原作尺寸、制作全素材比例总览 | `scenarios/storyboard-assets/` |
@@ -29,13 +29,14 @@
 
 ## 登记和续做
 
-- [原神 Funk 两个独立新版](docs/原神Funk双版本.md)的 A 版使用 Shotcut MCP V3.1，B 版使用 DIRECT-Claw V3.0。历史 genshin-motionui 任务保留原快照，转入新 A 版时另建任务。指定引擎的新剪或其任务 ID 优先进入对应场景，续做按快照，跳过没有 intake 的维护任务。只说“原神新版”且无法从上下文判定时请作者选择。两个版本都要时分开建项，未指定新版时仍沿用下方 V2.2。
+- [游戏 Funk A/B 版](docs/游戏Funk双版本.md)共用 V3.2。先按已有任务 ID 续做或按指定版本选引擎，再按本次游戏、角色和片源建项。A 版用 Shotcut MCP，B 版用 DIRECT-Claw，均支持任意游戏。场景 ID 和目录中的 genshin 只为兼容历史任务。只有音乐时可暂不指定游戏。两版都要时分开建项，使用同一套核准片源和音乐段落。仅要求对比两种剪法时，保留当前引擎。历史 genshin-motionui 任务保留原快照，转入新 A 版时另建任务。
+- 无 ID 续做 A/B 版用 `py -3 tools/funk_ab.py A list --game 绝区零` 等按对应引擎和游戏找任务，再核对角色、音乐和状态。只说“新版”且无法从上下文判定版本时请作者选择。
 
-- 《绝区零》剧情短片按[动画制作指南](docs/绝区零动画短视频.md)进入。只写剧本按 write-zzz-shorts 交稿。制片用 zzz-animation-shorts 接续 produce-cn-shorts，已有定稿不重写。续做只查 zzz-shorts 中含 intake 的任务。指定音乐剪辑 GMV 仍走 zzz-funk。
+- 《绝区零》剧情短片按[动画制作指南](docs/绝区零动画短视频.md)进入。只写剧本按 write-zzz-shorts 交稿。制片用 zzz-animation-shorts 接续 produce-cn-shorts，已有定稿不重写。续做只查 zzz-shorts 中含 intake 的任务。指定音乐的 GMV 按上表选择剪辑入口。
 
-- 《原神》和《绝区零》Funk 短片新任务使用 V2.2（主版本 2）。按[共用指南](docs/Funk短片V2声画复核.md)先听乐句，按观众看清连续动作所需的时间安排镜长，结合动势与音乐选择留镜或切换。两秒仅作例子。锁表前可用 `pilot` 试剪，正式版沿用 `review --focus`。续做保留原快照，跳过无 `intake` 的维护任务。
-- 《绝区零》音乐混剪按 [放克短片指南](docs/绝区零放克短片.md) 进入。沿用作者已表达的横屏、原皮、二维、自然表演偏好，具体要求以当次为准。只有音乐时也可以先定乐句，已有视频或封面任务保留原路径。只讨论标题、封面或思路时直接回答。
-- 《原神》音乐混剪按 [原神放克短片指南](docs/原神放克短片.md) 进入。默认横屏、原皮、二维、自然表演，本次指示优先。只有音乐时先定乐句，按镜段核对角色形态、元素光效和画风。续剪只定位 `genshin-funk` 的剪辑任务，跳过工作流维护记录。只讨论标题、封面或思路时直接回答。
+- 未指定 A/B 或引擎的《原神》和《绝区零》Funk 短片新任务使用 V2.2（主版本 2）。按[共用指南](docs/Funk短片V2声画复核.md)先听乐句，按观众看清连续动作所需的时间安排镜长，结合动势与音乐选择留镜或切换。两秒仅作例子。锁表前可用 `pilot` 试剪，正式版沿用 `review --focus`。续做保留原快照，跳过无 `intake` 的维护任务。
+- 《绝区零》V2.2 音乐混剪按 [放克短片指南](docs/绝区零放克短片.md) 进入。沿用作者已表达的横屏、原皮、二维、自然表演偏好，具体要求以当次为准。只有音乐时也可以先定乐句，已有视频或封面任务保留原路径。只讨论标题、封面或思路时直接回答。
+- 《原神》V2.2 音乐混剪按 [原神放克短片指南](docs/原神放克短片.md) 进入。默认横屏、原皮、二维、自然表演，本次指示优先。只有音乐时先定乐句，按镜段核对角色形态、元素光效和画风。V2.2 续剪只定位 `genshin-funk` 的剪辑任务，跳过工作流维护记录。只讨论标题、封面或思路时直接回答。
 
 - 作者发起需要持续推进、留下文件或跨会话接力的任务时，按 [任务登记指南](docs/项目工作流与任务.md) 建立或定位任务。`任务/<场景>/<任务 ID>/` 中保存 `brief.md`、`task.json`、流程版本和本任务的交接产物。方案讨论、功能查询和查看软件均无需建立任务。
 - 已有明确 ID 时按 ID 继续，读取任务绑定的流程快照、简报和对应的原生断点。按作品和场景只发现一个匹配的未完成任务时可直接继续。满足条件的任务有多个时列出标题、范围和当前状态，便于作者选定。平行交付另建任务，原任务修订保留历史记录。

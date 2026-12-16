@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-181419-10850b29",
+  "title": "游戏 Funk A 版 · 跨游戏入口与兼容维护",
+  "scene_id": "genshin-shotcut",
+  "created_at": "2026-12-16T18:14:19+00:00",
+  "updated_at": "2026-12-16T18:19:58+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "build": {
+      "status": "completed",
+      "output": "results/建设.md",
+      "updated_at": "2026-12-16T18:19:58+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/验证.md",
+      "updated_at": "2026-12-16T18:19:58+00:00"
+    }
+  }
+}

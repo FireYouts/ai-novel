@@ -1,13 +1,15 @@
 ---
 name: genshin-shotcut-edit
-description: 原神 Funk A 版或 Shotcut 精剪。用 Codex、Shotcut MCP 和 MLT 实际组接、回读、渲染可重开的工程。用于新剪和本场景返修。
+description: 作者指定游戏 Funk A 版或 Shotcut MCP 精剪时使用，适用于《原神》《绝区零》和其他游戏的 GMV、卡点短片及返修。通过 Shotcut MCP 精剪、回读并导出可编辑的游戏音乐混剪工程。
 ---
 
-# 原神 Funk · A 版
+# 游戏 Funk · A 版 · Shotcut MCP
 
-读[场景](../../../scenarios/genshin-shotcut/workflow.json)、[双版本指南](../../../docs/原神Funk双版本.md)和[声画复核指南](../../../docs/Funk短片V2声画复核.md)。使用 tools/genshin_shotcut.py。仅讨论直接答。保留旧任务快照，MotionUI 旧任务跨引擎改剪时新建 A 版并引用旧片源。
+读[场景](../../../scenarios/genshin-shotcut/workflow.json)、[双版本指南](../../../docs/游戏Funk双版本.md)和[声画复核指南](../../../docs/Funk短片V2声画复核.md)。使用 `py -3 tools/funk_ab.py A`。仅讨论直接答。保留旧任务快照，MotionUI 旧任务跨引擎改剪时新建 A 版并引用旧片源。
+
+按指定版本选引擎，游戏名由本次要求或已确认的片源决定。新建用 `start --game 游戏名`，只有音乐时可省略。无明确任务 ID 时用 `list --game 游戏名` 核对角色和标题。场景和技能 ID 中的 genshin 仅用于兼容历史路径。旧任务按快照继续，不按角色名跨游戏套用片源。两版对照时分别建项，引用相同片源和音乐区间。
 
 1. 按作者要求选定音乐和授权画面。用 analyze 取得 Beat This! 原曲拍点、小节重拍和 PySceneDetect 候选。实听完整乐句，实看原片，区分音乐起音、节拍、动作峰值和剪切。工具缺失时可以实听实看并说明未运行的分析。未经同意不外传素材。
-2. 按角色造型、元素光、字幕及界面逐段填写 approved。保留原皮、二维和自然演出。按源帧填 edit.json，人物不插帧，不变速。首尾含源帧，画框等比。配乐用独立 A1。片中有音乐拼接或非整帧入点时使用 48 kHz 完整混音。已登记的音源和片源跨版本只读引用。
+2. 按所属游戏、角色造型、动作特效、字幕及界面逐段填写 approved。横屏、原皮、二维和自然演出为默认偏好，本次要求优先。按源帧填 edit.json，人物不插帧，不变速。首尾含源帧，画框等比。配乐用独立 A1。片中有音乐拼接或非整帧入点时使用 48 kHz 完整混音。已登记的音源和片源跨版本只读引用。
 3. 先检查本机 Shotcut MCP 服务和 Melt。用 pilot 建立真实 .mlt 工程并听看有声预览，必要时比较两个草稿。使用不同签名独立保存，遵守 GUI 与 MCP 错开保存的约束。输入输出时间线均以工程帧计，MLT 的 out 包含尾帧。24/30 fps 转 60 fps 后在切点前后复看实际取样。对照原片检查遮挡、反应和动作方向。
 4. 选定后 check 锁表，inspect 回读，export 由 Shotcut MCP 渲染并验证，review --master --external --focus 做声画复核。交付工程、来源、回读和导出凭证，记录实际检查范围。锁后返修用 revise。核心服务不可用时登记等待，禁止以其他渲染冒充。按作者要求决定是否另做封面和标题，不自动发布。

@@ -1,4 +1,4 @@
-"""Editable Genshin A cuts via Shotcut MCP. MLT in/out values use project frames."""
+"""Game GMVs via Shotcut MCP. MLT in/out values use project frames."""
 import argparse
 from fractions import Fraction
 import math
@@ -89,10 +89,11 @@ def reconcile(state, plan, clips, markers):
     require(sorted((m["start_frame"], m["text"]) for m in state["markers"]) == markers, "标记不符")
 
 
-def assemble(call, plan, project, clips, markers):
+def assemble(call, plan, project, clips, markers, *, game=None):
     path = str(project)
     z = call("create_project", project_path=path, width=plan["width"], height=plan["height"],
-             fps_num=plan["fps"], fps_den=1, tracks=[dict(kind="audio", name="A1")])
+             fps_num=plan["fps"], fps_den=1, tracks=[dict(kind="audio", name="A1")],
+             notes=f"游戏 · {game}" if game else "")
     call("edit_project", project_path=path, expected_revision=z["revision"],
          operations=operations(clips, markers), timeout_seconds=120)
 
@@ -110,7 +111,7 @@ def project_for(task, folder, plan, call, runtime):
     if not project.exists():
         with tempfile.TemporaryDirectory(dir=runtime) as tmp:
             copy = Path(tmp)/project.name
-            assemble(call, plan, copy, *args)
+            assemble(call, plan, copy, *args, game=media.get("game"))
             readback(call, plan, copy, *args)
             shutil.copyfile(copy, project)
     state = readback(call, plan, project, *args)
@@ -197,7 +198,7 @@ def main():
             sys.exit("用 pilot 预览、export 渲染并核验、accept 复核")
         if sys.argv[1:2] == ["review"] and not {"--master", "--external"}.issubset(sys.argv):
             sys.exit("请用 review 任务 --master --external --focus")
-        core.main(SCENE, "原神 Shotcut")
+        core.main(SCENE, "游戏 A 版 Shotcut ", multi_game=True)
         return
     parser = argparse.ArgumentParser(description="Shotcut A 版实机组接与回读")
     parser.add_argument("cmd", choices=extra)

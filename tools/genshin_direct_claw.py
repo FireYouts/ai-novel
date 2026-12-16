@@ -70,12 +70,16 @@ def prepare(args, media, edit, out):
         writer.writerow(["video_id", "filepath"])
         writer.writerows((vid, f"{vid}.mp4") for vid in rows)
     # JSON is a subset of YAML. These names follow main_agent.py, not the README example.
+    game = media.get("game")
+    prompt = f"Game: {game}\n{args.prompt}" if game else args.prompt
     tasks.write_json(out / "task.yaml", dict(video_csv="ranges.csv", music_path="music.wav",
-                                           user_prompt=args.prompt, video_fps=fps))
+                                           user_prompt=prompt, video_fps=fps))
     manifest = dict(rev=REV, fps=fps, from_sample=round(args.from_s * 48000),
                     to_sample=round(args.to_s * 48000), song=song["sha256"], ranges=rows,
                     inputs={p.relative_to(out).as_posix(): core.sha(p)
                             for p in [out / "task.yaml", *sorted(data.iterdir())]})
+    if game:
+        manifest["game"] = game
     tasks.write_json(out / "ranges.json", manifest)
     return dict(ranges=len(rows), fps=fps, next="确认 DIRECT-Claw 环境和模型访问范围后 run-direct")
 
@@ -226,6 +230,7 @@ def check_run(task, folder):
             and run["rough"] == core.sha(dest / "rough.mp4"), "DIRECT-Claw 检索凭证已变化")
     require(manifest["song"] == media["song"]["sha256"] and manifest["fps"] == edit["fps"],
             "原曲或时间基已变化，请重新检索")
+    require(manifest.get("game") == media.get("game"), "游戏已变化，请重新检索")
     require(conform(manifest, tasks.read_json(dest / "selection.json")) == tasks.read_json(dest / "proposal.json"),
             "回填建议与选镜结果不符")
     for row in manifest["ranges"].values():
@@ -248,7 +253,7 @@ def main():
                 check_run(task, core.current(task, options.version))
             except (OSError, ValueError, KeyError, TypeError, IndexError) as exc:
                 check.error(str(exc))
-        core.main(SCENE, "原神 DIRECT-Claw")
+        core.main(SCENE, "游戏 B 版 DIRECT-Claw ", multi_game=True)
         return
     parser = argparse.ArgumentParser(description="DIRECT-Claw 核准区间、上游运行与回填建议")
     parser.add_argument("cmd", choices=["prepare", "run-direct"])

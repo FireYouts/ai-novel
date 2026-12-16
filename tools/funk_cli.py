@@ -1,4 +1,4 @@
-"""Shared command handlers for the project's game-specific Funk editing workflows."""
+"""Shared command handlers for the project's Funk editing workflows."""
 import argparse
 import hashlib
 import json
@@ -92,11 +92,44 @@ def asset(task, path, kind):
     return dict(kind=kind, path=relative(path), sha256=digest, **meta)
 
 
+def game_name(value):
+    value = value.strip()
+    if not value or len(value.splitlines()) != 1:
+        raise argparse.ArgumentTypeError("请填写单行游戏名，未定时可省略 --game")
+    return value
+
+
+def task_game(folder, state, media):
+    # Only old snapshots, never user-entered titles, imply the original game.
+    if "game" not in media and tasks.task_workflow(folder, state)["title"].startswith("原神 ·"):
+        return "原神"
+    return media.get("game")
+
+
+def list_edits(args):
+    """List editing tasks for one engine, excluding workflow maintenance."""
+    rows = []
+    for folder in tasks.task_directories(args.scene):
+        state = tasks.read_json(folder/"task.json")
+        if "intake" not in state["steps"] or state["scene_id"] != args.scene:
+            continue
+        catalog = tasks.local_path(folder, folder/"inputs/media.json")
+        media = tasks.read_json(catalog) if catalog.is_file() else {}
+        game = task_game(folder, state, media)
+        if args.game and (game or "").casefold() != args.game.casefold():
+            continue
+        rows.append(dict(task=state["id"], title=state["title"], game=game,
+                         character=media.get("character"), updated_at=state["updated_at"]))
+    return sorted(rows, key=lambda row: row["updated_at"], reverse=True)
+
+
 def start(args):
+    game = getattr(args, "game", None)
+    subject = f"《{game}》{args.character}" if game else args.character
     result = funk_music.analyze(args.music)
-    title = args.title or f"{args.character} × {args.music.stem}"
+    title = args.title or f"{subject} × {args.music.stem}"
     key = args.task or cli_task("new", "--scene", args.scene, "--title", title,
-                                "--goal", f"为{args.character}制作指定音乐的横版二创，保留演出原速。")["id"]
+                                "--goal", f"为{subject}制作指定音乐的横版二创，保留演出原速。")["id"]
     task = locate(key, args.scene)
     with tasks.edit_lock(task):
         catalog = task/"inputs/media.json"
@@ -119,9 +152,12 @@ def start(args):
                     music=[{"frame": 0, "song_s": None}], beats=[], mix=None, shots=[])
         tasks.write_json(version/"edit.json", edit)
         copy_notes(args.scene, version)
-        tasks.write_json(catalog, dict(character=args.character, song=song, videos=videos))
+        media = dict(character=args.character, song=song, videos=videos)
+        if hasattr(args, "game"):
+            media["game"] = game
+        tasks.write_json(catalog, media)
         with (task/"brief.md").open("a", encoding="utf-8") as fh:
-            fh.write(f"\n## 本片起点\n\n{args.character} × {args.music.name}，{args.style}，{args.skin}。"
+            fh.write(f"\n## 本片起点\n\n{subject} × {args.music.name}，{args.style}，{args.skin}。"
                      "默认横屏。先在[制作记录](drafts/v001/制作记录.md)中按乐句安排连续动作和切法，"
                      "再排[草稿镜表](drafts/v001/edit.json)，有分歧时先用 pilot 试剪。\n\n"
                      "[媒体清单](inputs/media.json) · [回听表](results/音乐分析.md)\n")
@@ -135,16 +171,30 @@ def add(args):
     with tasks.edit_lock(task):
         path = task/"inputs/media.json"
         media = tasks.read_json(path)
+        game = getattr(args, "game", None)
+        bind_game = False
+        if game:
+            existing = task_game(task, tasks.read_json(task/"task.json"), media)
+            require(not existing or existing.casefold() == game.casefold(),
+                    f"本任务已登记《{existing}》，请核对任务 ID。")
+            bind_game = not existing
         clip = asset(task, args.file, args.kind)
         videos = media["videos"]
         for key, entry in videos.items():
             if (entry["sha256"], entry["kind"]) == (clip["sha256"], clip["kind"]):
-                return {key: entry}
-        key = f"v{len(videos)+1}"
-        require(key not in videos, "媒体编号已被占用")
-        videos[key] = clip
+                if not bind_game:
+                    return {key: entry}
+                break
+        else:
+            key = f"v{len(videos)+1}"
+            require(key not in videos, "媒体编号已被占用")
+            videos[key] = clip
+        if bind_game:
+            media["game"] = game
+            with (task/"brief.md").open("a", encoding="utf-8") as fh:
+                fh.write(f"\n补充片源时确定游戏为《{game}》。\n")
         tasks.write_json(path, media)
-        return {key: clip}
+        return {key: videos[key]}
 
 
 def current(task, number):
@@ -388,15 +438,19 @@ def review(args):
                 next="按时间码实际看听并填写本版制作记录，尚未登记审看结论")
 
 
-def main(scene, game):
+def main(scene, label, *, multi_game=False):
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser(description=f"{game}放克短片 · 编排、试剪与核验")
+    ap = argparse.ArgumentParser(description=f"{label}放克短片 · 编排、试剪与核验")
     ap.set_defaults(scene=scene)
     cmds = ap.add_subparsers(dest="cmd", required=True)
     p = cmds.add_parser("start", help="建任务、探测可选视频、分析指定音乐")
     p.add_argument("--task", help=f"已登记的空白 {scene} 剪辑任务 ID")
     p.add_argument("--title")
+    if multi_game:
+        p.add_argument("--game", type=game_name, help="游戏名，支持任意游戏。只有音乐时可留待确定")
+        listing = cmds.add_parser("list", help="按当前引擎和游戏查找剪辑任务")
+        listing.add_argument("--game", type=game_name, help="只列出指定游戏的任务")
     p.add_argument("--character", default="角色待定")
     p.add_argument("--music", type=Path, required=True)
     p.add_argument("--video", type=Path, action="append", default=[], help="用户提供的官方视频，登记为 official，可重复")
@@ -404,6 +458,8 @@ def main(scene, game):
     p.add_argument("--skin", default="原皮")
     p = cmds.add_parser("add", help="向已有任务追加来源，默认只供参考")
     p.add_argument("task")
+    if multi_game:
+        p.add_argument("--game", type=game_name, help="给只录入音乐的任务补充游戏名")
     p.add_argument("file", type=Path)
     p.add_argument("--kind", choices=["official", "capture", "ai", "composite", "reference"],
                    default="reference", help="用户自录实机用 capture，官方片源用 official")
@@ -439,7 +495,7 @@ def main(scene, game):
     if args.cmd == "review" and args.seen and not args.focus:
         ap.error("--seen 需要 --focus")
     try:
-        handler = {"start": start, "add": add, "revise": revise,
+        handler = {"start": start, "list": list_edits, "add": add, "revise": revise,
                    "audition": audition, "pilot": pilot, "review": review}.get(args.cmd, execute)
         tasks.emit(handler(args))
     except (ValueError, OSError, KeyError, TypeError, AttributeError, IndexError, ZeroDivisionError,

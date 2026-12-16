@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "revision": "3.2",
+  "id": "genshin-direct-claw",
+  "title": "游戏 Funk B 版 · 跨游戏入口与兼容维护",
+  "description": "工作流维护登记，不含成片。",
+  "work_binding": "none",
+  "skills": [
+    "genshin-direct-claw-edit"
+  ],
+  "steps": [
+    {
+      "id": "build",
+      "title": "通用化入口和制作说明",
+      "dependencies": [],
+      "completion": "按任务记录游戏名，更新引擎文档和路由。"
+    },
+    {
+      "id": "verify",
+      "title": "回归验证",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "验证两款游戏、新旧入口与历史剪辑凭证。"
+    }
+  ]
+}

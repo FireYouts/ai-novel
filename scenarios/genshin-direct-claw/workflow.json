@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "version": 3,
-  "revision": "3.0",
+  "revision": "3.2",
   "id": "genshin-direct-claw",
-  "title": "原神 · Funk DIRECT-Claw 版",
-  "description": "指定 DIRECT-Claw 的原神音乐混剪。只处理本场景任务。",
+  "title": "游戏 Funk · B 版 · DIRECT-Claw",
+  "description": "适用于《原神》《绝区零》等任意游戏的 B 版。通过 DIRECT-Claw 规划、检索、验证候选，再按原速源帧精剪游戏音乐短片。",
   "work_binding": "none",
   "skills": [
     "genshin-direct-claw-edit"
@@ -14,7 +14,7 @@
       "id": "intake",
       "title": "登记版本与素材",
       "dependencies": [],
-      "completion": "独立登记 DIRECT-Claw 任务、角色造型、画风、指定音源和授权片源。明确停止点与可用环境。"
+      "completion": "登记 DIRECT-Claw 任务、游戏名、角色、造型、画风、指定音乐和授权片源。只有音乐时允许游戏和角色待定。明确停止点与可用环境。"
     },
     {
       "id": "music",
@@ -30,7 +30,7 @@
       "dependencies": [
         "music"
       ],
-      "completion": "逐段查二维、过场、实机、服装、元素光和界面，记录可用连续帧区间和前后余量。"
+      "completion": "逐段核对所属游戏、角色形态、服装、画风、动作特效和界面，区别二维、过场与实机，记录可用连续帧区间和前后余量。"
     },
     {
       "id": "prepare",
@@ -38,7 +38,7 @@
       "dependencies": [
         "footage"
       ],
-      "completion": "按核准范围生成无声代理、原片索引、选段 WAV 和任务配置，确认模型能读取本地媒体。"
+      "completion": "按核准范围生成无声代理、原片索引、选段 WAV 和任务配置。已知游戏名时写入检索意图。确认模型能读取本地媒体。"
     },
     {
       "id": "search",
@@ -78,7 +78,7 @@
       "dependencies": [
         "edit"
       ],
-      "completion": "保留原曲人声、尾响和所用分轨，比较元素声开关。混音映射有变另存锁表。"
+      "completion": "保留原曲人声、尾响和所用分轨，比较动作或环境音开关。混音映射有变另存锁表。"
     },
     {
       "id": "master",
@@ -114,7 +114,7 @@
     }
   ],
   "run_notes": [
-    "读取 .agents/skills/genshin-direct-claw-edit/SKILL.md 和 docs/原神Funk双版本.md。沿用任务快照，跳过无 intake 的维护任务。",
+    "读取 .agents/skills/genshin-direct-claw-edit/SKILL.md 和 docs/游戏Funk双版本.md。按 B 版、游戏名和任务 ID 续做，保留原快照，跳过无 intake 的维护任务。",
     "按作者指定范围执行。缺少核心依赖时保留可验证的上游成果，标明等待项，禁止将模拟或替代结果登记为该引擎的成片。"
   ]
 }
