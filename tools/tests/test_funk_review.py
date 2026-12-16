@@ -8,7 +8,7 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 
-from tools import funk_cut, funk_review
+from tools import funk_cli, funk_cut, funk_focus, funk_review
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -50,6 +50,49 @@ class TimingTest(unittest.TestCase):
             point = funk_review.windows(*current, *old)[0]
             self.assertIsNone(point["baseline"])
             self.assertIn("重复", point["unmatched"])
+
+    def test_focus_exposures_and_reverse_cut(self):
+        plan, edit = self.plan()
+        edit["beats"] = [dict(frame=44, song_s=44/60, event="睁眼", action_frame=50)]
+        old, old_edit = self.plan()
+        first = old["shots"][0]
+        old["shots"] = [dict(first, end=46, indices=first["indices"][:46]),
+                        dict(first, start=46, id=2, indices=first["indices"][46:])]
+        labels, reverse = funk_focus.anchors(plan, edit, old, old_edit)
+        self.assertEqual(reverse[0]["frame"], 46)
+        self.assertTrue({0, 44, 45, 46, 49, 50, 52, 59, 119}.issubset(labels))
+        self.assertNotIn(51, labels)  # Same exposure as f50
+        repeated = self.plan(repeat=True)
+        _, reverse = funk_focus.anchors(*repeated, old, old_edit)
+        self.assertIsNone(reverse[0]["frame"])
+        self.assertIn("重复", reverse[0]["reason"])
+
+    def test_blocks_include_tail_without_replaying_overlaps(self):
+        plan = dict(fps=60, frames=1869, shots=[dict(start=f) for f in (0, 218, 260, 440, 1740)])
+        blocks = funk_focus.blocks(plan)
+        self.assertEqual([n for b in blocks for n in range(b["first"], b["stop"])], list(range(1869)))
+        self.assertEqual(blocks[0]["stop"], 260)
+        self.assertEqual(blocks[-1]["end_s"], 31.15)
+
+    def test_long_selection_includes_each_requested_frame(self):
+        count = 253
+        with TemporaryDirectory() as folder:
+            path = Path(folder)/"灰阶.mkv"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",
+                            "testsrc2=size=64x36:rate=60:duration=9", "-c:v", "ffv1", path], check=True)
+            frames = list(range(1, 2*count, 2))
+            all_frames = list(funk_focus._gray(path, Path(folder)))
+            matched = list(funk_focus._gray(path, Path(folder), frames))
+            self.assertEqual(len(matched), count)
+            self.assertTrue(all((all_frames[n] == f).all() for n, f in zip(frames, matched)))
+
+    def test_source_geometry_is_checked_before_selecting_a_crop(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder)/"宽像素.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",
+                            "color=s=128x72:r=25:d=0.2", "-vf", "setsar=4/3", path], check=True)
+            with self.assertRaisesRegex(ValueError, "非方形"):
+                funk_cli.probe_video(path)
 
 
 class ReviewTest(unittest.TestCase):
@@ -135,6 +178,43 @@ class ReviewTest(unittest.TestCase):
         self.cli(*args, reject=True)
         self.assertEqual(clip.read_bytes(), b"changed")
 
+    def test_focus_reports_gaps_without_claiming_to_have_watched(self):
+        self.project("zzz")
+        self.cli("render", self.key)
+        self.cli("verify", self.key)
+        args = ("review", self.key, "--focus")
+        out = self.cli(*args)
+        pack = self.repo/out["review"]
+        data = read(pack)
+        frames = [n for page in data["pages"] for n in page["frames"]]
+        self.assertEqual(frames, sorted(set(frames)))
+        self.assertTrue({0, 14, 29, 30, 44, 59}.issubset(frames))
+        self.assertEqual(out["shots"], 2)
+        self.assertNotIn("coverage", out)
+        self.assertEqual(data["sync"]["reliable_windows"], 0)
+        seen = self.task/"实际听看.json"
+        evidence = dict(sha256=data["current"]["sha256"], frames=[0], audio_s=[[.3,.6],[0,.4]])
+        more = (*args, "--seen", seen)
+        seen.write_text(json.dumps(evidence), encoding="utf8")
+        gaps = self.cli(*more)["coverage"]
+        self.assertEqual(gaps["unseen_shots"], [2])
+        self.assertEqual(gaps["audio_gaps_s"], [[.6, 1]])
+        self.assertEqual(gaps["markers_outside_joint_s"], [30])
+        evidence.update(pages=list(range(1, out["pages"]+1)), joint_s=[[.5,1]],
+                        index_sha256=funk_focus._index_hash(data))
+        seen.write_text(json.dumps(evidence), encoding="utf8")
+        gaps = self.cli(*more)["coverage"]
+        for k in ["unseen_shots", "audio_gaps_s", "markers_outside_joint_s", "missing_samples"]:
+            self.assertEqual(gaps[k], [])
+        for key, wrong in [("pages", [0]), ("frames", [60]), ("sha256", "wrong"),
+                           ("audio_s", [[0,10]]), ("index_sha256", "different pack")]:
+            seen.write_text(json.dumps(dict(evidence, **{key:wrong})), encoding="utf8")
+            self.cli(*more, reject=True)
+        self.cli(*args, "--clips", reject=True)
+        self.assertEqual(read(self.task/"task.json")["steps"]["review"]["status"], "pending")
+        (pack.parent/data["pages"][0]["file"]).write_bytes(b"changed")
+        self.cli(*args, reject=True)
+
     def test_preview_comparison_requires_two_distinct_verified_versions(self):
         self.project("genshin")
         self.assertEqual(read(self.task/"workflow.snapshot.json")["version"], 2)
@@ -159,6 +239,9 @@ class ReviewTest(unittest.TestCase):
         beat = next(w for w in pack["windows"] if w["frame"] == 30)
         self.assertAlmostEqual(beat["song_s"], .5)
         self.assertEqual(beat["baseline"]["frame"], 30)
+        focus = read(self.repo/self.cli(*compare, "--focus")["review"])
+        self.assertTrue(focus["same_pcm"])
+        self.assertEqual(focus["reverse"], [])
         export = self.cli(*compare, "--clips")
         index = self.repo/export["review"]
         event = next(w for w in read(index)["windows"] if w["frame"] == 30)

@@ -53,12 +53,18 @@ def copy_notes(scene, folder):
 def probe_video(path):
     # Detect VFR from decoded timestamps, including containers with no nb_frames.
     result = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "V:0", "-show_entries",
-                             "format=start_time:stream=width,height,r_frame_rate:frame=best_effort_timestamp_time",
+                             "format=start_time:stream=width,height,r_frame_rate,sample_aspect_ratio:"
+                             "stream_side_data=rotation:frame=best_effort_timestamp_time",
                              "-of", "json", path], capture_output=True, encoding="utf-8", errors="replace")
     data = json.loads(result.stdout or "{}")
     require(not result.returncode and not result.stderr.strip() and data.get("streams") and data.get("frames"),
             f"无法完整读取视频 {path.name} {result.stderr.strip()}")
     stream = data["streams"][0]
+    sar = stream.get("sample_aspect_ratio", "N/A")
+    require(sar in ("N/A", "0:1") or Fraction(sar.replace(":", "/")) == 1,
+            f"{path.name} 非方形像素，请保留原件并用方形像素副本核准帧号和画框")
+    require(not any(float(row.get("rotation", 0)) % 360 for row in stream.get("side_data_list", [])),
+            f"{path.name} 带旋转信息，请先另存正常朝向的工作副本")
     pts = [float(x["best_effort_timestamp_time"]) for x in data["frames"]]
     fps = float(Fraction(stream["r_frame_rate"]))
     zero = float(data.get("format", {}).get("start_time", 0))
@@ -303,6 +309,23 @@ def review(args):
         windows = funk_review.windows(plan, edit, old_plan, old_edit)
         data = dict(schema_version=1, task=task.name, mode=mode, current=info, baseline=other,
                     windows=windows)
+        if args.focus:
+            from tools import funk_focus
+            target = tasks.local_path(task, folder/(name + "-focus"))
+            media = tasks.read_json(task/"inputs/media.json")
+            focus = funk_focus.write_focus(ROOT, target, data, media, plan, edit, old_plan, old_edit)
+            result = dict(task=task.name, version=folder.name, review=relative(target/"focus.json"),
+                          guide=relative(target/"focus.md"), pages=len(focus["pages"]),
+                          samples=len(focus["samples"]), shots=len(plan["shots"]),
+                          next="先听看实际成片，再展开逐镜组图和重点声画窗。生成计划不计入实看。")
+            if other:
+                result["scope"] = (f"组图、波形偏移和实看范围仅针对 {folder.name}。"
+                                   f"要逐镜复核 {old.name}，请互换 --version 与 --against，分开记录。")
+            if args.seen:
+                seen = tasks.read_json(stored(relative(args.seen)))
+                result.update(coverage=funk_focus.coverage(focus, plan, seen),
+                              next="按实报范围补看缺口。统计不代表动作对拍或艺术验收。")
+            return result
         target = tasks.local_path(task, folder/(name + ("-clips" if args.clips else "")))
         funk_review.write_pack(ROOT, target, data, clips=args.clips)
     return dict(task=task.name, version=folder.name, review=relative(target/"review.json"),
@@ -344,13 +367,18 @@ def main(scene, game):
         if key == "review":
             p.add_argument("--external", action="store_true", help="使用 verify --movie 的外部成片报告")
             p.add_argument("--against", type=int, help="按原曲时间对照另一已核验版本")
-            p.add_argument("--clips", action="store_true", help="另存拍点附近的原速声画片段")
+            kind = p.add_mutually_exclusive_group()
+            kind.add_argument("--clips", action="store_true", help="另存拍点附近的原速声画片段")
+            kind.add_argument("--focus", action="store_true", help="逐镜出图，核对画框、音轨与双向切点")
+            p.add_argument("--seen", type=Path, help="配合 --focus 核对实际听看范围 JSON，列出遗漏")
         if key == "verify":
             p.add_argument("--movie", type=Path, help="项目中的外部精剪文件，只核参数和解码，需另对剪辑内容")
         if key == "revise":
             p.add_argument("--reason", required=True)
             p.add_argument("--stage", default="edit", help="需复核的最早步骤")
     args = ap.parse_args()
+    if args.cmd == "review" and args.seen and not args.focus:
+        ap.error("--seen 需要 --focus")
     try:
         handler = {"start": start, "add": add, "revise": revise,
                    "audition": audition, "review": review}.get(args.cmd, execute)

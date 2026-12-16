@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-101015-f7fe5b45",
+  "title": "绝区零 Funk V2.1 · 质量优先的声画复核与渲染校正",
+  "scene_id": "zzz-funk",
+  "created_at": "2026-12-16T10:10:15+00:00",
+  "updated_at": "2026-12-16T10:25:18+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "update": {
+      "status": "completed",
+      "output": "results/V2.1核验.md",
+      "updated_at": "2026-12-16T10:25:18+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/V2.1核验.md",
+      "updated_at": "2026-12-16T10:25:18+00:00"
+    }
+  }
+}

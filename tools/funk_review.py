@@ -24,7 +24,7 @@ def audition(source, folder, start, end, duration):
     with TemporaryDirectory(dir=folder) as tmp:
         wave = Path(tmp)/"listen.wav"
         subprocess.run([*FFMPEG, "-i", source, "-map", "0:a:0", "-af",
-                        f"aresample={RATE},atrim=start_sample={first}:end_sample={stop}",
+                        f"aresample={RATE},atrim=start_sample={first}:end_sample={stop},asetpts=N/SR/TB",
                         "-c:a", "pcm_s24le", wave], check=True)
         if output.exists():
             require(filecmp.cmp(wave, output, shallow=False), "同段回听文件已变化，请核对原件")

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": 2,
+  "id": "zzz-funk",
+  "title": "绝区零 Funk V2.1 · 质量优先的声画复核与渲染校正",
+  "description": "工作流维护，不代表实际制作一条短片。",
+  "work_binding": "none",
+  "skills": [
+    "skill-creator",
+    "zzz-funk-edit"
+  ],
+  "steps": [
+    {
+      "id": "update",
+      "title": "审查实际质量问题并更新工作流",
+      "dependencies": [],
+      "completion": "落实取帧、声画覆盖、复核与反馈规则。"
+    },
+    {
+      "id": "verify",
+      "title": "验证技能及剪辑功能",
+      "dependencies": [
+        "update"
+      ],
+      "completion": "用实际或合成片核对变化、兼容性与未验证项。"
+    }
+  ]
+}

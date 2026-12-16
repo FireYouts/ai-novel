@@ -61,6 +61,50 @@ class MediaTest(unittest.TestCase):
         self.render(audio=None)
         self.assertIn("缺少音频轨", self.check()["errors"])
 
+    def test_drift_can_cancel_before_the_end(self):
+        # 首尾对齐，且每步仅偏离一个时间基单位，片中仍可能错位。
+        for kind in ("video", "audio"):
+            with self.subTest(kind=kind):
+                stream = dict(codec_type=kind, codec_name="synthetic", time_base="1/1000",
+                              avg_frame_rate="25/1", width=160, height=90, sample_rate=48000, channels=2)
+                rows = [dict(pts=i*40 + min(i, 100-i), duration=40, nb_samples=1920) for i in range(101)]
+                report = {"errors": [], "warnings": []}
+                funk_media._timeline(stream, rows, 25, report)
+                self.assertEqual(report[kind]["max_step_error_ms"], 1.0)
+                self.assertEqual(report[kind]["max_drift_ms"], 50.0)
+                self.assertIn("累计漂移", "".join(report["errors"]))
+
+    def test_same_phase_and_opposite_phase_are_not_interchangeable(self):
+        for sign in ("+", "-"):
+            with self.subTest(sign=sign):
+                self.path = self.path.with_name(f"相位{sign}.mp4")
+                tone = "0.2*sin(600*PI*t)"
+                self.render("-c:a", "alac", audio=f"aevalsrc={tone}|{sign}{tone}:s=48000:d=1")
+                data = self.check()
+                self.assertEqual(data["errors"], [])
+                audio = data["audio"]
+                self.assertFalse(audio["silent"])
+                self.assertAlmostEqual(audio["true_peak_dbtp"], -14, delta=.2)
+                if sign == "-":
+                    self.assertIn("相位抵消", "".join(data["warnings"]))
+                    self.assertTrue(audio["mono_silent"] or audio["mono_true_peak_dbtp"] < -60)
+                else:
+                    self.assertFalse(audio["mono_silent"])
+                    self.assertAlmostEqual(audio["mono_lufs"], audio["integrated_lufs"] - 3, delta=.2)
+                    self.assertNotIn("相位抵消", "".join(data["warnings"]))
+
+    def test_display_geometry_is_separate_from_encoded_dimensions(self):
+        self.render("-vf", "setsar=4/3")
+        result = self.check()
+        self.assertEqual(result["errors"], [])
+        self.assertEqual(result["video"]["sample_aspect_ratio"], "4:3")
+        self.assertIn("像素宽高比", "".join(result["warnings"]))
+        stream = dict(codec_type="video", codec_name="h264", width=160, height=90,
+                      time_base="1/25", avg_frame_rate="25/1", side_data_list=[dict(rotation=-90)])
+        funk_media._timeline(stream, [dict(pts=0)], 25, result)
+        self.assertEqual(result["video"]["rotation"], -90)
+        self.assertIn("旋转", "".join(result["warnings"]))
+
     def test_digital_silence(self):
         self.render(audio="anullsrc=r=48000:d=1")
         result = self.check()

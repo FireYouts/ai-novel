@@ -1,0 +1,112 @@
+{
+  "A": {
+    "clip": "任务/genshin-funk/t-20261216-092502-3a186798/results/A-同步测试.mp4",
+    "sha256": "3de118400ad14994bff52fc2cf982faf5535624bd83546e1fcbbb75478741acf",
+    "same_pcm": true,
+    "changes": [
+      {
+        "frame": 84,
+        "delta": 12.26
+      }
+    ],
+    "samples": [
+      0,
+      59,
+      60,
+      83,
+      84,
+      119
+    ],
+    "sync": {
+      "sample_rate": 48000,
+      "reference": "任务/genshin-funk/t-20261216-092502-3a186798/results/A-同步测试.mp4",
+      "audio_in_s": 0,
+      "max_lag_ms": 250.0,
+      "windows": [
+        {
+          "start_s": 0.0,
+          "end_s": 2.0,
+          "lag_samples": null,
+          "lag_ms": null,
+          "correlation": 1.0,
+          "reason": "重复音或相关峰不唯一"
+        }
+      ],
+      "reliable_windows": 0,
+      "max_abs_lag_ms": null
+    },
+    "coverage_example": {
+      "reported_frames": 1,
+      "unseen_shots": [],
+      "audio_gaps_s": [
+        [
+          0,
+          2.0
+        ]
+      ],
+      "missing_samples": [
+        0,
+        59,
+        83,
+        84,
+        119
+      ],
+      "markers_outside_joint_s": [
+        60
+      ]
+    }
+  },
+  "B": {
+    "clip": "任务/genshin-funk/t-20261216-092502-3a186798/results/B-同步测试.mp4",
+    "sha256": "65f44b5250b3179ce807307326650eca6bff44014a3ae73e12eee241787af030",
+    "same_pcm": true,
+    "changes": [
+      {
+        "frame": 60,
+        "delta": 12.26
+      }
+    ],
+    "samples": [
+      0,
+      59,
+      60,
+      119
+    ],
+    "sync": {
+      "sample_rate": 48000,
+      "reference": "任务/genshin-funk/t-20261216-092502-3a186798/results/A-同步测试.mp4",
+      "audio_in_s": 0,
+      "max_lag_ms": 250.0,
+      "windows": [
+        {
+          "start_s": 0.0,
+          "end_s": 2.0,
+          "lag_samples": null,
+          "lag_ms": null,
+          "correlation": 1.0,
+          "reason": "重复音或相关峰不唯一"
+        }
+      ],
+      "reliable_windows": 0,
+      "max_abs_lag_ms": null
+    },
+    "coverage_example": {
+      "reported_frames": 1,
+      "unseen_shots": [],
+      "audio_gaps_s": [
+        [
+          0,
+          2.0
+        ]
+      ],
+      "missing_samples": [
+        0,
+        59,
+        119
+      ],
+      "markers_outside_joint_s": [
+        60
+      ]
+    }
+  }
+}

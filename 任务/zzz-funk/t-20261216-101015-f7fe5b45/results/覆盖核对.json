@@ -1,0 +1,62 @@
+{
+  "overview_simulation_missed": [
+    12,
+    31,
+    33,
+    37
+  ],
+  "overview_single": [
+    1,
+    2,
+    4,
+    9,
+    14,
+    19,
+    22,
+    24,
+    27,
+    29
+  ],
+  "v2_windows": {
+    "windows": 49,
+    "sum_frames": 5693,
+    "unique_frames": 1826,
+    "missing_frames": 43
+  },
+  "v2_clips": {
+    "windows": 18,
+    "sum_frames": 2084,
+    "unique_frames": 1631,
+    "missing_frames": 238
+  },
+  "v21_blocks": 8,
+  "v21_shots": 42,
+  "v21_observations": {
+    "reported_frames": 196,
+    "unseen_shots": [],
+    "audio_gaps_s": [],
+    "missing_samples": [],
+    "markers_outside_joint_s": [
+      0,
+      182,
+      186,
+      316,
+      422,
+      590,
+      598,
+      706,
+      740,
+      879,
+      986,
+      1020,
+      1021,
+      1090,
+      1091,
+      1160,
+      1248,
+      1318,
+      1583,
+      1705
+    ]
+  }
+}
