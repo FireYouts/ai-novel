@@ -4,9 +4,9 @@
 
 为阿娜斯塔夏筛选有热度且符合人物气质的 Funk / Phonk 配乐，选定主推及备选，待有对应音画素材后接续短片剪辑。
 
-## 本轮选曲
+## 已确认配乐
 
-主推 Yb Wasg'ood & Ariis 的 [LUNA BALA (Slowed)](https://music.apple.com/us/song/1806531515)。采用发行的 Slowed 版，保持该版原速。备选和实听范围见[配乐选曲单](results/配乐选曲单.md)。作者已指定角色与音乐类型，具体曲目由本轮筛选推荐。
+2026-12-16，作者确认采用 Yb Wasg'ood & Ariis 的 [LUNA BALA (Slowed)](https://music.apple.com/us/song/1806531515)。使用发行的 Slowed 版，保持该版原速。按“极夜 → 加冕 → 黎明”的情绪变化试排，具体入点和收尾待完整音源复听。备选和实听范围见[配乐选曲单](results/配乐选曲单.md)。
 
 角色按作者称呼“阿娜斯塔夏”建项。查找官方素材时用[安娜丝塔夏（安娜絲塔夏）](https://genshin.hoyoverse.com/zh-tw/news/detail/167566)或 Anastasya。希望先感到她的威严，再从她看向别人的那一眼读出关切。这个方向取自[官方角色轶事](https://genshin.hoyoverse.com/zh-tw/news/detail/167645)和[《一夜安眠》](https://genshin.hoyoverse.com/en/news/detail/168261)的文案，属于剪辑构想。
 
