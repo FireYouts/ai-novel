@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-113602-2d904798",
+  "title": "挽昼《逆光》· V2.1 重剪与 V2 同屏",
+  "scene_id": "zzz-funk",
+  "created_at": "2026-12-16T11:36:02+00:00",
+  "updated_at": "2026-12-16T11:57:53+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-16T11:45:19+00:00"
+    },
+    "music": {
+      "status": "completed",
+      "output": "results/音乐分析.md",
+      "updated_at": "2026-12-16T11:57:53+00:00"
+    },
+    "footage": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "edit": {
+      "status": "pending"
+    },
+    "mix": {
+      "status": "pending"
+    },
+    "review": {
+      "status": "pending"
+    },
+    "package": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

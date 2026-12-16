@@ -1,0 +1,41 @@
+{
+  "errors": [],
+  "warnings": [],
+  "decoded": true,
+  "video": {
+    "codec": "h264",
+    "frames": 1869,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "pix_fmt": "yuv420p",
+    "sample_aspect_ratio": "1:1",
+    "rotation": 0,
+    "start_s": 0.0,
+    "end_s": 31.15,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0
+  },
+  "audio": {
+    "codec": "aac",
+    "frames": 1461,
+    "sample_rate": 48000,
+    "channels": 2,
+    "start_s": 0.0,
+    "end_s": 31.15,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0,
+    "mono_lufs": -14.3,
+    "mono_true_peak_dbtp": -2.4,
+    "mono_silent": false,
+    "integrated_lufs": -10.7,
+    "true_peak_dbtp": -2.2,
+    "silent": false
+  },
+  "av_start_ms": 0.0,
+  "av_end_ms": 0.0,
+  "file": "任务/zzz-funk/t-20261216-093645-7dcec1e6/exports/挽昼-逆光-V2重剪.mp4",
+  "sha256": "046fbef3b9b494c7cc30d76c6175b59b94d1cd425b4966613bfd91e69b2ae14b",
+  "signature": "6da64bf4cff85d0c228ab881a5ae18f11ac68e967eefc19101a0772c462a70ee",
+  "external": true
+}

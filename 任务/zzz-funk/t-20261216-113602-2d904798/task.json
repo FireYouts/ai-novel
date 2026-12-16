@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-113602-2d904798",
+  "title": "挽昼《逆光》· V2.1 重剪与 V2 同屏",
+  "scene_id": "zzz-funk",
+  "created_at": "2026-12-16T11:36:02+00:00",
+  "updated_at": "2026-12-16T12:35:36+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-16T11:45:19+00:00"
+    },
+    "music": {
+      "status": "completed",
+      "output": "results/音乐分析.md",
+      "updated_at": "2026-12-16T11:57:53+00:00"
+    },
+    "footage": {
+      "status": "completed",
+      "output": "results/素材取舍.md",
+      "updated_at": "2026-12-16T12:00:00+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "drafts/v003/制作记录.md",
+      "updated_at": "2026-12-16T12:00:00+00:00"
+    },
+    "edit": {
+      "status": "completed",
+      "output": "drafts/v003/cut.json",
+      "updated_at": "2026-12-16T12:02:53+00:00"
+    },
+    "mix": {
+      "status": "completed",
+      "output": "results/声音.md",
+      "updated_at": "2026-12-16T12:02:54+00:00"
+    },
+    "review": {
+      "status": "completed",
+      "output": "results/验收.md",
+      "updated_at": "2026-12-16T12:35:08+00:00"
+    },
+    "package": {
+      "status": "completed",
+      "output": "results/发布准备.md",
+      "updated_at": "2026-12-16T12:35:08+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/交付.md",
+      "updated_at": "2026-12-16T12:35:36+00:00"
+    }
+  }
+}

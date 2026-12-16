@@ -1,0 +1,65 @@
+{
+  "character": "挽昼",
+  "song": {
+    "kind": "song",
+    "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/FUNK MANDALA.m4a",
+    "sha256": "4c20badc7a37d760654cedf813ed7c8aa4ddab74176387e82623355aa4d2f4f3",
+    "duration_s": 106.11525
+  },
+  "videos": {
+    "v1": {
+      "kind": "official",
+      "path": "任务/storyboard-video/t-20261215-073430-5d31b3e7/inputs/日陨之前.mp4",
+      "sha256": "23ddbb3d090cca8bb71025e4fd4a82810762b12c956e963f29725e946bc1c78a",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 9088
+    },
+    "v2": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261215-144141-0b0a737a/inputs/飞鸟-旧版合成.mkv",
+      "sha256": "70a0d7106880c75cb248ec313f899431c92a0c4fcc36dc5e1e954c1cdaa8223f",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 106
+    },
+    "v3": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/对视-双画面.mkv",
+      "sha256": "cde2bdacb73169eb8eb54604311fcf6b5429a4f0daf924abbb24f197bf3f4f50",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 34
+    },
+    "v4": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/对视-重构图.mkv",
+      "sha256": "fb611cd5a34682cb805bb3dc73991d57d59626d4b81c896b34858c221431e0c0",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 34
+    },
+    "v5": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/对视-双瞳.mkv",
+      "sha256": "8706567e0198c900c20c56d7cffe6d50b46692c3cf685fac010972ca62ff3f9a",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 34
+    },
+    "v6": {
+      "kind": "composite",
+      "path": "任务/zzz-funk/t-20261216-113602-2d904798/inputs/红潮-眼神.mkv",
+      "sha256": "f9aa6b9d6f78c0ceef3f61443fadded78821958e0185dcfd6f3f34bc6b7230fe",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frames": 34
+    }
+  }
+}
