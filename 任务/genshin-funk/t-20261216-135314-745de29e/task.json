@@ -4,26 +4,32 @@
   "title": "《原神》冰之女皇阿娜斯塔夏 · 放克短片",
   "scene_id": "genshin-funk",
   "created_at": "2026-12-16T13:53:14+00:00",
-  "updated_at": "2026-12-16T14:24:15+00:00",
+  "updated_at": "2026-12-16T14:46:58+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
       "status": "completed",
       "output": "brief.md",
-      "note": "角色、选曲范围、默认规格、参考资料和缺少的原件已登记。",
-      "updated_at": "2026-12-16T14:00:55+00:00"
+      "note": "已收三支原片与 Ultra Slowed，采用一夜安眠和破晓。",
+      "updated_at": "2026-12-16T14:46:58+00:00"
     },
     "music": {
-      "status": "waiting",
-      "output": "results/来源与乐句定位.md",
-      "note": "已定位发行版与三条官方视频，分段实听同名参考音轨，试听页可对比两段。等待完整音频文件校准与作者提供的角色原片。",
-      "updated_at": "2026-12-16T14:24:15+00:00"
+      "status": "completed",
+      "output": "drafts/v001/制作记录.md",
+      "note": "实听上传版，取 107.000–138.633 秒，保留连续尾响。",
+      "updated_at": "2026-12-16T14:46:58+00:00"
     },
     "footage": {
-      "status": "pending"
+      "status": "completed",
+      "output": "drafts/v001/edit.json",
+      "note": "两支二维原片，核准 11 段原速画面及取景，版本 PV 仅参考。",
+      "updated_at": "2026-12-16T14:46:58+00:00"
     },
     "pilot": {
-      "status": "pending"
+      "status": "completed",
+      "output": "exports/v001/冰之女皇-一瞬破晓-试剪C.mp4",
+      "note": "三版同声试剪，暂选 C。回眸重拍、足尖触冰和尾响复核通过，未锁表。",
+      "updated_at": "2026-12-16T14:46:58+00:00"
     },
     "edit": {
       "status": "pending"

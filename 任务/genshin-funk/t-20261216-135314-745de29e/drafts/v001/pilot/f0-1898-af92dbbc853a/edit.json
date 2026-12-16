@@ -1,0 +1,303 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "skin": "原皮",
+  "style": "2d",
+  "approved": {
+    "v1": {
+      "skin": "原皮",
+      "style": "2d",
+      "ranges": [
+        [
+          3780,
+          3836
+        ],
+        [
+          3841,
+          3896
+        ],
+        [
+          4096,
+          4152
+        ]
+      ]
+    },
+    "v2": {
+      "skin": "原皮",
+      "style": "2d",
+      "ranges": [
+        [
+          5727,
+          5787
+        ],
+        [
+          5788,
+          5838
+        ],
+        [
+          5839,
+          5904
+        ],
+        [
+          5905,
+          6028
+        ],
+        [
+          6029,
+          6084
+        ],
+        [
+          6085,
+          6218
+        ],
+        [
+          6799,
+          6933
+        ],
+        [
+          6934,
+          7042
+        ]
+      ]
+    }
+  },
+  "music": [
+    {
+      "frame": 0,
+      "song_s": 107
+    }
+  ],
+  "beats": [
+    {
+      "frame": 4,
+      "song_s": 107.07,
+      "event": "第一声，低眸",
+      "action_frame": 0
+    },
+    {
+      "frame": 150,
+      "song_s": 109.5,
+      "event": "第二声，手入画",
+      "action_frame": 143
+    },
+    {
+      "frame": 296,
+      "song_s": 111.94,
+      "event": "第三声，贴近微光",
+      "action_frame": 283
+    },
+    {
+      "frame": 445,
+      "song_s": 114.42,
+      "event": "回声退去，冰冠浮现",
+      "action_frame": 426
+    },
+    {
+      "frame": 516,
+      "song_s": 115.6,
+      "event": "短促敲击，手套轮替",
+      "action_frame": 504
+    },
+    {
+      "frame": 580,
+      "song_s": 116.66,
+      "event": "低鼓落下，转身起势",
+      "action_frame": 578
+    },
+    {
+      "frame": 726,
+      "song_s": 119.1,
+      "event": "指尖碎光",
+      "action_frame": 722
+    },
+    {
+      "frame": 872,
+      "song_s": 121.54,
+      "event": "旋转继续",
+      "action_frame": 872
+    },
+    {
+      "frame": 1020,
+      "song_s": 124.0,
+      "event": "横扫转足尖",
+      "action_frame": 1030
+    },
+    {
+      "frame": 1165,
+      "song_s": 126.41,
+      "event": "冰面扩光后的人影",
+      "action_frame": 1142
+    },
+    {
+      "frame": 1311,
+      "song_s": 128.85,
+      "event": "光聚到胸前",
+      "action_frame": 1310
+    },
+    {
+      "frame": 1457,
+      "song_s": 131.28,
+      "event": "再次望向前方",
+      "action_frame": 1450
+    },
+    {
+      "frame": 1667,
+      "song_s": 134.78,
+      "event": "王座后退",
+      "action_frame": 1660
+    },
+    {
+      "frame": 1748,
+      "song_s": 136.14,
+      "event": "鼓声消退，留尾响",
+      "action_frame": 1750
+    }
+  ],
+  "mix": "任务/genshin-funk/t-20261216-135314-745de29e/drafts/v001/尾段配乐.flac",
+  "shots": [
+    {
+      "title": "低眸凝视",
+      "src": "v1",
+      "first": 3780,
+      "last": 3836,
+      "kind": "expression",
+      "rect": [
+        384,
+        108,
+        1536,
+        864
+      ]
+    },
+    {
+      "title": "接住微光",
+      "src": "v1",
+      "first": 3841,
+      "last": 3896,
+      "kind": "performance",
+      "rect": [
+        160,
+        108,
+        1600,
+        900
+      ]
+    },
+    {
+      "title": "闭眼贴近，合掌",
+      "src": "v1",
+      "first": 4096,
+      "last": 4152,
+      "kind": "expression",
+      "rect": [
+        244,
+        110,
+        1664,
+        936
+      ]
+    },
+    {
+      "title": "众手为她戴冠",
+      "src": "v2",
+      "first": 5727,
+      "last": 5787,
+      "kind": "performance",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ]
+    },
+    {
+      "title": "回身睁眼",
+      "src": "v2",
+      "first": 5788,
+      "last": 5838,
+      "kind": "expression",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ]
+    },
+    {
+      "title": "指尖相接，掌心散成花瓣",
+      "src": "v2",
+      "first": 5839,
+      "last": 5904,
+      "kind": "performance",
+      "rect": [
+        260,
+        0,
+        1440,
+        810
+      ]
+    },
+    {
+      "title": "花瓣掠过，冰上旋身",
+      "src": "v2",
+      "first": 5905,
+      "last": 6028,
+      "kind": "performance",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ]
+    },
+    {
+      "title": "足尖触冰，光纹展开",
+      "src": "v2",
+      "first": 6029,
+      "last": 6084,
+      "kind": "performance",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ]
+    },
+    {
+      "title": "星海落定，捧光",
+      "src": "v2",
+      "first": 6085,
+      "last": 6218,
+      "kind": "performance",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ]
+    },
+    {
+      "title": "穿过冰柱，回到正面",
+      "src": "v2",
+      "first": 6799,
+      "last": 6933,
+      "kind": "performance",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ]
+    },
+    {
+      "title": "冰晶合拢，王座显现",
+      "src": "v2",
+      "first": 6934,
+      "last": 7042,
+      "kind": "performance",
+      "rect": [
+        240,
+        0,
+        1440,
+        810
+      ]
+    }
+  ]
+}

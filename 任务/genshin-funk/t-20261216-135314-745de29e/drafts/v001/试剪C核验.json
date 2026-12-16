@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "warnings": [],
+  "decoded": true,
+  "video": {
+    "codec": "h264",
+    "frames": 1898,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "pix_fmt": "yuv420p",
+    "sample_aspect_ratio": null,
+    "rotation": 0,
+    "start_s": 0.0,
+    "end_s": 31.6333333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0
+  },
+  "audio": {
+    "codec": "aac",
+    "frames": 1483,
+    "sample_rate": 48000,
+    "channels": 2,
+    "start_s": 0.0,
+    "end_s": 31.6333333,
+    "max_drift_ms": 0.0,
+    "max_step_error_ms": 0.0,
+    "mono_lufs": -15.7,
+    "mono_true_peak_dbtp": -5.3,
+    "mono_silent": false,
+    "integrated_lufs": -12.3,
+    "true_peak_dbtp": -4.9,
+    "silent": false
+  },
+  "av_start_ms": 0.0,
+  "av_end_ms": 0.0,
+  "sha256": "77f5c682d1df7b55a44b5e2ba9af674fdda1940e879778fd015c5dbf929f2f25",
+  "signature": "e3c0a9ed51171cae8f1e354dc8638b391c92e2f96332bbe82251f64bd242ce90"
+}
