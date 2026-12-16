@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "t-20261216-135314-745de29e",
+  "title": "《原神》冰之女皇阿娜斯塔夏 · 放克短片",
+  "scene_id": "genshin-funk",
+  "created_at": "2026-12-16T13:53:14+00:00",
+  "updated_at": "2026-12-16T14:00:55+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "角色、选曲范围、默认规格、参考资料和缺少的原件已登记。",
+      "updated_at": "2026-12-16T14:00:55+00:00"
+    },
+    "music": {
+      "status": "waiting",
+      "output": "results/配乐选曲单.md",
+      "note": "已试听五首并选出 LUNA BALA (Slowed)，等待同版完整音频复核乐句位置与尾响。",
+      "updated_at": "2026-12-16T14:00:55+00:00"
+    },
+    "footage": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "edit": {
+      "status": "pending"
+    },
+    "mix": {
+      "status": "pending"
+    },
+    "review": {
+      "status": "pending"
+    },
+    "package": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}
