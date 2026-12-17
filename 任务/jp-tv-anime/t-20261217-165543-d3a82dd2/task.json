@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-165543-d3a82dd2",
+  "title": "《坐好，薇斯纳！》前两幕 · V3.6 方案 C 重制与对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T16:55:43+00:00",
+  "updated_at": "2026-12-17T18:13:06+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "独立重制，保留旧任务和配音。",
+      "updated_at": "2026-12-17T17:00:57+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "note": "复看上一版及 C 试验，定位手势、转面、薄翼和 Q 版转场。",
+      "updated_at": "2026-12-17T17:00:57+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "note": "分镜检查通过，8 组共 768 帧。",
+      "updated_at": "2026-12-17T17:00:57+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/acting.json",
+      "note": "沿用原干声与 10 句对白，10 处视线、5 处转面。",
+      "updated_at": "2026-12-17T17:00:57+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v001/review.md",
+      "note": "复看旧版同一份带时码预演并听完整混音，核准节拍。",
+      "updated_at": "2026-12-17T17:00:57+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "note": "核对各镜原画、手势、座姿及首尾与引导帧，14 张执行图预检通过。",
+      "updated_at": "2026-12-17T17:00:57+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "revisions/pilot/review.md",
+      "note": "左旧右新复核 Q 版，重排回弹处的模糊过渡，按原干声校准接字口型。",
+      "updated_at": "2026-12-17T17:24:28+00:00"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "results/重制审片.md",
+      "note": "14 段本机 C 拍次含核验复用的举指原片，8 组带声镜头已看听并选定。",
+      "updated_at": "2026-12-17T18:13:05+00:00"
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "note": "按原节拍排满 768 帧，十句对白及音乐拟音保持原样。",
+      "updated_at": "2026-12-17T18:13:06+00:00"
+    },
+    "finish": {
+      "status": "completed",
+      "output": "results/finish.json",
+      "note": "以 1344 × 756 合成，AnimeSR v2 按切点重置输出 2048 × 1152。",
+      "updated_at": "2026-12-17T18:13:06+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "exports/v001/film.mp4",
+      "note": "原生交付核验通过，旧版、新版和同屏片的音频包、PCM、时间戳一致。附逐帧对照页与四组原尺寸对照图。",
+      "updated_at": "2026-12-17T18:13:06+00:00"
+    }
+  }
+}

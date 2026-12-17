@@ -1,0 +1,116 @@
+{
+  "film": "exports/v001/film.mp4",
+  "media": {
+    "frames": 768,
+    "fps": 24,
+    "canvas": [
+      2048,
+      1152
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "362ce108cb84ae01efc8ad828a334568ff3cd17db5d0a201f2b3e8696971ecd8"
+  },
+  "review_hash": "241d1e35f84720b340c1d16b587d38aad675055219c73a76a0f93674e77e79a2",
+  "edit": {
+    "shots": [
+      {
+        "id": "S01",
+        "version": "v001",
+        "use": [
+          0,
+          52
+        ],
+        "input_hash": "b619823b0f4e4e199b043590163df371aa3db60e21cd513e76eb72fd2414e37c",
+        "sha256": "75282b0ef0770d3a702db74fbc6709e97ec75c1aa7d5dc6c558d47248775abf4",
+        "review_hash": "28943b38059e4eb153bc64c4c2f1fb2e85fa1233c1d3dbf73f5946b86e686af1"
+      },
+      {
+        "id": "S02",
+        "version": "v001",
+        "use": [
+          0,
+          102
+        ],
+        "input_hash": "88f226599950489d341c0d6e62e003e3c6d17377a1cefeac3faed6b14ae67f04",
+        "sha256": "e279678fb6e62ade713b7c66582c4bb8621a5b98589152bf0055baff2c96ba7e",
+        "review_hash": "79334f47a92e2e8357722a2e0a1d454ef030be2bda4d4b2270be7e337743dbf6"
+      },
+      {
+        "id": "S03",
+        "version": "v001",
+        "use": [
+          0,
+          105
+        ],
+        "input_hash": "8c60d63ea1fea2587c3aea02df83d6e26c5121da4974ac905c9e8449470a64f0",
+        "sha256": "68786e80efc7734f1fa0f3c7fbb9c69e76a03144f8bd708822578113e2e565f5",
+        "review_hash": "119c74f9a90f7ba6213ca262b032be867bfc26f1db17e83bd00cdf88ea1aa37b"
+      },
+      {
+        "id": "S04",
+        "version": "v001",
+        "use": [
+          0,
+          61
+        ],
+        "input_hash": "4ae129457063d8a9c5bead780d12dd91e78f21b49c4fac109e6074e7cf55da8d",
+        "sha256": "39cd91baa36e3c4e742254f9924d4be8258ea2edcd0ec317f3e592a235ac8b58",
+        "review_hash": "2147e606db084928ea4064e77c0a2da163236c045d598765c3b8e91a0b6a7ff1"
+      },
+      {
+        "id": "S05",
+        "version": "v001",
+        "use": [
+          0,
+          128
+        ],
+        "input_hash": "e28291c2f4e5730438a19fa3130fa76bbdb374f0b3dc27431ca9a83025839073",
+        "sha256": "f9f759a5c9b6dfa5ddef68224ab6a7d842ee570f4dfd8072f7660c869a9b6f80",
+        "review_hash": "90ba0e03ed0b6910edf9f7ae74b75b13c868926f231783446aaee35e68f38c2c"
+      },
+      {
+        "id": "S06",
+        "version": "v001",
+        "use": [
+          0,
+          128
+        ],
+        "input_hash": "8a195eb855843cc37e9ab1e099db0fc59761cf71b49bf25b952443dc4609f149",
+        "sha256": "aeeb2b0a1d61fd6c1d93d3d1664601365343d2698bdaa74830bdcec7d43bebf6",
+        "review_hash": "98ff5fe5ea8f0e7e3b61e2ed992f1be8ebaaba05f4985065866011a9e15d3100"
+      },
+      {
+        "id": "S07",
+        "version": "v001",
+        "use": [
+          0,
+          114
+        ],
+        "input_hash": "ef977873eedd7beea099354953c922411d7879f80ea8c2e3a56358772fa6b518",
+        "sha256": "7afcbfe3361b3d91211fcc0690e1eb7f830e0f85860f7b22ba89df73a29e5f92",
+        "review_hash": "3f1719a8236975bfe689a72fb49f902594bba89c44793ce4246e7c5692b31f76"
+      },
+      {
+        "id": "S08",
+        "version": "v001",
+        "use": [
+          0,
+          78
+        ],
+        "input_hash": "6deeb24fae151c2f59a3442cc7034df780562d16e35d91e33169b0a1c9a1c2e0",
+        "sha256": "03355c2a4d5d1374eafc7fa40a774c27dfa8126fc81cdf881cb34c3eaf914bda",
+        "review_hash": "2fa31246569e70b85b665f1d65b8407791fa11adf00df501c4626267fcf36ead"
+      }
+    ],
+    "board_hash": "c74f10e8bdcf4d526421bf844bd8340bb8446e656995903e9d4e40be1ba459d2",
+    "mix": {
+      "mode": "replace",
+      "file": "inputs/mix.wav",
+      "gain_db": 0,
+      "source": "作者提供预告的角色音色、分句后配、独立配乐及拟音。整片从零点连续替换。",
+      "sha256": "3b65cc99f9beb8b20ef52fb265f7c5f0fd6bc3ed5fcbc25f671b0e9f330b554a"
+    },
+    "frames": 768
+  }
+}

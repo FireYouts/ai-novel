@@ -39,13 +39,16 @@ SIGNATURES = {
     "encoder": [2560, 2048], "projection": [5120], "turbo": [16, 2688],
     "time_grid": [1025, 2688], "ref_dit": [5376, 96], "ref_encoder": [151936, 5120],
 }
+FL_CANVAS = (1344, 768)
+LEGACY_CANVAS = (864, 480)
 
 
 def profile(mode="FL2VA", sampler=None, steps=None):
     if mode not in ("FL2VA", "Ref2VA"):
         raise ValueError("H3 mode must be FL2VA or Ref2VA")
     if sampler is None:
-        sampler = "turbo" if mode == "FL2VA" else "standard"
+        # Steps alone used to select an FL2VA preview. Keep those calls reproducible.
+        sampler = "turbo" if mode == "FL2VA" and steps in (6, 8) else "standard"
     if sampler not in ("turbo", "standard") or (mode == "Ref2VA" and sampler != "standard"):
         raise ValueError(f"{mode} unsupported sampler {sampler!r}. Ref2VA requires standard.")
     choices = (6, 8) if sampler == "turbo" else (20,)
@@ -54,6 +57,12 @@ def profile(mode="FL2VA", sampler=None, steps=None):
     if type(steps) is not int or steps not in choices:
         raise ValueError(f"H3 {sampler} steps must be one of {choices}")
     return dict(mode=mode, sampler=sampler, steps=steps)
+
+
+def _dimensions(config, width, height):
+    """The C canvas belongs to FL2VA standard, never to the reference pipeline."""
+    canvas = FL_CANVAS if config["mode"] == "FL2VA" and config["sampler"] == "standard" else LEGACY_CANVAS
+    return (width if width is not None else canvas[0], height if height is not None else canvas[1])
 
 
 def _ref_encoder():
@@ -92,6 +101,15 @@ def _read_only_ref(mode):
     value = os.environ.get("TV_ANIME_REF_MMAP", "1" if os.name == "nt" else "0")
     if value not in ("0", "1"):
         raise ValueError("TV_ANIME_REF_MMAP must be 0 or 1")
+    return value == "1"
+
+
+def _read_only_fl(config):
+    if config["mode"] != "FL2VA" or config["sampler"] != "standard":
+        return False
+    value = os.environ.get("TV_ANIME_FL_MMAP", "1" if os.name == "nt" else "0")
+    if value not in ("0", "1"):
+        raise ValueError("TV_ANIME_FL_MMAP must be 0 or 1")
     return value == "1"
 
 
@@ -185,7 +203,8 @@ def doctor(*, mode="FL2VA", sampler=None, steps=None):
         except (ValueError, OSError, KeyError, TypeError, AttributeError) as exc:
             errors.append(f"{key}: {path.name} {exc}")
     return dict(ok=not errors, errors=errors, models=models, comfy=str(root), reserve_gib=reserve_gib(),
-                ref_mmap=_read_only_ref(mode),
+                ref_mmap=_read_only_ref(mode), fl_mmap=_read_only_fl(config),
+                default_canvas=list(_dimensions(config, None, None)),
                 python=str(python), **config, check="files_and_headers_only")
 
 
@@ -269,11 +288,12 @@ def _guides(mode, frames, guides):
     return result
 
 
-def build_graph(*, first=None, prompt, last=None, width=864, height=480, frames=124, seed=1,
+def build_graph(*, first=None, prompt, last=None, width=None, height=None, frames=124, seed=1,
                 mode="FL2VA", sampler=None, steps=None, ref_images=None, ref_videos=None, ref_audios=None,
                 guides=None):
     """Build an API graph without requiring installed model files. doctor verifies them."""
     config = profile(mode, sampler, steps)
+    width, height = _dimensions(config, width, height)
     if not isinstance(prompt, str) or not prompt.strip():
         raise ValueError("empty H3 prompt")
     if any(type(n) is not int or not 32 <= n <= 4096 or n % 32 for n in (width, height)):
@@ -340,28 +360,28 @@ def build_graph(*, first=None, prompt, last=None, width=864, height=480, frames=
     return graph
 
 
-def _install_ref_loader(nodes, folder_paths, name):
+def _install_dit_loader(nodes, folder_paths, name):
     """In the one-shot worker, keep the UNETLoader interface and change only DiT I/O."""
     import comfy.sd
     import comfy.storage
     import comfy.utils
     from comfy_aimdo import model_mmap
     if model_mmap.lib is None or not callable(getattr(comfy.utils, "load_safetensors", None)):
-        raise RuntimeError("Read-only model mapping unavailable. Check TV_ANIME_REF_MMAP.")
+        raise RuntimeError("Read-only model mapping unavailable. Check TV_ANIME_FL_MMAP or TV_ANIME_REF_MMAP.")
 
-    class RefLoader(nodes.UNETLoader):
+    class MappedLoader(nodes.UNETLoader):
         def load_unet(self, unet_name, weight_dtype):
             if unet_name != name or weight_dtype != "default":
-                raise ValueError("unexpected Ref2VA DiT request")
+                raise ValueError("unexpected H3 DiT request")
             path = folder_paths.get_full_path_or_raise("diffusion_models", unet_name)
             tensors, metadata = comfy.utils.load_safetensors(path)
             comfy.storage.annotate_state_dict(tensors, path)
             model = comfy.sd.load_diffusion_model_state_dict(tensors, metadata=metadata, disable_dynamic=True)
             if model is None:
-                raise RuntimeError(f"unsupported Ref2VA model: {unet_name}")
+                raise RuntimeError(f"unsupported H3 model: {unet_name}")
             return (model,)
 
-    nodes.NODE_CLASS_MAPPINGS["UNETLoader"] = RefLoader
+    nodes.NODE_CLASS_MAPPINGS["UNETLoader"] = MappedLoader
 
 
 async def _worker(work, check):
@@ -380,7 +400,7 @@ async def _worker(work, check):
     args.disable_triton_backend = False
     args.reserve_vram = reserve_gib()
     # Loading the mapping library alone does not enable DynamicVRAM or initialize its devices.
-    read_only = _read_only_ref(config["mode"]) and not inputs_only
+    read_only = (_read_only_ref(config["mode"]) or _read_only_fl(config)) and not inputs_only
     if read_only:
         from comfy_aimdo import control
         if not control.init():
@@ -393,7 +413,8 @@ async def _worker(work, check):
     import folder_paths
     import execution
     if read_only:
-        _install_ref_loader(nodes, folder_paths, _models(config)["ref_dit"][1])
+        role = "ref_dit" if config["mode"] == "Ref2VA" else "dit"
+        _install_dit_loader(nodes, folder_paths, _models(config)[role][1])
     if not torch.cuda.is_available() or not Path(nodes.__file__).samefile(root / "nodes.py"):
         raise RuntimeError("TV Anime requires CUDA and the configured ComfyUI nodes")
     folder_paths.set_input_directory(str(work))
@@ -562,7 +583,7 @@ def check_media(ref_videos, ref_audios, frames):
     return result
 
 
-def render(*, first=None, prompt, output, last=None, width=864, height=480, frames=124, seed=1,
+def render(*, first=None, prompt, output, last=None, width=None, height=None, frames=124, seed=1,
            mode="FL2VA", sampler=None, steps=None, ref_images=None, ref_videos=None, ref_audios=None,
            guides=None):
     start = time.monotonic()
@@ -570,6 +591,7 @@ def render(*, first=None, prompt, output, last=None, width=864, height=480, fram
     if output.suffix.lower() != ".mp4" or output.exists():
         raise ValueError("H3 requires a new .mp4 output")
     config = profile(mode, sampler, steps)
+    width, height = _dimensions(config, width, height)
     groups = _refs(mode, first, last, ref_images, ref_videos, ref_audios, prompt)
     job = dict(first="first.png" if first is not None else None, last="last.png" if last is not None else None,
                prompt=prompt, width=width, height=height, frames=frames, seed=seed, **config)
@@ -600,7 +622,7 @@ def render(*, first=None, prompt, output, last=None, width=864, height=480, fram
         with output.open("xb") as dest, movies[0].open("rb") as src:
             shutil.copyfileobj(src, dest)
     return dict(output=output.name, fps=24, frames=aligned_frames(frames), seed=seed, reserve_gib=reserve_gib(),
-                ref_mmap=_read_only_ref(mode),
+                ref_mmap=_read_only_ref(mode), fl_mmap=_read_only_fl(config),
                 elapsed_seconds=round(time.monotonic()-start, 2), graph=graph, reference_media=media, **identity, **config)
 
 

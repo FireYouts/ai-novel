@@ -148,13 +148,13 @@ def compare(root, sid, left, right, anchors=None):
     return dict(video=str(preview), report=str(out / "compare.json"), **summary)
 
 
-def render_fields(record):
+def render_fields(record, root=None):
     """Only real generation inputs count. Renaming a PNG or rewording notes is a no-op."""
     s = record["shot"]
     if s["engine"]["mode"] == "External":
         return dict(mode="External", canvas=record["canvas"], frames=s["frames"],
                     source=record["sha256"][s["source"]])
-    engine = tv.h3.profile(**s["engine"])
+    engine = tv.shot_profile(s, root)
     fields = dict(canvas=record["canvas"], frames=s["frames"], seed=s["seed"],
                   prompt=record["prompt"], **engine)
     if s.get("guides"):
@@ -185,14 +185,14 @@ def retake(root, board, sid, parent, change, keep, run=False):
     tv.require(use in (record["shot"]["use"], shots[sid]["use"]), "父版审片区间与原输入或当前剪辑均不符")
     tv.review(movie.parent / "review.json", media, tv.TAKE_CHECKS, use=use, verdict=verdict)
     new = tv.prepare(root, board, shots[sid])
-    old_fields, fields = render_fields(record), render_fields(new)
+    old_fields, fields = render_fields(record, root), render_fields(new, root)
     changed = {k: dict(before=old_fields.get(k), after=fields.get(k))
                for k in sorted(old_fields.keys() | fields.keys()) if old_fields.get(k) != fields.get(k)}
     tv.require(changed, "生成输入未变。仅改选段请复审后重新选片")
     for v in history[history.index(parent)+1:]:
         path = tv.asset(root, f"results/{sid}/{v}/input.json")
         if path.with_name("media.json").is_file():
-            tv.require(render_fields(tv.READ(path)) != fields, f"与 {v} 生成输入相同，请先复看已有版本")
+            tv.require(render_fields(tv.READ(path), root) != fields, f"与 {v} 生成输入相同，请先复看已有版本")
     plan = dict(id=sid, parent=parent, parent_sha256=media["sha256"],
                 parent_input=tv.signature(record), parent_review=review,
                 purpose="repair" if verdict == "repair" else "alternative",

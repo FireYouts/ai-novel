@@ -1,0 +1,196 @@
+{
+  "output": "wait.mp4",
+  "tag": "wait",
+  "frames": 39,
+  "fps": 24,
+  "seed": 23948,
+  "plan": [
+    "H2",
+    null,
+    39,
+    23948,
+    "Close on the adult maid as she blurts out a very brief urgent Mandarin interjection, 等一下! She opens and then shuts her mouth, dark teal hair lifting suddenly in the breeze. She quickly reaches out with her raised black-gloved hand, eyes widening in dawning alarm, staring towards left, one single nervous reaction."
+  ],
+  "guide_hashes": {
+    "first.png": "6a822a88390ecf5d77ac5be319f07a9899af254e1a149af52adcfa982ded6def"
+  },
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_pruned-w4a8_convrot_pruned.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    "10": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "conditioning": [
+          "7",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "scheduler": "simple",
+        "steps": 20,
+        "denoise": 1.0,
+        "model": [
+          "1",
+          0
+        ]
+      }
+    },
+    "12": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 23948
+      }
+    },
+    "13": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "res_multistep"
+      }
+    },
+    "14": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "12",
+          0
+        ],
+        "guider": [
+          "10",
+          0
+        ],
+        "sampler": [
+          "13",
+          0
+        ],
+        "sigmas": [
+          "11",
+          0
+        ],
+        "latent_image": [
+          "7",
+          1
+        ]
+      }
+    },
+    "15": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "14",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "16": {
+      "class_type": "VAEDecodeAudio",
+      "inputs": {
+        "samples": [
+          "14",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "17": {
+      "class_type": "CreateVideo",
+      "inputs": {
+        "images": [
+          "15",
+          0
+        ],
+        "audio": [
+          "16",
+          0
+        ],
+        "fps": 24.0
+      }
+    },
+    "18": {
+      "class_type": "SaveVideo",
+      "inputs": {
+        "video": [
+          "17",
+          0
+        ],
+        "filename_prefix": "take",
+        "format": "mp4",
+        "format.codec": "h264"
+      }
+    },
+    "2": {
+      "class_type": "ClipProjLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_4b_int4_convrot.safetensors",
+        "type": "auto",
+        "projection": "mmh3-4b-ClipProj-v3.1-mlp.safetensors",
+        "device": "cuda:0",
+        "mode": "streaming"
+      }
+    },
+    "5": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "first.png"
+      }
+    },
+    "7": {
+      "class_type": "MiniMaxH3ImageToVideo",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ],
+        "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] One uninterrupted high-end hand-drawn Japanese 2D cel anime cut. Precise thin colored linework, stable costumes, sharp clean eyes. Bright warm palace gallery in winter. Close on the adult maid as she blurts out a very brief urgent Mandarin interjection, 等一下! She opens and then shuts her mouth, dark teal hair lifting suddenly in the breeze. She quickly reaches out with her raised black-gloved hand, eyes widening in dawning alarm, staring towards left, one single nervous reaction. No subtitles or text. Single continuous shot.\noverall_soundscape: Light cloth and air movement, soft interior ambience.\nnon_diegetic_music: N/A",
+        "width": 1344,
+        "height": 768,
+        "length": 39,
+        "first_frame": [
+          "5",
+          0
+        ]
+      }
+    }
+  },
+  "reserve_gib": 4.5,
+  "read_only_mmap": true,
+  "mode": "FL2VA",
+  "sampler": "standard",
+  "steps": 20,
+  "elapsed_seconds": 216.58,
+  "sha256": "fe60929ca7a45924603c7f1dc5169b93598b178b9c9d302b831f88af04680aae"
+}

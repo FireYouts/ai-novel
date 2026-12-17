@@ -1,0 +1,181 @@
+{
+  "inputs": {
+    "video": "inputs/animated.mp4",
+    "video_sha256": "19a63604c41df15593a8322d82099aeb9a7e188f0eacf9ba0aeac7c0a7a0edf1",
+    "fps": 24,
+    "spans": [
+      [
+        "S01",
+        0,
+        52
+      ],
+      [
+        "S02",
+        52,
+        154
+      ],
+      [
+        "S03",
+        154,
+        259
+      ],
+      [
+        "S04",
+        259,
+        320
+      ],
+      [
+        "S05",
+        320,
+        448
+      ],
+      [
+        "S06",
+        448,
+        576
+      ],
+      [
+        "S07",
+        576,
+        690
+      ],
+      [
+        "S08",
+        690,
+        768
+      ]
+    ],
+    "mix": "inputs/mix.wav",
+    "mix_sha256": "3b65cc99f9beb8b20ef52fb265f7c5f0fd6bc3ed5fcbc25f671b0e9f330b554a"
+  },
+  "outputs": [
+    {
+      "file": "S01.mov",
+      "edit": [
+        0,
+        52
+      ],
+      "video": "copy",
+      "frames_checked": 52,
+      "pcm_sha256": "0065052e1acc45e4e9ee113966d1530c2f1e0f19152a6afa94c00cc4e42fb638",
+      "samples": [
+        0,
+        104000
+      ],
+      "sha256": "e30dfabbfe7ead34a054921b4a9092f494a0df9f4924fb807021f6e24707df6f",
+      "bytes": 6507744
+    },
+    {
+      "file": "S02.mov",
+      "edit": [
+        52,
+        154
+      ],
+      "video": "copy",
+      "frames_checked": 102,
+      "pcm_sha256": "a0fb0f825247d7eee68df9e564b7b3d6645c601b7ff914afa203bc623769fa8d",
+      "samples": [
+        104000,
+        308000
+      ],
+      "sha256": "308a73544ddb1d97fc978528ebd3abd7aa00d814042d5e4827baa9097017e2ea",
+      "bytes": 13979052
+    },
+    {
+      "file": "S03.mov",
+      "edit": [
+        154,
+        259
+      ],
+      "video": "copy",
+      "frames_checked": 105,
+      "pcm_sha256": "36d0e2854cad8dbd1f5f35d1bb020305bcb0f4bfc4c94de0d956c1ca8f892a07",
+      "samples": [
+        308000,
+        518000
+      ],
+      "sha256": "f9189b92d0408878e56fef932f0323ded6e33dfaf79ce7ea75930b6271e39226",
+      "bytes": 13853978
+    },
+    {
+      "file": "S04.mov",
+      "edit": [
+        259,
+        320
+      ],
+      "video": "copy",
+      "frames_checked": 61,
+      "pcm_sha256": "e3e3e8d9059eea45aaec345b0d6c65e379a4ebb699e25800dbe951ba37e6c494",
+      "samples": [
+        518000,
+        640000
+      ],
+      "sha256": "57bcd9ecfa46ed8e86b156cd085420d373b95910cd99c51d2696365f3b5dcf6b",
+      "bytes": 7985297
+    },
+    {
+      "file": "S05.mov",
+      "edit": [
+        320,
+        448
+      ],
+      "video": "copy",
+      "frames_checked": 128,
+      "pcm_sha256": "d28b8bb3b64f10b9ded326ef39b5967851b4509b41f63d23c15e7d2614646310",
+      "samples": [
+        640000,
+        896000
+      ],
+      "sha256": "9750e1b24990a787f18c767923f4bfdf140f2d5ea040a4fd0e8b206b83f97987",
+      "bytes": 14369326
+    },
+    {
+      "file": "S06.mov",
+      "edit": [
+        448,
+        576
+      ],
+      "video": "copy",
+      "frames_checked": 128,
+      "pcm_sha256": "431cbb2197830defa31ae9059e832176c24984bcb47a76e4846f177bc54ff925",
+      "samples": [
+        896000,
+        1152000
+      ],
+      "sha256": "9d745df657f066b0fde857fe41eb87584e7170f37b7ee00c06fbd7de8b2f0e0a",
+      "bytes": 17118948
+    },
+    {
+      "file": "S07.mov",
+      "edit": [
+        576,
+        690
+      ],
+      "video": "copy",
+      "frames_checked": 114,
+      "pcm_sha256": "b7157fac0a3a1f989e96f7be8cdaa97a772f4910ce47e1ecf66ef4e1114bc741",
+      "samples": [
+        1152000,
+        1380000
+      ],
+      "sha256": "65c2518b96da1aeaa0ca168db7b6d51850fadade58ae51e048bcebb12a82406b",
+      "bytes": 15245779
+    },
+    {
+      "file": "S08.mov",
+      "edit": [
+        690,
+        768
+      ],
+      "video": "copy",
+      "frames_checked": 78,
+      "pcm_sha256": "9aa4c4b1984fddb03abb4b4cbe04ee7de95838ab56c39f26d56ba771b4aad2d5",
+      "samples": [
+        1380000,
+        1536000
+      ],
+      "sha256": "9a01fc426d91ab7103b86855ca60c2587cbb012b48a2df47953b077f1ca75e4f",
+      "bytes": 8380313
+    }
+  ]
+}

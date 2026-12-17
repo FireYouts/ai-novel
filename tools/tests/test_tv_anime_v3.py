@@ -12,6 +12,39 @@ from tools.tests.test_tv_anime import ffmpeg, approve, render_fixture
 
 
 class V3Tests(unittest.TestCase):
+    def test_snapshot_preserves_implicit_older_fl2va_takes(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
+            self.assertEqual(flow["version"], 3)
+            snapshot = root / "workflow.snapshot.json"
+            shot = dict(first="a.png", frames=90, seed=42, engine=dict(mode="FL2VA"))
+            record = dict(shot=shot, canvas=[1344, 768], prompt="test", sha256={"a.png": "art"})
+            for saved, profile in ((dict(version=3), ("turbo", 6)), (flow, ("standard", 20))):
+                tv.WRITE(snapshot, saved)
+                for values in (tv.inputs(shot, root), director.render_fields(record, root)):
+                    self.assertEqual((values["sampler"], values["steps"]), profile)
+                self.assertEqual(tv.inputs(dict(first="a.png"), root)["steps"], 6)
+                for engine in (dict(mode="FL2VA", sampler="turbo", steps=8), dict(mode="Ref2VA"),
+                               dict(mode="FL2VA", sampler="standard")):
+                    self.assertEqual(tv.shot_profile(dict(engine=engine), root), tv.h3.profile(**engine))
+
+    @unittest.skipUnless(shutil.which("ffmpeg"), "needs FFmpeg")
+    def test_c_exercise_covers_canvas_and_passes_key_checks(self):
+        flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            tv.WRITE(root / "workflow.snapshot.json", flow)
+            tv.sample(root, v2=True)
+            board = tv.READ(root / "drafts/board.json")
+            self.assertEqual(board["canvas"], [1344, 768])
+            for shot in tv.check(board).values():
+                self.assertEqual(shot["engine"], tv.h3.profile())
+                self.assertFalse(shot["keys_ok"])
+                self.assertTrue(tv.prepare(root, board, dict(shot, keys_ok=True, key_review="fixture"))["sha256"])
+            with self.assertRaises(ValueError):
+                tv.sample(root, v2=True)
+
     def test_ref_pose_is_a_generation_input(self):
         shot = dict(engine=dict(mode="Ref2VA"), frames=124, seed=42, ref_images=["a"],
                     guides=[dict(frame=64, file="b")])

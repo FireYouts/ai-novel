@@ -1,0 +1,207 @@
+{
+  "output": "cloth.mp4",
+  "tag": "cloth",
+  "frames": 56,
+  "fps": 24,
+  "seed": 883524,
+  "plan": [
+    "D1",
+    "E0",
+    56,
+    883524,
+    "A gust of wind has blown the white damask tablecloth over the maid's face. She pulls the white tablecloth straight DOWN off her face using both hands. She reveals a beautiful very annoyed cyan eyed expression, narrowing her eyes to left. Her dark teal hair and frilled headband spring up and flutter sideways in the gale then slowly settle. Keep her mouth closed. Locked camera."
+  ],
+  "guide_hashes": {
+    "first.png": "64dd1442eca4997a4cbb1472853590cc81083716c4fa2aa3ef45f387f4523838",
+    "last.png": "6288d4a7f841366fd10a263568f1f5e75230708f7eaa84fbb27b4cfd6758c536"
+  },
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_pruned-w4a8_convrot_pruned.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    "10": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "conditioning": [
+          "7",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "scheduler": "simple",
+        "steps": 20,
+        "denoise": 1.0,
+        "model": [
+          "1",
+          0
+        ]
+      }
+    },
+    "12": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 883524
+      }
+    },
+    "13": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "res_multistep"
+      }
+    },
+    "14": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "12",
+          0
+        ],
+        "guider": [
+          "10",
+          0
+        ],
+        "sampler": [
+          "13",
+          0
+        ],
+        "sigmas": [
+          "11",
+          0
+        ],
+        "latent_image": [
+          "7",
+          1
+        ]
+      }
+    },
+    "15": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "14",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "16": {
+      "class_type": "VAEDecodeAudio",
+      "inputs": {
+        "samples": [
+          "14",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "17": {
+      "class_type": "CreateVideo",
+      "inputs": {
+        "images": [
+          "15",
+          0
+        ],
+        "audio": [
+          "16",
+          0
+        ],
+        "fps": 24.0
+      }
+    },
+    "18": {
+      "class_type": "SaveVideo",
+      "inputs": {
+        "video": [
+          "17",
+          0
+        ],
+        "filename_prefix": "take",
+        "format": "mp4",
+        "format.codec": "h264"
+      }
+    },
+    "2": {
+      "class_type": "ClipProjLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_4b_int4_convrot.safetensors",
+        "type": "auto",
+        "projection": "mmh3-4b-ClipProj-v3.1-mlp.safetensors",
+        "device": "cuda:0",
+        "mode": "streaming"
+      }
+    },
+    "5": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "first.png"
+      }
+    },
+    "7": {
+      "class_type": "MiniMaxH3ImageToVideo",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ],
+        "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 2.33-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] One uninterrupted high-end hand-drawn Japanese 2D cel anime cut. Precise thin colored linework, stable costumes, sharp clean eyes. Bright warm palace gallery in winter. A gust of wind has blown the white damask tablecloth over the maid's face. She pulls the white tablecloth straight DOWN off her face using both hands. She reveals a beautiful very annoyed cyan eyed expression, narrowing her eyes to left. Her dark teal hair and frilled headband spring up and flutter sideways in the gale then slowly settle. Keep her mouth closed. Locked camera. No subtitles or text. Single continuous shot.\noverall_soundscape: Light cloth and air movement, soft interior ambience.\nnon_diegetic_music: N/A",
+        "width": 1344,
+        "height": 768,
+        "length": 56,
+        "first_frame": [
+          "5",
+          0
+        ],
+        "last_frame": [
+          "6",
+          0
+        ]
+      }
+    },
+    "6": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "last.png"
+      }
+    }
+  },
+  "reserve_gib": 4.5,
+  "read_only_mmap": true,
+  "mode": "FL2VA",
+  "sampler": "standard",
+  "steps": 20,
+  "elapsed_seconds": 359.95,
+  "sha256": "4d97e99f7188765b3d40d6df634b508e55e567997deeb011e2235b754acd7f6f"
+}

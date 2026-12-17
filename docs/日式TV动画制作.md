@@ -1,4 +1,4 @@
-# 日式 AI 动画制作 V3.5 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.6 · 现代日系 TV 动画赛璐璐
 
 对 Codex 说「用日式 TV 动画工作流拍一位女站务员归还失物，先做一镜」「用这篇小说做 30 秒现代日系赛璐璐动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」即可。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。无需先建小说、游戏短片或通用分镜任务。
 
@@ -12,6 +12,15 @@
 
 [作者样帧提炼与色指定](../.agents/skills/jp-tv-anime/references/look.md) · [作画、声音与返修](../.agents/skills/jp-tv-anime/references/cel-direction.md) · [原画生成提示词](../.agents/skills/jp-tv-anime/references/image-prompts.md) · [日本作者六次制作记录研究](日本作者H3动画制作研究.md)
 
+## V3.6 正式镜用方案 C
+
+新片的横屏 FL2VA 默认从模型直接生成 **1344 × 768、24 fps**，用标准采样 20 步。对照[达妮卡举指镜头实测](../任务/jp-tv-anime/t-20261217-160012-865180a2/results/实测结论.md)和 [ComfyUI 的 H3 分辨率说明](https://docs.comfy.org/tutorials/video/minimax/minimax-h3#setting-the-output-resolution)。本机 90 帧试片用时约 9 分 9 秒，整卡显存峰值 14.90 GiB，整机物理内存峰值 46.26 GiB。镜长、缓存和并发占用都会改变开销。
+
+1. 在 `tv-cel/2` 板顶层设 `"canvas": [1344, 768]`，每个正式 FL2VA 镜头写 `"engine": {"mode":"FL2VA","sampler":"standard","steps":20}`。用 W4A8、ClipProj 4B 和视频 INT8 VAE，BasicGuider 配 `res_multistep`、`simple`，不接 Turbo LoRA 和偏移节点。模型输出是 7∶4，要求精确 16∶9 时在构图阶段预留上下各 6 像素。按原比例从 1344 × 768 取 1344 × 756，再等比缩放。核对头饰和手势没有被切掉。可在入轨前按目标尺寸制成 External 源并保存原拍次、图和帧号对应关系，或在同比例母版剪完后统一裁切。
+2. 执行 `doctor --nodes` 和 `prepare`，核对 `default_canvas`、分镜画布和 `resolved_engine`。实际生成以后再查 `render.json` 的 graph，确认节点 7 的宽、高，节点 11 的步数和调度，节点 13 的采样器。若从 External 入轨，检查对应上游 H3 原片与记录。首尾、引导和裁切都要复看，尤其是闭眼、转面、指节及道具接触。失真集中在过渡帧时先检查原拍次，按风险选择重拍、分镜重切或摄影表修正，再做用户选定的高清处理。
+3. 旧片升级时另建任务承接原分镜、原画和已选声音。对照版优先锁住总帧数与剪辑点，逐段核对原声与拟音。用同一音轨和时钟排两版，分别检查相同时间和相同手势。原画或种子相同仍可能改变动作时机。改用其他镜头、缩短动作或保留旧版区间时，写清帧号和理由。
+4. 只做预演可另开 864 × 480 草稿，显式设 `turbo` 6 或 8 步，并准备对应比例的首尾图。正式镜回到 C。遇到显存、内存或加载问题，先排查占用、缓存和算子，再按镜头实际动作拆短。不得将低分辨率草稿放大后充作 C 的原生拍次。
+
 ## 本机和职责
 
 Codex 负责理解剧本、演出、提示、文件管理与声画审查。适合用 GPT‑6.3 Astra 会话。实际看听需要会话能访问视频及声音，或在本机解码后逐段复看、实听。Python 不会替你选择会话模型、上传视频、自行评价美术或编造审批。示例原画用内置 imagegen 绘制，今后可用作者原画、本地或获准的生图工具。H3 负责本机实际视频推理。FFmpeg 负责解码、裁切、音轨处理和封装。
@@ -21,22 +30,22 @@ Codex 负责理解剧本、演出、提示、文件管理与声画审查。适�
 | 显卡与内存 | RTX 4070 Ti SUPER 16 GiB，系统内存约 64 GiB。一个子进程跑一镜，与其他生成任务错开。 |
 | 控制端 | 项目根目录，Python 3.12，Pillow，PATH 中的 ffmpeg、ffprobe、libx264、AAC |
 | 推理端 | `E:\ComfyUI-aki-v1\ComfyUI-aki-v1.7\ComfyUI`，同级 `python\python.exe`。可在当前会话设 `TV_ANIME_COMFY_DIR`、`TV_ANIME_COMFY_PYTHON`。 |
-| 图与声音 | H3 FL2VA W4A8 ConvRot，视频 VAE INT8、音频 VAE FP32。ClipProj 流式 Qwen3-VL 4B INT4 和 v3.1 投影，Turbo ckpt500、6 步，精确文件名见 doctor。 |
-| 运行方式 | 本机子进程调用 ComfyUI 原生节点、ComfyUI-ClipProj 与 ComfyUI-MiniMax-H3-Turbo。只加载所需扩展，不连接网页队列，不启动服务器，不改全局设置。开启 Triton，给临时计算和桌面预留 4.5 GiB。 |
+| 图与声音 | H3 FL2VA W4A8 ConvRot，视频 VAE INT8、音频 VAE FP32。ClipProj 流式 Qwen3-VL 4B INT4 和 v3.1 投影，默认标准 20 步。精确文件名见 doctor。 |
+| 运行方式 | 本机子进程调用 ComfyUI 原生节点与 ComfyUI-ClipProj，显式改用 Turbo 才加载加速扩展。只加载所需扩展，不连接网页队列，不启动服务器，不改全局设置。开启 Triton，给临时计算和桌面预留 4.5 GiB。 |
 | 多参 | 独立的 H3 Ref2VA W6A8 和 ClipProj 4B。图、视频、声音按类分别编号。Windows 默认只读映射多参主权重，保留原进程和系统设置。 |
 | 配音 | 默认[本机 VoxCPM2 原声续读](../.agents/skills/jp-tv-anime/references/voice.md#单句原声续读)，使用 FFmpeg 和角色声样对应的逐字稿。已有核准录音可直接混音，配音和 H3 错峰。 |
 
 ```powershell
 py -3 tools/tv_anime.py doctor --nodes
 py -3 tools/tv_anime.py doctor --mode FL2VA --sampler turbo --steps 8 --nodes
-py -3 tools/tv_anime.py doctor --mode FL2VA --sampler standard --nodes
+py -3 tools/tv_anime.py doctor --mode FL2VA --sampler turbo --steps 6 --nodes
 py -3 tools/tv_anime.py doctor --mode Ref2VA --nodes
 py -3 tools/tv_anime.py example
 ```
 
 以上均不采样。只查文件用 doctor。只查多参条件支路用 doctor --ref-inputs，返回 input_nodes_ok，整图 ok 仍为 false。Ref2VA 整图验图与实拍会核对主权重 SHA-256。环境变更后重验，本机权重的[来源、恢复和显存参数](../.agents/skills/jp-tv-anime/references/h3-backend.md)单列。执行 shoot 前用 nvidia-smi 和 `Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory,FreeVirtualMemory` 查看即时资源。冷读、编译、采样和解码均可能持续数分钟，先检查原进程再决定是否重试。
 
-**本机试拍建议。** 第一次验证手物交接、双端姿态或转身时，先将任务板的 canvas 改为 `[512,288]`，当前 PowerShell 会话运行 `$env:TV_ANIME_RESERVE_GIB='6.5'` 再试拍。预留提高会让更多权重留在系统内存，速度取决于当时负载。本轮 1024×576 短镜也用 6.5 GiB。需要还原时用 `Remove-Item Env:TV_ANIME_RESERVE_GIB -ErrorAction SilentlyContinue` 恢复默认 4.5 GiB。保留高分辨率原画，改画幅后必须重新生成和选片，草样只查动作。遇显存不足先核对加速后端、是否多任务争用、桌面可用量。等待时看子进程采样进度，避免重复提交。[实测耗时与失败镜头](../任务/jp-tv-anime/t-20261216-181615-de91738e/results/验证记录.md)可供复核。
+**本机试拍建议。** 16 GiB 显卡配 64 GiB 内存只跑一个生成进程。标准 FL2VA 在 Windows 默认启用只读映射，见[后端说明](../.agents/skills/jp-tv-anime/references/h3-backend.md#预检和资源)。仅当显存不足且系统提交余量充足时，可在当前 PowerShell 会话试用 `$env:TV_ANIME_RESERVE_GIB='6.5'`。预留提高会让更多权重留在系统内存，速度取决于当时负载。需要还原时用 `Remove-Item Env:TV_ANIME_RESERVE_GIB -ErrorAction SilentlyContinue` 恢复默认 4.5 GiB。保留高分辨率原画，改画幅后必须重新生成和选片，草样只查动作。遇显存不足先核对加速后端、是否多任务争用、桌面可用量。等待时看子进程采样进度，避免重复提交。[实测耗时与失败镜头](../任务/jp-tv-anime/t-20261216-181615-de91738e/results/验证记录.md)可供复核。
 
 ## 新片与可复跑的四段练习
 
@@ -54,16 +63,16 @@ py -3 tools/tv_anime.py check $id
 | 板字段 | 规则 |
 |---|---|
 | `schema/style/look` | 见[四段工作表](../.agents/skills/jp-tv-anime/assets/station-v2.json)。新板用 tv-cel/2 和固定风格名，model、line、palette、shadow、light 写本片具体基准。 |
-| `canvas/pilot/edit_frames` | H3 工作画布宽高为 32 的倍数，练习 1024×576。指定最易失败的一镜和整片剪辑总帧数。 |
+| `canvas/pilot/edit_frames` | H3 工作画布宽高为 32 的倍数。新片的横屏 FL2VA 与 V3.6 练习使用 1344 × 768。指定最易失败的一镜和整片剪辑总帧数。 |
 | `shots` | 按放映顺序。每镜唯一 id 如 S01，写 purpose、layout、start、action、end。上镜 end 与下镜 start 共用同一句交接说明。跳时写完整转场事件。 |
 | `refs` | 每镜按需选 identity、space、layout、action、state、continuity。各项 use 说明约束，file 可选，路径相对任务根。 |
 | `first/last` | FL2VA 首帧必填，可加尾帧。单张 RGB PNG，至少画布尺寸，V2 允许高度 2 像素取整差。Ref2VA 省略两项。画面不带字幕和色卡。 |
 | `frames/use/seed` | 24 fps，常用 124、141、158…362，间隔 17 帧。V2 FL2VA 也允许本地实验短窗 56、73、90、107，较短者少于官方 4 秒起点，须先试动作。use 从零起，含入点、不含出点，例如 [4,124] 只取 120 帧。seed 记录每次尝试。 |
 | `description/soundscape/lines` | 英文单镜正文显式包含 2D cel shading 或 2D 与 cel colors。声音另填。每句写说话者、`<d>[Chinese] 等一下！</d>` 等原文及对应 lines 的 speaker、text、源帧区间 frames。无对白用空列表。命令自动生成对齐行和三字段。配乐留在后期。 |
-| `engine` | 逐镜指定 mode。FL2VA 用 turbo 6 或 8 步，或 standard 20 步。External 直接导入源片，Ref2VA 用 standard 20 步且可叠加 guides，多参字段与六段英文见[多参考配置示例](../.agents/skills/jp-tv-anime/references/h3-backend.md)。可选的 ref_images、ref_videos、ref_audios 各自从 1 编号，必须全部写入对应标签。 |
+| `engine` | 逐镜指定 mode。FL2VA 正式镜用 standard 20 步，草稿可选 turbo 6 或 8 步。External 直接导入源片，Ref2VA 用 standard 20 步且可叠加 guides，多参字段与六段英文见[多参考配置示例](../.agents/skills/jp-tv-anime/references/h3-backend.md)。可选的 ref_images、ref_videos、ref_audios 各自从 1 编号，必须全部写入对应标签。 |
 | `dub/mix` | 顶层 dub 是后配台词表。每条有 speaker、text、整片 frames，与源片 lines 分开。剪辑前配置 mix。变更选段后重定对白与拟音点位。 |
 
-V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.json)，用 example --v1 打印。V2、V3 的 sample 只复制原画和未审板。练习音频可取已生成的 [D01 与许可资料](../任务/jp-tv-anime/t-20261216-190552-d3714483/inputs/audio/)，也可按声音指南另制。新项目另选角色语音。若系统终端中文编码异常，在 py -3 后加 -X utf8。
+V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.json)，用 example --v1 打印。`sample` 只向空位置写入未审板和练习原画，不采样。V3.6 任务按快照覆盖历史练习板的采样和画布，首尾图按 7∶4 居中裁切工作副本，原资产保持不变。旧快照仍取原练习尺寸和参数。练习音频可取已生成的 [D01 与许可资料](../任务/jp-tv-anime/t-20261216-190552-d3714483/inputs/audio/)，也可按声音指南另制。新项目另选角色语音。若系统终端中文编码异常，在 py -3 后加 -X utf8。
 
 ## V3.5 审片回传
 
@@ -71,7 +80,7 @@ V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.js
 
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.5 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.6 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 
@@ -186,7 +195,7 @@ pack 在 revisions/inspect 留下截图、连续音轨、提问、时间码及�
 }
 ```
 
-以上为 V2 单镜的可选字段，示例使用站务员任务的原画。单镜画幅需要板顶层 master，须与工作画布同比例且边长是 32 的倍数。FL2VA 的 guides 使用片源帧号，从 0 起算，严格递增且位于首尾之间，同画幅单张 RGB PNG。给定缩放取整容差，原图须覆盖工作画布。prepare 会记录真实文件摘要，改图或改帧号后复核并 retake。用 doctor --nodes 检查本机节点。中间原画通过 MiniMaxH3AddGuide 写入视频条件，首尾图仍供文本编码，生成结果不会逐像素照搬每个姿势。先用少量确立运动方向的关键姿势，再检查眼睑、转面和握点。必要时用校色矩阵匹配参考，在短问题区间改曝光。保留动作过程，别为一张干净的原画删掉整个动作。
+以上为 16∶9 旧板的单镜示例。方案 C 已在板顶层设 1344 × 768 时省略镜头内的 canvas，按 7∶4 准备引导图。单镜画幅需要板顶层 master，须与工作画布同比例且边长是 32 的倍数。FL2VA 的 guides 使用片源帧号，从 0 起算，严格递增且位于首尾之间，同画幅单张 RGB PNG。给定缩放取整容差，原图须覆盖工作画布。prepare 会记录真实文件摘要，改图或改帧号后复核并 retake。用 doctor --nodes 检查本机节点。中间原画通过 MiniMaxH3AddGuide 写入视频条件，首尾图仍供文本编码，生成结果不会逐像素照搬每个姿势。先用少量确立运动方向的关键姿势，再检查眼睑、转面和握点。必要时用校色矩阵匹配参考，在短问题区间改曝光。保留动作过程，别为一张干净的原画删掉整个动作。
 
 ```powershell
 py -3 -X utf8 tools/tv_anime_motion.py $id v001 v002 v003

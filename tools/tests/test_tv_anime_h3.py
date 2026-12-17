@@ -2,6 +2,7 @@
 import contextlib
 import hashlib
 import io
+from itertools import product
 import json
 import os
 from pathlib import Path
@@ -100,14 +101,33 @@ class H3Test(unittest.TestCase):
         with patch.dict(os.environ, {"TV_ANIME_REF_MMAP": "bad"}), self.assertRaises(ValueError):
             h3._read_only_ref("Ref2VA")
 
+    def test_c_default_and_independent_mapping(self):
+        config = h3.profile()
+        self.assertEqual(config, dict(mode="FL2VA", sampler="standard", steps=20))
+        defaults = h3.build_graph(first="first.png", prompt="hold")
+        self.assertEqual(defaults, h3.build_graph(first="first.png", prompt="hold", sampler="standard",
+                                                  width=1344, height=768, steps=20))
+        self.assertEqual(defaults["11"]["inputs"]["scheduler"], "simple")
+        self.assertEqual(defaults["13"]["inputs"]["sampler_name"], "res_multistep")
+        self.assertFalse({"8", "9"} & defaults.keys())
+        for flag in ("1", "0"):
+            with patch.dict(os.environ, {"TV_ANIME_FL_MMAP": flag, "TV_ANIME_REF_MMAP": "0"}):
+                self.assertEqual(h3._read_only_fl(config), flag == "1")
+                self.assertFalse(h3._read_only_fl(h3.profile(steps=6)))
+                self.assertFalse(h3._read_only_fl(h3.profile("Ref2VA")))
+                self.assertFalse(h3._read_only_ref("Ref2VA"))
+        with patch.dict(os.environ, {"TV_ANIME_FL_MMAP": "invalid"}), self.assertRaises(ValueError):
+            h3._read_only_fl(config)
+
     def test_step_and_seed_changes_are_isolated(self):
         common = dict(first="a.png", prompt="hold")
-        base = h3.build_graph(**common)
-        self.assertEqual(base, h3.build_graph(**common, mode="FL2VA", sampler="turbo", steps=6, seed=1))
+        base = h3.build_graph(**common, steps=6)
+        self.assertEqual(base, h3.build_graph(**common, mode="FL2VA", sampler="turbo", steps=6,
+                                             width=864, height=480, seed=1))
         eight = h3.build_graph(**common, steps=8)
         self.assertEqual(eight["11"]["inputs"]["steps"], 8)
         self.assertEqual([k for k in eight if eight[k] != base[k]], ["11"])
-        new_seed = h3.build_graph(**common, seed=1357)
+        new_seed = h3.build_graph(**common, steps=6, seed=1357)
         self.assertEqual(new_seed["12"]["inputs"]["noise_seed"], 1357)
         self.assertEqual([k for k in base if base[k] != new_seed[k]], ["12"])
         for bad in ({"sampler": "standard", "steps": 6}, {"steps": 6.0}, {"steps": 4},
@@ -139,6 +159,7 @@ class H3Test(unittest.TestCase):
         self.assertEqual(g["7"]["class_type"], "MiniMaxH3ReferenceToVideo")
         self.assertEqual(g["13"]["class_type"], "KSamplerSelect")
         cond = g["7"]["inputs"]
+        self.assertEqual((cond["width"], cond["height"]), (864, 480))
         def source(port):
             key, slot = cond[port]
             self.assertEqual(slot, 0)
@@ -228,8 +249,8 @@ class H3Test(unittest.TestCase):
                 h3.reserve_gib()
 
     def test_native_first_last_and_audio(self):
-        for last in (None, "收势.png"):
-            graph = h3.build_graph(first="起.png", last=last, prompt="turn", frames=120, seed=0)
+        for last, sampler in product((None, "收势.png"), (None, "turbo")):
+            graph = h3.build_graph(first="起.png", last=last, prompt="turn", frames=120, seed=0, sampler=sampler)
             nodes = {}
             def walk(link):
                 key, slot = link
@@ -241,7 +262,7 @@ class H3Test(unittest.TestCase):
 
             walk(["18", 0])
             self.assertNotIn("MiniMaxH3ReferenceToVideo", nodes)
-            self.assertIn("MiniMaxH3TurboSampler", nodes)
+            self.assertIn("MiniMaxH3TurboSampler" if sampler == "turbo" else "KSamplerSelect", nodes)
             self.assertEqual(nodes["RandomNoise"][0][0]["noise_seed"], 0)
             video = nodes["CreateVideo"][0][0]
             self.assertEqual(video["fps"], 24)
@@ -302,6 +323,8 @@ class H3Test(unittest.TestCase):
     def test_copy_input_into_private_worker_dir_and_keep_previous_take(self):
         def fake(state, work, job, check):
             self.assertFalse(check)
+            self.assertEqual((job["width"], job["height"], job["sampler"], job["steps"]),
+                             (1344, 768, "standard", 20))
             self.assertEqual((work / job["first"]).read_bytes(), b"approved")
             (work / "take_00001_.mp4").write_bytes(b"rendered")
 
@@ -319,9 +342,11 @@ class H3Test(unittest.TestCase):
 
     @unittest.skipUnless(os.getenv("TV_ANIME_TEST_COMFY") == "1", "optional ComfyUI integration")
     def test_installed_comfy_validates_without_sampling(self):
-        self.assertTrue(h3.validate_local()["ok"])
+        standard = h3.validate_local()
+        self.assertTrue(standard["ok"])
+        self.assertEqual(standard["default_canvas"], [1344, 768])
+        self.assertTrue(h3.validate_local(sampler="turbo", steps=6)["ok"])
         self.assertTrue(h3.validate_local(steps=8)["ok"])
-        self.assertTrue(h3.validate_local(sampler="standard")["ok"])
         result = h3.validate_ref_nodes()
         self.assertTrue(result["input_nodes_ok"])
         self.assertFalse(result["ok"])

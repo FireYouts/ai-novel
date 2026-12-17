@@ -1,0 +1,131 @@
+{
+  "inputs": {
+    "video": "inputs/previs.mp4",
+    "video_sha256": "5b7815152b6469930738a0946a375ee8bdce2a72dbbdabe99ee097ef12d79569",
+    "fps": 24,
+    "spans": [
+      [
+        "S01",
+        0,
+        52
+      ],
+      [
+        "S02",
+        52,
+        154
+      ],
+      [
+        "S03",
+        154,
+        259
+      ],
+      [
+        "S04",
+        259,
+        320
+      ],
+      [
+        "S05",
+        320,
+        448
+      ],
+      [
+        "S06",
+        448,
+        576
+      ],
+      [
+        "S07",
+        576,
+        690
+      ],
+      [
+        "S08",
+        690,
+        768
+      ]
+    ]
+  },
+  "outputs": [
+    {
+      "file": "S01.mp4",
+      "edit": [
+        0,
+        52
+      ],
+      "video": "preview",
+      "sha256": "fc060d94eadd7e9fbbcfbdb135a509c5935224e4a41aac8f73e67dd75f744492",
+      "bytes": 1160886
+    },
+    {
+      "file": "S02.mp4",
+      "edit": [
+        52,
+        154
+      ],
+      "video": "preview",
+      "sha256": "088b90398303d38593561e35be4730483020a13c179e56ce72191cbb4fa99332",
+      "bytes": 3073465
+    },
+    {
+      "file": "S03.mp4",
+      "edit": [
+        154,
+        259
+      ],
+      "video": "preview",
+      "sha256": "b172666dc59def0112964b49b30dfe58825f7e601f98091874b8cb750778efe0",
+      "bytes": 3255938
+    },
+    {
+      "file": "S04.mp4",
+      "edit": [
+        259,
+        320
+      ],
+      "video": "preview",
+      "sha256": "2d8891491c3e11b5c1593b3200a66483e44165b0c085d8988d05cd8a7de8c908",
+      "bytes": 1719660
+    },
+    {
+      "file": "S05.mp4",
+      "edit": [
+        320,
+        448
+      ],
+      "video": "copy",
+      "sha256": "324ecb44dd557061ab1ea643229913a32f4b77ee6c9478b4e44ede7a5287f3ed",
+      "bytes": 3827021
+    },
+    {
+      "file": "S06.mp4",
+      "edit": [
+        448,
+        576
+      ],
+      "video": "preview",
+      "sha256": "a12c1d042439ba03d9efc324de71f09e46b274c964f34ee23347bce0dc2f20f9",
+      "bytes": 2714672
+    },
+    {
+      "file": "S07.mp4",
+      "edit": [
+        576,
+        690
+      ],
+      "video": "preview",
+      "sha256": "1b2caab3440db753acedd685c377953cfab2132192c8041fb5e40169767a9705",
+      "bytes": 3176009
+    },
+    {
+      "file": "S08.mp4",
+      "edit": [
+        690,
+        768
+      ],
+      "video": "copy",
+      "sha256": "647333a7927e191ca59c18458e4ae1bc7da23b4694c9d398000a45da2ecfd193",
+      "bytes": 1992473
+    }
+  ]
+}

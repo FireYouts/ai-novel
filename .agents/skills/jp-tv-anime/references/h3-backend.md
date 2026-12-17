@@ -4,9 +4,9 @@
 
 | 镜头任务 | engine | 实际输入与采样 |
 |---|---|---|
-| 固定起始构图，先看表演 | `{"mode":"FL2VA","sampler":"turbo","steps":6}` | `first` 必填，`last` 可选，指定中间原画用 [guides](../../../../docs/日式TV动画制作.md#避免对话和交物拍成换图)。W4A8、Turbo ckpt500、音画偏移 12/3 |
+| **V3.6 正式横屏 · 方案 C** | `{"mode":"FL2VA","sampler":"standard","steps":20}` | 1344 × 768、24 fps、W4A8、ClipProj 4B，移除 Turbo LoRA 和偏移节点。首帧必填，尾帧和中间姿势可选 |
+| 预演，先看表演 | `{"mode":"FL2VA","sampler":"turbo","steps":6}` | `first` 必填，`last` 可选，指定中间原画用 [guides](../../../../docs/日式TV动画制作.md#避免对话和交物拍成换图)。W4A8、Turbo ckpt500、音画偏移 12/3 |
 | 同一镜头复查转头拖影、发束闪动 | `{"mode":"FL2VA","sampler":"turbo","steps":8}` | 固定种子和原画，只改步数 |
-| 对照常规采样 | `{"mode":"FL2VA","sampler":"standard","steps":20}` | 同一套首尾帧，移除 Turbo LoRA 和 Turbo 采样器，使用模型自身调度参数 |
 | 分别指定人物、空间、表演或声源 | `{"mode":"Ref2VA","sampler":"standard","steps":20}` | 独立 Ref2VA 主模型和多参考节点。此档不接 `first` 或 `last`，V3 可用 `guides` 覆盖首尾及中间姿势 |
 
 两个常规档沿用本机 ComfyUI 的 `video_minimax_h3_i2v.json` 和 `video_minimax_h3_r2v.json` 模板中的 `res_multistep`、`simple`、BasicGuider 和 24 fps。6、8、20 步用于受控比较，不承诺画质随步数上升。换种子时保持原画、提示、画幅和档位相同，再换步数。比较同一动作区间的虹膜、脸型、颌下影、接触、声音和耗时。原画失误或动作因果不清时先改原画或拆镜。
@@ -49,7 +49,7 @@ V3 支持将 `MiniMaxH3ReferenceToVideo` 的正向条件传给连续的 `MiniMax
 ```powershell
 py -3 tools/tv_anime.py doctor --nodes
 py -3 tools/tv_anime.py doctor --nodes --steps 8
-py -3 tools/tv_anime.py doctor --nodes --sampler standard
+py -3 tools/tv_anime.py doctor --nodes --sampler turbo --steps 6
 py -3 tools/tv_anime.py doctor --ref-inputs
 py -3 tools/tv_anime.py doctor --mode Ref2VA --nodes
 ```
@@ -57,6 +57,10 @@ py -3 tools/tv_anime.py doctor --mode Ref2VA --nodes
 `--ref-inputs` 用临时图片、视频和声音测试参考条件分支，`input_nodes_ok=true` 仅代表输入端通过，整体 `ok` 保持 false。完整预检要求对应的 DiT 权重、编码器、音画 VAE、Triton 和 ComfyUI 节点都可解析。模型缺失或指纹不匹配时阻断该档，保留原始镜头计划。切换成首尾帧需另做原画并在新版本中明确改档。
 
 本机 16 GiB 显卡建议只运行一个生成进程。先查 `nvidia-smi` 和 `Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory,FreeVirtualMemory`，后两项单位为 KiB。默认 Ref2VA 采用 [W6A8](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/diffusion_models/minimax_h3_ref2va_pruned_w6a8.safetensors) 与流式 Qwen3-VL 4B INT4、ClipProj v3.1 MLP。投影可能影响参考细节和非英语台词，先拍 512×288、124 帧的小样检查。显存不足先关掉并行作业、减少输入、降低画幅。提高 `TV_ANIME_RESERVE_GIB` 会增大系统内存负担。不要自动改动虚拟内存或全局配置。
+
+Windows 上标准 FL2VA 子进程沿用[本机 C 试验](../../../../任务/jp-tv-anime/t-20261217-160012-865180a2/results/实测结论.md)的只读 DiT 映射。默认启用，在 `doctor` 与 `render.json` 中核对 `fl_mmap`。如果映射库不可用且系统内存提交余量允许，可在当前会话设 `$env:TV_ANIME_FL_MMAP='0'`，结束后用 `Remove-Item Env:TV_ANIME_FL_MMAP -ErrorAction SilentlyContinue` 恢复。Turbo 的旧加载方式不变。FL2VA 与 Ref2VA 分别控制映射开关。
+
+`tv_anime.py doctor` 默认检查 C。指定 `--steps 6` 或 `--steps 8` 会走 Turbo。拍摄时显式画幅、采样与步数优先，不能混用 Turbo 采样器和 20 步。只写 FL2VA 模式时，V3.6 取快照中的标准 20 步，V3.5 及更早的快照仍为 Turbo 6 步。旧任务请用与原镜头匹配的 doctor 参数。若走 `External` 带入上游动画，保留实际生成图和原片映射。
 
 Windows 上 Ref2VA 子进程默认用 ComfyUI 内置 `load_safetensors` 只读映射 DiT，以降低内存提交量。保留常规 ModelPatcher。若本机缺少映射库，可在系统可用提交量充足时设 `$env:TV_ANIME_REF_MMAP='0'` 改走原生 UNETLoader 默认读取路径。核对 `render.json` 的 `ref_mmap`、`graph` 和 `ref_dit_sha256`，用同一构建复现。单独的 `--ref-inputs` 不会打开 DiT。
 

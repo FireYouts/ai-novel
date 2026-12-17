@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -132,13 +133,28 @@ def cels():
     return tv_anime_cels
 
 
+def shot_profile(shot, root=None):
+    """Resolve an implicit sampler using the shot's own workflow, including legacy boards."""
+    if "engine" not in shot:  # tv-cel/1 had no engine field.
+        return h3.profile(sampler="turbo")
+    engine = shot["engine"]
+    if engine == {"mode": "FL2VA"} and root is not None:
+        snapshot = asset(root, "workflow.snapshot.json")
+        if snapshot.is_file():
+            defaults = READ(snapshot).get("fl2va")
+            if defaults is None:  # Implicit FL2VA in snapshots through V3.5.
+                return h3.profile(sampler="turbo")
+            return h3.profile(sampler=defaults["sampler"], steps=defaults["steps"])
+    return h3.profile(**engine)
+
+
 def inputs(s, root=None):
     """Map explicit, numbered model inputs. Artistic refs stay outside this graph."""
     def resolve(name):
         asset(root if root is not None else Path("."), name)
         return asset(root, name) if root is not None else Path(name).name
 
-    engine = h3.profile(**s.get("engine", {}))
+    engine = shot_profile(s, root)
     if "guides" in s:
         guides = s["guides"]
         require(isinstance(guides, list) and guides and all(
@@ -582,24 +598,56 @@ def verify(root, board, v):
     return receipt
 
 
+def example_board(v2, fl2va=None):
+    """Derive the current exercise from its historical shot list without changing old projects."""
+    board = READ(EXAMPLE_V2 if v2 else EXAMPLE)
+    if v2 and fl2va:
+        board["canvas"] = list(fl2va["canvas"])
+        for shot in board["shots"]:
+            if shot["engine"]["mode"] == "FL2VA":
+                shot["engine"] = h3.profile(sampler=fl2va["sampler"], steps=fl2va["steps"])
+    check(board)
+    return board
+
+
 def sample(root, *, v2=False):
     """Populate only a fresh, explicitly chosen sample task. Never submit a job here."""
     source = EXAMPLE_V2 if v2 else EXAMPLE
-    board = READ(source)
-    check(board)
-    pairs = [(source, asset(root, "drafts/board.json"))]
+    snapshot = asset(root, "workflow.snapshot.json")
+    fl2va = READ(snapshot).get("fl2va") if v2 and snapshot.is_file() else None
+    board = example_board(v2, fl2va)
+    dest = asset(root, "drafts/board.json")
+    pairs = []
     files = set()
+    keys = set()
     for s in board["shots"]:
-        files.update(s[k] for k in ("first", "last") if k in s)
+        keys.update(s[k] for k in ("first", "last") if k in s)
         files.update(r["file"] for r in s["refs"].values() if "file" in r)
-    for name in sorted(files):
-        pairs.append((source.parent / Path(name).name, asset(root, name)))
-    require(not any(dst.exists() for _, dst in pairs), "样例目标已存在，保留现有文件")
-    for src, dst in pairs:
+    for name in sorted(files | keys):
+        pairs.append((source.parent / Path(name).name, asset(root, name), name in keys))
+    require(not dest.exists() and not any(dst.exists() for _, dst, _ in pairs), "样例目标已存在，保留现有文件")
+    for src, dst, key in pairs:
         dst.parent.mkdir(exist_ok=True)
-        with src.open("rb") as source, dst.open("xb") as target:
-            shutil.copyfileobj(source, target)
-    return dict(board=str(pairs[0][1]), status="needs_key_review")
+        if fl2va and key:
+            # The stock keys are roughly 16:9; fit the 7:4 exercise without stretching.
+            from PIL import Image
+            w, h = board["canvas"]
+            divisor = math.gcd(w, h)
+            a, b = w // divisor, h // divisor
+            with Image.open(src) as image:
+                scale = min(image.width // a, image.height // b)
+            require(scale * a >= w, "样例原画不足以覆盖目标画布")
+            subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-n", "-i", str(src),
+                            "-vf", f"crop={a*scale}:{b*scale}", "-frames:v", "1", "-pix_fmt", "rgb24",
+                            str(dst)], check=True)
+            continue
+        with src.open("rb") as origin, dst.open("xb") as target:
+            shutil.copyfileobj(origin, target)
+    dest.parent.mkdir(exist_ok=True)
+    with dest.open("x", encoding="utf-8", newline="\n") as stream:
+        json.dump(board, stream, indent=2, ensure_ascii=False)
+        stream.write("\n")
+    return dict(board=str(dest), status="needs_key_review")
 
 
 def inspect(root, target, v, focus):
@@ -684,7 +732,7 @@ def main():
         tasks.emit(info)
         return 0 if info["ok"] or info.get("input_nodes_ok") else 1
     if cmd == "example":
-        board = READ(EXAMPLE if args.v1 else EXAMPLE_V2)
+        board = example_board(not args.v1, READ(tasks.SCENE_ROOT / SCENE / "workflow.json").get("fl2va"))
     else:
         root = project(args.task)
         if cmd == "trial":
@@ -709,6 +757,8 @@ def main():
     if cmd in ("example", "check"):
         result = dict(frames=board["edit_frames"], seconds=board["edit_frames"]/FPS,
                       prompts={sid: prompt(s) for sid, s in shots.items()})
+        if cmd == "example":
+            result.update(canvas=board["canvas"], engines={sid: shot_profile(s) for sid, s in shots.items()})
     elif cmd == "cut":
         result = cut(root, board)
     elif cmd == "verify":
@@ -718,6 +768,8 @@ def main():
         s = shots[args.shot]
         if cmd == "prepare":
             result = prepare(root, board, s)
+            if s.get("engine", {}).get("mode") != "External":
+                result["resolved_engine"] = shot_profile(s, root)
             if s.get("ref_videos") or s.get("ref_audios"):
                 names = inputs(s, root)
                 result["reference_media"] = h3.check_media(names["ref_videos"], names["ref_audios"], s["frames"])

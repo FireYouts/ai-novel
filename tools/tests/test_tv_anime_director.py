@@ -64,6 +64,8 @@ class DirectorTests(unittest.TestCase):
             director.pack(self.root, "S01", "v001")
 
     def test_preserves_review_and_stops_after_one_new_take(self):
+        # Earlier tasks omitted the FL2VA sampler and shot at six Turbo steps.
+        tv.WRITE(self.root / "workflow.snapshot.json", {"version": 3})
         self.assertEqual(self.states(), ["shoot", "wait_pilot"])
         f = self.shoot()
         self.assertEqual(self.states(), ["pack", "wait_pilot"])
