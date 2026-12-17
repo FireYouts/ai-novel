@@ -1,0 +1,58 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "version": "v001",
+      "use": [
+        0,
+        54
+      ],
+      "input_hash": "ba8491023595e73a0f6e6ba4e99b843559ec7daad444f4a89f8ea8adbc776c3e",
+      "sha256": "7e6b5d02d6fd9aead7690f1463b56d30532b0f97b7d413878b12bd375c78c555",
+      "review_hash": "c1a59db9fe450825d4d9cc5058f9b1a0235175403151bbf20a4ddfd1acca0935"
+    },
+    {
+      "id": "S02",
+      "version": "v001",
+      "use": [
+        0,
+        123
+      ],
+      "input_hash": "c2e1bebcc5d552d41783855efcbd39e19409eb9079ccfd23f080b30f30a71f32",
+      "sha256": "7d322a62faa3307974f7cb3d526f44dfc89a8a88a73dfd845d9d467e999af986",
+      "review_hash": "1eb3d2f0410a50e7a818515e13d394cef409bd374cf3c4dad9fa5eb98efe7d54"
+    },
+    {
+      "id": "S03",
+      "version": "v001",
+      "use": [
+        0,
+        71
+      ],
+      "input_hash": "8a624a6af12b4269b28baccf383467dddabe447baa39fa1b2228abdce5a3748e",
+      "sha256": "e4bb9bc88945c38283e85928b3095fdf46f944ec94ffa81d32aef47cc52b3433",
+      "review_hash": "26544f7adf5c4ea4e1e7b7d7e84f2611cce09612d0a61c90d67bf8edd776801a"
+    }
+  ],
+  "board_hash": "3c0cdaaa041b3a7601129bde53b6b49fcf837a53f496d38214452e9429cf5d52",
+  "mix": {
+    "file": "inputs/audio/breath-mix.wav",
+    "mode": "replace",
+    "source": "本机 IndexTTS 2 以本片 H3 合成音色试读，lift/la4 与 soft/hush。由 drafts/voice.py 沿用原海浪、脚步、衣料和吸气混音。",
+    "sha256": "0302fbff93373910c37158b25bd98122ca5d4cef677bace17358721e39ac8896"
+  },
+  "frames": 248,
+  "finish": {
+    "version": "v003",
+    "prepared": "9daccda3ec8d505e2269c8eae29dbaadddbd251332d663cd41d889d9880f149a",
+    "sheets": [
+      "9cc31ed703f8693e8546d115aaa4d8e9305f222439826ae45ef8f2e4586574b8",
+      "94d41c2bf14147938bdb0010819c3a6b0d0244c48abc486801d038d3a74ed8c4",
+      "328b688ebae14a1edfcb6cc68da50708e70f68920d10fe1ef13a096a4703a9b8",
+      "c3aad0120ded8c4cf93731b0bb87432efd1be571058fa08a794e2be3148045cc"
+    ],
+    "composite": "691a9fa373837b61f6ad3fff1fffd88b9ac271d90b539e04c2ee170fe1f296ee",
+    "sha256": "85af7ed78a222256f4d0724ad2f2d877006a22ca68fbe6dc2d97780e01d561e8",
+    "mode": "final"
+  }
+}

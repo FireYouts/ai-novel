@@ -1,0 +1,156 @@
+{
+  "schema": "tv-cel/2",
+  "title": "风从海上来 · V3.1 人物表演修订",
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "临海栈桥上的成年女性，齐肩靛蓝短发、上深下亮的青色虹膜、米白翻领外套和单条朱红围巾。",
+    "line": "发边深紫收尖，肤线暖棕，眼线外粗内细，颊侧少量淡红斜线。",
+    "palette": "靛紫发、薄荷眼、暖白大衣，朱红围巾与青蓝海面构成冷暖对照。",
+    "shadow": "颌下一层平整硬影，前发投影边缘清楚，围巾褶面为深绛红。",
+    "light": "午后偏金的主光来自画左，海面左侧反光，头发左缘为浅金色，背景柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "pilot": "S02",
+  "edit_frames": 248,
+  "animatic_audio": [
+    {
+      "file": "inputs/audio/breath-mix.wav",
+      "frames": [
+        0,
+        248
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "两声脚步让她把注意力从海面移向来人。",
+      "layout": "同轴固定肩上近景，起始左侧脸，海平线在下三分之一。",
+      "start": "海边，她面朝画左静候，围巾飘向画右。",
+      "action": "先抬眼，回头找人，短发滞后，肩膀只转一点。",
+      "end": "她转向画右，睁大眼睛，嘴唇放松，还没出声。",
+      "refs": {
+        "identity": {
+          "use": "靛蓝刘海与薄荷青眼睛、耳廓和鼻尖同步转动。"
+        },
+        "action": {
+          "file": "inputs/turn-source.mp4",
+          "use": "以原始 H3 运动定位每个新姿势，按原背景对位。"
+        }
+      },
+      "frames": 54,
+      "use": [
+        0,
+        54
+      ],
+      "lines": [],
+      "description": "沿用 H3 原始起势，按十六个补画姿势完成转面和发梢跟随。",
+      "soundscape": "转面源片静音，合片时加入脚步声、海浪和吸气。",
+      "key_review": "侧脸至正脸，鼻尖转向后再见另一侧耳朵。刘海到 F52 都保持画左金边。",
+      "keys_ok": true,
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/turn-v2.mp4",
+      "animatic": {
+        "method": "逐姿势补画",
+        "file": "inputs/turn-v2.mp4"
+      }
+    },
+    {
+      "id": "S02",
+      "purpose": "突然松一口气，原来她以为白等了。",
+      "layout": "保持同轴，切进脸部特写，双眼和口部都在画内。",
+      "start": "她转向画右，睁大眼睛，嘴唇放松，还没出声。",
+      "action": "先招呼，眼神短暂低落，停半拍，再说出担心，眼睛抬起来，嘴角放松。",
+      "end": "她说完最后一个字，微笑着望向画右，海风吹向右方。",
+      "refs": {
+        "identity": {
+          "use": "上深下浅的青绿虹膜与颊边红晕。"
+        },
+        "action": {
+          "file": "inputs/face-source.mp4",
+          "use": "保留眼睑开合、头位与发梢，双眼跟随同一目标。"
+        }
+      },
+      "frames": 123,
+      "use": [
+        0,
+        123
+      ],
+      "lines": [
+        {
+          "speaker": "她（画内）",
+          "text": "你来啦。",
+          "frames": [
+            12,
+            36
+          ]
+        },
+        {
+          "speaker": "她（画内）",
+          "text": "我还以为，你不来了。",
+          "frames": [
+            49,
+            100
+          ]
+        }
+      ],
+      "description": "在 H3 特写上分层绘制双眼和口型，先锁定、垂眼，再看回对方。",
+      "soundscape": "IndexTTS 2 普通话干声供对口型，最终使用整片混音。",
+      "key_review": "核过开眼、合眼、半睁和回望，右眼内角修过轮廓，笑起时下唇仍在画内。",
+      "keys_ok": true,
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/face-v2.mp4",
+      "animatic": {
+        "method": "试读、视线和口型同轴预演",
+        "file": "inputs/face-v2.mp4"
+      }
+    },
+    {
+      "id": "S03",
+      "purpose": "话停后留一阵风，笑容延续下去。",
+      "layout": "同侧中景，人物在左三分之一，海面和围巾占画右。",
+      "start": "她说完最后一个字，微笑着望向画右，海风吹向右方。",
+      "action": "肩膀放松，风将头发向右掀起，红围巾从根部到末端依次起伏。",
+      "end": "她笑着留在堤岸，发梢落回肩头，围巾还在风中。",
+      "refs": {
+        "identity": {
+          "use": "保持侧发、眼角与围巾的轮廓。"
+        },
+        "action": {
+          "file": "inputs/wind.mp4",
+          "use": "沿用中景的闭眼与围巾落势。"
+        }
+      },
+      "frames": 73,
+      "use": [
+        0,
+        71
+      ],
+      "lines": [],
+      "description": "沿用原版 H3 中景的风、发梢与围巾。",
+      "soundscape": "原生成声仅供检查，合片用原版同一海风、衣料声替代。",
+      "key_review": "核过中景起落与红围巾，发色和光向与近景相同，右侧留出风吹空间。",
+      "keys_ok": true,
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/wind.mp4",
+      "animatic": {
+        "method": "已核准风镜",
+        "file": "inputs/wind.mp4"
+      }
+    }
+  ],
+  "mix": {
+    "file": "inputs/audio/breath-mix.wav",
+    "mode": "replace",
+    "source": "本机 IndexTTS 2 以本片 H3 合成音色试读，lift/la4 与 soft/hush。由 drafts/voice.py 沿用原海浪、脚步、衣料和吸气混音。"
+  }
+}

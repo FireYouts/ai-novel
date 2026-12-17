@@ -1,0 +1,120 @@
+{
+  "board_hash": "3c0cdaaa041b3a7601129bde53b6b49fcf837a53f496d38214452e9429cf5d52",
+  "fps": 24,
+  "frames": 248,
+  "shots": [
+    {
+      "id": "S01",
+      "edit": [
+        0,
+        54
+      ],
+      "use": [
+        0,
+        54
+      ],
+      "mode": "External",
+      "method": "逐姿势补画",
+      "parts": [
+        {
+          "file": "inputs/turn-v2.mp4",
+          "source": [
+            0,
+            54
+          ],
+          "kind": "video",
+          "edit": [
+            0,
+            54
+          ]
+        }
+      ],
+      "action": "先抬眼，回头找人，短发滞后，肩膀只转一点。",
+      "purpose": "两声脚步让她把注意力从海面移向来人。"
+    },
+    {
+      "id": "S02",
+      "edit": [
+        54,
+        177
+      ],
+      "use": [
+        0,
+        123
+      ],
+      "mode": "External",
+      "method": "试读、视线和口型同轴预演",
+      "parts": [
+        {
+          "file": "inputs/face-v2.mp4",
+          "source": [
+            0,
+            123
+          ],
+          "kind": "video",
+          "edit": [
+            54,
+            177
+          ]
+        }
+      ],
+      "action": "先招呼，眼神短暂低落，停半拍，再说出担心，眼睛抬起来，嘴角放松。",
+      "purpose": "突然松一口气，原来她以为白等了。"
+    },
+    {
+      "id": "S03",
+      "edit": [
+        177,
+        248
+      ],
+      "use": [
+        0,
+        71
+      ],
+      "mode": "External",
+      "method": "已核准风镜",
+      "parts": [
+        {
+          "file": "inputs/wind.mp4",
+          "source": [
+            0,
+            71
+          ],
+          "kind": "video",
+          "edit": [
+            177,
+            248
+          ]
+        }
+      ],
+      "action": "肩膀放松，风将头发向右掀起，红围巾从根部到末端依次起伏。",
+      "purpose": "话停后留一阵风，笑容延续下去。"
+    }
+  ],
+  "audio": [
+    {
+      "file": "inputs/audio/breath-mix.wav",
+      "frames": [
+        0,
+        248
+      ]
+    }
+  ],
+  "sha256": {
+    "inputs/turn-v2.mp4": "03ac5cd863aa4f44d8a07c73ef09a2a7407b85fee78c3766ba358ae806534bb6",
+    "inputs/face-v2.mp4": "fcdd8e08bb9b3f1926ec1e907b8d4a7b152510db6bbbe42dc8ad86d70ee4b731",
+    "inputs/wind.mp4": "4d2d45a26ae94025b3e74f1ac9af59ac8def47fda2d627a292885e1ede0efdb7",
+    "inputs/audio/breath-mix.wav": "0302fbff93373910c37158b25bd98122ca5d4cef677bace17358721e39ac8896"
+  },
+  "media": {
+    "frames": 248,
+    "fps": 24,
+    "canvas": [
+      1024,
+      628
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "ab52240363f4eada6ae4459e0fb6be6fb8d777596883dc7183b1f4bcfbe5ad89"
+  }
+}

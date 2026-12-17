@@ -1,0 +1,428 @@
+{
+  "context": "3533a0b7a673db936b4aed8a7f9db1bd82d9da6c1000db1a581e11ee73647123",
+  "audio": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+  "files": {
+    "base.mp4": "42d29dbe4e9094b7f4e8900dc3e9934d4dca3f856dbe2e3481bcacb15130e653",
+    "reference.mp4": "ff5a1ec27f7b4a296b8639bf7f51e3121dde32e8ed64e0e051492c1b11d749e7",
+    "g001/guide.png": "207036ef9f3ef7b066cb4431000ff6ae6e97982bdbdc234849cbf9057106cfb2",
+    "g002/guide.png": "0c0cef2f583f16ae4796c9250fbef8d5328e35a2cde0621cdd34d633e399c4be",
+    "g003/guide.png": "4acafdaa7efb937215424896a683d71b5c9e4a7d1f308aa872ed9edaec624420",
+    "g004/guide.png": "28986fd0aa693f8292dd682453c2fe70e2ee162ea971d4aa0e2699d039184eb1"
+  },
+  "renders": {
+    "base.mp4": {
+      "kind": "anime",
+      "model": "Real-ESRGAN AnimeVideo-v3",
+      "version": "v0.2.5.0",
+      "native_scale": 4,
+      "scale": 2,
+      "frames_processed": 248,
+      "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "torch": "2.7.0+cu128",
+      "precision": "fp16",
+      "tiled": false,
+      "opencv": "4.11.0",
+      "resample": "RGB16 INTER_LANCZOS4",
+      "input_filter": "scale=iw:ih:flags=bicubic:in_color_matrix=bt709:in_range=tv:out_range=full,format=rgb48le",
+      "output_filter": "scale=iw:ih:out_color_matrix=bt709:in_range=full:out_range=tv,format=yuv420p",
+      "weights_sha256": "b8a8376811077954d82ca3fcf476f1ac3da3e8a68a4f4d71363008000a18b75d",
+      "seconds": 12.84,
+      "width": 2048,
+      "height": 1152,
+      "fps": 24,
+      "audio": "AAC stream copy",
+      "video": "libx264 CRF 13 medium",
+      "temporal_filter": false
+    },
+    "reference.mp4": {
+      "kind": "topaz",
+      "model": "Topaz Artemis LQ",
+      "version": "alq-13",
+      "native_scale": 2,
+      "scale": 2,
+      "filter": "scale=iw:ih:flags=bicubic:in_color_matrix=bt709:in_range=tv:out_range=full,format=rgb48le,tvai_up=model=alq-13:scale=2:device=0:vram=0.65:instances=1:download=0,format=rgb48le,scale=iw:ih:out_color_matrix=bt709:in_range=full:out_range=tv,format=yuv420p",
+      "reference_app": "Topaz Video AI 5.3.1",
+      "seconds": 9.45,
+      "width": 2048,
+      "height": 1152,
+      "fps": 24,
+      "audio": "AAC stream copy",
+      "video": "libx264 CRF 13 medium",
+      "temporal_filter": false
+    }
+  },
+  "offsets": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -5,
+        4
+      ],
+      [
+        -4,
+        4
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -5,
+        4
+      ],
+      [
+        -5,
+        4
+      ],
+      [
+        -5,
+        4
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -4,
+        5
+      ],
+      [
+        -4,
+        5
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        -3,
+        -4
+      ],
+      [
+        -3,
+        -4
+      ],
+      [
+        -3,
+        -3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ]
+  ]
+}

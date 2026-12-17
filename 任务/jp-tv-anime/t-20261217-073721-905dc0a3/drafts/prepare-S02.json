@@ -1,0 +1,75 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "临海栈桥上的成年女性，齐肩靛蓝短发、上深下亮的青色虹膜、米白翻领外套和单条朱红围巾。",
+    "line": "发边深紫收尖，肤线暖棕，眼线外粗内细，颊侧少量淡红斜线。",
+    "palette": "靛紫发、薄荷眼、暖白大衣，朱红围巾与青蓝海面构成冷暖对照。",
+    "shadow": "颌下一层平整硬影，前发投影边缘清楚，围巾褶面为深绛红。",
+    "light": "午后偏金的主光来自画左，海面左侧反光，头发左缘为浅金色，背景柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "shot": {
+    "id": "S02",
+    "purpose": "突然松一口气，原来她以为白等了。",
+    "layout": "保持同轴，切进脸部特写，双眼和口部都在画内。",
+    "start": "她转向画右，睁大眼睛，嘴唇放松，还没出声。",
+    "action": "先招呼，眼神短暂低落，停半拍，再说出担心，眼睛抬起来，嘴角放松。",
+    "end": "她说完最后一个字，微笑着望向画右，海风吹向右方。",
+    "refs": {
+      "identity": {
+        "use": "上深下浅的青绿虹膜与颊边红晕。"
+      },
+      "action": {
+        "file": "inputs/face-source.mp4",
+        "use": "保留眼睑开合、头位与发梢，双眼跟随同一目标。"
+      }
+    },
+    "frames": 123,
+    "use": [
+      0,
+      123
+    ],
+    "lines": [
+      {
+        "speaker": "她（画内）",
+        "text": "你来啦。",
+        "frames": [
+          12,
+          36
+        ]
+      },
+      {
+        "speaker": "她（画内）",
+        "text": "我还以为，你不来了。",
+        "frames": [
+          49,
+          100
+        ]
+      }
+    ],
+    "description": "在 H3 特写上分层绘制双眼和口型，先锁定、垂眼，再看回对方。",
+    "soundscape": "IndexTTS 2 普通话干声供对口型，最终使用整片混音。",
+    "key_review": "核过开眼、合眼、半睁和回望，右眼内角修过轮廓，笑起时下唇仍在画内。",
+    "keys_ok": true,
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/face-v2.mp4",
+    "animatic": {
+      "method": "试读、视线和口型同轴预演",
+      "file": "inputs/face-v2.mp4"
+    }
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/face-source.mp4": "315fdc78b03fba40b50ec45204afde40d22589e163142fa988b5a95c86dfb3ca",
+    "inputs/face-v2.mp4": "fcdd8e08bb9b3f1926ec1e907b8d4a7b152510db6bbbe42dc8ad86d70ee4b731"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "prepared": "7b16670754b08dad56a7cba622652ddc652449ced58eb35f9d87d8e415324fc3",
+  "result": {
+    "output": "ink.png",
+    "model": "qwen",
+    "steps": 25,
+    "seed": 42105,
+    "width": 1088,
+    "height": 992,
+    "graph": {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "guide.png"
+        }
+      },
+      "2": {
+        "class_type": "ImageScale",
+        "inputs": {
+          "image": [
+            "1",
+            0
+          ],
+          "upscale_method": "lanczos",
+          "width": 1088,
+          "height": 992,
+          "crop": "disabled"
+        }
+      },
+      "3": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "4": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+          "device": "default",
+          "type": "qwen_image"
+        }
+      },
+      "5": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+        }
+      },
+      "6": {
+        "class_type": "TextEncodeQwenImage21",
+        "inputs": {
+          "clip": [
+            "4",
+            0
+          ],
+          "vae": [
+            "5",
+            0
+          ],
+          "prompt": "Clean up damaged lines on the original Japanese TV animation cels. Keep exactly four equally sized animation frames in a 2 by 2 grid, no gaps or borders.\nPreserve each pose, scale, face, mouth, warm skin tone, blush level, lighting and palette. Fine tapered outlines, flat cel colors. No new objects, text or camera changes.\nIn each panel trace the identical shape and silhouette of this adult woman's face, nose, eyelashes, lips, ears, hair and neck, matching the reference positions precisely. Clean thin dark indigo hair strands. Use consistent light warm peach skin and a single crisp shadow under the jaw. Very subtle cheeks without hatching or extra redness. No earrings or jewelry. She turns right, lowering her chin. Only the upper left still shows mint irises partially covered by eyelashes. In the other three frames both eyes are closed with a simple curved eyelash line, no irises. A quiet closed-mouth smile. Red scarf.\nUpper left. Half-open eyes. Partly cover the irises with lowered upper lids.\nUpper right. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.\nLower left. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.\nLower right. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.",
+          "negative_prompt": "",
+          "resolution": 0,
+          "images.image_1": [
+            "2",
+            0
+          ]
+        }
+      },
+      "7": {
+        "class_type": "QwenImage21Cache",
+        "inputs": {
+          "model": [
+            "3",
+            0
+          ],
+          "device": "auto",
+          "dtype": "default"
+        }
+      },
+      "8": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "7",
+            0
+          ],
+          "positive": [
+            "6",
+            0
+          ],
+          "negative": [
+            "6",
+            1
+          ],
+          "latent_image": [
+            "6",
+            2
+          ],
+          "seed": 42105,
+          "steps": 25,
+          "cfg": 1.0,
+          "sampler_name": "euler",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "9": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "8",
+            0
+          ],
+          "vae": [
+            "5",
+            0
+          ]
+        }
+      },
+      "10": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "9",
+            0
+          ],
+          "filename_prefix": "ink"
+        }
+      }
+    },
+    "input_sha256": "4acafdaa7efb937215424896a683d71b5c9e4a7d1f308aa872ed9edaec624420",
+    "sha256": "2ae19108bfa052f1527b0bb9def34eacc3225331e52020c825a3a6a9087cf0da",
+    "seconds": 71.02
+  }
+}

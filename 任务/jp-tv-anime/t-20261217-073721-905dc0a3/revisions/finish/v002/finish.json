@@ -1,0 +1,285 @@
+{
+  "source": "v001",
+  "mode": "final",
+  "base": "anime",
+  "reference": "topaz",
+  "holds": [
+    9,
+    10,
+    12,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    28,
+    31,
+    33,
+    35,
+    37,
+    38,
+    40,
+    41,
+    43,
+    44,
+    46,
+    47,
+    49,
+    50,
+    52,
+    53,
+    198,
+    199,
+    201,
+    202,
+    204,
+    205,
+    206,
+    208,
+    209,
+    211,
+    212,
+    214,
+    215,
+    217,
+    218,
+    219,
+    221,
+    222
+  ],
+  "groups": [
+    {
+      "crop": [
+        624,
+        592,
+        538,
+        124
+      ],
+      "mask": [
+        202,
+        209,
+        97,
+        134
+      ],
+      "track": 18,
+      "size": [
+        1056,
+        992
+      ],
+      "seed": 42105,
+      "prompt": "In each panel trace the identical shape and silhouette of this adult woman's face, nose, eyelashes, lips, ears, hair and neck, matching the reference positions precisely. Clean thin dark indigo hair strands. Use consistent light warm peach skin and a single crisp shadow under the jaw. Very subtle cheeks without hatching or extra redness. No earrings or jewelry. Left profile at the seaside, only one mint eye is visible, looking left. Keep lowered attentive gaze, lips closed, individual locks at the cheek and ear, and the original light at screen left. Match the ear shape, angle of the chin and the wind exactly.",
+      "cells": [
+        {
+          "frame": 0,
+          "span": [
+            0,
+            4
+          ],
+          "eyes": "open"
+        },
+        {
+          "frame": 5,
+          "span": [
+            4,
+            11
+          ],
+          "eyes": "open"
+        },
+        {
+          "frame": 13,
+          "span": [
+            11,
+            16
+          ],
+          "eyes": "open"
+        },
+        {
+          "frame": 19,
+          "span": [
+            16,
+            20
+          ],
+          "eyes": "open"
+        }
+      ],
+      "replacement": "inputs/tone1/ink1.png",
+      "artist": "本机 Qwen Image 2.1 + FFmpeg 色指定",
+      "reason": "开场回到原轮廓，只修眼眉与睫毛"
+    },
+    {
+      "crop": [
+        464,
+        424,
+        390,
+        312
+      ],
+      "mask": [
+        199,
+        202,
+        178,
+        160
+      ],
+      "track": 18,
+      "size": [
+        1088,
+        992
+      ],
+      "seed": 42105,
+      "prompt": "In each panel trace the identical shape and silhouette of this adult woman's face, nose, eyelashes, lips, ears, hair and neck, matching the reference positions precisely. Clean thin dark indigo hair strands. Use consistent light warm peach skin and a single crisp shadow under the jaw. Very subtle cheeks without hatching or extra redness. No earrings or jewelry. She looks to screen right with both mint eyes open in a three-quarter view, relaxed small smile with lips closed. In the bottom row her upper eyelids start lowering slightly. Match iris size and gaze. A red scarf is visible at the very bottom.",
+      "cells": [
+        {
+          "frame": 177,
+          "span": [
+            177,
+            187
+          ],
+          "eyes": "open"
+        },
+        {
+          "frame": 193,
+          "span": [
+            187,
+            197
+          ],
+          "eyes": "open"
+        },
+        {
+          "frame": 198,
+          "span": [
+            197,
+            200
+          ],
+          "eyes": "open"
+        },
+        {
+          "frame": 201,
+          "span": [
+            200,
+            203
+          ],
+          "eyes": "open"
+        }
+      ],
+      "replacement": "inputs/tone1/ink2.png",
+      "artist": "本机 Qwen Image 2.1 + FFmpeg 色指定",
+      "reason": "使用全片同套明部和靛蓝色标，抑制不同批次的脸、发和睫毛颜色差"
+    },
+    {
+      "crop": [
+        464,
+        424,
+        420,
+        312
+      ],
+      "mask": [
+        218,
+        208,
+        182,
+        159
+      ],
+      "track": 18,
+      "size": [
+        1088,
+        992
+      ],
+      "seed": 42105,
+      "prompt": "In each panel trace the identical shape and silhouette of this adult woman's face, nose, eyelashes, lips, ears, hair and neck, matching the reference positions precisely. Clean thin dark indigo hair strands. Use consistent light warm peach skin and a single crisp shadow under the jaw. Very subtle cheeks without hatching or extra redness. No earrings or jewelry. She turns right, lowering her chin. Only the upper left still shows mint irises partially covered by eyelashes. In the other three frames both eyes are closed with a simple curved eyelash line, no irises. A quiet closed-mouth smile. Red scarf.",
+      "cells": [
+        {
+          "frame": 203,
+          "span": [
+            203,
+            207
+          ],
+          "eyes": "half"
+        },
+        {
+          "frame": 207,
+          "span": [
+            207,
+            210
+          ],
+          "eyes": "closed"
+        },
+        {
+          "frame": 210,
+          "span": [
+            210,
+            213
+          ],
+          "eyes": "closed"
+        },
+        {
+          "frame": 213,
+          "span": [
+            213,
+            216
+          ],
+          "eyes": "closed"
+        }
+      ],
+      "replacement": "inputs/tone1/ink3.png",
+      "artist": "本机 Qwen Image 2.1 + FFmpeg 色指定",
+      "reason": "同角度同帧的 V3.2 试画保留半睁眼，防止下巴处漏出围巾底色"
+    },
+    {
+      "crop": [
+        464,
+        424,
+        452,
+        312
+      ],
+      "mask": [
+        234,
+        214,
+        163,
+        169
+      ],
+      "track": 18,
+      "size": [
+        1088,
+        992
+      ],
+      "seed": 42105,
+      "prompt": "In each panel trace the identical shape and silhouette of this adult woman's face, nose, eyelashes, lips, ears, hair and neck, matching the reference positions precisely. Clean thin dark indigo hair strands. Use consistent light warm peach skin and a single crisp shadow under the jaw. Very subtle cheeks without hatching or extra redness. No earrings or jewelry. Profile facing screen right in the wind. In ALL FOUR frames eyelids stay completely shut, one single clean eyelash line per eye, no visible pupils. Keep the tiny contented closed-mouth smile, windswept dark indigo hair, light on the left edge, and the red scarf at the bottom.",
+      "cells": [
+        {
+          "frame": 216,
+          "span": [
+            216,
+            220
+          ],
+          "eyes": "closed"
+        },
+        {
+          "frame": 220,
+          "span": [
+            220,
+            225
+          ],
+          "eyes": "closed"
+        },
+        {
+          "frame": 229,
+          "span": [
+            225,
+            237
+          ],
+          "eyes": "closed"
+        },
+        {
+          "frame": 245,
+          "span": [
+            237,
+            248
+          ],
+          "eyes": "closed"
+        }
+      ],
+      "replacement": "inputs/tone1/ink4.png",
+      "artist": "本机 Qwen Image 2.1 + FFmpeg 色指定",
+      "reason": "使用全片同套明部和靛蓝色标，抑制不同批次的脸、发和睫毛颜色差"
+    }
+  ]
+}

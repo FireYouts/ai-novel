@@ -1,0 +1,71 @@
+{
+  "source": "exports/v004/film.mp4",
+  "media": {
+    "frames": 248,
+    "fps": 24,
+    "canvas": [
+      2048,
+      1152
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "85af7ed78a222256f4d0724ad2f2d877006a22ca68fbe6dc2d97780e01d561e8"
+  },
+  "use": [
+    0,
+    248
+  ],
+  "review": "exports/v004/review.json",
+  "basis": "exports/v004/edit.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物的形状与原画是否相符？预演模型不能判断的部分请标明。",
+    "动作 · 重心和接触顺序是否成立？起势、受力与收势各发生在哪几帧？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 视线、轴线、构图及光向与相邻镜头是否连续？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "edit": [
+    {
+      "id": "S01",
+      "version": "v001",
+      "use": [
+        0,
+        54
+      ],
+      "input_hash": "ba8491023595e73a0f6e6ba4e99b843559ec7daad444f4a89f8ea8adbc776c3e",
+      "sha256": "7e6b5d02d6fd9aead7690f1463b56d30532b0f97b7d413878b12bd375c78c555",
+      "review_hash": "c1a59db9fe450825d4d9cc5058f9b1a0235175403151bbf20a4ddfd1acca0935"
+    },
+    {
+      "id": "S02",
+      "version": "v001",
+      "use": [
+        0,
+        123
+      ],
+      "input_hash": "c2e1bebcc5d552d41783855efcbd39e19409eb9079ccfd23f080b30f30a71f32",
+      "sha256": "7d322a62faa3307974f7cb3d526f44dfc89a8a88a73dfd845d9d467e999af986",
+      "review_hash": "1eb3d2f0410a50e7a818515e13d394cef409bd374cf3c4dad9fa5eb98efe7d54"
+    },
+    {
+      "id": "S03",
+      "version": "v001",
+      "use": [
+        0,
+        71
+      ],
+      "input_hash": "8a624a6af12b4269b28baccf383467dddabe447baa39fa1b2228abdce5a3748e",
+      "sha256": "e4bb9bc88945c38283e85928b3095fdf46f944ec94ffa81d32aef47cc52b3433",
+      "review_hash": "26544f7adf5c4ea4e1e7b7d7e84f2611cce09612d0a61c90d67bf8edd776801a"
+    }
+  ]
+}
