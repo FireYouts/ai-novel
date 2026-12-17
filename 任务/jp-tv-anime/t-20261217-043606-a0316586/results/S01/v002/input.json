@@ -1,0 +1,142 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "临海栈桥上的成年女性，齐肩靛蓝短发、上深下亮的青色虹膜、米白翻领外套和单条朱红围巾。",
+    "line": "发边深紫收尖，肤线暖棕，眼线外粗内细，颊侧少量淡红斜线。",
+    "palette": "靛紫发、薄荷眼、暖白大衣，朱红围巾与青蓝海面构成冷暖对照。",
+    "shadow": "颌下一层平整硬影，前发投影边缘清楚，围巾褶面为深绛红。",
+    "light": "午后偏金的主光来自画左，海面左侧反光，头发左缘为浅金色，背景柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "shot": {
+    "id": "S01",
+    "purpose": "两声脚步让她把注意力从海面移向来人。",
+    "layout": "同轴固定肩上近景，起始左侧脸，海平线在下三分之一。",
+    "start": "海边，她面朝画左静候，围巾飘向画右。",
+    "action": "先抬眼，回头找人，短发滞后，肩膀只转一点。",
+    "end": "她转向画右，瞪大眼睛，嘴唇还合着。",
+    "refs": {
+      "layout": {
+        "file": "inputs/profile.png",
+        "use": "固定头肩大小、左侧轮廓和海平线。"
+      },
+      "state": {
+        "file": "inputs/recognition.png",
+        "use": "双眼看向右边，红围巾和衣领仍在原位。"
+      }
+    },
+    "first": "inputs/profile.png",
+    "last": "inputs/recognition.png",
+    "frames": 90,
+    "use": [
+      0,
+      54
+    ],
+    "seed": 48126,
+    "lines": [],
+    "description": "Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. One uninterrupted fixed-camera close shot. The adult woman with a dark indigo bob waits in left profile, lips closed. Hearing two footsteps behind her she lifts her gaze sharply, then turns her head in one smooth brisk arc through frontal to look just past the camera on screen RIGHT. Her shoulders follow slightly. Her eyes widen as she recognizes someone. A beat of silent surprise. Her bob swings after her head stops and the loose red scarf flutters to screen right in the breeze. The glints on the water shimmer. Her face stays crisply drawn, no speaking, no cut.",
+    "soundscape": "Two soft footsteps on wooden boards to the right, light cloth movement, quiet distant surf. No dialogue or music.",
+    "key_review": "首张仅露左向单眼，鼻尖朝左。末张看向右，双眼可见。衣领在同一高度，围巾向右，海面左侧高光和右岬角对得上。",
+    "keys_ok": true,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "turbo",
+      "steps": 8
+    },
+    "animatic": {
+      "method": "首尾原画转面"
+    },
+    "correction": {
+      "parent": "v001",
+      "reason": "脚步后再回头，选清晰中间画替换 F18、22、26、30、36 的糊眼及其下一拍，保留发梢余势，提前切出。",
+      "windows": [
+        {
+          "range": [
+            8,
+            54
+          ],
+          "cells": [
+            [
+              8,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              16,
+              3
+            ],
+            [
+              20,
+              3
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              28,
+              2
+            ],
+            [
+              32,
+              2
+            ],
+            [
+              34,
+              2
+            ],
+            [
+              38,
+              3
+            ],
+            [
+              40,
+              3
+            ],
+            [
+              42,
+              3
+            ],
+            [
+              44,
+              3
+            ],
+            [
+              46,
+              3
+            ],
+            [
+              48,
+              3
+            ],
+            [
+              50,
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 3.75-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. One uninterrupted fixed-camera close shot. The adult woman with a dark indigo bob waits in left profile, lips closed. Hearing two footsteps behind her she lifts her gaze sharply, then turns her head in one smooth brisk arc through frontal to look just past the camera on screen RIGHT. Her shoulders follow slightly. Her eyes widen as she recognizes someone. A beat of silent surprise. Her bob swings after her head stops and the loose red scarf flutters to screen right in the breeze. The glints on the water shimmer. Her face stays crisply drawn, no speaking, no cut.\noverall_soundscape: Two soft footsteps on wooden boards to the right, light cloth movement, quiet distant surf. No dialogue or music.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/profile.png": "2b5d78ff02f650df603813f61b6ac9e37cc644cb9c0944638d42943827a4ed00",
+    "inputs/recognition.png": "e22f497db15f5f6eee4d04934928f3c71b71911ddc85c5d67cdba9ad1019b4b3",
+    "results/S01/v001/take.mp4": "609b158cf2c3d0a9138918ed91c2eb4cd5118a88fccf900636c8ce2e72eb9fa7",
+    "results/S01/v001/review.json": "90c10d38a1f31a3c13f137bdebdd35f2c38be3edb7fed7c1c5ffa5a9e7060e36"
+  }
+}

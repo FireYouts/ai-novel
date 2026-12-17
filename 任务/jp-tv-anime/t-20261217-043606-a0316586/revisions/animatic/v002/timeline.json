@@ -1,0 +1,144 @@
+{
+  "board_hash": "0639076e73d8199355f32f4457ef71df44e1f9e59f23b3f7e2dbf8768385469a",
+  "fps": 24,
+  "frames": 282,
+  "shots": [
+    {
+      "id": "S01",
+      "edit": [
+        0,
+        88
+      ],
+      "use": [
+        0,
+        88
+      ],
+      "mode": "FL2VA",
+      "method": "首尾原画转面",
+      "parts": [
+        {
+          "file": "inputs/profile.png",
+          "source": [
+            0,
+            45
+          ],
+          "kind": "hold",
+          "key": 0,
+          "edit": [
+            0,
+            45
+          ]
+        },
+        {
+          "file": "inputs/recognition.png",
+          "source": [
+            45,
+            88
+          ],
+          "kind": "hold",
+          "key": 89,
+          "edit": [
+            45,
+            88
+          ]
+        }
+      ],
+      "action": "先抬眼，回头找人，短发滞后，肩膀只转一点。",
+      "purpose": "两声脚步让她把注意力从海面移向来人。"
+    },
+    {
+      "id": "S02",
+      "edit": [
+        88,
+        211
+      ],
+      "use": [
+        0,
+        123
+      ],
+      "mode": "External",
+      "method": "H3 表演 + 口型作画",
+      "parts": [
+        {
+          "file": "inputs/spoken-clean.mp4",
+          "source": [
+            0,
+            123
+          ],
+          "kind": "video",
+          "edit": [
+            88,
+            211
+          ]
+        }
+      ],
+      "action": "先招呼，眼神短暂低落，停半拍，再说出担心，眼睛抬起来，嘴角放松。",
+      "purpose": "突然松一口气，原来她以为白等了。"
+    },
+    {
+      "id": "S03",
+      "edit": [
+        211,
+        282
+      ],
+      "use": [
+        0,
+        71
+      ],
+      "mode": "FL2VA",
+      "method": "单幅原画风中收势",
+      "parts": [
+        {
+          "file": "inputs/wide.png",
+          "source": [
+            0,
+            71
+          ],
+          "kind": "hold",
+          "key": 0,
+          "edit": [
+            211,
+            282
+          ]
+        }
+      ],
+      "action": "肩膀放松，风将头发向右掀起，红围巾从根部到末端依次起伏。",
+      "purpose": "话停后留一阵风，笑容延续下去。"
+    }
+  ],
+  "audio": [
+    {
+      "file": "inputs/sea/seaside.wav",
+      "frames": [
+        0,
+        282
+      ]
+    },
+    {
+      "file": "inputs/audio/phrase.wav",
+      "frames": [
+        88,
+        211
+      ]
+    }
+  ],
+  "sha256": {
+    "inputs/profile.png": "2b5d78ff02f650df603813f61b6ac9e37cc644cb9c0944638d42943827a4ed00",
+    "inputs/recognition.png": "e22f497db15f5f6eee4d04934928f3c71b71911ddc85c5d67cdba9ad1019b4b3",
+    "inputs/spoken-clean.mp4": "e412c85579e3b8502d5ee28474dd39c0efcf7e3ddc6c25f9b2fe30dd896f9e23",
+    "inputs/wide.png": "7646705a50b46c002053f600f6bdf644e12f64d501de655193ed185e4816b3be",
+    "inputs/sea/seaside.wav": "f533548eea8c4032b2d46b752967e6c59f24cf9d33764d5a20fa9702c2df1381",
+    "inputs/audio/phrase.wav": "c31544074a9d7d30f2f41c9983c616c32f6ca324c86e5eba38bf1440916f9ddb"
+  },
+  "media": {
+    "frames": 282,
+    "fps": 24,
+    "canvas": [
+      1024,
+      628
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "3f9e46dce2bd90050e0b050d581fa47c50d44bb239abeeacfe1c317afd727c66"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "临海栈桥上的成年女性，齐肩靛蓝短发、上深下亮的青色虹膜、米白翻领外套和单条朱红围巾。",
+    "line": "发边深紫收尖，肤线暖棕，眼线外粗内细，颊侧少量淡红斜线。",
+    "palette": "靛紫发、薄荷眼、暖白大衣，朱红围巾与青蓝海面构成冷暖对照。",
+    "shadow": "颌下一层平整硬影，前发投影边缘清楚，围巾褶面为深绛红。",
+    "light": "午后偏金的主光来自画左，海面左侧反光，头发左缘为浅金色，背景柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "shot": {
+    "id": "S03",
+    "purpose": "话停后留一阵风，笑容延续下去。",
+    "layout": "同侧中景，人物在左三分之一，海面和围巾占画右。",
+    "start": "她说完最后一个字，微笑着望向画右，海风吹向右方。",
+    "action": "肩膀放松，风将头发向右掀起，红围巾从根部到末端依次起伏。",
+    "end": "她笑着留在堤岸，发梢落回肩头，围巾还在风中。",
+    "refs": {
+      "layout": {
+        "file": "inputs/wide.png",
+        "use": "海面宽阔，露完整围巾自由端，风由左至右。"
+      },
+      "continuity": {
+        "file": "inputs/close.png",
+        "use": "眉眼、刘海分缝和午后光。"
+      }
+    },
+    "first": "inputs/wide.png",
+    "frames": 73,
+    "use": [
+      0,
+      71
+    ],
+    "seed": 95143,
+    "lines": [],
+    "description": "Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. One steady medium shot. A gust blows from screen LEFT to RIGHT. The young adult woman remains on the left, watching someone to the right, with a gentle closed-lip smile. She eases her shoulders and blinks. Her indigo bob lifts in the wind, locks streaming to the right. A traveling wave runs along her long vermilion scarf from the neck all the way to its free tip. The scarf ripples up higher and curls back down as the breeze fades, the hair ends bounce and settle. Her ivory lapel stirs. Sun glints dance on ocean waves. The rail and horizon remain fixed. Continuous animation, no speech.",
+    "soundscape": "A soft gust, light fabric flutter and sea waves, without speech or music.",
+    "key_review": "近景后切左三分位中景，眉眼方向未变。围巾从颈后伸至画右，风向和发梢一致，米色外套轮廓无切手。",
+    "keys_ok": true,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "turbo",
+      "steps": 8
+    },
+    "animatic": {
+      "method": "单幅原画风中收势"
+    },
+    "correction": {
+      "parent": "v001",
+      "reason": "闭眼的几帧有重影，布料尾部一瞬发虚，改用前后较清楚的原片画面，保留抬起和落下。",
+      "windows": [
+        {
+          "range": [
+            21,
+            45
+          ],
+          "cells": [
+            [
+              20,
+              2
+            ],
+            [
+              24,
+              3
+            ],
+            [
+              28,
+              4
+            ],
+            [
+              33,
+              3
+            ],
+            [
+              36,
+              3
+            ],
+            [
+              38,
+              3
+            ],
+            [
+              42,
+              4
+            ],
+            [
+              45,
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. One steady medium shot. A gust blows from screen LEFT to RIGHT. The young adult woman remains on the left, watching someone to the right, with a gentle closed-lip smile. She eases her shoulders and blinks. Her indigo bob lifts in the wind, locks streaming to the right. A traveling wave runs along her long vermilion scarf from the neck all the way to its free tip. The scarf ripples up higher and curls back down as the breeze fades, the hair ends bounce and settle. Her ivory lapel stirs. Sun glints dance on ocean waves. The rail and horizon remain fixed. Continuous animation, no speech.\noverall_soundscape: A soft gust, light fabric flutter and sea waves, without speech or music.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/wide.png": "7646705a50b46c002053f600f6bdf644e12f64d501de655193ed185e4816b3be",
+    "inputs/close.png": "885b1621971e7d45bb57194d85a32a71bedeb5f385d771046362971df5b02446",
+    "results/S03/v001/take.mp4": "73fce49b09f097f103aa3c5bea3a4e8a5a28577b54265873eaebfbdc8900c990",
+    "results/S03/v001/review.json": "10f19ab9d8c7a9a2df581a8a0287800174178c6200515c8355f5d5de76116b3f"
+  }
+}

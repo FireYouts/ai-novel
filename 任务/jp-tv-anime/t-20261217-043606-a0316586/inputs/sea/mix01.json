@@ -1,0 +1,32 @@
+{
+  "rate": 48000,
+  "fps": 24,
+  "frames": 248,
+  "turn": 29,
+  "gust": 208,
+  "footsteps_seconds": [
+    0.55,
+    0.9
+  ],
+  "breath_center": 49,
+  "breath_source": "S02 v002 [36,50)",
+  "speech_source": "inputs/audio/phrase.wav",
+  "voice_start_frame": 54,
+  "spoken_beats": [
+    [
+      69,
+      86
+    ],
+    [
+      103,
+      126
+    ],
+    [
+      135,
+      157
+    ]
+  ],
+  "samples": 496000,
+  "peak_dbfs": -2.6928474269288194,
+  "rms_dbfs": -24.092764512534938
+}

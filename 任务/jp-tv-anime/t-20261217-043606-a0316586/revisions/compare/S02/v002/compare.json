@@ -1,0 +1,151 @@
+{
+  "left": {
+    "source": "results/S02/v001/take.mp4",
+    "sha256": "315fdc78b03fba40b50ec45204afde40d22589e163142fa988b5a95c86dfb3ca",
+    "use": [
+      0,
+      123
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      123
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "双眼睁开望向右方。",
+        "heard": "有长音。"
+      },
+      {
+        "frame": 36,
+        "seen": "两眼闭上，唇合拢。",
+        "heard": "一阵轻微的风声。"
+      },
+      {
+        "frame": 60,
+        "seen": "眼睑抬起一半，嘴角翘起。",
+        "heard": "乐音还在，没有对白。"
+      },
+      {
+        "frame": 98,
+        "seen": "维持微笑。",
+        "heard": "听见一声气笑。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.138,
+      "peaks": [
+        {
+          "frame": 103,
+          "delta": 6.403
+        },
+        {
+          "frame": 107,
+          "delta": 5.297
+        },
+        {
+          "frame": 77,
+          "delta": 5.126
+        },
+        {
+          "frame": 81,
+          "delta": 4.809
+        },
+        {
+          "frame": 111,
+          "delta": 4.808
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S02/v003/take.mp4",
+    "sha256": "45e64019db88ec9d7061701068a457277581dac3e0d71ef99122065d2e388de4",
+    "use": [
+      0,
+      123
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      123
+    ],
+    "audio_track": 2,
+    "evidence": [
+      {
+        "frame": 12,
+        "seen": "睁眼，未开口。",
+        "heard": "安静。"
+      },
+      {
+        "frame": 24,
+        "seen": "嘴收窄，仍有齿线。",
+        "heard": "第一句。"
+      },
+      {
+        "frame": 36,
+        "seen": "眼闭上，唇线合拢。",
+        "heard": "短暂停顿。"
+      },
+      {
+        "frame": 60,
+        "seen": "眼睑上提，嘴形改变。",
+        "heard": "我还以为。"
+      },
+      {
+        "frame": 93,
+        "seen": "张开较大，嘴角上扬。",
+        "heard": "你不来了。"
+      },
+      {
+        "frame": 108,
+        "seen": "闭口微笑。",
+        "heard": "尾音已落。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.075,
+      "peaks": [
+        {
+          "frame": 103,
+          "delta": 6.322
+        },
+        {
+          "frame": 107,
+          "delta": 5.12
+        },
+        {
+          "frame": 77,
+          "delta": 4.911
+        },
+        {
+          "frame": 81,
+          "delta": 4.743
+        },
+        {
+          "frame": 32,
+          "delta": 4.721
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 123,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "09b37b914e9bc760e428454cd7f47f676d2d3a02d733b9291405123ab4541bd2"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "哪一版先读懂动作？写下前后证据、改善、退步与保留项。两版均可退修。"
+}

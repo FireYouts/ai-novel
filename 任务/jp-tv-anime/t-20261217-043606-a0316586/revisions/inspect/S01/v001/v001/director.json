@@ -1,0 +1,108 @@
+{
+  "source": "results/S01/v001/take.mp4",
+  "media": {
+    "frames": 90,
+    "fps": 24,
+    "canvas": [
+      1024,
+      576
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "609b158cf2c3d0a9138918ed91c2eb4cd5118a88fccf900636c8ce2e72eb9fa7"
+  },
+  "use": [
+    0,
+    88
+  ],
+  "review": "results/S01/v001/review.json",
+  "basis": "results/S01/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物的形状与原画是否相符？预演模型不能判断的部分请标明。",
+    "动作 · 重心和接触顺序是否成立？起势、受力与收势各发生在哪几帧？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 视线、轴线、构图及光向与相邻镜头是否连续？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S01",
+    "purpose": "两声脚步让她把注意力从海面移向来人。",
+    "layout": "同轴固定肩上近景，起始左侧脸，海平线在下三分之一。",
+    "start": "海边，她面朝画左静候，围巾飘向画右。",
+    "action": "先抬眼，回头找人，短发滞后，肩膀只转一点。",
+    "end": "她转向画右，瞪大眼睛，嘴唇还合着。",
+    "refs": {
+      "layout": {
+        "file": "inputs/profile.png",
+        "use": "固定头肩大小、左侧轮廓和海平线。"
+      },
+      "state": {
+        "file": "inputs/recognition.png",
+        "use": "双眼看向右边，红围巾和衣领仍在原位。"
+      }
+    },
+    "first": "inputs/profile.png",
+    "last": "inputs/recognition.png",
+    "frames": 90,
+    "use": [
+      0,
+      88
+    ],
+    "seed": 48126,
+    "lines": [],
+    "description": "Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. One uninterrupted fixed-camera close shot. The adult woman with a dark indigo bob waits in left profile, lips closed. Hearing two footsteps behind her she lifts her gaze sharply, then turns her head in one smooth brisk arc through frontal to look just past the camera on screen RIGHT. Her shoulders follow slightly. Her eyes widen as she recognizes someone. A beat of silent surprise. Her bob swings after her head stops and the loose red scarf flutters to screen right in the breeze. The glints on the water shimmer. Her face stays crisply drawn, no speaking, no cut.",
+    "soundscape": "Two soft footsteps on wooden boards to the right, light cloth movement, quiet distant surf. No dialogue or music.",
+    "key_review": "首张仅露左向单眼，鼻尖朝左。末张看向右，双眼可见。衣领在同一高度，围巾向右，海面左侧高光和右岬角对得上。",
+    "keys_ok": true,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "turbo",
+      "steps": 8
+    },
+    "animatic": {
+      "method": "首尾原画转面"
+    }
+  },
+  "look": {
+    "model": "临海栈桥上的成年女性，齐肩靛蓝短发、上深下亮的青色虹膜、米白翻领外套和单条朱红围巾。",
+    "line": "发边深紫收尖，肤线暖棕，眼线外粗内细，颊侧少量淡红斜线。",
+    "palette": "靛紫发、薄荷眼、暖白大衣，朱红围巾与青蓝海面构成冷暖对照。",
+    "shadow": "颌下一层平整硬影，前发投影边缘清楚，围巾褶面为深绛红。",
+    "light": "午后偏金的主光来自画左，海面左侧反光，头发左缘为浅金色，背景柔焦。"
+  },
+  "diagnostic": {
+    "mean_delta": 2.331,
+    "peaks": [
+      {
+        "frame": 28,
+        "delta": 9.472
+      },
+      {
+        "frame": 30,
+        "delta": 8.088
+      },
+      {
+        "frame": 60,
+        "delta": 6.53
+      },
+      {
+        "frame": 50,
+        "delta": 6.369
+      },
+      {
+        "frame": 22,
+        "delta": 5.733
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "engine": "bilibili IndexTTS 2",
+  "device": "cpu",
+  "voice": "Microsoft Huihui Desktop",
+  "prompt_text": "海风有点凉，不过，今天的晚霞真美。你也过来看一看吧。",
+  "prompt": {
+    "sha256": "e37be22499fbb37a256974c61deabfca76d8c4d95ee31112d6ca3c0f6f429c8d",
+    "rate": 22050,
+    "samples": 167953,
+    "seconds": 7.616916099773243
+  },
+  "request": {
+    "text": "你来啦。我还以为，你不来了。",
+    "seed": 1270,
+    "emotion": [
+      0.24,
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.4
+    ],
+    "speed": 1.0
+  },
+  "check_only": false,
+  "output": {
+    "sha256": "7d8f2e5886f55ead0dc8c4ad237bd11c2216e9b299d8a6371612f128c2be833b",
+    "rate": 22050,
+    "samples": 66048,
+    "seconds": 2.995374149659864
+  },
+  "notice": "该衍生品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不背书、不担保、不承担责任。",
+  "license": "LICENSE-IndexTTS2.txt"
+}

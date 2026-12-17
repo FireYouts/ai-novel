@@ -1,0 +1,77 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "临海栈桥上的成年女性，齐肩靛蓝短发、上深下亮的青色虹膜、米白翻领外套和单条朱红围巾。",
+    "line": "发边深紫收尖，肤线暖棕，眼线外粗内细，颊侧少量淡红斜线。",
+    "palette": "靛紫发、薄荷眼、暖白大衣，朱红围巾与青蓝海面构成冷暖对照。",
+    "shadow": "颌下一层平整硬影，前发投影边缘清楚，围巾褶面为深绛红。",
+    "light": "午后偏金的主光来自画左，海面左侧反光，头发左缘为浅金色，背景柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "shot": {
+    "id": "S02",
+    "purpose": "突然松一口气，原来她以为白等了。",
+    "layout": "保持同轴，切进脸部特写，双眼和口部都在画内。",
+    "start": "她转向画右，瞪大眼睛，嘴唇还合着。",
+    "action": "先招呼，眼神短暂低落，停半拍，再说出担心，眼睛抬起来，嘴角放松。",
+    "end": "她说完最后一个字，微笑着望向画右，海风吹向右方。",
+    "refs": {
+      "identity": {
+        "file": "inputs/close.png",
+        "use": "保留虹膜下部青绿弧、眉尾和鼻下短线。"
+      },
+      "continuity": {
+        "file": "inputs/recognition.png",
+        "use": "接住刚回头的视线和左侧发丝轮廓光。"
+      }
+    },
+    "frames": 124,
+    "use": [
+      0,
+      123
+    ],
+    "lines": [
+      {
+        "speaker": "她（画内）",
+        "text": "你来啦。",
+        "frames": [
+          14,
+          32
+        ]
+      },
+      {
+        "speaker": "她（画内）",
+        "text": "我还以为，你不来了。",
+        "frames": [
+          49,
+          104
+        ]
+      }
+    ],
+    "description": "以 S02 v001 动画保留眼神、脸部朝向和衣发，按停顿和音节单独重画开口、齿线、舌面和下唇。",
+    "soundscape": "本机 IndexTTS 2 合成普通话，经分句重排，最终另加海风。",
+    "key_review": "核过特写和上一镜尾图，眼线右高左低，虹膜深蓝到青绿，左侧金边，红围巾在画底。双眼与下唇均留在画内。 复看试制版，眼睑压下时两句话之间正好闭口，换用柔和过渡的口部上色。",
+    "keys_ok": true,
+    "engine": {
+      "mode": "External"
+    },
+    "animatic": {
+      "method": "H3 表演 + 口型作画",
+      "file": "inputs/spoken-clean.mp4"
+    },
+    "source": "inputs/spoken-clean.mp4"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/close.png": "885b1621971e7d45bb57194d85a32a71bedeb5f385d771046362971df5b02446",
+    "inputs/recognition.png": "e22f497db15f5f6eee4d04934928f3c71b71911ddc85c5d67cdba9ad1019b4b3",
+    "inputs/spoken-clean.mp4": "e412c85579e3b8502d5ee28474dd39c0efcf7e3ddc6c25f9b2fe30dd896f9e23"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

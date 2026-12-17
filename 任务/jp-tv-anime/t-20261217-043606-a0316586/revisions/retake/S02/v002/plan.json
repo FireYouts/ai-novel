@@ -1,0 +1,83 @@
+{
+  "id": "S02",
+  "parent": "v002",
+  "parent_sha256": "e4183a79ca89d0609675f5bdc95f6dfd855dca16b84a8e999e03ad7ac9d1f7c4",
+  "parent_input": "a0c7d3df20fc17a46bc9d9aad16a424316c3f24780766422ea5b2a0331b20a20",
+  "parent_review": {
+    "sha256": "e4183a79ca89d0609675f5bdc95f6dfd855dca16b84a8e999e03ad7ac9d1f7c4",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "靛色发束左右扬起，瞳孔形状稳定。",
+      "line_shadow": "前发过眉，逆光金边跟着发束，脸上留白。",
+      "acting": "转为张嘴笑的过程比上一版积极，但缺少句间反应。",
+      "contact": "F40–72 张嘴姿势维持太久，后面没有对应音节的闭口动作。",
+      "space": "固定特写，和上一版同一机位。",
+      "speech": "F94–103 只有近似两音节的女声，整句缺失。",
+      "sound": "前半可听轻呼吸。"
+    },
+    "evidence": [
+      {
+        "frame": 16,
+        "seen": "还在合嘴。",
+        "heard": "底噪轻。"
+      },
+      {
+        "frame": 44,
+        "seen": "张开小口。",
+        "heard": "轻吸气。"
+      },
+      {
+        "frame": 72,
+        "seen": "仍是张口。",
+        "heard": "无完整言语。"
+      },
+      {
+        "frame": 98,
+        "seen": "眼睛睁圆，露齿微笑。",
+        "heard": "含混的女声短音。"
+      }
+    ],
+    "repair": "两次都没说全。保留 v001 的眼神和风动，用独立普通话和按音节排的口部动画替换对白。",
+    "use": [
+      0,
+      123
+    ],
+    "coverage": "按每秒三帧带声看完全段，F92–105 单独逐帧看口型，增益复听。"
+  },
+  "purpose": "repair",
+  "change": "转用 v001 眼神和发束动画，按普通话重画口部，改用独立声音",
+  "keep": "人物、机位、画幅、片长和台词",
+  "changed": {
+    "first": {
+      "before": "885b1621971e7d45bb57194d85a32a71bedeb5f385d771046362971df5b02446",
+      "after": null
+    },
+    "mode": {
+      "before": "FL2VA",
+      "after": "External"
+    },
+    "prompt": {
+      "before": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] A young woman speaks directly to the person in front of her in Mandarin. Japanese 2D cel-shaded anime. Close shot of her face as she opens her mouth and says clearly, <d>[Woman]你来啦。</d> She pauses briefly, then continues speaking in a gentle, slightly trembling voice, <d>[Woman]我还以为，你不来了。</d> Her lips move with each spoken word, then close as her eyes soften into a smile. The breeze lifts strands of her dark bob. Static camera.\noverall_soundscape: Clear foreground Mandarin dialogue spoken by one young adult woman, warm, tender, relieved. The voice dominates. Quiet coastal air behind her.\nnon_diegetic_music: N/A",
+      "after": null
+    },
+    "sampler": {
+      "before": "turbo",
+      "after": null
+    },
+    "seed": {
+      "before": 666193,
+      "after": null
+    },
+    "source": {
+      "before": null,
+      "after": "e412c85579e3b8502d5ee28474dd39c0efcf7e3ddc6c25f9b2fe30dd896f9e23"
+    },
+    "steps": {
+      "before": 8,
+      "after": null
+    }
+  },
+  "input_hash": "cfc01504d1c13aa318a129be6849be4d0a8526e83faee8096589c7bf4bbd5a06"
+}

@@ -1,0 +1,45 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "version": "v002",
+      "use": [
+        0,
+        54
+      ],
+      "input_hash": "cdfdba99d199fe949f43beecd8c9b825c0b06d129b6f68c7db6b67b734084f21",
+      "sha256": "3af4959d039fbd9ba09f77e705678f6cb1f8c8e792d7f44f265648615812b7a8",
+      "review_hash": "3e3d01ccdad852f230774906edc1179278326b788bb3fb418285ce2f4eb79462"
+    },
+    {
+      "id": "S02",
+      "version": "v003",
+      "use": [
+        0,
+        123
+      ],
+      "input_hash": "cfc01504d1c13aa318a129be6849be4d0a8526e83faee8096589c7bf4bbd5a06",
+      "sha256": "45e64019db88ec9d7061701068a457277581dac3e0d71ef99122065d2e388de4",
+      "review_hash": "75dcaa12e40a3f27760b32492ccf8c049c256dd028fea9ea7999a6d42ed45bd6"
+    },
+    {
+      "id": "S03",
+      "version": "v002",
+      "use": [
+        0,
+        71
+      ],
+      "input_hash": "b5d3b159ebcc60a4fa0bb13314e213f3439e736180fd0f4b98c5712b122ec112",
+      "sha256": "4d2d45a26ae94025b3e74f1ac9af59ac8def47fda2d627a292885e1ede0efdb7",
+      "review_hash": "178fc1ec80d74cbeaf4581568c40a274c1e271f773b2723d3c6a4011bce23b50"
+    }
+  ],
+  "board_hash": "f4377ac9f30a243c8784f143d445f67757f42f5f0d89ae695a7801e02df0181a",
+  "mix": {
+    "file": "inputs/sea/mix01.wav",
+    "mode": "replace",
+    "source": "海浪、脚步、衣料由 drafts/seaside.py 合成。用 S02 第二次样片的吸气和本机 IndexTTS 2 合成的普通话按帧混音。",
+    "sha256": "37c54961e3eafc77408405b430ebcddaf604d256207affda82a0b75aedd3f421"
+  },
+  "frames": 248
+}

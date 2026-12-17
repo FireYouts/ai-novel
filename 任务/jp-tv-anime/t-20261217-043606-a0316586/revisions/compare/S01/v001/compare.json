@@ -1,0 +1,141 @@
+{
+  "left": {
+    "source": "results/S01/v001/take.mp4",
+    "sha256": "609b158cf2c3d0a9138918ed91c2eb4cd5118a88fccf900636c8ce2e72eb9fa7",
+    "use": [
+      0,
+      88
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      54
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 12,
+        "seen": "望向海面。",
+        "heard": "轻底噪。"
+      },
+      {
+        "frame": 20,
+        "seen": "闭眼。",
+        "heard": "没有说话。"
+      },
+      {
+        "frame": 30,
+        "seen": "中间姿势眼线发糊。",
+        "heard": "轻微噪声。"
+      },
+      {
+        "frame": 42,
+        "seen": "头已经转到右方，发尾随后才动。",
+        "heard": "擦碰。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.426,
+      "peaks": [
+        {
+          "frame": 28,
+          "delta": 9.472
+        },
+        {
+          "frame": 30,
+          "delta": 8.088
+        },
+        {
+          "frame": 50,
+          "delta": 6.369
+        },
+        {
+          "frame": 22,
+          "delta": 5.733
+        },
+        {
+          "frame": 26,
+          "delta": 5.389
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S01/v002/take.mp4",
+    "sha256": "3af4959d039fbd9ba09f77e705678f6cb1f8c8e792d7f44f265648615812b7a8",
+    "use": [
+      0,
+      54
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      54
+    ],
+    "audio_track": 2,
+    "evidence": [
+      {
+        "frame": 12,
+        "seen": "肩膀还面向左，脸为侧影。",
+        "heard": "低噪。"
+      },
+      {
+        "frame": 24,
+        "seen": "先闭眼。",
+        "heard": "低噪。"
+      },
+      {
+        "frame": 28,
+        "seen": "脸经过正面，双眼外形可辨。",
+        "heard": "很轻的风声。"
+      },
+      {
+        "frame": 48,
+        "seen": "视线稳定，头发翻起。",
+        "heard": "听到摩擦声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.799,
+      "peaks": [
+        {
+          "frame": 28,
+          "delta": 11.276
+        },
+        {
+          "frame": 30,
+          "delta": 10.009
+        },
+        {
+          "frame": 26,
+          "delta": 7.681
+        },
+        {
+          "frame": 23,
+          "delta": 6.737
+        },
+        {
+          "frame": 52,
+          "delta": 6.603
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 54,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "dbf4c80579d558e273e5268fe87ee06435a3ccba334ae53a3b5a4971406a7d88"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "哪一版先读懂动作？写下前后证据、改善、退步与保留项。两版均可退修。"
+}

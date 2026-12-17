@@ -22,7 +22,13 @@ def sources(root, item):
     folder = f"results/{sid}/{version}"
     render = tv.READ(tv.asset(root, f"{folder}/render.json"))
     start, end = item["use"]
-    count = render["frames"]
+    if render.get("mode") == "External":
+        # V3 imports record the source in render.json and the decoded take in media.json.
+        count = tv.READ(tv.asset(root, f"{folder}/media.json"))["frames"]
+        tv.require("frames" not in render or render["frames"] == count,
+                   f"{folder} 导入帧数与实测不符")
+    else:
+        count = render["frames"]
     tv.require(type(start) is type(end) is type(count) is int and 0 <= start < end <= count,
                f"{folder} 选段越界")
     if "exposures" not in render:

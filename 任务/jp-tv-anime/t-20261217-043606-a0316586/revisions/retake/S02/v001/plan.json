@@ -1,0 +1,59 @@
+{
+  "id": "S02",
+  "parent": "v001",
+  "parent_sha256": "315fdc78b03fba40b50ec45204afde40d22589e163142fa988b5a95c86dfb3ca",
+  "parent_input": "d42a5233d713ecc7de7d39bea2c26c5421d76dc971fd37515b5ab43ff6e67592",
+  "parent_review": {
+    "sha256": "315fdc78b03fba40b50ec45204afde40d22589e163142fa988b5a95c86dfb3ca",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "靛发、虹膜两级高光和围巾未换形。",
+      "line_shadow": "发束左侧金边基本平稳，F96 后颊红变深。",
+      "acting": "先睁眼看人，F32–55 闭眼，F60 再睁眼带笑，情绪成立但缺少说话。",
+      "contact": "侧发随风飘，左侧鬓角与脸部轮廓保持，嘴形只从抿嘴变成微笑。",
+      "space": "同轴特写，面部在画内，眼线右高。",
+      "speech": "没有听到两个句子，末段有气音。",
+      "sound": "弱持续乐音和呼吸，原声电平很低。"
+    },
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "双眼睁开望向右方。",
+        "heard": "有长音。"
+      },
+      {
+        "frame": 36,
+        "seen": "两眼闭上，唇合拢。",
+        "heard": "一阵轻微的风声。"
+      },
+      {
+        "frame": 60,
+        "seen": "眼睑抬起一半，嘴角翘起。",
+        "heard": "乐音还在，没有对白。"
+      },
+      {
+        "frame": 98,
+        "seen": "维持微笑。",
+        "heard": "听见一声气笑。"
+      }
+    ],
+    "repair": "让说话成为画面与声音的第一任务，简化提示，保留相同特写、种子、台词、分辨率和步数。",
+    "use": [
+      0,
+      123
+    ],
+    "coverage": "视频理解全段每秒四帧带声，眼睑 F28–36 与 F55–63 逐帧，唇部每六帧观察，原声另增益 23 dB 实听。"
+  },
+  "purpose": "repair",
+  "change": "把双句普通话说话改为唯一核心表演，简化文字和声音指令",
+  "keep": "原画、台词、种子、画幅、步数、时长与选段不变",
+  "changed": {
+    "prompt": {
+      "before": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. A single locked close-up, the same adult woman is the only speaker. Holding the gaze of someone just off screen right she blinks in recognition and her lips part. In a soft, warm young female Mandarin voice, a little out of breath, she greets them <d>[young woman, relieved]你来啦。</d> She briefly lowers her eyes during a quiet pause. She confesses very gently <d>[young woman, tenderly]我还以为，你不来了。</d> Clear small distinct mouth shapes in sync with the spoken syllables. She looks back up, lips close into a soft relieved smile. Fine side locks of indigo hair sway in the breeze. Maintain her turquoise irises and subtle blush. Unbroken shot, clean text-free frame.\noverall_soundscape: One clear natural soft female voice speaking Mandarin Chinese close to the microphone. Very faint air behind her, no music.\nnon_diegetic_music: N/A",
+      "after": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] A young woman speaks directly to the person in front of her in Mandarin. Japanese 2D cel-shaded anime. Close shot of her face as she opens her mouth and says clearly, <d>[Woman]你来啦。</d> She pauses briefly, then continues speaking in a gentle, slightly trembling voice, <d>[Woman]我还以为，你不来了。</d> Her lips move with each spoken word, then close as her eyes soften into a smile. The breeze lifts strands of her dark bob. Static camera.\noverall_soundscape: Clear foreground Mandarin dialogue spoken by one young adult woman, warm, tender, relieved. The voice dominates. Quiet coastal air behind her.\nnon_diegetic_music: N/A"
+    }
+  },
+  "input_hash": "a0c7d3df20fc17a46bc9d9aad16a424316c3f24780766422ea5b2a0331b20a20"
+}

@@ -1,0 +1,246 @@
+{
+  "schema": "tv-cel/2",
+  "title": "风从海上来",
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "临海栈桥上的成年女性，齐肩靛蓝短发、上深下亮的青色虹膜、米白翻领外套和单条朱红围巾。",
+    "line": "发边深紫收尖，肤线暖棕，眼线外粗内细，颊侧少量淡红斜线。",
+    "palette": "靛紫发、薄荷眼、暖白大衣，朱红围巾与青蓝海面构成冷暖对照。",
+    "shadow": "颌下一层平整硬影，前发投影边缘清楚，围巾褶面为深绛红。",
+    "light": "午后偏金的主光来自画左，海面左侧反光，头发左缘为浅金色，背景柔焦。"
+  },
+  "canvas": [
+    1024,
+    576
+  ],
+  "pilot": "S02",
+  "edit_frames": 248,
+  "animatic_audio": [
+    {
+      "file": "inputs/sea/mix01.wav",
+      "frames": [
+        0,
+        248
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "两声脚步让她把注意力从海面移向来人。",
+      "layout": "同轴固定肩上近景，起始左侧脸，海平线在下三分之一。",
+      "start": "海边，她面朝画左静候，围巾飘向画右。",
+      "action": "先抬眼，回头找人，短发滞后，肩膀只转一点。",
+      "end": "她转向画右，瞪大眼睛，嘴唇还合着。",
+      "refs": {
+        "layout": {
+          "file": "inputs/profile.png",
+          "use": "固定头肩大小、左侧轮廓和海平线。"
+        },
+        "state": {
+          "file": "inputs/recognition.png",
+          "use": "双眼看向右边，红围巾和衣领仍在原位。"
+        }
+      },
+      "first": "inputs/profile.png",
+      "last": "inputs/recognition.png",
+      "frames": 90,
+      "use": [
+        0,
+        54
+      ],
+      "seed": 48126,
+      "lines": [],
+      "description": "Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. One uninterrupted fixed-camera close shot. The adult woman with a dark indigo bob waits in left profile, lips closed. Hearing two footsteps behind her she lifts her gaze sharply, then turns her head in one smooth brisk arc through frontal to look just past the camera on screen RIGHT. Her shoulders follow slightly. Her eyes widen as she recognizes someone. A beat of silent surprise. Her bob swings after her head stops and the loose red scarf flutters to screen right in the breeze. The glints on the water shimmer. Her face stays crisply drawn, no speaking, no cut.",
+      "soundscape": "Two soft footsteps on wooden boards to the right, light cloth movement, quiet distant surf. No dialogue or music.",
+      "key_review": "首张仅露左向单眼，鼻尖朝左。末张看向右，双眼可见。衣领在同一高度，围巾向右，海面左侧高光和右岬角对得上。",
+      "keys_ok": true,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 8
+      },
+      "animatic": {
+        "method": "首尾原画转面"
+      },
+      "correction": {
+        "parent": "v001",
+        "reason": "脚步后再回头，选清晰中间画替换 F18、22、26、30、36 的糊眼及其下一拍，保留发梢余势，提前切出。",
+        "windows": [
+          {
+            "range": [
+              8,
+              54
+            ],
+            "cells": [
+              [
+                8,
+                3
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                14,
+                3
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                20,
+                3
+              ],
+              [
+                24,
+                2
+              ],
+              [
+                28,
+                2
+              ],
+              [
+                32,
+                2
+              ],
+              [
+                34,
+                2
+              ],
+              [
+                38,
+                3
+              ],
+              [
+                40,
+                3
+              ],
+              [
+                42,
+                3
+              ],
+              [
+                44,
+                3
+              ],
+              [
+                46,
+                3
+              ],
+              [
+                48,
+                3
+              ],
+              [
+                50,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "purpose": "突然松一口气，原来她以为白等了。",
+      "layout": "保持同轴，切进脸部特写，双眼和口部都在画内。",
+      "start": "她转向画右，瞪大眼睛，嘴唇还合着。",
+      "action": "先招呼，眼神短暂低落，停半拍，再说出担心，眼睛抬起来，嘴角放松。",
+      "end": "她说完最后一个字，微笑着望向画右，海风吹向右方。",
+      "refs": {
+        "identity": {
+          "file": "inputs/close.png",
+          "use": "保留虹膜下部青绿弧、眉尾和鼻下短线。"
+        },
+        "continuity": {
+          "file": "inputs/recognition.png",
+          "use": "接住刚回头的视线和左侧发丝轮廓光。"
+        }
+      },
+      "frames": 124,
+      "use": [
+        0,
+        123
+      ],
+      "lines": [
+        {
+          "speaker": "她（画内）",
+          "text": "你来啦。",
+          "frames": [
+            14,
+            32
+          ]
+        },
+        {
+          "speaker": "她（画内）",
+          "text": "我还以为，你不来了。",
+          "frames": [
+            49,
+            104
+          ]
+        }
+      ],
+      "description": "以 S02 v001 动画保留眼神、脸部朝向和衣发，按停顿和音节单独重画开口、齿线、舌面和下唇。",
+      "soundscape": "本机 IndexTTS 2 合成普通话，经分句重排，最终另加海风。",
+      "key_review": "核过特写和上一镜尾图，眼线右高左低，虹膜深蓝到青绿，左侧金边，红围巾在画底。双眼与下唇均留在画内。 复看试制版，眼睑压下时两句话之间正好闭口，换用柔和过渡的口部上色。",
+      "keys_ok": true,
+      "engine": {
+        "mode": "External"
+      },
+      "animatic": {
+        "method": "H3 表演 + 口型作画",
+        "file": "inputs/spoken-clean.mp4"
+      },
+      "source": "inputs/spoken-clean.mp4"
+    },
+    {
+      "id": "S03",
+      "purpose": "话停后留一阵风，笑容延续下去。",
+      "layout": "同侧中景，人物在左三分之一，海面和围巾占画右。",
+      "start": "她说完最后一个字，微笑着望向画右，海风吹向右方。",
+      "action": "肩膀放松，风将头发向右掀起，红围巾从根部到末端依次起伏。",
+      "end": "她笑着留在堤岸，发梢落回肩头，围巾还在风中。",
+      "refs": {
+        "layout": {
+          "file": "inputs/wide.png",
+          "use": "海面宽阔，露完整围巾自由端，风由左至右。"
+        },
+        "continuity": {
+          "file": "inputs/close.png",
+          "use": "眉眼、刘海分缝和午后光。"
+        }
+      },
+      "first": "inputs/wide.png",
+      "frames": 73,
+      "use": [
+        0,
+        71
+      ],
+      "seed": 95143,
+      "lines": [],
+      "description": "Contemporary hand-drawn Japanese 2D TV anime, elegant tapered chromatic linework, crisp cel-shaded animation. One steady medium shot. A gust blows from screen LEFT to RIGHT. The young adult woman remains on the left, watching someone to the right, with a gentle closed-lip smile. She eases her shoulders and blinks. Her indigo bob lifts in the wind, locks streaming to the right. A traveling wave runs along her long vermilion scarf from the neck all the way to its free tip. The scarf ripples up higher and curls back down as the breeze fades, the hair ends bounce and settle. Her ivory lapel stirs. Sun glints dance on ocean waves. The rail and horizon remain fixed. Continuous animation, no speech.",
+      "soundscape": "A soft gust, light fabric flutter and sea waves, without speech or music.",
+      "key_review": "近景后切左三分位中景，眉眼方向未变。围巾从颈后伸至画右，风向和发梢一致，米色外套轮廓无切手。",
+      "keys_ok": true,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "turbo",
+        "steps": 8
+      },
+      "animatic": {
+        "method": "单幅原画风中收势"
+      }
+    }
+  ],
+  "mix": {
+    "file": "inputs/sea/mix01.wav",
+    "mode": "replace",
+    "source": "海浪、脚步、衣料由 drafts/seaside.py 合成。用 S02 第二次样片的吸气和本机 IndexTTS 2 合成的普通话按帧混音。"
+  }
+}

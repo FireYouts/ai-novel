@@ -26,6 +26,19 @@ class MotionTests(unittest.TestCase):
                                       longest_hold=2, film_range=[10, 12]))
         self.assertEqual(motion.holds([0])["repeats"], 0)
 
+    def test_external_take_uses_archived_media_frame_count(self):
+        row = dict(id="S02", version="v003", use=[1, 4])
+        folder = "results/S02/v003"
+        self.write(f"{folder}/render.json", dict(mode="External", source="inputs/voice.mp4"))
+        self.write(f"{folder}/media.json", dict(frames=4))
+        self.assertEqual(motion.sources(self.root, row),
+                         [("frame", folder, n) for n in (1, 2, 3)])
+        with self.assertRaisesRegex(ValueError, "选段越界"):
+            motion.sources(self.root, dict(row, use=[0, 5]))
+        self.write(f"{folder}/render.json", dict(mode="External", frames=6))
+        with self.assertRaisesRegex(ValueError, "导入帧数与实测不符"):
+            motion.sources(self.root, row)
+
     def test_motion_repairs_have_subframe_identity(self):
         row = dict(id="S01", version="v003", use=[0, 5])
         self.write("results/S01/v003/render.json", dict(mode="motion_repair", frames=5,
