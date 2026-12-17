@@ -8,9 +8,9 @@ import sys
 from pathlib import Path
 
 if __package__:
-    from . import tv_anime as tv
+    from . import tv_anime as tv, tv_anime_digest as digest
 else:
-    import tv_anime as tv
+    import tv_anime as tv, tv_anime_digest as digest
 
 
 def versions(root, sid):
@@ -271,12 +271,14 @@ def next_steps(root, board):
     return result
 
 
-def main():
+def main(*, cli=False):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
     for cmd in ("next", "pack", "compare", "retake"):
         p = commands.add_parser(cmd)
         p.add_argument("task")
+        if cmd != "pack":
+            digest.add_options(p)
         if cmd != "next":
             p.add_argument("target", help="镜号，pack 和 compare 也接受 film")
             p.add_argument("version")
@@ -291,6 +293,15 @@ def main():
             p.add_argument("--run", action="store_true", help="实际执行一次本机推理，默认只展示改动")
     args = parser.parse_args()
     root = tv.project(args.task)
+    brief = (cli and args.action != "pack" and not getattr(args, "run", False)
+             and digest.compact(root, args.review_output))
+    result = dispatch(root, args)
+    if cli:
+        digest.emit(args.action, result, brief)
+    return result
+
+
+def dispatch(root, args):
     if args.action == "pack":
         return pack(root, args.target, args.version, args.focus)
     if args.action == "compare":
@@ -332,6 +343,6 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
     try:
-        tv.tasks.emit(main())
+        main(cli=True)
     except (OSError, LookupError, TypeError, ValueError, RuntimeError, subprocess.CalledProcessError) as error:
         sys.exit(f"TV director: {error}")

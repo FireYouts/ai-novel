@@ -13,8 +13,10 @@ from pathlib import Path
 
 if __package__:
     from . import tv_anime as tv, tv_anime_enhance as enhance, tv_anime_ink as ink, tv_anime_patch as patch
+    from . import tv_anime_digest as digest
 else:
     import tv_anime as tv, tv_anime_enhance as enhance, tv_anime_ink as ink, tv_anime_patch as patch
+    import tv_anime_digest as digest
 
 
 def geometry():
@@ -513,6 +515,8 @@ def main():
     for name in ("plan", "prepare", "draw", "compose"):
         sub = commands.add_parser(name)
         sub.add_argument("task")
+        if name == "plan":
+            digest.add_options(sub)
         if name in ("draw", "compose"):
             sub.add_argument("version")
         if name == "draw":
@@ -539,7 +543,8 @@ def main():
             result = dict(sheets=draw(root, board, args.version, args.group))
         else:
             result = dict(film=(compose(root, board, args.version)/"film.mp4").relative_to(root).as_posix())
-    tv.tasks.emit(result)
+    brief = args.command == "plan" and digest.compact(root, args.review_output)
+    digest.emit(args.command, result, brief)
     return 0
 
 

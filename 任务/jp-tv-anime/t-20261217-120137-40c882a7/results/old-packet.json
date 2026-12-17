@@ -1,0 +1,929 @@
+{
+  "timing": {
+    "shot": "S01",
+    "original": "t-20261217-073721-905dc0a3/exports/v001/film.mp4",
+    "sha256": "559764ce1d40a31e5182659669d5df68071aa306f02139502f651e83f9393a34",
+    "yuv420p_sha256": "4aff21b75f42ef1c33ba677f2c4907d69791891085aa7071ee417d3f1bdacba8",
+    "frames": 54,
+    "fps": 24,
+    "duration": 2.25,
+    "exposures": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      8,
+      10,
+      10,
+      10,
+      12,
+      12,
+      14,
+      14,
+      16,
+      16,
+      18,
+      18,
+      20,
+      20,
+      22,
+      24,
+      26,
+      28,
+      28,
+      30,
+      32,
+      32,
+      34,
+      34,
+      36,
+      36,
+      38,
+      38,
+      38,
+      40,
+      40,
+      40,
+      42,
+      42,
+      42,
+      44,
+      44,
+      44,
+      48,
+      48,
+      48,
+      50,
+      50,
+      50
+    ],
+    "holds": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      28,
+      31,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      52,
+      53
+    ]
+  },
+  "render": {
+    "source": "inputs/source.mp4",
+    "input_sha256": "922aca7ebbe0071c1d3a471be425ee3102c4205abdfc1c39529df463aa39e0d1",
+    "source_json_sha256": "e46e8715e511748e0cc12076a0cba8f5e17d9afbf17648227ab3be6f9be06d3a",
+    "model": "TencentARC AnimeSR v2",
+    "architecture": "MSRSWVSR 64 [5,3,2]",
+    "files_sha256": {
+      "AnimeSR_v2.pth": "d0f29c8966b53718828bd424bbdc306e7ff0cbf6350beadaf8b5b2500b108548",
+      "official/animesr/archs/vsr_arch.py": "50318dd788cbb983380563079c179c25f6a71daf109e23a46af01cc2ce0254e7",
+      "BasicSR-1.4.2/basicsr/archs/arch_util.py": "45b322b874057c4bff382cc8f1b64554857b9aa4e0c47e73fe67e4afc0b28ac1",
+      "BasicSR-1.4.2/basicsr/utils/registry.py": "6b4705b017fe4589d29603592defa6bf58c70c8936666d9c82de8485b2e4d0b5",
+      "BasicSR-1.4.2/basicsr/utils/dist_util.py": "e6a6d7fced5146ff2e1f16cb0ce1c922171fe7e8b28c011178695ebed4f477b8",
+      "BasicSR-1.4.2/basicsr/utils/logger.py": "05825771d4d1909d3dda5c805f07aca71ef0cbe29b1c5017d225e1c9af6bf177",
+      "BasicSR-1.4.2/basicsr/ops/dcn/__init__.py": "7e3a858cd37a3911d025650e5cf08ea2e711bd99089169a2d030f946a32a95ef",
+      "BasicSR-1.4.2/basicsr/ops/dcn/deform_conv.py": "7587c2f37977dd26d6f1685e1b62766e11c87a4f1044b8cc55ce036bff96d870"
+    },
+    "sources": [
+      "https://github.com/TencentARC/AnimeSR/tree/80a24bf7a5270907c703158ff6affb3248bf0dc2",
+      "https://github.com/XPixelGroup/BasicSR/tree/v1.4.2",
+      "https://drive.google.com/file/d/1E_qsFqlIre-fMUSSLADQboBssNIWSqmm/view",
+      "https://huggingface.co/kadirnar/AnimeSR_v2/blob/63fe75a3cdc43ed13cd483e653d64da8c213dac0/AnimeSR_v2.pth"
+    ],
+    "weight_verification": "Official Google Drive and mirror both match the pinned SHA256",
+    "inference": "model.cell(previous,current,next) with first/last replication, one continuous pass",
+    "precision": "fp32",
+    "native_scale": 4,
+    "scale": 2,
+    "resample": "RGB16 cv2.INTER_LANCZOS4",
+    "seconds": 17.422,
+    "torch": "2.7.0+cu128",
+    "cuda": "12.8",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "peak_allocated_bytes": 2628069376,
+    "opencv": "4.11.0",
+    "numpy": "1.26.4",
+    "uncorrected_hold_rgb_mad_8bit": {
+      "9": 0.61351,
+      "10": 0.73069,
+      "12": 0.79168,
+      "13": 0.89792,
+      "15": 0.69876,
+      "17": 0.7686,
+      "19": 0.66139,
+      "21": 0.84294,
+      "23": 0.57807,
+      "28": 0.78396,
+      "31": 0.76521,
+      "33": 0.80694,
+      "35": 0.75619,
+      "37": 0.68461,
+      "38": 0.75536,
+      "40": 0.76668,
+      "41": 0.85509,
+      "43": 0.68333,
+      "44": 0.74852,
+      "46": 0.64913,
+      "47": 0.7223,
+      "49": 0.73568,
+      "50": 0.81964,
+      "52": 0.67936,
+      "53": 0.74533
+    },
+    "frames_processed": 54,
+    "holds": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      28,
+      31,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      52,
+      53
+    ],
+    "decoded_identical_to_previous": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      28,
+      31,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      52,
+      53
+    ],
+    "hold_mode": "Repeat previous exposed pixels after inference, never reset or skip hidden state",
+    "video": "libx264 CRF 12 medium",
+    "x264_params": "bframes=0:ref=1:scenecut=0:weightp=0:zones=9,9,q=51/10,10,q=51/12,12,q=51/13,13,q=51/15,15,q=51/17,17,q=51/19,19,q=51/21,21,q=51/23,23,q=51/28,28,q=51/31,31,q=51/33,33,q=51/35,35,q=51/37,37,q=51/38,38,q=51/40,40,q=51/41,41,q=51/43,43,q=51/44,44,q=51/46,46,q=51/47,47,q=51/49,49,q=51/50,50,q=51/52,52,q=51/53,53,q=51",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 2048,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "2.250000",
+        "nb_read_frames": "54"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "2.261333",
+        "nb_read_frames": "106"
+      }
+    ],
+    "audio": "AAC stream copy",
+    "aac_sha256": "524d62c82db2fde3d4c341bd37fda92bcb9c3eb40aba1f5266272f845084a585",
+    "sha256": "fd82d9c88002f739f6f847524b7c3f9dbf77212ec5cde3dd023cbbb1248a8eed",
+    "output": "exports/old.mp4",
+    "start_utc": "2026-12-17T12:03:04.194+00:00",
+    "end_utc": "2026-12-17T12:03:56.361+00:00",
+    "pid": 35392,
+    "render_script_sha256": "92755f0a646319c0d263cbae8eec045d83a9c6a082ef998832e4f26005bd2f49",
+    "source_task": "t-20261217-094936-5c065774"
+  },
+  "continuity": {
+    "boxes_xyxy": {
+      "eye": [
+        638,
+        346,
+        790,
+        483
+      ],
+      "bangs": [
+        583,
+        142,
+        870,
+        337
+      ],
+      "cheek": [
+        602,
+        492,
+        859,
+        642
+      ],
+      "ear": [
+        970,
+        342,
+        1116,
+        574
+      ],
+      "hair": [
+        1128,
+        203,
+        1398,
+        600
+      ]
+    },
+    "active": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      14,
+      16,
+      18
+    ],
+    "handoff": [
+      19,
+      20
+    ],
+    "profile_pairs": 12,
+    "method": "Same backward DIS flow from source Y for every decoded route. Mask forward/back disagreement >= 1.5 px. Average absolute luma error in 0-255. F18 represents held F19. Sharpness, occlusion, drawing and motion affect this quantity. No pass/fail threshold. The previous D export is diagnostic only.",
+    "opencv": "4.11.0",
+    "routes": {
+      "source": {
+        "sha256": "922aca7ebbe0071c1d3a471be425ee3102c4205abdfc1c39529df463aa39e0d1",
+        "aac_adts": "e4c08c6d251af0eb514e9168a4f1419d8176c7f5c81d3565dd48bad3b9f3cc93",
+        "frame_pts": "n/24",
+        "decoded_holds": [],
+        "regions": {
+          "eye": {
+            "contrast_p97": 33.338,
+            "aligned_abs": [
+              7.011,
+              3.985,
+              1.395,
+              5.731,
+              7.279,
+              2.431,
+              1.849,
+              5.328,
+              9.059,
+              6.494,
+              7.278,
+              5.907,
+              18.573
+            ],
+            "coverage": [
+              0.752,
+              0.991,
+              1.0,
+              0.976,
+              0.893,
+              1.0,
+              1.0,
+              1.0,
+              0.714,
+              0.983,
+              0.86,
+              0.994,
+              0.457
+            ],
+            "handoff": 18.573,
+            "mean_profile": 5.312,
+            "max_profile": 9.059,
+            "max_frame": 11
+          },
+          "bangs": {
+            "contrast_p97": 24.541,
+            "aligned_abs": [
+              5.645,
+              2.043,
+              0.897,
+              2.713,
+              3.747,
+              1.544,
+              1.381,
+              2.628,
+              3.572,
+              2.659,
+              3.066,
+              2.48,
+              7.7
+            ],
+            "coverage": [
+              0.595,
+              0.96,
+              1.0,
+              0.973,
+              0.604,
+              1.0,
+              1.0,
+              0.933,
+              0.442,
+              0.729,
+              0.547,
+              0.934,
+              0.175
+            ],
+            "handoff": 7.7,
+            "mean_profile": 2.698,
+            "max_profile": 5.645,
+            "max_frame": 1
+          },
+          "cheek": {
+            "contrast_p97": 23.514,
+            "aligned_abs": [
+              2.428,
+              1.012,
+              0.579,
+              1.224,
+              1.997,
+              0.587,
+              0.458,
+              1.161,
+              2.112,
+              1.626,
+              1.971,
+              1.511,
+              8.571
+            ],
+            "coverage": [
+              0.537,
+              0.972,
+              1.0,
+              0.98,
+              0.823,
+              0.997,
+              1.0,
+              0.981,
+              0.683,
+              0.83,
+              0.903,
+              0.897,
+              0.122
+            ],
+            "handoff": 8.571,
+            "mean_profile": 1.389,
+            "max_profile": 2.428,
+            "max_frame": 1
+          },
+          "ear": {
+            "contrast_p97": 30.89,
+            "aligned_abs": [
+              4.374,
+              2.333,
+              1.029,
+              2.992,
+              4.385,
+              1.841,
+              0.802,
+              2.888,
+              4.177,
+              2.975,
+              3.265,
+              2.449,
+              8.052
+            ],
+            "coverage": [
+              0.759,
+              0.991,
+              1.0,
+              0.988,
+              0.724,
+              1.0,
+              1.0,
+              0.978,
+              0.772,
+              0.963,
+              0.835,
+              0.995,
+              0.464
+            ],
+            "handoff": 8.052,
+            "mean_profile": 2.792,
+            "max_profile": 4.385,
+            "max_frame": 5
+          },
+          "hair": {
+            "contrast_p97": 7.534,
+            "aligned_abs": [
+              2.621,
+              1.209,
+              0.615,
+              1.641,
+              2.333,
+              1.183,
+              0.539,
+              1.617,
+              2.069,
+              1.858,
+              2.124,
+              1.875,
+              6.863
+            ],
+            "coverage": [
+              0.345,
+              0.902,
+              0.989,
+              0.604,
+              0.442,
+              0.972,
+              0.999,
+              0.802,
+              0.464,
+              0.703,
+              0.515,
+              0.793,
+              0.177
+            ],
+            "handoff": 6.863,
+            "mean_profile": 1.64,
+            "max_profile": 2.621,
+            "max_frame": 1
+          }
+        },
+        "outline": {
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            11,
+            14,
+            16,
+            18,
+            20
+          ],
+          "nose_ear_width": [
+            [
+              592,
+              1090,
+              498
+            ],
+            [
+              592,
+              1088,
+              496
+            ],
+            [
+              590,
+              1085,
+              495
+            ],
+            [
+              590,
+              1086,
+              496
+            ],
+            [
+              587,
+              1083,
+              496
+            ],
+            [
+              586,
+              1083,
+              497
+            ],
+            [
+              586,
+              1081,
+              495
+            ],
+            [
+              585,
+              1081,
+              496
+            ],
+            [
+              584,
+              1079,
+              495
+            ],
+            [
+              582,
+              1076,
+              494
+            ],
+            [
+              580,
+              1072,
+              492
+            ],
+            [
+              579,
+              1070,
+              491
+            ],
+            [
+              578,
+              1066,
+              488
+            ],
+            [
+              580,
+              1069,
+              489
+            ]
+          ],
+          "max_abs_profile_error_px": [
+            0,
+            0,
+            0
+          ],
+          "peak_extra_step_px": [
+            0,
+            0,
+            0
+          ],
+          "extra_handoff_px": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "animesr": {
+        "sha256": "fd82d9c88002f739f6f847524b7c3f9dbf77212ec5cde3dd023cbbb1248a8eed",
+        "aac_adts": "e4c08c6d251af0eb514e9168a4f1419d8176c7f5c81d3565dd48bad3b9f3cc93",
+        "frame_pts": "n/24",
+        "decoded_holds": [
+          9,
+          10,
+          12,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          28,
+          31,
+          33,
+          35,
+          37,
+          38,
+          40,
+          41,
+          43,
+          44,
+          46,
+          47,
+          49,
+          50,
+          52,
+          53
+        ],
+        "regions": {
+          "eye": {
+            "contrast_p97": 64.311,
+            "aligned_abs": [
+              8.61,
+              5.814,
+              2.937,
+              8.061,
+              8.946,
+              3.702,
+              3.281,
+              7.204,
+              11.099,
+              7.841,
+              8.587,
+              7.295,
+              22.425
+            ],
+            "coverage": [
+              0.752,
+              0.991,
+              1.0,
+              0.976,
+              0.893,
+              1.0,
+              1.0,
+              1.0,
+              0.714,
+              0.983,
+              0.86,
+              0.994,
+              0.457
+            ],
+            "handoff": 22.425,
+            "mean_profile": 6.948,
+            "max_profile": 11.099,
+            "max_frame": 11
+          },
+          "bangs": {
+            "contrast_p97": 33.585,
+            "aligned_abs": [
+              6.724,
+              2.323,
+              1.543,
+              2.9,
+              3.711,
+              1.961,
+              1.601,
+              2.589,
+              3.511,
+              2.42,
+              2.8,
+              2.203,
+              8.377
+            ],
+            "coverage": [
+              0.595,
+              0.96,
+              1.0,
+              0.973,
+              0.604,
+              1.0,
+              1.0,
+              0.933,
+              0.442,
+              0.729,
+              0.547,
+              0.934,
+              0.175
+            ],
+            "handoff": 8.377,
+            "mean_profile": 2.857,
+            "max_profile": 6.724,
+            "max_frame": 1
+          },
+          "cheek": {
+            "contrast_p97": 28.463,
+            "aligned_abs": [
+              2.476,
+              1.236,
+              0.853,
+              1.284,
+              1.888,
+              0.805,
+              0.687,
+              1.177,
+              1.87,
+              1.581,
+              1.767,
+              1.454,
+              8.918
+            ],
+            "coverage": [
+              0.537,
+              0.972,
+              1.0,
+              0.98,
+              0.823,
+              0.997,
+              1.0,
+              0.981,
+              0.683,
+              0.83,
+              0.903,
+              0.897,
+              0.122
+            ],
+            "handoff": 8.918,
+            "mean_profile": 1.423,
+            "max_profile": 2.476,
+            "max_frame": 1
+          },
+          "ear": {
+            "contrast_p97": 46.33,
+            "aligned_abs": [
+              4.771,
+              2.392,
+              1.714,
+              2.804,
+              4.467,
+              2.162,
+              1.515,
+              2.814,
+              3.807,
+              2.565,
+              2.868,
+              2.039,
+              8.286
+            ],
+            "coverage": [
+              0.759,
+              0.991,
+              1.0,
+              0.988,
+              0.724,
+              1.0,
+              1.0,
+              0.978,
+              0.772,
+              0.963,
+              0.835,
+              0.995,
+              0.464
+            ],
+            "handoff": 8.286,
+            "mean_profile": 2.826,
+            "max_profile": 4.771,
+            "max_frame": 1
+          },
+          "hair": {
+            "contrast_p97": 7.213,
+            "aligned_abs": [
+              2.794,
+              1.104,
+              0.748,
+              1.379,
+              1.938,
+              1.151,
+              0.759,
+              1.469,
+              1.786,
+              1.624,
+              1.76,
+              1.56,
+              7.033
+            ],
+            "coverage": [
+              0.345,
+              0.902,
+              0.989,
+              0.604,
+              0.442,
+              0.972,
+              0.999,
+              0.802,
+              0.464,
+              0.703,
+              0.515,
+              0.793,
+              0.177
+            ],
+            "handoff": 7.033,
+            "mean_profile": 1.506,
+            "max_profile": 2.794,
+            "max_frame": 1
+          }
+        },
+        "outline": {
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            11,
+            14,
+            16,
+            18,
+            20
+          ],
+          "nose_ear_width": [
+            [
+              592,
+              1090,
+              498
+            ],
+            [
+              592,
+              1088,
+              496
+            ],
+            [
+              590,
+              1086,
+              496
+            ],
+            [
+              590,
+              1086,
+              496
+            ],
+            [
+              587,
+              1084,
+              497
+            ],
+            [
+              586,
+              1083,
+              497
+            ],
+            [
+              585,
+              1082,
+              497
+            ],
+            [
+              585,
+              1082,
+              497
+            ],
+            [
+              584,
+              1079,
+              495
+            ],
+            [
+              582,
+              1076,
+              494
+            ],
+            [
+              580,
+              1072,
+              492
+            ],
+            [
+              578,
+              1070,
+              492
+            ],
+            [
+              578,
+              1066,
+              488
+            ],
+            [
+              580,
+              1069,
+              489
+            ]
+          ],
+          "max_abs_profile_error_px": [
+            1,
+            1,
+            2
+          ],
+          "peak_extra_step_px": [
+            1,
+            1,
+            2
+          ],
+          "extra_handoff_px": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

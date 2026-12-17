@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-120137-40c882a7",
+  "title": "日式 TV 动画 V3.5 · 精简回传与风从海上来 S01 对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T12:01:37+00:00",
+  "updated_at": "2026-12-17T12:21:43+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "固定 S01 源片、B 版参数、原声和测量口径。",
+      "updated_at": "2026-12-17T12:21:43+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "drafts/packet.py",
+      "note": "启用 V3.5 默认摘要、全量展开、像素一致的连续停留帧索引，旧快照保持原输出。",
+      "updated_at": "2026-12-17T12:21:43+00:00"
+    },
+    "replay": {
+      "status": "completed",
+      "output": "results/pixels.json",
+      "note": "两次独立制作均与历史 B 版逐字节相同，原速复查接点与原音，证据见 exports/对比.html。",
+      "updated_at": "2026-12-17T12:21:43+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/对照报告.md",
+      "note": "三组各两次有效审片，另记一次缺音。主指标单次节省 58.85%，计入重试净省 38.38%。回归 144 项通过、1 项可选校验跳过。",
+      "updated_at": "2026-12-17T12:21:43+00:00"
+    }
+  }
+}

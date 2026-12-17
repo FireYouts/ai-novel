@@ -1,0 +1,44 @@
+{
+  "old": {
+    "n": 2,
+    "uncached_plus_output": [
+      11991,
+      11974
+    ],
+    "mean": 11982.5,
+    "mean_including_cache": 68235,
+    "saving_pct_mean": 0.0,
+    "saving_pct_mean_including_cache": 0.0,
+    "spent_including_retries": 23965,
+    "gross_including_retries": 136470
+  },
+  "brief": {
+    "n": 2,
+    "uncached_plus_output": [
+      6425,
+      6336
+    ],
+    "mean": 6380.5,
+    "mean_including_cache": 62670,
+    "saving_pct_mean": 46.75,
+    "saving_pct_mean_including_cache": 8.16,
+    "spent_including_retries": 12761,
+    "gross_including_retries": 125340
+  },
+  "new": {
+    "n": 2,
+    "uncached_plus_output": [
+      5136,
+      4726
+    ],
+    "mean": 4931,
+    "mean_including_cache": 59735,
+    "saving_pct_mean": 58.85,
+    "saving_pct_mean_including_cache": 12.46,
+    "spent_including_retries": 14767,
+    "gross_including_retries": 179177
+  },
+  "excluded_missing_audio": [
+    5
+  ]
+}

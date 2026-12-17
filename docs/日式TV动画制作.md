@@ -1,4 +1,4 @@
-# 日式 AI 动画制作 V3.4 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.5 · 现代日系 TV 动画赛璐璐
 
 对 Codex 说「用日式 TV 动画工作流拍一位女站务员归还失物，先做一镜」「用这篇小说做 30 秒现代日系赛璐璐动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」即可。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。无需先建小说、游戏短片或通用分镜任务。
 
@@ -65,9 +65,13 @@ py -3 tools/tv_anime.py check $id
 
 V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.json)，用 example --v1 打印。V2、V3 的 sample 只复制原画和未审板。练习音频可取已生成的 [D01 与许可资料](../任务/jp-tv-anime/t-20261216-190552-d3714483/inputs/audio/)，也可按声音指南另制。新项目另选角色语音。若系统终端中文编码异常，在 py -3 后加 -X utf8。
 
+## V3.5 审片回传
+
+新任务默认精简命令输出。按[审片指南](日式TV动画审片.md)提取定位摘要、停留帧索引和疑点原图。保持原画、逐帧检测、选用区间、声音和放行条件。旧快照可显式选择精简回传。参见[《风从海上来》开头同段实测](../任务/jp-tv-anime/t-20261217-120137-40c882a7/results/对照报告.md)。
+
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.4 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.5 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 
@@ -110,7 +114,7 @@ py -3 tools/tv_anime.py verify $id v001
 
 V3.2 在 `cut` 与 `delivery` 之间增加 `finish`。先回看剪辑版。原画时序成立就锁定帧数、切点、摄影表停留、口型和原声。动作缺失或视线走错时，先回到对应镜修订。无需高清时，在 `finish` 记录留用的剪辑版和理由，直接复核该版。
 
-需要高清时，按[高清补画指南](日式TV动画高清补画.md)和[计划示例](../.agents/skills/jp-tv-anime/assets/finish.json)写本任务的 `drafts/finish.json`。优先用 Real-ESRGAN AnimeVideo-v3 做全片 2× 底片，可另用 Topaz Artemis LQ 作干净参照。仅对仍有缺陷的局部补画。V3.3 对照同帧底片检查人物与场景轮廓、局部缩放和接点。需要时给千问加边缘或线稿引导，按逐格蒙版贴回底片。出现异常时先查检查记录，缩小补画范围或保留原底片。用 Qwen Image 2.1 定稿，FLUX.2 [klein] 9B 只做预览。困难帧可在获准后手动用 GPT Image 返修，脚本不自动外发。
+需要高清时，按[高清补画指南](日式TV动画高清补画.md)和[计划示例](../.agents/skills/jp-tv-anime/assets/finish.json)写本任务的 `drafts/finish.json`。《风从海上来》开头沿用作者已选 B 版 AnimeSR v2。其他未指定方案的新片优先用 Real-ESRGAN AnimeVideo-v3 做全片 2× 底片，可另用 Topaz Artemis LQ 作干净参照。仅对仍有缺陷的局部补画。V3.3 对照同帧底片检查人物与场景轮廓、局部缩放和接点。需要时给千问加边缘或线稿引导，按逐格蒙版贴回底片。出现异常时先查检查记录，缩小补画范围或保留原底片。用 Qwen Image 2.1 定稿，FLUX.2 [klein] 9B 只做预览。困难帧可在获准后手动用 GPT Image 返修，脚本不自动外发。
 
 ```powershell
 py -3 tools/tv_anime_finish.py doctor

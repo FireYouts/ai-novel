@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.5 · 精简回传与风从海上来 S01 对照",
+  "description": "制片工作流回传与实测，维护任务。",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime",
+    "skill-creator"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "确定验收基线",
+      "dependencies": [],
+      "completion": "限定相同输入、原声、复核范围和用量口径。"
+    },
+    {
+      "id": "build",
+      "title": "审片回传",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "旧调用和完整检查保留，精简默认回传。"
+    },
+    {
+      "id": "replay",
+      "title": "同段复测",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "两次独立制作并对照作者采纳的片段，复查完整声画。"
+    },
+    {
+      "id": "verify",
+      "title": "交叉测量",
+      "dependencies": [
+        "replay"
+      ],
+      "completion": "导出可复查的用量和限制，复核异常展开和兼容性。"
+    }
+  ]
+}
