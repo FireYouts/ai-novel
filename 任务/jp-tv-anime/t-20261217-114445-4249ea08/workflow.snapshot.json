@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.4 · 角色配音默认使用 VoxCPM2 原声续读",
+  "description": "角色配音工作流维护，非制片任务。",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime",
+    "skill-creator"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "核定入选读法",
+      "dependencies": [],
+      "completion": "核对首版实测参数与适用范围。"
+    },
+    {
+      "id": "build",
+      "title": "默认入口与指引",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "接通单句和批量语音，保留旧入口和任务快照。"
+    },
+    {
+      "id": "verify",
+      "title": "回归与试读",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "测试音频、默认配置、隐私、旧引擎以及重复输出保护。"
+    }
+  ]
+}

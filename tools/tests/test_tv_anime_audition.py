@@ -7,6 +7,7 @@ import unittest
 from unittest.mock import patch
 
 from tools import tv_anime as tv, tv_anime_audition as audition, tv_anime_voice as voice
+from tools import tv_anime_voxcpm as vox
 from tools.tests.test_tv_anime_voice import sample
 
 
@@ -20,6 +21,75 @@ def plan(*takes):
 
 
 class AuditionTests(unittest.TestCase):
+    def test_continuation_reads_once_without_copying_sample_or_transcript(self):
+        takes = [dict(id="d01", text="天气真好啊。", intent="随口感叹"),
+                 dict(id="d02", text="去打牌吧。", intent="邀请", seed=1071)]
+        with tempfile.TemporaryDirectory() as tmp:
+            sample_path = Path(tmp).resolve() / "角色原声.wav"
+            sample_path.write_bytes(sample())
+            root = sample_path.parent / "task"
+            (root / "drafts").mkdir(parents=True)
+            plan_file = root / "drafts/audition.json"
+            data = dict(takes=takes, source="角色 A", start=1.66, end=6.12)
+            tv.WRITE(plan_file, data)
+            argv = ["tv_anime_audition.py", "test", "--prompt-wav", str(sample_path),
+                    "--prompt-text", "这是原声的逐字稿。"]
+            with (patch.object(tv, "project", return_value=root),
+                  patch.object(vox, "run", autospec=True) as run,
+                  patch("sys.argv", argv + ["--check"]),
+                  patch("sys.stdout", new_callable=io.StringIO) as output):
+                run.return_value = {"engine": "voxcpm2", "check_only": True}
+                audition.main()
+                run.assert_called_once_with(
+                    prompt_wav=sample_path, prompt_text="这是原声的逐字稿。", takes=takes,
+                    out_dir=root / "inputs/audio/audition", start=1.66, end=6.12,
+                    check=True, source="角色 A")
+                self.assertEqual(json.loads(output.getvalue()), run.return_value)
+                self.assertFalse((root / "inputs").exists())
+                self.assertEqual(tv.READ(plan_file), data)
+
+    def test_snapshot_rejects_implicit_index_for_new_tasks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            (root / "drafts").mkdir()
+            tv.WRITE(root / "workflow.snapshot.json", {"voice": {"engine": "voxcpm2"}})
+            data = plan(reading())
+            tv.WRITE(root / "drafts/audition.json", data)
+            with (patch.object(tv, "project", return_value=root),
+                  patch("sys.argv", ["tv_anime_audition.py", "test"])):
+                with self.assertRaisesRegex(ValueError, "逐字稿"):
+                    audition.main()
+                data["prompt_text"] = "别担心。"
+                tv.WRITE(root / "drafts/audition.json", data)
+                with self.assertRaisesRegex(ValueError, "情绪或语速"):
+                    audition.main()
+                for key in ("emotion", "speed"):
+                    del data["takes"][0][key]
+                tv.WRITE(root / "drafts/audition.json", data)
+                with (patch.object(vox, "run", autospec=True) as run,
+                      patch("sys.stdout", new_callable=io.StringIO)):
+                    run.return_value = {"engine": "voxcpm2"}
+                    audition.main()
+                    run.assert_called_once_with(
+                        prompt_wav=root / data["prompt"], prompt_text=data["prompt_text"],
+                        takes=data["takes"], out_dir=root / "inputs/audio/audition",
+                        start=0., end=None, check=False, source=data["source"])
+
+    def test_continuation_requires_shared_safe_takes_and_transcript(self):
+        row = dict(id="d01", text="来啦！", intent="开心")
+        data = plan(row) | {"prompt_text": "别担心。"}
+        self.assertEqual(audition.check(data), "voxcpm2")
+        self.assertEqual(audition.check(plan(reading()), "index2"), "index2")
+        for change in ({"seed": True}, {"seed": 2**32}, {"seed": None},
+                       {"id": "../d01"}, {"id": "NUL"}, {"intent": "  "}, {"text": ""},
+                       {"speed": 1.2}, {"emotion": [0]*8}, {"control": "惊喜"}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                audition.check(data | {"takes": [row | change]})
+        for change in ({"prompt_text": ""}, {"source": None}, {"engine": "unknown"}, {"speed": 1.1},
+                       {"takes": [row, row | {"id": "D01"}]}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                audition.check(data | change)
+
     def test_batch_boundaries_and_positive_speed(self):
         data = plan(reading(seed=0), reading(id="2_b", seed=2**32 - 1, speed=4),
                     reading(id="z" * 61, speed=.25, emotion=[1] + [0] * 7))

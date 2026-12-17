@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-114445-4249ea08",
+  "title": "日式 TV 动画 V3.4 · 角色配音默认使用 VoxCPM2 原声续读",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T11:44:45+00:00",
+  "updated_at": "2026-12-17T11:51:22+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "选用纯续读，种子 1071。参考为每个角色各自的音频片段及对应逐字稿。",
+      "updated_at": "2026-12-17T11:44:46+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "results/升级说明.md",
+      "note": "单句、批量与制片技能统一默认 VoxCPM2 原声续读。",
+      "updated_at": "2026-12-17T11:51:22+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/验证记录.md",
+      "note": "单句和批量均已实际生成并试听。首条复现原始录音，14 个配音用例通过。",
+      "updated_at": "2026-12-17T11:51:22+00:00"
+    }
+  }
+}

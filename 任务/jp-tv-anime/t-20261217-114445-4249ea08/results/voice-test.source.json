@@ -1,0 +1,31 @@
+{
+  "engine": "VoxCPM2",
+  "mode": "continuation",
+  "prompt": {
+    "rate": 48000,
+    "samples": 214080,
+    "seconds": 4.46,
+    "sha256": "21f88f3a411cfbef2075ef49c0a87d097b94f1d206bef426ad85cc7e1650a2ee",
+    "start": 1.66,
+    "end": 6.12
+  },
+  "options": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 12,
+    "max_len": 96,
+    "normalize": false,
+    "denoise": false,
+    "retry_badcase": true
+  },
+  "transcript_sha256": "b7824863f0c6465925f132f1200855535be95f27df7deeb868e11888e4ea0e50",
+  "request": {
+    "text": "天气真好啊，咱们一起去打牌吧。",
+    "seed": 1071
+  },
+  "output": {
+    "rate": 48000,
+    "samples": 176640,
+    "seconds": 3.68,
+    "sha256": "a5d05762254aa682af9bc1e5b8e94c917ac5a79600ca9dad66456af9d6e5a95c"
+  }
+}

@@ -1,4 +1,4 @@
-# 日式 AI 动画制作 V3.3 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.4 · 现代日系 TV 动画赛璐璐
 
 对 Codex 说「用日式 TV 动画工作流拍一位女站务员归还失物，先做一镜」「用这篇小说做 30 秒现代日系赛璐璐动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」即可。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。无需先建小说、游戏短片或通用分镜任务。
 
@@ -24,7 +24,7 @@ Codex 负责理解剧本、演出、提示、文件管理与声画审查。适�
 | 图与声音 | H3 FL2VA W4A8 ConvRot，视频 VAE INT8、音频 VAE FP32。ClipProj 流式 Qwen3-VL 4B INT4 和 v3.1 投影，Turbo ckpt500、6 步，精确文件名见 doctor。 |
 | 运行方式 | 本机子进程调用 ComfyUI 原生节点、ComfyUI-ClipProj 与 ComfyUI-MiniMax-H3-Turbo。只加载所需扩展，不连接网页队列，不启动服务器，不改全局设置。开启 Triton，给临时计算和桌面预留 4.5 GiB。 |
 | 多参 | 独立的 H3 Ref2VA W6A8 和 ClipProj 4B。图、视频、声音按类分别编号。Windows 默认只读映射多参主权重，保留原进程和系统设置。 |
-| 配音 | 可选本机 SAPI 合成底稿与 IndexTTS 2 CPU，重混仅需现成 WAV、NumPy、SciPy，勿同时加载两套大模型。 |
+| 配音 | 默认[本机 VoxCPM2 原声续读](../.agents/skills/jp-tv-anime/references/voice.md#单句原声续读)，使用 FFmpeg 和角色声样对应的逐字稿。已有核准录音可直接混音，配音和 H3 错峰。 |
 
 ```powershell
 py -3 tools/tv_anime.py doctor --nodes
@@ -67,7 +67,7 @@ V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.js
 
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.3 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，按试读确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.4 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 

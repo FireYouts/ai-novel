@@ -1,4 +1,4 @@
-"""Windows Mandarin SAPI reference -> local IndexTTS 2 dry dialogue WAV."""
+"""本机角色配音。默认 VoxCPM2 原声续读，--engine index2 复用旧合成底稿。"""
 from __future__ import annotations
 
 import argparse
@@ -171,16 +171,41 @@ def render(home, text, prompt_text, out, voice="Microsoft Huihui Desktop",
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--engine", choices=["voxcpm2", "index2"], default="voxcpm2")
     parser.add_argument("--text", required=True)
-    parser.add_argument("--prompt-text", required=True)
-    parser.add_argument("--voice", default="Microsoft Huihui Desktop")
+    parser.add_argument("--prompt-text", required=True, help="所选片段的逐字稿，旧引擎为 SAPI 底稿")
+    parser.add_argument("--prompt-wav", type=Path, help="角色原声文件")
+    parser.add_argument("--start", type=float, help="原声片段起点，秒")
+    parser.add_argument("--end", type=float, help="原声片段终点，秒")
+    parser.add_argument("--voice", help="仅旧引擎的系统音色")
     parser.add_argument("--out", type=Path)
-    parser.add_argument("--home", type=Path, default=HOME)
-    parser.add_argument("--emotion", type=float, nargs=8, default=EMOTION)
-    parser.add_argument("--seed", type=int, default=1270)
-    parser.add_argument("--speed", type=float, default=1.)
-    parser.add_argument("--check", action="store_true", help="检查文件与 SAPI，不载入大模型或写入音频")
-    print(json.dumps(render(**vars(parser.parse_args())), ensure_ascii=False, indent=2))
+    parser.add_argument("--home", type=Path)
+    parser.add_argument("--emotion", type=float, nargs=8, help="仅旧引擎")
+    parser.add_argument("--seed", type=int)
+    parser.add_argument("--speed", type=float, help="仅旧引擎")
+    parser.add_argument("--check", action="store_true", help="检查本机依赖和声样，不载入模型或发布干声")
+    args = parser.parse_args()
+    if args.engine == "index2":
+        if any(v is not None for v in (args.prompt_wav, args.start, args.end)):
+            parser.error("index2 使用 SAPI 底稿，不接收原声片段")
+        result = render(args.home or HOME, args.text, args.prompt_text, args.out,
+                        voice=args.voice if args.voice is not None else "Microsoft Huihui Desktop",
+                        emotion=args.emotion or EMOTION, seed=1270 if args.seed is None else args.seed,
+                        speed=1. if args.speed is None else args.speed, check=args.check)
+    else:
+        if __package__:
+            from . import tv_anime_voxcpm as vox
+        else:
+            import tv_anime_voxcpm as vox
+        if args.prompt_wav is None:
+            parser.error("原声续读需要 --prompt-wav 和对应的 --prompt-text")
+        if any(v is not None for v in (args.voice, args.emotion, args.speed)):
+            parser.error("--voice、--emotion、--speed 仅供 --engine index2 使用")
+        result = vox.run(prompt_wav=args.prompt_wav, prompt_text=args.prompt_text,
+                         takes=[dict(text=args.text, seed=vox.DEFAULT_SEED if args.seed is None else args.seed)],
+                         start=0. if args.start is None else args.start, end=args.end, out=args.out,
+                         check=args.check, home=args.home)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
