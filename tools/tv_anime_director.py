@@ -299,7 +299,14 @@ def main():
     tv.require(board["schema"] == "tv-cel/2", "导演返拍需要 tv-cel/2 任务板")
     if args.action == "next":
         status = next_steps(root, board)
-        if "animatic" in tv.READ(root / "task.json")["steps"]:
+        steps = tv.READ(root / "task.json")["steps"]
+        if "acting" in steps:
+            if __package__:
+                from . import tv_anime_acting
+            else:
+                import tv_anime_acting
+            status["acting"] = tv_anime_acting.status_for_board(root, board)
+        if "animatic" in steps:
             if __package__:
                 from .tv_anime_animatic import status_for_board
             else:

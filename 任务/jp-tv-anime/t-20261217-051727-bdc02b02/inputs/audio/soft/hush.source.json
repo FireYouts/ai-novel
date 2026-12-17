@@ -1,0 +1,35 @@
+{
+  "engine": "IndexTTS 2 CPU",
+  "reference": {
+    "sha256": "acdda3281c08e19148ff2260c5b875d882f7a3d7cf03f15d768aac3910f105fb",
+    "rate": 22050,
+    "samples": 49352,
+    "seconds": 2.238185941043084
+  },
+  "source": "《风从海上来》原版 H3 第二次试拍的合成女声短音，见 seed_voice.py。",
+  "request": {
+    "id": "hush",
+    "text": "我还以为，你不来了……",
+    "intent": "不忍心责怪，最后几字轻轻放掉",
+    "seed": 1698,
+    "speed": 0.76,
+    "emotion": [
+      0.12,
+      0,
+      0.27,
+      0,
+      0,
+      0.05,
+      0.02,
+      0.36
+    ]
+  },
+  "output": {
+    "sha256": "57e5abcef1cdb32c8d2de58e81d463039b98b6e9f0593ad3c4a5aa7df04b76f7",
+    "rate": 22050,
+    "samples": 38144,
+    "seconds": 1.7298866213151927
+  },
+  "notice": "该衍生品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不背书、不担保、不承担责任。",
+  "license": "LICENSE-IndexTTS2.txt"
+}

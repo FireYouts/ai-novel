@@ -2,15 +2,16 @@
   "schema_version": 1,
   "version": 3,
   "id": "jp-tv-anime",
-  "title": "日式 AI 动画 V3.0 · 现代日系 TV 动画赛璐璐",
-  "description": "Codex 导演，先用动态分镜确定节奏。按镜选择三维预演、H3 参考生成或程序渲染，分别检查作画、动作、演出、摄影和声音。",
+  "title": "日式 AI 动画 V3.1 · 现代日系 TV 动画赛璐璐",
+  "description": "Codex 导演，按人物表演预排情绪、视线与转面，再看动态分镜。按镜选择三维预演、H3 参考生成或程序渲染，分别检查作画、动作、演出、摄影和声音。",
   "work_binding": "optional",
   "skills": ["jp-tv-anime"],
   "steps": [
     {"id":"intake","title":"原作与交付范围","dependencies":[],"completion":"记录来源、限制、对白、画幅、片长、可用模型与验收目标。"},
     {"id":"direction","title":"演出、表演与色彩设计","dependencies":["intake"],"completion":"以样帧定线色、人物、光源、表演节拍和声音分工，定位旧版失效帧。"},
     {"id":"board","title":"分镜、轴线与逐镜技术选择","dependencies":["direction"],"completion":"写明各镜首尾、参考分工、技术路线、轴线和入出帧，check 通过。"},
-    {"id":"animatic","title":"动态分镜与表演预演","dependencies":["board"],"completion":"复看带时码的整段动态分镜，检查节奏、停顿、动作与临时声音。复杂动作可使用三维预演。记录取舍。"},
+    {"id":"acting","title":"配音试演、视线与转面计划","dependencies":["board"],"completion":"有人物表演时，按实听声音标情绪与停顿，记录视线目标、眼睑遮挡和转面中间姿势。仅登记适用项目，无相关表演时写明不适用。"},
+    {"id":"animatic","title":"动态分镜与表演预演","dependencies":["acting"],"completion":"复看带时码的整段动态分镜，检查节奏、停顿、动作与临时声音。复杂动作可使用三维预演。记录取舍。"},
     {"id":"keys","title":"原画与多参预检","dependencies":["animatic"],"completion":"目检原画、动作、构图、角色和接镜，核对 prepare 的素材、实际取帧与引导位置。"},
     {"id":"pilot","title":"高风险镜试拍与比较","dependencies":["keys"],"completion":"保留真实对照片，逐段实看实听，记录取舍及返修依据，选用试拍镜。"},
     {"id":"takes","title":"逐镜导演复核与返修","dependencies":["pilot"],"completion":"逐镜审看声画和危险帧段，按问题做局部修订，保存每轮证据、取舍和选用片段。"},
@@ -21,6 +22,7 @@
     "入口 .agents/skills/jp-tv-anime/SKILL.md，命令见 docs/日式TV动画制作.md。部分委托只登记实际阶段。",
     "续制沿用任务快照。区分外部作者已展示的方法、作者后续设想和本地实现。严禁以生成成功代替主观审片。",
     "沿用 tv-cel/2 板，按镜选择 FL2VA、Ref2VA 或 External。预演视频与正式源片分开。换模型、换图、变更选段后重新复核对应版本和接镜。",
+    "人物戏用 tools/tv_anime_acting.py 复核时间和干声对应。对照小样固定时长、对白和两版切点，留出分别听音轨、看眼部与转面的检查入口。",
     "先判断动作因果，再分别复查作画、动作、演出、摄影、声音。效果试验可止于 pilot，未选用时记录待修，保留对照片。"
   ]
 }

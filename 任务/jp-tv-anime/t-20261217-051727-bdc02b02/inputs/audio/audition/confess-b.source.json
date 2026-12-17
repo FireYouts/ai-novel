@@ -1,0 +1,35 @@
+{
+  "engine": "IndexTTS 2 CPU",
+  "reference": {
+    "sha256": "acdda3281c08e19148ff2260c5b875d882f7a3d7cf03f15d768aac3910f105fb",
+    "rate": 22050,
+    "samples": 49352,
+    "seconds": 2.238185941043084
+  },
+  "source": "仅用项目《风从海上来》V3.0 的 S02/v002 末段 H3 合成女声，按 drafts/seed_voice.py 处理。",
+  "request": {
+    "id": "confess-b",
+    "text": "我还以为，你不来了。",
+    "intent": "在以为之后停一下，温和",
+    "seed": 622,
+    "speed": 0.93,
+    "emotion": [
+      0.12,
+      0,
+      0.08,
+      0,
+      0,
+      0.07,
+      0,
+      0.3
+    ]
+  },
+  "output": {
+    "sha256": "8cf2d39152adf113257fa40f10ded56cde328cfd26a2476e553e96c84655a003",
+    "rate": 22050,
+    "samples": 33536,
+    "seconds": 1.5209070294784581
+  },
+  "notice": "该衍生品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不背书、不担保、不承担责任。",
+  "license": "LICENSE-IndexTTS2.txt"
+}

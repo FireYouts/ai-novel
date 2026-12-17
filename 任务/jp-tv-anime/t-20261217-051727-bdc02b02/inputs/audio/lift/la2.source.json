@@ -1,0 +1,35 @@
+{
+  "engine": "IndexTTS 2 CPU",
+  "reference": {
+    "sha256": "acdda3281c08e19148ff2260c5b875d882f7a3d7cf03f15d768aac3910f105fb",
+    "rate": 22050,
+    "samples": 49352,
+    "seconds": 2.238185941043084
+  },
+  "source": "《风从海上来》原版 H3 第二次试拍的合成女声短音，见 seed_voice.py。",
+  "request": {
+    "id": "la2",
+    "text": "你来啦！",
+    "intent": "惊喜后轻轻收声",
+    "seed": 1515,
+    "speed": 0.78,
+    "emotion": [
+      0.43,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.07,
+      0.42
+    ]
+  },
+  "output": {
+    "sha256": "afd8bee8d9470eff12ee5792ca7babfda0b44f8dfdf3504942ad262a1001b3a7",
+    "rate": 22050,
+    "samples": 15872,
+    "seconds": 0.7198185941043084
+  },
+  "notice": "该衍生品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不背书、不担保、不承担责任。",
+  "license": "LICENSE-IndexTTS2.txt"
+}

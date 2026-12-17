@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-051727-bdc02b02",
+  "title": "风从海上来 · V3.1 人物表演修订对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T05:17:27+00:00",
+  "updated_at": "2026-12-17T05:42:46+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-17T05:35:45+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "updated_at": "2026-12-17T05:35:45+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "updated_at": "2026-12-17T05:35:45+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/acting.json",
+      "note": "三批合成共十四条，三组环境试听已选。眼睑内缘和转面收尾分别试过两版。",
+      "updated_at": "2026-12-17T05:35:46+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v001/review.md",
+      "updated_at": "2026-12-17T05:35:46+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "drafts/prepare-S02.json",
+      "note": "复看三镜，外部源与原始动作参考摘要见 drafts/prepare-S01 至 S03。",
+      "updated_at": "2026-12-17T05:35:46+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "note": "选 face-v2，保留 face-v1 作为内眼角对照。已对照口型、独立干声与动态分镜。",
+      "updated_at": "2026-12-17T05:36:35+00:00",
+      "output": "results/S02/v001/review.json"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "results/S01/v001/review.json",
+      "note": "S01 补画与 S03 原版中景已比较，三镜均选 v001。",
+      "updated_at": "2026-12-17T05:37:09+00:00"
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "note": "F54 和 F177 两个切点，完整新混音替换源轨。",
+      "updated_at": "2026-12-17T05:42:46+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/表演对照.md",
+      "note": "新版 exports/v001/film.mp4 为 248 帧，另交 exports/compare.mp4 共 736 帧。原任务不动。",
+      "updated_at": "2026-12-17T05:42:46+00:00"
+    }
+  }
+}
