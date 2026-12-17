@@ -1,0 +1,31 @@
+{
+  "source": "t-20261217-051727-bdc02b02/exports/v001/film.mp4",
+  "input_sha256": "559764ce1d40a31e5182659669d5df68071aa306f02139502f651e83f9393a34",
+  "name": "lanczos",
+  "version": "Lanczos control",
+  "filter": "scale=iw:ih:flags=bicubic:in_color_matrix=bt709:in_range=tv:out_range=full,format=rgb48le,scale=w=2048:h=1152:flags=lanczos,format=rgb48le,scale=iw:ih:out_color_matrix=bt709:in_range=full:out_range=tv,format=yuv420p",
+  "seconds": 4.75,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 2048,
+      "height": 1152,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "avg_frame_rate": "24/1",
+      "duration": "10.333333",
+      "nb_read_frames": "248"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "10.333333",
+      "nb_read_frames": "485"
+    }
+  ],
+  "sha256": "04170dc32d16be684228a5c159267347359c9887d5a470894cdb79b714801656",
+  "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807"
+}

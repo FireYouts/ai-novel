@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-055533-6a71f87b",
+  "title": "风从海上来 · Topaz 本机高清对照试验",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T05:55:33+00:00",
+  "updated_at": "2026-12-17T06:04:05+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "只做本机高清增强试验，沿用原任务。",
+      "updated_at": "2026-12-17T06:04:05+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "note": "固定原版的构图、剪辑、音轨与时间。",
+      "updated_at": "2026-12-17T06:04:05+00:00"
+    },
+    "board": {
+      "status": "pending"
+    },
+    "acting": {
+      "status": "pending"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/高清试验.md",
+      "note": "后期专项试验到此结束。三种模型与 Lanczos 同帧对照，建议看 exports/artemis-held.mp4。其他阶段沿用 t-20261217-051727-bdc02b02，不重复制片。",
+      "updated_at": "2026-12-17T06:04:05+00:00"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

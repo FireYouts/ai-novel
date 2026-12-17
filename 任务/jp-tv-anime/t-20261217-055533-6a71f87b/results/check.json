@@ -1,0 +1,75 @@
+{
+  "source_sha256": "559764ce1d40a31e5182659669d5df68071aa306f02139502f651e83f9393a34",
+  "source_aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+  "method": "F0–53 中源帧号相同的相邻帧对。取左上角 (590,155) 处 740×445 区域，按 Rec.709 权重从解码 RGB 计算 0–255 亮度值，先逐对取绝对差均值，再对所有帧对取均值。含编码误差，仅用于检查静止画的变化。",
+  "versions": {
+    "lanczos": {
+      "held": {
+        "pairs": 25,
+        "mean": 0.019,
+        "worst_second_frame": 53,
+        "peak": 0.121
+      },
+      "verified_frames": 248,
+      "audio_same": true
+    },
+    "proteus": {
+      "held": {
+        "pairs": 25,
+        "mean": 0.515,
+        "worst_second_frame": 33,
+        "peak": 0.931
+      },
+      "verified_frames": 248,
+      "audio_same": true
+    },
+    "gaia": {
+      "held": {
+        "pairs": 25,
+        "mean": 0.506,
+        "worst_second_frame": 9,
+        "peak": 0.788
+      },
+      "verified_frames": 248,
+      "audio_same": true
+    },
+    "artemis": {
+      "held": {
+        "pairs": 25,
+        "mean": 0.709,
+        "worst_second_frame": 28,
+        "peak": 1.334
+      },
+      "verified_frames": 248,
+      "audio_same": true
+    }
+  },
+  "compare": {
+    "sha256": "c53ade50253188d473ce4d1c95b4e4d4c2f9a6e4b2e7a5ba1e95f702ddc004fa",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 756,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "avg_frame_rate": "24/1",
+        "duration": "20.666667",
+        "nb_read_frames": "496"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "20.666667",
+        "nb_read_frames": "969"
+      }
+    ],
+    "correlations": [
+      0.9998819,
+      0.9999216
+    ]
+  }
+}
