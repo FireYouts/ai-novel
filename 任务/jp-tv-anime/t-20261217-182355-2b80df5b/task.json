@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-182355-2b80df5b",
+  "title": "《坐好，薇斯纳！》前两幕 · V3.7 同源制作与 Token 对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T18:23:55+00:00",
+  "updated_at": "2026-12-17T18:38:16+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "承接 V3.6 前两幕，锁定原声和选片，比较多镜复核的材料读取。",
+      "updated_at": "2026-12-17T18:38:15+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/对照报告.md",
+      "note": "沿用茶桌试探、三次滑过和压脸接字的演出安排，检查镜内风险点。",
+      "updated_at": "2026-12-17T18:38:15+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "note": "核验原八组分镜、源片及入出帧，独立合成两版。",
+      "updated_at": "2026-12-17T18:38:15+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/acting.json",
+      "note": "未改对白或表演，复核原报告、完整原声、视线与动作安排。",
+      "updated_at": "2026-12-17T18:38:15+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v001/review.md",
+      "note": "沿用原有预演审核与时码记录，不重复采样。",
+      "updated_at": "2026-12-17T18:38:15+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "note": "保留原画、构图和批准过的 External 输入，校验拍次及原分镜。",
+      "updated_at": "2026-12-17T18:38:15+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "revisions/pilot/review.md",
+      "note": "继承原任务的 Q 版试片及取舍，本次核对 F690 切点、F692 接触和结尾停顿。",
+      "updated_at": "2026-12-17T18:38:16+00:00"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "results/evidence/B.json",
+      "note": "校验八组已选拍次和原始审核签名。多镜汇总保留特殊项和原包入口。",
+      "updated_at": "2026-12-17T18:38:16+00:00"
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "note": "两次独立剪辑，沿用原始 48 kHz 混音。",
+      "updated_at": "2026-12-17T18:38:16+00:00"
+    },
+    "finish": {
+      "status": "completed",
+      "output": "results/evidence/pixels.json",
+      "note": "保留已确认的方案 C 与 AnimeSR 处理结果。三个文件的 768 帧和声音完全一致。",
+      "updated_at": "2026-12-17T18:38:16+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "exports/v001/film.mp4",
+      "note": "两版均复看实听，verify 通过。用量重算和计数见 results/对照报告.md。",
+      "updated_at": "2026-12-17T18:38:16+00:00"
+    }
+  }
+}

@@ -2,11 +2,12 @@
   "schema_version": 1,
   "version": 3,
   "id": "jp-tv-anime",
-  "title": "日式 AI 动画 V3.6 · 现代日系 TV 动画赛璐璐",
+  "title": "日式 AI 动画 V3.7 · 现代日系 TV 动画赛璐璐",
   "description": "Codex 导演，按人物表演预排情绪、视线与转面，再看动态分镜。按镜选择三维预演、H3 参考生成或程序渲染，分别检查作画、动作、演出、摄影和声音。剪辑后按需制作高清底片和局部补画。",
   "work_binding": "optional",
   "finish_geometry": true,
   "review_output": "compact",
+  "review_batch": {"schema":"tv-batch/1","scan":"optional_all_frames","manual_review":true},
   "voice": {"engine":"voxcpm2","mode":"continuation"},
   "fl2va": {"canvas":[1344,768],"sampler":"standard","steps":20},
   "skills": ["jp-tv-anime"],
@@ -24,6 +25,7 @@
     {"id":"delivery","title":"整片审看、验片和复盘","dependencies":["finish"],"completion":"静音、只听、合看复审通过，完整解码并核验版本，保存交付记录、未决限制和后续修订入口。"}
   ],
   "run_notes": [
+    "V3.7 剪辑后多镜合看时先用 tv_anime_batch.py 汇总同一剪辑下的逐镜依据。长作业本机串行，成功只报结果，异常按需展开。按需用 tv_anime_scan.py 全帧定位可疑变化，内部切点从摄影表提供。每轮仍看听全片和风险段，检测不能代签审片。比较用量分别报告非缓存输入加输出、含缓存总量及测量范围。",
     "入口 .agents/skills/jp-tv-anime/SKILL.md，命令见 docs/日式TV动画制作.md。部分委托只登记实际阶段。",
     "V3.6 正式横屏 H3 FL2VA 采用方案 C，原生 1344 × 768，standard 20 步，res_multistep 与 simple，不加载 Turbo。864 × 480 仅作草稿。16 GB 显存、64 GB 内存逐镜串行，先查显存与系统提交余量。原生拍次先查转头、眨眼、手指和道具，确认后再做高清底片。",
     "按 docs/日式TV动画审片.md 先读定位摘要，完整看听每版。保留本地全量报告、原尺寸风险帧和逐帧检查，证据不足时展开复核。",

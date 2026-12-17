@@ -1,0 +1,183 @@
+{
+  "runs": {
+    "A1": {
+      "extra_pass": true,
+      "media": [
+        {
+          "audio": 0,
+          "images": 1,
+          "omitted": true
+        },
+        {
+          "audio": 4,
+          "images": 2,
+          "omitted": false
+        }
+      ],
+      "usage": [
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 17579,
+          "output_tokens": 152,
+          "total_tokens": 17731
+        },
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 29584,
+          "output_tokens": 283,
+          "total_tokens": 29867
+        },
+        {
+          "cached_input_tokens": 29581,
+          "input_tokens": 30161,
+          "output_tokens": 190,
+          "total_tokens": 30351
+        },
+        {
+          "cached_input_tokens": 29581,
+          "input_tokens": 32624,
+          "output_tokens": 112,
+          "total_tokens": 32736
+        }
+      ]
+    },
+    "A2": {
+      "extra_pass": false,
+      "media": [
+        {
+          "audio": 4,
+          "images": 2,
+          "omitted": false
+        }
+      ],
+      "usage": [
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 17637,
+          "output_tokens": 274,
+          "total_tokens": 17911
+        },
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 31133,
+          "output_tokens": 523,
+          "total_tokens": 31656
+        }
+      ]
+    },
+    "A3": {
+      "extra_pass": false,
+      "media": [
+        {
+          "audio": 4,
+          "images": 2,
+          "omitted": false
+        }
+      ],
+      "usage": [
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 17637,
+          "output_tokens": 277,
+          "total_tokens": 17914
+        },
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 31136,
+          "output_tokens": 267,
+          "total_tokens": 31403
+        }
+      ]
+    },
+    "B1": {
+      "extra_pass": true,
+      "media": [
+        {
+          "audio": 0,
+          "images": 1,
+          "omitted": true
+        },
+        {
+          "audio": 4,
+          "images": 2,
+          "omitted": false
+        }
+      ],
+      "usage": [
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 17579,
+          "output_tokens": 185,
+          "total_tokens": 17764
+        },
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 22082,
+          "output_tokens": 308,
+          "total_tokens": 22390
+        },
+        {
+          "cached_input_tokens": 22079,
+          "input_tokens": 22684,
+          "output_tokens": 229,
+          "total_tokens": 22913
+        },
+        {
+          "cached_input_tokens": 22079,
+          "input_tokens": 25186,
+          "output_tokens": 134,
+          "total_tokens": 25320
+        }
+      ]
+    },
+    "B2": {
+      "extra_pass": false,
+      "media": [
+        {
+          "audio": 4,
+          "images": 2,
+          "omitted": false
+        }
+      ],
+      "usage": [
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 17637,
+          "output_tokens": 278,
+          "total_tokens": 17915
+        },
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 23603,
+          "output_tokens": 267,
+          "total_tokens": 23870
+        }
+      ]
+    },
+    "B3": {
+      "extra_pass": false,
+      "media": [
+        {
+          "audio": 4,
+          "images": 2,
+          "omitted": false
+        }
+      ],
+      "usage": [
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 17637,
+          "output_tokens": 282,
+          "total_tokens": 17919
+        },
+        {
+          "cached_input_tokens": 17241,
+          "input_tokens": 23607,
+          "output_tokens": 508,
+          "total_tokens": 24115
+        }
+      ]
+    }
+  },
+  "scope": "Independent review context loading and event localization. Primary metric = input_tokens - cached_input_tokens + output_tokens."
+}

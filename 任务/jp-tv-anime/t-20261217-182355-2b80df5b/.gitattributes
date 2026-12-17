@@ -1,0 +1,16 @@
+# Keep byte-level receipts reproducible across Windows checkouts.
+*.json text eol=lf
+**/review.json text eol=crlf
+inputs/dialogue/timing.json text eol=crlf
+inputs/h3/*.json text eol=crlf
+inputs/mattes/run/feet.json text eol=crlf
+results/finish.json text eol=crlf
+results/frame-comparison.json text eol=crlf
+results/source-check.json text eol=crlf
+results/新旧核验.json text eol=crlf
+exports/*.html text eol=crlf
+*.mp4 binary
+*.mov binary
+*.wav binary
+*.png binary
+*.jpg binary
