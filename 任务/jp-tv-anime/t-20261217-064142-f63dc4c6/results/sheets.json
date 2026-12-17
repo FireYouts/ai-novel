@@ -1,0 +1,525 @@
+{
+  "coordinates": "Topaz guide panel, pixels; registration window x=68,y=60,w=panel_w-146,h=panel_h-120; integer displacement minimizing mean squared luma error within ±34. Diagnostic only.",
+  "sheets": {
+    "E": {
+      "0": [
+        2,
+        -2
+      ],
+      "5": [
+        2,
+        -2
+      ],
+      "13": [
+        3,
+        -5
+      ],
+      "19": [
+        3,
+        -5
+      ],
+      "177": [
+        1,
+        0
+      ],
+      "193": [
+        1,
+        0
+      ],
+      "198": [
+        1,
+        1
+      ],
+      "201": [
+        1,
+        1
+      ],
+      "203": [
+        0,
+        -1
+      ],
+      "207": [
+        0,
+        0
+      ],
+      "210": [
+        1,
+        0
+      ],
+      "213": [
+        2,
+        2
+      ],
+      "216": [
+        0,
+        1
+      ],
+      "220": [
+        0,
+        1
+      ],
+      "229": [
+        0,
+        0
+      ],
+      "245": [
+        1,
+        0
+      ]
+    },
+    "anim54": {
+      "0": [
+        0,
+        0
+      ],
+      "5": [
+        -1,
+        0
+      ],
+      "13": [
+        0,
+        0
+      ],
+      "19": [
+        0,
+        0
+      ],
+      "177": [
+        0,
+        0
+      ],
+      "193": [
+        0,
+        0
+      ],
+      "198": [
+        0,
+        0
+      ],
+      "201": [
+        0,
+        0
+      ],
+      "203": [
+        0,
+        0
+      ],
+      "207": [
+        0,
+        1
+      ],
+      "210": [
+        0,
+        0
+      ],
+      "213": [
+        0,
+        0
+      ],
+      "216": [
+        0,
+        0
+      ],
+      "220": [
+        0,
+        0
+      ],
+      "229": [
+        0,
+        0
+      ],
+      "245": [
+        0,
+        0
+      ]
+    },
+    "anim": {
+      "0": [
+        0,
+        0
+      ],
+      "5": [
+        0,
+        0
+      ],
+      "13": [
+        0,
+        0
+      ],
+      "19": [
+        0,
+        0
+      ],
+      "177": [
+        0,
+        0
+      ],
+      "193": [
+        0,
+        0
+      ],
+      "198": [
+        0,
+        0
+      ],
+      "201": [
+        0,
+        0
+      ]
+    },
+    "clean": {
+      "0": [
+        0,
+        0
+      ],
+      "5": [
+        0,
+        -1
+      ],
+      "13": [
+        0,
+        1
+      ],
+      "19": [
+        0,
+        0
+      ],
+      "177": [
+        0,
+        0
+      ],
+      "193": [
+        1,
+        0
+      ],
+      "198": [
+        0,
+        2
+      ],
+      "201": [
+        0,
+        2
+      ],
+      "203": [
+        -1,
+        2
+      ],
+      "207": [
+        1,
+        0
+      ],
+      "210": [
+        -1,
+        1
+      ],
+      "213": [
+        -1,
+        2
+      ],
+      "216": [
+        0,
+        1
+      ],
+      "220": [
+        0,
+        0
+      ],
+      "229": [
+        -1,
+        1
+      ],
+      "245": [
+        0,
+        1
+      ]
+    },
+    "klein": {
+      "0": [
+        0,
+        0
+      ],
+      "5": [
+        0,
+        -1
+      ],
+      "13": [
+        0,
+        1
+      ],
+      "19": [
+        0,
+        0
+      ],
+      "177": [
+        0,
+        0
+      ],
+      "193": [
+        1,
+        0
+      ],
+      "198": [
+        0,
+        2
+      ],
+      "201": [
+        0,
+        2
+      ],
+      "203": [
+        -1,
+        0
+      ],
+      "207": [
+        1,
+        0
+      ],
+      "210": [
+        0,
+        0
+      ],
+      "213": [
+        -1,
+        2
+      ],
+      "216": [
+        0,
+        1
+      ],
+      "220": [
+        0,
+        -1
+      ],
+      "229": [
+        0,
+        0
+      ],
+      "245": [
+        0,
+        0
+      ]
+    },
+    "vision": {
+      "0": [
+        -3,
+        -2
+      ],
+      "5": [
+        -4,
+        -2
+      ],
+      "13": [
+        0,
+        -2
+      ],
+      "19": [
+        -3,
+        -1
+      ],
+      "203": [
+        3,
+        0
+      ],
+      "207": [
+        6,
+        -3
+      ],
+      "210": [
+        7,
+        -3
+      ],
+      "213": [
+        5,
+        0
+      ],
+      "216": [
+        2,
+        2
+      ],
+      "220": [
+        8,
+        0
+      ],
+      "229": [
+        2,
+        1
+      ],
+      "245": [
+        6,
+        0
+      ]
+    },
+    "qwen": {
+      "177": [
+        0,
+        -1
+      ],
+      "193": [
+        0,
+        -1
+      ],
+      "198": [
+        0,
+        -2
+      ],
+      "201": [
+        -1,
+        -2
+      ]
+    }
+  },
+  "films": {
+    "Animagine.mp4": {
+      "render": {
+        "path": "t-20261217-064142-f63dc4c6/exports/Animagine.mp4",
+        "sha256": "967265f6d320a6460a41146287bb7987e32eb328716a1eee994e00db53ed1d11",
+        "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+        "decoded_frames": 248,
+        "max_pts_error_seconds": 3.3e-07,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 2048,
+          "height": 1152,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "248"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "486"
+        }
+      },
+      "identical_graph_and_timing": true,
+      "identical_aac": true
+    },
+    "F.mp4": {
+      "render": {
+        "path": "t-20261217-064142-f63dc4c6/exports/F.mp4",
+        "sha256": "ca1f8dd19d39dc10785371a10413638fc21787d45c527cd243c7197b08a33299",
+        "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+        "decoded_frames": 248,
+        "max_pts_error_seconds": 3.3e-07,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 2048,
+          "height": 1152,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "248"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "486"
+        }
+      },
+      "identical_graph_and_timing": true,
+      "identical_aac": true
+    },
+    "Klein-R.mp4": {
+      "render": {
+        "path": "t-20261217-064142-f63dc4c6/exports/Klein-R.mp4",
+        "sha256": "ad0782ab46fe9622bfc9c6305775df1f25eaf6e14b55365fad71228cc6da5718",
+        "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+        "decoded_frames": 248,
+        "max_pts_error_seconds": 3.3e-07,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 2048,
+          "height": 1152,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "248"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "486"
+        }
+      },
+      "identical_graph_and_timing": true,
+      "identical_aac": true
+    },
+    "Klein.mp4": {
+      "render": {
+        "path": "t-20261217-064142-f63dc4c6/exports/Klein.mp4",
+        "sha256": "09e65741e447679988a642d69c6afbcd9fa48b500d316724b05eb3fbf0076da0",
+        "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+        "decoded_frames": 248,
+        "max_pts_error_seconds": 3.3e-07,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 2048,
+          "height": 1152,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "248"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_time": "0.000000",
+          "duration": "10.333333",
+          "nb_frames": "486"
+        }
+      },
+      "identical_graph_and_timing": true,
+      "identical_aac": true
+    }
+  }
+}

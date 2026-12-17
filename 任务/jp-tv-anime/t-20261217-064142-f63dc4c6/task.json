@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-064142-f63dc4c6",
+  "title": "风从海上来 · 本机模型替换补画对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T06:41:42+00:00",
+  "updated_at": "2026-12-17T07:06:02+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "沿用 E 的参考输入、动态底片和配音，只试本地补画。",
+      "updated_at": "2026-12-17T07:06:02+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "note": "固定开场和中景的 16 个参考姿态，检查视线、闭眼、色彩和衣发运动。",
+      "updated_at": "2026-12-17T07:06:02+00:00"
+    },
+    "board": {
+      "status": "pending"
+    },
+    "acting": {
+      "status": "pending"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/本机补画对照.md",
+      "note": "补画模型试验止于此。三款模型本机出图，保留 Klein 首轮与返修，选 Qwen Image 2.1 为 F 试片。首尾合成、原声及两版对照解码已核，肤色和眼睑有轻微差异。原版及公共流程未修改。",
+      "updated_at": "2026-12-17T07:06:02+00:00"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

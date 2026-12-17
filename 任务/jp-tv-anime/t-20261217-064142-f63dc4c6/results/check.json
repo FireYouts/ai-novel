@@ -1,0 +1,576 @@
+{
+  "versions": {
+    "A": {
+      "path": "t-20261217-051727-bdc02b02/exports/v001/film.mp4",
+      "sha256": "559764ce1d40a31e5182659669d5df68071aa306f02139502f651e83f9393a34",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1024,
+        "height": 576,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 0.00644,
+          "peak": 0.03432,
+          "worst_second_frame": 53
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.00884,
+          "peak": 0.03747,
+          "worst_second_frame": 222
+        }
+      },
+      "strongest_transitions": [
+        54,
+        177,
+        27
+      ],
+      "cuts_ok": true
+    },
+    "E": {
+      "path": "t-20261217-061733-8012982f/exports/E.mp4",
+      "sha256": "5fe9a6fcbba7db6b5318c0a67909cf37bcfb7de5c8cab4905ac0a786de5572dd",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2048,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 0.00255,
+          "peak": 0.01015,
+          "worst_second_frame": 52
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.00357,
+          "peak": 0.02213,
+          "worst_second_frame": 209
+        }
+      },
+      "strongest_transitions": [
+        54,
+        177,
+        27
+      ],
+      "cuts_ok": true
+    },
+    "F": {
+      "path": "t-20261217-064142-f63dc4c6/exports/F.mp4",
+      "sha256": "ca1f8dd19d39dc10785371a10413638fc21787d45c527cd243c7197b08a33299",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2048,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 0.00235,
+          "peak": 0.00681,
+          "worst_second_frame": 52
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.0036,
+          "peak": 0.02018,
+          "worst_second_frame": 209
+        }
+      },
+      "strongest_transitions": [
+        54,
+        177,
+        27
+      ],
+      "cuts_ok": true
+    }
+  },
+  "same_aac": true,
+  "held_second_frames": {
+    "S01": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      28,
+      31,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      52,
+      53
+    ],
+    "S03": [
+      198,
+      199,
+      201,
+      202,
+      204,
+      205,
+      206,
+      208,
+      209,
+      211,
+      212,
+      214,
+      215,
+      217,
+      218,
+      219,
+      221,
+      222
+    ]
+  },
+  "held_boxes": {
+    "S01": [
+      296,
+      76,
+      664,
+      300
+    ],
+    "S03": [
+      388,
+      288,
+      764,
+      576
+    ]
+  },
+  "boxes": {
+    "S01": {
+      "face": [
+        288,
+        76,
+        644,
+        352
+      ],
+      "hair": [
+        664,
+        168,
+        832,
+        352
+      ]
+    },
+    "S02": {
+      "eyes": [
+        332,
+        108,
+        796,
+        260
+      ],
+      "mouth": [
+        492,
+        332,
+        708,
+        464
+      ]
+    },
+    "S03": {
+      "face": [
+        204,
+        148,
+        404,
+        324
+      ],
+      "hair_left": [
+        140,
+        200,
+        232,
+        352
+      ],
+      "hair_right": [
+        396,
+        176,
+        480,
+        320
+      ],
+      "scarf": [
+        420,
+        328,
+        764,
+        576
+      ]
+    }
+  },
+  "motion": {
+    "S01": {
+      "full": {
+        "peak_frame": {
+          "A": 27,
+          "E": 27,
+          "F": 27
+        },
+        "vs_A": {
+          "r": 0.9991515,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9996832,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "face": {
+        "peak_frame": {
+          "A": 27,
+          "E": 27,
+          "F": 27
+        },
+        "vs_A": {
+          "r": 0.9969542,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9985821,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "hair": {
+        "peak_frame": {
+          "A": 51,
+          "E": 51,
+          "F": 51
+        },
+        "vs_A": {
+          "r": 0.9999432,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9999998,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      }
+    },
+    "S02": {
+      "full": {
+        "peak_frame": {
+          "A": 157,
+          "E": 157,
+          "F": 157
+        },
+        "vs_A": {
+          "r": 0.9997868,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 1.0,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "eyes": {
+        "peak_frame": {
+          "A": 86,
+          "E": 86,
+          "F": 86
+        },
+        "vs_A": {
+          "r": 0.9998996,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 1.0,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "mouth": {
+        "peak_frame": {
+          "A": 145,
+          "E": 145,
+          "F": 145
+        },
+        "vs_A": {
+          "r": 0.9969583,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9999996,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      }
+    },
+    "S03": {
+      "full": {
+        "peak_frame": {
+          "A": 207,
+          "E": 207,
+          "F": 207
+        },
+        "vs_A": {
+          "r": 0.9974601,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9994414,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "face": {
+        "peak_frame": {
+          "A": 207,
+          "E": 207,
+          "F": 207
+        },
+        "vs_A": {
+          "r": 0.9699235,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9925339,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "hair_left": {
+        "peak_frame": {
+          "A": 207,
+          "E": 207,
+          "F": 207
+        },
+        "vs_A": {
+          "r": 0.9978208,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9993625,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "hair_right": {
+        "peak_frame": {
+          "A": 207,
+          "E": 207,
+          "F": 207
+        },
+        "vs_A": {
+          "r": 0.9904993,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9965199,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      },
+      "scarf": {
+        "peak_frame": {
+          "A": 207,
+          "E": 207,
+          "F": 207
+        },
+        "vs_A": {
+          "r": 0.9998032,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        },
+        "vs_E": {
+          "r": 0.9999998,
+          "best_lag_frames": 0,
+          "near_stop_frames": [],
+          "unexpected_change_frames": []
+        }
+      }
+    }
+  },
+  "comparison": {
+    "sha256": "bebd7ab2cab4c9078b2046301d772fc8be9b4c2f593e1e66a6333b1bd80bd0b4",
+    "frames": 352,
+    "decoded": true,
+    "segments": [
+      {
+        "source_frames": [
+          0,
+          248
+        ],
+        "output_start": 0,
+        "stereo_r": [
+          0.9998347,
+          0.9998009
+        ]
+      },
+      {
+        "source_frames": [
+          0,
+          33
+        ],
+        "output_start": 248,
+        "stereo_r": [
+          0.9996943,
+          0.999749
+        ]
+      },
+      {
+        "source_frames": [
+          177,
+          248
+        ],
+        "output_start": 281,
+        "stereo_r": [
+          0.9996347,
+          0.9996748
+        ]
+      }
+    ],
+    "audio_ok": true
+  },
+  "mosaic": {
+    "sha256": "9480dc66a953521eef6ee81e46093fc08c9b15c837f06764ee567a9c525627b1",
+    "frames": 125,
+    "decoded": true,
+    "segments": [
+      {
+        "source_frames": [
+          0,
+          54
+        ],
+        "output_start": 0,
+        "stereo_r": [
+          0.9995856,
+          0.999579
+        ]
+      },
+      {
+        "source_frames": [
+          177,
+          248
+        ],
+        "output_start": 54,
+        "stereo_r": [
+          0.9996087,
+          0.9996604
+        ]
+      }
+    ],
+    "audio_ok": true
+  },
+  "method": "零基帧号，右端不含。区域按 1024×576 坐标。各镜独立将 Y 面积均值缩至 256×144，逐对取帧差绝对均值，记录后一帧。以皮尔逊相关核对 F 相对 A 和 E 的变化时序。±3 帧搜索中正值表示 F 较晚。参考变化大于 1 而 F 小于 0.1 或参考小于 0.3 而 F 大于 1 的帧列供复看。摄影表停留另在各版原始尺寸上取同源帧对。口部区域含邻近皮肤，时序相关不证明音节准确。正片比较 AAC 的 ADTS 散列。对照片按每帧 2000 个采样点分段与 E 逐声道比较。",
+  "technical_ok": true
+}
