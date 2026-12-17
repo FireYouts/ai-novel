@@ -1,0 +1,181 @@
+{
+  "inputs": {
+    "video": "inputs/animated.mp4",
+    "video_sha256": "4045291f60020791bb108c7193c7768632a188933cffe0e0f2338f2b01c996e0",
+    "fps": 24,
+    "spans": [
+      [
+        "S01",
+        0,
+        52
+      ],
+      [
+        "S02",
+        52,
+        154
+      ],
+      [
+        "S03",
+        154,
+        259
+      ],
+      [
+        "S04",
+        259,
+        320
+      ],
+      [
+        "S05",
+        320,
+        448
+      ],
+      [
+        "S06",
+        448,
+        576
+      ],
+      [
+        "S07",
+        576,
+        690
+      ],
+      [
+        "S08",
+        690,
+        768
+      ]
+    ],
+    "mix": "inputs/mix.wav",
+    "mix_sha256": "3b65cc99f9beb8b20ef52fb265f7c5f0fd6bc3ed5fcbc25f671b0e9f330b554a"
+  },
+  "outputs": [
+    {
+      "file": "S01.mov",
+      "edit": [
+        0,
+        52
+      ],
+      "video": "copy",
+      "frames_checked": 52,
+      "pcm_sha256": "0065052e1acc45e4e9ee113966d1530c2f1e0f19152a6afa94c00cc4e42fb638",
+      "samples": [
+        0,
+        104000
+      ],
+      "sha256": "642e45de3d8c0e4a93aab300ab1c6ed5e28e2012621316278b0bed19becb5019",
+      "bytes": 7027371
+    },
+    {
+      "file": "S02.mov",
+      "edit": [
+        52,
+        154
+      ],
+      "video": "copy",
+      "frames_checked": 102,
+      "pcm_sha256": "a0fb0f825247d7eee68df9e564b7b3d6645c601b7ff914afa203bc623769fa8d",
+      "samples": [
+        104000,
+        308000
+      ],
+      "sha256": "5254160f9cbc78dd24dea3347af5f7781ff9373b7030fbc2676fe268f64cb6cc",
+      "bytes": 14196277
+    },
+    {
+      "file": "S03.mov",
+      "edit": [
+        154,
+        259
+      ],
+      "video": "copy",
+      "frames_checked": 105,
+      "pcm_sha256": "36d0e2854cad8dbd1f5f35d1bb020305bcb0f4bfc4c94de0d956c1ca8f892a07",
+      "samples": [
+        308000,
+        518000
+      ],
+      "sha256": "d9516c5678651012421953dd80c8c85975ff85ec921bb9925dbbe71f34cbe328",
+      "bytes": 14876877
+    },
+    {
+      "file": "S04.mov",
+      "edit": [
+        259,
+        320
+      ],
+      "video": "copy",
+      "frames_checked": 61,
+      "pcm_sha256": "e3e3e8d9059eea45aaec345b0d6c65e379a4ebb699e25800dbe951ba37e6c494",
+      "samples": [
+        518000,
+        640000
+      ],
+      "sha256": "b888a164c1dc856539cc91c08b0669279cf70cc13f261e74f012c2ecb320a022",
+      "bytes": 8231902
+    },
+    {
+      "file": "S05.mov",
+      "edit": [
+        320,
+        448
+      ],
+      "video": "copy",
+      "frames_checked": 128,
+      "pcm_sha256": "d28b8bb3b64f10b9ded326ef39b5967851b4509b41f63d23c15e7d2614646310",
+      "samples": [
+        640000,
+        896000
+      ],
+      "sha256": "39f02c7ce605af0a667b5f46df1f6951204bfa9f38a7043df9fa17c4dfcedf8e",
+      "bytes": 15909364
+    },
+    {
+      "file": "S06.mov",
+      "edit": [
+        448,
+        576
+      ],
+      "video": "copy",
+      "frames_checked": 128,
+      "pcm_sha256": "431cbb2197830defa31ae9059e832176c24984bcb47a76e4846f177bc54ff925",
+      "samples": [
+        896000,
+        1152000
+      ],
+      "sha256": "270d39f598502f329f629c83c47f4e618ed73ff00912865daadfc81356cced51",
+      "bytes": 20544179
+    },
+    {
+      "file": "S07.mov",
+      "edit": [
+        576,
+        690
+      ],
+      "video": "copy",
+      "frames_checked": 114,
+      "pcm_sha256": "b7157fac0a3a1f989e96f7be8cdaa97a772f4910ce47e1ecf66ef4e1114bc741",
+      "samples": [
+        1152000,
+        1380000
+      ],
+      "sha256": "ecde6119a1515a69c38df361d0eef1d6bfb993d70c370ac7f38f92315bb18ca3",
+      "bytes": 17305424
+    },
+    {
+      "file": "S08.mov",
+      "edit": [
+        690,
+        768
+      ],
+      "video": "copy",
+      "frames_checked": 78,
+      "pcm_sha256": "9aa4c4b1984fddb03abb4b4cbe04ee7de95838ab56c39f26d56ba771b4aad2d5",
+      "samples": [
+        1380000,
+        1536000
+      ],
+      "sha256": "f48a5579ae868d2e234077aa2b1b6e5b20f6ad27ce0a8c108af00d6e38cb5c9e",
+      "bytes": 9239702
+    }
+  ]
+}

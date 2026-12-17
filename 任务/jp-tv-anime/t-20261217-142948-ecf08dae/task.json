@@ -4,47 +4,74 @@
   "title": "《坐好，薇斯纳！》· 达妮卡与薇斯纳双人喜剧",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-17T14:29:48+00:00",
-  "updated_at": "2026-12-17T14:39:44+00:00",
+  "updated_at": "2026-12-17T15:29:19+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
       "status": "completed",
       "output": "brief.md",
-      "note": "核对作者指定预告、双人性格、时长和只交剧本的范围。",
-      "updated_at": "2026-12-17T14:39:43+00:00"
+      "note": "原双人喜剧剧本续制，仅做前两幕 32 秒，按作者指定预告提取两人声样。",
+      "updated_at": "2026-12-17T15:19:15+00:00"
     },
     "direction": {
       "status": "completed",
       "output": "results/坐好，薇斯纳！.md",
-      "note": "交付双人喜剧剧本，时码连续覆盖 120 秒，表演与参考见 results/direction.md。后续制片未委托。",
-      "updated_at": "2026-12-17T14:39:44+00:00"
+      "note": "按剧本前两幕，正常比例演至伸掌，F690 换 Q 版，最后空拍再接字。",
+      "updated_at": "2026-12-17T15:19:15+00:00"
     },
     "board": {
-      "status": "pending"
+      "status": "completed",
+      "output": "drafts/board.json",
+      "note": "8 组共 768 帧，check 通过，原画与 H3 分层渲染后按镜入轨。",
+      "updated_at": "2026-12-17T15:19:15+00:00"
     },
     "acting": {
-      "status": "pending"
+      "status": "completed",
+      "output": "results/acting.json",
+      "note": "试听选用两人 10 句原声续读，审计通过，10 个视线点、5 个转面计划。",
+      "updated_at": "2026-12-17T15:19:15+00:00"
     },
     "animatic": {
-      "status": "pending"
+      "status": "completed",
+      "output": "revisions/animatic/v001/review.md",
+      "note": "实看带声动态分镜，确定滑行分层、飞吻距离和接字口型。",
+      "updated_at": "2026-12-17T15:19:15+00:00"
     },
     "keys": {
-      "status": "pending"
+      "status": "completed",
+      "output": "drafts/board.json",
+      "note": "核对八组原画、回廊底图和每镜姿态，在 key_review 留下意见。",
+      "updated_at": "2026-12-17T15:19:16+00:00"
     },
     "pilot": {
-      "status": "pending"
+      "status": "completed",
+      "output": "results/S08/v001/review.json",
+      "note": "Q 版碰掌与接字选用 v001。另保留 revisions/pilot/预演与试拍.mp4 左右同屏对照。",
+      "updated_at": "2026-12-17T15:22:58+00:00"
     },
     "takes": {
-      "status": "pending"
+      "status": "completed",
+      "output": "results/前两幕审片.md",
+      "note": "8 组 14 段动态素材，逐段实听与检查，保留入轨原片、每镜审片和选段。",
+      "updated_at": "2026-12-17T15:29:18+00:00"
     },
     "cut": {
-      "status": "pending"
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "note": "按整段对白、配乐、拟音重新混音，画面 768 帧，混音 1,536,000 采样。",
+      "updated_at": "2026-12-17T15:29:18+00:00"
     },
     "finish": {
-      "status": "pending"
+      "status": "completed",
+      "output": "results/finish.json",
+      "note": "B 方案 AnimeSR v2，切镜重置，复用停格，交片与底片逐帧核对见 results/frame-comparison.json。",
+      "updated_at": "2026-12-17T15:29:19+00:00"
     },
     "delivery": {
-      "status": "pending"
+      "status": "completed",
+      "output": "exports/v001/film.mp4",
+      "note": "限两幕试片，已合看、静音与单听，完整解码及 verify v001 通过。附逐帧页、对照片与限制说明。",
+      "updated_at": "2026-12-17T15:29:19+00:00"
     }
   }
 }

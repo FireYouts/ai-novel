@@ -1,0 +1,126 @@
+{
+  "source": "exports/v001/film.mp4",
+  "media": {
+    "frames": 768,
+    "fps": 24,
+    "canvas": [
+      2048,
+      1152
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "3254e578fe4e8b5f9830686b0fbd778efad87afc62d8967992c765c12b8759f6"
+  },
+  "use": [
+    0,
+    768
+  ],
+  "review": "exports/v001/review.json",
+  "basis": "exports/v001/edit.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物的形状与原画是否相符？预演模型不能判断的部分请标明。",
+    "动作 · 重心和接触顺序是否成立？起势、受力与收势各发生在哪几帧？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 视线、轴线、构图及光向与相邻镜头是否连续？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "edit": [
+    {
+      "id": "S01",
+      "version": "v001",
+      "use": [
+        0,
+        52
+      ],
+      "input_hash": "46ebfa26a7ea1367ab5e1a04f03715049e45822dff5e0b1bf142a8cf284e659f",
+      "sha256": "6eefbd80cfe81b10d3f07f988664974b98fa50810a0753f15d387d7ace760726",
+      "review_hash": "13c2b890825a273c5be1b4241cb61df061b61086bb5b74545a9e26a5f3cdcffc"
+    },
+    {
+      "id": "S02",
+      "version": "v001",
+      "use": [
+        0,
+        102
+      ],
+      "input_hash": "e2a1a9704e88ed8566361062c612abd46eb54bfb270672e60998a892494c8f05",
+      "sha256": "60a11ad2862e45a1322f5f826a3fedf250c265a0ba4a0f3cb067d6a1c6dc3b93",
+      "review_hash": "4d877e6501cdf292764358be44738517a555078c78db8bf7e8041894afbca753"
+    },
+    {
+      "id": "S03",
+      "version": "v001",
+      "use": [
+        0,
+        105
+      ],
+      "input_hash": "45829cd13072defe09e475680f7d6e3f7b0ef5c6d5cd4d4f02818d31d8b8ea02",
+      "sha256": "aa11b3da1ed70931c8dc505b1d58e9f401c0be502e017cdec8a9dd15fe19a754",
+      "review_hash": "a78e30b507582b24e20aa87c136e488522c14941ed66f50aec65aa91ec77cf58"
+    },
+    {
+      "id": "S04",
+      "version": "v001",
+      "use": [
+        0,
+        61
+      ],
+      "input_hash": "425ef51052de4026094867632664ff94cb402bd4d390d77e1d08d37d533c9b3d",
+      "sha256": "dc233858e7d4a9d6963b98f9fffc0f76d2ba2e5a4e8a69ac73a83c5beec4bb30",
+      "review_hash": "1cf60442bcf06059e49459edae007ed0b8f0429a6ea05ad9cc5010e20ed652d9"
+    },
+    {
+      "id": "S05",
+      "version": "v001",
+      "use": [
+        0,
+        128
+      ],
+      "input_hash": "23ed19d5e49434cf94e0d659d11406cf2f2e572051925fc43b12064dd3e888b5",
+      "sha256": "cfc8b889c6c67492a10634ca01f23aeeb39d56a470eee7d8f4adfa34a4341618",
+      "review_hash": "3c9e1dfb9a15893d9fbfcd2f63b49239c5f602447945e6c9513bb76c93d59756"
+    },
+    {
+      "id": "S06",
+      "version": "v001",
+      "use": [
+        0,
+        128
+      ],
+      "input_hash": "1c8c97fb3425ac627f20d4ab3b590761615d59d03b470e5fd5a077a998f466c4",
+      "sha256": "e8bd549129e1e75c7b2ec6cc38dd9c509f3eb082123a46c7203f6e23ebb85245",
+      "review_hash": "a24969d4fd5142b7a6c636f25ec4bdada5b60b7c815c9b96f4a5ab87daf96091"
+    },
+    {
+      "id": "S07",
+      "version": "v001",
+      "use": [
+        0,
+        114
+      ],
+      "input_hash": "3a66eb0303d3698d268b585aef3d092843053809d3d71905526acfd231c48b6c",
+      "sha256": "fe896fb6f76b27025198a96c53b51c194148c74a11bed268cdceee796726adef",
+      "review_hash": "4f8bbb624d307e34bbfce88985d9bf87951b8a10d934aaa4514441e4b2ac1ed6"
+    },
+    {
+      "id": "S08",
+      "version": "v001",
+      "use": [
+        0,
+        78
+      ],
+      "input_hash": "d348c8796fbbc696b8cd9de7ac87ade52a72b9f24d14232186c14dc479970743",
+      "sha256": "6e4083b0b9f5c386a76e8384a0b2bca7ca5cae3c67d078c2b8b04c025dfe8abb",
+      "review_hash": "d8f90b373ab68e14375517d20674e5727f43bc99bd4cc6577bf292a6e2b67c49"
+    }
+  ]
+}

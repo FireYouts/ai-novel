@@ -1,0 +1,37 @@
+{
+  "sha256": "dc233858e7d4a9d6963b98f9fffc0f76d2ba2e5a4e8a69ac73a83c5beec4bb30",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "达妮卡手套和长发在桌布前后有辨识度。",
+    "line_shadow": "头饰白边、桌布粉色暗部和黑手套层次分明。",
+    "acting": "预先张口半拍，急着伸手，布盖脸后停住。",
+    "contact": "用翅膀和翻布的姿势切换表现风，盖脸时两手抓布。",
+    "space": "右向的头发与上一镜的惊讶方向吻合。",
+    "speech": "嘴里一句等一下，第一音稍晚于张口，尾音后收嘴。",
+    "sound": "短静后风声扑面，爵士乐随后起。"
+  },
+  "evidence": [
+    {
+      "frame": 8,
+      "seen": "伸手试图制止，嘴张大。",
+      "heard": "等一下。"
+    },
+    {
+      "frame": 30,
+      "seen": "桌布自左下翻起。",
+      "heard": "风声掀起。"
+    },
+    {
+      "frame": 49,
+      "seen": "黑手套抓紧盖住脸的白布。",
+      "heard": "乐声重启。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    61
+  ]
+}
