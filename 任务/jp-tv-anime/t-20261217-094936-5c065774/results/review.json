@@ -13,7 +13,16 @@
   "performance": "F020 仍为左向睁眼，F022 开始闭眼。F024 起转面，视线向画面右侧落定。",
   "photography": "F019→020 原片本身换成清楚的原画。C 同时结束传播，青色虹膜变暗，睫毛变细，脸颊和刘海更清晰。",
   "audio": "完整实听 2.25 秒原声和 9.75 秒同屏音轨。风浪声中有两下短促的脚步样声响与摩擦声，无台词。三路独立输出 AAC 哈希一致。",
-  "verdict": "保留为试验。前 20 帧连续性优先选 C，整镜保守放大选 A，B 作为清晰度参考。保留原全片，不以试拍替换正式版本。",
+  "pilot_assessment": "保留为试验。前 20 帧连续性优先选 C，整镜保守放大选 A，B 作为清晰度参考。保留原全片，不以试拍替换正式版本。",
+  "author_selection": {
+    "work": "风从海上来",
+    "route": "B",
+    "model": "TencentARC AnimeSR v2",
+    "sample": "exports/animesr.mp4",
+    "settings": "results/animesr.json",
+    "archived_routes": ["A", "C"]
+  },
+  "verdict": "作者选定 B 供本片后续高清处理。A、C 仅留档。保留原全片。",
   "caveat": "C 使用开源 Ezsynth 传播，未测试商业网页编辑器。F020 后没有传播，不能据此判定该工具处理大转面的表现。",
   "metrics": "results/continuity.json"
 }
