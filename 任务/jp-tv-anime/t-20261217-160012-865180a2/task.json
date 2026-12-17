@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-160012-865180a2",
+  "title": "《坐好，薇斯纳！》达妮卡举指镜头 · 原生清晰度四方案实测",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T16:00:12+00:00",
+  "updated_at": "2026-12-17T16:45:04+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "沿用上一版作者提供的角色参考，只测单镜清晰度，16 GiB 显存与 64 GiB 内存。",
+      "updated_at": "2026-12-17T16:25:35+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "drafts/试拍设计.md",
+      "note": "核对官方模板、同硬件和相似手脸失真实测，选四套方案与旧片对照。",
+      "updated_at": "2026-12-17T16:25:35+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/试拍设计.md",
+      "note": "沿用原项目 S02 的中景部分，原分镜 check 通过，不改旧任务。",
+      "updated_at": "2026-12-17T16:25:35+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "drafts/试拍设计.md",
+      "note": "沿用已验 d2 干声，复听两句气口，按举指、转头与收指检查画面。",
+      "updated_at": "2026-12-17T16:25:35+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "drafts/试拍设计.md",
+      "note": "沿用原镜 S02 的带声预演与上轮实拍，无新剧本和剪辑。",
+      "updated_at": "2026-12-17T16:25:36+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "drafts/试拍设计.md",
+      "note": "对照原画 C0，核对 824×458、手套金边、指节、头饰和杯纹，SHA-256 已核实。",
+      "updated_at": "2026-12-17T16:25:36+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/实测结论.md",
+      "note": "止于单镜试拍。四方案和低分辨率补测均已生成，对照旧片，复看并复听。C 为首选试片，收指转头处仍待修，未替换原片或更改默认工作流。",
+      "updated_at": "2026-12-17T16:45:04+00:00"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

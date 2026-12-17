@@ -1,0 +1,138 @@
+{
+  "source": {
+    "old": {
+      "size": [
+        864,
+        480
+      ],
+      "frames": 90,
+      "fps": 24,
+      "has_audio": true,
+      "sha256": "6ca8db87dd129622d13efb6d188fc0f938317a96c2f67c5a36abac142a04eaff"
+    },
+    "A": {
+      "size": [
+        1344,
+        768
+      ],
+      "frames": 90,
+      "fps": 24,
+      "has_audio": true,
+      "sha256": "ce894336ea4fd7f1d2ebdf9db8fd66f0003a320f73c1934087bc7474b61c2413",
+      "elapsed_s": 312.28,
+      "max_gpu": 15200,
+      "max_ram": 49700,
+      "max_rss": 20074,
+      "min_commit_free": 1775
+    },
+    "B": {
+      "size": [
+        1344,
+        768
+      ],
+      "frames": 90,
+      "fps": 24,
+      "has_audio": true,
+      "sha256": "c91921a11e62ff13510b6955bf1f845728de2a6aaaa9b8000b721a16b5e9d67d",
+      "elapsed_s": 272.22,
+      "max_gpu": 15170,
+      "max_ram": 48284,
+      "max_rss": 20071,
+      "min_commit_free": 4862
+    },
+    "C": {
+      "size": [
+        1344,
+        768
+      ],
+      "frames": 90,
+      "fps": 24,
+      "has_audio": true,
+      "sha256": "fa892317743baca4955475f7f34963241ca2bf407022e876eb1ac815b5dca463",
+      "elapsed_s": 548.97,
+      "max_gpu": 15255,
+      "max_ram": 47369,
+      "max_rss": 19132,
+      "min_commit_free": 5199
+    },
+    "D": {
+      "size": [
+        1280,
+        704
+      ],
+      "frames": 93,
+      "fps": 24,
+      "has_audio": false,
+      "sha256": "aaa5b6866cce30494eb9f5786a9cfdbd5e39f564a5a5b73645c3dec96106ea4c",
+      "elapsed_s": 698.11,
+      "max_gpu": 15288,
+      "max_ram": 48606,
+      "max_rss": 20786,
+      "min_commit_free": 5428
+    },
+    "B480": {
+      "size": [
+        864,
+        480
+      ],
+      "frames": 90,
+      "fps": 24,
+      "has_audio": true,
+      "sha256": "9dffa2da733979aab9ab2d20c1807e33f008994af1c73c1467b0d0babcff41f3",
+      "elapsed_s": 295.27,
+      "max_gpu": 15401,
+      "max_ram": 47124,
+      "max_rss": 20154,
+      "min_commit_free": 4651
+    }
+  },
+  "selected": {
+    "size": [
+      1344,
+      768
+    ],
+    "frames": 90,
+    "fps": 24,
+    "has_audio": true,
+    "sha256": "3aa89defe4c0706d4762c8eb832801ac899cc9ab3a311897746aeaeb3bdf64d6",
+    "source": "C",
+    "video_packets": "SHA256=822e4d35dfed593650318acafdcdf64169aff7c33d4460d9d35507967b7d63ce"
+  },
+  "first_sha256": "14917a29e1fafb5b03868e6c27135e456eecf5f9820dd0b7de390227f4e79c24",
+  "audio_sha256": "b58ae98e886c6c6e49556bdf618081ed4b9b0d6148319ac1b56f8506c2cefe94",
+  "compare": {
+    "size": [
+      2560,
+      1536
+    ],
+    "frames": 450,
+    "fps": 24,
+    "has_audio": true,
+    "sha256": "cdf36053a867695cc100eeb0c9f0df2fbba4b96fab93c2cfd37f456e1ea90f31"
+  },
+  "poster_sha256": "85af220c213fd13c782050c3868642a1cb919b1837c940393c03f97dced2b6a2",
+  "motion_sha256": "9d4881758a302cd049d3e02c5a3f5d513dfc8b7ef5c9b726f8048b3c1df5f9d3",
+  "evidence_sha256": "d7df285e7765cbde550d084102260c01ab18f3655263e7d923116072fd0f38a9",
+  "full": [
+    0,
+    90
+  ],
+  "pairs": {
+    "A": [
+      90,
+      180
+    ],
+    "B": [
+      180,
+      270
+    ],
+    "C": [
+      270,
+      360
+    ],
+    "D": [
+      360,
+      450
+    ]
+  }
+}

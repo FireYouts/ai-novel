@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>达妮卡举指 · 原片对比</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1a3849;--base:#116566;--pale:#e2f3ee;--rust:#9a4a1d;--amber:#fff0d9;--fine:#59707d;--line:#dbe6e6}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 78% 0%,#fff2d8,transparent 48%),linear-gradient(150deg,#ddf3f0,#fafafa 52%,#f8f4ed);min-height:100vh;font:15px/1.45 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}
+main{width:min(96vw,1960px);margin:auto;padding:clamp(12px,2.2vh,32px) 0 16px}
+header,.brand,.head,.line,.bar,.tools,.info,.group,.title,footer{display:flex;align-items:center;gap:10px}
+header,.head,.line,.bar,.tools,.info,footer{justify-content:space-between}
+.brand{gap:12px}
+header{margin:0 1px 15px}
+header svg{height:47px;width:47px}
+h1{font-size:clamp(22px,2.1vw,34px);letter-spacing:.03em;line-height:1.3;margin:0}
+.title{gap:7px;align-items:baseline}
+.title span{font-size:clamp(15px,1.4vw,24px);font-weight:500}
+.info,small,footer{font-size:13px;color:var(--fine)}
+a{color:var(--base);font-weight:600;text-decoration:none}
+a:hover{text-decoration:underline}
+.ref{background:#ffffffa6;border:1px solid #e0e5df;padding:6px 12px;border-radius:9px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+article,.dock{background:#fff;box-shadow:0 5px 21px #334b5610;outline:1px solid #2d566313;border-radius:17px;overflow:hidden}
+article{min-width:0}
+.head{padding:11px 15px}
+.group{gap:6px}
+.side{padding:4px 9px;background:var(--pale);color:#104f50;border-radius:8px;font-weight:700}
+#right .side{background:var(--amber);color:var(--rust)}
+button,select,input{cursor:pointer;accent-color:var(--base)}
+button,select{border:none;color:inherit;font:inherit;font-size:14px;white-space:nowrap}
+button{background:transparent;padding:7px 12px;border-radius:9px;font-weight:500}
+button:hover{background:#e8f2f2;color:#084f52}
+button.on{background:var(--pale);color:#005957;font-weight:650}
+select{max-width:100%;font-weight:700;font-size:16px;padding:6px 21px 6px 4px;background:#fff}
+input:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e4a538;outline-offset:-1px}
+.head a{font:600 13px/1.4 Consolas,monospace;white-space:nowrap;letter-spacing:.02em}
+.frame{position:relative;aspect-ratio:16/9;background:#e2e9e9;overflow:hidden;cursor:zoom-in;touch-action:none;user-select:none}
+.frame.zoom{cursor:grab}
+.frame.zoom:active{cursor:grabbing}
+.frame video,.frame img{position:absolute;display:block;max-width:none;pointer-events:none;user-select:none}
+.msg{position:absolute;inset:0;background:#edf2f2;display:grid;place-content:center;text-align:center;color:var(--fine);padding:20px}
+[hidden]{display:none!important}
+.line{padding:10px 14px 2px}
+code,.clock{font:600 14px/1.38 Consolas,monospace;font-variant-numeric:tabular-nums}
+code{color:var(--base);background:#edf6f4;padding:5px 8px;border-radius:7px;min-width:55px;text-align:center}
+.bar{padding:4px 14px 10px;gap:6px}
+.bar button,.line button{font-size:13px;padding:6px 9px}
+.pin{border:1px solid var(--line);min-width:71px}
+.pin.on{color:#87481f;background:var(--amber);border-color:#efdfbd}
+input[type=range]{display:block;width:100%;min-width:50px;height:25px;margin:0}
+.bar input{flex:1}
+button:disabled,input:disabled{opacity:.45;cursor:default}
+.local{font-size:13px;color:var(--fine)}
+.dock{padding:13px 19px 15px;margin-top:15px}
+.ruler{position:relative;flex:1;padding-top:3px}
+.ruler:before{position:absolute;left:calc(8px + (100% - 16px) * .29213483);top:0;height:5px;width:3px;content:'';background:#c06a2e;border-radius:3px;pointer-events:none}
+.timer{font:600 14px Consolas,monospace;white-space:nowrap}
+.timer span{font-weight:400;color:var(--fine)}
+#play{padding:8px 19px;min-width:100px;color:white;background:var(--base);font-weight:600}
+#play:hover{background:#064d50}
+#play b{font-family:Arial,sans-serif;font-size:12px;margin-right:7px}
+#mark{color:#84441c;background:var(--amber);font-weight:650}
+#mark:hover{background:#ffdfae}
+.tools{margin-top:8px;gap:6px;flex-wrap:wrap}
+.tools .group{gap:3px}
+.pill{padding:3px;background:#f3f7f7;border-radius:11px}
+.pill button{padding:6px 12px}
+.rate button{font:600 14px/1.4 Arial,sans-serif}
+.rate .on{background:white;box-shadow:0 1px 4px #24415126}
+footer{margin:12px 3px 0;flex-wrap:wrap;gap:4px 14px}
+.help{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:14px;margin-top:11px;color:var(--fine)}
+.help strong{font-weight:650;color:var(--ink)}
+.help b{color:#ac581d;font-size:17px}
+.tools span{font-size:13px;color:var(--fine);padding:0 5px}
+@media(max-height:780px) and (min-width:981px){
+main{padding-top:10px}header{margin-bottom:10px}header svg{width:40px;height:40px}
+.head{padding:7px 11px}.dock{margin-top:10px;padding:8px 14px 10px}
+.line{padding-top:6px}.bar{padding-bottom:6px}.help{margin-top:6px}footer{margin-top:6px}.tools{margin-top:5px}
+}
+@media(max-width:1220px){.tools button{padding:6px 9px}.info small{display:none}.line small{font-size:12px}.group{gap:3px}.line button{padding:5px 8px}.line,.head,.bar{padding-left:10px;padding-right:10px}.head select{font-size:14px}}
+@media(max-width:980px){.compare{gap:9px}.info{display:none}.head .side{display:none}.head select{padding-right:2px}.line small{display:none}.head a{font-size:12px}.line{justify-content:center}.bar button{padding:5px 6px}.bar code{font-size:13px;min-width:43px}.dock{padding:10px}.title span{font-size:16px}.timer span{display:none}header svg{width:38px;height:38px}.tools{justify-content:flex-start}}
+@media(max-width:730px){.compare{grid-template-columns:1fr}main{padding-top:10px}.head{padding:5px 10px}.head .side{display:inline-block}header{margin-bottom:9px}.title span{font-size:13px}.title{display:block}.line{padding:5px 9px 0;justify-content:space-between}.line small{display:block}.bar{padding:2px 10px 6px}.dock{margin-top:10px}.tools span{display:none}.tools .group:first-child{flex-wrap:wrap}.help{font-size:13px}.tools{gap:5px}#play{padding:7px 9px;min-width:76px}}
+@media(max-width:490px){.line small{display:none}.line{justify-content:center}.head .side{display:none}.head a{font-size:11px}.head select{font-size:13px}.title span{display:none}.brand{gap:8px}.brand svg{width:34px;height:34px}h1{font-size:21px}.row{gap:5px}.timer{font-size:12px}.tools button{font-size:13px;padding:6px}.tools .group{flex-wrap:wrap}.head{gap:4px}.bar .group{gap:0}.bar .pin{min-width:62px}.timer code{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<svg aria-hidden="true" viewBox="0 0 48 48">
+<rect width="48" height="48" rx="15" fill="#126262"/>
+<path d="M8 24Q24 5 40 24Q24 43 8 24Z" fill="#fdfeec"/>
+<circle cx="24" cy="24" r="8" fill="#64b9b3"/><circle cx="24" cy="24" r="4.8" fill="#163b47"/><circle cx="27" cy="21" r="2.5" fill="#fff"/>
+<path d="M35 4L36.5 9.5L42 11L36.5 12.5L35 18L33.5 12.5L28 11L33.5 9.5Z" fill="#ffd06b"/>
+</svg>
+<div class="title"><h1>达妮卡举指</h1><span>原画与原生视频对照</span></div>
+</div>
+<div class="info"><small>同一张原画　·　未超分　·　24 帧/秒　·　静音循环</small><a class="ref" target="_blank" rel="noopener" href="四方案同屏.mp4">同屏视频 ↗</a><a class="ref" target="_blank" rel="noopener" href="举指同刻.png">第 26 帧 ↗</a><a class="ref" target="_blank" rel="noopener" href="../../t-20261217-142948-ecf08dae/inputs/keys/C0.png">原画 ↗</a></div>
+</header>
+<div class="compare">
+<article id="left"></article><article id="right"></article>
+</div>
+<div class="dock">
+<div class="bar" style="padding:0;gap:12px">
+<button id="play"><b>▶</b>播放</button>
+<div class="ruler"><input type="range" min="0" max="89" step="1" value="0" id="scrub" aria-label="联动定位"></div>
+<div class="timer"><code id="common">F00</code>　<b id="clock">0.000</b> <span>/ 3.750 秒</span></div>
+</div>
+<div class="tools">
+<div class="group">
+<button id="prev">← 上一帧</button><button id="next">下一帧 →</button><button id="sync">重新对齐</button>
+<button id="mark" title="左侧切到旧版，两侧定位至 F26">旧版问题点 F26</button>
+</div>
+<div class="group pill rate" aria-label="播放速度"><button data-rate=".25">0.25×</button><button data-rate=".5">0.5×</button><button class="on" data-rate="1">1×</button></div>
+<div class="group pill" id="parts"><span>两侧同看</span><button data-spot="eye">眼部</button><button data-spot="hand">指尖</button><button data-spot="cup">茶杯</button><button data-spot="all">全景</button></div>
+</div>
+</div>
+<div class="help"><b>•</b><strong>同帧的动作可能不同。</strong>拖动单侧进度条锁定该帧，在另一侧查找相近的动作。点击画面放大，拖动查看，再点还原。</div>
+<div class="tools" style="justify-content:flex-start;gap:8px">
+<span>快速对照</span>
+<button data-duo="old A 26">旧版与 A · 只改分辨率</button>
+<button data-duo="B480 B 18">v4 · 480p 与 768p</button>
+<button data-duo="A B 47">A 与 B · 转头眨眼</button>
+<button data-duo="B C 0">B 与 C · 加速与标准</button>
+<button data-duo="C D 0">C 与 D · H3 与 Wan</button>
+<a class="ref" target="_blank" rel="noopener" href="原片与上版成片.png">放大前后 ↗</a>
+<a class="ref" target="_blank" rel="noopener" href="转头与收指.png">收指五帧 ↗</a>
+<a class="ref" target="_blank" rel="noopener" href="C原画幅与原配音.mp4">C 原画幅带声 ↗</a>
+</div>
+<footer><span>前 90 帧循环播放（F00–F89）。D 取 93 帧中的前 90 帧。原画像素 824 × 458，1:1 按屏幕物理像素显示。</span><span>空格 播放 / 暂停　　← → 逐帧</span></footer>
+</main>
+<template id="pane">
+<div class="head"><div class="group"><span class="side"></span><select></select></div><a class="source" target="_blank" rel="noopener"></a></div>
+<div class="frame">
+<video muted playsinline preload="auto" disablepictureinpicture></video><img hidden alt="达妮卡举指原画">
+<div class="msg">读取本地原片…</div>
+</div>
+<div class="line"><small class="local">点击画面放大</small><div class="group"><button data-zoom="fit" class="on">全景</button><button data-zoom="native">1:1</button><button data-zoom="2">2×</button><button data-zoom="4">4×</button></div></div>
+<div class="bar"><code>F00</code><input type="range" min="0" max="89" value="0" step="1">
+<div class="group"><button data-delta="-1" title="单侧上一帧">−</button><button data-delta="1" title="单侧下一帧">＋</button></div><button class="pin">锁定</button></div>
+</template>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const old='../../t-20261217-142948-ecf08dae/inputs/';
+const sources={
+ old:['旧版 · H3 480p',old+'h3/scold.mp4',864,480],
+ A:['A · H3 768p 原 Turbo','../inputs/A.mp4',1344,768],
+ B:['B · H3 768p Turbo v4','../inputs/B.mp4',1344,768],
+ C:['C · H3 768p 标准 20 步','../inputs/C.mp4',1344,768],
+ D:['D · Wan 2.2 5B','../inputs/D.mp4',1280,704],
+ B480:['补测 · H3 480p Turbo v4','../inputs/B480.mp4',864,480],
+ ref:['原画 · C0',old+'keys/C0.png',824,458]
+};
+const clamp=(x,a,b)=>Math.min(Math.max(x,a),b),fps=24,count=90,duration=count/fps;
+const label=f=>'F'+String(f).padStart(2,'0'),at=f=>(f+.08)/fps;
+const frameAt=t=>clamp(Math.floor(t*fps+.00001),0,89);
+const panes=[];
+let frame=0,rate=1,playing=false,raf=0;
+function showTime(f){
+ frame=f;
+ $('scrub').value=f;
+ $('common').textContent=label(f);
+ $('clock').textContent=(f/fps).toFixed(3);
+}
+function setFrame(p,f){
+ p.f=f;
+ p.slide.value=f;
+ p.counter.textContent=p.still?'原画':label(f);
+}
+function seek(p,f){
+ if(p.still)return;
+ setFrame(p,f);
+ if(p.v.readyState>=1)p.v.currentTime=at(f);
+}
+function active(){return panes.filter(p=>!p.still&&!p.locked&&!p.failed);}
+function paintLocks(){
+ for(const p of panes){
+  p.pin.classList.toggle('on',p.locked);
+  p.pin.setAttribute('aria-pressed',p.locked);
+  p.pin.textContent=p.locked?'已锁定':'锁定';
+  p.pin.title=p.locked?'解锁并对齐':'保持当前画面';
+ }
+ $('play').disabled=!active().length;
+}
+function stop(){
+ playing=false;
+ cancelAnimationFrame(raf);
+ $('play').innerHTML='<b>▶</b>播放';
+ for(const p of panes){
+  p.v.pause();
+  if(p.still||p.locked)continue;
+  seek(p,frame);
+ }
+}
+function pin(p,f){
+ stop();
+ p.locked=true;
+ seek(p,clamp(f,0,89));
+ paintLocks();
+}
+function go(f,reset=false){
+ stop();
+ f=clamp(f,0,89);
+ for(const p of panes){
+  if(reset)p.locked=false;
+  if(!p.locked)seek(p,f);
+ }
+ showTime(f);paintLocks();
+}
+function playVideo(p){
+ if(p.v.paused){
+  p.v.playbackRate=rate;
+  p.v.play().catch(e=>{
+   if(e.name==='AbortError'||!playing)return;
+   stop();p.note.hidden=false;p.note.textContent='当前浏览器无法播放，请点右上角分辨率打开源文件。';
+  });
+ }
+}
+function tick(){
+ if(!playing)return;
+ const list=active();
+ if(!list.length){stop();return;}
+ let t=list[0].v.currentTime;
+ // Stop the 93-frame clip at the same cut as the other clips.
+ if(list.some(p=>p.v.ended||p.v.currentTime>=duration-.003)){
+  for(const p of list){seek(p,0);playVideo(p);}
+  t=0;
+ }
+ const f=frameAt(t);showTime(f);
+ for(const p of list){
+  const v=p.v;
+  if(!v.seeking&&Math.abs(v.currentTime-t)>.042)v.currentTime=t;
+  setFrame(p,frameAt(v.currentTime));
+ }
+ raf=requestAnimationFrame(tick);
+}
+function toggle(){
+ if(playing){stop();return;}
+ const list=active();
+ if(!list.length)return;
+ playing=true;
+ $('play').innerHTML='<b>Ⅱ</b>暂停';
+ for(const p of list){seek(p,frame);playVideo(p);}
+ raf=requestAnimationFrame(tick);
+}
+function fit(p){
+ const w=p.box.clientWidth,h=p.box.clientHeight;
+ const img=p.still?p.img:p.v;
+ const spec=sources[p.menu.value];
+ const W=(p.still?img.naturalWidth:img.videoWidth)||spec[2];
+ const H=(p.still?img.naturalHeight:img.videoHeight)||spec[3];
+ const scale=p.zoom==='native'?1/(devicePixelRatio||1):Math.min(w/W,h/H)*(p.zoom==='fit'?1:+p.zoom);
+ const width=W*scale,height=H*scale;
+ const x=width<=w?(w-width)/2:clamp(w/2-p.x*width,w-width,0);
+ const y=height<=h?(h-height)/2:clamp(h/2-p.y*height,h-height,0);
+ img.style.cssText='left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+height+'px';
+ p.box.classList.toggle('zoom',p.zoom!=='fit');
+ p.layout={x,y,width,height};
+ p.local.textContent=p.zoom==='fit'?'点击画面放大':p.zoom==='native'?'原始像素 · 可拖动':'拖动局部 · 单击还原';
+ p.zooms.forEach(b=>b.classList.toggle('on',b.dataset.zoom===p.zoom));
+}
+function magnify(p,mode,x=.59,y=.3){
+ p.zoom=mode;p.x=x;p.y=y;fit(p);
+}
+function read(p,key){
+ stop();
+ p.menu.value=key;
+ p.still=key==='ref';p.failed=false;p.locked=false;
+ let [name,path,w,h]=sources[key];
+ p.link.href=path;
+ p.link.textContent=w+' × '+h+' ↗';
+ p.note.hidden=false;p.note.textContent='载入中…';
+ p.img.hidden=!p.still;p.v.hidden=p.still;
+ p.controls.forEach(b=>b.disabled=p.still);
+ setFrame(p,frame);
+ if(p.still){
+  p.v.removeAttribute('src');p.v.load();
+  p.img.src=path;
+ }else{
+  p.v.muted=true;
+  p.v.src=path;p.v.load();
+ }
+ paintLocks();fit(p);
+}
+function add(id,title){
+ const root=$(id);
+ root.appendChild($('pane').content.cloneNode(true));
+ const pick=q=>root.querySelector(q);
+ const p={root,v:pick('video'),img:pick('img'),menu:pick('select'),pin:pick('.pin'),note:pick('.msg'),
+   local:pick('.local'),box:pick('.frame'),counter:pick('code'),slide:pick('input'),link:pick('.source'),
+   zooms:[...root.querySelectorAll('[data-zoom]')],controls:[...root.querySelectorAll('.bar button,.bar input')],
+   x:.5,y:.5,zoom:'fit',f:0,locked:false,failed:false};
+ panes.push(p);
+ pick('.side').textContent=title;
+ p.menu.setAttribute('aria-label',title+'画面来源');p.slide.setAttribute('aria-label',title+'单侧定格');
+ for(const [key,value] of Object.entries(sources))p.menu.add(new Option(value[0],key));
+ p.menu.onchange=()=>read(p,p.menu.value);
+ p.v.onloadedmetadata=()=>{if(p.still)return;seek(p,p.f);fit(p);};
+ p.v.onloadeddata=()=>{if(!p.still)p.note.hidden=true;};
+ p.img.onload=()=>{if(p.still){p.note.hidden=true;fit(p);}};
+ function failed(){
+  p.failed=true;p.note.hidden=false;p.note.textContent='此文件尚未就绪或格式不受支持。请选择其他来源。';
+  if(playing)stop();paintLocks();
+ }
+ p.v.onerror=()=>{if(!p.still)failed();};
+ p.img.onerror=()=>{if(p.still)failed();};
+ p.pin.onclick=()=>{
+  if(p.locked){stop();p.locked=false;seek(p,frame);paintLocks();}
+  else pin(p,p.f);
+ };
+ p.slide.oninput=()=>pin(p,Number(p.slide.value));
+ root.querySelectorAll('[data-delta]').forEach(b=>b.onclick=()=>pin(p,p.f+Number(b.dataset.delta)));
+ p.zooms.forEach(b=>b.onclick=()=>magnify(p,b.dataset.zoom,p.zoom==='fit'?.59:p.x,p.zoom==='fit'?.30:p.y));
+ let drag=null;
+ p.box.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  p.box.setPointerCapture(e.pointerId);
+  const r=p.box.getBoundingClientRect(), l=p.layout;
+  drag={u:e.clientX,v:e.clientY,cx:(e.clientX-r.left-l.x)/l.width,cy:(e.clientY-r.top-l.y)/l.height,
+    x:(r.width/2-l.x)/l.width,y:(r.height/2-l.y)/l.height,moved:false};
+ };
+ p.box.onpointermove=e=>{
+  if(!drag||!e.isPrimary||p.zoom==='fit')return;
+  const dx=e.clientX-drag.u,dy=e.clientY-drag.v;
+  if(Math.hypot(dx,dy)>4)drag.moved=true;
+  if(drag.moved)magnify(p,p.zoom,clamp(drag.x-dx/p.layout.width,0,1),clamp(drag.y-dy/p.layout.height,0,1));
+ };
+ p.box.onpointerup=e=>{
+  if(!drag||!e.isPrimary)return;
+  if(!drag.moved)magnify(p,p.zoom==='fit'?'4':'fit',clamp(drag.cx,0,1),clamp(drag.cy,0,1));
+  drag=null;
+ };
+ p.box.onpointercancel=()=>drag=null;
+ new ResizeObserver(()=>fit(p)).observe(p.box);
+ return p;
+}
+const left=add('left','左'),right=add('right','右');
+read(left,'old');read(right,'A');
+$('scrub').oninput=e=>go(+e.target.value,!active().length);
+$('play').onclick=toggle;
+$('prev').onclick=()=>go((frame+89)%90,!active().length);
+$('next').onclick=()=>go((frame+1)%90,!active().length);
+$('sync').onclick=()=>go(frame,true);
+document.querySelectorAll('[data-duo]').forEach(button=>button.onclick=()=>{
+ const [a,b,f]=button.dataset.duo.split(' ');
+ read(left,a);read(right,b);
+ magnify(left,'fit');magnify(right,'fit');
+ go(+f,true);
+});
+$('mark').onclick=()=>{
+ if(left.menu.value!=='old')read(left,'old');
+ go(26,true);
+};
+document.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{
+ rate=+b.dataset.rate;
+ panes.forEach(p=>p.v.playbackRate=rate);
+ document.querySelectorAll('[data-rate]').forEach(other=>other.classList.toggle('on',other===b));
+});
+const spots={eye:[.60,.309],hand:[.404,.384],cup:[.526,.862]};
+document.querySelectorAll('[data-spot]').forEach(b=>b.onclick=()=>{
+ for(const p of panes){
+  let pair=spots[b.dataset.spot];
+  if(b.dataset.spot==='hand'&&p.menu.value==='D'){
+   const progress=clamp((p.f-17)/10,0,1);
+   pair=[.408+.039*progress,.37+.45*progress];
+  }
+  pair?magnify(p,'4',...pair):magnify(p,'fit');
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;
+ if(e.target.tagName==='INPUT'&&e.code!=='Space')return;
+ const fn={Space:toggle,ArrowLeft:()=>$('prev').click(),ArrowRight:()=>$('next').click()}[e.code];
+ if(fn){e.preventDefault();fn();}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop();});
+</script>
+</body>
+</html>

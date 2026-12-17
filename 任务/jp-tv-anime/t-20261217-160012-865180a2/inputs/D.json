@@ -1,0 +1,201 @@
+{
+  "output": "D.mp4",
+  "width": 1280,
+  "height": 704,
+  "frames": 93,
+  "fps": 24,
+  "seconds": 3.875,
+  "audio": false,
+  "mode": "Wan2.2-TI2V-5B I2V",
+  "seed": 623331,
+  "sampler": "uni_pc",
+  "steps": 20,
+  "source": {
+    "image": "t-20261217-142948-ecf08dae/inputs/keys/C0.png",
+    "image_sha256": "14917a29e1fafb5b03868e6c27135e456eecf5f9820dd0b7de390227f4e79c24",
+    "image_size": [
+      824,
+      458
+    ],
+    "resize": "Wan22ImageToVideoLatent center crop, bilinear",
+    "prompt": "t-20261217-142948-ecf08dae/inputs/h3/scold.json",
+    "prompt_sha256": "32464b93d79ed3a54464849f4ba32e45cee8da1db0f26fec8cddb44708b3aa0e",
+    "field": "graph.7.inputs.prompt / integrated_multimodal_description / Shot 1",
+    "original_frames": 90,
+    "original_fps": 24
+  },
+  "template": {
+    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_wan2_2_5B_ti2v.json",
+    "local_sha256": "8f761d02dfd52fb769249cf240d04bdfb23c8bd722662828572362b98fc77ec6",
+    "default_frames": 121
+  },
+  "model_bytes": {
+    "wan2.2_ti2v_5B_fp16.safetensors": 9999658848,
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors": 6735906897,
+    "wan2.2_vae.safetensors": 1409400960
+  },
+  "reserve_gib": 3.0,
+  "graph": {
+    "37": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "wan2.2_ti2v_5B_fp16.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "38": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "type": "wan",
+        "device": "default"
+      }
+    },
+    "39": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "wan2.2_vae.safetensors"
+      }
+    },
+    "48": {
+      "class_type": "ModelSamplingSD3",
+      "inputs": {
+        "model": [
+          "37",
+          0
+        ],
+        "shift": 8.0
+      }
+    },
+    "56": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "C0.png"
+      }
+    },
+    "55": {
+      "class_type": "Wan22ImageToVideoLatent",
+      "inputs": {
+        "vae": [
+          "39",
+          0
+        ],
+        "start_image": [
+          "56",
+          0
+        ],
+        "width": 1280,
+        "height": 704,
+        "length": 93,
+        "batch_size": 1
+      }
+    },
+    "6": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "38",
+          0
+        ],
+        "text": "One uninterrupted high-end hand-drawn Japanese 2D cel anime cut. Precise thin colored linework, stable costumes, sharp clean eyes. Bright warm palace gallery in winter. A medium dialogue shot, camera stationary. The dark teal haired adult maid starts lecturing a friend just offscreen. She speaks Mandarin saying 茶还要泡两分钟，能不能老老实实坐一会儿？ Lips articulate naturally. Her raised black gloved index finger wags once, then stops. She opens her bright cyan eyes and looks down toward screen left. She tilts her head slightly, then closes her mouth, waiting patiently. Tea steam and stray locks gently move. Dry comedy. No subtitles or text. Single continuous shot."
+      }
+    },
+    "7": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "38",
+          0
+        ],
+        "text": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走"
+      }
+    },
+    "3": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "48",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "7",
+          0
+        ],
+        "latent_image": [
+          "55",
+          0
+        ],
+        "seed": 623331,
+        "steps": 20,
+        "cfg": 5.0,
+        "sampler_name": "uni_pc",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "8": {
+      "class_type": "VAEDecodeTiled",
+      "inputs": {
+        "samples": [
+          "3",
+          0
+        ],
+        "vae": [
+          "39",
+          0
+        ],
+        "tile_size": 704,
+        "overlap": 128,
+        "temporal_size": 96,
+        "temporal_overlap": 8
+      }
+    },
+    "57": {
+      "class_type": "CreateVideo",
+      "inputs": {
+        "images": [
+          "8",
+          0
+        ],
+        "fps": 24.0
+      }
+    },
+    "58": {
+      "class_type": "SaveVideo",
+      "inputs": {
+        "video": [
+          "57",
+          0
+        ],
+        "filename_prefix": "D",
+        "format": "mp4",
+        "format.codec": "h264"
+      }
+    }
+  },
+  "comfyui": "0.46.2",
+  "torch": "2.7.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "mmap": [
+    "wan2.2_vae.safetensors",
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "wan2.2_ti2v_5B_fp16.safetensors"
+  ],
+  "peak_allocated_bytes": 12212239360,
+  "peak_reserved_bytes": 13289652224,
+  "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1280,
+    "height": 704,
+    "avg_frame_rate": "24/1",
+    "duration": "3.875000",
+    "nb_read_frames": "93"
+  },
+  "sha256": "aaa5b6866cce30494eb9f5786a9cfdbd5e39f564a5a5b73645c3dec96106ea4c",
+  "elapsed_seconds": 696.83
+}
