@@ -1,0 +1,42 @@
+{
+  "sha256": "03355c2a4d5d1374eafc7fa40a774c27dfa8126fc81cdf881cb34c3eaf914bda",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "头饰与手套颜色都能对应前一组，造型有意简化。",
+    "line_shadow": "粗外线与色块整体切换。",
+    "acting": "先压脸，腿扑腾，停顿，再补一个字。",
+    "contact": "手掌和脸颊压在一起，另一只手保持下垂。",
+    "space": "左侧撞入，右侧站稳，全段保持 Q 版。",
+    "speech": "最后由达妮卡补卡，闭口停住。",
+    "sound": "撞击后扑腾，短暂静音后补字，音乐收尾。"
+  },
+  "evidence": [
+    {
+      "frame": 3,
+      "seen": "手套压住脸",
+      "heard": "撞击"
+    },
+    {
+      "frame": 20,
+      "seen": "眼睛瞪圆双腿翘起",
+      "heard": "一串扑腾声"
+    },
+    {
+      "frame": 50,
+      "seen": "达妮卡开口",
+      "heard": "卡"
+    },
+    {
+      "frame": 70,
+      "seen": "两人定在一冷一恼的表情",
+      "heard": "尾声音乐"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    78
+  ]
+}

@@ -1,4 +1,4 @@
-# 日式 TV 动画 V3.3 高清补画
+# 日式 TV 动画高清补画与关键姿势返修
 
 [制片入口](日式TV动画制作.md) · [《风从海上来》转头计划](../.agents/skills/jp-tv-anime/assets/finish.json) · [对照片](../任务/jp-tv-anime/t-20261217-071349-579c0b20/results/regression/exports/v002/film.mp4) · [带接点的对照图](../任务/jp-tv-anime/t-20261217-071349-579c0b20/results/regression/exports/v002/compare-001.png)
 
@@ -13,6 +13,37 @@
 | 仍有重瞳、断线、眉眼粘连 | 圈出受损区域。优先从 Topaz Artemis LQ 2× 参照取单格或四格。补画只覆盖指定区域，全片以 Real-ESRGAN 底片为准。 |
 | 测试裁区、蒙版或构图 | `mode: "preview"` 用 FLUX.2 [klein] 9B 试画 4 步。定稿改回 `"final"`，另建工作版，用 Qwen Image 2.1 画 25 步。 |
 | 本机反复画错关键姿势 | 先拆成单张、缩小裁区或重选参考。必要时按作者授权手工用 GPT Image 或手绘返修，填明来源。工具不自动调用远端。 |
+
+## V3.8 多图参考修首尾姿势
+
+首尾原画已经出现躯干缩短、坐点漂浮或面部轮廓变化时，先用本机 Qwen Image 2.1 单张返修。把该时刻的原画作为 `<image1>`，在提示词里明确哪些动作、表情和机位必须保留。逐张指定其余图片只提供的依据，例如 `<image2>` 的骨盆与凳面接触，`<image3>` 的同转角脸型。优先用核准设定或通过的同角度原画。
+
+在项目根目录调用 [tv_anime_ink.py](../tools/tv_anime_ink.py)。示例里的任务 ID、文件名、画幅和提示词按实际镜头替换。只需预览节点时运行到 `ink.graph` 即可。`generate` 会在本机串行启动独立工作进程，一次只出一张，已有同名目标会拒绝写入。
+
+```python
+from pathlib import Path
+import json
+from tools import tv_anime_ink as ink
+
+root = Path("任务/jp-tv-anime/任务ID")
+keys = root / "inputs/keys"
+refs = (keys / "seat.png", keys / "face.png")
+dest = root / "revisions/keys/v001/end.png"
+prompt = (
+    "编辑<image1>，保留当前低机位、视线、笑容、指向和马尾的运动方向。"
+    "只参考<image2>的腰背长度和臀部与凳面的接触，让两膝衔接自然。"
+    "只参考<image3>的下颌轮廓、眼距与额饰。画面中保持一人一凳。"
+)
+args = ("qwen", prompt, 1024, 576, 87051)
+plan = ink.graph(*args, reference_count=len(refs))
+result = ink.generate(keys / "end.png", dest, *args, references=refs)
+with dest.with_suffix(".json").open("x", encoding="utf-8") as out:
+    json.dump(result, out, ensure_ascii=False, indent=2)
+```
+
+主图决定画幅，宽高填 32 的倍数，保持原构图比例。额外参考传有序列表或元组，单张也写成 `(path,)`。全部使用单帧 PNG。编码器按各自尺寸取整到 32 的倍数。主图以外可接 0 至 15 张，这是本机节点的接口上限。16 GB 显存先从一张辅助参考试起，按需要裁到有效区域，逐项加图。Klein 不接附加参考。结果中的 `input_sha256` 对应主图，`references_sha256` 在有附加图时按传入顺序记录摘要。控制图和蒙版另传，不占参考序号。
+
+首尾各用自己的原画做主图，保持同一套人物和道具依据。两张返修稿先做[跨镜作画检查](日式TV动画作画检查.md)，检验同一人的脸型、服饰和骨架能否连起来，尤其留意参考图的姿态有没有盖掉原表演。通过后再送入 H3，检查转身中段和动作接点。额外参考只用于这次单张编辑，不会给视频添加帧，也不写进 `drafts/finish.json` 的 groups。
 
 ## 先保留运动和结构
 

@@ -1,0 +1,39 @@
+{
+  "original": {
+    "file": "t-20261217-182355-2b80df5b/exports/v001/film.mp4",
+    "size": 85852002,
+    "sha256": "362ce108cb84ae01efc8ad828a334568ff3cd17db5d0a201f2b3e8696971ecd8",
+    "aac_sha256": "SHA256=63ffc65fad2e2fc615d1518b7a51a13bf7c857e0d4b31cc6025b1c0c7496f3e0"
+  },
+  "revised": {
+    "file": "t-20261217-200531-853687b9/exports/v001/film.mp4",
+    "size": 85106594,
+    "sha256": "d3ce09a58e3b6c0806ef8ded677e02efd16a7fd6641e1958283d81fe1571d743",
+    "aac_sha256": "SHA256=63ffc65fad2e2fc615d1518b7a51a13bf7c857e0d4b31cc6025b1c0c7496f3e0"
+  },
+  "comparison": {
+    "file": "t-20261217-200531-853687b9/exports/compare.mp4",
+    "size": 53608302,
+    "sha256": "926bb678bd028e7d22e93c8314bcb4c5267522a7ef60183ce3a2f0fd8c72b8dc",
+    "aac_sha256": "SHA256=63ffc65fad2e2fc615d1518b7a51a13bf7c857e0d4b31cc6025b1c0c7496f3e0"
+  },
+  "tests": {
+    "run": 172,
+    "skipped": 1,
+    "failed": 0
+  },
+  "viewer_test": {
+    "engine": "Chrome",
+    "direct_seek": [
+      467,
+      569
+    ],
+    "step": [
+      467,
+      468,
+      467
+    ],
+    "duration": 32
+  },
+  "task": "t-20261217-200531-853687b9"
+}

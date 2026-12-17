@@ -1,0 +1,145 @@
+{
+  "input_keys": {
+    "turn": "9cb1c397c555c44afbf90fc144a894821730bb02aa92a0d5fafaf9d802b83410",
+    "B1": "43cf7e4a6742b2c7a0e289c371a33d280e0d4bd9a2610f471ce26450d631fe5f"
+  },
+  "size": [
+    1024,
+    576
+  ],
+  "seconds": 47.81,
+  "sha256": "da71c12dfdd74dac9e6027040f8cd2dfef8c1666c425c95659b97f2bb775160c",
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "guide.png"
+      }
+    },
+    "2": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1024,
+        "height": 576,
+        "crop": "disabled"
+      }
+    },
+    "3": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "4": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "device": "default",
+        "type": "qwen_image"
+      }
+    },
+    "5": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      }
+    },
+    "6": {
+      "class_type": "TextEncodeQwenImage21",
+      "inputs": {
+        "clip": [
+          "4",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "prompt": "图<image1>是日系赛璐璐动画滑行中远景，请画同一镜头下一张关键姿势。参考<image2>中同一位成年女精灵飞吻前的手势、脸部五官和刘海。主体大小、构图、座椅、光线和衣着严格跟图一。她一直倒坐在向画面右侧滑动的小圆木凳上，躯干、下半身和双膝一直偏向画面左边，双脚并排抬起离地。上半身自然微微前倾，转头向镜头歪头，睁着两只翠绿色眼睛狡黠微笑，脸边的白手套移到嘴唇下方，手掌心朝上准备送飞吻，另一只手扶着凳子。长金发被风吹得高高飘向画面左方，薄翼轻扬。保留图一的全身景别，头顶到凳脚完整，不要特写，不要分格。",
+        "negative_prompt": "",
+        "resolution": 0,
+        "images.image_1": [
+          "2",
+          0
+        ],
+        "images.image_2": [
+          "50",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "QwenImage21Cache",
+      "inputs": {
+        "model": [
+          "3",
+          0
+        ],
+        "device": "auto",
+        "dtype": "default"
+      }
+    },
+    "8": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "6",
+          1
+        ],
+        "latent_image": [
+          "6",
+          2
+        ],
+        "seed": 883206,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "9": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "8",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "9",
+          0
+        ],
+        "filename_prefix": "ink"
+      }
+    },
+    "50": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "ref.png"
+      }
+    }
+  }
+}

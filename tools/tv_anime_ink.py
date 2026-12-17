@@ -1,4 +1,4 @@
-"""One local reference image per isolated ComfyUI worker. No server or API nodes."""
+"""One local image edit per isolated ComfyUI worker. No server or API nodes."""
 from __future__ import annotations
 
 import asyncio
@@ -27,6 +27,7 @@ EXTRAS = {"qwen": ("nodes_qwen",),
           "klein": ("nodes_flux", "nodes_edit_model", "nodes_custom_sampler")}
 STEPS = {"qwen": 25, "klein": 4}
 FUN_PATCH = "Qwen-Image-2.1-Fun-Controlnet-Union.safetensors"
+MAX_REFERENCES = 15  # TextEncodeQwenImage21 exposes image_1..image_16. The guide is first.
 
 
 def _weights(model, control=False):
@@ -93,10 +94,14 @@ def doctor(model="qwen", control=False):
 
 
 def graph(model, prompt, width, height, seed, control: Path | None = None, strength: float = 0.8,
-          mask: Path | None = None):
+          mask: Path | None = None, reference_count: int = 0):
     """Optional Qwen image control. White mask pixels indicate regions to regenerate."""
     controlled = control is not None or mask is not None
     weights = _weights(model, controlled)
+    if type(reference_count) is not int or not 0 <= reference_count <= MAX_REFERENCES:
+        raise ValueError(f"reference_count must be an integer in [0, {MAX_REFERENCES}]")
+    if reference_count and model != "qwen":
+        raise ValueError("Additional references require Qwen Image 2.1")
     if type(strength) not in (int, float) or not -10 <= strength <= 10:
         raise ValueError("Fun ControlNet strength must be a finite number in [-10, 10]")
     multiple = 32 if model == "qwen" else 16
@@ -120,8 +125,13 @@ def graph(model, prompt, width, height, seed, control: Path | None = None, stren
                type="flux2" if model == "klein" else "qwen_image")
     vae = add("VAELoader", vae_name=weights["vae"])
     if model == "qwen":
+        # The first image fixes the output canvas. Leave later references at their
+        # own aspect ratios and let the encoder round their dimensions to 32.
+        images = {"images.image_1": image}
+        for i in range(2, reference_count + 2):
+            images[f"images.image_{i}"] = add("LoadImage", image=f"ref_{i}.png")
         pos = add("TextEncodeQwenImage21", clip=clip, vae=vae, prompt=prompt, negative_prompt="",
-                  resolution=0, **{"images.image_1": image})
+                  resolution=0, **images)
         # Fun replaces DiT blocks and recomputes the prefix. Keep guide latents in
         # the text/vision conditioning and feed only the target rows to ControlNet.
         sampler_model = add("QwenImage21Cache", model=unet, device="off" if controlled else "auto", dtype="default")
@@ -227,12 +237,15 @@ def _launch(state, work, job):
 
 
 def generate(guide: Path, dest: Path, model: str, prompt: str, width: int, height: int, seed: int,
-             control: Path | None = None, strength: float = 0.8, mask: Path | None = None):
+             control: Path | None = None, strength: float = 0.8, mask: Path | None = None,
+             references=()):
     """Run one isolated local edit and return the graph and all image hashes.
 
     Qwen accepts a precomputed edge PNG and/or a regeneration mask PNG. The
     red channel (white = regenerate) conditions the model. Composite the
     result separately when unmasked pixels must remain identical.
+    For Qwen, pass an ordered tuple or list of additional PNG paths.
+    The guide is <image1>, followed by <image2>, <image3>, ... in that order.
     """
     from PIL import Image
     guide, dest = Path(guide), Path(dest)
@@ -241,10 +254,19 @@ def generate(guide: Path, dest: Path, model: str, prompt: str, width: int, heigh
     if dest.exists() or dest.is_symlink():
         raise FileExistsError(dest)
     job = dict(model=model, prompt=prompt, width=width, height=height, seed=seed)
+    if not isinstance(references, (list, tuple)) or any(
+            not isinstance(p, (str, os.PathLike)) or not str(p).strip() for p in references):
+        raise ValueError("references must be a tuple or list of PNG paths")
+    if references:
+        job["reference_count"] = len(references)
     extras = {k: Path(p) for k, p in (("control", control), ("mask", mask)) if p is not None}
     if extras:
         job.update(strength=strength, **{k: k + ".png" for k in extras})
     plan = graph(**job)
+    refs = {f"ref_{i}": Path(p) for i, p in enumerate(references, 2)}
+    for path in refs.values():
+        if not path.is_file():
+            raise FileNotFoundError(path)
     state = doctor(model, control=True) if extras else doctor(model)
     if not state["ok"]:
         raise RuntimeError("\n".join(state["errors"]))
@@ -252,15 +274,19 @@ def generate(guide: Path, dest: Path, model: str, prompt: str, width: int, heigh
     with _exclusive(), tempfile.TemporaryDirectory(prefix="tv-anime-ink-") as tmp:
         work = Path(tmp)
         hashes = {}
-        for role, path in {"guide": guide, **extras}.items():
+        for role, path in {"guide": guide, **extras, **refs}.items():
             source = work / (role + ".png")
             shutil.copyfile(path, source)
             with Image.open(source) as image:
                 if image.format != "PNG" or image.n_frames != 1:
                     raise ValueError(f"Expected a single PNG for {role}")
                 image.load()
-            key = "input" if role == "guide" else role
-            hashes[key + "_sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
+            digest = hashlib.sha256(source.read_bytes()).hexdigest()
+            if role in refs:
+                hashes.setdefault("references_sha256", []).append(digest)
+            else:
+                key = "input" if role == "guide" else role
+                hashes[key + "_sha256"] = digest
         _launch(state, work, job)
         results = list(work.glob("ink_*.png"))
         if len(results) != 1:

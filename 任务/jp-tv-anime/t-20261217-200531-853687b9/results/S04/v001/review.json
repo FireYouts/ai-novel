@@ -1,0 +1,37 @@
+{
+  "sha256": "39cd91baa36e3c4e742254f9924d4be8258ea2edcd0ec317f3e592a235ac8b58",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "黑手套伸出，随后是背对镜头的金发与薄翼，回到同一个女仆。",
+    "line_shadow": "翼缘有发光效果，被单的褶线与黑手套分得开。",
+    "acting": "先叫停、双翼扬起、白布吹到脸上。",
+    "contact": "两手抓住布，脸被挡严。",
+    "space": "桌边视线延续到白布迎面扑来。",
+    "speech": "等一下短促，翅膀近景不对应第二个发声者。",
+    "sound": "加速的气流声在叫停之后。"
+  },
+  "evidence": [
+    {
+      "frame": 8,
+      "seen": "伸手，嘴张开",
+      "heard": "等一下"
+    },
+    {
+      "frame": 25,
+      "seen": "背影与翅膀占满画面",
+      "heard": "掀起的声音"
+    },
+    {
+      "frame": 48,
+      "seen": "白布遮住五官",
+      "heard": "接回钢琴节奏"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    61
+  ]
+}

@@ -18,6 +18,27 @@ def inputs(plan, kind):
 
 
 class InkGraphTest(unittest.TestCase):
+    def test_multiple_references_leave_target_and_control_separate(self):
+        args = ("qwen", "以<image2>为人物参考", 1024, 576, 4)
+        self.assertEqual(ink.graph(*args, reference_count=0), ink.graph(*args))
+        g = ink.graph(*args, reference_count=15, control="edges.png", mask="mask.png")
+        images = {n["inputs"]["image"]: [k, 0] for k, n in g.items() if n["class_type"] == "LoadImage"}
+        _, enc = inputs(g, "TextEncodeQwenImage21")
+        self.assertEqual(enc["images.image_1"], [inputs(g, "ImageScale")[0], 0])
+        for i in range(2, 17):
+            self.assertEqual(enc[f"images.image_{i}"], images[f"ref_{i}.png"])
+        _, patcher = inputs(g, "ZImageFunControlnet")
+        self.assertEqual(patcher["image"], images["control.png"])
+        self.assertEqual(patcher["inpaint_image"], enc["images.image_1"])
+        self.assertEqual(len(images), 17)
+
+    def test_invalid_reference_count_or_backend(self):
+        for value in (True, -1, 16, 1.0, "1", None):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "reference_count"):
+                ink.graph("qwen", "draw", 64, 64, 0, reference_count=value)
+        with self.assertRaisesRegex(ValueError, "Qwen"):
+            ink.graph("klein", "draw", 64, 64, 0, reference_count=1)
+
     def test_qwen_matches_reference_latent(self):
         g = ink.graph("qwen", "整理睫毛", 1088, 992, 42105)
         load, image = inputs(g, "LoadImage")
@@ -108,6 +129,46 @@ class OfflineTest(unittest.TestCase):
         self.dest = self.root / "output" / "result.png"
         Image.new("RGB", (64, 64), "teal").save(self.guide)
 
+    def test_extra_images_keep_order_hashes_and_private_paths(self):
+        refs = [self.root / name for name in ("姿势.png", "脸.png")]
+        Image.new("RGB", (128, 64), "pink").save(refs[0])
+        Image.new("RGB", (35, 75), "navy").save(refs[1])
+        args = ("qwen", "保持<image1>构图", 64, 64, 3)
+
+        def run(state, work, job):
+            self.assertEqual(job["reference_count"], 2)
+            self.assertEqual(ink.graph(**json.loads(json.dumps(job))), ink.graph(*args, reference_count=2))
+            self.assertNotIn(str(self.root), str(job))
+            for i, p in enumerate(refs, 2):
+                self.assertEqual((work / f"ref_{i}.png").read_bytes(), p.read_bytes())
+            Image.new("RGB", (64, 64)).save(work / "ink_01.png")
+
+        with patch.object(ink, "doctor", return_value={"ok": True}) as doctor, \
+                patch.object(ink, "_launch", side_effect=run) as launch:
+            result = ink.generate(self.guide, self.dest, *args, references=(refs[0], str(refs[1])))
+            doctor.assert_called_once_with("qwen")
+            self.assertFalse(launch.call_args.args[1].exists())
+            self.assertEqual(result["references_sha256"], [hashlib.sha256(p.read_bytes()).hexdigest() for p in refs])
+            self.assertNotIn(str(self.root), str(result))
+
+    def test_invalid_extra_images_fail_before_worker(self):
+        args = (self.guide, self.dest, "qwen", "整理", 64, 64, 3)
+        bad = self.root / "bad.png"
+        with patch.object(ink, "doctor", return_value={"ok": True}), patch.object(ink, "_launch") as launch:
+            for refs in (None, self.guide, str(self.guide), {self.guide}, [0], [""], [self.guide] * 16):
+                with self.subTest(refs=refs), self.assertRaises(ValueError):
+                    ink.generate(*args, references=refs)
+            with self.assertRaises(FileNotFoundError):
+                ink.generate(*args, references=[bad])
+            Image.new("RGB", (64, 64)).save(bad, "JPEG")
+            with self.assertRaisesRegex(ValueError, "ref_2"):
+                ink.generate(*args, references=[bad])
+            Image.new("RGB", (64, 64)).save(bad, save_all=True, append_images=[Image.new("RGB", (64, 64), "red")])
+            with self.assertRaisesRegex(ValueError, "ref_3"):
+                ink.generate(*args, references=[self.guide, bad])
+            self.assertFalse(self.dest.exists())
+            launch.assert_not_called()
+
     def test_doctor_missing_and_truncated_files_without_subprocess(self):
         env = {"TV_ANIME_COMFY_DIR": str(self.root), "TV_ANIME_COMFY_PYTHON": str(self.root / "python")}
         with patch.dict(os.environ, env), patch.object(ink.subprocess, "run") as launch:
@@ -179,6 +240,7 @@ class OfflineTest(unittest.TestCase):
 
             with patch.object(ink.subprocess, "run", side_effect=run) as launch:
                 result = ink.generate(self.guide, self.dest, *args)
+                self.assertNotIn("references_sha256", result)
                 self.assertFalse(Path(launch.call_args.args[0][-1]).exists())
                 self.assertEqual(json.loads(json.dumps(result))["graph"], ink.graph(*args))
                 self.assertEqual(result["sha256"], hashlib.sha256(self.dest.read_bytes()).hexdigest())

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-200531-853687b9",
+  "title": "《坐好，薇斯纳！》前两幕 · V3.8 作画与动态修订",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T20:05:31+00:00",
+  "updated_at": "2026-12-17T20:52:36+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "按作者预告和批准旧片修订两幕，另交同屏对照。",
+      "updated_at": "2026-12-17T20:21:15+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "note": "分离原画失衡、转面闪断与有意夸张。",
+      "updated_at": "2026-12-17T20:21:16+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "note": "原镜 8 组，沿用 768 帧，S03 先试。",
+      "updated_at": "2026-12-17T20:21:16+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/acting.json",
+      "note": "既有原混音和表演时码核对相符。",
+      "updated_at": "2026-12-17T20:21:16+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v001/review.md",
+      "note": "保留受审预演及剪辑时长，候选重拍另外检查。",
+      "updated_at": "2026-12-17T20:21:16+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "results/consistency/v001/index.html",
+      "note": "已核对六组。淘汰换手稿，保留侧坐起点及回望终点。手指、壶型、鞋跟和头饰风险见审查单。",
+      "updated_at": "2026-12-17T20:32:42+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/S03/selected.json",
+      "note": "105 帧先行样片实审。确认反问、短答、再问和落壶时点。",
+      "updated_at": "2026-12-17T20:36:40+00:00"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "inputs/sync/split.json",
+      "note": "八段均已逐镜核对与选定，分段 768 帧画面及混音 1536000 采样点逐通道相符。",
+      "updated_at": "2026-12-17T20:48:09+00:00"
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "note": "8 组镜头、768 帧。原声 AAC 载荷和时间戳与 V3.7 相同。",
+      "updated_at": "2026-12-17T20:52:36+00:00"
+    },
+    "finish": {
+      "status": "completed",
+      "output": "results/修订说明.md",
+      "note": "两段沿用 AnimeSR v2，本轮重排 73 帧及另修 5 帧。7 组跨镜复核保留 4 组风险，无退回。",
+      "updated_at": "2026-12-17T20:52:36+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "exports/v001/delivery.json",
+      "note": "完成成片、同屏及逐帧检查。播放器 exports/index.html。保留限制见 results/修订说明.md。",
+      "updated_at": "2026-12-17T20:52:36+00:00"
+    }
+  }
+}

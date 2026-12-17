@@ -1,0 +1,42 @@
+{
+  "baseline": "t-20261217-182355-2b80df5b",
+  "film_sha256": "362ce108cb84ae01efc8ad828a334568ff3cd17db5d0a201f2b3e8696971ecd8",
+  "board_sha256": "c74f10e8bdcf4d526421bf844bd8340bb8446e656995903e9d4e40be1ba459d2",
+  "mix_sha256": "3b65cc99f9beb8b20ef52fb265f7c5f0fd6bc3ed5fcbc25f671b0e9f330b554a",
+  "inherited": [
+    "inputs/mix.wav",
+    "drafts/acting.json",
+    "drafts/cuts.json",
+    "drafts/film/timings.json",
+    "inputs/dialogue/d1.wav",
+    "inputs/dialogue/d2.wav",
+    "inputs/dialogue/d3.wav",
+    "inputs/dialogue/d4.wav",
+    "inputs/dialogue/d5.wav",
+    "inputs/dialogue/dry.wav",
+    "inputs/dialogue/timing.json",
+    "inputs/dialogue/v1.wav",
+    "inputs/dialogue/v2.wav",
+    "inputs/dialogue/v3.wav",
+    "inputs/dialogue/v4.wav",
+    "inputs/dialogue/v5.wav",
+    "inputs/previs/S01.mp4",
+    "inputs/previs/S02.mp4",
+    "inputs/previs/S03.mp4",
+    "inputs/previs/S04.mp4",
+    "inputs/previs/S05.mp4",
+    "inputs/previs/S06.mp4",
+    "inputs/previs/S07.mp4",
+    "inputs/previs/S08.mp4",
+    "revisions/animatic/v001/animatic.mp4",
+    "revisions/animatic/v001/review.md",
+    "revisions/animatic/v001/timeline.json"
+  ],
+  "pilot": "S03",
+  "key_review_required": [
+    "S03",
+    "S06"
+  ],
+  "scope": "沿用 V3.7 分镜、预演及其历史复看、对白、混音与表演时码。旧 timings 仅用于定位原镜。",
+  "source": "正式画面全部取自本任务 inputs/animated.mp4。S02、S03、S06 为本轮重点复查镜头，其余沿用原演出。预演与原来的关键姿势记录不代表新版样片或成片已通过。"
+}

@@ -1,0 +1,246 @@
+{
+  "sample_rate": 48000,
+  "duration": 32.0,
+  "lines": [
+    {
+      "id": "d1",
+      "speaker": "达妮卡",
+      "text": "薇斯纳。",
+      "path": "inputs/dialogue/d1.wav",
+      "start": 2.2,
+      "end": 2.794,
+      "duration": 0.594,
+      "samples": 28512,
+      "sha256": "82521fdc3bcfd1c9fb2a5c14282b7f487b53600942bce7e69f5563dfee3138ff",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "d",
+        "read": "薇斯纳。",
+        "crop": [
+          0.346,
+          0.94
+        ],
+        "stretch": 1.0,
+        "take_sha256": "e1d7978c937404a6bdc86db980723115177900b2cea7aa1b27fb0e890d856346"
+      }
+    },
+    {
+      "id": "d2",
+      "speaker": "达妮卡",
+      "text": "茶还要泡两分钟。能不能老老实实坐一会儿？",
+      "path": "inputs/dialogue/d2.wav",
+      "start": 3.2,
+      "end": 6.23,
+      "duration": 3.03,
+      "samples": 145440,
+      "sha256": "b58ae98e886c6c6e49556bdf618081ed4b9b0d6148319ac1b56f8506c2cefe94",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "d",
+        "read": "茶还要泡两分钟，能不能老老实实坐一会儿？",
+        "crop": [
+          1.092,
+          4.122
+        ],
+        "stretch": 1.0,
+        "take_sha256": "ba40becead222b37045fa798c3cba4f94471283865874a48e7b72b57a12ed0de"
+      }
+    },
+    {
+      "id": "v1",
+      "speaker": "薇斯纳",
+      "text": "坐在这张凳子上？",
+      "path": "inputs/dialogue/v1.wav",
+      "start": 6.7,
+      "end": 7.858,
+      "duration": 1.158,
+      "samples": 55584,
+      "sha256": "917be6c18870d541ac396b2423ff88d6741266e62494e770ccbd89502fa8b371",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1536,
+        "prompt_key": "vl",
+        "read": "坐在这张凳子上？",
+        "crop": [
+          0.122,
+          1.28
+        ],
+        "stretch": 1.0,
+        "take_sha256": "58a4ad49575df7cf1c811060078de36cd1cfa9d5ae24072074d9df6cb945fddd"
+      }
+    },
+    {
+      "id": "d3",
+      "speaker": "达妮卡",
+      "text": "嗯。",
+      "path": "inputs/dialogue/d3.wav",
+      "start": 8.1,
+      "end": 8.471,
+      "duration": 0.371,
+      "samples": 17808,
+      "sha256": "ebc40f5a0efd6d205b61b5371d9cb75d4e5a8f43b0523084cb621bc2546d1525",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "d",
+        "read": "嗯。",
+        "crop": [
+          0.986,
+          1.357
+        ],
+        "stretch": 1.0,
+        "take_sha256": "dcc955cce3b8869c2cc59c0b677c728c27c51a163aaa386c299883e5ec4eeeec"
+      }
+    },
+    {
+      "id": "v2",
+      "speaker": "薇斯纳",
+      "text": "屁股不离开就行？",
+      "path": "inputs/dialogue/v2.wav",
+      "start": 8.55,
+      "end": 9.658,
+      "duration": 1.108,
+      "samples": 53184,
+      "sha256": "2bfd1fd68d6d2bf147540cda8d5cc59680e6ed3119c37d2bb433ff4cdb1398f9",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1536,
+        "prompt_key": "vl",
+        "read": "屁股不离开就行？",
+        "crop": [
+          0.307,
+          1.415
+        ],
+        "stretch": 1.0,
+        "take_sha256": "7c9716d744eb071bb4436ee864050c52f5168deb189832747a0a92f7f21498e8"
+      }
+    },
+    {
+      "id": "d4",
+      "speaker": "达妮卡",
+      "text": "……等一下。",
+      "path": "inputs/dialogue/d4.wav",
+      "start": 11.0,
+      "end": 11.585,
+      "duration": 0.585,
+      "samples": 28080,
+      "sha256": "7d076e2100481028c2c8162ebec5764c7f724723abe42cccfe1f1bda8376b3ec",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "dl",
+        "read": "等一下。",
+        "crop": [
+          0.015,
+          0.6
+        ],
+        "stretch": 1.0,
+        "take_sha256": "27397fb15e55a24d59015f60eb1e1d62ea776f5bbaf3115f78551930e9f674c4"
+      }
+    },
+    {
+      "id": "v3",
+      "speaker": "薇斯纳",
+      "text": "亲——爱——",
+      "path": "inputs/dialogue/v3.wav",
+      "start": 14.0,
+      "end": 15.22639583,
+      "duration": 1.2263958333333334,
+      "samples": 58867,
+      "sha256": "2c5b0782ad79def01975ae46412f672f448e57315635f362d245846398417ec2",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 990,
+        "prompt_key": "vh",
+        "read": "亲～爱～的～",
+        "crop": [
+          0.338,
+          1.214
+        ],
+        "stretch": 1.4,
+        "take_sha256": "7726ea378c47ea52ce642fa314cd0310aa822941227ffdeab7817383008e1390"
+      }
+    },
+    {
+      "id": "v4",
+      "speaker": "薇斯纳",
+      "text": "的——",
+      "path": "inputs/dialogue/v4.wav",
+      "start": 20.15,
+      "end": 20.95079167,
+      "duration": 0.8007916666666667,
+      "samples": 38438,
+      "sha256": "b1cbf0d639330452bba48e43b05c1ed7f6c936a68d31f360f0ad9f7ebbd0ecdf",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "vh",
+        "read": "亲爱的——！",
+        "crop": [
+          0.79,
+          1.23
+        ],
+        "stretch": 1.82,
+        "take_sha256": "5791dbb720c3a3f40c97fe51e440359e033f2ba2743543e43624c3c514349aba"
+      }
+    },
+    {
+      "id": "v5",
+      "speaker": "薇斯纳",
+      "text": "达——妮——",
+      "path": "inputs/dialogue/v5.wav",
+      "start": 26.85,
+      "end": 28.74997917,
+      "duration": 1.8999791666666668,
+      "samples": 91199,
+      "sha256": "d752dd37bbddf1b885334627a4142be434a2bf2375a19fdbb179c2982bc678b8",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "vh",
+        "read": "达——妮——",
+        "crop": [
+          0.38,
+          1.245
+        ],
+        "stretch": 2.1965,
+        "take_sha256": "85fec391b4f77428c164b3e51b9420094745ccb12ad963508edcb3b2a9b35c68"
+      }
+    },
+    {
+      "id": "d5",
+      "speaker": "达妮卡",
+      "text": "卡。",
+      "path": "inputs/dialogue/d5.wav",
+      "start": 30.65,
+      "end": 31.089,
+      "duration": 0.439,
+      "samples": 21072,
+      "sha256": "a687841d8b01a5f4c106d01fc8403c518397afd27af124f36d2988421295585b",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 122,
+        "prompt_key": "d",
+        "read": "卡！",
+        "crop": [
+          0.906,
+          1.345
+        ],
+        "stretch": 1.0,
+        "take_sha256": "76065874c6056890828520fc985874f360e791e496ff1600e9d91ad6c25b5760"
+      }
+    }
+  ]
+}
