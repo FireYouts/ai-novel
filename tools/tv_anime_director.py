@@ -65,6 +65,10 @@ def diagnose(movie, use):
 
 
 def pack(root, target, v, focus=None):
+    if __package__:
+        from .tv_anime_animatic import QUESTIONS
+    else:
+        from tv_anime_animatic import QUESTIONS
     movie, media, record, _, use = source(root, target, v)
     info = tv.inspect(root, target, v, focus)
     out = Path(info["evidence"])
@@ -73,7 +77,7 @@ def pack(root, target, v, focus=None):
     packet = dict(
         source=info["source"], media=media, use=use, review=f"{relative}/review.json",
         basis=relative + ("/edit.json" if film else "/input.json"),
-        index="index.json", images="frames.jpg", audio="sound.wav",
+        index="index.json", images="frames.jpg", audio="sound.wav", departments=list(QUESTIONS),
         questions=[
             "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
             "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
@@ -147,12 +151,15 @@ def compare(root, sid, left, right, anchors=None):
 def render_fields(record):
     """Only real generation inputs count. Renaming a PNG or rewording notes is a no-op."""
     s = record["shot"]
+    if s["engine"]["mode"] == "External":
+        return dict(mode="External", canvas=record["canvas"], frames=s["frames"],
+                    source=record["sha256"][s["source"]])
     engine = tv.h3.profile(**s["engine"])
     fields = dict(canvas=record["canvas"], frames=s["frames"], seed=s["seed"],
                   prompt=record["prompt"], **engine)
+    if s.get("guides"):
+        fields["guides"] = [[g["frame"], record["sha256"][g["file"]]] for g in s["guides"]]
     if engine["mode"] == "FL2VA":
-        if s.get("guides"):
-            fields["guides"] = [[g["frame"], record["sha256"][g["file"]]] for g in s["guides"]]
         for k in ("first", "last"):
             if s.get(k):
                 fields[k] = record["sha256"][s[k]]
@@ -164,7 +171,7 @@ def render_fields(record):
 
 def retake(root, board, sid, parent, change, keep, run=False):
     shots = tv.check(board)
-    tv.require(board["schema"] == "tv-cel/2" and sid in shots, "需要 V2 的实际镜号")
+    tv.require(board["schema"] == "tv-cel/2" and sid in shots, "需要 tv-cel/2 分镜板的实际镜号")
     tv.described(dict(change=change, keep=keep), "change keep", sid)
     history = versions(root, sid)
     tv.require(parent in history, "父版不存在")
@@ -289,9 +296,16 @@ def main():
     if args.action == "compare":
         return compare(root, args.target, args.version, args.other, args.anchors)
     board = tv.READ(tv.asset(root, "drafts/board.json"))
-    tv.require(board["schema"] == "tv-cel/2", "导演返拍需要 V2 任务板")
+    tv.require(board["schema"] == "tv-cel/2", "导演返拍需要 tv-cel/2 任务板")
     if args.action == "next":
-        return next_steps(root, board)
+        status = next_steps(root, board)
+        if "animatic" in tv.READ(root / "task.json")["steps"]:
+            if __package__:
+                from .tv_anime_animatic import status_for_board
+            else:
+                from tv_anime_animatic import status_for_board
+            status["animatic"] = status_for_board(root, board)
+        return status
     if not args.run:
         return retake(root, board, args.target, args.version, args.change, args.keep)
     with tv.tasks.edit_lock(root):

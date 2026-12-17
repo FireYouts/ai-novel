@@ -1,0 +1,123 @@
+{
+  "source": "results/S01/v001/take.mp4",
+  "media": {
+    "frames": 124,
+    "fps": 24,
+    "canvas": [
+      512,
+      288
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "3d100c9ccae5eeee56049dfb3061ee5cae3ab8c8fe473fc8323c9c19757d98b4"
+  },
+  "use": [
+    0,
+    124
+  ],
+  "review": "results/S01/v001/review.json",
+  "basis": "results/S01/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S01",
+    "purpose": "让观众看清失主握牢，站务员才松手。",
+    "layout": "水平固定近景，制服袖从左，米色袖从右。蓝夹不转面。",
+    "start": "站务员捏住蓝票夹左下角，画右暂空。",
+    "action": "递向画右，失主捏住票夹右上角，短暂停顿后接走。",
+    "end": "蓝夹随失主从右边出框，制服袖下空手回收。",
+    "refs": {
+      "layout": {
+        "use": "柱线、站台边与斜带方向。",
+        "file": "inputs/S02.png"
+      },
+      "action": {
+        "use": "一只手握一角，两个握点分离。",
+        "file": "inputs/S02-grip.png"
+      },
+      "state": {
+        "use": "空手自然放松，票夹和浅袖离开。",
+        "file": "inputs/S02-away.png"
+      }
+    },
+    "animatic": {
+      "method": "H3 Ref2VA · 固定构图与共持原画"
+    },
+    "frames": 124,
+    "use": [
+      0,
+      124
+    ],
+    "seed": 77129,
+    "engine": {
+      "mode": "Ref2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "ref_images": [
+      "inputs/S02-grip.png"
+    ],
+    "guides": [
+      {
+        "frame": 0,
+        "file": "inputs/S02.png"
+      },
+      {
+        "frame": 64,
+        "file": "inputs/S02-grip.png"
+      },
+      {
+        "frame": 123,
+        "file": "inputs/S02-away.png"
+      }
+    ],
+    "subject_definitions": "<Picture 1> shows the middle of the handover. <Subject 1> is the attendant's navy-sleeved hand from the left, <Subject 2> the passenger's cream-sleeved hand from the right. They share one small blue ticket case.",
+    "summary": "[reference generation] One continuous wordless exchange on a sunlit railway platform. The passenger takes the case to screen right.",
+    "retention_analysis": "Preserve the flat colors, fine warm outline, sunny blurred station, the rigid blue case with a single pale stripe rising to the right and the contrasting cuffs of <Picture 1>. Keep both wrists on their own side. Use the shared grip only in the middle.",
+    "description": "Modern Japanese 2D TV anime, clean tapered ink and flat cel colors with one hard shadow. A fixed close-up of hands. At first <Subject 1> alone holds the lower left corner of a closed blue ticket case. After a short beat the navy sleeve extends smoothly to the right, keeping the case level. A cream cuff enters from the right. <Subject 2> pinches the upper right corner, thumb on the front. Both hands hold the same rigid case briefly in the pose of <Picture 1> at 2.67 seconds. Only then the left-side fingers uncurl. The passenger's firm grip carries the whole case horizontally through the right frame edge. The attendant's empty hand eases back, fingers relaxed. The platform behind stays still.",
+    "soundscape": "Soft outdoor air, faint distant rolling train, a quiet sleeve rustle and soft leather contact. No speech or music.",
+    "lines": [],
+    "keys_ok": true,
+    "key_review": "实看三张原画，夹面斜带均向右上，F64 藏青袖手压左下，浅袖手捏右上，末姿左侧掌心松开。柱线稳定。"
+  },
+  "look": {
+    "model": "两位成人的手部特写，藏青制服白衬衫袖口从左入，米黄便服袖口从右入。",
+    "line": "手指暖棕细线，票夹深蓝缝线。",
+    "palette": "暖象牙肤色，蓝票夹亮过制服，浅蓝斜纹。",
+    "shadow": "指下与袖口有一层硬边投影。",
+    "light": "晴日柔焦车站，日光从左上方入画。"
+  },
+  "diagnostic": {
+    "mean_delta": 2.196,
+    "peaks": [
+      {
+        "frame": 22,
+        "delta": 9.342
+      },
+      {
+        "frame": 18,
+        "delta": 8.917
+      },
+      {
+        "frame": 80,
+        "delta": 8.809
+      },
+      {
+        "frame": 120,
+        "delta": 8.056
+      },
+      {
+        "frame": 82,
+        "delta": 7.725
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

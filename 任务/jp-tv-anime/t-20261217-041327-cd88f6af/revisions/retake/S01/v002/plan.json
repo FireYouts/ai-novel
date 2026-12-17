@@ -1,0 +1,122 @@
+{
+  "id": "S01",
+  "parent": "v002",
+  "parent_sha256": "2ca7a68e260ba01e86e6f8929c46df8199a3a3a136c61a97afda78fbc3927015",
+  "parent_input": "b5b22b4f518e8d683a541a60e25050e6f703079142797a18b0bafaa8d892f5fa",
+  "parent_review": {
+    "sha256": "2ca7a68e260ba01e86e6f8929c46df8199a3a3a136c61a97afda78fbc3927015",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "袖色、斜带、夹面一直可认。F39–41 指节有多重轮廓。",
+      "line_shadow": "人物暖色线与夹面缝线保留，接近和快速离开时手部有重影。",
+      "acting": "能看懂从制服递出到浅袖取走，右方先抓牢，再左方松。",
+      "contact": "F46 右拇指压到票夹，F64 共持，F80 开始张指，F98 已有间隙，F108 蓝夹离开右框。",
+      "space": "背景近似稳定，画右离开，没有掉下。",
+      "speech": "未听到台词。",
+      "sound": "能听见连续乐音和鸟鸣样高音，前半有轻碰，违背无配乐的要求。"
+    },
+    "evidence": [
+      {
+        "frame": 40,
+        "seen": "失主入画，下面几根手指出现数道重复边线。",
+        "heard": "乐音里有短促轻碰。 "
+      },
+      {
+        "frame": 64,
+        "seen": "浅袖扣住上角，制服手仍握左下。",
+        "heard": "柔和旋律和细微高声持续。 "
+      },
+      {
+        "frame": 84,
+        "seen": "给出方手指已在展开，夹面仍为蓝色，未变布。",
+        "heard": "有新的琴声。 "
+      },
+      {
+        "frame": 108,
+        "seen": "右框已无蓝夹，只剩制服手。",
+        "heard": "乐音仍在，无可辨台词。"
+      }
+    ],
+    "repair": "交接和道具成立，手指重影与意外音乐未过。试以同一动作方案改用独立渲染和同步拟音，预演与装修版分开保留。",
+    "use": [
+      0,
+      124
+    ],
+    "coverage": "视频理解 3 fps 抽查全段，实听完整原声，F30–53、F76–111 连续逐帧，F39–41 放大复查。"
+  },
+  "purpose": "repair",
+  "change": "改为直接渲染三维关节与同轴空景，换入按动作打点的站台声，验证完整替代路线",
+  "keep": "交接路线、蓝夹、服装、源帧时长与机位",
+  "changed": {
+    "canvas": {
+      "before": [
+        512,
+        288
+      ],
+      "after": [
+        1536,
+        864
+      ]
+    },
+    "guides": {
+      "before": [
+        [
+          0,
+          "35769eb18037db0052894ddd404b5f56f9b0996592a8ae03469dbe642bbbb553"
+        ],
+        [
+          64,
+          "68459e26e913356689d0c4897863c2704edab9d7e10022b60def9391dd7838ed"
+        ],
+        [
+          123,
+          "afbded41008cb16568cc1be752f4b26081fdb62b4e61dac9aba5052485f710f3"
+        ]
+      ],
+      "after": null
+    },
+    "mode": {
+      "before": "Ref2VA",
+      "after": "External"
+    },
+    "prompt": {
+      "before": "subject_definitions: <Picture 1> shows the middle of the handover. <Subject 1> is the attendant's navy-sleeved hand from the left, <Subject 2> the passenger's cream-sleeved hand from the right. They share one small blue ticket case. <Video 1> is the motion rehearsal. Follow the hand paths, transfer of grip and timing of the case, keeping the drawn hands and the painted station from <Picture 1>.\n\nsummary: [reference generation] One continuous wordless exchange on a sunlit railway platform. The passenger takes the case to screen right.\n\nretention_analysis: Preserve the flat colors, fine warm outline, sunny blurred station, the rigid blue case with a single pale stripe rising to the right and the contrasting cuffs of <Picture 1>. Keep both wrists on their own side. Use the shared grip only in the middle.\n\ndetailed_description: [Shot 1] Modern Japanese 2D TV anime, clean tapered ink and flat cel colors with one hard shadow. A fixed close-up of hands. At first <Subject 1> alone holds the lower left corner of a closed blue ticket case. After a short beat the navy sleeve extends smoothly to the right, keeping the case level. A cream cuff enters from the right. <Subject 2> pinches the upper right corner, thumb on the front. Both hands hold the same rigid case briefly in the pose of <Picture 1> at 2.67 seconds. Only then the left-side fingers uncurl. The passenger's firm grip carries the whole case horizontally through the right frame edge. The attendant's empty hand eases back, fingers relaxed. The platform behind stays still.\n\noverall_soundscape: Soft outdoor air, faint distant rolling train, a quiet sleeve rustle and soft leather contact. No speech or music.\n\nnon_diegetic_music: N/A",
+      "after": null
+    },
+    "ref_audios": {
+      "before": [],
+      "after": null
+    },
+    "ref_images": {
+      "before": [
+        "68459e26e913356689d0c4897863c2704edab9d7e10022b60def9391dd7838ed"
+      ],
+      "after": null
+    },
+    "ref_videos": {
+      "before": [
+        "dfc925c88f1f35278e1f65b4a761124ff113942278316f926738e547d448af1c"
+      ],
+      "after": null
+    },
+    "sampler": {
+      "before": "standard",
+      "after": null
+    },
+    "seed": {
+      "before": 77129,
+      "after": null
+    },
+    "source": {
+      "before": null,
+      "after": "2e294de947b67bb6f8c8bd770abc8233164bf96cac6ef73d0ed095d59d4658c5"
+    },
+    "steps": {
+      "before": 20,
+      "after": null
+    }
+  },
+  "input_hash": "a50e4857da8d013da8fe9464fd5844aa463af35bf015d58c3760df3f489f2a7d"
+}

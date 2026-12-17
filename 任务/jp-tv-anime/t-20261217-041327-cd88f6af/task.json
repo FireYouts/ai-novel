@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-041327-cd88f6af",
+  "title": "日式 TV 动画 V3.0 · 票夹交接对照试拍",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T04:13:27+00:00",
+  "updated_at": "2026-12-17T04:33:15+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-17T04:17:05+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "updated_at": "2026-12-17T04:17:06+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/C.json",
+      "updated_at": "2026-12-17T04:33:14+00:00",
+      "note": "A、B、C 三版留档，C 为当前板。"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v003/review.md",
+      "updated_at": "2026-12-17T04:33:15+00:00",
+      "note": "已复核三轮动态分镜，前两版见 v001、v002。"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "drafts/prepare-C.json",
+      "updated_at": "2026-12-17T04:33:15+00:00",
+      "note": "A、B 使用三张原画，C 的动作和源片单独核对。"
+    },
+    "pilot": {
+      "status": "completed",
+      "note": "单镜测试 A、B、C 并复查三版声画。",
+      "updated_at": "2026-12-17T04:33:15+00:00",
+      "output": "results/对照复盘.md"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "results/S01/selected.json",
+      "note": "选用 v003，保留前两次 H3 样片。",
+      "updated_at": "2026-12-17T04:33:15+00:00"
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "note": "选片全长 124 帧，另附四格对照片。",
+      "updated_at": "2026-12-17T04:33:15+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "exports/v001/delivery.json",
+      "note": "试拍单镜已通过导出检查，复盘附原始记录。",
+      "updated_at": "2026-12-17T04:33:15+00:00"
+    }
+  }
+}

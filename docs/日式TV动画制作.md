@@ -1,4 +1,4 @@
-# 日式 AI 动画制作 V2.0 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.0 · 现代日系 TV 动画赛璐璐
 
 对 Codex 说「用日式 TV 动画工作流拍一位女站务员归还失物，先做一镜」「用这篇小说做 30 秒现代日系赛璐璐动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」即可。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。无需先建小说、游戏短片或通用分镜任务。
 
@@ -60,10 +60,16 @@ py -3 tools/tv_anime.py check $id
 | `first/last` | FL2VA 首帧必填，可加尾帧。单张 RGB PNG，至少画布尺寸，V2 允许高度 2 像素取整差。Ref2VA 省略两项。画面不带字幕和色卡。 |
 | `frames/use/seed` | 24 fps，常用 124、141、158…362，间隔 17 帧。V2 FL2VA 也允许本地实验短窗 56、73、90、107，较短者少于官方 4 秒起点，须先试动作。use 从零起，含入点、不含出点，例如 [4,124] 只取 120 帧。seed 记录每次尝试。 |
 | `description/soundscape/lines` | 英文单镜正文显式包含 2D cel shading 或 2D 与 cel colors。声音另填。每句写说话者、`<d>[Chinese] 等一下！</d>` 等原文及对应 lines 的 speaker、text、源帧区间 frames。无对白用空列表。命令自动生成对齐行和三字段。配乐留在后期。 |
-| `engine` | 逐镜指定 mode。FL2VA 用 turbo 6 或 8 步，或 standard 20 步。Ref2VA 用 standard 20 步，多参字段与六段英文见[多参考配置示例](../.agents/skills/jp-tv-anime/references/h3-backend.md)。可选的 ref_images、ref_videos、ref_audios 各自从 1 编号，必须全部写入对应标签。 |
+| `engine` | 逐镜指定 mode。FL2VA 用 turbo 6 或 8 步，或 standard 20 步。External 直接导入源片，Ref2VA 用 standard 20 步且可叠加 guides，多参字段与六段英文见[多参考配置示例](../.agents/skills/jp-tv-anime/references/h3-backend.md)。可选的 ref_images、ref_videos、ref_audios 各自从 1 编号，必须全部写入对应标签。 |
 | `dub/mix` | 顶层 dub 是后配台词表。每条有 speaker、text、整片 frames，与源片 lines 分开。剪辑前配置 mix。变更选段后重定对白与拟音点位。 |
 
-V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.json)，用 example --v1 打印。V2 的 sample 只复制原画和未审板。练习音频可取已生成的 [D01 与许可资料](../任务/jp-tv-anime/t-20261216-190552-d3714483/inputs/audio/)，也可按声音指南另制。新项目另选角色语音。若系统终端中文编码异常，在 py -3 后加 -X utf8。
+V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.json)，用 example --v1 打印。V2、V3 的 sample 只复制原画和未审板。练习音频可取已生成的 [D01 与许可资料](../任务/jp-tv-anime/t-20261216-190552-d3714483/inputs/audio/)，也可按声音指南另制。新项目另选角色语音。若系统终端中文编码异常，在 py -3 后加 -X utf8。
+
+## V3 按镜选择制作方法
+
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3 的任务快照升级为 3，分镜沿用 `tv-cel/2`，无需转换旧任务。`sample` 仍是四镜练习。新任务在 `board` 和 `keys` 之间增加 `animatic`。分镜通过后，在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+
+下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 
 ## 从试拍到交接
 
@@ -101,7 +107,7 @@ py -3 tools/tv_anime.py verify $id v001
 
 ## 导演每轮实际做什么
 
-V2 配合当前 Codex 会话看图听音。先盲看说出动作因果，再给分镜和角色参考找破绽。术语、可复用的三轮提示与停止标准见[导演手册](../.agents/skills/jp-tv-anime/references/director-loop.md)。指定镜号与版本，自行找到当前任务下对应文件。
+V2、V3 配合当前 Codex 会话看图听音。先盲看说出动作因果，再给分镜和角色参考找破绽。术语、可复用的三轮提示与停止标准见[导演手册](../.agents/skills/jp-tv-anime/references/director-loop.md)。指定镜号与版本，自行找到当前任务下对应文件。
 
 ```powershell
 py -3 tools/tv_anime_director.py next $id

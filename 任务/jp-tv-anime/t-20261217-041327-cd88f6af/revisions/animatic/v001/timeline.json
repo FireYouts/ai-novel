@@ -1,0 +1,90 @@
+{
+  "board_hash": "4d35f5823dc5267e724befafb414a0637b500424f0d786ca5733cb52e8ca6718",
+  "fps": 24,
+  "frames": 124,
+  "shots": [
+    {
+      "id": "S01",
+      "edit": [
+        0,
+        124
+      ],
+      "use": [
+        0,
+        124
+      ],
+      "mode": "Ref2VA",
+      "method": "H3 Ref2VA · 固定构图与共持原画",
+      "parts": [
+        {
+          "file": "inputs/S02.png",
+          "source": [
+            0,
+            32
+          ],
+          "kind": "hold",
+          "key": 0,
+          "edit": [
+            0,
+            32
+          ]
+        },
+        {
+          "file": "inputs/S02-grip.png",
+          "source": [
+            32,
+            94
+          ],
+          "kind": "hold",
+          "key": 64,
+          "edit": [
+            32,
+            94
+          ]
+        },
+        {
+          "file": "inputs/S02-away.png",
+          "source": [
+            94,
+            124
+          ],
+          "kind": "hold",
+          "key": 123,
+          "edit": [
+            94,
+            124
+          ]
+        }
+      ],
+      "action": "递向画右，失主捏住票夹右上角，短暂停顿后接走。",
+      "purpose": "让观众看清失主握牢，站务员才松手。"
+    }
+  ],
+  "audio": [
+    {
+      "file": "inputs/platform.wav",
+      "frames": [
+        0,
+        124
+      ],
+      "gain_db": 0
+    }
+  ],
+  "sha256": {
+    "inputs/S02.png": "35769eb18037db0052894ddd404b5f56f9b0996592a8ae03469dbe642bbbb553",
+    "inputs/S02-grip.png": "68459e26e913356689d0c4897863c2704edab9d7e10022b60def9391dd7838ed",
+    "inputs/S02-away.png": "afbded41008cb16568cc1be752f4b26081fdb62b4e61dac9aba5052485f710f3",
+    "inputs/platform.wav": "a822cc271e5914bdd7e17ae508aa267c070de471a71365165dbbd5d8bc22c3a2"
+  },
+  "media": {
+    "frames": 124,
+    "fps": 24,
+    "canvas": [
+      720,
+      456
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "b343967eb91b6c35b1d821001fd9fa89aa140c197df20915ff203eff751faf00"
+  }
+}

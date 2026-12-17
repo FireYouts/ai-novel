@@ -1,0 +1,70 @@
+{
+  "id": "S01",
+  "parent": "v001",
+  "parent_sha256": "3d100c9ccae5eeee56049dfb3061ee5cae3ab8c8fe473fc8323c9c19757d98b4",
+  "parent_input": "0842f740375757a06d997f5eb0351552d1e9835a77c71cc80119c047865dbea5",
+  "parent_review": {
+    "sha256": "3d100c9ccae5eeee56049dfb3061ee5cae3ab8c8fe473fc8323c9c19757d98b4",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "双袖方向正确，票夹 F76 起变为浅黄布，物体失真。",
+      "line_shadow": "F0 斜纹与线色清楚，F48 浅袖指尖发虚，F80 折成布边。",
+      "acting": "递出与接近能读懂，松手前材质变化打断叙事。",
+      "contact": "F64 两手分握，F80 以后变成拉布，失主没有把原票夹带出右框。",
+      "space": "站台轴线稳定，F118 黄布从下沿消失，不是水平出框。",
+      "speech": "实听无明确对白。",
+      "sound": "持续短促啾声和轻底噪，后半突出的高频金属叮响抢过动作。"
+    },
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "画左持蓝夹，浅色斜带向右上。",
+        "heard": "细微啾声与空气底噪。 "
+      },
+      {
+        "frame": 64,
+        "seen": "两角同时被两人捏住。",
+        "heard": "短促轻响，无台词。 "
+      },
+      {
+        "frame": 76,
+        "seen": "票夹左上角露出黄白折痕。",
+        "heard": "底声较轻。 "
+      },
+      {
+        "frame": 84,
+        "seen": "变成下垂的浅黄布。",
+        "heard": "随即听到突出的高频击响和尾音。 "
+      },
+      {
+        "frame": 123,
+        "seen": "藏青袖空手，已无票夹。",
+        "heard": "淡去，只余背景。"
+      }
+    ],
+    "repair": "保持种子、三张引导帧、参考图、描述、画幅、采样档，增加无声 3D 运动参考和对应标签说明，检验 F76 后刚性。",
+    "use": [
+      0,
+      124
+    ],
+    "coverage": "视频理解通段 2 fps 及前段 3 fps 抽帧，F72–95 与 F108–123 逐帧，完整音轨。非全帧连续放映。"
+  },
+  "purpose": "repair",
+  "change": "仅增加三维运动视频及其约束说明，复查票夹形状和出框方向",
+  "keep": "种子、Ref2VA 20 步、三张姿势的时码和内容、人物图、镜头正文、画幅与声音",
+  "changed": {
+    "prompt": {
+      "before": "subject_definitions: <Picture 1> shows the middle of the handover. <Subject 1> is the attendant's navy-sleeved hand from the left, <Subject 2> the passenger's cream-sleeved hand from the right. They share one small blue ticket case.\n\nsummary: [reference generation] One continuous wordless exchange on a sunlit railway platform. The passenger takes the case to screen right.\n\nretention_analysis: Preserve the flat colors, fine warm outline, sunny blurred station, the rigid blue case with a single pale stripe rising to the right and the contrasting cuffs of <Picture 1>. Keep both wrists on their own side. Use the shared grip only in the middle.\n\ndetailed_description: [Shot 1] Modern Japanese 2D TV anime, clean tapered ink and flat cel colors with one hard shadow. A fixed close-up of hands. At first <Subject 1> alone holds the lower left corner of a closed blue ticket case. After a short beat the navy sleeve extends smoothly to the right, keeping the case level. A cream cuff enters from the right. <Subject 2> pinches the upper right corner, thumb on the front. Both hands hold the same rigid case briefly in the pose of <Picture 1> at 2.67 seconds. Only then the left-side fingers uncurl. The passenger's firm grip carries the whole case horizontally through the right frame edge. The attendant's empty hand eases back, fingers relaxed. The platform behind stays still.\n\noverall_soundscape: Soft outdoor air, faint distant rolling train, a quiet sleeve rustle and soft leather contact. No speech or music.\n\nnon_diegetic_music: N/A",
+      "after": "subject_definitions: <Picture 1> shows the middle of the handover. <Subject 1> is the attendant's navy-sleeved hand from the left, <Subject 2> the passenger's cream-sleeved hand from the right. They share one small blue ticket case. <Video 1> is the motion rehearsal. Follow the hand paths, transfer of grip and timing of the case, keeping the drawn hands and the painted station from <Picture 1>.\n\nsummary: [reference generation] One continuous wordless exchange on a sunlit railway platform. The passenger takes the case to screen right.\n\nretention_analysis: Preserve the flat colors, fine warm outline, sunny blurred station, the rigid blue case with a single pale stripe rising to the right and the contrasting cuffs of <Picture 1>. Keep both wrists on their own side. Use the shared grip only in the middle.\n\ndetailed_description: [Shot 1] Modern Japanese 2D TV anime, clean tapered ink and flat cel colors with one hard shadow. A fixed close-up of hands. At first <Subject 1> alone holds the lower left corner of a closed blue ticket case. After a short beat the navy sleeve extends smoothly to the right, keeping the case level. A cream cuff enters from the right. <Subject 2> pinches the upper right corner, thumb on the front. Both hands hold the same rigid case briefly in the pose of <Picture 1> at 2.67 seconds. Only then the left-side fingers uncurl. The passenger's firm grip carries the whole case horizontally through the right frame edge. The attendant's empty hand eases back, fingers relaxed. The platform behind stays still.\n\noverall_soundscape: Soft outdoor air, faint distant rolling train, a quiet sleeve rustle and soft leather contact. No speech or music.\n\nnon_diegetic_music: N/A"
+    },
+    "ref_videos": {
+      "before": [],
+      "after": [
+        "dfc925c88f1f35278e1f65b4a761124ff113942278316f926738e547d448af1c"
+      ]
+    }
+  },
+  "input_hash": "b5b22b4f518e8d683a541a60e25050e6f703079142797a18b0bafaa8d892f5fa"
+}

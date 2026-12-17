@@ -55,7 +55,8 @@ class H3Test(unittest.TestCase):
         with self.assertRaises(ValueError):
             h3.build_graph(prompt="test", last="end.png", guides=[valid])
         with self.assertRaises(ValueError):
-            h3.build_graph(prompt="<Picture 1>", mode="Ref2VA", ref_images=["x.png"], guides=[valid])
+            h3.build_graph(prompt="<Picture 1>", mode="Ref2VA", first="x.png",
+                           ref_images=["x.png"], guides=[valid])
         with self.assertRaises(ValueError), patch.object(h3, "doctor", side_effect=AssertionError):
             h3.render(output="test.mp4", **args, guides=[valid, valid])
 

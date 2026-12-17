@@ -60,8 +60,8 @@ def project(ident):
     task = READ(root / "task.json")
     flow = tasks.task_workflow(root, task)
     require(root.parent.name == task["scene_id"] == flow["id"] == SCENE and
-            task["id"] == ident and "intake" in task["steps"] and flow["version"] in (1, 2),
-            "需要 jp-tv-anime v1/v2 制片任务，不能使用维护任务")
+            task["id"] == ident and "intake" in task["steps"] and flow["version"] in (1, 2, 3),
+            "需要 jp-tv-anime V1–V3 制片任务，不能使用维护任务")
     return root
 
 
@@ -74,6 +74,8 @@ def alignment(shot):
 
 
 def prompt(shot):
+    if shot.get("engine", {}).get("mode") == "External":
+        return ""
     if shot.get("engine", {}).get("mode") == "Ref2VA":
         return "\n\n".join(f"{k}: {v.strip()}" for k, v in (
             ("subject_definitions", shot["subject_definitions"]), ("summary", shot["summary"]),
@@ -85,6 +87,41 @@ def prompt(shot):
 
 
 GROUPS = ("ref_images", "ref_videos", "ref_audios")
+
+
+def external_source(path, canvas, frames):
+    """Accept a finished render, never execute scripts supplied on a board."""
+    raw = subprocess.check_output(["ffprobe", "-v", "error", "-count_frames",
+                                   "-show_streams", "-of", "json", str(path)])
+    streams = json.loads(raw)["streams"]
+    video = [s for s in streams if s["codec_type"] == "video"]
+    audio = [s for s in streams if s["codec_type"] == "audio"]
+    require(len(video) == 1 and len(audio) <= 1, "渲染源片需单视频流，原声至多一轨")
+    v = video[0]
+    require([v["width"], v["height"]] == canvas and int(v["nb_read_frames"]) == frames,
+            "渲染源片画幅或帧数与分镜不符")
+    require(all(v[k] != "0/0" and Fraction(v[k]) == FPS for k in ("avg_frame_rate", "r_frame_rate")),
+            "渲染源片需要恒定 24 fps")
+    if audio:
+        require(abs(float(audio[0]["duration"]) - frames/FPS) < .10, "渲染源片音画不同步")
+    return dict(codec=v["codec_name"], audio="original" if audio else "silence")
+
+
+def import_render(root, ready, movie):
+    shot = ready["shot"]
+    path = asset(root, shot["source"])
+    meta = ready["source_media"]
+    cmd = ["ffmpeg", "-v", "error", "-nostdin", "-n", "-xerror", "-i", str(path)]
+    if meta["audio"] == "silence":
+        cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-map", "0:v:0",
+                "-map", "1:a:0", "-t", str(shot["frames"]/FPS)]
+    else:
+        cmd += ["-map", "0:v:0", "-map", "0:a:0"]
+    cmd += (["-c:v", "copy"] if meta["codec"] == "h264" else
+            ["-c:v", "libx264", "-crf", "15", "-pix_fmt", "yuv420p"])
+    subprocess.run([*cmd, "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(movie)],
+                   check=True)
+    return dict(mode="External", source=shot["source"], sha256=ready["sha256"][shot["source"]], **meta)
 
 
 def cels():
@@ -173,8 +210,18 @@ def check(board):
             described(s["engine"], "mode", sid)
         else:
             require(not any(k in s for k in ("engine", "guides", "canvas", *GROUPS)), "多参和选档须使用 tv-cel/2")
-        multi = s.get("engine", {}).get("mode") == "Ref2VA"
-        if multi:
+        mode = s.get("engine", {}).get("mode")
+        multi, external = mode == "Ref2VA", mode == "External"
+        if not external:
+            require("source" not in s, f"{sid} 只有 External 可填写渲染源片 source")
+        if external:
+            require(set(s["engine"]) == {"mode"} and not any(
+                k in s for k in ("first", "last", "guides", "seed", *GROUPS)),
+                f"{sid} 外部渲染不接 H3 采样参数、首尾帧或模型参考")
+            described(s, "source", sid)
+            asset(Path("."), s["source"])
+            require(Path(s["source"]).suffix.lower() in (".mp4", ".mov"), "渲染源片须为 MP4 或 MOV")
+        elif multi:
             described(s, "subject_definitions summary retention_analysis", sid)
             require(re.match(r"^\[[a-zA-Z -]+\]", s["summary"]), "Ref2VA summary 需以任务类型方括号开头")
         else:
@@ -193,16 +240,19 @@ def check(board):
             if key in s:
                 asset(Path("."), s[key])
         n = s["frames"]
-        minimum = 56 if v2 and not multi else 124
-        require(type(n) is int and minimum <= n <= 362 and (n - 5) % 17 == 0,
-                f"{sid} 按本机预设取 {minimum} 至 362 帧，步长 17")
+        if external:
+            require(type(n) is int and n > 0, f"{sid} 源片帧数须为正整数")
+        else:
+            minimum = 56 if v2 and not multi else 124
+            require(type(n) is int and minimum <= n <= 362 and (n - 5) % 17 == 0,
+                    f"{sid} 按本机预设取 {minimum} 至 362 帧，步长 17")
         a, b = s["use"]
         require(type(a) is type(b) is int and 0 <= a < b <= n, f"{sid} 选段须为 [入帧,出帧) 且不越界")
-        require(type(s["seed"]) is int and 0 <= s["seed"] < 2**63, f"{sid} 无效种子")
-        require(not re.search(r"\[Shot \d+\]|integrated_multimodal_description:|overall_soundscape:|non_diegetic_music:|detailed_description:", s["description"] + s["soundscape"]),
+        require(external or (type(s["seed"]) is int and 0 <= s["seed"] < 2**63), f"{sid} 无效种子")
+        require(external or not re.search(r"\[Shot \d+\]|integrated_multimodal_description:|overall_soundscape:|non_diegetic_music:|detailed_description:", s["description"] + s["soundscape"]),
                 f"{sid} 每镜只填单镜正文和声音，勿添加图像标签或二次包装")
         require(not re.search(r"</?d>", s["soundscape"], re.I), f"{sid} 台词只能写在单镜正文中")
-        require(re.search(r"\bcel[- ](?:shad|color)\w+", s["description"], re.I) and "2d" in s["description"].lower(),
+        require(external or (re.search(r"\bcel[- ](?:shad|color)\w+", s["description"], re.I) and "2d" in s["description"].lower()),
                 f"{sid} 英文画面正文需明确 2D cel-shaded 或 cel colors 风格")
         lines = s["lines"]
         require(isinstance(lines, list), f"{sid} lines 必须为列表")
@@ -210,13 +260,15 @@ def check(board):
             described(line, "speaker text", sid)
             x, y = line["frames"]
             require(type(x) is type(y) is int and a <= x < y <= b, f"{sid} 选段截断对白")
-        spoken = re.findall(r"<d>\[[^\]\n]+\]\s*(.*?)</d>", s["description"], flags=re.S)
-        require([x.strip() for x in spoken] == [line["text"] for line in lines],
-                f"{sid} 对白标记内的原文或顺序与 lines 不符")
-        require(len(lines) == s["description"].count("<d>") == s["description"].count("</d>"),
-                f"{sid} 请逐句配对 <d> 与 lines")
+        if not external:
+            spoken = re.findall(r"<d>\[[^\]\n]+\]\s*(.*?)</d>", s["description"], flags=re.S)
+            require([x.strip() for x in spoken] == [line["text"] for line in lines],
+                    f"{sid} 对白标记内的原文或顺序与 lines 不符")
+            require(len(lines) == s["description"].count("<d>") == s["description"].count("</d>"),
+                    f"{sid} 请逐句配对 <d> 与 lines")
         if v2:
             width, height = shot_canvas(board, s)
+        if v2 and not external:
             h3.build_graph(**inputs(s), prompt=prompt(s), width=width, height=height, frames=n, seed=s["seed"])
         if "correction" in s:
             require(v2, "摄影表需要 V2")
@@ -269,10 +321,15 @@ def prepare(root, board, shot):
                         require(im.n_frames == 1 and im.mode == "RGB", f"{name} 需单张 RGB 参考图")
                         im.load()
         h3.check_media(params["ref_videos"], params["ref_audios"], shot["frames"])
+    extra = {}
+    if shot.get("engine", {}).get("mode") == "External":
+        path = asset(root, shot["source"])
+        extra["source_media"] = external_source(path, canvas, shot["frames"])
+        files[shot["source"]] = digest(path)
     if "correction" in shot:
         files.update(cels().basis(root, board, shot))
     return dict(style=board["style"], look=board["look"], canvas=canvas,
-                shot=shot, prompt=prompt(shot), sha256=files)
+                shot=shot, prompt=prompt(shot), sha256=files, **extra)
 
 
 def version(root, parent):
@@ -331,7 +388,8 @@ FILM_CHECKS = "continuity palette rhythm dialogue mix mute audio_only"
 
 def shoot(root, board, shot, *, correction=False):
     # Lock GPU work per scene. Offline exposure work uses its own task lock.
-    uses_gpu = not correction or bool(shot.get("correction", {}).get("bridges"))
+    uses_gpu = (not correction and shot.get("engine", {}).get("mode") != "External"
+                or bool(shot.get("correction", {}).get("bridges")))
     if uses_gpu and root.parent.name == SCENE and root.is_relative_to(tasks.ROOT):
         with tasks.edit_lock(root.parent):
             return _produce(root, board, shot, correction=correction)
@@ -352,6 +410,8 @@ def _produce(root, board, shot, *, correction):
     try:
         if correction:
             run = cels().expose(root, board, shot, movie)
+        elif "source_media" in ready:
+            run = import_render(root, ready, movie)
         else:
             run = h3.render(**inputs(shot, root), prompt=ready["prompt"], output=movie,
                             width=width, height=height, frames=shot["frames"], seed=shot["seed"])
@@ -631,7 +691,7 @@ def main():
             return 0
         if cmd == "sample":
             flow = tasks.task_workflow(root, READ(root / "task.json"))
-            tasks.emit(sample(root, v2=flow["version"] == 2))
+            tasks.emit(sample(root, v2=flow["version"] >= 2))
             return 0
         if cmd == "inspect":
             tasks.emit(inspect(root, args.target, args.version, args.focus))
@@ -650,6 +710,9 @@ def main():
         s = shots[args.shot]
         if cmd == "prepare":
             result = prepare(root, board, s)
+            if s.get("ref_videos") or s.get("ref_audios"):
+                names = inputs(s, root)
+                result["reference_media"] = h3.check_media(names["ref_videos"], names["ref_audios"], s["frames"])
         elif cmd == "shoot":
             result = shoot(root, board, s)
         else:

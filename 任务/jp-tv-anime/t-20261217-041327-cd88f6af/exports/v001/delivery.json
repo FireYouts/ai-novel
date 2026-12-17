@@ -1,0 +1,33 @@
+{
+  "film": "exports/v001/film.mp4",
+  "media": {
+    "frames": 124,
+    "fps": 24,
+    "canvas": [
+      1536,
+      864
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "aedd05455eb3e23aae64e4935517c3b48a3a70e361a921116d14af53b4210e99"
+  },
+  "review_hash": "f8013b2c5fb0c9fc9784fa9e0b4cf9d71829e538c0e5834b1f4626ab519c5447",
+  "edit": {
+    "shots": [
+      {
+        "id": "S01",
+        "version": "v003",
+        "use": [
+          0,
+          124
+        ],
+        "input_hash": "a50e4857da8d013da8fe9464fd5844aa463af35bf015d58c3760df3f489f2a7d",
+        "sha256": "2e8cde4b5737fe939ed0d18a1c4cb4e94ff0ea29b2a2215f754c200b4d80eae0",
+        "review_hash": "1b084af9e9b365a143b3b969f6a1a18b6d39895bcc019171d08c7b0de990dece"
+      }
+    ],
+    "board_hash": "fe665eb9a32401ce9f35918d64693d7a69d9a17c37a9a814f43b380009765bd2",
+    "mix": null,
+    "frames": 124
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "两位成人的手部特写，藏青制服白衬衫袖口从左入，米黄便服袖口从右入。",
+    "line": "手指暖棕细线，票夹深蓝缝线。",
+    "palette": "暖象牙肤色，蓝票夹亮过制服，浅蓝斜纹。",
+    "shadow": "指下与袖口有一层硬边投影。",
+    "light": "晴日柔焦车站，日光从左上方入画。"
+  },
+  "canvas": [
+    512,
+    288
+  ],
+  "shot": {
+    "id": "S01",
+    "purpose": "让观众看清失主握牢，站务员才松手。",
+    "layout": "水平固定近景，制服袖从左，米色袖从右。蓝夹不转面。",
+    "start": "站务员捏住蓝票夹左下角，画右暂空。",
+    "action": "递向画右，失主捏住票夹右上角，短暂停顿后接走。",
+    "end": "蓝夹随失主从右边出框，制服袖下空手回收。",
+    "refs": {
+      "layout": {
+        "use": "柱线、站台边与斜带方向。",
+        "file": "inputs/S02.png"
+      },
+      "action": {
+        "use": "一只手握一角，两个握点分离。",
+        "file": "inputs/S02-grip.png"
+      },
+      "state": {
+        "use": "空手自然放松，票夹和浅袖离开。",
+        "file": "inputs/S02-away.png"
+      }
+    },
+    "animatic": {
+      "file": "inputs/handoff.mp4",
+      "method": "Blender 运动参考 + H3 Ref2VA"
+    },
+    "frames": 124,
+    "use": [
+      0,
+      124
+    ],
+    "seed": 77129,
+    "engine": {
+      "mode": "Ref2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "ref_images": [
+      "inputs/S02-grip.png"
+    ],
+    "guides": [
+      {
+        "frame": 0,
+        "file": "inputs/S02.png"
+      },
+      {
+        "frame": 64,
+        "file": "inputs/S02-grip.png"
+      },
+      {
+        "frame": 123,
+        "file": "inputs/S02-away.png"
+      }
+    ],
+    "subject_definitions": "<Picture 1> shows the middle of the handover. <Subject 1> is the attendant's navy-sleeved hand from the left, <Subject 2> the passenger's cream-sleeved hand from the right. They share one small blue ticket case. <Video 1> is the motion rehearsal. Follow the hand paths, transfer of grip and timing of the case, keeping the drawn hands and the painted station from <Picture 1>.",
+    "summary": "[reference generation] One continuous wordless exchange on a sunlit railway platform. The passenger takes the case to screen right.",
+    "retention_analysis": "Preserve the flat colors, fine warm outline, sunny blurred station, the rigid blue case with a single pale stripe rising to the right and the contrasting cuffs of <Picture 1>. Keep both wrists on their own side. Use the shared grip only in the middle.",
+    "description": "Modern Japanese 2D TV anime, clean tapered ink and flat cel colors with one hard shadow. A fixed close-up of hands. At first <Subject 1> alone holds the lower left corner of a closed blue ticket case. After a short beat the navy sleeve extends smoothly to the right, keeping the case level. A cream cuff enters from the right. <Subject 2> pinches the upper right corner, thumb on the front. Both hands hold the same rigid case briefly in the pose of <Picture 1> at 2.67 seconds. Only then the left-side fingers uncurl. The passenger's firm grip carries the whole case horizontally through the right frame edge. The attendant's empty hand eases back, fingers relaxed. The platform behind stays still.",
+    "soundscape": "Soft outdoor air, faint distant rolling train, a quiet sleeve rustle and soft leather contact. No speech or music.",
+    "lines": [],
+    "keys_ok": true,
+    "key_review": "实看三张原画，夹面斜带均向右上，F64 藏青袖手压左下，浅袖手捏右上，末姿左侧掌心松开。柱线稳定。 3D 预演只约束动作，画面以原画为准。",
+    "ref_videos": [
+      "inputs/handoff.mp4"
+    ]
+  },
+  "prompt": "subject_definitions: <Picture 1> shows the middle of the handover. <Subject 1> is the attendant's navy-sleeved hand from the left, <Subject 2> the passenger's cream-sleeved hand from the right. They share one small blue ticket case. <Video 1> is the motion rehearsal. Follow the hand paths, transfer of grip and timing of the case, keeping the drawn hands and the painted station from <Picture 1>.\n\nsummary: [reference generation] One continuous wordless exchange on a sunlit railway platform. The passenger takes the case to screen right.\n\nretention_analysis: Preserve the flat colors, fine warm outline, sunny blurred station, the rigid blue case with a single pale stripe rising to the right and the contrasting cuffs of <Picture 1>. Keep both wrists on their own side. Use the shared grip only in the middle.\n\ndetailed_description: [Shot 1] Modern Japanese 2D TV anime, clean tapered ink and flat cel colors with one hard shadow. A fixed close-up of hands. At first <Subject 1> alone holds the lower left corner of a closed blue ticket case. After a short beat the navy sleeve extends smoothly to the right, keeping the case level. A cream cuff enters from the right. <Subject 2> pinches the upper right corner, thumb on the front. Both hands hold the same rigid case briefly in the pose of <Picture 1> at 2.67 seconds. Only then the left-side fingers uncurl. The passenger's firm grip carries the whole case horizontally through the right frame edge. The attendant's empty hand eases back, fingers relaxed. The platform behind stays still.\n\noverall_soundscape: Soft outdoor air, faint distant rolling train, a quiet sleeve rustle and soft leather contact. No speech or music.\n\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/S02.png": "35769eb18037db0052894ddd404b5f56f9b0996592a8ae03469dbe642bbbb553",
+    "inputs/S02-grip.png": "68459e26e913356689d0c4897863c2704edab9d7e10022b60def9391dd7838ed",
+    "inputs/S02-away.png": "afbded41008cb16568cc1be752f4b26081fdb62b4e61dac9aba5052485f710f3",
+    "inputs/handoff.mp4": "dfc925c88f1f35278e1f65b4a761124ff113942278316f926738e547d448af1c"
+  }
+}

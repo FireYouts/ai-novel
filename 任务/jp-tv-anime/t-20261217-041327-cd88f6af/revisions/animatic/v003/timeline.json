@@ -1,0 +1,61 @@
+{
+  "board_hash": "fe665eb9a32401ce9f35918d64693d7a69d9a17c37a9a814f43b380009765bd2",
+  "fps": 24,
+  "frames": 124,
+  "shots": [
+    {
+      "id": "S01",
+      "edit": [
+        0,
+        124
+      ],
+      "use": [
+        0,
+        124
+      ],
+      "mode": "External",
+      "method": "Blender 赛璐璐渲染",
+      "parts": [
+        {
+          "file": "inputs/handoff.mp4",
+          "source": [
+            0,
+            124
+          ],
+          "kind": "video",
+          "edit": [
+            0,
+            124
+          ]
+        }
+      ],
+      "action": "递向画右，失主捏住票夹右上角，短暂停顿后接走。",
+      "purpose": "让观众看清失主握牢，站务员才松手。"
+    }
+  ],
+  "audio": [
+    {
+      "file": "inputs/platform.wav",
+      "frames": [
+        0,
+        124
+      ],
+      "gain_db": 0
+    }
+  ],
+  "sha256": {
+    "inputs/handoff.mp4": "dfc925c88f1f35278e1f65b4a761124ff113942278316f926738e547d448af1c",
+    "inputs/platform.wav": "a822cc271e5914bdd7e17ae508aa267c070de471a71365165dbbd5d8bc22c3a2"
+  },
+  "media": {
+    "frames": 124,
+    "fps": 24,
+    "canvas": [
+      1280,
+      772
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "c4d24d6364fe1a8a2dd5730ab41feee7b3a4af8d9230549a7b649b27a265d7d4"
+  }
+}

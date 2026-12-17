@@ -7,11 +7,15 @@
 | 固定起始构图，先看表演 | `{"mode":"FL2VA","sampler":"turbo","steps":6}` | `first` 必填，`last` 可选，指定中间原画用 [guides](../../../../docs/日式TV动画制作.md#避免对话和交物拍成换图)。W4A8、Turbo ckpt500、音画偏移 12/3 |
 | 同一镜头复查转头拖影、发束闪动 | `{"mode":"FL2VA","sampler":"turbo","steps":8}` | 固定种子和原画，只改步数 |
 | 对照常规采样 | `{"mode":"FL2VA","sampler":"standard","steps":20}` | 同一套首尾帧，移除 Turbo LoRA 和 Turbo 采样器，使用模型自身调度参数 |
-| 分别指定人物、空间、表演或声源 | `{"mode":"Ref2VA","sampler":"standard","steps":20}` | 独立 Ref2VA 主模型和多参考节点。此档不接 `first` 或 `last` |
+| 分别指定人物、空间、表演或声源 | `{"mode":"Ref2VA","sampler":"standard","steps":20}` | 独立 Ref2VA 主模型和多参考节点。此档不接 `first` 或 `last`，V3 可用 `guides` 覆盖首尾及中间姿势 |
 
 两个常规档沿用本机 ComfyUI 的 `video_minimax_h3_i2v.json` 和 `video_minimax_h3_r2v.json` 模板中的 `res_multistep`、`simple`、BasicGuider 和 24 fps。6、8、20 步用于受控比较，不承诺画质随步数上升。换种子时保持原画、提示、画幅和档位相同，再换步数。比较同一动作区间的虹膜、脸型、颌下影、接触、声音和耗时。原画失误或动作因果不清时先改原画或拆镜。
 
 ## 多参考镜头
+
+V3 支持将 `MiniMaxH3ReferenceToVideo` 的正向条件传给连续的 `MiniMaxH3AddGuide`，每次使用同一目标 latent 和视频 VAE。`guides` 按源帧号递增，Ref2VA 可用 0 到 frames−1，FL2VA 只用中间帧。每项仍是 `{"frame":64,"file":"inputs/grip.png"}`。条件图不会自动占用 `<Picture N>`。若要在文字里引用这张图，将它也列到 `ref_images`。保留至少一项编号输入。参考 [ComfyUI 多帧模板](https://docs.comfy.org/tutorials/video/minimax/minimax-h3-multiframe)。
+
+每段参考的 `prepare` 输出和 `render.json` 显示 `source_frames`、`used_frames`、`dropped_frames`。例如目标 124 帧，120 帧视频会只用 107 帧。为保留最后一次松指，预演也拍 124 帧。视频只给运动，无声画面和角色图各司其职。多参和引导都是近似约束，复核时逐帧看手指遮挡和道具材质。
 
 把下列字段并入一条完整分镜。原有 `refs` 仍给作画和审片使用，只有 `ref_images`、`ref_videos`、`ref_audios` 列出的文件会进入 Ref2VA。各类按数组顺序独立从 1 编号，每个标签都要写明用途。多参考镜头中即使把某张图描述成第一帧，也无法保证像素级对齐。
 

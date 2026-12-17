@@ -1,0 +1,49 @@
+{
+  "source": "exports/v001/film.mp4",
+  "media": {
+    "frames": 124,
+    "fps": 24,
+    "canvas": [
+      1536,
+      864
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "aedd05455eb3e23aae64e4935517c3b48a3a70e361a921116d14af53b4210e99"
+  },
+  "use": [
+    0,
+    124
+  ],
+  "review": "exports/v001/review.json",
+  "basis": "exports/v001/edit.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物的形状与原画是否相符？预演模型不能判断的部分请标明。",
+    "动作 · 重心和接触顺序是否成立？起势、受力与收势各发生在哪几帧？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 视线、轴线、构图及光向与相邻镜头是否连续？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "edit": [
+    {
+      "id": "S01",
+      "version": "v003",
+      "use": [
+        0,
+        124
+      ],
+      "input_hash": "a50e4857da8d013da8fe9464fd5844aa463af35bf015d58c3760df3f489f2a7d",
+      "sha256": "2e8cde4b5737fe939ed0d18a1c4cb4e94ff0ea29b2a2215f754c200b4d80eae0",
+      "review_hash": "1b084af9e9b365a143b3b969f6a1a18b6d39895bcc019171d08c7b0de990dece"
+    }
+  ]
+}

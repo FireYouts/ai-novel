@@ -239,23 +239,26 @@ def _reference_nodes(graph, groups):
                 graph[str(i)] = _node("GetVideoComponents", video=[str(i-1), 0])
             inputs[f"ref_{name}s.ref_{name}_{n}"] = [str(i), 0]
             i += 1
+    return i  # first unoccupied ID after all references and video splitters
 
 
 def _guides(mode, frames, guides):
-    """Interior FL2VA guides use zero-based pixel frames, before any H3 end padding."""
+    """Ref2VA has no dedicated endpoints. FL2VA reserves both for first/last."""
     if guides is None:
         return []
-    if not isinstance(guides, list) or (guides and mode != "FL2VA"):
-        raise ValueError("guides must be a list of FL2VA keyframes")
+    if not isinstance(guides, list) or mode not in ("FL2VA", "Ref2VA"):
+        raise ValueError("guides must be a list of FL2VA or Ref2VA keyframes")
     aligned_frames(frames)
-    previous = 0
+    # Do not place a guide in padding, even if Comfy would accept the index.
+    first, last = (0, frames - 1) if mode == "Ref2VA" else (1, frames - 2)
+    previous = first - 1
     result = []
     for guide in guides:
         if not isinstance(guide, dict) or set(guide) != {"frame", "file"}:
             raise ValueError("each guide requires exactly frame and file")
         frame, file = guide["frame"], guide["file"]
-        if type(frame) is not int or not previous < frame < frames - 1:
-            raise ValueError(f"guide frames must strictly increase within 1..{frames - 2}")
+        if type(frame) is not int or not previous < frame <= last:
+            raise ValueError(f"guide frames must strictly increase within {first}..{last}")
         if not isinstance(file, (str, Path)) or not str(file).strip() or not Path(file).name.strip():
             raise ValueError("guide file must be an image path")
         path = Path(file)
@@ -319,19 +322,21 @@ def build_graph(*, first=None, prompt, last=None, width=864, height=480, frames=
         if last is not None:
             graph["6"] = _node("LoadImage", image=last)
             graph["7"]["inputs"]["last_frame"] = ["6", 0]
-        # Each guide appends a VAE keyframe to the preceding conditioning. Qwen still
-        # receives only the endpoint images. Preserve the original joint AV latent.
-        positive = ["7", 0]
-        for i, (frame, path) in enumerate(anchors):
-            image_id, guide_id = str(20 + 2*i), str(21 + 2*i)
-            graph[image_id] = _node("LoadImage", image=path.name)
-            graph[guide_id] = _node("MiniMaxH3AddGuide", positive=positive, vae=["3", 0],
-                                    latent=["7", 1], image=[image_id, 0], frame_idx=frame)
-            positive = [guide_id, 0]
-        graph["10"]["inputs"]["conditioning"] = positive
+        next_id = 20
     else:
         graph["7"] = _node("MiniMaxH3ReferenceToVideo", **cond, audio_vae=["4", 0], ref_image_size="match")
-        _reference_nodes(graph, groups)
+        next_id = _reference_nodes(graph, groups)
+    # AddGuide extends conditioning with VAE keyframes on the *target* timeline.
+    # Only inputs on node 7 are visible to Qwen, including the numbered references.
+    positive = ["7", 0]
+    for frame, path in anchors:
+        image_id, guide_id = str(next_id), str(next_id + 1)
+        graph[image_id] = _node("LoadImage", image=path.name)
+        graph[guide_id] = _node("MiniMaxH3AddGuide", positive=positive, vae=["3", 0],
+                                latent=["7", 1], image=[image_id, 0], frame_idx=frame)
+        positive = [guide_id, 0]
+        next_id += 2
+    graph["10"]["inputs"]["conditioning"] = positive
     return graph
 
 
@@ -421,20 +426,23 @@ async def _worker(work, check):
             if getattr(image, "n_frames", 1) != 1:
                 raise ValueError("use one still per keyframe or image reference")
             img = ImageOps.exif_transpose(image)
-            if not check and config["mode"] == "FL2VA" and abs(img.width / img.height / (job["width"] / job["height"]) - 1) > .03:
+            on_canvas = config["mode"] == "FL2VA" or name in guide_files
+            if not check and on_canvas and abs(img.width / img.height / (job["width"] / job["height"]) - 1) > .03:
                 raise ValueError(f"{name} does not match H3 canvas aspect ratio")
-    if inputs_only:
-        validated = {}
-        valid, reasons, _ = await execution.validate_inputs("tv-anime", graph, "7", validated)
-        expected = {"2", "3", "4", "7"} | {k for k in graph if int(k) >= 20}
-        if not valid or not expected.issubset(validated):
-            raise RuntimeError(f"Ref2VA conditioning failed: {reasons}, {validated}")
-        return
     variants = [graph]
-    if check and config["mode"] == "FL2VA":
+    if check:
         variants.append(build_graph(**dict(job, guides=[])))
-        variants.append(build_graph(**dict(job, last=None, guides=[])))
+        if config["mode"] == "FL2VA":
+            variants.append(build_graph(**dict(job, last=None, guides=[])))
     for variant in variants:
+        if inputs_only:
+            validated = {}
+            end = variant["10"]["inputs"]["conditioning"][0]
+            valid, reasons, _ = await execution.validate_inputs("tv-anime", variant, end, validated)
+            expected = {"2", "3", "4", "7"} | {k for k in variant if int(k) >= 20}
+            if not valid or not expected.issubset(validated):
+                raise RuntimeError(f"Ref2VA conditioning failed: {reasons}, {validated}")
+            continue
         valid, error, outputs, details = await execution.validate_prompt("tv-anime", variant, None)
         if not valid:
             raise RuntimeError(f"{error}: {details}")
@@ -483,6 +491,7 @@ def _check_job(work, config, inputs_only=False):
                         str(work / name)], check=True)
     return dict(**config, inputs_only=inputs_only, ref_images=["first.png", "last.png"],
                 ref_videos=["clip.mp4"], ref_audios=["sound.wav"],
+                guides=[dict(frame=n, file=f"guide-{n}.png") for n in (0, 60, 123)],
                 prompt="<Picture 1> <Picture 2> <Video 1> <Audio 1>")
 
 
@@ -517,8 +526,9 @@ def check_media(ref_videos, ref_audios, frames):
         total = Fraction(0)
         for n, path in enumerate(files, start=1):
             path = Path(path).resolve(strict=True)
+            count = ["-count_frames"] if kind == "video" else []
             raw = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", kind[0]+":0",
-                                           "-show_streams", "-of", "json", str(path)])
+                                           *count, "-show_streams", "-of", "json", str(path)])
             streams = json.loads(raw)["streams"]
             if not streams:
                 raise ValueError(f"{path}: missing {kind} stream")
@@ -535,8 +545,19 @@ def check_media(ref_videos, ref_audios, frames):
                 raise ValueError(f"{kind} references must each be 2–15 s and total at most 15 s")
             info = {"seconds": float(duration)}
             if kind == "video":
-                limit = min(round(duration * 24), aligned_frames(frames))
-                info.update(used_frames=limit - (limit-5) % 17, soundtrack=False)
+                # MiniMaxH3ReferenceToVideo truncates the decoded sequence first
+                # to the output length, then DOWN to the nearest 17k+5 boundary.
+                try:
+                    source = int(stream["nb_read_frames"])
+                except (KeyError, TypeError, ValueError) as exc:
+                    raise ValueError(f"{path}: no decoded frame count") from exc
+                if source < 5:
+                    raise ValueError(f"{path}: MiniMax H3 needs at least 5 decoded frames")
+                limit = min(source, aligned_frames(frames))
+                used = limit - (limit - 5) % 17
+                info.update(source_frames=source, used_frames=used, dropped_frames=source - used, soundtrack=False)
+                if used != source:
+                    info["warning"] = f"Ref2VA keeps frames [0,{used}) of {source}. Check the final pose."
             result[f"{kind}_{n}"] = info
     return result
 

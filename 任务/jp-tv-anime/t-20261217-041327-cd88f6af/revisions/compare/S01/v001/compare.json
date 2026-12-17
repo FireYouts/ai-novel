@@ -1,0 +1,146 @@
+{
+  "left": {
+    "source": "results/S01/v001/take.mp4",
+    "sha256": "3d100c9ccae5eeee56049dfb3061ee5cae3ab8c8fe473fc8323c9c19757d98b4",
+    "use": [
+      0,
+      124
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      124
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "画左持蓝夹，浅色斜带向右上。",
+        "heard": "细微啾声与空气底噪。 "
+      },
+      {
+        "frame": 64,
+        "seen": "两角同时被两人捏住。",
+        "heard": "短促轻响，无台词。 "
+      },
+      {
+        "frame": 76,
+        "seen": "票夹左上角露出黄白折痕。",
+        "heard": "底声较轻。 "
+      },
+      {
+        "frame": 84,
+        "seen": "变成下垂的浅黄布。",
+        "heard": "随即听到突出的高频击响和尾音。 "
+      },
+      {
+        "frame": 123,
+        "seen": "藏青袖空手，已无票夹。",
+        "heard": "淡去，只余背景。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.196,
+      "peaks": [
+        {
+          "frame": 22,
+          "delta": 9.342
+        },
+        {
+          "frame": 18,
+          "delta": 8.917
+        },
+        {
+          "frame": 80,
+          "delta": 8.809
+        },
+        {
+          "frame": 120,
+          "delta": 8.056
+        },
+        {
+          "frame": 82,
+          "delta": 7.725
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S01/v002/take.mp4",
+    "sha256": "2ca7a68e260ba01e86e6f8929c46df8199a3a3a136c61a97afda78fbc3927015",
+    "use": [
+      0,
+      124
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      124
+    ],
+    "audio_track": 2,
+    "evidence": [
+      {
+        "frame": 40,
+        "seen": "失主入画，下面几根手指出现数道重复边线。",
+        "heard": "乐音里有短促轻碰。 "
+      },
+      {
+        "frame": 64,
+        "seen": "浅袖扣住上角，制服手仍握左下。",
+        "heard": "柔和旋律和细微高声持续。 "
+      },
+      {
+        "frame": 84,
+        "seen": "给出方手指已在展开，夹面仍为蓝色，未变布。",
+        "heard": "有新的琴声。 "
+      },
+      {
+        "frame": 108,
+        "seen": "右框已无蓝夹，只剩制服手。",
+        "heard": "乐音仍在，无可辨台词。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.114,
+      "peaks": [
+        {
+          "frame": 35,
+          "delta": 7.5
+        },
+        {
+          "frame": 98,
+          "delta": 7.026
+        },
+        {
+          "frame": 39,
+          "delta": 6.987
+        },
+        {
+          "frame": 26,
+          "delta": 6.808
+        },
+        {
+          "frame": 30,
+          "delta": 6.776
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 124,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "cc8462a748ed2914e308df85b4e1d7b93cd8ce5828fa26ca2dbabcd15a74985b"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "哪一版先读懂动作？写下前后证据、改善、退步与保留项。两版均可退修。"
+}
