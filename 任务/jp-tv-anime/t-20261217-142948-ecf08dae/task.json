@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-142948-ecf08dae",
+  "title": "《坐好，薇斯纳！》· 达妮卡与薇斯纳双人喜剧",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T14:29:48+00:00",
+  "updated_at": "2026-12-17T14:39:44+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "核对作者指定预告、双人性格、时长和只交剧本的范围。",
+      "updated_at": "2026-12-17T14:39:43+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/坐好，薇斯纳！.md",
+      "note": "交付双人喜剧剧本，时码连续覆盖 120 秒，表演与参考见 results/direction.md。后续制片未委托。",
+      "updated_at": "2026-12-17T14:39:44+00:00"
+    },
+    "board": {
+      "status": "pending"
+    },
+    "acting": {
+      "status": "pending"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}
