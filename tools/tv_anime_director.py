@@ -311,13 +311,6 @@ def dispatch(root, args):
     if args.action == "next":
         status = next_steps(root, board)
         steps = tv.READ(root / "task.json")["steps"]
-        snapshot = tv.asset(root, "workflow.snapshot.json")
-        if snapshot.is_file() and tv.READ(snapshot).get("drawing_review", {}).get("cross_shot"):
-            if __package__:
-                from . import tv_anime_consistency
-            else:
-                import tv_anime_consistency
-            status["drawing_review"] = tv_anime_consistency.latest(root)
         if "acting" in steps:
             if __package__:
                 from . import tv_anime_acting
