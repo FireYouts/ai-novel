@@ -8,7 +8,7 @@
 | S03 对方抓稳 | S04 放开 |
 | ![共持](../.agents/skills/jp-tv-anime/assets/S02-grip.png) | ![空手](../.agents/skills/jp-tv-anime/assets/S02-away.png) |
 
-[逐轮导演复核](../.agents/skills/jp-tv-anime/references/director-loop.md) · [模型和档位](../.agents/skills/jp-tv-anime/references/h3-backend.md) · [普通话与混音](../.agents/skills/jp-tv-anime/references/voice.md) · [本轮试拍日志](../任务/jp-tv-anime/t-20261216-190552-d3714483/revisions/试拍日志.md)
+[逐轮导演复核](../.agents/skills/jp-tv-anime/references/director-loop.md) · [模型和档位](../.agents/skills/jp-tv-anime/references/h3-backend.md) · [普通话与混音](../.agents/skills/jp-tv-anime/references/voice.md)
 
 [作者样帧提炼与色指定](../.agents/skills/jp-tv-anime/references/look.md) · [作画、声音与返修](../.agents/skills/jp-tv-anime/references/cel-direction.md) · [原画生成提示词](../.agents/skills/jp-tv-anime/references/image-prompts.md) · [日本作者六次制作记录研究](日本作者H3动画制作研究.md)
 
@@ -60,7 +60,7 @@ py -3 tools/tv_anime.py check $id
 | `first/last` | FL2VA 首帧必填，可加尾帧。单张 RGB PNG，至少画布尺寸，V2 允许高度 2 像素取整差。Ref2VA 省略两项。画面不带字幕和色卡。 |
 | `frames/use/seed` | 24 fps，常用 124、141、158…362，间隔 17 帧。V2 FL2VA 也允许本地实验短窗 56、73、90、107，较短者少于官方 4 秒起点，须先试动作。use 从零起，含入点、不含出点，例如 [4,124] 只取 120 帧。seed 记录每次尝试。 |
 | `description/soundscape/lines` | 英文单镜正文显式包含 2D cel shading 或 2D 与 cel colors。声音另填。每句写说话者、`<d>[Chinese] 等一下！</d>` 等原文及对应 lines 的 speaker、text、源帧区间 frames。无对白用空列表。命令自动生成对齐行和三字段。配乐留在后期。 |
-| `engine` | 逐镜指定 mode。FL2VA 用 turbo 6 或 8 步，或 standard 20 步。Ref2VA 用 standard 20 步，多参字段与六段英文见[示范板](../任务/jp-tv-anime/t-20261216-190552-d3714483/drafts/ref2va.json)。可选的 ref_images、ref_videos、ref_audios 各自从 1 编号，必须全部写入对应标签。 |
+| `engine` | 逐镜指定 mode。FL2VA 用 turbo 6 或 8 步，或 standard 20 步。Ref2VA 用 standard 20 步，多参字段与六段英文见[多参考配置示例](../.agents/skills/jp-tv-anime/references/h3-backend.md)。可选的 ref_images、ref_videos、ref_audios 各自从 1 编号，必须全部写入对应标签。 |
 | `dub/mix` | 顶层 dub 是后配台词表。每条有 speaker、text、整片 frames，与源片 lines 分开。剪辑前配置 mix。变更选段后重定对白与拟音点位。 |
 
 V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.json)，用 example --v1 打印。V2 的 sample 只复制原画和未审板。练习音频可取已生成的 [D01 与许可资料](../任务/jp-tv-anime/t-20261216-190552-d3714483/inputs/audio/)，也可按声音指南另制。新项目另选角色语音。若系统终端中文编码异常，在 py -3 后加 -X utf8。
@@ -112,7 +112,7 @@ py -3 tools/tv_anime_director.py retake $id S01 v002 --change '仅加右向尾�
 py -3 tools/tv_anime_director.py compare $id S01 v002 v003 --anchors 30 9
 ```
 
-pack 在 revisions/inspect 留下截图、连续音轨、提问、时间码及相邻帧变化峰值。峰值只定位动作。compare 从两版对应帧向前后取共同区间并排，声音分轨切换。review 里的 use 绑定实审源段。更换选段后更新对应审片证据再选。同种条件换文件名不会触发 retake。旧父版已合格时可拍对照组。独立试验可用 `py -3 tools/tv_anime.py trial $id drafts/ref2va.json`，单镜分支板须用正式片以外的镜号。核对后追加 --run，真实试拍记录留在 results/对应镜号。草样不自动进入成片。
+pack 在 revisions/inspect 留下截图、连续音轨、提问、时间码及相邻帧变化峰值。峰值只定位动作。compare 从两版对应帧向前后取共同区间并排，声音分轨切换。review 里的 use 绑定实审源段。更换选段后更新对应审片证据再选。同种条件换文件名不会触发 retake。旧父版已合格时可拍对照组。准备好独立试验分镜后可用 `py -3 tools/tv_anime.py trial $id drafts/ref2va.json`，单镜分支板须用正式片以外的镜号。核对后追加 --run，真实试拍记录留在 results/对应镜号。草样不自动进入成片。
 
 ## 局部修正与摄影表
 
@@ -131,19 +131,17 @@ pack 在 revisions/inspect 留下截图、连续音轨、提问、时间码及�
 }
 ```
 
-运行 `py -3 tools/tv_anime_cels.py $id S02`。新版本保存曝光来源。普通修正只按表重新曝光，不叠化面部。首组图像和修正稿均须真实存在。重审动作、颜色和两端，select 后配合 replace 的独立混音。需要重新拍 H3 时从原输入移去 correction，另存旧表。可直接看[第五版分镜与摄影表](../任务/jp-tv-anime/t-20261216-190552-d3714483/revisions/board-film-v005.json)。
+运行 `py -3 tools/tv_anime_cels.py $id S02`。新版本保存曝光来源。普通修正只按表重新曝光，不叠化面部。首组图像和修正稿均须真实存在。重审动作、颜色和两端，select 后配合 replace 的独立混音。需要重新拍 H3 时从原输入移去 correction，另存旧表。
 
 ## 高分辨率摄影和固定机位
 
-在分镜顶层可选填 `master`。先选镜，核对实际剪辑入点后再设最终摄影。使用 [第五版实测板](../任务/jp-tv-anime/t-20261216-190552-d3714483/revisions/board-film-v005.json) 可查看完整矩阵和坐标。
+在分镜顶层可选填 `master`。先选镜，核对实际剪辑入点后再设最终摄影。
 
 | 字段 | 用法 |
 |---|---|
 | `canvas` | 与工作画幅保持相同比例，宽高均为 32 至 4096 的偶数。修正镜按摄影表重新读原始 PNG 和 H3 源帧，保留高分辨率原画的细线。普通镜按目标尺寸缩放 |
 | `source_rgb` | 可选，以镜号给连续 H3 片或修正镜的模型片段校色。RGB 各一行，每行依次填三个通道系数和按 8 位数值计算的偏移量。普通修正先调原片饱和度。矩阵混色和亮度偏移是两道 8 位滤镜，分别截断到 0–255。补画原色保留。换场次重测 |
 | `static_areas` | 可选，以镜号给出一组矩形，每个用母版像素填 [左,上,右,下]，右、下边不含，坐标均为偶数。只在固定机位用。默认取入点作空景，也可在四个坐标后加第 5 项，填选段内从 0 起算的起帧。自该帧起稳定指定区域，边缘向内羽化。逐帧确认手、发梢和会动的影子都没进入，复核地平线与柱线。若有遮盖或接缝就缩小、撤掉或重画 |
-
-[《站台失物》选用版和各镜来源](../任务/jp-tv-anime/t-20261216-190552-d3714483/results/交付说明.md)保留了四段练习的演出。第五版用五个片段剪成 6.67 秒。第七版按表演连续性重拍为三镜，5.92 秒。[同速并排](../任务/jp-tv-anime/t-20261216-190552-d3714483/revisions/compare/film/v001/compare.mp4)可看转身、点头和双方交物的时机。可对照[首剪](../任务/jp-tv-anime/t-20261216-190552-d3714483/exports/v001/film.mp4)与[第五版](../任务/jp-tv-anime/t-20261216-190552-d3714483/exports/v005/film.mp4)，特别留意 2.5 秒眼睑、5 秒握点和 6 秒指尖。
 
 ## 避免对话和交物拍成换图
 
@@ -163,7 +161,7 @@ pack 在 revisions/inspect 留下截图、连续音轨、提问、时间码及�
 以上为 V2 单镜的可选字段，示例使用站务员任务的原画。单镜画幅需要板顶层 master，须与工作画布同比例且边长是 32 的倍数。FL2VA 的 guides 使用片源帧号，从 0 起算，严格递增且位于首尾之间，同画幅单张 RGB PNG。给定缩放取整容差，原图须覆盖工作画布。prepare 会记录真实文件摘要，改图或改帧号后复核并 retake。用 doctor --nodes 检查本机节点。中间原画通过 MiniMaxH3AddGuide 写入视频条件，首尾图仍供文本编码，生成结果不会逐像素照搬每个姿势。先用少量确立运动方向的关键姿势，再检查眼睑、转面和握点。必要时用校色矩阵匹配参考，在短问题区间改曝光。保留动作过程，别为一张干净的原画删掉整个动作。
 
 ```powershell
-py -3 -X utf8 tools/tv_anime_motion.py $id v005 v006 v007
+py -3 -X utf8 tools/tv_anime_motion.py $id v001 v002 v003
 ```
 
 可在版本号后再加其他实际导出的版本。工具从各版的剪辑记录和曝光表重建来源，合并跨接点同图，统计额外重复帧、最长保持帧和镜内亮度变化。它不依赖当前选片。来源不同不代表角色在动，背景噪点和亮度闪动同样能改变像素。必须复看长停顿前后的动作、远景和声音。
@@ -187,7 +185,7 @@ py -3 -X utf8 tools/tv_anime_motion.py $id v005 v006 v007
 每个区间连同邻帧放大检查。眼皮遮住虹膜、手刚入画、手指互相遮挡或滑过物体时，常有两道边线或半透明指尖。撤掉问题区间，保留干净姿势，再看连贯性。关键动作本身缺失时优先改演出和原画引导重拍。
 
 ```powershell
-py -3 tools/tv_anime_director.py compare $id film v005 v007
+py -3 tools/tv_anime_director.py compare $id film v001 v002
 ```
 
 整片对照原速从头并排，左右分别用第 1、2 条音轨。短片结束的一边留空。在带 Segoe UI Bold 的 Windows 上方标记版本。指定 --anchors 时只取锚点两侧共有的时段。

@@ -77,9 +77,9 @@ non_diegetic_music: N/A
 
 ### 由本机草样调整下一轮
 
-[首帧转头试验](../../../../任务/jp-tv-anime/t-20261216-181615-de91738e/results/S01-test.mp4)中站务员转头后张嘴，画外 D01 没有清楚生成。先决定这句声音归属，画外声可单独录制或合成，按定稿回贴。画面改成闭口反应时保留台词原稿与后期时码，只从本镜生成文本和 lines 移走 D01。
+首帧转头试验中站务员转头后张嘴，画外 D01 没有清楚生成。先决定这句声音归属，画外声可单独录制或合成，按定稿回贴。画面改成闭口反应时保留台词原稿与后期时码，只从本镜生成文本和 lines 移走 D01。
 
-[首尾帧试验](../../../../任务/jp-tv-anime/t-20261216-181615-de91738e/results/S02-test.mp4)末帧确实空手，但蓝票夹掉出了下边框。验收要能指出物体最后可见在哪条边、最后由谁持有、何时脱手。对这种终点相同而过程可能不同的动作，先把途中最关键的握点画成分段接点。可单独试第一段。
+首尾帧试验末帧确实空手，但蓝票夹掉出了下边框。验收要能指出物体最后可见在哪条边、最后由谁持有、何时脱手。对这种终点相同而过程可能不同的动作，先把途中最关键的握点画成分段接点。可单独试第一段。
 
 > Her navy cuff travels horizontally to the right at a steady height. Her fingers keep the bottom corner pinched. The closed wallet stays level, its stripe fixed. At the end, its right half has passed the right frame edge and the fingers still grip the visible corner.
 
