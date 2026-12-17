@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-084954-0e5fdc77",
+  "title": "风从海上来 · V3.3 轮廓稳定与建筑对照试验",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T08:49:54+00:00",
+  "updated_at": "2026-12-17T09:21:45+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "原片及声音只读，范围为片头姿势与建筑横移试拍。",
+      "updated_at": "2026-12-17T09:02:57+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "按原片曝光表和墙角横移基准复查同帧几何差。",
+      "updated_at": "2026-12-17T09:21:44+00:00"
+    },
+    "board": {
+      "status": "pending"
+    },
+    "acting": {
+      "status": "pending"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "completed",
+      "note": "完成本次授权的局部后期试验。人物选 D3，建筑采用 B 的受控图加窗格蒙版。未重拍或改动旧版成片，保留四版证据。",
+      "updated_at": "2026-12-17T09:21:45+00:00",
+      "output": "results/复核.md"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

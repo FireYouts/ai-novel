@@ -1,0 +1,171 @@
+{
+  "output": "C.png",
+  "model": "qwen",
+  "steps": 25,
+  "seed": 42105,
+  "width": 1152,
+  "height": 928,
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "guide.png"
+      }
+    },
+    "2": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1152,
+        "height": 928,
+        "crop": "disabled"
+      }
+    },
+    "3": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "4": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "device": "default",
+        "type": "qwen_image"
+      }
+    },
+    "5": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      }
+    },
+    "6": {
+      "class_type": "TextEncodeQwenImage21",
+      "inputs": {
+        "clip": [
+          "4",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "prompt": "Clean up the thin ink lines of this same seaside railway station in Japanese TV cel animation. Preserve exactly the four distinct frames in a 2 by 2 layout, no gutters. Match each camera position, scale, roof edges, walls, posts, clock, windows, shadows, soft blue daylight and clouds. Clean glass reflections and fine wooden trim. Keep every building edge at its original coordinates. No new objects, signage or people.",
+        "negative_prompt": "",
+        "resolution": 0,
+        "images.image_1": [
+          "2",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "QwenImage21Cache",
+      "inputs": {
+        "model": [
+          "3",
+          0
+        ],
+        "device": "off",
+        "dtype": "default"
+      }
+    },
+    "8": {
+      "class_type": "ModelPatchLoader",
+      "inputs": {
+        "name": "Qwen-Image-2.1-Fun-Controlnet-Union.safetensors"
+      }
+    },
+    "9": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "control.png"
+      }
+    },
+    "10": {
+      "class_type": "ZImageFunControlnet",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "model_patch": [
+          "8",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "strength": 0.85,
+        "start_percent": 0.0,
+        "end_percent": 1.0,
+        "image": [
+          "9",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "10",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "6",
+          1
+        ],
+        "latent_image": [
+          "6",
+          2
+        ],
+        "seed": 42105,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "12": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "11",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ]
+      }
+    },
+    "13": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "12",
+          0
+        ],
+        "filename_prefix": "ink"
+      }
+    }
+  },
+  "sha256": "596bb59d2c65873785e3360dd2325c02b3d7ce403f1971461170d857defb616a",
+  "seconds": 167.09,
+  "input_sha256": "29d3416aff54b364b613a278151568d07a5218d821216a4291880e7938632634",
+  "control_sha256": "239f3aca1b152112bf87349b782d5627d29d656c6a8b6a2821769ae634be1716"
+}

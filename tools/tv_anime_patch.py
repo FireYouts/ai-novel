@@ -134,7 +134,7 @@ def _position(start, offsets, axis, origin):
     return lookup(0, len(changes))
 
 
-def _graph(groups, offsets, matrix, levels):
+def _graph(groups, offsets, matrix, levels, mattes=None):
     # Overlay on 4:4:4 to avoid rounding odd x/y down to chroma sample boundaries.
     # Replicate each input chroma sample into its 2x2 block, then average it back.
     # Explicit matrices prevent an RGB round trip if the plate has no color tags.
@@ -142,6 +142,7 @@ def _graph(groups, offsets, matrix, levels):
              f"in_color_matrix={matrix}:out_color_matrix={matrix}")
     ops = [f"[0:v:0]settb=1/24,setpts=N,{scale}:flags=neighbor,format=yuv444p[base]"]
     previous = "base"
+    matte_index = len(groups)
     for i, (group, placement) in enumerate(zip(groups, offsets)):
         w, h, x, y = group["crop"]
         cells = group["cells"]
@@ -155,14 +156,27 @@ def _graph(groups, offsets, matrix, levels):
                  f"-pow((Y+0.5-{cy})/{ry},4)),0,1)")
         outputs = "".join(f"[p{i}_{j}]" for j in range(len(cells)))
         ops.append(f"[{i+1}:v:0]format=gbrp,split={len(cells)}{outputs}")
+        masked = mattes and mattes[i] is not None
+        if masked:
+            matte_index += 1
+            outputs = "".join(f"[m{i}_{j}]" for j in range(len(cells)))
+            ops.append(f"[{matte_index}:v:0]format=gray,split={len(cells)}{outputs}")
+            alpha = f"alpha(X,Y)*({alpha})/255"
         for j, cell in enumerate(cells):
             a, b = cell["span"]
             shift = placement[a-first:b-first]
             xp, yp = _position(a, shift, 0, x), _position(a, shift, 1, y)
             name = f"{i}_{j}"
             crop = "" if len(cells) == 1 else f"crop=iw/2:ih/2:{j%2}*iw/2:{j//2}*ih/2:exact=1,"
-            ops.append(f"[p{name}]{crop}scale={w}:{h}:flags=lanczos:out_color_matrix={matrix}:"
-                       f"out_range={levels},format=yuva444p,setsar=1,"
+            layer = (f"[p{name}]{crop}scale={w}:{h}:flags=lanczos:out_color_matrix={matrix}:"
+                     f"out_range={levels},format=yuva444p,setsar=1,")
+            if masked:
+                # The matte follows this cel's offset. Black exposes the actual
+                # moving plate at time t, including within a multi-frame exposure.
+                ops.append(f"[m{name}]{crop}setsar=1[mask{name}]")
+                ops.append(layer[:-1]+f"[src{name}]")
+                layer = f"[src{name}][mask{name}]alphamerge,"
+            ops.append(layer +
                        f"geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='{alpha}':i=nearest[ink{name}]")
             ops.append(f"[{previous}][ink{name}]overlay=x='{xp}':y='{yp}':format=yuv444:"
                        f"enable='between(24*t,{a-.5},{b-.5})':eof_action=repeat[c{name}]")
@@ -190,12 +204,14 @@ def _expose(decode, encode, size, held):
 
 
 def compose(base: Path, source: Path, dest: Path, groups: list[dict], sheets: list[Path],
-            offsets: list[list[list[int]]], holds: list[int]) -> dict:
+            offsets: list[list[list[int]]], holds: list[int], *, mattes: list[Path | None] | None = None) -> dict:
     """Composite in group order. Keep the original soundtrack, frame count and timing."""
     if dest.exists() or dest.is_symlink():
         raise FileExistsError(dest)
     if len(groups) != len(sheets) or len(groups) != len(offsets):
         raise ValueError("每组须有一张画稿与一份配准表")
+    if mattes is not None and len(mattes) != len(groups):
+        raise ValueError("逐格蒙版需与补画组对应")
     if any(type(n) is not int or n < 1 for n in holds):
         raise ValueError("停留帧须有前一帧")
     video = _video(base)
@@ -209,14 +225,14 @@ def compose(base: Path, source: Path, dest: Path, groups: list[dict], sheets: li
     # Raw frames have no stream side data. Mark the frames themselves, since some
     # encoders ignore output-only transfer and primary tags on untagged raw input.
     tags = ":".join(f"{'range' if key == 'color_range' else key}={value}" for key, value in colors.items())
-    graph = _graph(groups, offsets, colors["colorspace"], colors["color_range"])
+    graph = _graph(groups, offsets, colors["colorspace"], colors["color_range"], mattes)
     dest.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix="tv-patch-", dir=dest.parent) as tmp:
         work = Path(tmp)
         script, output = work/"graph.txt", work/"output.mp4"
         script.write_text(graph, encoding="ascii")
         decode = [*FF, "-filter_complex_threads", "2", "-threads", "2", "-i", str(base)]
-        for sheet in sheets:
+        for sheet in [*sheets, *(m for m in mattes or [] if m is not None)]:
             decode.extend(["-threads", "1", "-i", str(sheet)])
         decode += ["-/filter_complex", str(script), "-map", "[out]", "-fps_mode", "passthrough",
                    "-pix_fmt", "yuv420p", "-threads", "1", "-f", "rawvideo", "-"]

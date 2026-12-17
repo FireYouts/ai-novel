@@ -1,4 +1,4 @@
-"""V3.2 • plan, draw and composite local repairs on a locked TV film."""
+"""V3.3 • local, structure-checked repairs on a locked TV film."""
 from __future__ import annotations
 
 import argparse
@@ -9,11 +9,29 @@ import re
 import shutil
 import subprocess as sp
 import sys
+from pathlib import Path
 
 if __package__:
     from . import tv_anime as tv, tv_anime_enhance as enhance, tv_anime_ink as ink, tv_anime_patch as patch
 else:
     import tv_anime as tv, tv_anime_enhance as enhance, tv_anime_ink as ink, tv_anime_patch as patch
+
+
+def geometry():
+    # Keep doctor and legacy plans usable even without the CPU analysis dependencies.
+    if __package__:
+        from . import tv_anime_geometry
+    else:
+        import tv_anime_geometry
+    return tv_anime_geometry
+
+
+def matte_tools():
+    if __package__:
+        from . import tv_anime_matte
+    else:
+        import tv_anime_matte
+    return tv_anime_matte
 
 PLAN = "drafts/finish.json"
 CHECKS = "eyelids skin registration holds"
@@ -59,6 +77,36 @@ def integers(row, n):
     return isinstance(row, list) and len(row) == n and all(type(x) is int for x in row)
 
 
+def condition(group, folder):
+    if "control" not in group:
+        return {}
+    args = dict(control=folder/"control.png", strength=group.get("strength", .85))
+    if group.get("inpaint"):
+        args["mask"] = folder/"mask.png"
+    return args
+
+
+def protection(root, group, mode, canvas):
+    """A control hint only influences diffusion. The matte is enforced at compositing time."""
+    if "control" in group:
+        tv.require(group["control"] in ("canny", "lineart") and mode == "final" and "replacement" not in group,
+                   "轮廓控制仅适用于定稿千问，填写 canny 或 lineart")
+    if "strength" in group:
+        k = group["strength"]
+        tv.require("control" in group and type(k) in (int, float) and 0 < k <= 10, "无效轮廓控制强度")
+    if "inpaint" in group:
+        tv.require(type(group["inpaint"]) is bool and "control" in group and "matte" in group,
+                   "局部重绘需要 control 和 matte")
+    if "matte" in group:
+        tv.described(group, "matte", "逐格蒙版")
+        mask = tv.asset(root, group["matte"])
+        matte_tools().validate(mask, group, canvas)
+        group["matte_sha256"] = tv.digest(mask)
+    if "matte" in group or "control" in group or "guard" in group:
+        tv.require(group.get("guard", True) is True, "轮廓检查应开启")
+        group["guard"] = True
+
+
 def normalize(root, board, plan):
     tv.require(isinstance(plan, dict) and plan.keys() <= {"source", "mode", "base", "reference", "holds", "groups"},
                "finish.json 含未知字段")
@@ -79,10 +127,13 @@ def normalize(root, board, plan):
     tv.require(isinstance(extra, list) and all(type(f) is int and 0 < f < cuts[-1] and f not in cuts for f in extra),
                "停留帧号越界或跨切点")
     holds.update(extra)
+    snapshot = tv.asset(root, "workflow.snapshot.json")
+    auto_guard = snapshot.is_file() and tv.READ(snapshot).get("finish_geometry") is True
     rows = []
     for i, g in enumerate(groups, 1):
         tv.require(isinstance(g, dict) and g.keys() <= {"crop", "mask", "cells", "track", "prompt", "size",
-                                                        "seed", "replacement", "reason", "artist"}, f"第 {i} 组字段错误")
+                                                        "seed", "replacement", "reason", "artist", "guard",
+                                                        "control", "strength", "matte", "inpaint", "shifts"}, f"第 {i} 组字段错误")
         tv.described(g, "prompt", f"第 {i} 组修画要求")
         tv.require(integers(g.get("crop"), 4) and all(k % 2 == 0 for k in g["crop"]), "crop 需四个偶数")
         w, h, x, y = g["crop"]
@@ -95,6 +146,11 @@ def normalize(root, board, plan):
         tv.require(type(track) is int and 0 <= track <= min(w, h), "无效跟踪半径")
         cells = g.get("cells")
         tv.require(isinstance(cells, list) and len(cells) in (1, 4), "每组单张或四宫格")
+        if "shifts" in g:
+            shifts = g["shifts"]
+            tv.require("matte" in g and isinstance(shifts, list) and len(shifts) == len(cells) and
+                       all(integers(p, 2) and abs(p[0]) < w and abs(p[1]) < h for p in shifts),
+                       "shifts 仅用于逐格蒙版，每个姿势指定一个整数像素位移 [dx,dy]")
         last = None
         for c in cells:
             tv.require(isinstance(c, dict) and c.keys() == {"span", "frame", "eyes"}
@@ -110,6 +166,9 @@ def normalize(root, board, plan):
         size = g.get("size", [max(1, round(32*r))*32 for r in (ratio, 1/ratio)])
         tv.require(integers(size, 2), "size 为整张输出图的宽高")
         row = dict(g, track=track, size=size, seed=g.get("seed", 42105))
+        if auto_guard:
+            row.setdefault("guard", True)
+        protection(root, row, mode, canvas)
         if "replacement" in g:
             tv.require(mode == "final", "外部返修仅用于定稿")
             tv.described(g, "artist reason", "返修来源和原因")
@@ -118,7 +177,7 @@ def normalize(root, board, plan):
             row.update(model="external", replacement_sha256=tv.digest(replacement))
         else:
             row["model"] = MODELS[mode]
-            row["graph"] = ink.graph(row["model"], prompt(row), *size, row["seed"])
+            row["graph"] = ink.graph(row["model"], prompt(row), *size, row["seed"], **condition(row, Path(".")))
         rows.append(row)
     return dict(source=version, mode=mode, base=base, reference=ref, groups=rows,
                 canvas=canvas, holds=sorted(holds), cuts=cuts[:-1], frames=cuts[-1])
@@ -184,6 +243,18 @@ def check_plate(movie, spec, audio):
     return media
 
 
+def position(group, offsets):
+    """Add measured cel corrections to the tracked motion, without warping or retiming."""
+    if "shifts" not in group:
+        return offsets
+    start = group["cells"][0]["span"][0]
+    placed = []
+    for cell, (dx, dy) in zip(group["cells"], group["shifts"], strict=True):
+        a, b = cell["span"]
+        placed.extend([x+dx, y+dy] for x, y in offsets[a-start:b-start])
+    return placed
+
+
 def prepare(root, board):
     context, source = basis(root, board, tv.edl(root, board))
     spec = context["plan"]
@@ -207,7 +278,20 @@ def prepare(root, board):
         guide.parent.mkdir()
         extract(ref, group, guide)
         files[guide.relative_to(work).as_posix()] = tv.digest(guide)
+        if "control" in group:
+            control = guide.with_name("control.png")
+            geometry().control_map(guide, control, group["control"], math.isqrt(len(group["cells"])))
+            files[control.relative_to(work).as_posix()] = tv.digest(control)
+        if "matte" in group:
+            mask = guide.with_name("mask.png")
+            shutil.copyfile(tv.asset(root, group["matte"]), mask)
+            tv.require(tv.digest(mask) == group["matte_sha256"], "蒙版已变化")
+            files[mask.relative_to(work).as_posix()] = group["matte_sha256"]
     offsets = patch.register(ref, spec["groups"], spec["holds"])
+    offsets = [position(g, xy) for g, xy in zip(spec["groups"], offsets, strict=True)]
+    for i, (g, xy) in enumerate(zip(spec["groups"], offsets, strict=True), 1):
+        if "matte" in g:
+            matte_tools().validate(work/f"g{i:03}/mask.png", g, spec["canvas"], xy)
     tv.require(tv.digest(source) == context["source_sha256"], "处理时原片发生变化")
     record = dict(context=tv.signature(context), audio=audio, files=files, renders=renders, offsets=offsets)
     tv.WRITE(work/"prepared.json", record)
@@ -223,6 +307,11 @@ def prepared(root, board, edit, version):
                "补画计划或原片已变化，请重新 prepare")
     spec = context["plan"]
     needed = {f"g{i+1:03}/guide.png" for i in range(len(spec["groups"]))}
+    for i, g in enumerate(spec["groups"], 1):
+        if "control" in g:
+            needed.add(f"g{i:03}/control.png")
+        if "matte" in g:
+            needed.add(f"g{i:03}/mask.png")
     if spec["base"] == "anime":
         needed.add("base.mp4")
     if spec["reference"] == "topaz":
@@ -247,12 +336,20 @@ def sheet(root, work, i, group, record, *, render=False):
             info = dict(model="external", artist=group["artist"], reason=group["reason"],
                         input_sha256=tv.digest(guide), sha256=tv.digest(dest))
         else:
-            info = ink.generate(guide, dest, group["model"], prompt(group), *group["size"], group["seed"])
+            info = ink.generate(guide, dest, group["model"], prompt(group), *group["size"], group["seed"],
+                                **condition(group, folder))
+        if group.get("guard"):
+            info["geometry"] = geometry().compare(guide, dest, math.isqrt(len(group["cells"])))
         tv.WRITE(receipt, dict(prepared=tv.signature(record), result=info))
     tv.require(receipt.is_file() and dest.is_file(), f"第 {i} 组尚未补画")
     entry = tv.READ(receipt)
     info = entry["result"]
     check_png(dest)
+    for role in ("control", "mask"):
+        if role in condition(group, folder):
+            tv.require(info.get(role+"_sha256") == record["files"][f"g{i:03}/{role}.png"], "控制图或蒙版与生成记录不符")
+    if group.get("guard"):
+        tv.require("geometry" in info, "缺少画稿轮廓检查")
     tv.require(entry["prepared"] == tv.signature(record) and info["model"] == group["model"]
                and info["input_sha256"] == record["files"][f"g{i:03}/guide.png"]
                and info["sha256"] == tv.digest(dest) and info.get("graph") == group.get("graph")
@@ -304,17 +401,81 @@ def comparisons(base, film, spec):
     return rows
 
 
+def audit_geometry(base, film, spec, offsets, mattes=None):
+    """Compare the encoded repair against its own moving plate, including both joins."""
+    held = set(spec.get("holds", []))
+
+    def pairs(x, y, w, h, first, end, shifts, regions, details):
+        # Do not materialize both HD films. A neighboring exposure can be outside
+        # the mask but is still needed to test the transition back to the plate.
+        readers = [patch._luma(path, *spec["canvas"], end) for path in (base, film)]
+        for n, (original, drawn) in enumerate(zip(*readers, strict=True)):
+            if n not in held or n == 0:
+                exposed = original
+            if n >= first:
+                dx, dy = shifts[n-first]
+                left = max(0, min(x+dx, spec["canvas"][0]-w))
+                top = max(0, min(y+dy, spec["canvas"][1]-h))
+                area = (slice(top, top+h), slice(left, left+w))
+                if n in regions:
+                    # The patch may be partly off screen. Match only the visible
+                    # part of the matte, in its true position after tracking.
+                    x0, y0 = max(0, x+dx), max(0, y+dy)
+                    x1 = min(spec["canvas"][0], x+dx+w)
+                    y1 = min(spec["canvas"][1], y+dy+h)
+                    visible = regions[n][y0-y-dy:y1-y-dy, x0-x-dx:x1-x-dx]
+                    detail = geometry().detail(exposed[y0:y1, x0:x1], drawn[y0:y1, x0:x1], visible)
+                    details.append(dict(frame=n, **detail))
+                yield exposed[area], drawn[area]
+
+    checks = []
+    for i, (g, placement) in enumerate(zip(spec["groups"], offsets, strict=True), 1):
+        if not g.get("guard"):
+            continue
+        w, h, x, y = g["crop"]
+        a, b = g["cells"][0]["span"][0], g["cells"][-1]["span"][1]
+        first = a-1 if a and a not in spec["cuts"] else a
+        end = b+1 if b < spec["frames"] and b not in spec["cuts"] else b
+        shifts = [placement[0]]*(a-first) + placement + [placement[-1]]*(end-b)
+        regions, details = {}, []
+        if mattes and mattes[i-1] is not None:
+            masks = matte_tools().cells(mattes[i-1], g)
+            for c, mask in zip(g["cells"], masks, strict=True):
+                regions.update(dict.fromkeys(range(*c["span"]), mask))
+        report = geometry().compare_sequence(pairs(x, y, w, h, first, end, shifts, regions, details))
+        if details:
+            report.update(details=details, ok=report["ok"] and all(d["ok"] for d in details))
+        tv.require(len(report["cells"]) == end-first, "轮廓检查未覆盖全部帧")
+        checks.append(dict(group=i, first=first, end=end, **report))
+    return dict(ok=bool(checks) and all(c["ok"] for c in checks), groups=checks)
+
+
 def compose(root, board, version):
     edit = tv.edl(root, board)
     source, base, spec, record, sheets, proof = inputs(root, board, edit, version)
-    out = tv.version(root, "exports")
+    work = tv.asset(root, "revisions/finish/"+version)
+    guarded = any(g.get("guard") for g in spec["groups"])
+    mattes = [work/f"g{i:03}/mask.png" if "matte" in g else None for i, g in enumerate(spec["groups"], 1)]
+    out = tv.version(work, "checks") if guarded else tv.version(root, "exports")
     film = out/"film.mp4"
     if sheets or spec["holds"]:
-        meta = patch.compose(base, source, film, spec["groups"], sheets, record["offsets"], spec["holds"])
+        meta = patch.compose(base, source, film, spec["groups"], sheets, record["offsets"], spec["holds"],
+                             mattes=mattes)
     else:
         shutil.copyfile(base, film)
         meta = dict(copy="base.mp4")
     media = check_plate(film, spec, record["audio"])
+    if guarded:
+        report = audit_geometry(base, film, spec, record["offsets"], mattes)
+        tv.WRITE(out/"geometry.json", report)
+        tv.require(report["ok"], f"轮廓检查未通过，候选片保留在 {out}。请检查 geometry.json，缩小蒙版或留用底片")
+        meta["geometry_sha256"] = tv.digest(out/"geometry.json")
+        meta["mattes"] = [tv.digest(m) if m else None for m in mattes]
+        dest = tv.version(root, "exports")
+        for path in (film, out/"geometry.json"):
+            path.rename(dest/path.name)
+        out.rmdir()
+        out, film = dest, dest/"film.mp4"
     meta["comparisons"] = comparisons(base, film, spec)
     proof.update(composite=tv.signature(meta), sha256=media["sha256"], mode=spec["mode"])
     tv.WRITE(out/"composite.json", meta)
@@ -330,6 +491,10 @@ def verify_inputs(root, board, edit, path, stored):
     tv.require(spec["mode"] == "final", "Klein 预览版不可用于正式交付")
     media = check_plate(path/"film.mp4", spec, record["audio"])
     meta = tv.READ(path/"composite.json")
+    if any(g.get("guard") for g in spec["groups"]):
+        report = tv.asset(path, "geometry.json")
+        tv.require(meta.get("geometry_sha256") == tv.digest(report) and tv.READ(report)["ok"],
+                   "轮廓验收记录缺失或变化")
     for row in meta["comparisons"]:
         tv.require(tv.digest(tv.asset(path, row["file"])) == row["sha256"], "审片对照图发生变化")
     proof.update(composite=tv.signature(meta), sha256=media["sha256"], mode="final")
@@ -360,7 +525,7 @@ def main():
         missing = [m for m in ("PIL", "numpy", "scipy") if find_spec(m) is None]
         missing += [m for m in ("ffmpeg", "ffprobe") if not shutil.which(m)]
         ok = not missing and all(t["ok"] for t in tools.values())
-        tv.tasks.emit(dict(ok=ok, missing=missing, tools=tools))
+        tv.tasks.emit(dict(ok=ok, missing=missing, tools=tools, optional_control=ink.doctor("qwen", control=True)))
         return 0 if ok else 1
     root = tv.project(args.task)
     with tv.tasks.edit_lock(root.parent), tv.tasks.edit_lock(root):

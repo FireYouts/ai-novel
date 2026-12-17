@@ -1,0 +1,1679 @@
+{
+  "measures": {
+    "movie": "50bdc7418bedd129ce2e8b2797f7275c8deb750720c8a923b41ac0b45a1b4d08",
+    "drawing": "2b82e309f0d67b2994f6e3b5de4e69a939173a96bf032e296b1bb0a34b51db34",
+    "reference": "85149dd52a35e80b74495d8ea998d0c282c2da6c6a1da7844d75e1f43cbcc012",
+    "matte": null,
+    "fps": 24,
+    "frames": 24,
+    "fps_audio_checked": true,
+    "columns": [
+      "left",
+      "right",
+      "width"
+    ],
+    "plate": [
+      [
+        592,
+        1090,
+        498
+      ],
+      [
+        592,
+        1088,
+        496
+      ],
+      [
+        590,
+        1086,
+        496
+      ],
+      [
+        590,
+        1086,
+        496
+      ],
+      [
+        586,
+        1084,
+        498
+      ],
+      [
+        586,
+        1083,
+        497
+      ],
+      [
+        585,
+        1082,
+        497
+      ],
+      [
+        585,
+        1082,
+        497
+      ],
+      [
+        584,
+        1079,
+        495
+      ],
+      [
+        584,
+        1079,
+        495
+      ],
+      [
+        584,
+        1079,
+        495
+      ],
+      [
+        582,
+        1076,
+        494
+      ],
+      [
+        582,
+        1076,
+        494
+      ],
+      [
+        582,
+        1076,
+        494
+      ],
+      [
+        580,
+        1072,
+        492
+      ],
+      [
+        580,
+        1072,
+        492
+      ],
+      [
+        578,
+        1070,
+        492
+      ],
+      [
+        578,
+        1070,
+        492
+      ],
+      [
+        578,
+        1066,
+        488
+      ],
+      [
+        578,
+        1066,
+        488
+      ],
+      [
+        580,
+        1069,
+        489
+      ],
+      [
+        580,
+        1069,
+        489
+      ],
+      [
+        591,
+        1070,
+        479
+      ],
+      [
+        591,
+        1070,
+        479
+      ]
+    ],
+    "candidate": [
+      [
+        594,
+        1088,
+        494
+      ],
+      [
+        592,
+        1086,
+        494
+      ],
+      [
+        589,
+        1083,
+        494
+      ],
+      [
+        590,
+        1084,
+        494
+      ],
+      [
+        600,
+        1082,
+        482
+      ],
+      [
+        598,
+        1080,
+        482
+      ],
+      [
+        596,
+        1078,
+        482
+      ],
+      [
+        596,
+        1078,
+        482
+      ],
+      [
+        593,
+        1075,
+        482
+      ],
+      [
+        593,
+        1075,
+        482
+      ],
+      [
+        593,
+        1075,
+        482
+      ],
+      [
+        587,
+        1067,
+        480
+      ],
+      [
+        587,
+        1067,
+        480
+      ],
+      [
+        587,
+        1067,
+        480
+      ],
+      [
+        583,
+        1063,
+        480
+      ],
+      [
+        583,
+        1063,
+        480
+      ],
+      [
+        589,
+        1060,
+        471
+      ],
+      [
+        589,
+        1060,
+        471
+      ],
+      [
+        586,
+        1057,
+        471
+      ],
+      [
+        586,
+        1057,
+        471
+      ],
+      [
+        580,
+        1069,
+        489
+      ],
+      [
+        580,
+        1069,
+        489
+      ],
+      [
+        591,
+        1070,
+        479
+      ],
+      [
+        591,
+        1070,
+        479
+      ]
+    ],
+    "joins": [
+      4,
+      11,
+      16,
+      20
+    ],
+    "width_changes": [
+      -12,
+      -2,
+      -9,
+      18
+    ],
+    "excess_width_changes": [
+      -14,
+      -1,
+      -9,
+      17
+    ],
+    "peak_extra_width_px": 17.0,
+    "peak_width_error_px": 21.0,
+    "peak_edge_error_px": 14.0,
+    "drawing_ok": false,
+    "movie_ok": false
+  },
+  "geometry": {
+    "ok": false,
+    "groups": [
+      {
+        "group": 1,
+        "first": 0,
+        "end": 21,
+        "ok": false,
+        "grid": 1,
+        "cell_size": [
+          624,
+          592
+        ],
+        "candidate_cell_size": [
+          624,
+          592
+        ],
+        "units": "cell_fraction_xy",
+        "method": "signed gradient patch NCC + symmetric contour coverage",
+        "limits": {
+          "min_match": 0.55,
+          "min_support": 0.65,
+          "min_agreement": 0.72,
+          "max_offset": 0.012,
+          "max_span": 0.026,
+          "max_local": 0.019,
+          "max_step": 0.01,
+          "max_local_step": 0.01
+        },
+        "cells": [
+          {
+            "index": 0,
+            "ok": true,
+            "reasons": [],
+            "patches": 49,
+            "support": 1.0,
+            "agreement": 0.981261,
+            "median_match": 0.88977,
+            "axis_matches": [
+              49,
+              29
+            ],
+            "offset": [
+              0.0,
+              -0.007812
+            ],
+            "span": [
+              0.007812,
+              0.011719
+            ],
+            "local": [
+              -0.003906,
+              -0.007812
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 1,
+            "ok": false,
+            "reasons": [
+              "local_deformation"
+            ],
+            "patches": 50,
+            "support": 1.0,
+            "agreement": 0.977657,
+            "median_match": 0.876986,
+            "axis_matches": [
+              50,
+              31
+            ],
+            "offset": [
+              0.0,
+              -0.003906
+            ],
+            "span": [
+              0.008203,
+              0.015625
+            ],
+            "local": [
+              -0.011719,
+              -0.023438
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 2,
+            "ok": false,
+            "reasons": [
+              "local_deformation"
+            ],
+            "patches": 53,
+            "support": 1.0,
+            "agreement": 0.974789,
+            "median_match": 0.874965,
+            "axis_matches": [
+              53,
+              34
+            ],
+            "offset": [
+              0.0,
+              -0.003906
+            ],
+            "span": [
+              0.011719,
+              0.017187
+            ],
+            "local": [
+              -0.015625,
+              -0.023438
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 3,
+            "ok": false,
+            "reasons": [
+              "local_deformation"
+            ],
+            "patches": 54,
+            "support": 1.0,
+            "agreement": 0.973572,
+            "median_match": 0.874905,
+            "axis_matches": [
+              53,
+              34
+            ],
+            "offset": [
+              0.0,
+              -0.005859
+            ],
+            "span": [
+              0.010938,
+              0.017187
+            ],
+            "local": [
+              -0.011719,
+              -0.021484
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 4,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 56,
+            "support": 0.964286,
+            "agreement": 0.947763,
+            "median_match": 0.832037,
+            "axis_matches": [
+              54,
+              32
+            ],
+            "offset": [
+              0.0,
+              -0.005859
+            ],
+            "span": [
+              0.026172,
+              0.026172
+            ],
+            "local": [
+              0.027344,
+              -0.021484
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 5,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 56,
+            "support": 0.964286,
+            "agreement": 0.946928,
+            "median_match": 0.855513,
+            "axis_matches": [
+              54,
+              33
+            ],
+            "offset": [
+              0.0,
+              -0.003906
+            ],
+            "span": [
+              0.026172,
+              0.019531
+            ],
+            "local": [
+              0.027344,
+              -0.019531
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 6,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 56,
+            "support": 0.928571,
+            "agreement": 0.948376,
+            "median_match": 0.837295,
+            "axis_matches": [
+              52,
+              31
+            ],
+            "offset": [
+              0.001953,
+              -0.003906
+            ],
+            "span": [
+              0.026953,
+              0.023438
+            ],
+            "local": [
+              0.025391,
+              -0.019531
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 7,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 56,
+            "support": 0.946429,
+            "agreement": 0.94423,
+            "median_match": 0.838758,
+            "axis_matches": [
+              52,
+              31
+            ],
+            "offset": [
+              0.0,
+              -0.003906
+            ],
+            "span": [
+              0.026562,
+              0.019531
+            ],
+            "local": [
+              0.027344,
+              0.019531
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 8,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 56,
+            "support": 0.946429,
+            "agreement": 0.944117,
+            "median_match": 0.803464,
+            "axis_matches": [
+              52,
+              31
+            ],
+            "offset": [
+              0.001953,
+              -0.003906
+            ],
+            "span": [
+              0.027344,
+              0.027344
+            ],
+            "local": [
+              0.025391,
+              -0.015625
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 9,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 56,
+            "support": 0.946429,
+            "agreement": 0.944117,
+            "median_match": 0.803464,
+            "axis_matches": [
+              52,
+              31
+            ],
+            "offset": [
+              0.001953,
+              -0.003906
+            ],
+            "span": [
+              0.027344,
+              0.027344
+            ],
+            "local": [
+              0.025391,
+              -0.015625
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 10,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 56,
+            "support": 0.946429,
+            "agreement": 0.944117,
+            "median_match": 0.803464,
+            "axis_matches": [
+              52,
+              31
+            ],
+            "offset": [
+              0.001953,
+              -0.003906
+            ],
+            "span": [
+              0.027344,
+              0.027344
+            ],
+            "local": [
+              0.025391,
+              -0.015625
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 11,
+            "ok": true,
+            "reasons": [],
+            "patches": 52,
+            "support": 0.961538,
+            "agreement": 0.965135,
+            "median_match": 0.822284,
+            "axis_matches": [
+              50,
+              29
+            ],
+            "offset": [
+              0.0,
+              -0.003906
+            ],
+            "span": [
+              0.019531,
+              0.0125
+            ],
+            "local": [
+              -0.015625,
+              -0.007812
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 12,
+            "ok": true,
+            "reasons": [],
+            "patches": 52,
+            "support": 0.961538,
+            "agreement": 0.965135,
+            "median_match": 0.822284,
+            "axis_matches": [
+              50,
+              29
+            ],
+            "offset": [
+              0.0,
+              -0.003906
+            ],
+            "span": [
+              0.019531,
+              0.0125
+            ],
+            "local": [
+              -0.015625,
+              -0.007812
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 13,
+            "ok": true,
+            "reasons": [],
+            "patches": 52,
+            "support": 0.961538,
+            "agreement": 0.965135,
+            "median_match": 0.822284,
+            "axis_matches": [
+              50,
+              29
+            ],
+            "offset": [
+              0.0,
+              -0.003906
+            ],
+            "span": [
+              0.019531,
+              0.0125
+            ],
+            "local": [
+              -0.015625,
+              -0.007812
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 14,
+            "ok": false,
+            "reasons": [
+              "shape_spread"
+            ],
+            "patches": 52,
+            "support": 0.942308,
+            "agreement": 0.956245,
+            "median_match": 0.78156,
+            "axis_matches": [
+              49,
+              28
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.027344,
+              0.016797
+            ],
+            "local": [
+              -0.015625,
+              -0.011719
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 15,
+            "ok": false,
+            "reasons": [
+              "shape_spread"
+            ],
+            "patches": 52,
+            "support": 0.942308,
+            "agreement": 0.956245,
+            "median_match": 0.781559,
+            "axis_matches": [
+              49,
+              28
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.027344,
+              0.016797
+            ],
+            "local": [
+              -0.015625,
+              -0.011719
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 16,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 52,
+            "support": 0.826923,
+            "agreement": 0.89076,
+            "median_match": 0.735016,
+            "axis_matches": [
+              42,
+              25
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.03125,
+              0.019531
+            ],
+            "local": [
+              0.023438,
+              -0.011719
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 17,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 52,
+            "support": 0.826923,
+            "agreement": 0.890744,
+            "median_match": 0.735016,
+            "axis_matches": [
+              42,
+              25
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.03125,
+              0.019531
+            ],
+            "local": [
+              0.023438,
+              -0.011719
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 18,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 50,
+            "support": 0.76,
+            "agreement": 0.878104,
+            "median_match": 0.715441,
+            "axis_matches": [
+              38,
+              22
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.036328,
+              0.026953
+            ],
+            "local": [
+              0.023438,
+              -0.015625
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 19,
+            "ok": false,
+            "reasons": [
+              "shape_spread",
+              "local_deformation"
+            ],
+            "patches": 50,
+            "support": 0.76,
+            "agreement": 0.878104,
+            "median_match": 0.715444,
+            "axis_matches": [
+              38,
+              22
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.036328,
+              0.026953
+            ],
+            "local": [
+              0.023438,
+              -0.015625
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          },
+          {
+            "index": 20,
+            "ok": true,
+            "reasons": [],
+            "patches": 54,
+            "support": 1.0,
+            "agreement": 1.0,
+            "median_match": 0.99995,
+            "axis_matches": [
+              53,
+              31
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              624,
+              592
+            ]
+          }
+        ],
+        "transitions": [
+          {
+            "cells": [
+              0,
+              1
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.003906
+            ],
+            "local_change": [
+              -0.003906,
+              -0.007812
+            ]
+          },
+          {
+            "cells": [
+              1,
+              2
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              -0.003906,
+              -0.003906
+            ]
+          },
+          {
+            "cells": [
+              2,
+              3
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              -0.001953
+            ],
+            "local_change": [
+              0.003906,
+              -0.001953
+            ]
+          },
+          {
+            "cells": [
+              3,
+              4
+            ],
+            "ok": false,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.027344,
+              -0.003906
+            ]
+          },
+          {
+            "cells": [
+              4,
+              5
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.001953
+            ],
+            "local_change": [
+              -0.003906,
+              0.005859
+            ]
+          },
+          {
+            "cells": [
+              5,
+              6
+            ],
+            "ok": true,
+            "offset_change": [
+              0.001953,
+              0.0
+            ],
+            "local_change": [
+              -0.005859,
+              0.003906
+            ]
+          },
+          {
+            "cells": [
+              6,
+              7
+            ],
+            "ok": true,
+            "offset_change": [
+              -0.001953,
+              0.0
+            ],
+            "local_change": [
+              0.005859,
+              0.003906
+            ]
+          },
+          {
+            "cells": [
+              7,
+              8
+            ],
+            "ok": true,
+            "offset_change": [
+              0.001953,
+              0.0
+            ],
+            "local_change": [
+              -0.005859,
+              -0.003906
+            ]
+          },
+          {
+            "cells": [
+              8,
+              9
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              9,
+              10
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              10,
+              11
+            ],
+            "ok": false,
+            "offset_change": [
+              -0.001953,
+              0.0
+            ],
+            "local_change": [
+              -0.021484,
+              -0.007812
+            ]
+          },
+          {
+            "cells": [
+              11,
+              12
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              12,
+              13
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              13,
+              14
+            ],
+            "ok": false,
+            "offset_change": [
+              0.0,
+              0.003906
+            ],
+            "local_change": [
+              0.011719,
+              -0.003906
+            ]
+          },
+          {
+            "cells": [
+              14,
+              15
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              15,
+              16
+            ],
+            "ok": false,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              -0.011719,
+              -0.007812
+            ]
+          },
+          {
+            "cells": [
+              16,
+              17
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              17,
+              18
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              -0.003906,
+              0.007812
+            ]
+          },
+          {
+            "cells": [
+              18,
+              19
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              19,
+              20
+            ],
+            "ok": false,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              -0.023438,
+              -0.015625
+            ]
+          }
+        ]
+      }
+    ],
+    "old_sheet_after_grading": {
+      "ok": false,
+      "grid": 2,
+      "cell_size": [
+        624,
+        592
+      ],
+      "candidate_cell_size": [
+        624,
+        592
+      ],
+      "units": "cell_fraction_xy",
+      "method": "signed gradient patch NCC + symmetric contour coverage",
+      "limits": {
+        "min_match": 0.55,
+        "min_support": 0.65,
+        "min_agreement": 0.72,
+        "max_offset": 0.012,
+        "max_span": 0.026,
+        "max_local": 0.019,
+        "max_step": 0.01,
+        "max_local_step": 0.01
+      },
+      "cells": [
+        {
+          "index": 0,
+          "ok": false,
+          "reasons": [
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 57,
+          "support": 0.894737,
+          "agreement": 0.962978,
+          "median_match": 0.853756,
+          "axis_matches": [
+            51,
+            32
+          ],
+          "offset": [
+            0.0,
+            -0.007812
+          ],
+          "span": [
+            0.007812,
+            0.026562
+          ],
+          "local": [
+            -0.011719,
+            -0.019531
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        },
+        {
+          "index": 1,
+          "ok": false,
+          "reasons": [
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 58,
+          "support": 0.913793,
+          "agreement": 0.919094,
+          "median_match": 0.803848,
+          "axis_matches": [
+            53,
+            33
+          ],
+          "offset": [
+            0.0,
+            -0.007812
+          ],
+          "span": [
+            0.027344,
+            0.026563
+          ],
+          "local": [
+            0.027344,
+            0.023438
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        },
+        {
+          "index": 2,
+          "ok": false,
+          "reasons": [
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 56,
+          "support": 0.964286,
+          "agreement": 0.951162,
+          "median_match": 0.78631,
+          "axis_matches": [
+            54,
+            34
+          ],
+          "offset": [
+            -0.003906,
+            -0.003906
+          ],
+          "span": [
+            0.027344,
+            0.014453
+          ],
+          "local": [
+            0.035156,
+            -0.007812
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        },
+        {
+          "index": 3,
+          "ok": false,
+          "reasons": [
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 56,
+          "support": 0.803571,
+          "agreement": 0.865941,
+          "median_match": 0.663493,
+          "axis_matches": [
+            44,
+            30
+          ],
+          "offset": [
+            0.0,
+            -0.001953
+          ],
+          "span": [
+            0.039062,
+            0.031641
+          ],
+          "local": [
+            0.023438,
+            0.017578
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "cells": [
+            0,
+            1
+          ],
+          "ok": false,
+          "offset_change": [
+            0.0,
+            0.0
+          ],
+          "local_change": [
+            0.023438,
+            0.007812
+          ]
+        },
+        {
+          "cells": [
+            1,
+            2
+          ],
+          "ok": false,
+          "offset_change": [
+            -0.003906,
+            0.003906
+          ],
+          "local_change": [
+            -0.015625,
+            0.011719
+          ]
+        },
+        {
+          "cells": [
+            2,
+            3
+          ],
+          "ok": false,
+          "offset_change": [
+            0.003906,
+            0.001953
+          ],
+          "local_change": [
+            -0.011719,
+            0.017578
+          ]
+        }
+      ]
+    },
+    "drawing": {
+      "ok": false,
+      "grid": 2,
+      "cell_size": [
+        624,
+        592
+      ],
+      "candidate_cell_size": [
+        528,
+        496
+      ],
+      "units": "cell_fraction_xy",
+      "method": "signed gradient patch NCC + symmetric contour coverage",
+      "limits": {
+        "min_match": 0.55,
+        "min_support": 0.65,
+        "min_agreement": 0.72,
+        "max_offset": 0.012,
+        "max_span": 0.026,
+        "max_local": 0.019,
+        "max_step": 0.01,
+        "max_local_step": 0.01
+      },
+      "cells": [
+        {
+          "index": 0,
+          "ok": false,
+          "reasons": [
+            "translation",
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 57,
+          "support": 0.877193,
+          "agreement": 0.859328,
+          "median_match": 0.752618,
+          "axis_matches": [
+            50,
+            31
+          ],
+          "offset": [
+            -0.017578,
+            -0.027344
+          ],
+          "span": [
+            0.046875,
+            0.019531
+          ],
+          "local": [
+            0.025391,
+            0.019531
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        },
+        {
+          "index": 1,
+          "ok": false,
+          "reasons": [
+            "translation",
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 58,
+          "support": 0.862069,
+          "agreement": 0.811342,
+          "median_match": 0.728459,
+          "axis_matches": [
+            50,
+            32
+          ],
+          "offset": [
+            -0.005859,
+            -0.023438
+          ],
+          "span": [
+            0.067188,
+            0.034766
+          ],
+          "local": [
+            0.044922,
+            -0.027344
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        },
+        {
+          "index": 2,
+          "ok": false,
+          "reasons": [
+            "translation",
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 56,
+          "support": 0.839286,
+          "agreement": 0.807468,
+          "median_match": 0.708339,
+          "axis_matches": [
+            46,
+            33
+          ],
+          "offset": [
+            -0.011719,
+            -0.03125
+          ],
+          "span": [
+            0.0625,
+            0.046875
+          ],
+          "local": [
+            0.046875,
+            -0.03125
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        },
+        {
+          "index": 3,
+          "ok": false,
+          "reasons": [
+            "low_support",
+            "contour_mismatch",
+            "translation",
+            "shape_spread",
+            "local_deformation"
+          ],
+          "patches": 56,
+          "support": 0.553571,
+          "agreement": 0.708768,
+          "median_match": 0.560812,
+          "axis_matches": [
+            31,
+            23
+          ],
+          "offset": [
+            -0.007812,
+            -0.039062
+          ],
+          "span": [
+            0.070312,
+            0.04375
+          ],
+          "local": [
+            0.050781,
+            0.046875
+          ],
+          "cell_size": [
+            624,
+            592
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "cells": [
+            0,
+            1
+          ],
+          "ok": false,
+          "offset_change": [
+            0.011719,
+            0.003906
+          ],
+          "local_change": [
+            0.023438,
+            -0.019531
+          ]
+        },
+        {
+          "cells": [
+            1,
+            2
+          ],
+          "ok": false,
+          "offset_change": [
+            -0.005859,
+            -0.007812
+          ],
+          "local_change": [
+            0.013672,
+            0.011719
+          ]
+        },
+        {
+          "cells": [
+            2,
+            3
+          ],
+          "ok": false,
+          "offset_change": [
+            0.003906,
+            -0.007812
+          ],
+          "local_change": [
+            0.015625,
+            0.015625
+          ]
+        }
+      ]
+    }
+  }
+}

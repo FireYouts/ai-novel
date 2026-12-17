@@ -34,6 +34,47 @@ class InkGraphTest(unittest.TestCase):
         self.assertEqual([sample[k] for k in ("seed", "steps", "cfg", "sampler_name", "scheduler", "denoise")],
                          [42105, 25, 1, "euler", "simple", 1])
         self.assertEqual(sample["model"], [inputs(g, "QwenImage21Cache")[0], 0])
+        self.assertEqual(inputs(g, "QwenImage21Cache")[1]["device"], "auto")
+        self.assertFalse(any(n["class_type"] == "ModelPatchLoader" for n in g.values()))
+
+    def test_control_target_is_separate_from_visual_reference(self):
+        control = Path("私有路径/轮廓图.png")
+        g = ink.graph("qwen", "整理脸部", 1056, 992, 42, control)
+        images = {n["inputs"]["image"]: [k, 0] for k, n in g.items() if n["class_type"] == "LoadImage"}
+        self.assertEqual(set(images), {"guide.png", "control.png"})
+        scaled, ref = inputs(g, "ImageScale")
+        self.assertEqual(ref["image"], images["guide.png"])
+        enc, positive = inputs(g, "TextEncodeQwenImage21")
+        self.assertEqual(positive["images.image_1"], [scaled, 0])
+        cache, cache_args = inputs(g, "QwenImage21Cache")
+        self.assertEqual(cache_args["device"], "off")
+        loader, weight = inputs(g, "ModelPatchLoader")
+        self.assertEqual(weight["name"], "Qwen-Image-2.1-Fun-Controlnet-Union.safetensors")
+        node, apply = inputs(g, "ZImageFunControlnet")
+        self.assertEqual(apply, dict(model=[cache, 0], model_patch=[loader, 0], vae=positive["vae"],
+                                     image=images["control.png"], strength=.8, start_percent=0., end_percent=1.))
+        sample = inputs(g, "KSampler")[1]
+        self.assertEqual(sample["model"], [node, 0])
+        self.assertEqual(sample["latent_image"], [enc, 2])
+        self.assertEqual(sample["steps"], 25)
+
+    def test_qwen_mask_uses_white_as_regeneration_and_keeps_the_guide(self):
+        for edge in (None, Path("edges.png")):
+            g = ink.graph("qwen", "touch up", 640, 384, 2, edge, .65, mask=Path("matte.png"))
+            mask, opts = inputs(g, "LoadImageMask")
+            self.assertEqual(opts, dict(image="mask.png", channel="red"))
+            node = inputs(g, "ZImageFunControlnet")[1]
+            self.assertEqual(node["mask"], [mask, 0])
+            self.assertEqual(node["inpaint_image"], [inputs(g, "ImageScale")[0], 0])
+            self.assertEqual(node["strength"], .65)
+            self.assertEqual("image" in node, edge is not None)
+        with self.assertRaises(ValueError):
+            ink.graph("klein", "test", 640, 384, 2, mask=Path("mask.png"))
+        with self.assertRaises(ValueError):
+            ink.graph("klein", "test", 640, 384, 2, control=Path("edges.png"))
+        for strength in (float("nan"), float("inf"), -11, 11, True, "0.8"):
+            with self.subTest(strength=strength), self.assertRaises(ValueError):
+                ink.graph("qwen", "test", 640, 384, 2, Path("edge.png"), strength)
 
     def test_klein_uses_reference_and_four_step_scheduler(self):
         g = ink.graph("klein", "closed eyes", 1040, 992, 123)
@@ -79,11 +120,48 @@ class OfflineTest(unittest.TestCase):
                 path.parent.mkdir(exist_ok=True, parents=True)
                 path.write_bytes(len(header).to_bytes(8, "little") + header + b"x")
             self.assertTrue(ink.doctor()["ok"])
+            controlled = ink.doctor("qwen", control=True)
+            self.assertFalse(controlled["ok"])
+            model_patch = self.root / "models/model_patches" / ink.FUN_PATCH
+            self.assertIn(str(model_patch), controlled["missing"])
+            loader = self.root / "comfy_extras/nodes_model_patch.py"
+            self.assertIn(str(loader), controlled["missing"])
+            loader.write_text("# outdated ComfyUI", encoding="utf8")
+            self.assertIn("lacks QwenImage21FunControlPatch", " ".join(ink.doctor(control=True)["errors"]))
+            model_patch.parent.mkdir()
+            model_patch.write_bytes(len(header).to_bytes(8, "little") + header + b"x")
+            self.assertIn("Fun ControlNet", " ".join(ink.doctor(control=True)["errors"]))
+            self.assertTrue(ink.doctor()["ok"])
             path = self.root / "models" / "vae" / state["models"]["vae"]
             path.write_bytes(path.read_bytes()[:-1])
             self.assertIn("truncated", " ".join(ink.doctor()["errors"]))
             self.assertFalse(ink.doctor("klein")["ok"])
             launch.assert_not_called()
+
+    def test_control_and_mask_are_private_validated_and_bound_by_hash(self):
+        edge, mask = self.root / "轮廓.png", self.root / "重画区域.png"
+        Image.new("RGB", (64, 64), "black").save(edge)
+        Image.new("L", (64, 64), 255).save(mask)
+        args = ("qwen", "fix", 64, 64, 123, edge, .73, mask)
+
+        def run(state, work, job):
+            self.assertEqual((work / "control.png").read_bytes(), edge.read_bytes())
+            self.assertEqual((work / "mask.png").read_bytes(), mask.read_bytes())
+            self.assertEqual(ink.graph(**json.loads(json.dumps(job))), ink.graph(*args))
+            Image.new("RGB", (64, 64), "red").save(work / "ink_1.png")
+
+        with patch.object(ink, "doctor", return_value={"ok": True}) as doctor, \
+                patch.object(ink, "_launch", side_effect=run) as launch:
+            result = ink.generate(self.guide, self.dest, *args)
+            doctor.assert_called_once_with("qwen", control=True)
+            self.assertFalse(launch.call_args.args[1].exists())
+            self.assertEqual(result["graph"], ink.graph(*args))
+            self.assertEqual(result["control_sha256"], hashlib.sha256(edge.read_bytes()).hexdigest())
+            self.assertEqual(result["mask_sha256"], hashlib.sha256(mask.read_bytes()).hexdigest())
+            Image.new("L", (64, 64)).save(mask, "JPEG")
+            with self.assertRaisesRegex(ValueError, "mask"):
+                ink.generate(self.guide, self.root / "bad.png", *args)
+            launch.assert_called_once()
 
     def test_isolated_worker_and_checked_output(self):
         args = ("klein", "erase stray marks", 64, 64, 123)

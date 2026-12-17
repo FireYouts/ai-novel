@@ -1,0 +1,1330 @@
+{
+  "measures": {
+    "movie": "55069525ba278b07c35f355d9713b75d0b9fa74b562e76d254b4f3a5c12f19d8",
+    "drawing": "cf1746b6464ebea836c5bdb07557a83f2b5cb5d820d2d89af3a437ca260a778f",
+    "reference": "5a06b287923004e6f8acfa9f102f6e750e7489db6b4a2db22123f56c533411e4",
+    "matte": null,
+    "fps": 24,
+    "frames": 20,
+    "fps_audio_checked": true,
+    "columns": [
+      "left",
+      "right",
+      "width"
+    ],
+    "plate": [
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ]
+    ],
+    "candidate": [
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        102.5,
+        526.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        96.5,
+        520.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        90.5,
+        514.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ],
+      [
+        84.5,
+        508.5,
+        424.0
+      ]
+    ],
+    "joins": [
+      4,
+      11,
+      16
+    ],
+    "width_changes": [
+      0,
+      0,
+      0
+    ],
+    "excess_width_changes": [
+      0,
+      0,
+      0
+    ],
+    "peak_extra_width_px": 0.0,
+    "peak_width_error_px": 0.0,
+    "peak_edge_error_px": 0.0,
+    "drawing_ok": true,
+    "movie_ok": true
+  },
+  "geometry": {
+    "ok": true,
+    "groups": [
+      {
+        "group": 1,
+        "first": 0,
+        "end": 20,
+        "ok": true,
+        "grid": 1,
+        "cell_size": [
+          640,
+          512
+        ],
+        "candidate_cell_size": [
+          640,
+          512
+        ],
+        "units": "cell_fraction_xy",
+        "method": "signed gradient patch NCC + symmetric contour coverage",
+        "limits": {
+          "min_match": 0.55,
+          "min_support": 0.65,
+          "min_agreement": 0.72,
+          "max_offset": 0.012,
+          "max_span": 0.026,
+          "max_local": 0.019,
+          "max_step": 0.01,
+          "max_local_step": 0.01
+        },
+        "cells": [
+          {
+            "index": 0,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999823,
+            "median_match": 0.993401,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 1,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999823,
+            "median_match": 0.993398,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 2,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999823,
+            "median_match": 0.993398,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 3,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999823,
+            "median_match": 0.993398,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 4,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999825,
+            "median_match": 0.993282,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 5,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999825,
+            "median_match": 0.993266,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 6,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999825,
+            "median_match": 0.993273,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 7,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999825,
+            "median_match": 0.99327,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 8,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999825,
+            "median_match": 0.993281,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 9,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999825,
+            "median_match": 0.993281,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 10,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999825,
+            "median_match": 0.993281,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 11,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999782,
+            "median_match": 0.992984,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 12,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999782,
+            "median_match": 0.99299,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 13,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999782,
+            "median_match": 0.992997,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 14,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999782,
+            "median_match": 0.992992,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 15,
+            "ok": true,
+            "reasons": [],
+            "patches": 64,
+            "support": 1.0,
+            "agreement": 0.999782,
+            "median_match": 0.992994,
+            "axis_matches": [
+              53,
+              64
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 16,
+            "ok": true,
+            "reasons": [],
+            "patches": 63,
+            "support": 1.0,
+            "agreement": 0.999695,
+            "median_match": 0.99203,
+            "axis_matches": [
+              51,
+              63
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 17,
+            "ok": true,
+            "reasons": [],
+            "patches": 63,
+            "support": 1.0,
+            "agreement": 0.999695,
+            "median_match": 0.99203,
+            "axis_matches": [
+              51,
+              63
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 18,
+            "ok": true,
+            "reasons": [],
+            "patches": 63,
+            "support": 1.0,
+            "agreement": 0.999695,
+            "median_match": 0.99203,
+            "axis_matches": [
+              51,
+              63
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          },
+          {
+            "index": 19,
+            "ok": true,
+            "reasons": [],
+            "patches": 63,
+            "support": 1.0,
+            "agreement": 0.999695,
+            "median_match": 0.99203,
+            "axis_matches": [
+              51,
+              63
+            ],
+            "offset": [
+              0.0,
+              0.0
+            ],
+            "span": [
+              0.0,
+              0.0
+            ],
+            "local": [
+              0.0,
+              0.0
+            ],
+            "cell_size": [
+              640,
+              512
+            ]
+          }
+        ],
+        "transitions": [
+          {
+            "cells": [
+              0,
+              1
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              1,
+              2
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              2,
+              3
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              3,
+              4
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              4,
+              5
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              5,
+              6
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              6,
+              7
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              7,
+              8
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              8,
+              9
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              9,
+              10
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              10,
+              11
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              11,
+              12
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              12,
+              13
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              13,
+              14
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              14,
+              15
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              15,
+              16
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              16,
+              17
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              17,
+              18
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "cells": [
+              18,
+              19
+            ],
+            "ok": true,
+            "offset_change": [
+              0.0,
+              0.0
+            ],
+            "local_change": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "drawing": {
+      "ok": true,
+      "grid": 2,
+      "cell_size": [
+        640,
+        512
+      ],
+      "candidate_cell_size": [
+        576,
+        464
+      ],
+      "units": "cell_fraction_xy",
+      "method": "signed gradient patch NCC + symmetric contour coverage",
+      "limits": {
+        "min_match": 0.55,
+        "min_support": 0.65,
+        "min_agreement": 0.72,
+        "max_offset": 0.012,
+        "max_span": 0.026,
+        "max_local": 0.019,
+        "max_step": 0.01,
+        "max_local_step": 0.01
+      },
+      "cells": [
+        {
+          "index": 0,
+          "ok": true,
+          "reasons": [],
+          "patches": 64,
+          "support": 1.0,
+          "agreement": 0.99996,
+          "median_match": 0.99195,
+          "axis_matches": [
+            53,
+            64
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "span": [
+            0.0,
+            0.0
+          ],
+          "local": [
+            0.0,
+            0.0
+          ],
+          "cell_size": [
+            640,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "ok": true,
+          "reasons": [],
+          "patches": 64,
+          "support": 1.0,
+          "agreement": 0.9998,
+          "median_match": 0.991318,
+          "axis_matches": [
+            53,
+            64
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "span": [
+            0.0,
+            0.0
+          ],
+          "local": [
+            0.0,
+            0.0
+          ],
+          "cell_size": [
+            640,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "ok": true,
+          "reasons": [],
+          "patches": 64,
+          "support": 1.0,
+          "agreement": 0.99984,
+          "median_match": 0.992032,
+          "axis_matches": [
+            53,
+            64
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "span": [
+            0.0,
+            0.0
+          ],
+          "local": [
+            0.0,
+            0.0
+          ],
+          "cell_size": [
+            640,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "ok": true,
+          "reasons": [],
+          "patches": 64,
+          "support": 1.0,
+          "agreement": 0.99988,
+          "median_match": 0.991054,
+          "axis_matches": [
+            53,
+            64
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "span": [
+            0.0,
+            0.0
+          ],
+          "local": [
+            0.0,
+            0.0
+          ],
+          "cell_size": [
+            640,
+            512
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "cells": [
+            0,
+            1
+          ],
+          "ok": true,
+          "offset_change": [
+            0.0,
+            0.0
+          ],
+          "local_change": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "cells": [
+            1,
+            2
+          ],
+          "ok": true,
+          "offset_change": [
+            0.0,
+            0.0
+          ],
+          "local_change": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "cells": [
+            2,
+            3
+          ],
+          "ok": true,
+          "offset_change": [
+            0.0,
+            0.0
+          ],
+          "local_change": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

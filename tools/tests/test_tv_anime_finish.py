@@ -12,7 +12,7 @@ from tools import tv_anime as tv, tv_anime_finish as finish, tv_anime_ink as ink
 from tools.tests import test_tv_anime as fixture
 
 
-def draw_fixture(guide, dest, model, prompt, width, height, seed):
+def draw_fixture(guide, dest, model, prompt, width, height, seed, **condition):
     # Distinct quadrants make a wrong cel order or off-by-one exposure visible.
     with Image.open(guide) as image:
         r, _, b = image.convert("RGB").getpixel((0, 0))
@@ -23,9 +23,11 @@ def draw_fixture(guide, dest, model, prompt, width, height, seed):
             sheet.paste(color, (x, y, x + width // 2, y + height // 2))
     with dest.open("xb") as out:
         sheet.save(out, format="PNG")
+    hashes = {key+"_sha256": tv.digest(condition[key]) for key in ("control", "mask") if key in condition}
     return dict(output=dest.name, model=model, steps=ink.STEPS[model], seed=seed,
-                width=width, height=height, seconds=0.1, graph=ink.graph(model, prompt, width, height, seed),
-                input_sha256=tv.digest(guide), sha256=tv.digest(dest))
+                width=width, height=height, seconds=0.1,
+                graph=ink.graph(model, prompt, width, height, seed, **condition),
+                input_sha256=tv.digest(guide), sha256=tv.digest(dest), **hashes)
 
 
 def group(start, *states):
@@ -115,6 +117,166 @@ class FinishTest(unittest.TestCase):
         self.assertIn("Frame. Eyes fully shut", single)
         self.assertNotIn("Eyes open", single)
         self.assertNotIn("Upper left", single)
+
+    def add_matte(self):
+        # The active half alternates across columns. Any sheet reordering or
+        # accidental use of one matte for every drawing should change the probe.
+        mask = Image.new("L", (64, 64), 0)
+        mask.paste(255, (0, 0, 16, 64))
+        mask.paste(255, (48, 0, 64, 64))
+        filename = "inputs/保护区.png"
+        mask.save(self.root / filename)
+        return filename
+
+    def test_new_snapshot_enables_guard_without_changing_legacy_plans(self):
+        def rows():
+            return finish.normalize(self.root, self.board, self.plan)["groups"]
+
+        original = rows()
+        path = self.root / "workflow.snapshot.json"
+        tv.WRITE(path, dict(version=3, finish_geometry=True))
+        self.assertEqual(rows(), [dict(g, guard=True) for g in original])
+        tv.WRITE(path, dict(version=3))
+        self.assertEqual(rows(), original)
+
+    def test_geometry_honors_intentional_holds_before_comparing_exposures(self):
+        import numpy as np
+        from tools.tests.test_tv_anime_geometry import frame
+        a = frame()
+        b = np.roll(a, 9, axis=1)
+        group = dict(crop=[256, 256, 0, 0], guard=True, cells=[dict(frame=0, span=[0, 2])])
+        spec = dict(groups=[group], canvas=[256, 256], frames=3, holds=[1], cuts=[])
+        for film, accepted in (([a, a, b], True), ([a, b, b], False)):
+            with patch.object(finish.patch, "_luma", side_effect=[iter([a, b, b]), iter(film)]):
+                self.assertEqual(finish.audit_geometry(None, None, spec, [[[0, 0], [0, 0]]])["ok"], accepted)
+
+    def test_control_and_protection_options(self):
+        matte = self.add_matte()
+        g = self.plan["groups"][0]
+
+        def normalize(mode="final", **options):
+            plan = self.plan | dict(mode=mode, groups=[g | options])
+            return finish.normalize(self.root, self.board, plan)["groups"][0]
+
+        for control in ("lineart", "canny"):
+            row = normalize(control=control, matte=matte, inpaint=False)
+            self.assertTrue(row["guard"])
+            self.assertEqual(row["matte_sha256"], tv.digest(self.root / matte))
+            self.assertEqual(finish.condition(row, self.root),
+                             dict(control=self.root / "control.png", strength=.85))
+        self.assertTrue(normalize(matte=matte)["guard"])
+        self.assertTrue(normalize(guard=True)["guard"])
+        shifts = [[4, 3], [1, 2], [6, 1], [10, 7]]
+        row = normalize(matte=matte, shifts=shifts)
+        self.assertEqual(finish.position(row, [[-2, 1]]*16),
+                         [[2, 4]]*4 + [[-1, 3]]*4 + [[4, 2]]*4 + [[8, 8]]*4)
+        cases = [dict(control="depth"), dict(control="canny", mode="preview"),
+                 dict(control="lineart", guard=False), dict(matte=matte, guard=False),
+                 dict(guard=1), dict(strength=.8), dict(inpaint=True, matte=matte),
+                 dict(inpaint=True, control="canny"), dict(inpaint=1, control="canny", matte=matte),
+                 dict(control="canny", replacement=matte, artist="fixture", reason="test")]
+        cases.extend(dict(control="lineart", strength=x) for x in (True, "1", 0, -1, 11, float("nan")))
+        cases.append(dict(shifts=shifts))
+        cases.extend(dict(matte=matte, shifts=x) for x in (shifts[:2], [[False, 2]]*4, [[32, 0]]*4))
+        for options in cases:
+            with self.subTest(options=options), self.assertRaises(ValueError):
+                normalize(**options)
+        for mode, size, value in [("L", 64, 0), ("L", 64, 255), ("L", 32, 0), ("RGB", 64, 0)]:
+            mask = Image.new(mode, (size, size), value)
+            if size != 64 or mode != "L":
+                mask.paste("white", (0, 0, 8, 8))
+            mask.save(self.root / matte)
+            with self.subTest(mode=mode, size=size, value=value), self.assertRaises(ValueError):
+                normalize(matte=matte)
+        self.generate.assert_not_called()
+
+    def test_guarded_composite_checks_every_frame_and_protects_black_pixels(self):
+        matte = self.add_matte()
+        self.plan["groups"][0].update(control="canny", strength=.65, matte=matte, inpaint=True)
+        tv.WRITE(self.plan_path, self.plan)
+        work = finish.prepare(self.root, self.board)
+        folder = work / "g001"
+        mask, control = folder / "mask.png", folder / "control.png"
+        self.assertEqual(tv.digest(mask), tv.digest(self.root / matte))
+        with Image.open(control) as image:
+            self.assertEqual(image.size, (64, 64))
+        for asset in (mask, control):
+            original = asset.read_bytes()
+            asset.write_bytes(original + b"changed")
+            with self.subTest(asset=asset.name), self.assertRaises(ValueError):
+                finish.draw(self.root, self.board, work.name)
+            asset.write_bytes(original)
+        self.generate.assert_not_called()
+
+        # The test plate is solid red/blue, so only mock the positive geometry
+        # verdict. Still decode both real films and consume the full pair stream.
+        def accepted(pairs):
+            frames = list(pairs)
+            self.assertEqual(len(frames), 18)  # frames 39 through 56, both joins
+            self.assertTrue(all(a.shape == b.shape == (32, 32) for a, b in frames))
+            return dict(ok=True, cells=[dict(index=i, ok=True) for i in range(len(frames))])
+
+        with patch.object(finish.geometry(), "compare", return_value=dict(ok=True)) as sheet:
+            finish.draw(self.root, self.board, work.name)
+            sheet.assert_called_once_with(folder / "guide.png", folder / "ink.png", 2)
+        self.assertEqual(self.generate.call_args_list[0].kwargs, dict(control=control, strength=.65, mask=mask))
+        self.assertEqual(self.generate.call_args_list[1].kwargs, {})
+        receipt = tv.READ(folder / "draw.json")["result"]
+        self.assertEqual(receipt["control_sha256"], tv.digest(control))
+        self.assertEqual(receipt["mask_sha256"], tv.digest(mask))
+        with patch.object(finish.geometry(), "compare_sequence", side_effect=accepted) as guard:
+            out = finish.compose(self.root, self.board, work.name)
+            guard.assert_called_once()
+        self.assertEqual(out, self.root / "exports/v002")
+        meta = tv.READ(out / "composite.json")
+        self.assertEqual(meta["mattes"], [tv.digest(mask), None])
+        report = out / "geometry.json"
+        self.assertEqual(meta["geometry_sha256"], tv.digest(report))
+        audit = tv.READ(report)["groups"][0]
+        self.assertEqual((audit["first"], audit["end"]), (39, 57))
+
+        def pixels(path):
+            # The synthetic source has no matrix tag. Compare both decodes
+            # through the same matrix so the test isolates the actual masking.
+            return fixture.ffmpeg("-i", str(path), "-an", "-vf", "scale=iw:ih:in_color_matrix=bt709",
+                                  "-pix_fmt", "rgb24", "-f", "rawvideo", "-")
+
+        original, result = pixels(self.source), pixels(out / "film.mp4")
+        for j, painted in enumerate([(0, 1, 0), (1, 1, 0), (0, 1, 1), (1, 1, 1)]):
+            for n in range(40+j*4, 44+j*4):
+                for side, x in enumerate((40, 56)):
+                    p = ((n*64+32)*96+x)*3
+                    with self.subTest(frame=n, x=x):
+                        if side == j % 2:
+                            self.assertEqual(tuple(v > 128 for v in result[p:p+3]), painted)
+                        else:
+                            # Permit only a small re-encoding error over the protected plate.
+                            self.assertLess(max(abs(original[p+k]-result[p+k]) for k in range(3)), 10)
+        approve(out, [45, 140])
+        saved = report.read_bytes()
+        altered = tv.READ(report)
+        altered["groups"][0]["first"] += 1  # keep the top-level approval intact
+        tv.WRITE(report, altered)
+        with self.assertRaises(ValueError):
+            tv.verify(self.root, self.board, out.name)
+        self.assertFalse((out / "delivery.json").exists())
+        report.write_bytes(saved)
+        self.assertEqual(tv.verify(self.root, self.board, out.name)["media"]["canvas"], [96, 64])
+
+    def test_no_geometry_evidence_keeps_candidate_out_of_exports(self):
+        # Exercise the real CPU guard on a flat plate with no usable contours.
+        tv.WRITE(self.plan_path, self.plan | dict(groups=[group(40, "closed") | dict(guard=True)]))
+        work = finish.prepare(self.root, self.board)
+        finish.draw(self.root, self.board, work.name)
+        self.assertFalse(tv.READ(work / "g001/draw.json")["result"]["geometry"]["ok"])
+        with self.assertRaisesRegex(ValueError, "轮廓检查未通过"):
+            finish.compose(self.root, self.board, work.name)
+        self.assertEqual([p.name for p in (self.root / "exports").iterdir()], ["v001"])
+        candidate = work / "checks/v001"
+        self.assertTrue((candidate / "film.mp4").is_file())
+        rejected = tv.READ(candidate / "geometry.json")
+        self.assertFalse(rejected["ok"])
+        self.assertEqual(len(rejected["groups"][0]["cells"]), 6)
 
     def test_actual_cut_draw_compose_and_review(self):
         source_hash = tv.digest(self.source)

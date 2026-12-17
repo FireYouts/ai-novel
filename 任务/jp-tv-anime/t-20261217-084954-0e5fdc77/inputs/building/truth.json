@@ -1,0 +1,214 @@
+{
+  "scene": "汐凪駅",
+  "fps": 24,
+  "canvas": [
+    640,
+    512
+  ],
+  "sheet": [
+    1280,
+    1024
+  ],
+  "cells": [
+    {
+      "slot": 0,
+      "origin": [
+        0,
+        0
+      ],
+      "span": [
+        0,
+        4
+      ],
+      "dx": 0,
+      "dy": 0,
+      "left_x": 104,
+      "right_x": 526,
+      "width": 422,
+      "lines": [
+        {
+          "y": 257,
+          "left_x": 104,
+          "right_x": 526,
+          "corner_x": 386,
+          "gradient_x": [
+            102.5,
+            526.5
+          ]
+        },
+        {
+          "y": 297,
+          "left_x": 104,
+          "right_x": 526,
+          "corner_x": 386,
+          "gradient_x": [
+            102.5,
+            526.5
+          ]
+        },
+        {
+          "y": 316,
+          "left_x": 104,
+          "right_x": 526,
+          "corner_x": 386,
+          "gradient_x": [
+            102.5,
+            526.5
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "origin": [
+        640,
+        0
+      ],
+      "span": [
+        4,
+        11
+      ],
+      "dx": -6,
+      "dy": 0,
+      "left_x": 98,
+      "right_x": 520,
+      "width": 422,
+      "lines": [
+        {
+          "y": 257,
+          "left_x": 98,
+          "right_x": 520,
+          "corner_x": 380,
+          "gradient_x": [
+            96.5,
+            520.5
+          ]
+        },
+        {
+          "y": 297,
+          "left_x": 98,
+          "right_x": 520,
+          "corner_x": 380,
+          "gradient_x": [
+            96.5,
+            520.5
+          ]
+        },
+        {
+          "y": 316,
+          "left_x": 98,
+          "right_x": 520,
+          "corner_x": 380,
+          "gradient_x": [
+            96.5,
+            520.5
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "origin": [
+        0,
+        512
+      ],
+      "span": [
+        11,
+        16
+      ],
+      "dx": -12,
+      "dy": 0,
+      "left_x": 92,
+      "right_x": 514,
+      "width": 422,
+      "lines": [
+        {
+          "y": 257,
+          "left_x": 92,
+          "right_x": 514,
+          "corner_x": 374,
+          "gradient_x": [
+            90.5,
+            514.5
+          ]
+        },
+        {
+          "y": 297,
+          "left_x": 92,
+          "right_x": 514,
+          "corner_x": 374,
+          "gradient_x": [
+            90.5,
+            514.5
+          ]
+        },
+        {
+          "y": 316,
+          "left_x": 92,
+          "right_x": 514,
+          "corner_x": 374,
+          "gradient_x": [
+            90.5,
+            514.5
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "origin": [
+        640,
+        512
+      ],
+      "span": [
+        16,
+        20
+      ],
+      "dx": -18,
+      "dy": 0,
+      "left_x": 86,
+      "right_x": 508,
+      "width": 422,
+      "lines": [
+        {
+          "y": 257,
+          "left_x": 86,
+          "right_x": 508,
+          "corner_x": 368,
+          "gradient_x": [
+            84.5,
+            508.5
+          ]
+        },
+        {
+          "y": 297,
+          "left_x": 86,
+          "right_x": 508,
+          "corner_x": 368,
+          "gradient_x": [
+            84.5,
+            508.5
+          ]
+        },
+        {
+          "y": 316,
+          "left_x": 86,
+          "right_x": 508,
+          "corner_x": 368,
+          "gradient_x": [
+            84.5,
+            508.5
+          ]
+        }
+      ]
+    }
+  ],
+  "method": "每格左上角为原点，坐标单位为像素。span 含起帧不含止帧。宽度为右墙线减左墙线。",
+  "motion": "静态建筑和海景在同一底片上向左匀移，每换一格左移 6 像素，格内停留不动。",
+  "measurement": "left_x 和 right_x 为结构线中心。gradient_x 为像素边缘实测值，含轮廓线宽。每行取 y±3 像素亮度均值，在左右墙柱外沿找由亮转暗、由暗转亮的相邻像素中点。与同格 clean 比较三个高度的水平位移中位数，宽度变化为右移量减左移量。",
+  "guide": {
+    "blur": "Gaussian",
+    "radius": 0.92
+  },
+  "mask": "白色仅允许玻璃内部变化，屋檐、墙面、门窗边框、时钟、站名、天空与站台受保护。"
+}
