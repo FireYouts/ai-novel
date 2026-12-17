@@ -1,0 +1,140 @@
+{
+  "ezsynth": "b198f2d7051eee542c4efc51c2d43dc442630bbf",
+  "dll_sha256": "e3cfad210d445fcbfa6c7dcd2f9bdaaf36d550746c108c79a94d2d1ecce41369",
+  "backend": "CUDA",
+  "edge": "Classic",
+  "flow": "RAFT-Sintel",
+  "flow_sha256": "90630d2e7d488a0d3ccb5e8194524850c4c05c732ea4ff99799822c7fa5c5cbf",
+  "config": {
+    "uniformity": 3500.0,
+    "patchsize": 7,
+    "pyramidlevels": 6,
+    "searchvoteiters": 12,
+    "patchmatchiters": 6,
+    "extrapass3x3": true
+  },
+  "guide_weights": [
+    1.0,
+    6.0,
+    2.0,
+    0.5
+  ],
+  "upstream_note": "Unmodified run_a_pass. Position array is zero after upstream uint8 % 1.",
+  "seconds": 11.971,
+  "passes": [
+    {
+      "mode": "reverse",
+      "interval": [
+        0,
+        5
+      ],
+      "mae_cost": [
+        1295.78064,
+        820.67065,
+        666.98969,
+        915.77142,
+        1032.14551
+      ]
+    },
+    {
+      "mode": "forward",
+      "interval": [
+        5,
+        18
+      ],
+      "mae_cost": [
+        477.21091,
+        387.54456,
+        831.15656,
+        1236.03381,
+        1136.22083,
+        1259.60657,
+        1054.17041
+      ]
+    }
+  ],
+  "source": "922aca7ebbe0071c1d3a471be425ee3102c4205abdfc1c39529df463aa39e0d1",
+  "key": 5,
+  "key_sha256": "773eaa7aefa8bcfdc8f85bcd6d9ca7576e87c1cc4610c3e788cc7c6345f59c2f",
+  "area_xywh": [
+    320,
+    0,
+    1216,
+    896
+  ],
+  "propagation_exposures": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    14,
+    16,
+    18
+  ],
+  "last_frame": 19,
+  "uncorrected": "Lanczos 2x, frames 20-53",
+  "edge_feather_xy": [
+    132,
+    126
+  ],
+  "holds": [
+    9,
+    10,
+    12,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    28,
+    31,
+    33,
+    35,
+    37,
+    38,
+    40,
+    41,
+    43,
+    44,
+    46,
+    47,
+    49,
+    50,
+    52,
+    53
+  ],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 2048,
+      "height": 1152,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "iec61966-2-1",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "2.250000",
+      "nb_read_frames": "54"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "2.261333",
+      "nb_read_frames": "106"
+    }
+  ],
+  "aac": "524d62c82db2fde3d4c341bd37fda92bcb9c3eb40aba1f5266272f845084a585",
+  "sha256": "d1ca670b654f60241f8163e93e60dded64fa689cbde84752f302489166ad0c30"
+}

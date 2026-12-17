@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "grid": 1,
+  "cell_size": [
+    1216,
+    896
+  ],
+  "candidate_cell_size": [
+    1216,
+    896
+  ],
+  "units": "cell_fraction_xy",
+  "method": "signed gradient patch NCC + symmetric contour coverage",
+  "limits": {
+    "min_match": 0.55,
+    "min_support": 0.65,
+    "min_agreement": 0.72,
+    "max_offset": 0.012,
+    "max_span": 0.026,
+    "max_local": 0.019,
+    "max_step": 0.01,
+    "max_local_step": 0.01
+  },
+  "cells": [
+    {
+      "index": 0,
+      "ok": true,
+      "reasons": [],
+      "patches": 61,
+      "support": 1.0,
+      "agreement": 0.999704,
+      "median_match": 0.991816,
+      "axis_matches": [
+        58,
+        49
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "span": [
+        0.0,
+        0.0
+      ],
+      "local": [
+        0.0,
+        0.0
+      ],
+      "cell_size": [
+        1216,
+        896
+      ]
+    }
+  ],
+  "transitions": []
+}

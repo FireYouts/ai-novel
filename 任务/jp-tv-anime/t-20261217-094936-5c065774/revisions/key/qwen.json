@@ -1,0 +1,171 @@
+{
+  "output": "qwen.png",
+  "model": "qwen",
+  "steps": 25,
+  "seed": 42105,
+  "width": 1216,
+  "height": 896,
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "guide.png"
+      }
+    },
+    "2": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1216,
+        "height": 896,
+        "crop": "disabled"
+      }
+    },
+    "3": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "4": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "device": "default",
+        "type": "qwen_image"
+      }
+    },
+    "5": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      }
+    },
+    "6": {
+      "class_type": "TextEncodeQwenImage21",
+      "inputs": {
+        "clip": [
+          "4",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "prompt": "Restore this exact frame of Japanese TV animation. Repair the blurry broken ink lines, blocky compression and smears. Clean thin tapered colored outlines with flat cel colors and crisp hard edged shadows. Keep this exact left profile, eye open with relaxed upper lid, same gaze, single narrow teal iris, tiny existing reflection, eyelashes, light cheek hatching, closed lips, ear, bangs and dark violet hair locks at their current positions. Preserve exact facial silhouette, proportions and color palette. Same sky, sea, red scarf. No extra marks or hair strands, no changes to pose or composition.",
+        "negative_prompt": "",
+        "resolution": 0,
+        "images.image_1": [
+          "2",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "QwenImage21Cache",
+      "inputs": {
+        "model": [
+          "3",
+          0
+        ],
+        "device": "off",
+        "dtype": "default"
+      }
+    },
+    "8": {
+      "class_type": "ModelPatchLoader",
+      "inputs": {
+        "name": "Qwen-Image-2.1-Fun-Controlnet-Union.safetensors"
+      }
+    },
+    "9": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "control.png"
+      }
+    },
+    "10": {
+      "class_type": "ZImageFunControlnet",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "model_patch": [
+          "8",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "strength": 0.85,
+        "start_percent": 0.0,
+        "end_percent": 1.0,
+        "image": [
+          "9",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "10",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "6",
+          1
+        ],
+        "latent_image": [
+          "6",
+          2
+        ],
+        "seed": 42105,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "12": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "11",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ]
+      }
+    },
+    "13": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "12",
+          0
+        ],
+        "filename_prefix": "ink"
+      }
+    }
+  },
+  "sha256": "773eaa7aefa8bcfdc8f85bcd6d9ca7576e87c1cc4610c3e788cc7c6345f59c2f",
+  "seconds": 667.73,
+  "input_sha256": "0755ceabe41e57c7cc244e37c8410dcfd4a0a994541352aa24d5eb22edf96c8e",
+  "control_sha256": "6181c9fc61a8059359cd8f071bcda20d445feb285a26ca98056c185e2d4b13f9"
+}

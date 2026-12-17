@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-094936-5c065774",
+  "title": "风从海上来 · 片头三种高清方案原速同屏试验",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T09:49:36+00:00",
+  "updated_at": "2026-12-17T10:08:40+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "S01 原声原速三路试拍，1024×576 原片按 2 倍交付。",
+      "updated_at": "2026-12-17T09:57:46+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "既有 S01 演出不变，检查眼内反光、脸颊、刘海和接画。",
+      "updated_at": "2026-12-17T10:00:13+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "inputs/source.json",
+      "note": "沿用已剪定 S01 的 F000 至 F053，逐帧核对画面解码哈希和曝光表。",
+      "updated_at": "2026-12-17T10:00:13+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "原声实听，无对白。F022 闭眼，F024 睁眼转面。",
+      "updated_at": "2026-12-17T10:00:13+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "inputs/source.mp4",
+      "note": "既有成片作为动态依据，保留前段视线、闭眼、转面与发尾余势。",
+      "updated_at": "2026-12-17T10:00:13+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "revisions/key/geometry.json",
+      "note": "F005 单关键稿，目检脸形、发束、眼睑和原位对照，注意青色虹膜偏亮。",
+      "updated_at": "2026-12-17T10:06:07+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/复核.md",
+      "note": "已交 54 帧三路原声样片和 9.75 秒同屏。小幅侧脸连续性倾向 C，F020 交接仍可见，止于试拍。",
+      "updated_at": "2026-12-17T10:08:40+00:00"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}
