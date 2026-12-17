@@ -1,0 +1,4 @@
+interface:
+  display_name: "立绘 PV"
+  short_description: "根据角色立绘与故事背景，自动设计运镜、转场、特效并剪辑成片"
+  default_prompt: "用 $portrait-pv 根据这些立绘和背景制作角色宣传片。"

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-110845-8cd33f68",
+  "title": "守灯人 · 立绘 PV 工作流搭建与试片",
+  "scene_id": "portrait-pv",
+  "created_at": "2026-12-17T11:08:45+00:00",
+  "updated_at": "2026-12-17T11:25:44+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "inputs.json",
+      "updated_at": "2026-12-17T11:12:53+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "drafts/v002/plan.json",
+      "updated_at": "2026-12-17T11:23:44+00:00"
+    },
+    "preview": {
+      "status": "completed",
+      "updated_at": "2026-12-17T11:24:37+00:00",
+      "output": "drafts/v002/review.json"
+    },
+    "render": {
+      "status": "completed",
+      "updated_at": "2026-12-17T11:25:26+00:00",
+      "output": "exports/v002/check.json"
+    },
+    "delivery": {
+      "status": "completed",
+      "updated_at": "2026-12-17T11:25:44+00:00",
+      "output": "exports/v002/delivery.json"
+    }
+  }
+}

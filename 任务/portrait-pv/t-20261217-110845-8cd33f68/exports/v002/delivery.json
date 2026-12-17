@@ -1,0 +1,17 @@
+{
+  "version": "v002",
+  "plan": "drafts/v002/plan.json",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "frames": 360,
+    "fps": 30,
+    "seconds": 12.0,
+    "video": "h264",
+    "audio": "aac",
+    "sha256": "363ece5d4ae1b1578ebf67eb07d2ec2e157b58053167f9301a2dc471b4592567",
+    "signature": "0b5cc568ff5f35a002d22ffd548c32c02d15f6fe274d2a4115f30341e245c58c",
+    "file": "film.mp4"
+  },
+  "assessment": "选用 v002。复看首尾和切点抽帧，红围巾连续，眼部推近与回望亮切清楚，片名位于海面；听取完整音轨，乐句与切点吻合。FFprobe 确认 BT.709，360 帧，声画均 12 秒。本次为静帧运镜演示。"
+}

@@ -16,6 +16,7 @@
 | 整理平台书名、笔名、简介、标签和封面信息 | `scenarios/publish/` |
 | 经作者授权的番茄长篇建卷、上传、续传和核对 | `scenarios/fanqie-upload/` |
 | 小说改编漫剧、切集或诊断已有剧本 | `scenarios/manju/` |
+| 提供立绘、插画集和背景信息制作角色 PV、静止画 MAD、动态海报，或续剪返修 | [立绘 PV](scenarios/portrait-pv/workflow.json) · [Remotion + Codex](.agents/skills/portrait-pv/SKILL.md) |
 | 独立日式 AI 动画、现代日系 TV 动画赛璐璐、指定本机 H3 的日漫短片，含分镜、试拍、续做与返修 | [日式动画 V3.3](scenarios/jp-tv-anime/workflow.json) · [制片技能](.agents/skills/jp-tv-anime/SKILL.md) |
 | 《绝区零》剧情动画短视频，从角色创意或批准稿到分镜、配音、试拍、成片和返修 | [动画短视频](scenarios/zzz-shorts/workflow.json) · [统一技能](.agents/skills/zzz-animation-shorts/SKILL.md) |
 | 任意游戏音乐剪辑指定 A 版或 Shotcut，包括《原神》《绝区零》 | [游戏 Funk A 版](scenarios/genshin-shotcut/workflow.json) · [项目技能](.agents/skills/genshin-shotcut-edit/SKILL.md) |
@@ -29,6 +30,8 @@
 作者记忆、多书切换、角色和进度查询、原生 Dashboard、技能更新和项目环境维护，按已安装的 `story` 路由与 `story-setup` 处理。首次从零开书按原路由检查项目部署。导入旧稿保留技能自己的环境检查与串行入口。只要一个封面提示词、简单诊断、扫榜或讨论一段结构时，沿技能对应入口直接交付即可。
 
 ## 登记和续做
+
+- [立绘 PV](docs/立绘PV制作.md)独立使用 `portrait-pv`。静态立绘为主时即使角色来自游戏也按此入口。Codex 看图、理解背景并设计镜头，Remotion 渲染。仅给图片和背景即可开工，配乐可选。按 ID 和版本续做，无 ID 用 `py -3 tools/portrait_pv.py list` 排除演示任务。视频源 GMV、人物表演动画仍走原入口。
 
 - [日式 TV 动画](docs/日式TV动画制作.md)新片使用独立 `jp-tv-anime` V3.3，人物戏先按[人物表演指南](docs/日式TV动画人物表演.md)试听配音、排视线和转面姿势。动态分镜、三维预演、原画、H3 多参关键姿势试拍、程序渲染入轨、逐轮导演复核、摄影表和独立声音均沿该入口。剪辑后按需做[高清补画](docs/日式TV动画高清补画.md)，默认本机 Qwen Image 2.1 定稿，Klein 仅预览。以逐帧底片约束轮廓，按需用 Canny 或线稿控制生成，蒙版外留原片并复查接点。从任务快照续做，排除没有 intake 的维护任务。原画按样帧的明亮细彩线、平涂硬影和柔背景核对。只讨论画风或查看环境不建项。普通分镜、游戏剧情和音乐剪辑仍有各自入口。
 

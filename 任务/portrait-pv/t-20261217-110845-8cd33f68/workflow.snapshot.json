@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "id": "portrait-pv",
+  "title": "立绘 PV · Remotion + Codex",
+  "description": "按人物背景和图像构图剪辑静止画短片，保留原画和可返修镜头表。",
+  "work_binding": "none",
+  "skills": [
+    "portrait-pv"
+  ],
+  "steps": [
+    {
+      "id": "intake",
+      "title": "接收立绘和背景",
+      "dependencies": [],
+      "completion": "原图、背景、尺寸、来源、指纹与预览索引可查，记录可选配乐。"
+    },
+    {
+      "id": "direction",
+      "title": "读图与镜头设计",
+      "dependencies": [
+        "intake"
+      ],
+      "completion": "Codex 看图后结合背景和乐句决定顺序、时长、焦点、特效与转场，镜头表校验通过。"
+    },
+    {
+      "id": "preview",
+      "title": "试剪与复核",
+      "dependencies": [
+        "direction"
+      ],
+      "completion": "渲染样片，复看构图、动势、转场和声音，保留意见与版本。"
+    },
+    {
+      "id": "render",
+      "title": "渲染和技术验收",
+      "dependencies": [
+        "preview"
+      ],
+      "completion": "按复核版导出并核对编码、尺寸、帧率、总帧数及音轨。"
+    },
+    {
+      "id": "delivery",
+      "title": "交付与续做",
+      "dependencies": [
+        "render"
+      ],
+      "completion": "复看成片并记录选用版本、工程、输出、检查结果与限制。"
+    }
+  ],
+  "run_notes": [
+    "读取 .agents/skills/portrait-pv/SKILL.md 和 docs/立绘PV制作.md。按任务快照和版本续做。"
+  ]
+}
