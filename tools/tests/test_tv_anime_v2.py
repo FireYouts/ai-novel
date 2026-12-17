@@ -13,6 +13,39 @@ from tools.tests.test_tv_anime import approve, ffmpeg, render_fixture
 
 
 class V2BoardTest(unittest.TestCase):
+    def test_video_repairs_never_bridge_cuts_or_redraws(self):
+        shot = tv.READ(tv.EXAMPLE_V2)["shots"][0]
+        spec = dict(parent="v001", reason="one moving take", bridges=[[2, 4], [4, 7]])
+        shot["correction"] = spec
+        self.assertEqual(cels.timeline(shot)[:8],
+                         [0, 1, 2, [2, 4, 1, 2], 4, [4, 7, 1, 3], [4, 7, 2, 3], 7])
+        for invalid in ([[3, 4]], [[2, 8]], [[1, 4], [3, 5]], [[1.5, 5]], [[7, 4]], [[0, 500]]):
+            with self.assertRaises(ValueError):
+                cels.timeline(dict(shot, correction=dict(spec, bridges=invalid)))
+        for key in ("inputs/painting.png", 7):
+            with self.assertRaises(ValueError):
+                cels.timeline(dict(shot, correction=dict(spec, windows=[dict(range=[2, 3], cells=[[key, 1]])])))
+
+    def test_bridge_scales_and_scene_lock(self):
+        board = tv.READ(tv.EXAMPLE_V2)
+        shot = board["shots"][0]
+        spec = dict(parent="v001", reason="reach", bridges=[[3, 5]], bridge_scale=0.5)
+        shot["correction"] = spec
+        for scale in (0, 2, True, None):
+            with self.assertRaises(ValueError):
+                cels.timeline(dict(shot, correction=dict(spec, bridge_scale=scale)))
+        root = tv.tasks.ROOT / tv.SCENE / "test"
+        with patch.object(tv.tasks, "edit_lock") as lock, patch.object(tv, "_produce") as make:
+            tv.shoot(root, board, shot, correction=True)
+            lock.assert_called_once_with(root.parent)
+            make.assert_called_once_with(root, board, shot, correction=True)
+
+    def test_master_checked_before_render(self):
+        board = tv.READ(tv.EXAMPLE_V2)
+        for master in (None, {}, dict(canvas=[1024, 576], source_rgb={"S01": [[0]]})):
+            with self.assertRaises(ValueError):
+                tv.check(dict(board, master=master))
+
     def test_sample_four_shots_without_overwriting(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -106,6 +139,57 @@ class V2ProductionTest(unittest.TestCase):
         ffmpeg("-f", "lavfi", "-i", f"sine=f=880:r=48000:d={(end-start)/24}",
                "-af", f"adelay={start*2000}S:all=1,apad=whole_len={samples}", str(self.root / name))
         self.board["mix"] = dict(mode="replace", file=name, source="synthetic 880 Hz")
+
+    def test_intermediate_frames_bound_to_content_and_timing(self):
+        from tools.tv_anime_director import render_fields
+
+        self.one_shot()
+        image = "inputs/转头.png"
+        Image.new("RGB", (96, 64), "gold").save(self.root / image)
+        self.s["guides"] = [dict(frame=17, file=image)]
+        tv.check(self.board)
+        original = tv.prepare(self.root, self.board, self.s)
+        fields = render_fields(original)
+        self.assertEqual(fields["guides"], [[17, tv.digest(self.root / image)]])
+        shot = self.shoot(self.s)
+        self.assertEqual(self.render.call_args.kwargs["guides"], [dict(frame=17, file=self.root / image)])
+        self.select(self.s, shot)
+        self.s["guides"][0]["frame"] = 18
+        with self.assertRaises(ValueError):
+            tv.selected(self.root, self.board, self.s)
+        self.s["guides"][0]["frame"] = 17
+        Image.new("RGB", (96, 64), "green").save(self.root / image)
+        with self.assertRaises(ValueError):
+            tv.selected(self.root, self.board, self.s)
+        for guides in ([], [{"frame": 5, "file": "../file.png"}], [{"frame": 9}], ["bad"]):
+            self.s["guides"] = guides
+            with self.assertRaises(ValueError):
+                tv.check(self.board)
+
+    def test_mixed_working_sizes_require_consistent_master(self):
+        self.s["canvas"] = [192, 128]
+        with self.assertRaises(ValueError):
+            tv.check(self.board)
+        self.board["master"] = dict(canvas=[288, 192], source_rgb={
+            self.s["id"]: [[0, 0, 1, 0], [0, 1, 0, 0], [1, 0, 0, 0]]})
+        self.s["canvas"] = [192, 96]
+        with self.assertRaises(ValueError):
+            tv.check(self.board)
+        self.s["canvas"] = [192, 128]
+        for path in [self.s["first"], self.s["last"]]:
+            Image.new("RGB", (192, 128), "green" if path == self.s["first"] else "blue").save(self.root / path)
+        for s in tv.check(self.board).values():
+            self.select(s, self.shoot(s))
+        self.assertEqual([c.kwargs["width"] for c in self.render.call_args_list], [192, 96, 96, 96])
+        self.set_mix()
+        film = Path(tv.cut(self.root, self.board)["candidate"])
+        approve(film.parent)
+        self.assertEqual(tv.verify(self.root, self.board, film.parent.name)["media"]["canvas"], [288, 192])
+        # Red and blue swap only in the graded source clip.
+        rgb = ffmpeg("-i", str(film), "-vf", "scale=2:2", "-pix_fmt", "rgb24", "-f", "rawvideo", "-")
+        offset = 12 * (self.s["use"][1] - self.s["use"][0] + 8)
+        self.assertGreater(rgb[96], rgb[98])
+        self.assertGreater(rgb[offset+2], rgb[offset])
 
     def test_four_shots_turbo_and_frame_timed_replacement(self):
         self.board["shots"][1]["engine"]["steps"] = 8
@@ -208,7 +292,7 @@ class V2ProductionTest(unittest.TestCase):
         channels = [max(range(3), key=lambda k: rgb[12*i+k]) for i in range(self.s["frames"])]
         self.assertEqual(channels, [2, 1, 0, 0, 0] + [2]*(self.s["frames"]-5))
         self.board["master"] = dict(canvas=[192, 128], static_areas={self.s["id"]:
-            [[96, 0, 192, 64], [96, 64, 192, 128]]}, source_rgb={
+            [[96, 0, 192, 64], [96, 64, 192, 128, 1]]}, source_rgb={
             self.s["id"]: [[1, 0, 0, 1], [0, 1, 0, 1], [0, 0, 1, 1]]})
         master = Path(tv.cut(self.root, self.board)["candidate"])
         approve(master.parent)
@@ -218,8 +302,12 @@ class V2ProductionTest(unittest.TestCase):
         def color(x, y):
             offset = 3 * (16*y+x)
             return max(range(3), key=lambda k: held[offset+k])
-        self.assertEqual([color(4, 4), color(12, 4), color(12, 12)], [0, 2, 2])
+        self.assertEqual([color(4, 4), color(12, 4), color(12, 12)], [0, 2, 1])
         area = self.board["master"]["static_areas"][self.s["id"]][0]
+        area.append(self.s['frames'])
+        with self.assertRaises(ValueError):
+            tv.check(self.board)
+        area.pop()
         area[2] = 194
         with self.assertRaises(ValueError):
             tv.edl(self.root, self.board)

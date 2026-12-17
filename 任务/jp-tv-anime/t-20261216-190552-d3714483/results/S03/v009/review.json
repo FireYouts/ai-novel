@@ -1,0 +1,37 @@
+{
+  "sha256": "95b2ea8adaaa85db12a4f665bee8add697a054933321d0fe99185087255c3b3c",
+  "watched": true,
+  "listened": true,
+  "verdict": "repair",
+  "checks": {
+    "identity": "深蓝袖和浅色来手左右关系清晰。",
+    "line_shadow": "F6 的重指已去掉，指尖入框略急。",
+    "acting": "F4 和 F6 之间偏跳，F6–8 同一个位置多停。",
+    "contact": "松手次序保住了。",
+    "space": "远站屋檐有微变，轨道留在原处。",
+    "speech": "无对白。",
+    "sound": "音乐原样延续，不合入成片。"
+  },
+  "evidence": [
+    {
+      "frame": 6,
+      "seen": "去除双影后手已从右侧大幅伸到画内。",
+      "heard": "上行的乐声。"
+    },
+    {
+      "frame": 36,
+      "seen": "票夹在远离手指，拇指压夹。",
+      "heard": "有短轻响。"
+    },
+    {
+      "frame": 64,
+      "seen": "收腕仅有一排指尖。",
+      "heard": "旋律仍在。"
+    }
+  ],
+  "repair": "减少刚入画时的跳动，检查过渡能否在不产生幻影的情况下保留。",
+  "use": [
+    2,
+    73
+  ]
+}

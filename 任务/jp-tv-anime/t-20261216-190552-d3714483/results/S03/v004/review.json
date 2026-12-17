@@ -1,0 +1,37 @@
+{
+  "sha256": "edad2a238afcb9d53147e13f14d5052b66d350b5cb6bf74247580ce627cd8f90",
+  "watched": true,
+  "listened": true,
+  "verdict": "repair",
+  "checks": {
+    "identity": "同一制服袖口和蓝夹，斜带在右上。",
+    "line_shadow": "F14 来手分叉，F64 收回时上方多了一排指尖。",
+    "acting": "F28–32 松指渐开，F64 的拖影保留。",
+    "contact": "画右拇指在上，画左手随后放开。",
+    "space": "固定站台，末段远景屋檐有小变化。",
+    "speech": "无对白。",
+    "sound": "原片音乐较突出，另配。"
+  },
+  "evidence": [
+    {
+      "frame": 14,
+      "seen": "来手靠向夹边，手指未绕到背面。",
+      "heard": "有乐声。"
+    },
+    {
+      "frame": 31,
+      "seen": "拇指已压住，左下方的指节张开。",
+      "heard": "旋律和轻响交叠。"
+    },
+    {
+      "frame": 64,
+      "seen": "指尖上方仍有重影。",
+      "heard": "音乐收尾。"
+    }
+  ],
+  "repair": "换一档运动估计尺度复核大幅移动。",
+  "use": [
+    2,
+    73
+  ]
+}

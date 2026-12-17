@@ -1,4 +1,4 @@
-"""Retake damaged exposures on the original 24 fps timeline. No tween or optical flow."""
+"""Repair selected exposures at 24 fps. Optional RIFE bridges only on motion takes."""
 from __future__ import annotations
 
 import hashlib
@@ -22,8 +22,11 @@ def timeline(shot):
     frames = shot["frames"]
     sequence = list(range(frames))
     previous = 0
-    tv.require(isinstance(spec["windows"], list) and spec["windows"], "请列出修正区间")
-    for row in spec["windows"]:
+    windows = spec.get("windows", [])
+    bridges = spec.get("bridges", [])
+    tv.require(isinstance(windows, list) and isinstance(bridges, list) and (windows or bridges),
+               "请列出修正区间")
+    for row in windows:
         start, stop = row["range"]
         tv.require(type(start) is type(stop) is int and previous <= start < stop <= frames,
                    "修正区间须按序、互斥且不越界")
@@ -40,6 +43,23 @@ def timeline(shot):
             tv.require(len(replacement) <= stop-start, "摄影表超过修正区间")
         tv.require(len(replacement) == stop-start, "摄影表须恰好填满修正区间")
         sequence[start:stop] = replacement
+    scale = spec.get("bridge_scale", 1)
+    tv.require(type(scale) in (float, int) and scale in (0.5, 1) and (bridges or "bridge_scale" not in spec),
+               "bridge_scale 仅限短区间补帧，取 0.5 或 1")
+    if bridges:
+        tv.require(all(type(k) is int for k in sequence) and sat == 1,
+                   "短区间补帧只接受同一实拍源，调色在 master.source_rgb 完成")
+        previous = 0
+        for pair in bridges:
+            tv.require(isinstance(pair, list) and len(pair) == 2 and all(type(k) is int for k in pair),
+                       "补帧需要两端曝光帧号")
+            a, b = pair
+            tv.require(previous <= a and a+2 <= b <= min(a+5, frames-1), "补帧区间须按序，不重叠且间隔 2–5 帧")
+            left, right = sequence[a], sequence[b]
+            tv.require(0 < right-left <= 8, "需要同向的短动作")
+            for n in range(a+1, b):
+                sequence[n] = [left, right, n-a, b-a]
+            previous = b
     tv.require(sequence != list(range(frames)), "修正前后完全相同")
     return sequence
 
@@ -56,14 +76,14 @@ def basis(root, board, shot):
     raw["shot"]["use"] = original["use"]
     tv.require(tv.prepare(root, board, original) == raw, "原拍摄输入已更换，请从对应的原始版本修正")
     media = tv.READ(parent / "media.json")
-    tv.require(media["frames"] == shot["frames"] and media["canvas"] == board["canvas"]
+    tv.require(media["frames"] == shot["frames"] and media["canvas"] == tv.shot_canvas(board, shot)
                and tv.digest(parent / "take.mp4") == media["sha256"], "原片已更换")
     review = tv.READ(parent / "review.json")
     tv.review(parent / "review.json", media, tv.TAKE_CHECKS, use=review["use"], verdict=review["verdict"])
     # Git may check out JSON with CRLF on Windows. Hash the same LF bytes on every host.
     review_bytes = (parent / "review.json").read_bytes().replace(b"\r\n", b"\n")
     hashes = {folder + "/take.mp4": media["sha256"], folder + "/review.json": hashlib.sha256(review_bytes).hexdigest()}
-    w, h = board["canvas"]
+    w, h = tv.shot_canvas(board, shot)
     for name in sorted({k for k in sequence if isinstance(k, str)}):
         path = tv.asset(root, name)
         with Image.open(path) as im:
@@ -91,9 +111,19 @@ def color_filter(rows):
 def expose(root, board, shot, output, *, canvas=None, color=None):
     """FFmpeg decodes and encodes the video. The exposure sheet chooses whole frames."""
     sequence = timeline(shot)
-    w, h = canvas or board["canvas"]
+    w, h = canvas or tv.shot_canvas(board, shot)
     folder = f"results/{shot['id']}/{shot['correction']['parent']}"
     parent = tv.asset(root, folder + "/take.mp4")
+    if shot["correction"].get("bridges"):
+        if __package__:
+            from . import tv_anime_vfi
+        else:
+            import tv_anime_vfi
+        tv.require(canvas is None and color is None, "短区间补帧须在工作画幅生成，母版直接取选片")
+        result = tv_anime_vfi.render(parent, output, w, h, sequence,
+                                     scale=shot['correction'].get('bridge_scale', 1))
+        return dict(mode="motion_repair", parent=folder, frames=len(sequence), exposures=sequence,
+                    sound="reference_only", reason=shot["correction"]["reason"], **result)
     base = ["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-n"]
     size = w*h*3
 

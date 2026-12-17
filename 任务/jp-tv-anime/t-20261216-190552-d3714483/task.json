@@ -4,7 +4,7 @@
   "title": "站台失物 · V2.0 工作流升级与返修试制",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-16T19:05:52+00:00",
-  "updated_at": "2026-12-16T19:56:19+00:00",
+  "updated_at": "2026-12-17T01:13:09+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -14,38 +14,45 @@
     },
     "direction": {
       "status": "completed",
-      "output": "results/direction.md",
-      "updated_at": "2026-12-16T19:11:26+00:00"
+      "output": "revisions/动作返修.md",
+      "updated_at": "2026-12-17T00:48:35+00:00",
+      "note": "作者反馈第五版换姿像 PPT，保留画风，返修连续表演与声画节奏。"
     },
     "board": {
       "status": "completed",
       "output": "drafts/board.json",
-      "updated_at": "2026-12-16T19:12:22+00:00"
+      "updated_at": "2026-12-17T00:49:40+00:00",
+      "note": "作者反馈第五版换姿像 PPT，保留画风，返修连续表演与声画节奏。"
     },
     "keys": {
       "status": "completed",
-      "output": "inputs/key-prompts.json",
-      "updated_at": "2026-12-16T19:12:23+00:00"
+      "output": "drafts/board.json",
+      "updated_at": "2026-12-17T00:49:40+00:00",
+      "note": "作者反馈第五版换姿像 PPT，保留画风，返修连续表演与声画节奏。"
     },
     "pilot": {
       "status": "completed",
       "output": "results/S01/selected.json",
-      "updated_at": "2026-12-16T19:18:53+00:00"
+      "updated_at": "2026-12-17T00:50:06+00:00",
+      "note": "作者反馈第五版换姿像 PPT，保留画风，返修连续表演与声画节奏。"
     },
     "takes": {
       "status": "completed",
-      "output": "revisions/试拍日志.md",
-      "updated_at": "2026-12-16T19:56:18+00:00"
+      "output": "revisions/动作返修.md",
+      "updated_at": "2026-12-17T01:13:08+00:00",
+      "note": "作者反馈第五版换姿像 PPT，保留画风，返修连续表演与声画节奏。"
     },
     "cut": {
       "status": "completed",
-      "output": "exports/v005/edit.json",
-      "updated_at": "2026-12-16T19:56:19+00:00"
+      "output": "exports/v007/edit.json",
+      "updated_at": "2026-12-17T01:13:08+00:00",
+      "note": "作者反馈第五版换姿像 PPT，保留画风，返修连续表演与声画节奏。"
     },
     "delivery": {
       "status": "completed",
-      "output": "exports/v005/delivery.json",
-      "updated_at": "2026-12-16T19:56:19+00:00"
+      "output": "exports/v007/delivery.json",
+      "updated_at": "2026-12-17T01:13:09+00:00",
+      "note": "作者反馈第五版换姿像 PPT，保留画风，返修连续表演与声画节奏。"
     }
   }
 }

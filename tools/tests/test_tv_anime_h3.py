@@ -15,6 +15,82 @@ from tools import tv_anime_weights as weights
 
 
 class H3Test(unittest.TestCase):
+    def test_interior_guides_chain_to_the_actual_guider(self):
+        guides = [{"frame": 1, "file": Path("keys/eyes.png")},
+                  {"frame": 16, "file": "front.png"},
+                  {"frame": 54, "file": Path("angle.png")}]
+        for sampler in ("standard", "turbo"):
+            for last in (None, "end.png"):
+                args = dict(first="start.png", last=last, sampler=sampler, prompt="test", frames=56)
+                base = h3.build_graph(**args)
+                self.assertEqual(base, h3.build_graph(**args, guides=[]))
+                g = h3.build_graph(**args, guides=guides)
+                self.assertEqual(g["7"], base["7"])  # Endpoint count and Qwen prompt stay fixed.
+                self.assertEqual(g["14"]["inputs"]["latent_image"], ["7", 1])
+                guider = g[g["14"]["inputs"]["guider"][0]]
+                link = guider["inputs"]["conditioning"]
+                for row in reversed(guides):
+                    self.assertEqual(link[1], 0)
+                    self.assertEqual(g[link[0]]["class_type"], "MiniMaxH3AddGuide")
+                    node = g[link[0]]["inputs"]
+                    self.assertEqual(node["frame_idx"], row["frame"])
+                    self.assertEqual(node["vae"], ["3", 0])
+                    self.assertEqual(node["latent"], ["7", 1])
+                    image_id, slot = node["image"]
+                    self.assertEqual(slot, 0)
+                    self.assertEqual(g[image_id], dict(class_type="LoadImage",
+                                                      inputs=dict(image=Path(row["file"]).name)))
+                    link = node["positive"]
+                self.assertEqual(link, ["7", 0])
+
+    def test_interior_guides_reject_wrong_modes_frames_and_paths(self):
+        args = dict(first="a.png", prompt="test", frames=55)
+        valid = {"frame": 12, "file": "mid.png"}
+        for bad in (1, valid, [None], [{}], [dict(valid, label="x")], [valid, valid],
+                    [valid, dict(valid, frame=5)],
+                    *([dict(valid, frame=n)] for n in (True, 2.0, "2", -1, 0, 54, 55)),
+                    *([dict(valid, file=p)] for p in (None, 3, " ", Path("."), "../x.png"))):
+            with self.subTest(guides=bad), self.assertRaises(ValueError):
+                h3.build_graph(**args, guides=bad)
+        with self.assertRaises(ValueError):
+            h3.build_graph(prompt="test", last="end.png", guides=[valid])
+        with self.assertRaises(ValueError):
+            h3.build_graph(prompt="<Picture 1>", mode="Ref2VA", ref_images=["x.png"], guides=[valid])
+        with self.assertRaises(ValueError), patch.object(h3, "doctor", side_effect=AssertionError):
+            h3.render(output="test.mp4", **args, guides=[valid, valid])
+
+    def test_interior_guides_use_private_worker_files_and_keep_provenance(self):
+        def fake(state, work, job, check):
+            self.assertFalse(check)
+            json.dumps(job)
+            for row in job["guides"]:
+                self.assertEqual(Path(row["file"]).name, row["file"])
+                self.assertEqual((work / row["file"]).read_bytes(), bytes([row["frame"]]))
+            (work / "take_00001_.mp4").write_bytes(b"rendered")
+
+        with tempfile.TemporaryDirectory() as d, patch.object(h3, "_launch", side_effect=fake), \
+                patch.object(h3, "doctor", return_value={"ok": True}):
+            root = Path(d)
+            first = root / "first.png"
+            first.write_bytes(b"first")
+            guides = []
+            for frame in (16, 28):
+                path = root / str(frame) / "first.png"
+                path.parent.mkdir()
+                path.write_bytes(bytes([frame]))
+                guides.append(dict(frame=frame, file=path if frame == 16 else str(path)))
+            receipt = h3.render(first=first, output=root / "v1.mp4", prompt="look", guides=guides)
+            graph = receipt["graph"]
+            self.assertEqual(graph["20"]["inputs"]["image"], "guide-16.png")
+            self.assertEqual(graph["22"]["inputs"]["image"], "guide-28.png")
+            self.assertNotIn(str(root), str(graph))
+            self.assertEqual(first.read_bytes(), b"first")
+
+    def test_full_preflight_includes_two_guides(self):
+        job = h3._check_job(None, h3.profile())
+        g = h3.build_graph(**job)
+        self.assertEqual(sum(n["class_type"] == "MiniMaxH3AddGuide" for n in g.values()), 2)
+
     def test_ref_loader_choice_never_changes_fl2va(self):
         for value in ("0", "1"):
             with patch.dict(os.environ, {"TV_ANIME_REF_MMAP": value}):

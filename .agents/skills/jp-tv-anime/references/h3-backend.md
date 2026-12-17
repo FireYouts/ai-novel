@@ -4,7 +4,7 @@
 
 | 镜头任务 | engine | 实际输入与采样 |
 |---|---|---|
-| 固定起始构图，先看表演 | `{"mode":"FL2VA","sampler":"turbo","steps":6}` | `first` 必填，`last` 可选。W4A8、Turbo ckpt500、音画偏移 12/3 |
+| 固定起始构图，先看表演 | `{"mode":"FL2VA","sampler":"turbo","steps":6}` | `first` 必填，`last` 可选，指定中间原画用 [guides](../../../../docs/日式TV动画制作.md#避免对话和交物拍成换图)。W4A8、Turbo ckpt500、音画偏移 12/3 |
 | 同一镜头复查转头拖影、发束闪动 | `{"mode":"FL2VA","sampler":"turbo","steps":8}` | 固定种子和原画，只改步数 |
 | 对照常规采样 | `{"mode":"FL2VA","sampler":"standard","steps":20}` | 同一套首尾帧，移除 Turbo LoRA 和 Turbo 采样器，使用模型自身调度参数 |
 | 分别指定人物、空间、表演或声源 | `{"mode":"Ref2VA","sampler":"standard","steps":20}` | 独立 Ref2VA 主模型和多参考节点。此档不接 `first` 或 `last` |

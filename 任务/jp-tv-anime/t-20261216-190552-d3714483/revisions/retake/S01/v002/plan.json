@@ -1,0 +1,88 @@
+{
+  "id": "S01",
+  "parent": "v006",
+  "parent_sha256": "f4b90ec350533b950ff6256c1d9baf419a38d7e3816a0d21cac13045f21d4af8",
+  "parent_input": "13e27e2b580dc39541e981f74231d23ce3c9046f79c2760c1d7a18bb65971ae8",
+  "parent_review": {
+    "sha256": "f4b90ec350533b950ff6256c1d9baf419a38d7e3816a0d21cac13045f21d4af8",
+    "watched": true,
+    "listened": true,
+    "verdict": "pass",
+    "checks": {
+      "identity": "蓝瞳、棕发、制服、下颌影稳定。",
+      "line_shadow": "选段七张画分别曝光，眼睫单线，头发与背景不再突然提亮。",
+      "acting": "F16 先看，F20 闭眼，F22 过渡，F24 转定，F34 才笑。",
+      "contact": "右手握左下角、票夹斜带一致。",
+      "space": "站台透视和人物位置固定。",
+      "speech": "画内未开口。",
+      "sound": "原声为虫鸣，参照用，最终换轨。"
+    },
+    "evidence": [
+      {
+        "frame": 16,
+        "seen": "双眼瞳孔同时向画右。",
+        "heard": "虫鸣。"
+      },
+      {
+        "frame": 22,
+        "seen": "侧转半睁眼，发梢拖在画左。",
+        "heard": "连续轻风声。"
+      },
+      {
+        "frame": 34,
+        "seen": "眼神定住，发梢回落，嘴角扬起。",
+        "heard": "背景虫声。"
+      }
+    ],
+    "repair": "只用 [0,48)，其后未替换的 H3 段不入片。",
+    "use": [
+      0,
+      48
+    ]
+  },
+  "purpose": "alternative",
+  "change": "改用带中间原画的连续拍摄，按视线、闭眼、右转分配时间，提高中景作画尺寸。",
+  "keep": "不改变站台、制服、握点、原画设计、种子和六步档。",
+  "changed": {
+    "canvas": {
+      "before": [
+        1024,
+        576
+      ],
+      "after": [
+        1536,
+        864
+      ]
+    },
+    "frames": {
+      "before": 73,
+      "after": 56
+    },
+    "guides": {
+      "before": null,
+      "after": [
+        [
+          13,
+          "10661741470682344a379fc9fc22df5e6b7e0b3adb685d367f3510d62d686bc5"
+        ],
+        [
+          21,
+          "d27f6a9277cdb04090e62f4541f47fcf9c24eab6405baef818ebce2ae74c6e2e"
+        ],
+        [
+          30,
+          "c777e9bb1b2a5cf6be35a1d30771f8e971de98aaa33cbb063b89b91a780a6c52"
+        ]
+      ]
+    },
+    "last": {
+      "before": "c777e9bb1b2a5cf6be35a1d30771f8e971de98aaa33cbb063b89b91a780a6c52",
+      "after": "d1819849f1683d479b3f7dcc4297729f4474bbecf777284ad983433747af3bb6"
+    },
+    "prompt": {
+      "before": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 3.04-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Modern hand-drawn Japanese 2D TV anime, delicate tapered outlines, clean cel-shaded colors, sharp edges. In a locked waist-up medium shot, the adult station attendant standing at the left of the frame notices someone approaching from offscreen right. First her bright blue eyes dart toward screen right. She quickly turns her head to look to the right, past the right side of the frame. The ends of her short chestnut bob swing and settle as she stops, alert. Lips stay closed. Her torso stays still, her right hand firmly holds the blue pass case with a diagonal stripe at her waist throughout. Station background is softly defocused with warm sunlight and a breeze. Continuous single shot.\noverall_soundscape: Distant train wheels and a soft breeze underlie a brief rustle of her collar.\nnon_diegetic_music: N/A",
+      "after": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 2.33-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Contemporary Japanese hand-drawn 2D TV anime, fine tapered chestnut outlines, flat cel colors, hard-edged single shadows. Continuous animation in one locked medium shot. A soft breeze lightly lifts the ends of the station attendant's short auburn hair. She hears someone calling from the right, shifts her blue eyes to the right, then smoothly turns her head toward screen right in one flowing arc, blinking once as she turns through the front view. Her shoulders gently follow her head. Her bob swings behind the turn, overshoots and settles as she recognizes the person with a tiny closed-mouth smile. Her right hand keeps holding the same blue pass case at her waist. Still sunlit railway platform.\noverall_soundscape: Distant train wheels and a soft breeze underlie a brief rustle of her collar.\nnon_diegetic_music: N/A"
+    }
+  },
+  "input_hash": "13a0474ea9e01ceb74caec3f5bacc3159ca10ba89f9022694aa21d3f72181f0c"
+}

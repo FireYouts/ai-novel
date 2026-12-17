@@ -132,6 +132,17 @@ class DirectorTests(unittest.TestCase):
         tv.cut(self.root, self.board)
         packet = director.pack(self.root, "film", "v001")
         self.assertEqual(tv.READ(Path(packet["packet"]))["edit"][0]["version"], "v001")
+        self.shot["use"] = [0, 110]
+        self.board["edit_frames"] = 110
+        approval = tv.READ(f / "review.json")
+        approval["use"] = self.shot["use"]
+        tv.WRITE(f / "review.json", approval)
+        tv.WRITE(f.parent / "selected.json", tv.selection(self.root, self.board, self.shot, "v001"))
+        tv.cut(self.root, self.board)
+        side = director.compare(self.root, "film", "v001", "v002")
+        self.assertEqual(side["media"]["frames"], 120)
+        self.assertEqual(side["right"]["shown"], [0, 110])
+        self.board["edit_frames"] = 120
         self.shot["use"] = [1, 121]
         self.assertEqual(self.states(), ["recheck"])
 

@@ -241,8 +241,34 @@ def _reference_nodes(graph, groups):
             i += 1
 
 
+def _guides(mode, frames, guides):
+    """Interior FL2VA guides use zero-based pixel frames, before any H3 end padding."""
+    if guides is None:
+        return []
+    if not isinstance(guides, list) or (guides and mode != "FL2VA"):
+        raise ValueError("guides must be a list of FL2VA keyframes")
+    aligned_frames(frames)
+    previous = 0
+    result = []
+    for guide in guides:
+        if not isinstance(guide, dict) or set(guide) != {"frame", "file"}:
+            raise ValueError("each guide requires exactly frame and file")
+        frame, file = guide["frame"], guide["file"]
+        if type(frame) is not int or not previous < frame < frames - 1:
+            raise ValueError(f"guide frames must strictly increase within 1..{frames - 2}")
+        if not isinstance(file, (str, Path)) or not str(file).strip() or not Path(file).name.strip():
+            raise ValueError("guide file must be an image path")
+        path = Path(file)
+        if ".." in path.parts or ":" in path.name or "\\" in path.name:
+            raise ValueError("invalid guide file path")
+        result.append((frame, path))
+        previous = frame
+    return result
+
+
 def build_graph(*, first=None, prompt, last=None, width=864, height=480, frames=124, seed=1,
-                mode="FL2VA", sampler=None, steps=None, ref_images=None, ref_videos=None, ref_audios=None):
+                mode="FL2VA", sampler=None, steps=None, ref_images=None, ref_videos=None, ref_audios=None,
+                guides=None):
     """Build an API graph without requiring installed model files. doctor verifies them."""
     config = profile(mode, sampler, steps)
     if not isinstance(prompt, str) or not prompt.strip():
@@ -252,6 +278,7 @@ def build_graph(*, first=None, prompt, last=None, width=864, height=480, frames=
     if type(seed) is not int or not 0 <= seed < 2**64:
         raise ValueError("H3 requires an unsigned 64-bit seed")
     groups = _refs(mode, first, last, ref_images, ref_videos, ref_audios, prompt)
+    anchors = _guides(mode, frames, guides)
     files = [f for f in (first, last) if f is not None] + [f for group in groups for f in group]
     for f in files:
         if not isinstance(f, str) or not f.strip() or Path(f).name != f or '\\' in f or ':' in f or f == '..':
@@ -292,6 +319,16 @@ def build_graph(*, first=None, prompt, last=None, width=864, height=480, frames=
         if last is not None:
             graph["6"] = _node("LoadImage", image=last)
             graph["7"]["inputs"]["last_frame"] = ["6", 0]
+        # Each guide appends a VAE keyframe to the preceding conditioning. Qwen still
+        # receives only the endpoint images. Preserve the original joint AV latent.
+        positive = ["7", 0]
+        for i, (frame, path) in enumerate(anchors):
+            image_id, guide_id = str(20 + 2*i), str(21 + 2*i)
+            graph[image_id] = _node("LoadImage", image=path.name)
+            graph[guide_id] = _node("MiniMaxH3AddGuide", positive=positive, vae=["3", 0],
+                                    latent=["7", 1], image=[image_id, 0], frame_idx=frame)
+            positive = [guide_id, 0]
+        graph["10"]["inputs"]["conditioning"] = positive
     else:
         graph["7"] = _node("MiniMaxH3ReferenceToVideo", **cond, audio_vae=["4", 0], ref_image_size="match")
         _reference_nodes(graph, groups)
@@ -371,12 +408,13 @@ async def _worker(work, check):
         if not (root / "models" / folder / name).samefile(actual):
             raise RuntimeError(f"model search path mismatch: {actual}")
     from PIL import Image, ImageOps
+    guide_files = [g["file"] for g in job.get("guides", [])]
     if check:
-        for name in ("first.png", "last.png"):
+        for name in ("first.png", "last.png", *guide_files):
             with (work / name).open("xb") as image_file:
                 Image.new("RGB", (64, 64)).save(image_file, format="PNG")
     graph = build_graph(**job)
-    for name in [job.get("first"), job.get("last"), *job.get("ref_images", [])]:
+    for name in [job.get("first"), job.get("last"), *guide_files, *job.get("ref_images", [])]:
         if not name:
             continue
         with Image.open(work / name) as image:
@@ -394,7 +432,8 @@ async def _worker(work, check):
         return
     variants = [graph]
     if check and config["mode"] == "FL2VA":
-        variants.append(build_graph(**dict(job, last=None)))
+        variants.append(build_graph(**dict(job, guides=[])))
+        variants.append(build_graph(**dict(job, last=None, guides=[])))
     for variant in variants:
         valid, error, outputs, details = await execution.validate_prompt("tv-anime", variant, None)
         if not valid:
@@ -434,7 +473,9 @@ def _launch(state, work, job, check):
 
 def _check_job(work, config, inputs_only=False):
     if config["mode"] == "FL2VA":
-        return dict(first="first.png", last="last.png", prompt="check", **config)
+        return dict(first="first.png", last="last.png", prompt="check",
+                    guides=[dict(frame=16, file="guide-16.png"), dict(frame=32, file="guide-32.png")],
+                    **config)
     # Real files exercise Comfy's upload widgets. They stay inside the temporary directory.
     for pattern, name in (("color=s=64x64:r=24:d=2", "clip.mp4"),
                           ("anullsrc=r=32000:cl=stereo:d=2", "sound.wav")):
@@ -501,7 +542,8 @@ def check_media(ref_videos, ref_audios, frames):
 
 
 def render(*, first=None, prompt, output, last=None, width=864, height=480, frames=124, seed=1,
-           mode="FL2VA", sampler=None, steps=None, ref_images=None, ref_videos=None, ref_audios=None):
+           mode="FL2VA", sampler=None, steps=None, ref_images=None, ref_videos=None, ref_audios=None,
+           guides=None):
     start = time.monotonic()
     output = Path(output)
     if output.suffix.lower() != ".mp4" or output.exists():
@@ -511,6 +553,10 @@ def render(*, first=None, prompt, output, last=None, width=864, height=480, fram
     job = dict(first="first.png" if first is not None else None, last="last.png" if last is not None else None,
                prompt=prompt, width=width, height=height, frames=frames, seed=seed, **config)
     inputs = {job[k]: path for k, path in (("first", first), ("last", last)) if path is not None}
+    for frame, path in _guides(mode, frames, guides):
+        name = f"guide-{frame}{path.suffix.lower()}"
+        inputs[name] = path
+        job.setdefault("guides", []).append(dict(frame=frame, file=name))
     for key, group in zip(("ref_images", "ref_videos", "ref_audios"), groups):
         names = [f"{key}_{n}{Path(p).suffix.lower()}" for n, p in enumerate(group, start=1)]
         inputs.update(zip(names, group))

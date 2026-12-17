@@ -1,0 +1,119 @@
+{
+  "id": "S03",
+  "parent": "v006",
+  "parent_sha256": "b002ecd978a28bc54cb43254867689f9e4b0e22a960fad3f64b65215ecfacf4b",
+  "parent_input": "6cc3f5ab5993369d8bacc63eca5d81592c65a763ebcb7e1b065b38b4f0cd63ca",
+  "parent_review": {
+    "sha256": "b002ecd978a28bc54cb43254867689f9e4b0e22a960fad3f64b65215ecfacf4b",
+    "watched": true,
+    "listened": true,
+    "verdict": "pass",
+    "checks": {
+      "identity": "深蓝袖和浅色手保持在画面左边。",
+      "line_shadow": "F14、18 边缘微虚，收腕的双排指影消失。",
+      "acting": "蓝夹平递、共持、抽走均成立，抽走时左手略久才跟上。可作对照片。",
+      "contact": "右手先握紧，左手再松指，拇指在白斜纹端部。",
+      "space": "最后一段远景屋檐有轻微变化。",
+      "speech": "没有口型或可辨对白。",
+      "sound": "原声含背景音乐，替换。"
+    },
+    "evidence": [
+      {
+        "frame": 11,
+        "seen": "右画缘刚出现指尖。",
+        "heard": "轻快音乐。"
+      },
+      {
+        "frame": 30,
+        "seen": "握住夹后下方手指张开。",
+        "heard": "旋律和衣声。"
+      },
+      {
+        "frame": 64,
+        "seen": "手腕撤回，指尖上方没有第二排手。",
+        "heard": "轻音乐渐弱。"
+      }
+    ],
+    "repair": "",
+    "use": [
+      2,
+      73
+    ]
+  },
+  "purpose": "alternative",
+  "change": "让收指和抽走部分重叠，用弯曲、回退和落手三个姿势代替手掌的长停。试着让来手更早减速。",
+  "keep": "原机位、单条白斜纹、七个中途姿势、共持后松手和时长。",
+  "changed": {
+    "guides": {
+      "before": [
+        [
+          25,
+          "68459e26e913356689d0c4897863c2704edab9d7e10022b60def9391dd7838ed"
+        ],
+        [
+          32,
+          "a476dc9cae7e1245f9c9c8dfadf575d59779e3db3f1da987ec69a20575e7f39d"
+        ],
+        [
+          39,
+          "d32d1af8709cb25f5ceff265d541ead8361a8fc656f0e2e1ecb6f546b0639dc4"
+        ],
+        [
+          45,
+          "b6de85f05a1c56b4a92d3d135cd07082b8e4c56bd87962750c8bbfd8b2a5badf"
+        ],
+        [
+          50,
+          "bbb87b7b163ed40987ad95f0bbba388d8de30f1cfbfbf4086250286772045b6a"
+        ],
+        [
+          56,
+          "afbded41008cb16568cc1be752f4b26081fdb62b4e61dac9aba5052485f710f3"
+        ],
+        [
+          64,
+          "d5127bc708a542213740ca26b6432659129a51a921bfd112609e92442973655c"
+        ]
+      ],
+      "after": [
+        [
+          24,
+          "68459e26e913356689d0c4897863c2704edab9d7e10022b60def9391dd7838ed"
+        ],
+        [
+          30,
+          "a476dc9cae7e1245f9c9c8dfadf575d59779e3db3f1da987ec69a20575e7f39d"
+        ],
+        [
+          37,
+          "d32d1af8709cb25f5ceff265d541ead8361a8fc656f0e2e1ecb6f546b0639dc4"
+        ],
+        [
+          43,
+          "b6de85f05a1c56b4a92d3d135cd07082b8e4c56bd87962750c8bbfd8b2a5badf"
+        ],
+        [
+          53,
+          "92adeb0c59aa363e5901b4bd40cc39fda2727cfae1fda3b363a1423dcf30c6a3"
+        ],
+        [
+          60,
+          "d5127bc708a542213740ca26b6432659129a51a921bfd112609e92442973655c"
+        ],
+        [
+          66,
+          "bab0e9da261546ef144c04f1500acded5a3db55d5ec21c560bbe6086ee2c658f"
+        ]
+      ]
+    },
+    "prompt": {
+      "before": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 3.04-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Contemporary Japanese hand-drawn 2D TV anime, clean fine tapered outlines, hard-edged shadows and flat cel colors. Continuous single uninterrupted close-up of a handover in real time. The navy-sleeved station attendant on the left smoothly extends a stiff rectangular blue wallet to the right. A cream-sleeved hand reaches in from the right, takes a firm grip on its upper right corner, then draws the wallet away fully off screen to the right. Only after the other hand has the wallet does the navy-sleeved hand release it, briefly trailing the wallet with relaxed open fingers and smoothly withdrawing down and left. Keep the blue wallet rigid and horizontal with a single pale diagonal stripe. Locked-off camera, stationary softly focused railway station background.\noverall_soundscape: A soft brush of fabric, a small leather contact sound as hands meet, then a receding rustle against distant wind.\nnon_diegetic_music: N/A",
+      "after": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 3.04-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Contemporary Japanese hand-drawn 2D TV anime with flat cel colors. Clean fine colored linework, solid opaque colors, hard edged cel shadows. A locked close-up of the exchange of one rigid blue rectangular pass case with a single white diagonal stripe. The left woman's navy uniform sleeve extends to the right to offer the case. A second hand in a cream sleeve smoothly reaches in from screen right, slows down and firmly pinches its top right corner. They briefly hold it together. As the right hand takes it away to the right, the other hand releases the lower corner. Her fingers naturally relax and curl one after another while the case is still moving away. With gentle follow-through her wrist falls in a smooth arc back toward her waist, easing to rest. Consistent sharp hand silhouettes in every drawing. Stationary background, sunny train platform.\noverall_soundscape: A soft brush of fabric, a small leather contact sound as hands meet, then a receding rustle against distant wind.\nnon_diegetic_music: N/A"
+    },
+    "seed": {
+      "before": 1713,
+      "after": 1723
+    }
+  },
+  "input_hash": "4204e06bdb6f0d613471066d95d0695031752d8a1fee01ac660c2bff0b8ce20c"
+}

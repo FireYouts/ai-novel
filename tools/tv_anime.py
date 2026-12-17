@@ -102,11 +102,56 @@ def inputs(s, root=None):
         return asset(root, name) if root is not None else Path(name).name
 
     engine = h3.profile(**s.get("engine", {}))
+    if "guides" in s:
+        guides = s["guides"]
+        require(isinstance(guides, list) and guides and all(
+            isinstance(g, dict) and set(g) == {"frame", "file"} and isinstance(g["file"], str)
+            for g in guides), "中间姿势按顺序填写 frame 和 file")
+        engine["guides"] = [dict(frame=g["frame"], file=resolve(g["file"])) for g in guides]
     for key in GROUPS:
         require(isinstance(s.get(key, []), list), f"{key} 需要文件路径列表")
     return dict(**engine, first=resolve(s["first"]) if "first" in s else None,
                 last=resolve(s["last"]) if "last" in s else None,
                 **{k: [resolve(f) for f in s.get(k, [])] for k in GROUPS})
+
+
+def shot_canvas(board, shot):
+    canvas = shot.get("canvas", board["canvas"])
+    if "canvas" in shot:
+        require(board["schema"] == "tv-cel/2" and "master" in board
+                and isinstance(canvas, list) and len(canvas) == 2
+                and all(type(n) is int and 32 <= n <= 4096 and n % 32 == 0 for n in canvas)
+                and canvas[0] * board["canvas"][1] == canvas[1] * board["canvas"][0],
+                "单镜画幅需要 V2 母版、同一比例和 32 倍数边长")
+    return canvas
+
+
+def check_master(board, ids):
+    master = board["master"]
+    require(isinstance(master, dict) and isinstance(master.get("canvas"), list)
+            and len(master["canvas"]) == 2, "母版需填写宽高")
+    w, h = master["canvas"]
+    x, y = board["canvas"]
+    require(board["schema"] == "tv-cel/2" and
+            all(type(n) is int and 32 <= n <= 4096 and n % 2 == 0 for n in (w, h))
+            and w*y == h*x, "母版需同一比例、偶数边长且不超过 4096")
+    colors = master.get("source_rgb", {})
+    require(isinstance(colors, dict), "模型源片校色需按镜号填写")
+    for sid, matrix in colors.items():
+        require(sid in ids, "校色镜号不在本次剪辑中")
+        cels().color_filter(matrix)
+    areas = master.get("static_areas", {})
+    require(isinstance(areas, dict), "固定背景按镜号列矩形")
+    for sid, rects in areas.items():
+        require(sid in ids and isinstance(rects, list) and rects,
+                "固定背景需要有效镜号与矩形")
+        a, b = next(s["use"] for s in board["shots"] if s["id"] == sid)
+        for rect in rects:
+            require(isinstance(rect, list) and len(rect) in (4, 5) and
+                    (len(rect) == 4 or (type(rect[4]) is int and 0 <= rect[4] < b-a)) and
+                    all(type(n) is int and n % 2 == 0 for n in rect[:4]) and
+                    0 <= rect[0] < rect[2] <= w and 0 <= rect[1] < rect[3] <= h,
+                    "背景区域填母版偶数坐标，可选第 5 项为选段内起帧，均不能越界")
 
 
 def check(board):
@@ -127,7 +172,7 @@ def check(board):
         if v2:
             described(s["engine"], "mode", sid)
         else:
-            require(not any(k in s for k in ("engine", *GROUPS)), "多参和选档须使用 tv-cel/2")
+            require(not any(k in s for k in ("engine", "guides", "canvas", *GROUPS)), "多参和选档须使用 tv-cel/2")
         multi = s.get("engine", {}).get("mode") == "Ref2VA"
         if multi:
             described(s, "subject_definitions summary retention_analysis", sid)
@@ -171,6 +216,7 @@ def check(board):
         require(len(lines) == s["description"].count("<d>") == s["description"].count("</d>"),
                 f"{sid} 请逐句配对 <d> 与 lines")
         if v2:
+            width, height = shot_canvas(board, s)
             h3.build_graph(**inputs(s), prompt=prompt(s), width=width, height=height, frames=n, seed=s["seed"])
         if "correction" in s:
             require(v2, "摄影表需要 V2")
@@ -183,6 +229,8 @@ def check(board):
         described(cue, "speaker text", "后配对白")
         a, b = cue["frames"]
         require(v2 and type(a) is type(b) is int and 0 <= a < b <= total, "后配台词超出成片")
+    if "master" in board:
+        check_master(board, set(shots))
     return shots
 
 
@@ -194,19 +242,21 @@ def prepare(root, board, shot):
     for ref in shot["refs"].values():
         if "file" in ref:
             files[ref["file"]] = digest(asset(root, ref["file"]))
-    for key in ("first", "last"):
-        if key not in shot:
-            continue
-        path = asset(root, shot[key])
+    canvas = shot_canvas(board, shot)
+    pictures = [shot[key] for key in ("first", "last") if key in shot]
+    for picture in pictures + [guide["file"] for guide in shot.get("guides", [])]:
+        path = asset(root, picture)
         with Image.open(path) as im:
-            w, h = board["canvas"]
+            w, h = canvas
             require(im.format == "PNG" and im.mode == "RGB" and im.n_frames == 1,
                     f"{path} 需单张不透明 RGB PNG")
             tolerance = 2 if board.get("schema") == "tv-cel/2" else 1
+            if picture not in pictures:
+                tolerance = 3  # Same rounding as correction cels.
             require(abs(im.width * h / w - im.height) <= tolerance and im.width >= w and im.height >= h,
                     f"{path} 分辨率不足或比例与画布不符，仅允许取整误差 {tolerance} 像素")
             im.load()
-        files[shot[key]] = digest(path)
+        files[picture] = digest(path)
     if shot.get("last"):
         require(files[shot["first"]] != files[shot["last"]], "首尾图相同，请检查尾帧或改用首帧模式")
     if shot.get("engine", {}).get("mode") == "Ref2VA":
@@ -221,7 +271,7 @@ def prepare(root, board, shot):
         h3.check_media(params["ref_videos"], params["ref_audios"], shot["frames"])
     if "correction" in shot:
         files.update(cels().basis(root, board, shot))
-    return dict(style=board["style"], look=board["look"], canvas=board["canvas"],
+    return dict(style=board["style"], look=board["look"], canvas=canvas,
                 shot=shot, prompt=prompt(shot), sha256=files)
 
 
@@ -281,9 +331,10 @@ FILM_CHECKS = "continuity palette rhythm dialogue mix mute audio_only"
 
 def shoot(root, board, shot, *, correction=False):
     # Lock GPU work per scene. Offline exposure work uses its own task lock.
-    if not correction and root.parent.name == SCENE and root.is_relative_to(tasks.ROOT):
+    uses_gpu = not correction or bool(shot.get("correction", {}).get("bridges"))
+    if uses_gpu and root.parent.name == SCENE and root.is_relative_to(tasks.ROOT):
         with tasks.edit_lock(root.parent):
-            return _produce(root, board, shot, correction=False)
+            return _produce(root, board, shot, correction=correction)
     return _produce(root, board, shot, correction=correction)
 
 
@@ -296,7 +347,7 @@ def _produce(root, board, shot, *, correction):
         selected(root, board, pilot)
     path = version(root, f"results/{sid}")
     WRITE(path / "input.json", ready)
-    width, height = board["canvas"]
+    width, height = ready["canvas"]
     movie = path / "take.mp4"
     try:
         if correction:
@@ -305,7 +356,7 @@ def _produce(root, board, shot, *, correction):
             run = h3.render(**inputs(shot, root), prompt=ready["prompt"], output=movie,
                             width=width, height=height, frames=shot["frames"], seed=shot["seed"])
         WRITE(path / "render.json", run)
-        media = probe(movie, board["canvas"], shot["frames"])
+        media = probe(movie, ready["canvas"], shot["frames"])
         require(ready == prepare(root, board, shot), f"{sid} 拍摄中原画发生变化")
     except (OSError, RuntimeError, ValueError, subprocess.CalledProcessError) as exc:
         WRITE(path / "failure.json", dict(type=type(exc).__name__, reason=str(exc)[-1800:]))
@@ -366,27 +417,8 @@ def edl(root, board):
         mix = dict(mix, sha256=digest(file))
     edit = dict(shots=rows, board_hash=signature(board), mix=mix, frames=board["edit_frames"])
     if "master" in board:
-        master = board["master"]
-        w, h = master["canvas"]
-        x, y = board["canvas"]
-        require(board["schema"] == "tv-cel/2" and
-                all(type(n) is int and 32 <= n <= 4096 and n % 2 == 0 for n in (w, h))
-                and w*y == h*x, "母版需同一比例、偶数边长且不超过 4096")
-        corrections = {s["id"] for s in board["shots"] if "correction" in s}
-        for sid, matrix in master.get("source_rgb", {}).items():
-            require(sid in corrections, "只给修正表里的模型源片校色")
-            cels().color_filter(matrix)
-        areas = master.get("static_areas", {})
-        require(isinstance(areas, dict), "固定背景按镜号列矩形")
-        for sid, rects in areas.items():
-            require(sid in {r["id"] for r in rows} and isinstance(rects, list) and rects,
-                    "固定背景需要有效镜号与矩形")
-            for rect in rects:
-                require(isinstance(rect, list) and len(rect) == 4 and
-                        all(type(n) is int and n % 2 == 0 for n in rect) and
-                        0 <= rect[0] < rect[2] <= w and 0 <= rect[1] < rect[3] <= h,
-                        "背景区域按母版像素填左上、右下坐标，均为偶数且不能越界")
-        edit["master"] = master
+        check_master(board, {r["id"] for r in rows})
+        edit["master"] = board["master"]
     return edit
 
 
@@ -404,7 +436,8 @@ def _encode(root, board, edit, work):
     for i, item in enumerate(edit["shots"]):
         file = asset(root, f"results/{item['id']}/{item['version']}/take.mp4")
         shot = board["shots"][i]
-        if master and "correction" in shot:
+        rebuild = "correction" in shot and not shot["correction"].get("bridges")
+        if master and rebuild:
             # Re-expose the selected originals directly at master resolution. Only H3 frames upscale.
             file = work / f"{item['id']}.mp4"
             cels().expose(root, board, shot, file, canvas=canvas, color=master.get("source_rgb", {}).get(item["id"]))
@@ -412,8 +445,14 @@ def _encode(root, board, edit, work):
         a, b = item["use"]
         samples = (b-a)*2000
         scale = f",scale={canvas[0]}:{canvas[1]}:flags=lanczos,setsar=1" if master else ""
-        # Lock only empty space in a fixed composition, using the selected in-point as the plate.
-        for j, (x, y, right, bottom) in enumerate(master.get("static_areas", {}).get(item["id"], [])):
+        # Corrected shots were graded at exposure time, before inserting original drawings.
+        color = master.get("source_rgb", {}).get(item["id"])
+        if color is not None and not rebuild:
+            scale = "," + cels().color_filter(color) + scale + ",format=yuv420p"
+        # Freeze empty space from the first unobstructed frame (relative to the edit in-point).
+        for j, rect in enumerate(master.get("static_areas", {}).get(item["id"], [])):
+            x, y, right, bottom = rect[:4]
+            start = rect[4] if len(rect) == 5 else 0
             prefix = f"area{i}_{j}"
             # Feather inward. Never borrow pixels outside a declared empty area.
             margin = max(1, min(min(canvas)//18, (right-x)//4, (bottom-y)//4))
@@ -421,10 +460,10 @@ def _encode(root, board, edit, work):
             for boundary, gap in ((x, "X"), (y, "Y"), (canvas[0]-right, "W-1-X"), (canvas[1]-bottom, "H-1-Y")):
                 if boundary:
                     distance = f"min({distance},{gap})"
-            scale += (f",split[base{prefix}][ref{prefix}];[ref{prefix}]trim=end_frame=1,"
+            scale += (f",split[base{prefix}][ref{prefix}];[ref{prefix}]trim=start_frame={start}:end_frame={start+1},"
                       f"crop={right-x}:{bottom-y}:{x}:{y},format=yuva420p,"
                       f"geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='255*{distance}/{margin}':i=nearest[still{prefix}];"
-                      f"[base{prefix}][still{prefix}]overlay={x}:{y}:eof_action=repeat")
+                      f"[base{prefix}][still{prefix}]overlay={x}:{y}:eof_action=repeat:enable='gte(n,{start})'")
         filters += [
             f"[{i}:v]trim=start_frame={a}:end_frame={b},setpts=PTS-STARTPTS{scale}[v{i}]",
             f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=start_sample={a*2000}:end_sample={b*2000},"

@@ -92,25 +92,38 @@ def pack(root, target, v, focus=None):
 
 def compare(root, sid, left, right, anchors=None):
     """Align two performances at explicit source frames. Keep the two soundtracks separate."""
-    tv.require(left != right and sid != "film", "比较同一镜的两个不同版本")
+    tv.require(left != right, "请比较两个不同版本")
+    whole = sid == "film" and anchors is None
     rows = [source(root, sid, v) for v in (left, right)]
     points = anchors if anchors is not None else [r[-1][0] for r in rows]
     tv.require(len(points) == 2 and all(type(p) is int and r[-1][0] <= p < r[-1][1]
                                        for p, r in zip(points, rows)), "锚帧必须在各自选段内")
     before = min(p-r[-1][0] for p, r in zip(points, rows))
-    after = min(r[-1][1]-p for p, r in zip(points, rows))
+    after = (max if whole else min)(r[-1][1]-p for p, r in zip(points, rows))
+    width, height = (960, 540) if whole else (640, 360)
+    label = Path("C:/Windows/Fonts/segoeuib.ttf")
+    captions = whole and label.exists()
+    header = 48 if captions else 0
     out = tv.version(root, f"revisions/compare/{sid}")
     filters, sides = [], []
     args = ["ffmpeg", "-v", "error", "-nostdin", "-n"]
     for i, (p, (movie, media, _, review, use)) in enumerate(zip(points, rows)):
-        a, b = p-before, p+after
+        a, b = p-before, min(use[1], p+after)
+        pad = before + after - (b-a)
+        display = f"scale={width}:{height}:force_original_aspect_ratio=decrease,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1"
+        if pad:
+            display += f",tpad=stop={pad}:stop_mode=add:color=0x111B2B"
+        if captions:
+            font = label.as_posix().replace(":", r"\:")
+            display += (f",pad=iw:ih+{header}:0:{header}:0x111B2B,"
+                        f"drawtext=fontfile='{font}':text='{(left, right)[i]}':"
+                        f"fontcolor={'0xEFF4FC' if i == 0 else '0x97E8CF'}:fontsize=24:x=(w-tw)/2:y=12")
         args += ["-i", str(movie)]
         filters.extend([
             f"[{i}:v:0]trim=start_frame={a}:end_frame={b},setpts=PTS-STARTPTS,"
-            f"scale=640:360:force_original_aspect_ratio=decrease,pad=640:360:(ow-iw)/2:(oh-ih)/2,"
-            f"setsar=1[v{i}]",
+            f"{display}[v{i}]",
             f"[{i}:a:0]aresample=48000,atrim=start_sample={a*2000}:end_sample={b*2000},"
-            f"asetpts=PTS-STARTPTS,apad=whole_len={(b-a)*2000},atrim=end_sample={(b-a)*2000}[a{i}]"])
+            f"asetpts=PTS-STARTPTS,apad=whole_len={(b-a)*2000},atrim=end_sample={(before+after)*2000}[a{i}]"])
         sides.append(dict(source=movie.relative_to(root).as_posix(), sha256=media["sha256"],
                           use=use, anchor=p, shown=[a, b], audio_track=i+1,
                           evidence=[e for e in review["evidence"] if a <= e["frame"] < b],
@@ -121,10 +134,11 @@ def compare(root, sid, left, right, anchors=None):
                     "-map", "[a0]", "-map", "[a1]", "-c:v", "libx264", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-metadata:s:a:0", f"title=Left {left}",
                     "-metadata:s:a:1", f"title=Right {right}", str(preview)], check=True)
-    media = tv.probe(preview, [1280, 360], before+after)
+    media = tv.probe(preview, [2*width, height+header], before+after)
     summary = dict(left=sides[0], right=sides[1], media=media, anchor_in_preview=before,
                    alignment="指定动作帧" if anchors is not None else "各自选段开头",
-                   note="仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+                   note=("两版从片头原速播放，先结束的一侧切为空屏和静音。左声轨 1，右声轨 2。" if whole else
+                         "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。"),
                    questions="哪一版先读懂动作？写下前后证据、改善、退步与保留项。两版均可退修。")
     tv.WRITE(out / "compare.json", summary)
     return dict(video=str(preview), report=str(out / "compare.json"), **summary)
@@ -137,6 +151,8 @@ def render_fields(record):
     fields = dict(canvas=record["canvas"], frames=s["frames"], seed=s["seed"],
                   prompt=record["prompt"], **engine)
     if engine["mode"] == "FL2VA":
+        if s.get("guides"):
+            fields["guides"] = [[g["frame"], record["sha256"][g["file"]]] for g in s["guides"]]
         for k in ("first", "last"):
             if s.get(k):
                 fields[k] = record["sha256"][s[k]]
@@ -255,7 +271,7 @@ def main():
         p = commands.add_parser(cmd)
         p.add_argument("task")
         if cmd != "next":
-            p.add_argument("target", help="镜号，pack 也接受 film")
+            p.add_argument("target", help="镜号，pack 和 compare 也接受 film")
             p.add_argument("version")
         if cmd == "pack":
             p.add_argument("--focus", nargs=2, type=int, metavar=("START", "STOP"))

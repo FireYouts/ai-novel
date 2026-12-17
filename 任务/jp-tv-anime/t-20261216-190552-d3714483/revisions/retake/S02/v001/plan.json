@@ -1,0 +1,80 @@
+{
+  "id": "S02",
+  "parent": "v004",
+  "parent_sha256": "bb814f4cfb63df783d3d0a01f80ec0bc0631a0b0699d4e754ddf03574310afc9",
+  "parent_input": "3fde5935b4cbc82c54a088efe930a2ff100aef87838232bafad4cbfaacc5b67c",
+  "parent_review": {
+    "sha256": "bb814f4cfb63df783d3d0a01f80ec0bc0631a0b0699d4e754ddf03574310afc9",
+    "watched": true,
+    "listened": true,
+    "verdict": "pass",
+    "checks": {
+      "identity": "同一发色、两级蓝瞳和浅暖肤，接中景的笑。",
+      "line_shadow": "选段五张清稿，睫毛线和眼光一致，颌影完整。",
+      "acting": "F10 降睑，F13 闭眼点头，F16 睁一线，F19 垂眼定住。",
+      "contact": "手在画外，视线向右下。",
+      "space": "身后柱子在左，远景柔焦。",
+      "speech": "闭口。",
+      "sound": "原片微弱和弦及呼吸，仅对照。"
+    },
+    "evidence": [
+      {
+        "frame": 4,
+        "seen": "仍面向画右。",
+        "heard": "和弦声。"
+      },
+      {
+        "frame": 13,
+        "seen": "闭眼一拍。",
+        "heard": "轻气声。"
+      },
+      {
+        "frame": 19,
+        "seen": "睁眼看票夹。",
+        "heard": "尾音渐弱。"
+      }
+    ],
+    "repair": "用 [0,35)，完整采用清稿以免高光在中间变软。",
+    "use": [
+      0,
+      35
+    ]
+  },
+  "purpose": "alternative",
+  "change": "用三张中间原画引导全程低头和睁眼，按特写提高工作分辨率。",
+  "keep": "首尾原画、种子、姿势、光向、时长及六步档。",
+  "changed": {
+    "canvas": {
+      "before": [
+        1024,
+        576
+      ],
+      "after": [
+        1536,
+        864
+      ]
+    },
+    "guides": {
+      "before": null,
+      "after": [
+        [
+          12,
+          "3275bfda1cf1c1e60d357b1e832895910a2d351e0f12b1b42c2fa941af9c2d6d"
+        ],
+        [
+          18,
+          "3689fa3c4769a9384f29685621ef33760f7c4f7dac9365ce4a8bdd4c7dedc339"
+        ],
+        [
+          25,
+          "2108ce6d6e04bc1a1e5a999e596996ecd3f80083564d7519d81b5c657d12b61e"
+        ]
+      ]
+    },
+    "prompt": {
+      "before": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 2.33-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] A modern Japanese 2D TV anime close-up with clean tapered lines, lustrous two-tone blue irises, a hard-edged single cel shadow and flat cel colors. The adult station attendant is already looking to the right. She recognizes the person, her expression softens into a closed-lip smile. She gently dips her chin, lowering her eyes to the pass below the frame. Chestnut hair tips catch a tiny breeze and settle. Crisp facial lines, warm bright skin tones, very subtle cheek hatching. The camera stays locked. The softly defocused railway station stays still.\noverall_soundscape: A very light breeze in the foliage and a faint rustle of hair.\nnon_diegetic_music: N/A",
+      "after": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 2.33-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Modern Japanese 2D TV anime close-up with fine tapered warm linework, hard-edged cel colors, subtle blush hatching and blue irises shaded deep blue above and turquoise below. A single subtle acting beat. Looking screen right, the young adult station attendant's gentle closed smile deepens. Her gaze drops first. She gives one small fluid nod, briefly closing both eyes together on the way down and reopening them looking at the pass below. Her bobbed hair floats forward with the dip of her chin then settles while her shoulder begins to move to offer the pass. Continuous subtle motion with a fully static camera on the sunny railway platform.\noverall_soundscape: A very light breeze in the foliage and a faint rustle of hair.\nnon_diegetic_music: N/A"
+    }
+  },
+  "input_hash": "74629fd6142e036f9c1dffea4929381feb18c0724ea0c444824b79885261d8ae"
+}

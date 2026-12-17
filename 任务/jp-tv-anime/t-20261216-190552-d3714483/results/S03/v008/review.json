@@ -1,0 +1,37 @@
+{
+  "sha256": "1d73b27ae6cfc45e3a3f02b589655dfb9a98a8a2eee0e695d9f2a4619ce74c6a",
+  "watched": true,
+  "listened": true,
+  "verdict": "repair",
+  "checks": {
+    "identity": "蓝夹和袖子的身份保持。",
+    "line_shadow": "源 F6 画右出现一排虚影，F64 指尖略糊。",
+    "acting": "接近与抽离的时机改善，F4 至 8 区间有明显重影。",
+    "contact": "拇指压住后左侧逐指张开。",
+    "space": "屋檐末段有小变化。",
+    "speech": "没有台词。",
+    "sound": "原声有弦乐和摩擦。"
+  },
+  "evidence": [
+    {
+      "frame": 6,
+      "seen": "刚伸进来的手指双层，背景隐约可见。",
+      "heard": "短促音乐。"
+    },
+    {
+      "frame": 28,
+      "seen": "失主抓住，左边先抬食指。",
+      "heard": "交接轻响。"
+    },
+    {
+      "frame": 64,
+      "seen": "收手时食指的边缘发虚。",
+      "heard": "弦乐延续。"
+    }
+  ],
+  "repair": "取消入框处的推算，缩短相邻估计区间。",
+  "use": [
+    2,
+    73
+  ]
+}
