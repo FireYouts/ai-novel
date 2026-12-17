@@ -1,0 +1,209 @@
+{
+  "text": "天气真好啊，咱们一起去打牌吧。",
+  "reference_sha256": "21f88f3a411cfbef2075ef49c0a87d097b94f1d206bef426ad85cc7e1650a2ee",
+  "window_s": [
+    1.66,
+    6.12
+  ],
+  "external_sha256": "8e542704498a346c32f7497266434f5238ddee10f23af918d652ed41244590ec",
+  "mono": "left",
+  "speaker_model": "3dspeaker_speech_eres2netv2_sv_zh-cn_16k-common.onnx",
+  "order": [
+    "v1",
+    "c3"
+  ],
+  "takes": {
+    "Cosy3": {
+      "file": "originals/Cosy3.wav",
+      "sha256": "9b90bb8e4b116b1ff4e7e6a3a3b599873428abf1ea1a9c15aa30dadc0072e94c",
+      "hz": 24000,
+      "seconds": 2.72,
+      "speech_window_s": [
+        0.033,
+        2.65
+      ],
+      "peak_dbfs": -4.3,
+      "rms_dbfs": -20.38,
+      "saturated_samples": 0,
+      "lufs": -19.55,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.6762,
+      "control": "01_surprise"
+    },
+    "Index25": {
+      "file": "originals/Index25.wav",
+      "sha256": "a494b5752cd1acdffe304b22dbc9616cb441f4067f17aecd3353c8d5ba4efaa2",
+      "hz": 22050,
+      "seconds": 3.251,
+      "speech_window_s": [
+        0.333,
+        2.904
+      ],
+      "peak_dbfs": -2.84,
+      "rms_dbfs": -20.24,
+      "saturated_samples": 0,
+      "lufs": -18.74,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.8031,
+      "control": "01_surprise"
+    },
+    "c1": {
+      "file": "revisions/v2/c1.wav",
+      "sha256": "2188ebf7823a057c93575450803fbba900694f4b58e1a5e61a69b829351d1f3f",
+      "hz": 24000,
+      "seconds": 3.8,
+      "speech_window_s": [
+        0.255,
+        3.636
+      ],
+      "peak_dbfs": -5.39,
+      "rms_dbfs": -23.8,
+      "saturated_samples": 0,
+      "lufs": -21.42,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.7926,
+      "control": "zero_shot"
+    },
+    "c2": {
+      "file": "revisions/v2/c2.wav",
+      "sha256": "5ab35ec5dea422e6611ad2bab4fef23c7eedc62ac92ce9f61af2c68121a91743",
+      "hz": 24000,
+      "seconds": 4.48,
+      "speech_window_s": [
+        0.452,
+        4.362
+      ],
+      "peak_dbfs": -8.07,
+      "rms_dbfs": -24.16,
+      "saturated_samples": 0,
+      "lufs": -22.04,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.8,
+      "control": "zero_shot"
+    },
+    "c3": {
+      "file": "revisions/v2/c3.wav",
+      "sha256": "cb131225e5495a1a2c21b6feaf46a02bfed830a38c13ff82aa9a9e7913cb2ec6",
+      "hz": 24000,
+      "seconds": 4.4,
+      "speech_window_s": [
+        0.464,
+        4.194
+      ],
+      "peak_dbfs": -6.77,
+      "rms_dbfs": -23.92,
+      "saturated_samples": 0,
+      "lufs": -21.66,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.8169,
+      "control": "zero_shot",
+      "skip_preroll_s": 0.57,
+      "gain_db": 1.484,
+      "start_s": 3.503
+    },
+    "c4": {
+      "file": "revisions/v2/c4.wav",
+      "sha256": "1db2a9e3d2cbb53eb30c9d3e378d200e94ab4210bd90184c5d827c899e26a253",
+      "hz": 24000,
+      "seconds": 3.92,
+      "speech_window_s": [
+        0.052,
+        3.771
+      ],
+      "peak_dbfs": -7.0,
+      "rms_dbfs": -23.39,
+      "saturated_samples": 0,
+      "lufs": -21.22,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.8091,
+      "control": "zero_shot"
+    },
+    "c5": {
+      "file": "revisions/v2/c5.wav",
+      "sha256": "f12d905fb0ba2b9f6d9b1bc90ff5658e82ea01865df6d8686cfabf56a28edaa3",
+      "hz": 24000,
+      "seconds": 4.76,
+      "speech_window_s": [
+        0.1,
+        4.621
+      ],
+      "peak_dbfs": -7.51,
+      "rms_dbfs": -24.25,
+      "saturated_samples": 0,
+      "lufs": -22.31,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.7713,
+      "control": "zero_shot"
+    },
+    "v1": {
+      "file": "revisions/v2/v1.wav",
+      "sha256": "f8ca6a6eaf10cfd845f171a14a21638c9bf4beea0343c6e89364e66121a47bbc",
+      "hz": 48000,
+      "seconds": 3.68,
+      "speech_window_s": [
+        0.076,
+        3.633
+      ],
+      "peak_dbfs": -7.39,
+      "rms_dbfs": -24.38,
+      "saturated_samples": 0,
+      "lufs": -22.96,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.8264,
+      "control": "continuation",
+      "skip_preroll_s": 0.63,
+      "gain_db": 2.442,
+      "start_s": 0.0
+    },
+    "v2": {
+      "file": "revisions/v2/v2.wav",
+      "sha256": "dc3bd9aa670f65d4c2d269b4e030b0ec802081f135d0253b2b280a4fb663f804",
+      "hz": 48000,
+      "seconds": 3.36,
+      "speech_window_s": [
+        0.535,
+        3.115
+      ],
+      "peak_dbfs": -6.43,
+      "rms_dbfs": -24.05,
+      "saturated_samples": 0,
+      "lufs": -22.2,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.7937,
+      "control": "continuation"
+    },
+    "v3": {
+      "file": "revisions/v2/v3.wav",
+      "sha256": "35678bbfb23913414a4c3e2c9d20fd75ddd82de079f289b8eda568d95158711e",
+      "hz": 48000,
+      "seconds": 2.88,
+      "speech_window_s": [
+        0.098,
+        2.86
+      ],
+      "peak_dbfs": -7.29,
+      "rms_dbfs": -23.59,
+      "saturated_samples": 0,
+      "lufs": -22.53,
+      "asr": "天气真好啊咱们一起去打牌吧",
+      "matched_text": true,
+      "vs_reference": 0.8278,
+      "control": "continuation"
+    }
+  },
+  "target_lufs": -20.0,
+  "exports": {
+    "c3.wav": "627c05acfca5dad9355e02c55fbf02b244be59683d589408510c2b15144be5de",
+    "compare.wav": "78b3dff4a95e6dfe0fe3f2aff4741f99f53a871aa4c2af36bc0a5091f0dc70e8",
+    "v1.wav": "ca77ca068e70613d9c326a7bdde0228f6559504730e13de259b5457a36b0a9be"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "model": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "revision": "29e01c4e8d000f4bcd70751be16fa94bf3d85a18",
+  "repository": "https://github.com/FunAudioLLM/CosyVoice",
+  "mode": "CosyVoice3.inference_instruct2",
+  "code": "06becc8476ae40d1cb9afe8143e7311e650a301c",
+  "matcha": "dd9105b34bf2be2230f4aa1e4769fb586a3c824e",
+  "weights": {
+    "CosyVoice-BlankEN/model.safetensors": "130282af0dfa9fe5840737cc49a0d339d06075f83c5a315c3372c9a0740d0b96",
+    "campplus.onnx": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+    "flow.pt": "a6fab32a7825e5b0bc855ddd948f8db9370b0a786fbc249caa4595e95b608e4b",
+    "hift.pt": "b279d7641eb97ae55b3b540cfba4f953c26492a2df758328a89a4d007ab87a65",
+    "llm.pt": "69f43bd545131c30e98947fb360ea8b4dc9916d8e83dded7757c7ea4f5a24970",
+    "speech_tokenizer_v3.onnx": "23236a74175dbdda47afc66dbadd5bcb41303c467a57c261cb8539ad9db9208d"
+  },
+  "home": "E:/AI/AnimeVoiceLocal/Cosy3",
+  "executable": "E:\\AI\\AnimeVoiceLocal\\Cosy3\\.venv\\Scripts\\python.exe",
+  "python": "3.10.18",
+  "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "torchaudio": "2.8.0+cu128",
+    "transformers": "4.51.3",
+    "onnxruntime": "1.18.0",
+    "hyperpyyaml": "1.2.3",
+    "soundfile": "0.12.1",
+    "pyworld-prebuilt": "0.3.6.post1",
+    "openai-whisper": "20250625"
+  },
+  "tokenizer_execution": [
+    "CPUExecutionProvider"
+  ],
+  "reference": "speaker.wav",
+  "reference_sha256": "21f88f3a411cfbef2075ef49c0a87d097b94f1d206bef426ad85cc7e1650a2ee",
+  "reference_seconds": 4.46,
+  "text": "天气真好啊，咱们一起去打牌吧。",
+  "options": {
+    "stream": false,
+    "text_frontend": false,
+    "fp16": false,
+    "load_trt": false
+  },
+  "notes": "Local synthesis",
+  "load_seconds": 8.673,
+  "takes": [
+    {
+      "id": "01_surprise",
+      "label": "01_surprise",
+      "instruction": "You are a helpful assistant. 请非常开心地说一句话。<|endofprompt|>",
+      "spoken": "天气真好啊，咱们一起去打牌吧。",
+      "seed": 12041,
+      "speed": 1.0,
+      "file": "Cosy3.wav",
+      "sha256": "9b90bb8e4b116b1ff4e7e6a3a3b599873428abf1ea1a9c15aa30dadc0072e94c",
+      "sample_rate": 24000,
+      "format": "mono float32 WAV",
+      "seconds": 2.72,
+      "peak": 0.60919,
+      "render_seconds": 3.581,
+      "max_allocated_mib": 3349
+    }
+  ],
+  "total_seconds": 12.293
+}
