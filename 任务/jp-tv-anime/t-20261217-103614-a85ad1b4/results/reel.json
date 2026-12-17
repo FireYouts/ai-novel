@@ -1,0 +1,277 @@
+{
+  "order": [
+    "VoxCPM2",
+    "IndexTTS 2.5",
+    "CosyVoice 3"
+  ],
+  "rate": 48000,
+  "matched_lufs": -21.0,
+  "clips": {
+    "ref": {
+      "file": "inputs/reference.wav",
+      "window_48k": [
+        0,
+        192000
+      ],
+      "input_lufs": -22.448,
+      "gain_db": 1.448,
+      "output_lufs": -21.0
+    },
+    "00": {
+      "file": "originals/voxcpm2/01_surprise.wav",
+      "window_48k": [
+        0,
+        192000
+      ],
+      "input_lufs": -17.049,
+      "gain_db": -3.951,
+      "output_lufs": -21.0
+    },
+    "01": {
+      "file": "originals/voxcpm2/02_hurt.wav",
+      "window_48k": [
+        0,
+        244708
+      ],
+      "input_lufs": -18.714,
+      "gain_db": -2.286,
+      "output_lufs": -21.0
+    },
+    "02": {
+      "file": "originals/voxcpm2/03_tears.wav",
+      "window_48k": [
+        0,
+        212667
+      ],
+      "input_lufs": -21.028,
+      "gain_db": 0.028,
+      "output_lufs": -21.0
+    },
+    "03": {
+      "file": "originals/voxcpm2/04_anger.wav",
+      "window_48k": [
+        0,
+        109911
+      ],
+      "input_lufs": -15.059,
+      "gain_db": -5.941,
+      "output_lufs": -21.0
+    },
+    "04": {
+      "file": "originals/voxcpm2/05_whisper.wav",
+      "window_48k": [
+        0,
+        238080
+      ],
+      "input_lufs": -21.449,
+      "gain_db": 0.449,
+      "output_lufs": -21.0
+    },
+    "10": {
+      "file": "originals/index25/01_surprise.wav",
+      "window_48k": [
+        8088,
+        153591
+      ],
+      "input_lufs": -18.479,
+      "gain_db": -2.521,
+      "output_lufs": -21.0
+    },
+    "11": {
+      "file": "originals/index25/02_hurt.wav",
+      "window_48k": [
+        8743,
+        218148
+      ],
+      "input_lufs": -20.894,
+      "gain_db": -0.106,
+      "output_lufs": -21.0
+    },
+    "12": {
+      "file": "originals/index25/03_tears.wav",
+      "window_48k": [
+        13576,
+        211562
+      ],
+      "input_lufs": -20.998,
+      "gain_db": -0.002,
+      "output_lufs": -21.0
+    },
+    "13": {
+      "file": "originals/index25/04_anger.wav",
+      "window_48k": [
+        6977,
+        110382
+      ],
+      "input_lufs": -16.988,
+      "gain_db": -4.012,
+      "output_lufs": -21.0
+    },
+    "14": {
+      "file": "originals/index25/05_whisper.wav",
+      "window_48k": [
+        0,
+        145450
+      ],
+      "input_lufs": -20.854,
+      "gain_db": -0.146,
+      "output_lufs": -21.0
+    },
+    "20": {
+      "file": "originals/cosy3/01_surprise.wav",
+      "window_48k": [
+        0,
+        157440
+      ],
+      "input_lufs": -19.768,
+      "gain_db": -1.232,
+      "output_lufs": -21.0
+    },
+    "21": {
+      "file": "originals/cosy3/02_hurt.wav",
+      "window_48k": [
+        0,
+        240960
+      ],
+      "input_lufs": -20.575,
+      "gain_db": -0.425,
+      "output_lufs": -21.0
+    },
+    "22": {
+      "file": "originals/cosy3/03_tears.wav",
+      "window_48k": [
+        0,
+        193566
+      ],
+      "input_lufs": -20.877,
+      "gain_db": -0.123,
+      "output_lufs": -21.0
+    },
+    "23": {
+      "file": "originals/cosy3/04_anger.wav",
+      "window_48k": [
+        0,
+        125760
+      ],
+      "input_lufs": -18.974,
+      "gain_db": -2.026,
+      "output_lufs": -21.0
+    },
+    "24": {
+      "file": "originals/cosy3/05_whisper.wav",
+      "window_48k": [
+        0,
+        226377
+      ],
+      "input_lufs": -26.158,
+      "gain_db": 5.158,
+      "output_lufs": -21.0
+    }
+  },
+  "chapter_seconds": [
+    {
+      "id": "ref",
+      "seconds": 0.15
+    },
+    {
+      "id": "00",
+      "model": "voxcpm2",
+      "mood": "惊喜",
+      "seconds": 5.4
+    },
+    {
+      "id": "10",
+      "model": "index25",
+      "mood": "惊喜",
+      "seconds": 9.94
+    },
+    {
+      "id": "20",
+      "model": "cosy3",
+      "mood": "惊喜",
+      "seconds": 13.511
+    },
+    {
+      "id": "01",
+      "model": "voxcpm2",
+      "mood": "委屈",
+      "seconds": 18.041
+    },
+    {
+      "id": "11",
+      "model": "index25",
+      "mood": "委屈",
+      "seconds": 23.679
+    },
+    {
+      "id": "21",
+      "model": "cosy3",
+      "mood": "委屈",
+      "seconds": 28.582
+    },
+    {
+      "id": "02",
+      "model": "voxcpm2",
+      "mood": "克制哭腔",
+      "seconds": 34.852
+    },
+    {
+      "id": "12",
+      "model": "index25",
+      "mood": "克制哭腔",
+      "seconds": 39.823
+    },
+    {
+      "id": "22",
+      "model": "cosy3",
+      "mood": "克制哭腔",
+      "seconds": 44.487
+    },
+    {
+      "id": "03",
+      "model": "voxcpm2",
+      "mood": "愤怒爆发",
+      "seconds": 49.77
+    },
+    {
+      "id": "13",
+      "model": "index25",
+      "mood": "愤怒爆发",
+      "seconds": 52.6
+    },
+    {
+      "id": "23",
+      "model": "cosy3",
+      "mood": "愤怒爆发",
+      "seconds": 55.294
+    },
+    {
+      "id": "04",
+      "model": "voxcpm2",
+      "mood": "轻声耳语",
+      "seconds": 59.164
+    },
+    {
+      "id": "14",
+      "model": "index25",
+      "mood": "轻声耳语",
+      "seconds": 64.664
+    },
+    {
+      "id": "24",
+      "model": "cosy3",
+      "mood": "轻声耳语",
+      "seconds": 68.234
+    }
+  ],
+  "seconds": 73.2,
+  "file_hashes": {
+    "01_surprise.wav": "b1ea523ffea06344a6d32313736fe8ec244ccd402a8784fcb672c01fcf574e7f",
+    "02_hurt.wav": "ef44fa1f685e181d034f00c96271a4b65204897a33966d51ff4aa9dbfebd4abc",
+    "03_tears.wav": "b4de6ba186d1c38d3b834e3a68a2f21718309cb2ebc3f8cffd564bdd7af38a91",
+    "04_anger.wav": "17b2100c3b21c631d22eb8f7d6beea5b32595bd517575dfb295be708830d3424",
+    "05_whisper.wav": "cf871cb434a3b4f1d89c248a12c803b77ed349c33626880c21b435ceaba40ff4",
+    "comparison.mp3": "85ef54292f6e917e9a849baeae26e5b2b324703fa382a910a4fba8a0827d2165",
+    "listen.html": "49279ee1fcec82fff57286bb6c75df289b4ab1df2b59a45e5125d9d72192ee4e"
+  }
+}

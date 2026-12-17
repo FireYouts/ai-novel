@@ -1,0 +1,215 @@
+{
+  "model": "IndexTTS 2.5",
+  "entry": "indextts.infer_v2_5.IndexTTS2",
+  "source": {
+    "tag": "v2.5.0",
+    "commit": "39207d91c30899cad1e7c1b9eb678c241f678e55",
+    "url": "https://codeload.github.com/index-tts/index-tts/zip/39207d91c30899cad1e7c1b9eb678c241f678e55",
+    "zip_sha256": "1b522c66d3834681d9b7b9f65aeed3e34d85316a38e7733a05f9a7815be59069"
+  },
+  "source_url": "https://github.com/index-tts/index-tts/tree/v2.5.0",
+  "entry_sha256": "333c0c1a140206e18a7bfe286efd9979571e6dc1370a8b2f4a18eef7619ac5d5",
+  "config_version": "2.5",
+  "weights_url": "https://huggingface.co/IndexTeam/IndexTTS-2.5/tree/c39ce5ba981572cb187443877ff559dfb246ce63",
+  "official_sha256": {
+    "codec.pth": "d15cbed16a40f478438c961fb043f68dfa6353bf56c966761315db3433e9722c",
+    "feat1.pt": "f219cb447d80216ba615666da2ff8d63ac544eee26657f3a7b278692bf7a67c4",
+    "feat2.pt": "9c4292e96dee535aea9a6206e9a0c856dd578dde9212acdb16dd3ada4d12bf80",
+    "gpt.pth": "43a8f4c30eccdf201958d3b9713511482c19d56dc20b0b1c4ee1e6b080b19d85",
+    "s2mel.pth": "9b1b0003fc189c94cc349758d7ebc25f903b7eb2de4602879959cc64ce816456",
+    "wav2vec2bert_stats.pt": "c9c176c2b8850ab2e3ba828bbfa969deaf4566ce55db5f2687b8430b87526ad2"
+  },
+  "auxiliary": {
+    "checkpoints\\hf_cache\\w2v-bert-2.0\\config.json": {
+      "source": "models--facebook--w2v-bert-2.0\\snapshots\\da985ba0987f70aaeb84a80f2851cfac8c697a7b\\config.json",
+      "sha256": "f5572bd5998b68182e9c328a43127ed21fed687f6910497136b91a4e3b0e3675"
+    },
+    "checkpoints\\hf_cache\\w2v-bert-2.0\\model.safetensors": {
+      "source": "models--facebook--w2v-bert-2.0\\snapshots\\da985ba0987f70aaeb84a80f2851cfac8c697a7b\\model.safetensors",
+      "sha256": "eb890c9660ed6e3414b6812e27257b8ce5454365d5490d3ad581ea60b93be043"
+    },
+    "checkpoints\\hf_cache\\w2v-bert-2.0\\preprocessor_config.json": {
+      "source": "models--facebook--w2v-bert-2.0\\snapshots\\da985ba0987f70aaeb84a80f2851cfac8c697a7b\\preprocessor_config.json",
+      "sha256": "8e6281aad64f97e40534135a59dcc5d33571efae376f2a25adf5551951897ab4"
+    },
+    "checkpoints\\hf_cache\\bigvgan\\bigvgan_generator.pt": {
+      "source": "models--nvidia--bigvgan_v2_22khz_80band_256x\\snapshots\\633ff708ed5b74903e86ff1298cf4a98e921c513\\bigvgan_generator.pt",
+      "sha256": "e95ba25972d3de0628d99cd156e9315a9c018899bf739988959ebe3544080ced"
+    },
+    "checkpoints\\hf_cache\\bigvgan\\config.json": {
+      "source": "models--nvidia--bigvgan_v2_22khz_80band_256x\\snapshots\\633ff708ed5b74903e86ff1298cf4a98e921c513\\config.json",
+      "sha256": "88a1f47acf747db0b21e97a389d838566147f7a5464583ff5c8d819d870f03ee"
+    },
+    "checkpoints\\hf_cache\\campplus_cn_common.bin": {
+      "source": "models--funasr--campplus\\snapshots\\e4b6ede7ce16997aff4ae69fbca1f0175e2afede\\campplus_cn_common.bin",
+      "sha256": "3388cf5fd3493c9ac9c69851d8e7a8badcfb4f3dc631020c4961371646d5ada8"
+    }
+  },
+  "device": "cuda:0",
+  "python": "3.10.18 (main, Oct  7 2025, 15:29:27) [MSC v.1944 64 bit (AMD64)]",
+  "dependencies": "E:\\Tool\\index-tts-windows\\.venv\\Lib\\site-packages",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.52.1",
+  "numpy": "1.26.2",
+  "reference": "《风从海上来》S02 的原片普通话女声干轨，裁去片头、片尾静音。项目合成角色声。",
+  "reference_sha256": "54effc35b7d6b16d83f4e356cfb8eb12048390b260d8e9ed7c61497f00f7fa29",
+  "text": "你来啦。我还以为，你不来了。",
+  "offline": true,
+  "axes": [
+    "高兴",
+    "愤怒",
+    "悲伤",
+    "害怕",
+    "厌恶",
+    "忧郁",
+    "惊讶",
+    "平静"
+  ],
+  "emo_alpha": 1.0,
+  "use_random": false,
+  "use_emo_text": false,
+  "emo_audio_prompt": null,
+  "method": "同一角色参考音和种子。方向用来手动选定八维向量、标点及 duration_factor，不作为口播文字。保留模型原始 PCM，不做增益或变调。",
+  "samples": [
+    {
+      "id": "01_surprise",
+      "label": "惊喜",
+      "direction": "没想到等的人真的来了，开口明亮惊喜，带一点笑意，最后松一口气。",
+      "spoken_text": "你来啦！我还以为，你不来了。",
+      "emo_vector": [
+        0.46,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.34,
+        0
+      ],
+      "duration_factor": 0.96,
+      "note": "高兴和惊讶混合",
+      "seed": 20261217,
+      "file": "originals/index25/01_surprise.wav",
+      "seconds": 3.3669,
+      "sample_rate": 22050,
+      "n_samples": 74240,
+      "peak": 0.64651,
+      "rms_dbfs": -19.85,
+      "elapsed_sec": 7.594,
+      "sha256": "164f40d098de30900086d73223e765957b57eac90380266dcfe645331b6fa073"
+    },
+    {
+      "id": "02_hurt",
+      "label": "委屈",
+      "direction": "等了很久，有点委屈，声音低下来，想埋怨又舍不得，尾音轻。",
+      "spoken_text": "你来啦……我还以为，你不来了。",
+      "emo_vector": [
+        0,
+        0,
+        0.18,
+        0,
+        0,
+        0.5,
+        0,
+        0.06
+      ],
+      "duration_factor": 1.04,
+      "note": "忧郁为主，带少量悲伤",
+      "seed": 20261217,
+      "file": "originals/index25/02_hurt.wav",
+      "seconds": 4.7253,
+      "sample_rate": 22050,
+      "n_samples": 104192,
+      "peak": 0.57712,
+      "rms_dbfs": -23.24,
+      "elapsed_sec": 2.64,
+      "sha256": "20716ecebdf2e5f98a50a4095dfc9be09ea9df3ec867c2f91215249db9195118"
+    },
+    {
+      "id": "03_tears",
+      "label": "克制哭腔",
+      "direction": "含着眼泪强忍着不哭，声音微微发颤，中间换一口气再轻声说完。",
+      "spoken_text": "你来啦……我还以为……你不来了。",
+      "emo_vector": [
+        0,
+        0,
+        0.63,
+        0.12,
+        0,
+        0.05,
+        0,
+        0
+      ],
+      "duration_factor": 1.08,
+      "note": "近似哭腔，不能指定颤音或换气",
+      "seed": 20261217,
+      "file": "originals/index25/03_tears.wav",
+      "seconds": 4.6556,
+      "sample_rate": 22050,
+      "n_samples": 102656,
+      "peak": 0.64084,
+      "rms_dbfs": -22.46,
+      "elapsed_sec": 2.86,
+      "sha256": "6ed445f3001b240663233484c65bdb96280d54886e3370295eff12d270c0d066"
+    },
+    {
+      "id": "04_anger",
+      "label": "愤怒爆发",
+      "direction": "压了很久的怒气突然爆发，像是当面质问，后半句重读，短促有力。",
+      "spoken_text": "你来啦？！我还以为，你不来了！",
+      "emo_vector": [
+        0,
+        0.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "duration_factor": 0.91,
+      "note": "愤怒，略加快语速",
+      "seed": 20261217,
+      "file": "originals/index25/04_anger.wav",
+      "seconds": 2.4265,
+      "sample_rate": 22050,
+      "n_samples": 53504,
+      "peak": 0.74332,
+      "rms_dbfs": -17.69,
+      "elapsed_sec": 1.734,
+      "sha256": "20347028596c8639d5151ff760f2f0b5fc0bd4423af6404a8a88e528575ec7f6"
+    },
+    {
+      "id": "05_whisper",
+      "label": "轻声耳语",
+      "direction": "贴近对方，用很轻的气声耳语，语速偏慢，字仍然清楚。",
+      "spoken_text": "你来啦……我还以为，你不来了。",
+      "emo_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.09,
+        0,
+        0.68
+      ],
+      "duration_factor": 1.12,
+      "note": "用平静和慢速近似轻声，无气声或耳语控制项",
+      "seed": 20261217,
+      "file": "originals/index25/05_whisper.wav",
+      "seconds": 3.0302,
+      "sample_rate": 22050,
+      "n_samples": 66816,
+      "peak": 0.47681,
+      "rms_dbfs": -21.22,
+      "elapsed_sec": 1.688,
+      "sha256": "dac5cba456a69f90378c3a6e344dbb47881f496eab6d91112c15cbf45611b549"
+    }
+  ],
+  "copyright": "bilibili IndexTTS2",
+  "license_url": "https://github.com/index-tts/index-tts/blob/v2.5.0/LICENSE_ZH.txt",
+  "distribution_notice": "该衍生品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不背书、不担保、不承担责任",
+  "license_zh": "bilibili模型使用许可协议\n\n若您点击同意《bilibili模型使用许可协议》（“本协议”），或使用我方模型或衍生品的任何部分或元素，即视为您已确认并接受本协议内容，本协议立即生效。若您不同意本协议，应立即停止使用并删除模型及衍生品。\n\n1.定义\n1.1 本协议：指《bilibili 模型使用许可协议》，包括本协议所规定的所有条款和条件。\n1.2 我方：指bilibili即模型的原始权利人。\n1.3 您：指行使本许可协议授予的权利和/或使用“模型”的自然人或法人实体。\n1.4 模型：指名为“bilibili indextts2”的AI模型，包括模型权重、最终代码等组件，具体范围以我方在https://github.com/index-tts/index-tts发布的组件为限。\n1.5 衍生品：指模型的衍生品，包括但不限于：（i）对模型、模型输出及其衍生品的修改；（ii）基于模型、模型输出及其衍生品的创作；（iii）对模型、模型输出及其衍生品再训练、微调、量化、LoRA、参数高效微调、以任何增量权重或合并的检查点等方式创建的任何模型。\n1.6 使用：指通过下载、复制、训练、修改、创作衍生品、分发、发布、运行、微调、公开展示、传播或以其他方式利用本模型或其衍生品的行为。\n\n2. 许可范围和限制\n2.1 根据本协议的条款与条件，基于对模型或其衍生品中包含的我方拥有的任何知识产权和其他权利，我方特此授予您一项全球范围、非独占、不可转让、免费的使用许可。\n2.2若您拟使用或者已使用我方模型或其衍生品，如果您或者您的关联方提供的产品或服务在前一自然月的月活跃用户数超过1亿，或者如果您或者您的关联方在上一自然年的年收入超过1亿人民币的，您必须向我方申请该模型或其衍生品的商业许可，我方可自行决定是否授予您该许可。您无权行使本协议项下的任何权利，除非我方另行明确授予您该等许可。\n2.3 本协议作为我方享有知识产权和其他权利的模型的开源许可协议，仅约束您对我方模型的使用行为，并不限制我方对该模型享有的任何权利。\n\n3. 免责声明与风险约定\n3.1 模型及其任何输出均“按原样”提供，我方及其关联方不提供任何形式的明示或暗示的保证，包括但不限于适销性、特定用途适用性、不侵权、没有错误或疏漏、持续性、准确性、可靠性、稳定性的保证。您需自行负责判断使用或再分发本作品的适当性，并承担行使本许可证所授予权限相关的所有风险。\n3.2 您因使用模型或利用其输出内容而产生的任何侵权、违法、违约、赔偿、罚款、监管调查或其他法律责任（包括但不限于侵犯第三方专利、版权、商标、商业秘密、人格权、数据保护权等），均由您独自承担。我方不承担任何连带责任、补充责任或垫付责任。\n3.3 在任何情况下，我方对因使用本模型而产生的任何直接、间接、附带、特殊、惩罚性或后果性损失（包括但不限于数据丢失、业务中断、利润损失等）不承担责任，即使我方已被告知该等损失的可能性。\n3.4 对您和下游用户的其他约束\na)您应确保下游用户在使用您发布的本模型或您基于本模型开发的衍生品时，同样遵守本协议的相关规定，并通过合适的协议或条款对下游用户进行约束。若下游用户违反本协议规定，您需承担相应责任。\nb)您需在您使用的本模型或您基于本模型开发的衍生品的所有副本中保留原始版权声明及本使用许可协议。\nc）您不得使用bilibili indextts2或其衍生品来改进任何AI模型（bilibili indextts2或其衍生品、非商业用途的AI模型除外）。\n\n4. 合规义务\n4.1使用限制\na) 若您发布模型的衍生品，必须在发布页面或附随文档中清晰声明“该衍生品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不背书、不担保、不承担责任”。\nb) 若您使用模型或模型衍生品的过程中引入任何第三方数据或权重，您须自行取得合法授权并承担全部合规责任。\nc) 不得将模型及模型衍生品用于违反输出地/使用地法律或监管要求的用途（包括但不限于生成虚假信息、歧视性内容、侵犯隐私等）。\nd) 若模型或模型衍生品具备生成内容功能，您须确保其输出内容不违反输出地/使用地法律或监管要求的用途（包括但不限于生成虚假信息、歧视性内容、侵犯隐私等）。\n4.2 禁止高风险场景\n您须自行确保不在医疗诊断、自动驾驶、军事、关键基础设施控制、大规模生物识别监控、自动化决策（如信贷、就业评估）等高风险场景直接部署本模型及其衍生品。若您坚持部署，应自行完成符合适用法规（包括 GDPR、CCPA、HIPAA、出口管制、AI 特定法规等）的全部合规要求，我方对因此产生的任何后果概不负责。\n4.3 侵权责任\n如第三方就您开发的模型衍生品或您使用模型或其衍生品等行为主张权利，您应独立承担全部责任。若因您的行为导致我方遭受任何第三方索赔、行政处罚或其他损失，您应负责赔偿我方因此遭受的全部损失，包括但不限于律师费、诉讼费、赔偿金、罚款等，并采取一切必要措施消除对我方的负面影响。\n\n5. 保留权利\n5.1我方保留在您违反协议的情况下撤销本协议对您授权之权利。协议撤销后，您必须立即删除并停止使用材料。在本协议终止后，本协议第3条、第6条仍然有效。\n5.2 本许可证不授予使用我方的商号、商标、服务标记或产品名称的权限，除非在合理且惯例性地描述模型或衍生品的来源，例如本许可证3.4的规定，以及复制 NOTICE 文件内容时需要使用。\n5.3 若您或您的关联方对我方或我方任何关联实体提起诉讼或其他程序（包括诉讼中的交叉索赔或反诉），主张模型或其任何输出结果或其任何部分侵犯了您拥有或可许可的知识产权或其他权利，则本协议授予您的所有许可自该诉讼或程序提起之日起终止。\n\n6. 法律适用与争议解决\n6.1 本协议适用中华人民共和国法律法规。\n6.2 在本协议履行中，若发生争议，双方应本着友好协商的原则解决问题；如协商不成，双方均应将争议提交至上海仲裁委员会根据其仲裁规则进行仲裁，仲裁是一裁终局的，对双方均有约束力。由仲裁败诉方承担本次仲裁产生的公证调查费、仲裁费、律师费、差旅费等实际产生费用。\n\n7. 可分割性\n若本协议任何条款被认定为无效或不可执行，不影响其余条款之效力；无效部分应在法律允许的最大范围内按最接近原意的有效条款替代。\n\n8. 协议版本更新\n我方可发布新版 AI模型使用许可协议。新版仅适用于发布后新产生的使用行为，若您已按旧版获取模型，新版协议并无溯及力，但鼓励您主动更新。\n\n",
+  "license_model": "bilibili Model Use License Agreement\n\nBy clicking “I agree” to this bilibili Model Use License Agreement (“this Agreement”) , or by otherwise using any portion or element of the Model or any Derivative Work, you will be deemed to have recognized and accepted the content of this Agreement, which is effective immediately. If you do not agree to this Agreement, you must immediately cease all use and permanently delete the Model and any Derivative Works.\n\n1. Definitions\n1.1 “This Agreement”: means the bilibili Model Use License Agreement, including all of its terms and conditions.\n1.2 “We”, “us”, or “our”: means bilibili , the original right-holder of the Model.\n1.3 “You”: means any natural person or legal entity exercising rights granted by this Agreement and/or using the Model for any purpose and in any field of use.\n1.4 “Model”: means the artificial-intelligence model named “bilibili indextts2”, including but not limited to model weights and final code, in each case only to the extent that such components are published by us at https://github.com/index-tts/index-tts.\n1.5 “Derivative Work”: means any derivative of the Model, including without limitation:\n (i) any modification of the Model, model outputs, or their derivatives;\n (ii) any work based on the Model, model outputs, or their derivatives; \n (iii) any other machine learning model which is created by re-training, fine-tuning, quantizing, LoRA, parameter-efficient fine-tuning, or any other method involving incremental weights or merged checkpoints, in each case based on the Model, model outputs, or their derivatives.\n1.6 “Use”: means downloading, copying, training, modifying, creating Derivative Works, distributing, publishing, running, fine-tuning, publicly displaying, communicating to the public, or otherwise exploiting the Model or any Derivative Work.\n\n2. Scope of License and Restrictions\n2.1 Subject to the terms and conditions of this Agreement, we grant you a worldwide, non-exclusive, non-transferable, royalty-free limited license to Use the Model or any Derivative Work based on the intellectual properties or other rights owned by Us embodied in the Model or any Derivative Work.\n2.2 If You intend to Use, or have already Used, the Model or any Derivative Work, and either (i) your or any of your Affiliates’ products or services had more than 100 million monthly active users in the immediately preceding calendar month, or (ii) your or any of your Affiliates’ annual revenue in the immediately preceding calendar year exceeded RMB 1 billion, You must request a separated license from us, which We may grant to You in our sole discretion. You are not authorized to exercise any of the rights under this Agreement unless and until We have expressly granted You such rights in writing.\n2.3 This Agreement is an open-source license for the Model in which we possess intellectual properties and other rights. It governs your Use of the Model only and does not limit any rights that we have regarding the Model.\n\n3. Disclaimer and Risk Allocation\n3.1 The Model and any outputs generated thereby are provided “AS IS,” without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, non-infringement, absence of errors or omissions, continuity, accuracy, reliability, or stability. You are solely responsible for determining the appropriateness of using or redistributing the Model and assume all risks associated with exercising any rights granted under this Agreement.\n3.2 You shall bear sole responsibility for any infringement, illegality, breach of contract, damages, fines, regulatory investigations, or other liabilities (including, without limitation, infringement of third-party patents, copyrights, trademarks, trade secrets, personality rights, data-protection rights, or any other rights) arising out of or related to your Use of the Model or any outputs generated thereby. We assume no joint, several, supplementary, or advance payment liability.\n3.3 Under no circumstances shall we be liable to you or any third party for any direct, indirect, incidental, special, punitive, or consequential damages (including, without limitation, loss of data, business interruption, or loss of profits) arising out of or related to the Use of the Model, even if we have been advised of the possibility of such damages.\n3.4 Additional Obligations for You and Downstream Recipients\na) You must ensure that any downstream recipient of the Model or any Derivative Work that you distribute complies with this Agreement, and you must impose appropriate contractual terms on such downstream recipients. If any downstream recipient breaches this Agreement, you shall be responsible for the consequences thereof.\nb) You must retain all original copyright notices and a copy of this Agreement in every copy of the Model or any Derivative Work that you Use.\nc) You may not Use the bilibili indextts2 or any Derivative Work to improve any AI model, except for the bilibili indextts2 itself, its Derivative Works，or non-commercial AI models.\n\n4. Compliance Obligations\n4.1 Usage Restrictions\na) If you distribute a Derivative Work, you must clearly state in the distribution page or accompanying documentation: “Any modifications made to the original model in this Derivative Work are not endorsed, warranted, or guaranteed by the original right-holder of the original model, and the original right-holder disclaims all liability related to this Derivative Work.”\nb) If your Use of the Model or any Derivative Work incorporates any third-party data or weights, you must obtain all necessary authorizations on your own and bear full responsibility for compliance.\nc) You may not Use the Model or any Derivative Work for any purpose that violates the laws or regulatory requirements of the jurisdiction where the outputs and/or the Model are generated or used (including, without limitation, generating false information, discriminatory content, or content that infringes privacy).\nd) If the Model or any Derivative Work is capable of generating content, you must ensure that such content does not violate the laws or regulatory requirements of the applicable jurisdiction (including, without limitation, generating false information, discriminatory content, or content that infringes privacy).\n4.2 Prohibited High-Risk Use\nYou must ensure that the Model and any Derivative Work are not deployed, directly or indirectly, in high-risk scenarios such as medical diagnosis, autonomous driving, military applications, critical-infrastructure control, large-scale biometric surveillance, or automated decision-making (e.g., credit or employment evaluations). If you insist on such deployment, you must independently complete all compliance obligations under applicable laws and regulations (including but not limited to GDPR, CCPA, HIPAA, export-control laws, and AI-specific regulations), and we shall bear no liability for any consequences arising therefrom.\n4.3 Infringement Liability\nShould any third party raise claims against you with respect to any Derivative Work you develop or your Use of the Model or any Derivative Work, you shall bear full and independent responsibility for defending against and resolving such claims. If your actions cause us to incur any third-party claims, administrative penalties, or other losses, you shall indemnify us for all losses we thereby suffer, including but not limited to attorney fees, litigation costs, damages, and fines, and shall take all necessary measures to eliminate any adverse impact on us.\n\n5. Reserved Rights\n5.1 We reserve the right to revoke the license granted to you under this Agreement in the event of your breach. Upon revocation, you must immediately cease all Use and permanently delete all copies of the Model and any Derivative Work. Sections 3 and 6 of this Agreement shall survive termination of this Agreement under this circumstance.\n5.2 Nothing in this Agreement grants you any right to use our trade names, trademarks, service marks, or product names, except as reasonably and customarily required to describe the origin of the Model or any Derivative Work—such as reproducing the content of a NOTICE file under Section 3.4 of this Agreement.\n5.3 If you or any of your Affiliates institutes or participates in any legal proceeding (including any cross-claim or counterclaim in a lawsuit) against us or any of our Affiliates, alleging that the Model or any output or any portion thereof infringes any intellectual property or other rights that you own or control, all licenses granted to you under this Agreement shall terminate automatically as of the date such proceeding is filed.\n\n6. Governing Law and Dispute Resolution\n6.1 This Agreement shall be governed by and construed in accordance with the laws of the People’s Republic of China.\n6.2 In the event of any dispute arising out of or in connection with this Agreement, the parties shall first attempt to resolve such dispute through friendly negotiation. If negotiation fails, the dispute shall be submitted to the Shanghai Arbitration Commission for arbitration in accordance with its then-effective arbitration rules. The arbitration award shall be final and binding on both parties. The prevailing party shall be entitled to recover reasonable costs, including notarization and investigation fees, arbitration costs, attorneys’ fees, and travel expenses.\n\n7. Severability\nIf any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect. The invalid or unenforceable provision shall be replaced with a valid and enforceable provision that, to the maximum extent permitted by law, most closely reflects the original intent of the invalid or unenforceable provision.\n\n8. Version Updates\nWe may release new versions of the AI Model Use License Agreement. Any new version will apply only to Uses occurring after the date of its release. If you obtained the Model under an earlier version, the new version will not have retroactive effect; nevertheless, you are encouraged to adopt the new version voluntarily.\n\n9. Language Version\nIn the event of any discrepancy or conflict between the English-language version set forth above and the Chinese-language version of this bilibili Model Use License Agreement, the Chinese-language version shall prevail for all purposes and shall govern the rights and obligations of the parties."
+}

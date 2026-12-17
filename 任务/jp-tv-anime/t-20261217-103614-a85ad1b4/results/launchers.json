@@ -1,0 +1,41 @@
+{
+  "test": "single-line invocation via speak.cmd vs original 02_hurt",
+  "reference_sha256": "54effc35b7d6b16d83f4e356cfb8eb12048390b260d8e9ed7c61497f00f7fa29",
+  "mood": "02_hurt",
+  "text": "你来啦……我还以为，你不来了。",
+  "results": {
+    "VoxCPM2": {
+      "same_pcm": false,
+      "original_sha256": "3f1adeb1c6d2b48e6e5040946622afd8c9c6d1ef23b5a427b8556e9a1185bb97",
+      "replay_sha256": "2ca3bac9041a5029dc15bb651e1bb6bd8a1823a44f2c4e231f39982b1ae791f8",
+      "same_bytes": false,
+      "hz": 48000,
+      "duration_s": 5.12,
+      "transcript": "你来了我还以为你不来了",
+      "vs_original": 0.9702,
+      "vs_reference": 0.7253
+    },
+    "Index25": {
+      "same_pcm": true,
+      "original_sha256": "20716ecebdf2e5f98a50a4095dfc9be09ea9df3ec867c2f91215249db9195118",
+      "replay_sha256": "20716ecebdf2e5f98a50a4095dfc9be09ea9df3ec867c2f91215249db9195118",
+      "same_bytes": true,
+      "hz": 22050,
+      "duration_s": 4.725,
+      "transcript": "你来了我还以为你不来了",
+      "vs_original": 1.0,
+      "vs_reference": 0.8075
+    },
+    "Cosy3": {
+      "same_pcm": true,
+      "original_sha256": "ab967203ae5ab3bb11a16aca308544666e692070838ce579d7d4d9d3805fe9d2",
+      "replay_sha256": "cd27cdc0837d9b5f8198430373abc656c6920cec4e564b142d4e058978b89cae",
+      "same_bytes": false,
+      "hz": 24000,
+      "duration_s": 5.02,
+      "transcript": "你来了我还以为你不来了",
+      "vs_original": 1.0,
+      "vs_reference": 0.8248
+    }
+  }
+}

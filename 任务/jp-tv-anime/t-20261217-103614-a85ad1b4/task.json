@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-103614-a85ad1b4",
+  "title": "风从海上来 · 三种本地配音模型五情绪试音",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T10:36:14+00:00",
+  "updated_at": "2026-12-17T11:03:42+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "同一份本片合成声样，不动正式音轨。",
+      "updated_at": "2026-12-17T10:41:04+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "inputs/lines.json",
+      "note": "固定台词，五个情绪方向。",
+      "updated_at": "2026-12-17T10:41:05+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "沿用原 S02 画内对白，不剪画面。",
+      "updated_at": "2026-12-17T10:41:12+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/听评.md",
+      "note": "同一份 4 秒合成角色样本，三套本地模型、五种情绪共 15 条干声已试听，附等响度连听、盲听页与声纹检查。本次只做配音试演，保留正式音轨。",
+      "updated_at": "2026-12-17T11:03:42+00:00"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

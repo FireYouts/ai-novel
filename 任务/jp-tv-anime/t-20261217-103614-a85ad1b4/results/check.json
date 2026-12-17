@@ -1,0 +1,418 @@
+{
+  "extractor": "3dspeaker_speech_eres2netv2_sv_zh-cn_16k-common.onnx",
+  "extractor_sha256": "eda0bf86422a9725a3523d5a1d3d75dedf340664e0ba65cfc1c7b2a78b6cf0b5",
+  "sherpa": "2.0.4",
+  "asr": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2025-09-09",
+  "reference": {
+    "file": "inputs/reference.wav",
+    "sha256": "54effc35b7d6b16d83f4e356cfb8eb12048390b260d8e9ed7c61497f00f7fa29",
+    "hz": 48000,
+    "seconds": 4.0,
+    "speech_window_s": [
+      0.183,
+      3.769
+    ],
+    "peak_dbfs": -6.72,
+    "rms_dbfs": -23.76,
+    "saturated_samples": 0,
+    "lufs": -22.45,
+    "asr": "你来了我还以为你不来了",
+    "matched_text": false
+  },
+  "method": "Cosine similarity of one whole-take embedding. Only for within-test comparison. ASR is diagnostic.",
+  "models": {
+    "voxcpm2": {
+      "metrics": {
+        "avg_to_reference": 0.6308,
+        "avg_across_emotions": 0.5732,
+        "min_across_emotions": 0.4359,
+        "within_matrix": [
+          [
+            1.0,
+            0.6533,
+            0.6543,
+            0.6165,
+            0.4932
+          ],
+          [
+            0.6533,
+            1.0,
+            0.8156,
+            0.4922,
+            0.59
+          ],
+          [
+            0.6543,
+            0.8156,
+            1.0,
+            0.4359,
+            0.4993
+          ],
+          [
+            0.6165,
+            0.4922,
+            0.4359,
+            1.0,
+            0.4814
+          ],
+          [
+            0.4932,
+            0.59,
+            0.4993,
+            0.4814,
+            1.0
+          ]
+        ]
+      },
+      "clips": {
+        "01_surprise": {
+          "file": "originals/voxcpm2/01_surprise.wav",
+          "sha256": "d8d92e93a16854e1ba3a2046806cd517ba099c772a125beea93363d9b94a4442",
+          "hz": 48000,
+          "seconds": 4.0,
+          "speech_window_s": [
+            0.042,
+            3.953
+          ],
+          "peak_dbfs": -5.1,
+          "rms_dbfs": -17.93,
+          "saturated_samples": 0,
+          "lufs": -17.05,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.6609
+        },
+        "02_hurt": {
+          "file": "originals/voxcpm2/02_hurt.wav",
+          "sha256": "3f1adeb1c6d2b48e6e5040946622afd8c9c6d1ef23b5a427b8556e9a1185bb97",
+          "hz": 48000,
+          "seconds": 5.12,
+          "speech_window_s": [
+            0.242,
+            4.946
+          ],
+          "peak_dbfs": -4.25,
+          "rms_dbfs": -20.91,
+          "saturated_samples": 0,
+          "lufs": -18.71,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.7479
+        },
+        "03_tears": {
+          "file": "originals/voxcpm2/03_tears.wav",
+          "sha256": "8e929277fd81837e4f44b58e4485961bca9eab50f8baed72d1e407a91f99f973",
+          "hz": 48000,
+          "seconds": 4.48,
+          "speech_window_s": [
+            0.096,
+            4.3
+          ],
+          "peak_dbfs": -4.68,
+          "rms_dbfs": -22.83,
+          "saturated_samples": 0,
+          "lufs": -21.03,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.6772
+        },
+        "04_anger": {
+          "file": "originals/voxcpm2/04_anger.wav",
+          "sha256": "b202856fe962416d2f0fffaa893bb287cdd5faf7f3930237ceaa3afa1f37b1a4",
+          "hz": 48000,
+          "seconds": 2.4,
+          "speech_window_s": [
+            0.022,
+            2.095
+          ],
+          "peak_dbfs": -2.73,
+          "rms_dbfs": -16.69,
+          "saturated_samples": 0,
+          "lufs": -15.06,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.4796
+        },
+        "05_whisper": {
+          "file": "originals/voxcpm2/05_whisper.wav",
+          "sha256": "c8da6b840bb28cdf0f815daf2878e8e52d4dcb5e329de65913118155fc2d94b2",
+          "hz": 48000,
+          "seconds": 4.96,
+          "speech_window_s": [
+            0.322,
+            4.711
+          ],
+          "peak_dbfs": -3.44,
+          "rms_dbfs": -23.43,
+          "saturated_samples": 0,
+          "lufs": -21.45,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.5885
+        }
+      }
+    },
+    "index25": {
+      "metrics": {
+        "avg_to_reference": 0.741,
+        "avg_across_emotions": 0.7358,
+        "min_across_emotions": 0.6015,
+        "within_matrix": [
+          [
+            1.0,
+            0.783,
+            0.8432,
+            0.7486,
+            0.705
+          ],
+          [
+            0.783,
+            1.0,
+            0.862,
+            0.7206,
+            0.7409
+          ],
+          [
+            0.8432,
+            0.862,
+            1.0,
+            0.7216,
+            0.6317
+          ],
+          [
+            0.7486,
+            0.7206,
+            0.7216,
+            1.0,
+            0.6015
+          ],
+          [
+            0.705,
+            0.7409,
+            0.6317,
+            0.6015,
+            1.0
+          ]
+        ]
+      },
+      "clips": {
+        "01_surprise": {
+          "file": "originals/index25/01_surprise.wav",
+          "sha256": "164f40d098de30900086d73223e765957b57eac90380266dcfe645331b6fa073",
+          "hz": 22050,
+          "seconds": 3.367,
+          "speech_window_s": [
+            0.265,
+            3.055
+          ],
+          "peak_dbfs": -3.79,
+          "rms_dbfs": -19.85,
+          "saturated_samples": 0,
+          "lufs": -18.83,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.7273
+        },
+        "02_hurt": {
+          "file": "originals/index25/02_hurt.wav",
+          "sha256": "20716ecebdf2e5f98a50a4095dfc9be09ea9df3ec867c2f91215249db9195118",
+          "hz": 22050,
+          "seconds": 4.725,
+          "speech_window_s": [
+            0.316,
+            4.41
+          ],
+          "peak_dbfs": -4.77,
+          "rms_dbfs": -23.24,
+          "saturated_samples": 0,
+          "lufs": -21.04,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.8075
+        },
+        "03_tears": {
+          "file": "originals/index25/03_tears.wav",
+          "sha256": "6ed445f3001b240663233484c65bdb96280d54886e3370295eff12d270c0d066",
+          "hz": 22050,
+          "seconds": 4.656,
+          "speech_window_s": [
+            0.385,
+            4.262
+          ],
+          "peak_dbfs": -3.87,
+          "rms_dbfs": -22.46,
+          "saturated_samples": 0,
+          "lufs": -21.37,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.7104
+        },
+        "04_anger": {
+          "file": "originals/index25/04_anger.wav",
+          "sha256": "20347028596c8639d5151ff760f2f0b5fc0bd4423af6404a8a88e528575ec7f6",
+          "hz": 22050,
+          "seconds": 2.426,
+          "speech_window_s": [
+            0.253,
+            2.162
+          ],
+          "peak_dbfs": -2.58,
+          "rms_dbfs": -17.69,
+          "saturated_samples": 0,
+          "lufs": -17.28,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.6373
+        },
+        "05_whisper": {
+          "file": "originals/index25/05_whisper.wav",
+          "sha256": "dac5cba456a69f90378c3a6e344dbb47881f496eab6d91112c15cbf45611b549",
+          "hz": 22050,
+          "seconds": 3.03,
+          "speech_window_s": [
+            0.085,
+            2.953
+          ],
+          "peak_dbfs": -6.43,
+          "rms_dbfs": -21.22,
+          "saturated_samples": 0,
+          "lufs": -20.86,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.8226
+        }
+      }
+    },
+    "cosy3": {
+      "metrics": {
+        "avg_to_reference": 0.8212,
+        "avg_across_emotions": 0.8279,
+        "min_across_emotions": 0.7065,
+        "within_matrix": [
+          [
+            1.0,
+            0.8416,
+            0.923,
+            0.9108,
+            0.7302
+          ],
+          [
+            0.8416,
+            1.0,
+            0.9086,
+            0.7856,
+            0.806
+          ],
+          [
+            0.923,
+            0.9086,
+            1.0,
+            0.861,
+            0.8059
+          ],
+          [
+            0.9108,
+            0.7856,
+            0.861,
+            1.0,
+            0.7065
+          ],
+          [
+            0.7302,
+            0.806,
+            0.8059,
+            0.7065,
+            1.0
+          ]
+        ]
+      },
+      "clips": {
+        "01_surprise": {
+          "file": "originals/cosy3/01_surprise.wav",
+          "sha256": "a04339b1bd52e0cb68cf21e677b85b735327ce8db8c98b109fe4353a6209adb0",
+          "hz": 24000,
+          "seconds": 3.28,
+          "speech_window_s": [
+            0.034,
+            3.163
+          ],
+          "peak_dbfs": -5.42,
+          "rms_dbfs": -20.54,
+          "saturated_samples": 0,
+          "lufs": -19.77,
+          "asr": "你来啦我还以为你不来了",
+          "matched_text": true,
+          "vs_reference": 0.7862
+        },
+        "02_hurt": {
+          "file": "originals/cosy3/02_hurt.wav",
+          "sha256": "ab967203ae5ab3bb11a16aca308544666e692070838ce579d7d4d9d3805fe9d2",
+          "hz": 24000,
+          "seconds": 5.02,
+          "speech_window_s": [
+            0.033,
+            4.88
+          ],
+          "peak_dbfs": -5.87,
+          "rms_dbfs": -22.18,
+          "saturated_samples": 0,
+          "lufs": -20.58,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.8248
+        },
+        "03_tears": {
+          "file": "originals/cosy3/03_tears.wav",
+          "sha256": "fad7be4df0d48aca5e8f2f3607a206c9c2134c56da36a279f4cb3ceec7e99fce",
+          "hz": 24000,
+          "seconds": 4.08,
+          "speech_window_s": [
+            0.033,
+            3.888
+          ],
+          "peak_dbfs": -6.99,
+          "rms_dbfs": -22.27,
+          "saturated_samples": 0,
+          "lufs": -20.99,
+          "asr": "你来啦我还以为你不来了",
+          "matched_text": true,
+          "vs_reference": 0.8404
+        },
+        "04_anger": {
+          "file": "originals/cosy3/04_anger.wav",
+          "sha256": "f71e53f4c67dbbdc580dc7ac02874948b2ee27a3e338bfa02538b01fe8eaac89",
+          "hz": 24000,
+          "seconds": 2.62,
+          "speech_window_s": [
+            0.033,
+            2.531
+          ],
+          "peak_dbfs": -4.12,
+          "rms_dbfs": -19.42,
+          "saturated_samples": 0,
+          "lufs": -18.98,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.7797
+        },
+        "05_whisper": {
+          "file": "originals/cosy3/05_whisper.wav",
+          "sha256": "18ac1044e02551ddc1ec96d24a3067253d57a41ab739c8ca48a0e0d786fbf817",
+          "hz": 24000,
+          "seconds": 4.72,
+          "speech_window_s": [
+            0.034,
+            4.563
+          ],
+          "peak_dbfs": -9.99,
+          "rms_dbfs": -28.13,
+          "saturated_samples": 0,
+          "lufs": -26.15,
+          "asr": "你来了我还以为你不来了",
+          "matched_text": false,
+          "vs_reference": 0.8751
+        }
+      }
+    }
+  }
+}
