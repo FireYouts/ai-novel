@@ -1,0 +1,134 @@
+{
+  "output": "teapot.png",
+  "model": "qwen",
+  "steps": 25,
+  "seed": 87053,
+  "width": 1024,
+  "height": 576,
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "guide.png"
+      }
+    },
+    "2": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1024,
+        "height": 576,
+        "crop": "disabled"
+      }
+    },
+    "3": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "4": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "device": "default",
+        "type": "qwen_image"
+      }
+    },
+    "5": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      }
+    },
+    "6": {
+      "class_type": "TextEncodeQwenImage21",
+      "inputs": {
+        "clip": [
+          "4",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "prompt": "在右侧桌面上，移除最右边百合花下面的第二只矮胖的金边白瓷带盖壶，露出后面窗户和浅色桌布。保留桌子中央较高的金边白色长嘴茶壶、左边的茶杯和右边的方糖。整张画面只能有一把壶。保持人物、脸部、双手、裙子和凳子的画法与构图完全不变。",
+        "negative_prompt": "",
+        "resolution": 0,
+        "images.image_1": [
+          "2",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "QwenImage21Cache",
+      "inputs": {
+        "model": [
+          "3",
+          0
+        ],
+        "device": "auto",
+        "dtype": "default"
+      }
+    },
+    "8": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "6",
+          1
+        ],
+        "latent_image": [
+          "6",
+          2
+        ],
+        "seed": 87053,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "9": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "8",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "9",
+          0
+        ],
+        "filename_prefix": "ink"
+      }
+    }
+  },
+  "sha256": "f99b4a66510604d96191625f456a4153c1691f4fd1e4dfb669503cbd26e5b181",
+  "seconds": 115.66,
+  "input_sha256": "c85a98b082f8aa1c5a75c21ee277bf1397802316f6383346a7744895bb4b8437"
+}

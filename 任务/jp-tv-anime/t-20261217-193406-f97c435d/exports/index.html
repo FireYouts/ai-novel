@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《坐好，薇斯纳！》作画对照室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#122f35;font:16px/1.7 "Microsoft YaHei",sans-serif}main{margin:auto;width:min(1440px,94%);padding:26px 0 52px}
+header,nav,.line{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(22px,2.6vw,34px);letter-spacing:-.03em}h2{font-size:20px}
+small,output{font:600 13px/1.5 Consolas,monospace;letter-spacing:.06em}small{color:#9b522f}a{color:#066457;text-underline-offset:4px}
+nav{gap:8px;margin:17px 0 10px}button,select{font:inherit;font-size:14px;border:1px solid #b8c5be;border-radius:6px;padding:8px 14px;background:#fffef8;color:#143e3c;cursor:pointer}button:hover,select:hover{border-color:#1b6d60}button[aria-pressed=true]{background:#165c54;color:#fff;border-color:#165c54}
+.stage{background:#10232c;border-radius:10px;overflow:hidden;color:#eef9ec}video{display:block;background:#0a1820;width:100%;max-height:61vh;min-height:160px}#tools{padding:10px 16px}#tools button,#tools select{color:#f2f5e8;background:#203c45;border:1px solid #496169;padding:5px 13px}
+#tools output{margin-left:auto;color:#ffd8a5}section{padding:19px 0 22px;border-bottom:1px solid #c8ccc2}p{color:#415a55}#notice{flex:1;min-width:min(100%,530px)}.columns{display:grid;grid-template-columns:1fr 1fr;gap:12px}figure{background:white;overflow:hidden;border-radius:7px}figcaption{font-size:14px;padding:8px 16px;font-weight:bold}figure img{display:block;width:100%;height:auto}.index{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(207px,1fr));margin-top:12px}.index a{border-left:3px solid #bb7553;padding:6px 15px;text-decoration:none;font-weight:bold;background:#fffdf9}.index a:hover{text-decoration:underline}.index span{display:block;color:#505f55;font-size:14px;font-weight:400}footer{padding-top:20px;font-size:14px}#status{color:#ffe0bf}
+@media(max-width:740px){main{width:95%}.columns{grid-template-columns:1fr}button{padding:6px 9px}nav{gap:6px}#tools{gap:6px}#tools output{width:100%}.line a{font-size:14px}}
+</style>
+<main>
+<header><div><small>V3.7　 /　24 FPS　 /　作画与动作试验</small><h1>《坐好，薇斯纳！》作画对照室</h1></div><a href="../../t-20261217-182355-2b80df5b/exports/v001/film.mp4">查看 32 秒原片 ↗</a></header>
+<nav id="clips" aria-label="选择对照镜头"></nav>
+<div class="stage">
+<video id="film" controls loop preload="metadata" playsinline></video>
+<div class="line" id="tools"><button id="prev">← 上一帧</button><button id="next">下一帧 →</button><select id="speed" aria-label="播放速度"><option value="1">1 倍速</option><option value=".5">0.5 倍速</option><option value=".25">0.25 倍速</option></select><span id="status"></span><output id="counter">24 FPS</output></div></div>
+<section class="line"><p id="notice"></p><a id="direct">单独打开视频 ↗</a></section>
+<section><h2>原画返修对照</h2><nav id="stills" aria-label="切换原画"></nav><div class="columns"><figure><a id="link1"><img id="pic1" alt="修正之前"></a><figcaption id="label1"></figcaption></figure><figure><a id="link2"><img id="pic2" alt="本机候选"></a><figcaption id="label2"></figcaption></figure></div><p id="explain" style="margin-top:10px"></p></section>
+<section><h2>进一步检查</h2>
+<div class="index">
+<a href="../results/layout/index.html">跨镜对照表<span>13 张原画，比较壶、杯、凳子与脸部</span></a>
+<a href="../results/pose/comparison.jpg">骨架与人工框选<span>六个坐姿，检查错认和漏检</span></a>
+<a href="../results/motion/body.jpg">倒坐重拍抽帧<span>同一源帧左右对照</span></a>
+<a href="../results/motion/eyes.jpg">转头重拍抽帧<span>原取帧、首尾帧、加闭眼引导</span></a>
+<a href="../results/inbetween/hand_113.jpg">食指核对<span>全画面补帧时的手套轮廓</span></a>
+<a href="../results/detail/compare.png">超分细节<span>指尖、眼睛和脸颊的三路放大</span></a>
+</div></section>
+<footer>原片及原工作流保持不变。只有第二圈试剪带有原片混音。对照素材用作评审，画幅、背景和表演差异请一并核对。<a href="../results/实测报告.md">试验记录与出处</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id),v=el('film'),key='../../t-20261217-165543-d3a82dd2/inputs/keys/',take='../results/keys/';
+const cases=[
+['第二圈试剪','timing.mp4','原片 18–22 秒，有声。右侧只替换 F448–483，用重拍开头 18 格一拍二。看清楚腿和腰后，再注意进场、回头幅度和接飞吻的节拍。'],
+['倒坐重拍','body.mp4','原生 H3，39 帧完整试拍。左旧右新，原速两遍后四分之一速。种子、提示和参数一致。请留意后半段脸部与翅膀，有利和不利的结果都未剪去。'],
+['转头引导','eyes.mp4','左为原剪辑取帧，中为 H3 首尾约束，右侧额外指定一次闭眼。三列都未做超分。中右共用 22 帧时长和种子，属于重拍，口型未重新配音。'],
+['局部补帧','inbetween/head_only.mp4','左为原片，右侧只把 RIFE 过渡合入头部。两处各替换两帧。上排看全图，下排看脸、食指和表钮。每段原速两遍后四分之一速。'],
+['整帧补帧','inbetween/blink.mp4','从左到右依次为原片、FFmpeg 运动补偿、RIFE 1、RIFE 0.5。看眼睛是否重影，举起的手指是否忽然消失。'],
+['超分对照','../results/detail/native.mp4','H3 源片两个局部共 32 帧。对比双三次放大、AnimeSR v2 混合与 Real-ESRGAN 动画版。可在下方打开细节图。']
+];
+const pics=[
+['倒坐回头',key+'E1.png',take+'turn.png','原画 E1','多图编辑，参考 B0 的自然坐姿','注意胸前饰件、腰带与双膝朝向。新稿上身更容易读懂，但鞋尖靠近地板，远近脚重叠。'],
+['双手指凳',key+'C1.png',take+'seat.png','原画 C1','多图编辑，参考 C0 的壶形','改用正面机位并拉远，确认双腿与坐点。右边茶桌新增了高壶，后方旧的带盖器皿仍在。'],
+['茶具复修',take+'seat.png',take+'teapot.png','多图初稿','局部指令复修','检查桌上器皿的数量、杯耳和壶柄，再确认人物的手、衣裙和眼神是否随之发生变化。']
+];
+function choices(id,items,show){
+ const parent=el(id);items.forEach((row,i)=>{let b=document.createElement('button');b.textContent=row[0];b.onclick=()=>{[...parent.children].forEach(x=>x.setAttribute('aria-pressed',String(x===b)));show(row)};parent.append(b)});parent.firstChild.click()
+}
+choices('clips',cases,([text,url,tip])=>{v.pause();v.src=url;v.load();el('notice').textContent=tip;el('direct').href=url;el('status').textContent='';el('counter').textContent='24 FPS'});
+choices('stills',pics,([name,a,b,la,lb,msg])=>{el('pic1').src=el('link1').href=a;el('pic2').src=el('link2').href=b;el('label1').textContent=la;el('label2').textContent=lb;el('explain').textContent=msg});
+const count=()=>Math.round(v.duration*24);
+function update(){if(Number.isFinite(v.duration))el('counter').textContent='对照帧 '+Math.min(count()-1,Math.floor(v.currentTime*24+.0001))+' / '+(count()-1)}
+function step(i){if(!Number.isFinite(v.duration))return;v.pause();v.currentTime=(Math.max(0,Math.min(count()-1,Math.floor(24*v.currentTime+.0001)+i))+.25)/24}
+v.onloadedmetadata=()=>{v.playbackRate=Number(el('speed').value);update()};v.onseeked=update;v.ontimeupdate=update;v.onerror=()=>el('status').textContent='请单独打开视频或使用本机浏览器';
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);
+el('speed').onchange=e=>v.playbackRate=Number(e.target.value)
+</script>
+</html>

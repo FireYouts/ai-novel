@@ -1,0 +1,212 @@
+{
+  "source_sha256": "362ce108cb84ae01efc8ad828a334568ff3cd17db5d0a201f2b3e8696971ecd8",
+  "device": "cpu",
+  "fps": 24,
+  "model_sha256": "6a8a825ab2750558bdd20dcced386fd82b7222c7ba58c11d3b611d9c44f1be63",
+  "arch_sha256": "1bdd8bc4e5147c5ba075e2c9c37dcd0058c4ef093913dbddb6ed5d33bf99789d",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "torch": "2.7.0+cu128",
+  "filter": "minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bilat:me=epzs:vsbmc=1:scd=none",
+  "cases": [
+    {
+      "bounds_exclusive": [
+        103,
+        127
+      ],
+      "anchors": [
+        113,
+        116
+      ],
+      "runtime_seconds": {
+        "FFmpeg MCI": 1.3,
+        "RIFE 4.7 s1": 4.22,
+        "RIFE 4.7 s0.5": 2.64
+      },
+      "face": {
+        "box_xywh": [
+          900,
+          0,
+          800,
+          800
+        ],
+        "Original": {
+          "delta_Y8": [
+            4.828,
+            48.97,
+            19.675
+          ],
+          "peak": 48.97
+        },
+        "FFmpeg MCI": {
+          "delta_Y8": [
+            27.412,
+            24.812,
+            28.241
+          ],
+          "peak": 28.241
+        },
+        "RIFE 4.7 s1": {
+          "delta_Y8": [
+            28.809,
+            31.486,
+            30.851
+          ],
+          "peak": 31.486
+        },
+        "RIFE 4.7 s0.5": {
+          "delta_Y8": [
+            29.272,
+            32.375,
+            30.704
+          ],
+          "peak": 32.375
+        }
+      },
+      "hand": {
+        "box_xywh": [
+          557,
+          198,
+          426,
+          540
+        ],
+        "Original": {
+          "delta_Y8": [
+            2.215,
+            26.721,
+            8.776
+          ],
+          "peak": 26.721
+        },
+        "FFmpeg MCI": {
+          "delta_Y8": [
+            14.923,
+            13.781,
+            13.907
+          ],
+          "peak": 14.923
+        },
+        "RIFE 4.7 s1": {
+          "delta_Y8": [
+            13.598,
+            14.441,
+            13.469
+          ],
+          "peak": 14.441
+        },
+        "RIFE 4.7 s0.5": {
+          "delta_Y8": [
+            13.881,
+            15.702,
+            13.784
+          ],
+          "peak": 15.702
+        }
+      }
+    },
+    {
+      "bounds_exclusive": [
+        564,
+        576
+      ],
+      "anchors": [
+        567,
+        570
+      ],
+      "runtime_seconds": {
+        "FFmpeg MCI": 1.41,
+        "RIFE 4.7 s1": 4.34,
+        "RIFE 4.7 s0.5": 2.66
+      },
+      "face": {
+        "box_xywh": [
+          545,
+          0,
+          1040,
+          1040
+        ],
+        "Original": {
+          "delta_Y8": [
+            17.993,
+            40.595,
+            15.47
+          ],
+          "peak": 40.595
+        },
+        "FFmpeg MCI": {
+          "delta_Y8": [
+            23.99,
+            20.456,
+            21.536
+          ],
+          "peak": 23.99
+        },
+        "RIFE 4.7 s1": {
+          "delta_Y8": [
+            27.71,
+            30.037,
+            25.136
+          ],
+          "peak": 30.037
+        },
+        "RIFE 4.7 s0.5": {
+          "delta_Y8": [
+            28.206,
+            30.875,
+            26.181
+          ],
+          "peak": 30.875
+        }
+      },
+      "hand": {
+        "box_xywh": [
+          0,
+          346,
+          619,
+          806
+        ],
+        "Original": {
+          "delta_Y8": [
+            25.002,
+            37.412,
+            23.378
+          ],
+          "peak": 37.412
+        },
+        "FFmpeg MCI": {
+          "delta_Y8": [
+            26.556,
+            24.348,
+            25.661
+          ],
+          "peak": 26.556
+        },
+        "RIFE 4.7 s1": {
+          "delta_Y8": [
+            31.755,
+            31.174,
+            30.117
+          ],
+          "peak": 31.755
+        },
+        "RIFE 4.7 s0.5": {
+          "delta_Y8": [
+            32.023,
+            31.205,
+            30.575
+          ],
+          "peak": 32.023
+        }
+      }
+    }
+  ],
+  "movie": {
+    "file": "blink.mp4",
+    "frames": 216,
+    "sha256": "968858f4d63f68f3fec8abfa9a3813a993c9245d206988bff9f8f24092462acc",
+    "sequence_per_shot": [
+      "1x",
+      "1x",
+      "0.25x"
+    ]
+  }
+}

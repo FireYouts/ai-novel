@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-193406-f97c435d",
+  "title": "《坐好，薇斯纳！》作画一致性与动作修复实测",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T19:34:06+00:00",
+  "updated_at": "2026-12-17T19:55:55+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-17T19:38:02+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "updated_at": "2026-12-17T19:46:48+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "note": "沿用原分镜，列出试验窗及对照变量，未改剧情。",
+      "updated_at": "2026-12-17T19:48:31+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "note": "沿用原配音及预演，指定 F113 闭眼与 F448–483 坐姿。无新的配音委托。",
+      "updated_at": "2026-12-17T19:55:55+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "exports/timing.mp4",
+      "note": "原片按时间轴复用，另做 4 秒带原声试剪来检查进出点，动作幅度需返修。",
+      "updated_at": "2026-12-17T19:55:55+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "results/实测报告.md",
+      "note": "检查原画、修改样张、输入映射和骨架。仅进入比较，非定稿。",
+      "updated_at": "2026-12-17T19:55:55+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "exports/index.html",
+      "note": "授权范围到试验。两处局部中割留作候选，原生试拍保留失败项，均未替换原片。",
+      "updated_at": "2026-12-17T19:55:55+00:00"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

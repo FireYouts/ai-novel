@@ -1,0 +1,10 @@
+{
+  "total_seconds": 56.5,
+  "device": "CPU",
+  "torch": "2.7.0+cu128",
+  "cv": "4.11.0",
+  "weights": {
+    "AnimeSR_v2.pth": "d0f29c8966b53718828bd424bbdc306e7ff0cbf6350beadaf8b5b2500b108548",
+    "realesr-animevideov3.pth": "b8a8376811077954d82ca3fcf476f1ac3da3e8a68a4f4d71363008000a18b75d"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "input_keys": {
+    "C1": "23443ae0f67a960ce965cd0e7a78aa902ef9a32198e8712bbcf92dc9612d5355",
+    "C0": "14917a29e1fafb5b03868e6c27135e456eecf5f9820dd0b7de390227f4e79c24"
+  },
+  "size": [
+    1024,
+    576
+  ],
+  "seconds": 48.84,
+  "sha256": "c85a98b082f8aa1c5a75c21ee277bf1397802316f6383346a7744895bb4b8437",
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "guide.png"
+      }
+    },
+    "2": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1024,
+        "height": 576,
+        "crop": "disabled"
+      }
+    },
+    "3": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "4": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "device": "default",
+        "type": "qwen_image"
+      }
+    },
+    "5": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      }
+    },
+    "6": {
+      "class_type": "TextEncodeQwenImage21",
+      "inputs": {
+        "clip": [
+          "4",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "prompt": "修改<image1>金发精灵的坐姿为自然正面端坐，镜头稍微拉远至膝盖以下。保持图一表情、五官、耳朵、头饰、发型、衣服、手套和双手向下指的动作。肩、胸、腰、骨盆和膝盖都朝向镜头，腰腹自然伸展，腰带下有完整自然的蓬松深绿色裙摆，双膝并拢朝前，两条小腿并排垂下。臀部稳稳落在一张深胡桃木圆凳中央，露出凳面前缘，两手食指向下指着凳子两侧。右侧茶桌仍在手肘高度。将图一桌上的壶换成<image2>左下角那只同款高身金边白瓷茶壶。仅参考图二的壶，不出现其他角色。保留图一明亮色调、窗景与日式赛璐璐画风。",
+        "negative_prompt": "",
+        "resolution": 0,
+        "images.image_1": [
+          "2",
+          0
+        ],
+        "images.image_2": [
+          "50",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "QwenImage21Cache",
+      "inputs": {
+        "model": [
+          "3",
+          0
+        ],
+        "device": "auto",
+        "dtype": "default"
+      }
+    },
+    "8": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "6",
+          1
+        ],
+        "latent_image": [
+          "6",
+          2
+        ],
+        "seed": 87052,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "9": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "8",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "9",
+          0
+        ],
+        "filename_prefix": "ink"
+      }
+    },
+    "50": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "ref.png"
+      }
+    }
+  }
+}
