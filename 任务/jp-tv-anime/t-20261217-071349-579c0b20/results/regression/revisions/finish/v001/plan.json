@@ -1,0 +1,245 @@
+{
+  "plan": {
+    "source": "v001",
+    "mode": "final",
+    "base": "anime",
+    "reference": "topaz",
+    "groups": [
+      {
+        "crop": [
+          464,
+          424,
+          420,
+          312
+        ],
+        "mask": [
+          220,
+          207,
+          176,
+          166
+        ],
+        "track": 18,
+        "size": [
+          1088,
+          992
+        ],
+        "seed": 42105,
+        "prompt": "Trace the same adult woman turning toward right profile in the sea breeze. Her lips stay closed in a small smile. Upper left only: half-open mint eyes looking to screen right. In all three following frames both eyes stay completely closed. Trace each closed eyelid as one simple dark curved lash. Match the windblown dark indigo bangs, exposed ear and warm rim light exactly. No earrings or added blush.",
+        "cells": [
+          {
+            "frame": 203,
+            "span": [
+              203,
+              207
+            ],
+            "eyes": "half"
+          },
+          {
+            "frame": 207,
+            "span": [
+              207,
+              210
+            ],
+            "eyes": "closed"
+          },
+          {
+            "frame": 210,
+            "span": [
+              210,
+              213
+            ],
+            "eyes": "closed"
+          },
+          {
+            "frame": 213,
+            "span": [
+              213,
+              216
+            ],
+            "eyes": "closed"
+          }
+        ],
+        "model": "qwen",
+        "graph": {
+          "1": {
+            "class_type": "LoadImage",
+            "inputs": {
+              "image": "guide.png"
+            }
+          },
+          "2": {
+            "class_type": "ImageScale",
+            "inputs": {
+              "image": [
+                "1",
+                0
+              ],
+              "upscale_method": "lanczos",
+              "width": 1088,
+              "height": 992,
+              "crop": "disabled"
+            }
+          },
+          "3": {
+            "class_type": "UNETLoader",
+            "inputs": {
+              "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+              "weight_dtype": "default"
+            }
+          },
+          "4": {
+            "class_type": "CLIPLoader",
+            "inputs": {
+              "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+              "device": "default",
+              "type": "qwen_image"
+            }
+          },
+          "5": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+            }
+          },
+          "6": {
+            "class_type": "TextEncodeQwenImage21",
+            "inputs": {
+              "clip": [
+                "4",
+                0
+              ],
+              "vae": [
+                "5",
+                0
+              ],
+              "prompt": "Clean up damaged lines on the original Japanese TV animation cels. Keep exactly four equally sized animation frames in a 2 by 2 grid, no gaps or borders.\nPreserve each pose, scale, face, mouth, warm skin tone, blush level, lighting and palette. Fine tapered outlines, flat cel colors. No new objects, text or camera changes.\nTrace the same adult woman turning toward right profile in the sea breeze. Her lips stay closed in a small smile. Upper left only: half-open mint eyes looking to screen right. In all three following frames both eyes stay completely closed. Trace each closed eyelid as one simple dark curved lash. Match the windblown dark indigo bangs, exposed ear and warm rim light exactly. No earrings or added blush.\nUpper left. Half-open eyes. Partly cover the irises with lowered upper lids.\nUpper right. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.\nLower left. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.\nLower right. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.",
+              "negative_prompt": "",
+              "resolution": 0,
+              "images.image_1": [
+                "2",
+                0
+              ]
+            }
+          },
+          "7": {
+            "class_type": "QwenImage21Cache",
+            "inputs": {
+              "model": [
+                "3",
+                0
+              ],
+              "device": "auto",
+              "dtype": "default"
+            }
+          },
+          "8": {
+            "class_type": "KSampler",
+            "inputs": {
+              "model": [
+                "7",
+                0
+              ],
+              "positive": [
+                "6",
+                0
+              ],
+              "negative": [
+                "6",
+                1
+              ],
+              "latent_image": [
+                "6",
+                2
+              ],
+              "seed": 42105,
+              "steps": 25,
+              "cfg": 1.0,
+              "sampler_name": "euler",
+              "scheduler": "simple",
+              "denoise": 1.0
+            }
+          },
+          "9": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "samples": [
+                "8",
+                0
+              ],
+              "vae": [
+                "5",
+                0
+              ]
+            }
+          },
+          "10": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "images": [
+                "9",
+                0
+              ],
+              "filename_prefix": "ink"
+            }
+          }
+        }
+      }
+    ],
+    "canvas": [
+      2048,
+      1152
+    ],
+    "holds": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      28,
+      31,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      52,
+      53,
+      198,
+      199,
+      201,
+      202,
+      204,
+      205,
+      206,
+      208,
+      209,
+      211,
+      212,
+      214,
+      215,
+      217,
+      218,
+      219,
+      221,
+      222
+    ],
+    "cuts": [
+      54,
+      177
+    ],
+    "frames": 248
+  },
+  "source_sha256": "559764ce1d40a31e5182659669d5df68071aa306f02139502f651e83f9393a34",
+  "edit_hash": "12fd715a375567c22c1ec7df621b09521d43e97bebe9887325a537d8f2453b50"
+}

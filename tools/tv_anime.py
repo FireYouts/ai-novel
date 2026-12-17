@@ -561,11 +561,19 @@ def verify(root, board, v):
     require(re.fullmatch("v[0-9]{3,}", v), "无效成片版本")
     path = asset(root, f"exports/{v}")
     edit = edl(root, board)
-    require(READ(path / "edit.json") == edit, "剪辑依据已经变化，重新出片并验收")
-    media = probe(path / "film.mp4", edit.get("master", {}).get("canvas", board["canvas"]), edit["frames"])
+    stored = READ(path / "edit.json")
+    if "finish" in stored:
+        if __package__:
+            from . import tv_anime_finish
+        else:
+            import tv_anime_finish
+        media, data = tv_anime_finish.verify_inputs(root, board, edit, path, stored)
+    else:
+        require(stored == edit, "剪辑依据已经变化，重新出片并验收")
+        media = probe(path / "film.mp4", edit.get("master", {}).get("canvas", board["canvas"]), edit["frames"])
+        data = review(path / "review.json", media, FILM_CHECKS)
     require(media == READ(path / "media.json"), "成片已经变化，请重新出片")
-    data = review(path / "review.json", media, FILM_CHECKS)
-    receipt = dict(film=f"exports/{v}/film.mp4", media=media, review_hash=signature(data), edit=edit)
+    receipt = dict(film=f"exports/{v}/film.mp4", media=media, review_hash=signature(data), edit=stored)
     target = path / "delivery.json"
     if target.exists():
         require(READ(target) == receipt, "交付记录已封存，另出新版本")

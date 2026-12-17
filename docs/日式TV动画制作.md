@@ -1,4 +1,4 @@
-# 日式 AI 动画制作 V3.1 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.2 · 现代日系 TV 动画赛璐璐
 
 对 Codex 说「用日式 TV 动画工作流拍一位女站务员归还失物，先做一镜」「用这篇小说做 30 秒现代日系赛璐璐动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」即可。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。无需先建小说、游戏短片或通用分镜任务。
 
@@ -8,7 +8,7 @@
 | S03 对方抓稳 | S04 放开 |
 | ![共持](../.agents/skills/jp-tv-anime/assets/S02-grip.png) | ![空手](../.agents/skills/jp-tv-anime/assets/S02-away.png) |
 
-[逐轮导演复核](../.agents/skills/jp-tv-anime/references/director-loop.md) · [模型和档位](../.agents/skills/jp-tv-anime/references/h3-backend.md) · [普通话与混音](../.agents/skills/jp-tv-anime/references/voice.md)
+[逐轮导演复核](../.agents/skills/jp-tv-anime/references/director-loop.md) · [模型和档位](../.agents/skills/jp-tv-anime/references/h3-backend.md) · [普通话与混音](../.agents/skills/jp-tv-anime/references/voice.md) · [高清底片与局部补画](日式TV动画高清补画.md)
 
 [作者样帧提炼与色指定](../.agents/skills/jp-tv-anime/references/look.md) · [作画、声音与返修](../.agents/skills/jp-tv-anime/references/cel-direction.md) · [原画生成提示词](../.agents/skills/jp-tv-anime/references/image-prompts.md) · [日本作者六次制作记录研究](日本作者H3动画制作研究.md)
 
@@ -67,7 +67,7 @@ V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.js
 
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3 的任务快照升级为 3，分镜沿用 `tv-cel/2`，无需转换旧任务。`sample` 仍是四镜练习。V3.1 新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，按试读确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.2 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，按试读确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 
@@ -97,6 +97,7 @@ py -3 tools/tv_anime.py select $id S02 v001
 # 完成所有剩余镜头和混音，再剪辑
 py -3 tools/tv_anime_director.py next $id
 py -3 tools/tv_anime.py cut $id
+# 在 finish 选定交付版本。这里以留用剪辑版为例
 # 完整复核 exports/v001/film.mp4，填写同目录 review.json
 py -3 tools/tv_anime.py verify $id v001
 ```
@@ -104,6 +105,23 @@ py -3 tools/tv_anime.py verify $id v001
 默认按选段保留原声，转成 48 kHz 双声道。可在板顶层加 `"mix": {"mode":"bed","file":"inputs/bgm.wav","source":"原创配乐","gain_db":-16}`。文件从成片零点对齐并覆盖全长。bed 叠加底声，replace 用完整混音替换原声。重做对白要检查是否混有旧人声，回贴不能改变已经生成的嘴型。
 
 剪辑输出新版本 `exports/vNNN/`。verify 检查剪辑依据、复验音视频流并完整解码，通过后写 delivery.json。最终交付带声 MP4、审片和复盘记录。登记每步使用 `py -3 tools/novel_tasks.py step $id --id board --status completed --output drafts/board.json` 等，按流程换成实际成果，最后运行 `py -3 tools/novel_tasks.py validate $id`。技术通过不能替代导演判断。只试拍时到 pilot 为止，明确告知未做阶段。
+
+## 剪辑后的高清底片与局部补画
+
+V3.2 在 `cut` 与 `delivery` 之间增加 `finish`。先回看剪辑版。原画时序成立就锁定帧数、切点、摄影表停留、口型和原声。动作缺失或视线走错时，先回到对应镜修订。无需高清时，在 `finish` 记录留用的剪辑版和理由，直接复核该版。
+
+需要高清时，按[高清补画指南](日式TV动画高清补画.md)和[计划示例](../.agents/skills/jp-tv-anime/assets/finish.json)写本任务的 `drafts/finish.json`。优先用 Real-ESRGAN AnimeVideo-v3 做全片 2× 底片，可另用 Topaz Artemis LQ 作干净参照。仅对仍有缺陷的局部补画。用 Qwen Image 2.1 定稿，FLUX.2 [klein] 9B 只做预览。困难帧可在获准后手动用 GPT Image 返修，脚本不自动外发。
+
+```powershell
+py -3 tools/tv_anime_finish.py doctor
+py -3 tools/tv_anime_finish.py plan $id
+py -3 tools/tv_anime_finish.py prepare $id
+# 按 prepare 输出替换工作版本号。需要补画时执行 draw，可加 --group 1 只做第一组
+py -3 tools/tv_anime_finish.py draw $id v001
+py -3 tools/tv_anime_finish.py compose $id v001
+```
+
+`revisions/finish/v001/` 是本次处理的工作目录。按原帧号对照闭眼时有无虹膜漏出、肤色是否跳变、线条与底片是否配准、停留时长是否一致，再连看前后帧的发梢、衣物和口型。成片仍在 `exports/vNNN/`，以实际导出号为准。审看并填写该版 `review.json` 后运行 `py -3 tools/tv_anime.py verify $id vNNN`，将 `vNNN` 换为所选成片版本。
 
 ## 导演每轮实际做什么
 

@@ -16,7 +16,7 @@
 | 整理平台书名、笔名、简介、标签和封面信息 | `scenarios/publish/` |
 | 经作者授权的番茄长篇建卷、上传、续传和核对 | `scenarios/fanqie-upload/` |
 | 小说改编漫剧、切集或诊断已有剧本 | `scenarios/manju/` |
-| 独立日式 AI 动画、现代日系 TV 动画赛璐璐、指定本机 H3 的日漫短片，含分镜、试拍、续做与返修 | [日式动画 V3.1](scenarios/jp-tv-anime/workflow.json) · [制片技能](.agents/skills/jp-tv-anime/SKILL.md) |
+| 独立日式 AI 动画、现代日系 TV 动画赛璐璐、指定本机 H3 的日漫短片，含分镜、试拍、续做与返修 | [日式动画 V3.2](scenarios/jp-tv-anime/workflow.json) · [制片技能](.agents/skills/jp-tv-anime/SKILL.md) |
 | 《绝区零》剧情动画短视频，从角色创意或批准稿到分镜、配音、试拍、成片和返修 | [动画短视频](scenarios/zzz-shorts/workflow.json) · [统一技能](.agents/skills/zzz-animation-shorts/SKILL.md) |
 | 任意游戏音乐剪辑指定 A 版或 Shotcut，包括《原神》《绝区零》 | [游戏 Funk A 版](scenarios/genshin-shotcut/workflow.json) · [项目技能](.agents/skills/genshin-shotcut-edit/SKILL.md) |
 | 任意游戏音乐剪辑指定 B 版或 DIRECT-Claw，包括《原神》《绝区零》 | [游戏 Funk B 版](scenarios/genshin-direct-claw/workflow.json) · [项目技能](.agents/skills/genshin-direct-claw-edit/SKILL.md) |
@@ -30,7 +30,7 @@
 
 ## 登记和续做
 
-- [日式 TV 动画](docs/日式TV动画制作.md)新片使用独立 `jp-tv-anime` V3.1，人物戏先按[人物表演指南](docs/日式TV动画人物表演.md)试听配音、排视线和转面姿势。动态分镜、三维预演、原画、H3 多参关键姿势试拍、程序渲染入轨、逐轮导演复核、摄影表和独立声音均沿该入口。从任务快照续做，排除没有 intake 的维护任务。原画按样帧的明亮细彩线、平涂硬影和柔背景核对。只讨论画风或查看环境不建项。普通分镜、游戏剧情和音乐剪辑仍有各自入口。
+- [日式 TV 动画](docs/日式TV动画制作.md)新片使用独立 `jp-tv-anime` V3.2，人物戏先按[人物表演指南](docs/日式TV动画人物表演.md)试听配音、排视线和转面姿势。动态分镜、三维预演、原画、H3 多参关键姿势试拍、程序渲染入轨、逐轮导演复核、摄影表和独立声音均沿该入口。剪辑后按需做[高清补画](docs/日式TV动画高清补画.md)，默认本机 Qwen Image 2.1 定稿，Klein 仅预览。从任务快照续做，排除没有 intake 的维护任务。原画按样帧的明亮细彩线、平涂硬影和柔背景核对。只讨论画风或查看环境不建项。普通分镜、游戏剧情和音乐剪辑仍有各自入口。
 
 - [游戏 Funk A/B 版](docs/游戏Funk双版本.md)共用 V3.2。先按已有任务 ID 续做或按指定版本选引擎，再按本次游戏、角色和片源建项。A 版用 Shotcut MCP，B 版用 DIRECT-Claw，均支持任意游戏。场景 ID 和目录中的 genshin 只为兼容历史任务。只有音乐时可暂不指定游戏。两版都要时分开建项，使用同一套核准片源和音乐段落。仅要求对比两种剪法时，保留当前引擎。历史 genshin-motionui 任务保留原快照，转入新 A 版时另建任务。
 - 无 ID 续做 A/B 版用 `py -3 tools/funk_ab.py A list --game 绝区零` 等按对应引擎和游戏找任务，再核对角色、音乐和状态。只说“新版”且无法从上下文判定版本时请作者选择。

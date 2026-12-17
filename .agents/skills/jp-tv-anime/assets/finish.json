@@ -1,0 +1,39 @@
+{
+  "source": "v001",
+  "mode": "final",
+  "base": "anime",
+  "reference": "topaz",
+  "holds": [9, 10, 12, 13, 15, 17, 19, 21, 23, 28, 31, 33, 35, 37, 38, 40, 41, 43, 44, 46, 47, 49, 50, 52, 53, 198, 199, 201, 202, 204, 205, 206, 208, 209, 211, 212, 214, 215, 217, 218, 219, 221, 222],
+  "groups": [
+    {
+      "crop": [464, 424, 420, 312],
+      "mask": [220, 207, 176, 166],
+      "track": 18,
+      "size": [1088, 992],
+      "seed": 42105,
+      "prompt": "Trace the same adult woman turning toward right profile in the sea breeze. Her lips stay closed in a small smile. Upper left only: half-open mint eyes looking to screen right. In all three following frames both eyes stay completely closed. Trace each closed eyelid as one simple dark curved lash. Match the windblown dark indigo bangs, exposed ear and warm rim light exactly. No earrings or added blush.",
+      "cells": [
+        {
+          "frame": 203,
+          "span": [203, 207],
+          "eyes": "half"
+        },
+        {
+          "frame": 207,
+          "span": [207, 210],
+          "eyes": "closed"
+        },
+        {
+          "frame": 210,
+          "span": [210, 213],
+          "eyes": "closed"
+        },
+        {
+          "frame": 213,
+          "span": [213, 216],
+          "eyes": "closed"
+        }
+      ]
+    }
+  ]
+}

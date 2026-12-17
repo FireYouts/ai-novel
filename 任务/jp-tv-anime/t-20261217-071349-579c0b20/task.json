@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-071349-579c0b20",
+  "title": "日式 TV 动画 V3.2 · 本机补画流程升级与回归验证",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T07:13:49+00:00",
+  "updated_at": "2026-12-17T07:30:29+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "沿用《风从海上来》原剪辑，以原帧号和声音为准。Qwen 定稿、Klein 预览，疑难稿手动导入。",
+      "updated_at": "2026-12-17T07:28:22+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "results/升级说明.md",
+      "note": "已接入本机双倍底片、独立参照、分组补画、验片及操作指南。",
+      "updated_at": "2026-12-17T07:30:29+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/验证记录.md",
+      "note": "已核对 248 帧时序与 AAC、两套模型复现和接点。样片保留待审状态，旧任务不变。",
+      "updated_at": "2026-12-17T07:30:29+00:00"
+    }
+  }
+}

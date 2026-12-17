@@ -1,0 +1,135 @@
+{
+  "output": "qwen.png",
+  "model": "qwen",
+  "steps": 25,
+  "seed": 42105,
+  "width": 1088,
+  "height": 992,
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "guide.png"
+      }
+    },
+    "2": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1088,
+        "height": 992,
+        "crop": "disabled"
+      }
+    },
+    "3": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "4": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "device": "default",
+        "type": "qwen_image"
+      }
+    },
+    "5": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      }
+    },
+    "6": {
+      "class_type": "TextEncodeQwenImage21",
+      "inputs": {
+        "clip": [
+          "4",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ],
+        "prompt": "Restore this damaged 2 by 2 sheet of four Japanese anime frames. Keep the same four equal panels edge to edge with no gaps. Redraw the damaged eyes and stray hair marks in clean professional 2D Japanese TV anime cel animation style. Repair broken pupils, lashes and irises into precise, natural teal eyes. Remove noise and ghosting. Smooth thin dark outlines, flat colors, clean cel shadows, no texture. Keep every face, hairstyle, expression, color, position, scale and pose EXACTLY aligned to the original. No added text, margins or borders. She has navy hair and a red scarf. Both eyes open, gazing to the upper right, tiny closed-mouth smile. Keep the slight eyelid lowering in the lower two panels.",
+        "negative_prompt": "",
+        "resolution": 0,
+        "images.image_1": [
+          "2",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "QwenImage21Cache",
+      "inputs": {
+        "model": [
+          "3",
+          0
+        ],
+        "device": "auto",
+        "dtype": "default"
+      }
+    },
+    "8": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "6",
+          1
+        ],
+        "latent_image": [
+          "6",
+          2
+        ],
+        "seed": 42105,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "9": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "8",
+          0
+        ],
+        "vae": [
+          "5",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "9",
+          0
+        ],
+        "filename_prefix": "ink"
+      }
+    }
+  },
+  "input_sha256": "cb32822e8e2104d5617c9b9c5704ee7498a8a01b583e1206fc6c4707c20d8ef6",
+  "sha256": "c1c489a314a00590a35bf4165cb4a23a03d222bac99d47aeee0e91101dd03def",
+  "seconds": 100.24,
+  "source": "任务/jp-tv-anime/t-20261217-061733-8012982f/inputs/cels/guide1.png"
+}

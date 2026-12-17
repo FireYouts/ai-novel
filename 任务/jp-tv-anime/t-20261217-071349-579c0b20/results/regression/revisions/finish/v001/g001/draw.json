@@ -1,0 +1,137 @@
+{
+  "prepared": "50a2cc41d24db16dc3d86cf803b5d2c68e518a3581dff4694153149c6d5ba263",
+  "result": {
+    "output": "ink.png",
+    "model": "qwen",
+    "steps": 25,
+    "seed": 42105,
+    "width": 1088,
+    "height": 992,
+    "graph": {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "guide.png"
+        }
+      },
+      "2": {
+        "class_type": "ImageScale",
+        "inputs": {
+          "image": [
+            "1",
+            0
+          ],
+          "upscale_method": "lanczos",
+          "width": 1088,
+          "height": 992,
+          "crop": "disabled"
+        }
+      },
+      "3": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "4": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+          "device": "default",
+          "type": "qwen_image"
+        }
+      },
+      "5": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+        }
+      },
+      "6": {
+        "class_type": "TextEncodeQwenImage21",
+        "inputs": {
+          "clip": [
+            "4",
+            0
+          ],
+          "vae": [
+            "5",
+            0
+          ],
+          "prompt": "Clean up damaged lines on the original Japanese TV animation cels. Keep exactly four equally sized animation frames in a 2 by 2 grid, no gaps or borders.\nPreserve each pose, scale, face, mouth, warm skin tone, blush level, lighting and palette. Fine tapered outlines, flat cel colors. No new objects, text or camera changes.\nTrace the same adult woman turning toward right profile in the sea breeze. Her lips stay closed in a small smile. Upper left only: half-open mint eyes looking to screen right. In all three following frames both eyes stay completely closed. Trace each closed eyelid as one simple dark curved lash. Match the windblown dark indigo bangs, exposed ear and warm rim light exactly. No earrings or added blush.\nUpper left. Half-open eyes. Partly cover the irises with lowered upper lids.\nUpper right. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.\nLower left. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.\nLower right. Eyes fully shut. Only closed eyelash lines, no visible iris, pupil or highlight.",
+          "negative_prompt": "",
+          "resolution": 0,
+          "images.image_1": [
+            "2",
+            0
+          ]
+        }
+      },
+      "7": {
+        "class_type": "QwenImage21Cache",
+        "inputs": {
+          "model": [
+            "3",
+            0
+          ],
+          "device": "auto",
+          "dtype": "default"
+        }
+      },
+      "8": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "7",
+            0
+          ],
+          "positive": [
+            "6",
+            0
+          ],
+          "negative": [
+            "6",
+            1
+          ],
+          "latent_image": [
+            "6",
+            2
+          ],
+          "seed": 42105,
+          "steps": 25,
+          "cfg": 1.0,
+          "sampler_name": "euler",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "9": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "8",
+            0
+          ],
+          "vae": [
+            "5",
+            0
+          ]
+        }
+      },
+      "10": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "9",
+            0
+          ],
+          "filename_prefix": "ink"
+        }
+      }
+    },
+    "input_sha256": "4acafdaa7efb937215424896a683d71b5c9e4a7d1f308aa872ed9edaec624420",
+    "sha256": "5f0d54064d2cfd2aaa4575dedb6943341c81c3615048a1bfbab831c3e8b32789",
+    "seconds": 71.69
+  }
+}

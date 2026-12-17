@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.2 制片工作流维护",
+  "description": "本机高清补画接入与验收，非制片任务。",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime",
+    "skill-creator"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "后期范围与模型",
+      "dependencies": [],
+      "completion": "核对上次对照素材、曝光和保留项。"
+    },
+    {
+      "id": "build",
+      "title": "工作流与工具",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "制片入口、脚本、技能和文档一致。"
+    },
+    {
+      "id": "verify",
+      "title": "验证和交接",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "用旧片与自动化测试核对成片、模板和兼容性。"
+    }
+  ]
+}

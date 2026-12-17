@@ -1,0 +1,231 @@
+"""One local reference image per isolated ComfyUI worker. No server or API nodes."""
+from __future__ import annotations
+
+import asyncio
+from contextlib import contextmanager
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from types import SimpleNamespace
+
+
+WEIGHTS = {
+    "qwen": {"diffusion_models": "qwen_image_2.1_int8_convrot.safetensors",
+             "text_encoders": "qwen3vl_8b_int8_convrot.safetensors",
+             "vae": "qwen_image_2.1_vae_bf16.safetensors"},
+    "klein": {"diffusion_models": "flux-2-klein-9b-fp8.safetensors",
+              "text_encoders": "qwen_3_8b_fp8mixed.safetensors",
+              "vae": "flux2-vae.safetensors"},
+}
+EXTRAS = {"qwen": ("nodes_qwen",),
+          "klein": ("nodes_flux", "nodes_edit_model", "nodes_custom_sampler")}
+STEPS = {"qwen": 25, "klein": 4}
+
+
+def _weights(model):
+    if not isinstance(model, str) or model not in WEIGHTS:
+        raise ValueError("model must be qwen or klein")
+    return WEIGHTS[model]
+
+
+def _check_header(path):
+    with path.open("rb") as fp:
+        size = int.from_bytes(fp.read(8), "little")
+        if not 0 < size <= 64 * 1024**2:
+            raise ValueError("invalid safetensors header length")
+        tensors = json.loads(fp.read(size))
+    tensors.pop("__metadata__", None)
+    end = 0
+    for a, b in sorted(t["data_offsets"] for t in tensors.values()):
+        if a != end or b < a:
+            raise ValueError("invalid safetensors offsets")
+        end = b
+    if not end or size + 8 + end != path.stat().st_size:
+        raise ValueError("empty, truncated or oversized checkpoint")
+
+
+def doctor(model="qwen"):
+    """Static preflight only. No GPU, ComfyUI imports or subprocesses."""
+    if __package__:
+        from .tv_anime_h3 import COMFY
+    else:
+        from tv_anime_h3 import COMFY
+    weights = _weights(model)
+    root = Path(os.environ.get("TV_ANIME_COMFY_DIR", COMFY)).resolve()
+    python = Path(os.environ.get("TV_ANIME_COMFY_PYTHON", root.parent / "python/python.exe")).resolve()
+    paths = [python, root / "nodes.py", root / "execution.py", root / "folder_paths.py", root / "comfy/cli_args.py",
+             *(root / "comfy_extras" / (name + ".py") for name in EXTRAS[model])]
+    files = [root / "models" / folder / name for folder, name in weights.items()]
+    missing = [str(p) for p in paths + files if not p.is_file()]
+    errors = [f"missing {p}" for p in missing]
+    for path in files:
+        if str(path) not in missing:
+            try:
+                _check_header(path)
+            except (OSError, ValueError, KeyError, AttributeError, TypeError) as exc:
+                errors.append(f"{path.name}: {exc}")
+    return dict(ok=not errors, model=model, models=weights.copy(), steps=STEPS[model],
+                python=str(python), comfy=str(root), missing=missing, errors=errors,
+                check="files_and_headers_only")
+
+
+def graph(model, prompt, width, height, seed):
+    """API graph to preserve with the caller's guide image and generation record."""
+    weights = _weights(model)
+    multiple = 32 if model == "qwen" else 16
+    if any(type(n) is not int or not multiple <= n <= 16384 or n % multiple for n in (width, height)):
+        raise ValueError(f"{model} width and height must be positive multiples of {multiple} up to 16384")
+    if type(seed) is not int or not 0 <= seed < 2**64:
+        raise ValueError("seed must be an unsigned 64-bit integer")
+    if not isinstance(prompt, str) or not prompt.strip():
+        raise ValueError("prompt is required")
+    nodes = {}
+
+    def add(kind, **inputs):
+        key = str(len(nodes) + 1)
+        nodes[key] = dict(class_type=kind, inputs=inputs)
+        return [key, 0]
+
+    image = add("ImageScale", image=add("LoadImage", image="guide.png"), upscale_method="lanczos",
+                width=width, height=height, crop="disabled")
+    unet = add("UNETLoader", unet_name=weights["diffusion_models"], weight_dtype="default")
+    clip = add("CLIPLoader", clip_name=weights["text_encoders"], device="default",
+               type="flux2" if model == "klein" else "qwen_image")
+    vae = add("VAELoader", vae_name=weights["vae"])
+    if model == "qwen":
+        pos = add("TextEncodeQwenImage21", clip=clip, vae=vae, prompt=prompt, negative_prompt="",
+                  resolution=0, **{"images.image_1": image})
+        cached = add("QwenImage21Cache", model=unet, device="auto", dtype="default")
+        result = add("KSampler", model=cached, positive=pos, negative=[pos[0], 1], latent_image=[pos[0], 2],
+                     seed=seed, steps=STEPS[model], cfg=1., sampler_name="euler", scheduler="simple", denoise=1.)
+    else:
+        text = add("CLIPTextEncode", clip=clip, text=prompt)
+        latent = add("VAEEncode", pixels=image, vae=vae)
+        pos = add("ReferenceLatent", conditioning=text, latent=latent)
+        guider = add("BasicGuider", model=unet, conditioning=pos)
+        result = add("SamplerCustomAdvanced", guider=guider, noise=add("RandomNoise", noise_seed=seed),
+                     sampler=add("KSamplerSelect", sampler_name="euler"),
+                     sigmas=add("Flux2Scheduler", steps=STEPS[model], width=width, height=height),
+                     latent_image=add("EmptyFlux2LatentImage", width=width, height=height, batch_size=1))
+    add("SaveImage", images=add("VAEDecode", samples=result, vae=vae), filename_prefix="ink")
+    return nodes
+
+
+async def _worker(work):
+    """Runs only in Comfy's interpreter. Rebuild the allowlisted graph from scalar job inputs."""
+    root = Path.cwd()
+    job = json.loads((work / "job.json").read_text(encoding="utf8"))
+    plan = graph(**job)
+    sys.path.insert(0, str(root))
+    from comfy.cli_args import args
+    args.offline = args.disable_partner_nodes = args.disable_all_custom_nodes = True
+    args.disable_dynamic_vram = args.disable_metadata = args.disable_pinned_memory = True
+    args.disable_async_offload = args.disable_cuda_malloc = True
+    args.reserve_vram = 2.0
+    import folder_paths
+    folder_paths.set_input_directory(str(work))
+    folder_paths.set_output_directory(str(work))
+    folder_paths.set_temp_directory(str(work))
+    folder_paths.set_user_directory(str(work))
+    import nodes
+    import execution
+    import torch
+    if not torch.cuda.is_available() or not Path(nodes.__file__).samefile(root / "nodes.py"):
+        raise RuntimeError("Ink requires CUDA and the configured local ComfyUI")
+    for name in EXTRAS[job["model"]]:
+        if not await nodes.load_custom_node(str(root / "comfy_extras" / (name + ".py")),
+                                            module_parent="comfy_extras"):
+            raise RuntimeError(f"Failed to load {name}")
+    for folder, name in WEIGHTS[job["model"]].items():
+        actual = folder_paths.get_full_path_or_raise(folder, name)
+        if not (root / "models" / folder / name).samefile(actual):
+            raise RuntimeError(f"Model search path mismatch: {actual}")
+    valid, error, outputs, details = await execution.validate_prompt("ink", plan, None)
+    if not valid:
+        raise RuntimeError(f"{error}: {details}")
+    server = SimpleNamespace(client_id=None, sockets_metadata={}, send_sync=lambda *a: None)
+    runner = execution.PromptExecutor(server, execution.CacheType.NONE, cache_args={"ram": 0, "ram_inactive": 0})
+    await runner.execute_async(plan, "ink", execute_outputs=outputs)
+    if not runner.success:
+        raise RuntimeError(str(runner.status_messages[-1])[:1600])
+
+
+@contextmanager
+def _exclusive():
+    """Serialize this backend across processes. Never queue work on someone else's server."""
+    path = Path(tempfile.gettempdir()) / "tv-anime-ink.lock"
+    flags = os.O_RDWR | os.O_CREAT | getattr(os, "O_TEMPORARY", 0)
+    with os.fdopen(os.open(path, flags, 0o600), "r+b") as lock:
+        try:
+            if os.name == "nt":
+                import msvcrt
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as exc:
+            raise RuntimeError("Another ink generation is already running") from exc
+        yield
+
+
+def _launch(state, work, job):
+    (work / "job.json").write_text(json.dumps(job, ensure_ascii=False), encoding="utf8")
+    env = dict(os.environ, HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1", TEMP=str(work), TMP=str(work))
+    cmd = [state["python"], "-B", "-u", "-X", "utf8", str(Path(__file__).resolve()), "--worker", str(work)]
+    proc = subprocess.run(cmd, cwd=state["comfy"], env=env, stdin=subprocess.DEVNULL,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf8", errors="replace")
+    if proc.returncode:
+        raise RuntimeError(f"Ink worker exited {proc.returncode}: {proc.stdout[-5000:]}")
+
+
+def generate(guide: Path, dest: Path, model: str, prompt: str, width: int, height: int, seed: int):
+    """Run one isolated local edit. Returns the exact graph and hashes for the caller to persist."""
+    from PIL import Image
+    guide, dest = Path(guide), Path(dest)
+    if dest.suffix.lower() != ".png":
+        raise ValueError("Expected a .png destination")
+    if dest.exists() or dest.is_symlink():
+        raise FileExistsError(dest)
+    job = dict(model=model, prompt=prompt, width=width, height=height, seed=seed)
+    plan = graph(**job)
+    state = doctor(model)
+    if not state["ok"]:
+        raise RuntimeError("\n".join(state["errors"]))
+    start = time.monotonic()
+    with _exclusive(), tempfile.TemporaryDirectory(prefix="tv-anime-ink-") as tmp:
+        work = Path(tmp)
+        source = work / "guide.png"
+        shutil.copyfile(guide, source)
+        with Image.open(source) as image:
+            if image.format != "PNG" or image.n_frames != 1:
+                raise ValueError("Expected a single PNG reference")
+            image.load()
+        input_hash = hashlib.sha256(source.read_bytes()).hexdigest()
+        _launch(state, work, job)
+        results = list(work.glob("ink_*.png"))
+        if len(results) != 1:
+            raise RuntimeError("Expected one ink output")
+        with Image.open(results[0]) as image:
+            if image.format != "PNG" or image.n_frames != 1 or image.size != (width, height):
+                raise RuntimeError("Unexpected ink format or canvas size")
+            image.load()
+        data = results[0].read_bytes()
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        with dest.open("xb") as fp:
+            fp.write(data)
+    return dict(output=dest.name, model=model, steps=STEPS[model], seed=seed, width=width, height=height,
+                graph=plan, input_sha256=input_hash, sha256=hashlib.sha256(data).hexdigest(),
+                seconds=round(time.monotonic() - start, 2))
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "--worker":
+        asyncio.run(_worker(Path(sys.argv[2])))
+    else:
+        print(json.dumps(doctor(*sys.argv[1:]), ensure_ascii=False, indent=2))

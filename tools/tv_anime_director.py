@@ -312,6 +312,14 @@ def main():
             else:
                 from tv_anime_animatic import status_for_board
             status["animatic"] = status_for_board(root, board)
+        if "finish" in steps:
+            plan = tv.asset(root, "drafts/finish.json")
+            status["finish"] = dict(
+                planned=plan.is_file(),
+                mode=tv.READ(plan).get("mode", "final") if plan.is_file() else None,
+                action="用 tv_anime_finish.py plan 检查原片与补画范围，Klein 只预览，Qwen 定稿"
+                if plan.is_file() else "锁定剪辑后决定是否高清处理。沿用原片时在 finish 记录版本和理由",
+            )
         return status
     if not args.run:
         return retake(root, board, args.target, args.version, args.change, args.keep)
