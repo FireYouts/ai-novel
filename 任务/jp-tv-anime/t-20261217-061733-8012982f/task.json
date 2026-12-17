@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "t-20261217-061733-8012982f",
+  "title": "风从海上来 · 五版高清与原动作对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-17T06:17:33+00:00",
+  "updated_at": "2026-12-17T06:36:11+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "沿用《风从海上来》V3.1 全片和上轮 Topaz 素材，单独做五版高清试验。",
+      "updated_at": "2026-12-17T06:36:11+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "note": "固定表演、声音和三镜剪辑。用原片及三个单模型与 E 版作同帧、同位置对照。",
+      "updated_at": "2026-12-17T06:36:11+00:00"
+    },
+    "board": {
+      "status": "pending"
+    },
+    "acting": {
+      "status": "pending"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/五版对照.md",
+      "note": "本次后期试验止于此。已输出 E 单片和 31 秒五版对照，解码、原声、切点和曝光复核通过。F187 有轻微换画感。沿用原任务 t-20261217-051727-bdc02b02 既有制片阶段，未替换原片或公共工作流。",
+      "updated_at": "2026-12-17T06:36:11+00:00"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

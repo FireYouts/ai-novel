@@ -1,0 +1,555 @@
+{
+  "convention": "帧号从零起，区间右端不含。相邻帧对记录后一帧。区域按 A 像素左上右下坐标。",
+  "methods": {
+    "audio": "仅复制 AAC 到 ADTS 后计算 SHA-256。另校验音视频起点和时长及全部视频显示时间。",
+    "motion": "解码 Y 平面按面积均值缩至 256×144。以相邻帧平均绝对亮度差找全片最大三次变化。各镜去除切点后，将全幅与区域两条差值序列分别和 A 求皮尔逊相关。不能据此判断姿势或细节是否正确。",
+    "held": "按 S01 的 turn-v2 和 S03 的原摄影表找同源帧对。各版原尺寸区域内逐对取 Y 码值差的绝对均值，再列均值和峰值，含编码波动。S02 无对应曝光表。",
+    "edge": "局部亮度梯度模的第 98 百分位。按 A 坐标两侧各 1 像素作中心差分。它随对比度和噪点变化，不能给清晰度排名。"
+  },
+  "expected_cuts": [
+    54,
+    177
+  ],
+  "regions": {
+    "S01": [
+      0,
+      54,
+      "turn",
+      [
+        296,
+        76,
+        664,
+        300
+      ]
+    ],
+    "S02": [
+      54,
+      177,
+      "eyes",
+      [
+        332,
+        108,
+        796,
+        260
+      ]
+    ],
+    "S03": [
+      177,
+      248,
+      "scarf",
+      [
+        388,
+        288,
+        764,
+        576
+      ]
+    ]
+  },
+  "held_second_frames": {
+    "S01": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      28,
+      31,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      52,
+      53
+    ],
+    "S03": [
+      198,
+      199,
+      201,
+      202,
+      204,
+      205,
+      206,
+      208,
+      209,
+      211,
+      212,
+      214,
+      215,
+      217,
+      218,
+      219,
+      221,
+      222
+    ]
+  },
+  "local_edge_boxes": {
+    "19": [
+      290,
+      134,
+      490,
+      254
+    ],
+    "27": [
+      336,
+      130,
+      536,
+      250
+    ],
+    "124": [
+      360,
+      144,
+      560,
+      264
+    ],
+    "201": [
+      215,
+      189,
+      415,
+      309
+    ]
+  },
+  "versions": {
+    "A": {
+      "path": "t-20261217-051727-bdc02b02/exports/v001/film.mp4",
+      "sha256": "559764ce1d40a31e5182659669d5df68071aa306f02139502f651e83f9393a34",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1024,
+        "height": 576,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "same_aac_as_A": true,
+      "motion": {
+        "top3_second_frames": [
+          54,
+          177,
+          27
+        ],
+        "top2_match_expected_cuts": true,
+        "shots": {
+          "S01": {
+            "pairs": 53,
+            "r_A": 1.0,
+            "region": "turn",
+            "region_r_A": 1.0,
+            "region_peak_second_frame": 27
+          },
+          "S02": {
+            "pairs": 122,
+            "r_A": 1.0,
+            "region": "eyes",
+            "region_r_A": 1.0,
+            "region_peak_second_frame": 86
+          },
+          "S03": {
+            "pairs": 70,
+            "r_A": 1.0,
+            "region": "scarf",
+            "region_r_A": 1.0,
+            "region_peak_second_frame": 207
+          }
+        }
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 0.00644,
+          "peak": 0.03432,
+          "worst_second_frame": 53
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.00884,
+          "peak": 0.03747,
+          "worst_second_frame": 222
+        }
+      },
+      "local_edge_p98": {
+        "19": 54.203,
+        "27": 82.648,
+        "124": 53.321,
+        "201": 51.195
+      }
+    },
+    "B": {
+      "path": "t-20261217-055533-6a71f87b/results/artemis.mp4",
+      "sha256": "b4ce913d76951ac66e878e95fafff2d5e99a00b31ce078018123631e9d240396",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2048,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "same_aac_as_A": true,
+      "motion": {
+        "top3_second_frames": [
+          54,
+          177,
+          27
+        ],
+        "top2_match_expected_cuts": true,
+        "shots": {
+          "S01": {
+            "pairs": 53,
+            "r_A": 0.9980454,
+            "region": "turn",
+            "region_r_A": 0.9998133,
+            "region_peak_second_frame": 27
+          },
+          "S02": {
+            "pairs": 122,
+            "r_A": 0.998076,
+            "region": "eyes",
+            "region_r_A": 0.9991233,
+            "region_peak_second_frame": 86
+          },
+          "S03": {
+            "pairs": 70,
+            "r_A": 0.9940696,
+            "region": "scarf",
+            "region_r_A": 0.9949053,
+            "region_peak_second_frame": 207
+          }
+        }
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 0.56966,
+          "peak": 1.08872,
+          "worst_second_frame": 28
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.63737,
+          "peak": 1.03767,
+          "worst_second_frame": 221
+        }
+      },
+      "local_edge_p98": {
+        "19": 60.871,
+        "27": 84.766,
+        "124": 62.032,
+        "201": 57.502
+      }
+    },
+    "C": {
+      "path": "t-20261217-061733-8012982f/exports/C.mp4",
+      "sha256": "66c736aec0c0824d3821959b3af5c620767b47a8481b6291b12a109a5d965010",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2048,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "same_aac_as_A": true,
+      "motion": {
+        "top3_second_frames": [
+          54,
+          177,
+          27
+        ],
+        "top2_match_expected_cuts": true,
+        "shots": {
+          "S01": {
+            "pairs": 53,
+            "r_A": 0.9999897,
+            "region": "turn",
+            "region_r_A": 0.9999833,
+            "region_peak_second_frame": 27
+          },
+          "S02": {
+            "pairs": 122,
+            "r_A": 0.9999182,
+            "region": "eyes",
+            "region_r_A": 0.9998943,
+            "region_peak_second_frame": 86
+          },
+          "S03": {
+            "pairs": 70,
+            "r_A": 0.9999206,
+            "region": "scarf",
+            "region_r_A": 0.9999822,
+            "region_peak_second_frame": 207
+          }
+        }
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 0.01276,
+          "peak": 0.04116,
+          "worst_second_frame": 53
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.01997,
+          "peak": 0.05637,
+          "worst_second_frame": 219
+        }
+      },
+      "local_edge_p98": {
+        "19": 69.65,
+        "27": 97.725,
+        "124": 71.044,
+        "201": 67.723
+      }
+    },
+    "D": {
+      "path": "t-20261217-061733-8012982f/exports/D.mp4",
+      "sha256": "ffb977e1653b8e814b51c0d0ed300c3bfbaf61f533bdb59196b9f6267126e350",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2048,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "same_aac_as_A": true,
+      "motion": {
+        "top3_second_frames": [
+          54,
+          177,
+          27
+        ],
+        "top2_match_expected_cuts": true,
+        "shots": {
+          "S01": {
+            "pairs": 53,
+            "r_A": 0.9999158,
+            "region": "turn",
+            "region_r_A": 0.9999835,
+            "region_peak_second_frame": 27
+          },
+          "S02": {
+            "pairs": 122,
+            "r_A": 0.999809,
+            "region": "eyes",
+            "region_r_A": 0.9999158,
+            "region_peak_second_frame": 86
+          },
+          "S03": {
+            "pairs": 70,
+            "r_A": 0.9997818,
+            "region": "scarf",
+            "region_r_A": 0.9998124,
+            "region_peak_second_frame": 207
+          }
+        }
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 0.016,
+          "peak": 0.08833,
+          "worst_second_frame": 53
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.019,
+          "peak": 0.07083,
+          "worst_second_frame": 209
+        }
+      },
+      "local_edge_p98": {
+        "19": 71.437,
+        "27": 93.985,
+        "124": 76.559,
+        "201": 68.235
+      }
+    },
+    "E": {
+      "path": "t-20261217-061733-8012982f/exports/E.mp4",
+      "sha256": "dec6796e0cf0e16b2d4997787c0518f05f0afb7c44fd9fb9c7b1d01503c4d412",
+      "aac_sha256": "7c00b794601257d95ae8e22e88c160570e3f56324a7f1cd8ee035dfb29244807",
+      "decoded_frames": 248,
+      "max_pts_error_seconds": 3.3e-07,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2048,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "248"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "10.333333",
+        "nb_frames": "486"
+      },
+      "same_aac_as_A": true,
+      "motion": {
+        "top3_second_frames": [
+          54,
+          177,
+          27
+        ],
+        "top2_match_expected_cuts": true,
+        "shots": {
+          "S01": {
+            "pairs": 53,
+            "r_A": 0.9839986,
+            "region": "turn",
+            "region_r_A": 0.9350412,
+            "region_peak_second_frame": 27
+          },
+          "S02": {
+            "pairs": 122,
+            "r_A": 0.9997863,
+            "region": "eyes",
+            "region_r_A": 0.9998994,
+            "region_peak_second_frame": 86
+          },
+          "S03": {
+            "pairs": 70,
+            "r_A": 0.9969577,
+            "region": "scarf",
+            "region_r_A": 0.9997377,
+            "region_peak_second_frame": 207
+          }
+        }
+      },
+      "held": {
+        "S01": {
+          "pairs": 25,
+          "mean": 1.74412,
+          "peak": 12.23906,
+          "worst_second_frame": 10
+        },
+        "S03": {
+          "pairs": 18,
+          "mean": 0.00428,
+          "peak": 0.02694,
+          "worst_second_frame": 209
+        }
+      },
+      "local_edge_p98": {
+        "19": 87.711,
+        "27": 93.814,
+        "124": 76.611,
+        "201": 82.023
+      }
+    }
+  }
+}
