@@ -1,0 +1,178 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "version": "v002",
+  "stage": "assets",
+  "scope": "两位主角的正侧背、换网、潜水镜、打哈欠、按肩与裹毯。",
+  "method": "内置 image_gen。以 v005 旧选图锁定造型、镜位和动作，用作者样帧确定描线与上色。二次局部修订按各自图源。PNG 为生成原件。",
+  "source": [
+    "revisions/plan/v004/分镜.md",
+    "revisions/plan/v004/视觉设定.md",
+    "revisions/plan/v005/plan.json",
+    "drafts/art/lead.json",
+    "inputs/达妮卡白饰定位.png",
+    "inputs/画风样帧-20261217.png"
+  ],
+  "assets": [
+    {
+      "id": "人物·薇斯纳",
+      "file": "inputs/art/v002/lead-v.png",
+      "review": "正、侧、背靴底齐平。两对薄翼，后视去除多余翅片，粉结从正面画左转到背面画右。抄网在 S08–14 贴本人右侧，S15 换到左侧，S52 解下，S54 扣回。腰带接金扣，手套和网柄分开。绿眼在镜片下仍清楚。"
+    },
+    {
+      "id": "人物·达妮卡",
+      "file": "inputs/art/v002/lead-d3.png",
+      "review": "按作者标注及预告核对。贴鬓小白饰正面各露出约头宽一成，短发外翘，两股后发之间留缝，后腰低束接分叉鱼尾。三面与近景统一深青色。银链、袖纹、扇褶、左红右黑腕带、短前裙与黑色开片后摆、白袜和黑高跟未改。S27 左手按右肩。S38 推额后两片镜底都透出深青发。S44、58、76、77、79 按三视图鞋袜。"
+    }
+  ],
+  "images": [
+    {
+      "id": "lead-d3",
+      "file": "drafts/art/v002/lead-d3-candidate.png",
+      "selected": false,
+      "source": "exec-3c326427-4aba-49ec-b969-d4c3461ebf3f.png",
+      "generated_id": "exec-3c326427-4aba-49ec-b969-d4c3461ebf3f",
+      "input_images": [
+        "inputs/art/v001/lead-d3.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Edit image 1, a TV anime production settei sheet. Keep EXACTLY its 3:2 canvas, same panel layout, same framing, camera angles, actions, model proportions and original costume. On clean near-white background with white gutters. Use image 2 solely as the ART DIRECTION sample, match it closely in actual ink and paint treatment. Never copy the pink hair, character, the room, subtitle, logos or text from image 2. No lettering anywhere. Draw as a clean production cel that could be put into that exact bright Japanese TV anime. Thin, tapered, subtly color-matched contours (warm chestnut along skin, local deeper shade at hair); broad clean flat areas of pure local color, just one visibly graphic HARD shadow per form like the shadow under the jaw of image 2, cool lilac shadow for white. Luminous warm ivory skin, light apricot shadow, tiny nose mark; clear eyelash shapes, iris in 2-3 colored tiers dark above and luminous below with an oval pupil, one catchlight and satellite. Hair grouped into broad designed locks with a single broken band of angular wedge-shaped highlights. No gradients on clothes, airbrush modeling, glossy game card rendering, CG jewelry, dirty blacks, fabric texture, noisy hair glints, bloom or sketchiness. Metal is very simple flat cel blocks. Keep flesh and clothes opaque. Retain exactly the three full lengths at equal size facing front, pure profile looking to the right, back. Preserve margins above ruffle and below BOTH heels. Do not redesign the woman. Pale aqua narrow serious eyes, deep blue-teal hair, short cheek locks ending at jaw, shoulder flicks, long paired hair with narrow teardrop gap down the back ending in low red/black tie and a forked turquoise fishtail at hips. White ruffled silver and red tiara and exactly the existing SMALL rounded white triangular tabs snug at temples (width visible from front only 1/10 head, no new ears). Keep her black high collar, silver drop chain, white bodice, pleated shoulders, black puffs, dark tone-on-tone patterned sleeves, white fan cuffs, black gloves, red band on her own LEFT wrist (screen right in front view, screen left from back), black band/red studs on her RIGHT. Be precise with hands in relaxed silhouette. Same short white pointed basque, black and cyan petal front skirt, long pointed split dark rear skirt panels to lower calves, icy blue lining, white thigh highs with dark diamonds, black court shoes with deep red heels. Avoid extra jewelry or trim. Maintain her exact silhouette.",
+      "entries": [
+        "人物·达妮卡"
+      ],
+      "before": "外形已经校过，暗袖纹路密，头发碎亮点和白袜的灰渐变偏插画。",
+      "review": "未选，偏蓝的背发与近景深青发色不一致。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "lead-v",
+      "file": "inputs/art/v002/lead-v.png",
+      "selected": true,
+      "source": "exec-d0c1b5cc-106b-4bd9-bd61-645b752ef108.png",
+      "generated_id": "exec-d0c1b5cc-106b-4bd9-bd61-645b752ef108",
+      "input_images": [
+        "inputs/art/v001/lead-v.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Edit image 1, a TV anime production settei sheet. Keep EXACTLY its 3:2 canvas, same panel layout, same framing, camera angles, actions, model proportions and original costume. On clean near-white background with white gutters. Use image 2 solely as the ART DIRECTION sample, match it closely in actual ink and paint treatment. Never copy the pink hair, character, the room, subtitle, logos or text from image 2. No lettering anywhere. Draw as a clean production cel that could be put into that exact bright Japanese TV anime. Thin, tapered, subtly color-matched contours (warm chestnut along skin, local deeper shade at hair); broad clean flat areas of pure local color, just one visibly graphic HARD shadow per form like the shadow under the jaw of image 2, cool lilac shadow for white. Luminous warm ivory skin, light apricot shadow, tiny nose mark; clear eyelash shapes, iris in 2-3 colored tiers dark above and luminous below with an oval pupil, one catchlight and satellite. Hair grouped into broad designed locks with a single broken band of angular wedge-shaped highlights. No gradients on clothes, airbrush modeling, glossy game card rendering, CG jewelry, dirty blacks, fabric texture, noisy hair glints, bloom or sketchiness. Metal is very simple flat cel blocks. Keep flesh and clothes opaque. The three complete figures in image 1 have a common foot line and to-scale head height. Keep head to toe, front + right-facing strict profile + back in order, clear margins. Match the blonde elf woman's pleasant expression, proportions, green eyes, pointed ears, cyan forehead jewel, high curled gold ponytail with mint bow, white mint and gold costume, crystal brooch, detached sleeves, natural white gloves, white tights, short ankle boots. Correct the single coral hip bow, ONLY on her own RIGHT hip (front screen left, profile on near hip, rear a single edge on screen RIGHT ONLY). Remove extra coral on screen-left of the rear view. Correct her wings: exactly FOUR long narrow transparent pink-gold delicate wings total, two on each side behind her arms (one upper, one lower per side, both long tips seen from behind extending out past her arms). Remove the extraneous pair of two tiny extra inner wing blades on her back under the ponytail. Clean simple wing membranes, roughly three fine golden veins, no metallic noise. Keep both hands relaxed and anatomically clean. Preserve her design.",
+      "entries": [
+        "人物·薇斯纳"
+      ],
+      "before": "背面马尾下多出一对短翅，两胯都有粉色布片。发丝和翼面有零碎反光。",
+      "review": "删去背面内侧多出的短翅和左胯粉色布片。正背面各两对薄翼，发亮带、翼脉收简，粉结固定在本人右胯。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "lead-net",
+      "file": "inputs/art/v002/lead-net.png",
+      "selected": true,
+      "source": "exec-5ca1901f-682d-4acd-8400-6aa238402d59.png",
+      "generated_id": "exec-5ca1901f-682d-4acd-8400-6aa238402d59",
+      "input_images": [
+        "inputs/art/v001/lead-net.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Edit image 1, a TV anime production settei sheet. Keep EXACTLY its 3:2 canvas, same panel layout, same framing, camera angles, actions, model proportions and original costume. On clean near-white background with white gutters. Use image 2 solely as the ART DIRECTION sample, match it closely in actual ink and paint treatment. Never copy the pink hair, character, the room, subtitle, logos or text from image 2. No lettering anywhere. Draw as a clean production cel that could be put into that exact bright Japanese TV anime. Thin, tapered, subtly color-matched contours (warm chestnut along skin, local deeper shade at hair); broad clean flat areas of pure local color, just one visibly graphic HARD shadow per form like the shadow under the jaw of image 2, cool lilac shadow for white. Luminous warm ivory skin, light apricot shadow, tiny nose mark; clear eyelash shapes, iris in 2-3 colored tiers dark above and luminous below with an oval pupil, one catchlight and satellite. Hair grouped into broad designed locks with a single broken band of angular wedge-shaped highlights. No gradients on clothes, airbrush modeling, glossy game card rendering, CG jewelry, dirty blacks, fabric texture, noisy hair glints, bloom or sketchiness. Metal is very simple flat cel blocks. Keep flesh and clothes opaque. This is a waist / belt continuity sheet. Maintain EXACTLY the two identically dressed frontal views neck through below knee shown in image 1. The ONLY difference is changing the hanging net from one side to the other. Each has a single coral bow on the LEFT SIDE OF THE IMAGE relative to its torso (her right hip) in BOTH views! Do NOT mirror the bow or the rest of costume. Each has ONE SAME small wood-handled silver landing net suspended vertically from a gold belt clip. Left drawing: the net hangs beside the coral bow at the left edge. Right drawing: the net hangs on the right edge, away from the bow. Correct the attachment on both drawings: a narrow leather strap runs continuously down from the gold-edged BELT to the small brass snap on handle. Do not pierce the ribbon or the skirt. Show the loop and snap clearly with clear negative space. Draw the same shiny wire oval rim below the short wood handle with a loose hanging fine, sparse diamond mesh bag, clean rhythmic strokes, not dense. Keep both hands visible away from nets. Correct the anatomy of the relaxed white gloved hands: natural tapered fingers, one thumb towards hip, four slightly overlapping fingers together in each; no creases that look like extra digits. Preserve four translucent pink-gold wings, two on each side per figure. No heads or additional poses.",
+      "entries": [
+        "人物·薇斯纳"
+      ],
+      "before": "网扣像直接穿过粉结和裙片，两张看不清谁承重，网线也太密。",
+      "review": "让皮带从腰边接到金属扣，换腰时只移抄网。白手套与网柄留空，减少网眼叠线。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "lead-dive3",
+      "file": "drafts/art/v002/lead-dive3-candidate.png",
+      "selected": false,
+      "source": "exec-70456c97-a398-4da1-8250-309438f37cdc.png",
+      "generated_id": "exec-70456c97-a398-4da1-8250-309438f37cdc",
+      "input_images": [
+        "inputs/art/v001/lead-dive3.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Edit image 1, a TV anime production settei sheet. Keep EXACTLY its 3:2 canvas, same panel layout, same framing, camera angles, actions, model proportions and original costume. On clean near-white background with white gutters. Use image 2 solely as the ART DIRECTION sample, match it closely in actual ink and paint treatment. Never copy the pink hair, character, the room, subtitle, logos or text from image 2. No lettering anywhere. Draw as a clean production cel that could be put into that exact bright Japanese TV anime. Thin, tapered, subtly color-matched contours (warm chestnut along skin, local deeper shade at hair); broad clean flat areas of pure local color, just one visibly graphic HARD shadow per form like the shadow under the jaw of image 2, cool lilac shadow for white. Luminous warm ivory skin, light apricot shadow, tiny nose mark; clear eyelash shapes, iris in 2-3 colored tiers dark above and luminous below with an oval pupil, one catchlight and satellite. Hair grouped into broad designed locks with a single broken band of angular wedge-shaped highlights. No gradients on clothes, airbrush modeling, glossy game card rendering, CG jewelry, dirty blacks, fabric texture, noisy hair glints, bloom or sketchiness. Metal is very simple flat cel blocks. Keep flesh and clothes opaque. Keep exactly the FOUR shoulders-up portraits in a 2x2 grid on white. The expressions and head angles must stay as drawn. Left column green-eyed pointed-ear gold blonde ponytail, mint bow, cyan diadem & pink-gold wings. Right column stoic light cyan narrow eyes, dark teal bangs, flared layered teal tips, small white triangular temple pieces and white ruffle/red/silver tiara, black high collar, dangling silver chain. TOP two heads: single pair of two-lens diving goggles with black frame, bridge and one coherent strap covering both eyes, water bubbles. Bottom two heads: the exact same goggles pushed up on each forehead clear of eyes, several simple water drops. Important: simplify the goggles into cel shapes, the glass absolutely transparent over their irises, just one thin cyan rim and a single white glare wedge against upper outside of lens, NO heavy reflections. Keep the expressive green vs ice blue-green eyes readable with brightness of image 2. Keep all faces clearly separated, top ornaments and full ears inside frame, no costume changes.",
+      "entries": [
+        "人物·薇斯纳",
+        "人物·达妮卡"
+      ],
+      "before": "潜镜的多层反光遮睫毛，积水与发丝亮点叠在一起，眼神发灰。",
+      "review": "未选，达妮卡右下格的远侧镜片透出不合理的肤色。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "lead-warm3",
+      "file": "inputs/art/v002/lead-warm3.png",
+      "selected": true,
+      "source": "exec-120c53f1-4eb1-4f4b-9099-a4ce917fc2aa.png",
+      "generated_id": "exec-120c53f1-4eb1-4f4b-9099-a4ce917fc2aa",
+      "input_images": [
+        "inputs/art/v001/lead-warm3.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Edit image 1, a TV anime production settei sheet. Keep EXACTLY its 3:2 canvas, same panel layout, same framing, camera angles, actions, model proportions and original costume. On clean near-white background with white gutters. Use image 2 solely as the ART DIRECTION sample, match it closely in actual ink and paint treatment. Never copy the pink hair, character, the room, subtitle, logos or text from image 2. No lettering anywhere. Draw as a clean production cel that could be put into that exact bright Japanese TV anime. Thin, tapered, subtly color-matched contours (warm chestnut along skin, local deeper shade at hair); broad clean flat areas of pure local color, just one visibly graphic HARD shadow per form like the shadow under the jaw of image 2, cool lilac shadow for white. Luminous warm ivory skin, light apricot shadow, tiny nose mark; clear eyelash shapes, iris in 2-3 colored tiers dark above and luminous below with an oval pupil, one catchlight and satellite. Hair grouped into broad designed locks with a single broken band of angular wedge-shaped highlights. No gradients on clothes, airbrush modeling, glossy game card rendering, CG jewelry, dirty blacks, fabric texture, noisy hair glints, bloom or sketchiness. Metal is very simple flat cel blocks. Keep flesh and clothes opaque. Keep exactly four chest-up portraits on white, 2x2 layout, same expressions. LEFT green-eyed blonde woman with high ponytail and green ribbon, pointed ears, forehead jewel, white gloves. RIGHT narrow light blue-green eyes and dark teal hair, small white rounded triangular tabs tight to temples, ruffle and silver-red crest; jaw-length side locks and tiered flips. TOP LEFT: half-lidded yawn with tips of one relaxed white gloved hand covering part of open mouth. TOP RIGHT: looking at sore right shoulder, gently laying her own black-gloved LEFT hand across her chest onto her RIGHT shoulder on screen left. Four fingers curve over shoulder, thumb behind, white pleated cuff and slim red wrist band, pinky shortest, calm. Keep elbow out of frame. BOTTOM LEFT: eyes squeezed shut laughing with soft diagonal blush hatching, both white-gloved hands gripping one pale cream blanket at chest naturally, hair still slightly wet. BOTTOM RIGHT: looking towards her companion with subtle smile, wrapped in a separate pale cream blanket, both hands hidden. Repaint blankets into plain soft light oatmeal cel shapes with only two or three broad, simple folds with one flat warm shadow color and a narrow brown edging; remove all woven textures and muddy hatch marks. Give the two women visibly distinct personalities. No additional hands, crowns or eyes.",
+      "entries": [
+        "人物·薇斯纳",
+        "人物·达妮卡"
+      ],
+      "before": "毛毯纤维比五官还密，金发碎光和手套上细碎的灰影分散注意力。",
+      "review": "毛毯只留棕包边和几块折影，按肩的四指顺着肩面，笑脸留细斜线，达妮卡只牵动嘴角。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "lead-d3-r2",
+      "file": "inputs/art/v002/lead-d3.png",
+      "selected": true,
+      "source": "exec-fdebe811-8927-45c4-b6a7-80afca6b0244.png",
+      "generated_id": "exec-fdebe811-8927-45c4-b6a7-80afca6b0244",
+      "input_images": [
+        "drafts/art/v002/lead-d3-candidate.png",
+        "inputs/art/v002/lead-warm3.png"
+      ],
+      "prompt": "Perform ONLY a precise hair color match. Image 1 is the target to keep, image 2 is a color swatch reference for the hair ONLY. The hair in image 1 is too blue. Keep IDENTICAL full length, front / profile / back triptych of the same single woman on white as image 1, same scale and identity. Match all 3 hair colors in image 1 to the dark deep PETROL TEAL of the right-hand woman in image 2 (dark greenish teal base #21434a, muted turquoise light band, brilliant turquoise flashes on the outward short tufts, low fishtail tips lighter). Retain the thin colored contours and clear cel shapes of image 1. Do not change her hairstyle, costume or anything else from image 1. The small triangular white temple tabs, red wrist band on her left, dark on her right, flared teal tips, sharp short front skirt, long black split back skirt, white thigh-highs, black heels with dark red heels, white fan cuffs, patterned sleeves and all jewelry exactly as in image 1. All three heads and feet and white margins fully inside the frame, same eye height. No text, no blankets, no extra character or inset.",
+      "entries": [
+        "人物·达妮卡"
+      ],
+      "before": "外形已经校过，暗袖纹路密，头发碎亮点和白袜的灰渐变偏插画。",
+      "review": "三面统一深青发色和分段亮带，保留贴鬓小白饰、低束鱼尾、腕带与前短后长的裙摆。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "lead-dive3-r2",
+      "file": "inputs/art/v002/lead-dive3.png",
+      "selected": true,
+      "source": "exec-da3d542f-207d-404d-bd78-22e4985ed76f.png",
+      "generated_id": "exec-da3d542f-207d-404d-bd78-22e4985ed76f",
+      "input_images": [
+        "drafts/art/v002/lead-dive3-candidate.png"
+      ],
+      "prompt": "Precise tiny color repair to the supplied existing 3:2 sheet, no redesign, no reframing. Preserve all four portraits exactly, clean Japanese TV animation cels, white background, thin tapered local color lines and a single clean shadow on each surface. The BOTTOM RIGHT WOMAN ONLY, wearing the pair of goggles pushed UP onto her dark teal hair, has an incorrect peach skin-colored patch visible inside the right lens at the far right of the canvas. Correct this AI color mistake. Make the interiors of BOTH lenses of the lower right goggles the same dark ocean-teal hair color with the hair contour lines visible behind BOTH clear lenses and a single small white reflection along each lens rim. Forehead here is entirely covered by teal bangs. Also for lower LEFT woman her own blonde hair shows through both raised lenses. No skin colored patches in the raised goggles. In the TOP row keep both women wearing goggles OVER THEIR EYES just as they are, with clear irises and eyelids visible through glass. Absolutely preserve the exact art style, all poses, facial expressions, angles and tiaras, and everything else. No text, no extra panel.",
+      "entries": [
+        "人物·薇斯纳",
+        "人物·达妮卡"
+      ],
+      "before": "潜镜的多层反光遮睫毛，积水与发丝亮点叠在一起，眼神发灰。",
+      "review": "反光收在镜片边缘，隔镜看得清瞳色。推额后两片玻璃都透出原发色，去掉了右下格的错色。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

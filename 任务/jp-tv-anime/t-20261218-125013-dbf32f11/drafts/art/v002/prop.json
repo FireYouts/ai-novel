@@ -1,0 +1,334 @@
+{
+  "version": "v002",
+  "plan": "revisions/plan/v002/plan.json",
+  "source": [
+    "revisions/plan/v002/视觉设定.md",
+    "revisions/plan/v002/分镜.md",
+    "drafts/art/prop.json"
+  ],
+  "method": "Codex 内置 image_gen 双图编辑。第一张是上版母图，第二张是作者样帧，只取细彩线、简洁明暗与暖调。未使用程序改图。",
+  "style_reference": {
+    "source": "作者下载目录中的 Snipaste_2026-12-17_02-06-18.png",
+    "sha256": "fda61d465fa31a523c8e372f67a6e8b44b150433e1b9e4895032f6db8076763f"
+  },
+  "note": "六张以同名原图逐组对照后选用新版。各分区独立放大，比例按条目，动物正侧背与道具开合按母图对应区域查看。",
+  "sheets": [
+    {
+      "file": "inputs/art/v002/prop-tackle.png",
+      "source": "inputs/art/v001/prop-tackle.png",
+      "sha256": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "EDIT IMAGE 1 in place: faithfully trace the layout and forms of this established animation model sheet in a cleaner drawing style. Image 2 is ONLY a linework and color-treatment sample: thin tapered warm chromatic contours, clean shapes of flat local color, and a single clearly edged shadow tone beneath the forms; gentle warm daylight; a very few short angular flat highlights. Translate the look of that TV cel onto ALL the objects of image 1. NO characters, scenery, pink recoloring, text, subtitles, watermark, labels or motifs from image 2. Maintain the 3:2 landscape ivory sheet, same framing, original object colors, positions, count, orientation, spacing, full silhouettes and all views from image 1. Preserve margins. Use fine lines tinted in the local color. No airbrush modeling, no paper grain, no reflective PBR metal, no blurry ambient shadows, no glossy 3D or gradients. Each object should look ready to animate in a Japanese 2D TV cel. Do not add props or panel borders. Preserve full length of both parallel fishing rods at top, each with ONE silver reel, slender pole and one tiny bell at far right. Gold grip knot on top rod, vivid blue knot on second. The two red-white floats and J hooks in middle left must keep the tiny golden knot and blue knot immediately above respective hooks. Mid row keep circular delicate mesh landing net front and side, short wooden handle with brass belt clip. Simplify net pattern without losing transparency. Bottom left keep two goggles views with transparent pale aqua panes, dark charcoal rim and one strap. Bottom right keep empty dark wood rack with TWO round sockets and same short rack bearing two rods, both reel faces and handles turned outward; preserve sockets and rods centered. Remove CGI glints, keep fine crisp contours on the thin components.",
+      "ids": [
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·伞架"
+      ],
+      "generator_output": "exec-bc0fb17f-818e-4511-bb3c-2a502291add8.png",
+      "selection": "选用"
+    },
+    {
+      "file": "inputs/art/v002/prop-catch.png",
+      "source": "inputs/art/v001/prop-catch.png",
+      "sha256": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "EDIT IMAGE 1 in place: faithfully trace the layout and forms of this established animation model sheet in a cleaner drawing style. Image 2 is ONLY a linework and color-treatment sample: thin tapered warm chromatic contours, clean shapes of flat local color, and a single clearly edged shadow tone beneath the forms; gentle warm daylight; a very few short angular flat highlights. Translate the look of that TV cel onto ALL the objects of image 1. NO characters, scenery, pink recoloring, text, subtitles, watermark, labels or motifs from image 2. Maintain the 3:2 landscape ivory sheet, same framing, original object colors, positions, count, orientation, spacing, full silhouettes and all views from image 1. Preserve margins. Use fine lines tinted in the local color. No airbrush modeling, no paper grain, no reflective PBR metal, no blurry ambient shadows, no glossy 3D or gradients. Each object should look ready to animate in a Japanese 2D TV cel. Do not add props or panel borders. Most important change: remove the photorealistic all-over fish scale pattern entirely. Use a single blue-gray back and silver-white belly, THREE slightly darker oval spots on the upper flank, three or four short sparse scale ticks, simplified pale forked tail and fins. Keep all three fish views at top. Lower left preserve both fin closeups, blank butter-yellow wet paper adhered to one tail, second only half peeled with white fibers, lower middle TWO loose labels. Lower right two sturdy dark wooden buckets with two iron bands each, bail up on empty bucket, bail down on full bucket with exactly TWO upright silver fish tails and one little yellow label each. No string on labels.",
+      "ids": [
+        "人物·鲈鱼",
+        "道具·鱼尾价签",
+        "道具·木提桶"
+      ],
+      "generator_output": "exec-5098c5c9-579b-40db-94fe-661123c994ff.png",
+      "selection": "选用"
+    },
+    {
+      "file": "inputs/art/v002/prop-creatures.png",
+      "source": "inputs/art/v001/prop-creatures.png",
+      "sha256": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "EDIT IMAGE 1 in place: faithfully trace the layout and forms of this established animation model sheet in a cleaner drawing style. Image 2 is ONLY a linework and color-treatment sample: thin tapered warm chromatic contours, clean shapes of flat local color, and a single clearly edged shadow tone beneath the forms; gentle warm daylight; a very few short angular flat highlights. Translate the look of that TV cel onto ALL the objects of image 1. NO characters, scenery, pink recoloring, text, subtitles, watermark, labels or motifs from image 2. Maintain the 3:2 landscape ivory sheet, same framing, original object colors, positions, count, orientation, spacing, full silhouettes and all views from image 1. Preserve margins. Use fine lines tinted in the local color. No airbrush modeling, no paper grain, no reflective PBR metal, no blurry ambient shadows, no glossy 3D or gradients. Each object should look ready to animate in a Japanese 2D TV cel. Do not add props or panel borders. Remove marbled texture on large dark fish; convert into a small number of large plate-like charcoal slate scale shapes like stone, flat shadow under each overlapping edge, dark wide fan tail, pale slate belly, amber round eye. Keep upper full profile and center-row front and rear. Preserve the two separate matching eye details, the left closed and disguised as a single narrow diagonal seam, the right open. Keep the bottom row on a flat light dusty blue strip, four views of same small single-tailed arctic fox with gray ear tips and wispy tapered white tail: front, standing profile facing right, back, running LEFT with the tail trailing right and tip curled up. In the running view, show the edge of the far hind paw behind the near extended hind leg so anatomy is readable. Keep the fox pure white with warm pale lavender cel shadows. No text.",
+      "ids": [
+        "人物·巨型黑鱼",
+        "人物·雪狐"
+      ],
+      "generator_output": "exec-8a4f7c43-c1da-4aa9-9792-9da04a1768bc.png",
+      "selection": "选用",
+      "candidate": "drafts/art/v002/prop-creatures-candidate.png",
+      "candidate_output": "exec-bf304640-8cbb-46ff-a9a8-833d61d7b8f1.png",
+      "candidate_review": "第一版动姿远后足未与近足分开。",
+      "revision_prompt": "Precise SMALL REGION CORRECTION to Image 1. Reproduce this exact landscape model sheet with only one change. Image 2 is a style sample only, no people, no logos or text, no borrowing its subject. The white arctic fox RUNNING TO THE LEFT in the lower right corner appears to have a missing hind leg. Correct its rear anatomy by drawing TWO SEPARATED running rear legs, both visible along the blue background. Keep the left-reaching front paws unchanged. The nearer hind leg stretches straight behind the fox, whereas the farther hind leg bends visibly under the belly with tucked hock and full paw in lavender shadow, visible a bit lower and further LEFT than the other hind leg. Four legs, four separated paws. Only the running fox at the bottom right needs this correction. Keep all other designs identical, especially all the fish views, its amber eye and closed seam closeup, all three standing fox poses, consistent thin chromatic contour and flat cel shadow colors. Keep canvas identical. No borders or captions."
+    },
+    {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "source": "inputs/art/v001/prop-rigging.png",
+      "sha256": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "EDIT IMAGE 1 in place: faithfully trace the layout and forms of this established animation model sheet in a cleaner drawing style. Image 2 is ONLY a linework and color-treatment sample: thin tapered warm chromatic contours, clean shapes of flat local color, and a single clearly edged shadow tone beneath the forms; gentle warm daylight; a very few short angular flat highlights. Translate the look of that TV cel onto ALL the objects of image 1. NO characters, scenery, pink recoloring, text, subtitles, watermark, labels or motifs from image 2. Maintain the 3:2 landscape ivory sheet, same framing, original object colors, positions, count, orientation, spacing, full silhouettes and all views from image 1. Preserve margins. Use fine lines tinted in the local color. No airbrush modeling, no paper grain, no reflective PBR metal, no blurry ambient shadows, no glossy 3D or gradients. Each object should look ready to animate in a Japanese 2D TV cel. Do not add props or panel borders. Upper row retain both frontal and three-quarter views of the ice-blue great anchor. Convert mirrored polished chrome and fake glints to simple sky blue cel-color planes with a few white wedge highlights. The flat crown between two raised arrow-shaped flukes forms a standing platform, as wide as in the original. Preserve the ring, deep blue flexible rope, one narrow free brass tip per view. Keep middle row red and white checked cloth extended and gathered, copper eyelets along the long edge, white tassel fringe. Lower left preserve red quick-release cord at the very leftmost ring with one side loop and exactly TWO hanging ends clearly separated, a longer and a shorter end, white silky tassel alongside. Lower right keep dark teal rope threading three copper eyelets in red checked fabric. No changes to overall layout.",
+      "ids": [
+        "道具·巨锚与锚索",
+        "道具·格篷与红绳"
+      ],
+      "generator_output": "exec-f5707279-bb80-4390-9a1b-33956a43345a.png",
+      "selection": "选用"
+    },
+    {
+      "file": "inputs/art/v002/prop-break.png",
+      "source": "inputs/art/v001/prop-break.png",
+      "sha256": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "EDIT IMAGE 1 in place: faithfully trace the layout and forms of this established animation model sheet in a cleaner drawing style. Image 2 is ONLY a linework and color-treatment sample: thin tapered warm chromatic contours, clean shapes of flat local color, and a single clearly edged shadow tone beneath the forms; gentle warm daylight; a very few short angular flat highlights. Translate the look of that TV cel onto ALL the objects of image 1. NO characters, scenery, pink recoloring, text, subtitles, watermark, labels or motifs from image 2. Maintain the 3:2 landscape ivory sheet, same framing, original object colors, positions, count, orientation, spacing, full silhouettes and all views from image 1. Preserve margins. Use fine lines tinted in the local color. No airbrush modeling, no paper grain, no reflective PBR metal, no blurry ambient shadows, no glossy 3D or gradients. Each object should look ready to animate in a Japanese 2D TV cel. Do not add props or panel borders. Make pale ivory canvas and wood look hand drawn with clean flat cream and honey shapes. Keep the two views of the same simple wooden folding chair, X-shaped leg pair at each side sharing single brass pivot, NO extra legs or rails, top right depressed empty canvas seat detail showing the indentation but REMOVE the random stone. Preserve narrow low matching plank table. Bottom row, two views of same teacup and saucer with a single fine teal stripe around the rims. First has calm amber tea a finger below the lip. Second is slightly tilted, tea touches the rim on one side, no spills; saucer tilts together with the cup, foot still rests flat on it. Right keep the pastry with a crescent bite and its last small triangular flaky corner separate. Rich golden yellow with very few flat highlights, not plastic glazed. No extra snacks.",
+      "ids": [
+        "道具·折椅与小桌",
+        "道具·茶具",
+        "道具·馅饼"
+      ],
+      "generator_output": "exec-46ce84e9-f13b-4adb-8b85-9635048fb392.png",
+      "selection": "选用",
+      "candidate": "drafts/art/v002/prop-break-candidate.png",
+      "candidate_output": "exec-aed2fac9-02be-43ab-bf4e-62a6c2f35819.png",
+      "candidate_review": "第一版斜杯悬起，杯底未坐实。",
+      "revision_prompt": "Precise SMALL REGION CORRECTION to Image 1. Trace this exact anime model sheet, keeping composition, content and color identical except for the MIDDLE CUP of tea in the BOTTOM ROW. Image 2 is line style only, no people, logos, text or scenery from that reference. The tilted cup's tiny foot is floating unnaturally off the saucer. Make that second cup sit UPRIGHT, as straight as the left cup with its foot resting completely flat on its level saucer and a clean contact shadow. Show a gently curved amber wave WITHIN that second upright cup, sloshing toward the inner rim at the RIGHT and lower at the left side. The lip of the cup stays straight and horizontal. No spill. Keep the left cup unchanged with calm tea. Do not move, add or remove any object. Keep the empty concave seat insert at top right and both chairs, table and pastries intact. Remove the tiny white rectangle from the cloth back of the large chair; no tag, just ivory cloth. Preserve thin warm chromatic outlines and clean flat cel fills, no blurry shading."
+    },
+    {
+      "file": "inputs/art/v002/prop-dusk.png",
+      "source": "inputs/art/v001/prop-dusk.png",
+      "sha256": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "EDIT IMAGE 1 in place: faithfully trace the layout and forms of this established animation model sheet in a cleaner drawing style. Image 2 is ONLY a linework and color-treatment sample: thin tapered warm chromatic contours, clean shapes of flat local color, and a single clearly edged shadow tone beneath the forms; gentle warm daylight; a very few short angular flat highlights. Translate the look of that TV cel onto ALL the objects of image 1. NO characters, scenery, pink recoloring, text, subtitles, watermark, labels or motifs from image 2. Maintain the 3:2 landscape ivory sheet, same framing, original object colors, positions, count, orientation, spacing, full silhouettes and all views from image 1. Preserve margins. Use fine lines tinted in the local color. No airbrush modeling, no paper grain, no reflective PBR metal, no blurry ambient shadows, no glossy 3D or gradients. Each object should look ready to animate in a Japanese 2D TV cel. Do not add props or panel borders. Eliminate the noisy wool grain, glitter on metal, chrome reflections and 3D brass rendering. For folded blanket, draped blanket and damp corner use smooth large angular flat camel-tan color shapes, a narrow stitched darker border and one teardrop under the darkened wet patch at lower left. Lantern: matte warm golden brass in two views with same arched carry handle, round glass, wick with small golden flame. For the side view orient the adjustment knob to obey the direction in the front view. Lower right keep exactly TWO matching closed rounded rectangular tins showing blank unbroken vertical cream paper seal on each and one magnified detail. Lid seam must disappear BEHIND the paper strip, never across it, seal crosses from lid over the edge to the lower body. No box opened.",
+      "ids": [
+        "道具·毛毯",
+        "道具·小灯",
+        "道具·饵盒"
+      ],
+      "generator_output": "exec-dfbac865-9c39-49ce-acc4-d727a473b0c3.png",
+      "selection": "选用"
+    }
+  ],
+  "assets": [
+    {
+      "id": "道具·潜水镜",
+      "kind": "prop",
+      "design": "## 道具 · 潜水镜\n\n- 外观特征：两副透明大镜片，细暗边，贴头窄带。镜片反光偏在外角，露出眼睛。\n- 本集状态：湖底罩眼，出水翻至额头，戴到篷布归位。回钓台裹毯时已摘下。",
+      "usage": "S01 镜框位置与反光、S03 镜框位置与反光、S04 镜框位置与反光、S05 镜框位置与反光、S32 镜框位置与反光、S33 镜框位置与反光、S35 镜框位置与反光、S37 镜框位置与反光、S38 镜框位置与反光、S39 镜框位置与反光、S40 镜框位置与反光、S41 镜框位置与反光、S42 镜框位置与反光、S43 镜框位置与反光、S45 镜框位置与反光、S46 镜框位置与反光、S47 镜框位置与反光、S48 镜框位置与反光、S49 镜框位置与反光、S52 镜框位置与反光、S53 镜框位置与反光、S54 镜框位置与反光、S55 镜框位置与反光、S56 镜框位置与反光、S58 镜框位置与反光、S61 镜框位置与反光",
+      "file": "inputs/art/v002/prop-tackle.png",
+      "scale": "一副宽近一张脸，窄带贴太阳穴，镜片下沿不盖口鼻。",
+      "review": "左下正视、斜侧统一成暖灰细边、透水绿色镜片和小块硬边白光，眼部保持透明。出水后镜框上翻到额头。",
+      "views": {
+        "穿戴位置": "inputs/art/v002/prop-tackle.png"
+      },
+      "before": "镜面反光接近商品摄影，框带偏厚重。"
+    },
+    {
+      "id": "道具·双竿钓组",
+      "kind": "prop",
+      "design": "## 道具 · 双竿钓组\n\n- 外观特征：两支细竿，银色圆线轮，各带一漂一钩一只梢铃。达妮卡的柄和钩上是蓝结，薇斯纳的是金结，结紧挨弯钩上方。\n- 本集状态：岸上金左蓝右，水下从另一面看双钩，蓝在左。两人互挂，脱钩后一并入伞架，线轮同朝外，松线交叉，灯下解线。喷泉只抛蓝竿。",
+      "usage": "S01 蓝金归属与线位、S03 蓝金归属与线位、S04 蓝金归属与线位、S06 蓝金归属与线位、S07 倒转的银色线轮、S08 蓝金归属与线位、S09 双钩落点、两漂间距、S10 蓝金归属与线位、S26 两漂间距、S27 蓝金归属与线位、S32 蓝金归属与线位、S34 蓝金归属与线位、S35 蓝金归属与线位、S37 蓝金归属与线位、S38 蓝金归属与线位、S39 蓝金归属与线位、S40 蓝金归属与线位、S41 蓝金归属与线位、S42 蓝金归属与线位、S45 蓝金归属与线位、S47 蓝金归属与线位、S48 蓝金归属与线位、S49 蓝金归属与线位、S50 蓝金归属与线位、S51 蓝金归属与线位、S63 蓝金归属与线位、S64 蓝金归属与线位、S65 蓝金归属与线位、S71 蓝金归属与线位、S72 蓝金归属与线位",
+      "file": "inputs/art/v002/prop-tackle.png",
+      "scale": "按全竿约一人身高稍长、轮径一掌宽排，挂钩和浮漂是放大细节。",
+      "review": "深蓝竿身保留简单金纹，银轮边收成灰紫色块。两只铃、两柄与弯钩的金蓝结分明。岸上金左蓝右，水下反看。",
+      "before": "金属轮轴和软木柄高光太细碎，长竿的渐变像抛光模型。"
+    },
+    {
+      "id": "道具·小抄网",
+      "kind": "prop",
+      "design": "## 道具 · 小抄网\n\n- 外观特征：短柄带腰扣，圆形细金属框，网兜透，口径约一前臂，恰好套住黑鱼的一只眼。\n- 本集状态：先在薇斯纳右腰硌人，换左腰后柄朝后。左手交竿取网，网圈从眼睛移到流苏，俯冲时扣回原位。",
+      "usage": "S08 网圈尺度与腰扣、S10 网圈尺度与腰扣、S13 网圈尺度与腰扣、S14 网圈尺度与腰扣、S15 网圈尺度与腰扣、S18 网圈尺度与腰扣、S19 网圈尺度与腰扣、S22 网圈尺度与腰扣、S23 网圈尺度与腰扣、S30 网圈尺度与腰扣、S37 网圈尺度与腰扣、S38 网圈尺度与腰扣、S39 网圈尺度与腰扣、S40 网圈尺度与腰扣、S41 网圈尺度与腰扣、S42 网圈尺度与腰扣、S45 网圈尺度与腰扣、S48 网圈尺度与腰扣、S49 网圈尺度与腰扣、S50 网圈尺度与腰扣、S52 网圈尺度与腰扣、S53 网圈尺度与腰扣、S54 网圈尺度与腰扣、S55 网圈尺度与腰扣、S58 网圈尺度与腰扣",
+      "file": "inputs/art/v002/prop-tackle.png",
+      "scale": "圈径按薇斯纳一前臂定，短木柄约半个圈径，正对黑鱼时网内圈正好框眼。",
+      "review": "正、侧视均有圆形薄框和短柄腰扣，网兜改用少量清楚的蓝紫交线。S15 后扣在左腰，S52 显出完整圆口。",
+      "views": {
+        "挂扣位置": "inputs/art/v002/prop-tackle.png"
+      },
+      "before": "原版重叠网线过淡，木柄带连续反光。"
+    },
+    {
+      "id": "道具·伞架",
+      "kind": "prop",
+      "design": "## 道具 · 伞架\n\n- 外观特征：门柱旁深木双孔架，孔径容纳竿柄，正面低于线轮。\n- 本集状态：先空，双竿一起滑入，线轮朝外，竿线交叠。",
+      "usage": "S51 双孔间距",
+      "file": "inputs/art/v002/prop-tackle.png",
+      "scale": "并排两孔大于两只软木柄，孔心间距大于一只线轮，木架顶低于线轮。",
+      "review": "右下空、满两态均保留低矮双孔架。木面压成棕色块，孔口分离，S51 两柄入架后线轮同朝外，交叉的松线在原画接上。",
+      "views": {
+        "门柱位置": "inputs/art/v002/prop-tackle.png"
+      },
+      "before": "木纹与金包角的镜面反射抢过了两个插孔。"
+    },
+    {
+      "id": "人物·鲈鱼",
+      "kind": "character",
+      "design": "## 人物 · 鲈鱼\n\n- 外观特征：银灰细鳞，背部三道淡斑，腹白，尾鳍浅灰开叉。长度约一段前臂，单只手能托住中段。与黑鱼眼睛同量级。\n- 本集状态：鱼铺两尾各有一签。薇斯纳的先挂蓝结，达妮卡的后挂金结，水下并排时都已去签。花园桶里另两尾有签，只揭近处一张。",
+      "usage": "S01 银灰鳞色与尾鳍、S02 银灰鳞色与尾鳍、S03 银灰鳞色与尾鳍、S04 银灰鳞色与尾鳍、S05 银灰鳞色与尾鳍、S06 两尾相对高度、S07 气泡内双鱼倒影、S31 银灰鳞色与尾鳍、S32 银灰鳞色与尾鳍、S33 银灰鳞色与尾鳍、S34 银灰鳞色与尾鳍、S35 银灰鳞色与尾鳍、S36 两道剪影、S37 银灰鳞色与尾鳍、S73 银灰鳞色与尾鳍、S80 银灰鳞色与尾鳍、S81 尾鳍纹理、S82 尾鳍纹理",
+      "file": "inputs/art/v002/prop-catch.png",
+      "scale": "一尾约一前臂，鱼身宽可单手托住，约为网圈直径。",
+      "review": "侧面由三块灰斑、银灰背、浅腹、叉尾认鱼，正面和尾向也在上排。将碎鳞光换成少数短线和两处集中反光，便于同镜画两尾。",
+      "views": {
+        "front": "inputs/art/v002/prop-catch.png",
+        "side": "inputs/art/v002/prop-catch.png",
+        "back": "inputs/art/v002/prop-catch.png"
+      },
+      "before": "满身重复亮片像鱼鳞照片，缩小容易闪。"
+    },
+    {
+      "id": "道具·鱼尾价签",
+      "kind": "prop",
+      "design": "## 道具 · 鱼尾价签\n\n- 外观特征：两指宽浅黄薄纸，短边贴在尾鳍，湿后边角卷起。纸层侧缘见白纤维，无须可读价格。\n- 本集状态：开头撕干净，达妮卡手心两张齐叠，随后收进袖口。花园新鱼上的纸只撕一半，最后仍与尾鳍相连。",
+      "usage": "S01 浅黄纸边与粘合状态、S02 浅黄纸边与粘合状态、S04 浅黄纸边与粘合状态、S31 浅黄纸边与粘合状态、S32 浅黄纸边与粘合状态、S33 浅黄纸边与粘合状态、S34 浅黄纸边与粘合状态、S73 浅黄纸边与粘合状态、S80 浅黄纸边与粘合状态、S81 浅黄纸边与粘合状态、S82 浅黄纸边与粘合状态",
+      "file": "inputs/art/v002/prop-catch.png",
+      "scale": "浅黄短边约两指宽，固定在一片尾鳍上，不能大过整个尾叉。",
+      "review": "下排浅黄纸在灰尾上分明。整贴有卷角水珠，半揭外沿留白纤维，未与尾鳍完全分开。另两枚散签平列，S33 由黑手套把它们叠齐。",
+      "views": {
+        "揭签指法": "inputs/art/v002/prop-catch.png"
+      },
+      "before": "价签与密鳞重叠，湿角反光接近塑料膜。"
+    },
+    {
+      "id": "道具·木提桶",
+      "kind": "prop",
+      "design": "## 道具 · 木提桶\n\n- 外观特征：深木条围成，桶口略大于两尾鱼并排的宽度，铁箍和可活动提梁。\n- 本集状态：两尾鲈鱼尾端朝上，卫兵刚倾桶就被按住，最后扶正，池子里始终没有鱼。",
+      "usage": "S73 桶沿与倾角、S80 桶沿与倾角",
+      "file": "inputs/art/v002/prop-catch.png",
+      "scale": "桶口并排容两尾鱼，直径约一前臂，桶高以两只尾鳍能露出为准。",
+      "review": "深色木板分块、两道铁箍和活动提梁均保留。空桶立梁，满桶落梁，两尾鱼各贴一签。S73–80 倾桶、扶正时保持手梁关系。",
+      "views": {
+        "扶桶": "inputs/art/v002/prop-catch.png"
+      },
+      "before": "木纹和亮钉密度高，铁箍像抛光金属。"
+    },
+    {
+      "id": "人物·巨型黑鱼",
+      "kind": "character",
+      "design": "## 人物 · 巨型黑鱼\n\n- 外观特征：背面深灰粗鳞连成石纹，闭眼时仅见斜缝。圆眼直径约一只抄网口，尾鳍宽过双人展臂，整鱼横放略短于餐馆长篷。腹部比背部亮。\n- 本集状态：片头只借背部当石头。重回湖底才睁眼。先吸倒水草，再吞两尾鱼。甩尾脱钩，近岸越栏，格布下坠后整条被送回湖心。",
+      "usage": "S01 只见石纹、S03 只见石纹、S35 只见石缝、S36 鳞缝与眼球直径、S37 暗鳞与轮廓、S43 尾鳍下缘与投影、S45 暗鳞与轮廓、S46 最后一线尾鳍、S49 暗鳞与轮廓、S52 眼与鳞片比例、S53 眼球与腹影、S56 暗鳞与轮廓、S57 布边尾端、S59 暗鳞与轮廓",
+      "file": "inputs/art/v002/prop-creatures.png",
+      "scale": "按画面内一只眼与一网口等径，尾宽超过两人展臂，鱼长略小于长篷。",
+      "review": "顶部侧身、下方正背和两张眼部局部吻合。大鳞面改为灰紫平涂，鳞下硬影显体积。闭合处只留窄缝，S36 才亮出琥珀圆眼。",
+      "views": {
+        "front": "inputs/art/v002/prop-creatures.png",
+        "side": "inputs/art/v002/prop-creatures.png",
+        "back": "inputs/art/v002/prop-creatures.png"
+      },
+      "before": "鳞片满布大理石斑驳纹，闭眼、睁眼的轮廓不够突出。"
+    },
+    {
+      "id": "人物·雪狐",
+      "kind": "character",
+      "design": "## 人物 · 雪狐\n\n- 外观特征：小型白狐，耳尖灰，长尾末端毛细而尖，尾尖抬起时弧度与流苏一致。\n- 本集状态：清晨贴木台窜过，尾尖扫满前景，正午后离画。",
+      "usage": "S18 白尾弧度、S19 白尾弧度",
+      "file": "inputs/art/v002/prop-creatures.png",
+      "scale": "肩高低于膝盖，白尾从根到尖接近躯干长度。与上方黑鱼分区放大，不能同尺。",
+      "review": "下排正、侧、背与低跑四态。第二次修图将远后足屈入腹下，近后足伸向右，奔跑四足分离。白毛用薄紫阴影，耳尖灰，S19 左奔时白尾卷向右上。",
+      "views": {
+        "front": "inputs/art/v002/prop-creatures.png",
+        "side": "inputs/art/v002/prop-creatures.png",
+        "back": "inputs/art/v002/prop-creatures.png"
+      },
+      "before": "跑姿里后爪重合，缩小后只看得见三条腿，原冷灰毛色与样帧的暖色调不合。"
+    },
+    {
+      "id": "道具·巨锚与锚索",
+      "kind": "prop",
+      "design": "## 道具 · 巨锚与锚索\n\n- 外观特征：冰蓝宽刃，平面足放两双鞋。锚端固定软索，手侧留一段窄头活端，粗细能穿过铜环。受力的直段与松弛的垂弧分开。\n- 本集状态：达妮卡右腕控索，薇斯纳从刃底托风。抽锚时索还有余弯，收紧再回脚下。送出活端穿铜环，左手稳住锚端，回掷后索退出铜环。",
+      "usage": "S40 刃面方位与索弧、S41 刃面方位与索弧、S42 刃面方位与索弧、S44 刃面方位与索弧、S45 刃面方位与索弧、S47 刃面方位与索弧、S48 刃面方位与索弧、S49 刃面方位与索弧、S50 索的位置、S51 绷紧的索段、S56 刃面方位与索弧、S58 刃面方位与索弧、S59 刃面方位与索弧",
+      "file": "inputs/art/v002/prop-rigging.png",
+      "scale": "中央柄两侧各留一个人站位，刃面纵深可踩实整只鞋底，软索与细索头均窄于铜环内孔。",
+      "review": "上排正面及斜视，宽刃改用冰蓝平面、短白楔和冷蓝硬影，中央柄两侧保留可供站立的平面。深青索两态都固定于环，活头细而可穿环。",
+      "before": "旧锚像带高亮倒角的三维模型，索与刃交界处太暗。"
+    },
+    {
+      "id": "道具·格篷与红绳",
+      "kind": "prop",
+      "design": "## 道具 · 格篷与红绳\n\n- 外观特征：红白格长篷，临湖长边一排铜环，最左环下垂红绳活结，紧邻一绺白流苏。布幅容纳整条黑鱼，格纹能看清形变。\n- 本集状态：午间拉长端收左角，兜住腰背。黄昏改扯活头解开，风翻布角，穿索收边才承重。回柱后仍是左端那绺丝翘起。",
+      "usage": "S08 格纹与左角绳位、S20 格纹与左角绳位、S21 格纹与左角绳位、S22 格纹与左角绳位、S23 格纹与左角绳位、S24 格纹与左角绳位、S25 格纹与左角绳位、S49 格纹与左角绳位、S53 左端白流苏与红绳、S54 格纹与左角绳位、S55 格纹与左角绳位、S56 格纹与左角绳位、S57 格纹与左角绳位、S58 格纹与左角绳位、S59 格纹与左角绳位、S60 格纹与左角绳位、S61 格纹与左角绳位、S62 左端一绺白丝",
+      "file": "inputs/art/v002/prop-rigging.png",
+      "scale": "篷面长过黑鱼，承重前格纹方正，环口大于索头，左角长绳应垂至桌面上方。",
+      "review": "中排方格平展与下兜可对照，改用团块硬影。下排左角有红活扣、两端和一绺长白丝，右侧示范深青索过铜环。实际环距按平展状态，兜形只看受力。",
+      "views": {
+        "实际位置": "inputs/art/v002/prop-rigging.png"
+      },
+      "before": "褶内反光碎，红格图案与暗部黏在一起。"
+    },
+    {
+      "id": "道具·折椅与小桌",
+      "kind": "prop",
+      "design": "## 道具 · 折椅与小桌\n\n- 外观特征：相同高度的两把浅帆布折椅，木靠框和交叉支腿，坐面受重有弧度。窄木桌略低于手肘，椅间不拦侧坐路径。\n- 本集状态：清晨画右一把滑出再滑回。灯下椅背低于肩线。花园先并排，左椅滑至右椅斜前，椅面朝达妮卡，两只鞋落下后下陷。",
+      "usage": "S08 椅面与木框位置、S10 椅面与木框位置、S11 椅面与木框位置、S12 椅面与木框位置、S13 椅面与木框位置、S14 椅面与木框位置、S15 椅面与木框位置、S18 椅面与木框位置、S19 椅面与木框位置、S27 椅面与木框位置、S63 椅面与木框位置、S64 椅面与木框位置、S65 椅面与木框位置、S66 椅面与木框位置、S68 椅面与木框位置、S69 椅面与木框位置、S70 椅面与木框位置、S71 椅面与木框位置、S72 椅面与木框位置、S74 椅面与木框位置、S75 椅面与木框位置、S76 椅面与木框位置、S77 椅面与木框位置、S79 椅面与木框位置",
+      "file": "inputs/art/v002/prop-break.png",
+      "scale": "两张同款椅，座面到膝弯，桌板在座面以上、坐姿肘部以下。右方桌是独立缩图。",
+      "review": "石块已去除，受压座面留放射折痕，布背没有多余标签。斜视及侧视能看清木支腿和转轴。小桌按独立缩图使用。",
+      "before": "原受力示意多出一块石头，木色描得偏亮，交叉支撑不够突出。"
+    },
+    {
+      "id": "道具·茶具",
+      "kind": "prop",
+      "design": "## 道具 · 茶具\n\n- 外观特征：浅色小瓷杯配同色托碟，杯沿一条细线，茶色透亮，液面距杯口一指。\n- 本集状态：左手端杯，侧坐时茶只荡到杯沿。咽完移杯才开口。起身换回原椅时仍端稳。",
+      "usage": "S08 杯沿与茶面、S10 杯沿与茶面、S11 杯沿与茶面、S13 杯沿与茶面、S14 杯沿与茶面、S15 杯沿与茶面、S16 杯沿与茶面、S18 杯沿与茶面",
+      "file": "inputs/art/v002/prop-break.png",
+      "scale": "杯身一掌可托，茶面较杯沿低约一指。",
+      "review": "复修后两只示意杯的脚圈都平贴托碟，青色杯缘连贯。左边是安静液面，右边茶水向杯内右侧抬起，杯外无溢出。",
+      "before": "旧图杯脚斜离托碟，杯面油亮，难辨茶水是否要洒。"
+    },
+    {
+      "id": "道具·馅饼",
+      "kind": "prop",
+      "design": "## 道具 · 馅饼\n\n- 外观特征：掌心大小的金黄酥皮，边缘缺了几口，最后一角有油光。\n- 本集状态：正午捋流苏时还剩一口，咽下后两手都空了才去打结。",
+      "usage": "S20 咬口大小、S21 咬口大小",
+      "file": "inputs/art/v002/prop-break.png",
+      "scale": "整只如掌心，最后一角约两指宽。",
+      "review": "保留金色、压边、缺口和切开的馅料。高光收成几笔，最右一小角保留分层和油润感，供S20–21 最后一口。",
+      "before": "密集镜面亮点让酥皮像塑料。"
+    },
+    {
+      "id": "道具·毛毯",
+      "kind": "prop",
+      "design": "## 道具 · 毛毯\n\n- 外观特征：两条浅褐色短绒毯，各有一道窄滚边，湿处深半档。\n- 本集状态：各裹一条，左边毯底先盖住铁盒。绕椅换肩时整条跟薇斯纳走，不牵扯达妮卡。",
+      "usage": "S63 绒边与湿痕、S64 绒边与湿痕、S65 绒边与湿痕、S67 绒边与湿痕、S68 绒边与湿痕、S69 绒边与湿痕、S70 绒边与湿痕",
+      "file": "inputs/art/v002/prop-dusk.png",
+      "scale": "两人各一条，单条展开可由肩裹至腿。毯下顶出的小棱角按铁盒实宽画。",
+      "review": "折起、覆物、湿角三态用浅褐平涂与窄色边。角部湿痕深一档，轮廓下只有一滴水，S63 便于接流苏。毯下顶起形状按铁盒实宽排。",
+      "views": {
+        "裹毯": "inputs/art/v002/prop-dusk.png"
+      },
+      "before": "原图每根短毛都见光，像商品图，湿角容易消失。"
+    },
+    {
+      "id": "道具·小灯",
+      "kind": "prop",
+      "design": "## 道具 · 小灯\n\n- 外观特征：手提小灯，圆玻璃罩，暖色灯芯，低于两人的下巴。\n- 本集状态：薄暮立在桌面右后，斜光能扫过铁盒盖缝，反光不盖住封条。",
+      "usage": "S63 光位与暖色范围、S64 光位与暖色范围、S65 光位与暖色范围、S69 光位与暖色范围、S70 光位与暖色范围",
+      "file": "inputs/art/v002/prop-dusk.png",
+      "scale": "桌上灯芯低于两人下巴，灯罩直径约一掌，光只暖到半臂内。",
+      "review": "正面与侧向都保留圆罩、铜提梁和短焰，改为蜜色硬影，只留小亮斑。S63–70 按正面固定旋钮方向，灯放桌右后，不遮封条。",
+      "before": "原铜件像镜面镀层，灯罩内外泛光过多。"
+    },
+    {
+      "id": "道具·饵盒",
+      "kind": "prop",
+      "design": "## 道具 · 饵盒\n\n- 外观特征：同款扁铁盒两只，圆角，侧边有一条浅色封纸从盒盖跨过盖缝粘到盒身，正面无字。\n- 本集状态：达妮卡的先从右侧递来，薇斯纳的再从左侧毯下顶出。两条封纸自始至终完整，最后两盒边沿齐平。",
+      "usage": "S65 盒角和封条状态、S66 盒角和封条状态、S68 盒角和封条状态、S69 盒角和封条状态、S70 盒角和封条状态",
+      "file": "inputs/art/v002/prop-dusk.png",
+      "scale": "两个同尺寸圆角扁盒，可单手递出，封纸宽约一个指节。",
+      "review": "两盒齐排、局部放大，圆角锡灰盒身改为干净平面。浅封纸连续越过盖缝，两条都无切口。S65 先露一盒，S68 第二盒再出。",
+      "before": "盖面金属拉丝和亮边太强，封纸跨缝的细节被削弱。"
+    }
+  ]
+}

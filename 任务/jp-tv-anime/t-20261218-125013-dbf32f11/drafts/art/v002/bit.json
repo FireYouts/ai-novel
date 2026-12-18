@@ -1,0 +1,115 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "version": "v002",
+  "stage": "assets",
+  "scope": "配角和手势局部图。使用时按镜号取相应位置，整张设定页不能当作单镜原画。",
+  "method": "内置 image_gen 编辑。图一为 v001 选用图，图二为作者样帧。原样复制两张输出，核对副本后重开实看。",
+  "source": [
+    "inputs/钓一条就走_漫剧剧本.md",
+    "revisions/plan/v004/视觉设定.md",
+    "revisions/plan/v004/分镜.md",
+    "revisions/plan/v004/plan.json",
+    "drafts/art/bit.json"
+  ],
+  "style_review": [
+    "inputs/画风样帧-20261217.png"
+  ],
+  "style_origin": "作者提供的 Snipaste_2026-12-17_02-06-18.png 与任务留存样帧逐字节核对一致。仅取线色、影界、肤色与背景虚实。",
+  "assets": [
+    {
+      "id": "人物·餐馆客人",
+      "kind": "character",
+      "file": "inputs/art/v002/bit-diners.png",
+      "usage": "S49 头肩位置与反应、S54 头肩位置与反应、S57 鼻尖高度和表情、S58 头肩位置与反应、S60 头肩位置与反应",
+      "limited": "群像只见坐姿头肩，近处第一位只取侧脸。",
+      "review": "临栏栗发客人从上格到下方两格保留米白领、橄榄绿背心及前额翘发，鼻尖与格篷分开。S49、S54 参考上排席位及通道。S57 取下排由仰望转闭眼。S58 仍闭眼，S60 听到最后几滴水才睁眼。后排只作群像，家具与建筑按餐馆主场景。",
+      "scale": "右下格鼻尖与篷底相隔约 60 像素，约为该侧脸耳高的三分之二。用于核对“一寸”的视觉距离。S57 下压至窄亮缝可读后停八格，篷底不可贴鼻。",
+      "design": "## 人物 · 餐馆客人\n\n- 外观特征：数排常服食客，色彩低饱和。临栏第一位侧脸鼻尖略翘，浅色衣领方便在篷下的阴影中辨位。\n- 本集状态：满座，仰头、闭眼、听雨后才睁眼。近处那位始终坐在同一个位置。没有可听清的台词。"
+    },
+    {
+      "id": "人物·卫兵",
+      "kind": "character",
+      "file": "inputs/art/v002/bit-hands-final.png",
+      "usage": "S73 深袖和握桶手势、S80 深袖和握桶手势",
+      "limited": "按来稿只允许手与肘下袖段入画，不补脸或全身倒影。",
+      "review": "S73、S80 参照左上深蓝袖与单枚黄铜扣。宽掌从下方托住桶底，拇指抵在桶壁上，未遮住两张价签。托底手指部分由桶底和画缘遮挡。S73 倾桶另按分镜排受力。",
+      "scale": "前景手宽约为桶口长径的三分之一，指腹托住最下方铁箍附近，不能拿提梁代替托底。",
+      "design": "## 人物 · 卫兵\n\n- 外观特征：只见前臂与手，深色制服袖口有一道金属扣，手掌宽，袖边干净。\n- 本集状态：树篱下托桶底、倾桶，被按住后扶正。脸、躯干和树篱上的倒影全部避开画面。"
+    },
+    {
+      "id": "人物·小女仆",
+      "kind": "character",
+      "file": "inputs/art/v002/bit-hands-final.png",
+      "usage": "S73 白袖与裸指、S80 白袖与裸指、S81 裸指捏角、S82 两指位置",
+      "limited": "只见裸指、手腕和白窄袖口，树篱以上无人。",
+      "review": "左上白窄袖与裸指按住桶口，示范 S80 的单手位置。S73 按剧本另有一手同按另一处桶沿。右上短甲、拇指垫与食指捏纸角可读，S81 揭至一半，S82 两指不松，半张仍连在尾鳍。",
+      "scale": "裸指较卫兵窄。鱼尾纸签短边约一指、长边约两指宽。捏角时保留卷边及贴住尾鳍的半张。",
+      "design": "## 人物 · 小女仆\n\n- 外观特征：只见手和白色窄袖口。指甲短，裸指，露一点手腕。与达妮卡的黑手套清晰区分。\n- 本集状态：先按木桶，后腾出一手捏价签。惊喊时手抖，最后两指仍夹住纸角，始终不露脸。"
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "人物·薇斯纳",
+      "file": "inputs/art/v002/bit-hands-final.png",
+      "usage": "S11、S44 左下区，右手小指勾风的末姿。",
+      "review": "左下白手套右手，拇指偏远侧，三根长指由指缝分开，外侧小指向掌心弯成钩。保留浅青袖和金边。S11、S44 参考勾指末姿，入镜时尚未勾起。",
+      "scale": "小指末节回扣，根部仍低于无名指，保留邻指间的细负形。",
+      "reference_at_review": "inputs/art/v001/lead-v.png"
+    },
+    {
+      "id": "人物·达妮卡",
+      "file": "inputs/art/v002/bit-hands-final.png",
+      "usage": "S02 右下区，左手黑手套撕签时的拇食指支点。",
+      "review": "右下黑手套左手、红腕带与扇褶白袖口清楚，拇指和食指夹住同一纸角。S02 此处是撕签中途，退出时整张揭净。上排裸指保留半张的收尾动作只给小女仆。",
+      "scale": "纸签依鱼尾宽度核对，拇指垫与食指尖夹住同一纸角，纸张朝画右带出。",
+      "reference_at_review": "inputs/art/v001/lead-d3.png"
+    }
+  ],
+  "images": [
+    {
+      "id": "bit-hands-final",
+      "file": "inputs/art/v002/bit-hands-final.png",
+      "selected": true,
+      "source": "exec-24f26dd9-ad66-4679-b67e-4d58914811f6.png",
+      "generated_id": "exec-24f26dd9-ad66-4679-b67e-4d58914811f6",
+      "entries": [
+        "人物·卫兵",
+        "人物·小女仆",
+        "人物·薇斯纳",
+        "人物·达妮卡"
+      ],
+      "input_images": [
+        "inputs/art/v001/bit-hands-final.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Use case: style-transfer. Image 1 is the sole EDIT TARGET. Image 2 is the user's Japanese anime style sample for line, color and rendering ONLY. Re-ink and repaint Image 1 as a polished cel from that same contemporary Japanese TV production. Preserve the 3:2 landscape 1536 x 1024 sheet, original panels, white gutters, camera, positions, gestures, adult characters and narrative beats of Image 1. Use image 2's thin tapered LOCAL COLOR outlines, warm pale ivory skin with just one sharply cut pale peach shadow, clear simple flat color shapes, matte surfaces, brighter gentle light, crisp subject against a softly painted, restrained background. Remove granular fabric, photographic gradients, texture noise, excessive reflections, haloes and stippling. Do NOT transfer the subject, pink hair, pointed ears, room, lettering or watermark of Image 2. Clean artwork only, no writing, numbers, prices, captions, logo, labels containing text, arrows or marks. Four equal panels as Image 1, showing ONLY lower arms, cuffs, hands and props. Keep the crop free of heads and bodies. Treat finger anatomy and contact as the important acting. Exactly five anatomical digits per hand, some naturally occluded. Maintain the wrist angles, simplify knuckle creases, taper the fingertips.\nUPPER LEFT: Under soft green hedge, the broad bare hand with a navy cuff and single brass button on left actually supports the bucket from UNDER the base, thumb on the staves, fingers cupped underneath. On right the slender bare hand with narrow plain white cuff presses DOWN on the right rim with naturally separated relaxed fingers and short nails. Keep the single arched handle with its two pivots, two iron hoops, two silvery forked bass tails rising from the bucket, one small blank yellow paper sticker on EACH tail. Simplify leaf clusters and cobbles behind.\nUPPER RIGHT: Same bare hand pinching exactly the lifted corner of ONE damp pale yellow paper sticker with touching pads of thumb and index, short nail on thumb, other fingers fold behind naturally. Half of that same sticker stays attached flat to the tail, the diagonal lifted flap casts one clean shadow.\nLOWER LEFT: keep the white-gloved RIGHT hand entering from the left, pale mint sleeve with gold trim and white cuff, back of hand towards us. Thumb on the far top edge then three distinct relaxed fingers extending right and only the little finger bent down into a natural J-shaped hook, a shorter final joint curled toward the palm. Retain the clear blue lake behind it.\nLOWER RIGHT: underwater. Preserve the matte black LEFT glove entering from right with thin deep RED wristband and flared white fan-pleated cuff. Bring the black index finger pad right into contact with the visible yellow paper corner pinched against the thumb. The paper visibly runs BETWEEN those fingertips; no empty air between the grasp and paper. The flap is being lifted from a silvery fish tail to the left as in original. Keep a few small bubbles.\nAll fish tails are drawn in simple flat blue-grey and silver cel planes with a handful of clean fin rays, minimal scales and only a few water drops. Soft turquoise water. No photographic caustics. Keep paper a solid light cream-yellow, absolutely blank.",
+      "before": "鱼鳞、叶面和水纹亮点密，右下黑手套食指尖与纸角之间像有一线空隙，读手势时容易先看到蓝色边光。",
+      "review": "上排裸指短甲和按桶位置可见，下排白手套小指与无名指分开。黑手套指腹已合到纸角，红带与白褶仍可辨。桶两道铁箍、两尾两签未变。鱼鳍改用少量银蓝鳍条和色面，树叶与湖面退到后景，右上和右下可对照两次揭签。无脸、无字。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "bit-diners",
+      "file": "inputs/art/v002/bit-diners.png",
+      "selected": true,
+      "source": "exec-f5485b3b-fc2a-4908-9a43-ccb95bbfee54.png",
+      "generated_id": "exec-f5485b3b-fc2a-4908-9a43-ccb95bbfee54",
+      "entries": [
+        "人物·餐馆客人"
+      ],
+      "input_images": [
+        "inputs/art/v001/bit-diners.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Use case: style-transfer. Image 1 is the sole EDIT TARGET. Image 2 is the user's Japanese anime style sample for line, color and rendering ONLY. Re-ink and repaint Image 1 as a polished cel from that same contemporary Japanese TV production. Preserve the 3:2 landscape 1536 x 1024 sheet, original panels, white gutters, camera, positions, gestures, adult characters and narrative beats of Image 1. Use image 2's thin tapered LOCAL COLOR outlines, warm pale ivory skin with just one sharply cut pale peach shadow, clear simple flat color shapes, matte surfaces, brighter gentle light, crisp subject against a softly painted, restrained background. Remove granular fabric, photographic gradients, texture noise, excessive reflections, haloes and stippling. Do NOT transfer the subject, pink hair, pointed ears, room, lettering or watermark of Image 2. Clean artwork only, no writing, numbers, prices, captions, logo, labels containing text, arrows or marks. Keep exactly the existing three panels: full-width top panorama, and two matching close-ups on the bottom. Preserve the SAME adult guest in all three panels, same short chestnut lock sweeping up at the brow, natural human ears, amber eye, slight upturned nose, cream open collar, olive vest. Replace orange skin cast with image 2's warm ivory palette, one peach cut shadow at jaw, much finer brown lines. Group hair into broad masses with a short broken angular shine band. Simple clean amber iris with darker upper arc and tiny catchlight in open eye. No blush, tears or sparkles.\nTOP: Keep the crowd of seated adult restaurant guests looking up from the tables at the red and ivory checked awning, hero guest nearest the left in right-facing profile. Keep the pink-shawl woman with bun, white-bearded elder, dark bearded guest and distinctive faces on the right. Give onlookers slightly varied brows and reactions. Avoid repeated identical gaping mouths. Clarify overlapping heads in back rows, a little more breathing space so every visible head belongs to a body, normal single faces with clean eyes aligned in perspective. Keep an unobstructed central aisle; use simple long wooden benches without vertical chair backs at those tables. Simplify the tableware and food into clean cel shapes, a pitcher, a cup, plate and loaf. Quiet the distant houses and lake into soft out-of-focus pastel shapes; retain warm low sunlight and airy blue sky. Keep clean red and ivory checks following the cloth, no coarse fabric grain.\nBOTTOM: SAME seated guest, distinct right-facing side profile and same upturned head in both panels. One naturally shaped visible eye and one ear, smooth uninterrupted bridge of nose, no dots or blemishes on silhouette. Left panel amber eye open looking upward in surprise, cloth HIGH above. Right panel eye squeezed CLOSED, brow tensed, as the heavy sagging curved checkered cloth stops directly above the nose. Preserve the readable AIR GAP of blue sky between NOSE TIP and CLOTH from image 1, about two thirds of his ear height, approx 60 pixels, no touching nose or hair. Leave the head scale and orientation unchanged. Absolutely no fish or other characters in the bottom close-ups.",
+      "before": "暖橙肤色、布纹和远景高光较重，后排脸距窄，部分椅背与主场景长凳设定有出入。",
+      "review": "上排保留临栏客人、盘发女客、白胡子老人等人原位置。席间去掉竖椅背，桌面器物减少，后排用小面与简线交代，头肩有前后遮挡。栗发改用分段亮带，肤色更浅，颌下一层桃色硬影。右下鼻尖与红格篷之间约 60 像素，头发与布分开。两幅近景保留了原稿远侧眼睑在鼻根上方的一点轮廓。",
+      "size_px": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

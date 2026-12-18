@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>钓一条就走 · 美术图册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#153d3b;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1310px;margin:auto;padding:28px 4vw 70px}a{color:#166a65;text-decoration:none}a:hover{text-decoration:underline}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:2px solid #235349;padding-bottom:16px}strong,small,.ref{color:#a84426;font-weight:bold;letter-spacing:.06em}
+h1,h2,h3,figure,p{margin:0}h1,h2{font-family:"Songti SC",SimSun,serif;line-height:1.25}h1{font-size:clamp(29px,3vw,42px);margin-top:6px}
+h2{font-size:26px;margin:8px 0}h3{font-size:17px}p{color:#4e6966}section{margin-top:28px}
+.feature{display:grid;grid-template-columns:2.05fr 1fr;gap:20px;align-items:start}img{display:block;width:100%}figure img,.hero{border-radius:9px}
+figcaption{font-size:13px;margin-top:5px}.sources{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.sources img{aspect-ratio:1/1;object-fit:contain;background:#e6ede8}nav{position:sticky;top:0;z-index:3;justify-content:flex-start;padding:13px 0;background:#f8f6f0f8;border-bottom:1px solid #ccd9cd}
+button{cursor:pointer;font:inherit;background:transparent;border:1px solid #bfd5cc;padding:6px 16px;border-radius:24px;color:#153d3b}button[aria-pressed=true]{background:#153d3b;color:white;border-color:#153d3b}button:hover{border-color:#a84426}
+#items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px}
+article{background:#fffdf9;border:1px solid #dce3dc;border-radius:12px;overflow:hidden}article img{aspect-ratio:3/2;object-fit:contain;background:#f0efe9}
+.caption{padding:13px 17px 17px}.caption p{font-size:14px;margin-top:5px}#count{margin-left:auto}#items a:hover img,.feature a:hover img{outline:2px solid #d37f50;outline-offset:-2px}
+@media(max-width:800px){.feature,#items{grid-template-columns:1fr}.sources{grid-template-columns:repeat(4,minmax(0,1fr))}nav{gap:4px}button{font-size:13px;padding:5px 10px}#count{font-size:12px}main{padding-top:18px}}
+</style></head>
+<body><main><header><div><small>EP 01　／　美术设定　·　V005</small><h1>钓一条就走</h1></div>
+<div><div>28 项设定　·　18 张选用图　·　82 镜</div><a href="index.html">逐项审阅</a>　<a href="../../../results/分镜试读.html">分镜试读 ↗</a></div></header>
+<section class="feature">
+<figure><a href="../../../inputs/art/v001/lead-d3.png" target="_blank"><img class="hero" src="../../../inputs/art/v001/lead-d3.png" alt="达妮卡正侧背三视图"></a>
+<figcaption>达妮卡　／　正面、右向侧面、背面。点击任意图查看原尺寸。</figcaption></figure>
+<div><span class="ref">原片对照　／　锚刃旋游</span><h2>达妮卡的发饰与裙摆</h2>
+<p>小白饰贴近鬓角，长发低束成鱼尾。前裙的青色菱瓣止于大腿，黑色后摆垂至小腿，白袜配浅口高跟鞋。</p>
+<div class="sources" id="source"></div></div></section>
+<section><h2>本集选用图</h2><p>按使用部位查看。多格图分别表示视角、状态或比例，单镜取对应部分。</p></section>
+<nav id="groups"><span id="count"></span></nav><div id="items"></div>
+</main>
+<script>
+const data=[
+['角色','lead-d3','达妮卡 · 正侧背','黑高领下接银色链坠，左腕红、右腕黑。耳后短层外翘，后发两股之间留缝。'],
+['角色','lead-v','薇斯纳 · 正侧背','高马尾、尖耳、透明粉金薄翼。右胯的粉色蝴蝶结在正视图左侧。'],
+['角色','lead-warm3','揉肩与裹毯','S27 左手按自己的右肩。S63–70 各裹一条毯，绕椅时只有薇斯纳的毯子移位。'],
+['角色','lead-dive3','潜水镜 · 罩眼与推额','上排看镜片及耳侧卡带，下排看出水后的位置。实际对视方向按分镜。'],
+['角色','lead-net','小抄网 · 换腰','S15 从本人右腰移至左腰，粉结位置不变。S52 左手摘网，S54 扣回。'],
+['角色','bit-hands-final','手势与两次撕签','树篱下只露袖、手与鱼桶。水底黑手套要撕净，片尾裸指只揭一半。'],
+['角色','bit-diners','临栏食客','S57 只看鼻尖与兜底的距离。桌椅和立柱取餐馆空景。'],
+['空景','bg-pier','湖畔钓台 · 正反打','清晨从湖看岸，钓台在左、餐馆在右。下格反向看黄昏湖面。'],
+['空景','bg-restaurant-clear','餐馆栈台','临水左端红绳，右后门边空架。S51 双竿归架。铜环穿索参考格篷细节图。'],
+['空景','bg-lake','湖底与黄昏湖面','先认石脊，S36 才露出眼睛。下格取湖心和水上回掷的光色。'],
+['空景','bg-shops','岸街鱼铺','S30 左边蓝短帘、右边红长帘，街心留空。'],
+['空景','bg-garden','王宫后花园','喷泉中轴，浅池无鱼。下格为叶墙旁的石地。'],
+['动物与道具','prop-creatures','巨型黑鱼与雪狐','两种动物分区放大。鱼眼直径以小抄网内圈为准。'],
+['动物与道具','prop-catch','鲈鱼、价签与木桶','鲈鱼约一前臂长。两尾带签，桶身铁箍与活动提梁同款。'],
+['动物与道具','prop-tackle','渔具、潜水镜与双孔架','金结归薇斯纳，蓝结归达妮卡。归架时两只线轮都朝外。'],
+['动物与道具','prop-rigging','巨锚与格篷','左端红活结有两个绳头，铜环排开后再穿索。锚刃能让两人踩稳。'],
+['动物与道具','prop-break','折椅、小桌、杯碟与馅饼','石块只示意座布受压，正片不入镜。茶面晃到杯沿，不能洒。'],
+['动物与道具','prop-dusk','毛毯、小灯与饵盒','S66、S68 先后露出两张完整封纸。小灯靠右后，避开盖缝反光。']
+];
+const el=id=>document.getElementById(id);
+function photo(url,label){return '<a target="_blank" rel="noopener" href="'+url+'"><img alt="'+label+'" src="'+url+'"></a>'}
+for(const [t,label] of [[11.7,'鬓角与白饰'],[56.8,'前片与领口'],[62.38,'袖口与裙摆'],[95.4,'低束与后发']]){
+ el('source').insertAdjacentHTML('beforeend','<figure>'+photo('../../../drafts/art/ref-'+t+'.jpg',label)+'<figcaption>'+label+' · '+t+'s</figcaption></figure>');
+}
+function filter(g){
+ const rows=data.filter(r=>g==='全部'||g===r[0]);
+ el('items').innerHTML=rows.map(([group,file,title,note])=>'<article>'+photo('../../../inputs/art/v001/'+file+'.png',title)+'<div class="caption"><div class="row"><h3>'+title+'</h3><small>'+group+'</small></div><p>'+note+'</p></div></article>').join('');
+ for(const b of el('groups').querySelectorAll('button'))b.setAttribute('aria-pressed',b.textContent===g);
+ el('count').textContent=rows.length+' 张';
+}
+for(const g of ['全部','角色','空景','动物与道具']){
+ const b=document.createElement('button');b.textContent=g;b.onclick=()=>filter(g);el('count').before(b)
+}
+filter('全部')
+</script></body></html>

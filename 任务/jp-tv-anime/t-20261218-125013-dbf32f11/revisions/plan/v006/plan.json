@@ -1,0 +1,205 @@
+{
+  "entry": "script",
+  "through": "assets",
+  "fps": 24,
+  "sources": {
+    "novel": {
+      "file": "inputs/钓一条就走_小说优化版.md",
+      "signature": "dcc6a8dca198aa0b68cf0a844f6e2e3aceb610695866bf9bbe2d1082059e843b"
+    },
+    "script": {
+      "file": "inputs/钓一条就走_漫剧剧本.md",
+      "signature": "40bc4cd47fb07ebd97c4e436c7fc75b7c545e928dabff1d21acc173fbeb0d3f1"
+    },
+    "剧本.md": {
+      "file": "drafts/剧集/EP001/剧本.md",
+      "signature": "4dbff6ca9b5f19e677ef9e585e46a00dd533bde15db66a85987f6464615ad6a6"
+    },
+    "视觉设定.md": {
+      "file": "drafts/剧集/EP001/视觉设定.md",
+      "signature": "2291d8033878d7af06d0bf8e6591d4fbff553ab0fec0f1c9515d09ae79cb5b1e"
+    },
+    "board": {
+      "file": "drafts/剧集/EP001/分镜.md",
+      "signature": "49342463f26b1c39f4f46d809e2ce9f4797aa3d423b23572c6ee5b36c97afe3c"
+    }
+  },
+  "art": {
+    "files": [
+      "inputs/art/v002/bg-garden.png",
+      "inputs/art/v002/bg-lake.png",
+      "inputs/art/v002/bg-pier.png",
+      "inputs/art/v002/bg-restaurant-clear.png",
+      "inputs/art/v002/bg-shops.png",
+      "inputs/art/v002/bit-diners.png",
+      "inputs/art/v002/bit-hands-final.png",
+      "inputs/art/v002/lead-d3.png",
+      "inputs/art/v002/lead-dive3.png",
+      "inputs/art/v002/lead-net.png",
+      "inputs/art/v002/lead-v.png",
+      "inputs/art/v002/lead-warm3.png",
+      "inputs/art/v002/prop-break.png",
+      "inputs/art/v002/prop-catch.png",
+      "inputs/art/v002/prop-creatures.png",
+      "inputs/art/v002/prop-dusk.png",
+      "inputs/art/v002/prop-rigging.png",
+      "inputs/art/v002/prop-tackle.png"
+    ],
+    "files_by_asset": {
+      "人物·薇斯纳": [
+        "inputs/art/v002/bit-hands-final.png",
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/lead-net.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/lead-warm3.png"
+      ],
+      "地点·湖底": [
+        "inputs/art/v002/bg-lake.png"
+      ],
+      "道具·潜水镜": [
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/prop-tackle.png"
+      ],
+      "道具·双竿钓组": [
+        "inputs/art/v002/prop-tackle.png"
+      ],
+      "人物·鲈鱼": [
+        "inputs/art/v002/prop-catch.png"
+      ],
+      "道具·鱼尾价签": [
+        "inputs/art/v002/bit-hands-final.png",
+        "inputs/art/v002/prop-catch.png"
+      ],
+      "人物·巨型黑鱼": [
+        "inputs/art/v002/prop-creatures.png"
+      ],
+      "人物·达妮卡": [
+        "inputs/art/v002/bit-hands-final.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/lead-warm3.png"
+      ],
+      "道具·小抄网": [
+        "inputs/art/v002/lead-net.png",
+        "inputs/art/v002/prop-tackle.png"
+      ],
+      "地点·湖畔钓台": [
+        "inputs/art/v002/bg-pier.png"
+      ],
+      "道具·折椅与小桌": [
+        "inputs/art/v002/prop-break.png"
+      ],
+      "道具·茶具": [
+        "inputs/art/v002/prop-break.png"
+      ],
+      "地点·湖面": [
+        "inputs/art/v002/bg-lake.png",
+        "inputs/art/v002/bg-pier.png"
+      ],
+      "地点·餐馆栈台": [
+        "inputs/art/v002/bg-pier.png",
+        "inputs/art/v002/bg-restaurant-clear.png"
+      ],
+      "道具·格篷与红绳": [
+        "inputs/art/v002/bg-restaurant-clear.png",
+        "inputs/art/v002/prop-rigging.png"
+      ],
+      "人物·雪狐": [
+        "inputs/art/v002/prop-creatures.png"
+      ],
+      "道具·馅饼": [
+        "inputs/art/v002/prop-break.png"
+      ],
+      "地点·岸街鱼铺": [
+        "inputs/art/v002/bg-shops.png"
+      ],
+      "道具·巨锚与锚索": [
+        "inputs/art/v002/prop-rigging.png"
+      ],
+      "人物·餐馆客人": [
+        "inputs/art/v002/bit-diners.png"
+      ],
+      "道具·伞架": [
+        "inputs/art/v002/bg-restaurant-clear.png",
+        "inputs/art/v002/prop-tackle.png"
+      ],
+      "道具·毛毯": [
+        "inputs/art/v002/lead-warm3.png",
+        "inputs/art/v002/prop-dusk.png"
+      ],
+      "道具·小灯": [
+        "inputs/art/v002/prop-dusk.png"
+      ],
+      "道具·饵盒": [
+        "inputs/art/v002/prop-dusk.png"
+      ],
+      "地点·王宫后花园": [
+        "inputs/art/v002/bg-garden.png"
+      ],
+      "人物·卫兵": [
+        "inputs/art/v002/bit-hands-final.png"
+      ],
+      "人物·小女仆": [
+        "inputs/art/v002/bit-hands-final.png"
+      ],
+      "道具·木提桶": [
+        "inputs/art/v002/bit-hands-final.png",
+        "inputs/art/v002/prop-catch.png"
+      ]
+    },
+    "selected": {
+      "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+      "地点·湖底": "inputs/art/v002/bg-lake.png",
+      "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+      "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+      "人物·鲈鱼": "inputs/art/v002/prop-catch.png",
+      "道具·鱼尾价签": "inputs/art/v002/prop-catch.png",
+      "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png",
+      "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+      "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+      "地点·湖畔钓台": "inputs/art/v002/bg-pier.png",
+      "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+      "道具·茶具": "inputs/art/v002/prop-break.png",
+      "地点·湖面": "inputs/art/v002/bg-lake.png",
+      "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png",
+      "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+      "人物·雪狐": "inputs/art/v002/prop-creatures.png",
+      "道具·馅饼": "inputs/art/v002/prop-break.png",
+      "地点·岸街鱼铺": "inputs/art/v002/bg-shops.png",
+      "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png",
+      "人物·餐馆客人": "inputs/art/v002/bit-diners.png",
+      "道具·伞架": "inputs/art/v002/prop-tackle.png",
+      "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+      "道具·小灯": "inputs/art/v002/prop-dusk.png",
+      "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+      "地点·王宫后花园": "inputs/art/v002/bg-garden.png",
+      "人物·卫兵": "inputs/art/v002/bit-hands-final.png",
+      "人物·小女仆": "inputs/art/v002/bit-hands-final.png",
+      "道具·木提桶": "inputs/art/v002/prop-catch.png"
+    },
+    "bindings": {},
+    "scale_error_px": {}
+  },
+  "files": {
+    "inputs/art/v002/bg-garden.png": "7e4bc2fb5bfaed505e3662b9bd1d6f54af725e47f466b60cd6aa209debb24dd2",
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bg-shops.png": "e6fa069c1dcbc5aa0cd4793b9b77e8819fc03bd844ea00b026ee4a3ef74a31d1",
+    "inputs/art/v002/bit-diners.png": "50c691765a324450df8b5f8caf921c5f2c0f5dff632be64bccf229552bea1a8b",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/art/v002/prop-creatures.png": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+    "inputs/art/v002/prop-dusk.png": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83"
+  },
+  "asset_signature": "ddd4dd5c6f40ba65dca307e336c634f2e2a318b3a9dcf9fbb65a27addfa603cb",
+  "production_hash": "bcae9d553ab6bbce62cc2efcfe64e034df6f46323db191880e539acabe46756f"
+}

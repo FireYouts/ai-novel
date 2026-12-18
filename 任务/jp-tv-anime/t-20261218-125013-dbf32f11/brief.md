@@ -2,10 +2,17 @@
 
 本次用新工作流实测一集同人喜剧。先交可阅读、可按时码试读的完整文字分镜及审查，保留同一任务的美术与制片入口。未委托发布。原文件位于 [小说优化版](inputs/钓一条就走_小说优化版.md) 和 [漫剧剧本 v1.0](inputs/钓一条就走_漫剧剧本.md)。已逐文件核对拷贝与 Downloads 原件一致。
 
-## 当前交付 · 美术素材
+## 当前交付 · 画风复核 v006
 
-- 依作者来图与预告纠正达妮卡造型。[对照图册](results/美术图册.html)可直接查看新版和原预告截帧。[逐项审阅](revisions/plan/v005/index.html)对应 [v005 素材清单](revisions/plan/v005/plan.json)。全片 82 镜涉及的 28 项设定共选用 18 张母图，按角色、局部、状态与视点取图。已完成本次委托的美术步骤，等待作者继续，未配音或制作镜头原画。
-- 后续以 [v004 分镜](revisions/plan/v004/分镜.md)、[v004 视觉设定](revisions/plan/v004/视觉设定.md)与 [制片选图](drafts/production.json) 为准。v002 经初审，v003 是标记白饰与服装问题前的美术候选，均已归档。v004 只调整造型设定和 S44、58、76、77、79 对应鞋袜用语，小说原件和剧本原件未改，镜序、对白与时长未动。[分镜试读](results/分镜试读.html)已指向 v004。
+- [美术图册](results/美术图册.html)提供适配后、返修前、左右对照三种视图。对照[作者样帧](inputs/画风样帧-20261217.png)逐张复查，18 张选用图均更新。见[逐图问题与处理](results/画风复核.md)、[审阅页](revisions/plan/v006/index.html)和[清单](revisions/plan/v006/plan.json)。
+- 当前制片以 [v004 分镜](revisions/plan/v004/分镜.md)、[v004 视觉设定](revisions/plan/v004/视觉设定.md)及[选图](drafts/production.json)为准。28 项设定和相关视图均使用 [v002 图片](inputs/art/v002/)，82 镜的镜序、动作、对白及时长未变。停在美术步骤，未开始配音、预演或原画。
+- [达妮卡](inputs/art/v002/lead-d3.png)保留作者标注过的白色小三角、低束鱼尾与修正后服装。三视图发色对齐[裹毯近景](inputs/art/v002/lead-warm3.png)，[潜镜](inputs/art/v002/lead-dive3.png)推额后透出原发色。[薇斯纳](inputs/art/v002/lead-v.png)背后两对翼，粉结固定在本人右胯，[网扣](inputs/art/v002/lead-net.png)经腰带受力。其他细节按[修订记录](drafts/art/v002/)。
+- v005 [旧图册](revisions/plan/v005/美术图册.html)与[旧选图](revisions/plan/v005/production.json)保留备查。
+
+## 上版交付记录 · 美术设定 v005
+
+- 依作者来图与预告纠正达妮卡造型。[上版图册](revisions/plan/v005/美术图册.html)可直接查看新版和原预告截帧。[逐项审阅](revisions/plan/v005/index.html)对应 [v005 素材清单](revisions/plan/v005/plan.json)。全片 82 镜涉及的 28 项设定共选用 18 张母图，按角色、局部、状态与视点取图。已完成本次委托的美术步骤，等待作者继续，未配音或制作镜头原画。
+- 后续以 [v004 分镜](revisions/plan/v004/分镜.md)、[v004 视觉设定](revisions/plan/v004/视觉设定.md)与 [当时的选图](revisions/plan/v005/production.json) 为准。v002 经初审，v003 是标记白饰与服装问题前的美术候选，均已归档。v004 只调整造型设定和 S44、58、76、77、79 对应鞋袜用语，小说原件和剧本原件未改，镜序、对白与时长未动。[分镜试读](results/分镜试读.html)已指向 v004。
 - [达妮卡](inputs/art/v001/lead-d3.png)依作者的[问题定位图](inputs/达妮卡白饰定位.png)与预告，保留低束鱼尾，改小两鬓的白色三角。还原前短后长分片裙、白袜、黑色浅口高跟鞋、肩褶、暗纹袖和腕口扇褶。近景按 [罩眼与推额](inputs/art/v001/lead-dive3.png)、[按肩和裹毯](inputs/art/v001/lead-warm3.png)、[腕带与手势](inputs/art/v001/bit-hands-final.png) 使用。对照以可见部分为限，背部被头发挡住的纹样和静态褶形为动画补绘。
 - [薇斯纳](inputs/art/v001/lead-v.png)与[网扣位置](inputs/art/v001/lead-net.png)配套，粉色结始终在本人右胯。人物大致同高，达妮卡眼位略高。手部图和道具图是局部放大，按手掌、前臂、网口与鱼眼等相对大小放回场景。
 - [主角](drafts/art/lead.json)、[场景](drafts/art/bg.json)、[手部与客人](drafts/art/bit.json)、[道具与动物](drafts/art/prop.json)分别记录内置 image_gen 的实际提示、输入参考及选用依据。旧候选保留以便返查，按清单选图。参考帧来自作者提供的预告，未打包整部视频。

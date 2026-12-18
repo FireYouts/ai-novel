@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
-<title>钓一条就走 · 美术图册</title>
+<title>钓一条就走 · 美术图册 · 画风对照</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#153d3b;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
 main{max-width:1310px;margin:auto;padding:28px 4vw 70px}a{color:#166a65;text-decoration:none}a:hover{text-decoration:underline}
@@ -17,17 +17,43 @@ button{cursor:pointer;font:inherit;background:transparent;border:1px solid #bfd5
 article{background:#fffdf9;border:1px solid #dce3dc;border-radius:12px;overflow:hidden}article img{aspect-ratio:3/2;object-fit:contain;background:#f0efe9}
 .caption{padding:13px 17px 17px}.caption p{font-size:14px;margin-top:5px}#count{margin-left:auto}#items a:hover img,.feature a:hover img{outline:2px solid #d37f50;outline-offset:-2px}
 @media(max-width:800px){.feature,#items{grid-template-columns:1fr}.sources{grid-template-columns:repeat(4,minmax(0,1fr))}nav{gap:4px}button{font-size:13px;padding:5px 10px}#count{font-size:12px}main{padding-top:18px}}
+article{scroll-margin-top:105px}article[id^=bg-] img{aspect-ratio:2.34/1}button:focus-visible,a:focus-visible{outline:3px solid #c37b31;outline-offset:2px}
+.intro{align-items:center;grid-template-columns:1.38fr 1fr}
+.intro img{border:1px solid #e4decf}
+.intro h2{margin:6px 0 11px}
+.intro .copy{padding:0 6px}
+.intro .copy figure{margin:0 0 15px}
+.meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:16px}
+#prior{margin-top:16px;border-block:1px solid #ccd9cd;padding:10px 0}
+#prior summary{cursor:pointer;font-weight:600}#prior .feature{margin-top:16px}
+#mode{display:flex;gap:3px;margin-left:auto;background:#e7ece5;border-radius:26px;padding:3px}
+#mode button{font-size:14px;border:0;padding:5px 12px}
+#mode button[aria-pressed=true]{background:white;box-shadow:0 1px 3px #113b3314;color:#993919;font-weight:700}
+#count{margin:0}#tabs{display:flex;gap:6px;flex-wrap:wrap}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#f4f0e7}
+.pair figure{position:relative}.pair figcaption{position:absolute;left:12px;bottom:12px;padding:2px 11px;font-weight:600;background:#123d38e8;color:white;border-radius:6px}
+.pair figure:first-child figcaption{background:#574a40da}
+#items.compare{grid-template-columns:1fr}.action{font-weight:600;color:#1a625e}
+.caption small{letter-spacing:0}.caption .change{color:#814125;margin-top:6px}.caption .label{font-size:13px;font-weight:700;margin-right:9px}
+.feature figcaption{color:#55716a}
+@media(max-width:800px){.intro{grid-template-columns:1fr}.intro .copy{display:grid;grid-template-columns:1fr 1.1fr;gap:10px;align-items:center;font-size:13px}.intro h2{font-size:19px}.intro .copy figure{margin:0}.meta{margin-top:9px}nav{row-gap:7px}#tabs{width:100%;gap:4px}#mode{margin-left:0}#count{margin-left:auto}.pair figcaption{font-size:11px;left:3px;bottom:3px;padding:1px 5px}}
 </style></head>
-<body><main><header><div><small>EP 01　／　美术设定　·　V005</small><h1>钓一条就走</h1></div>
-<div><div>28 项设定　·　18 张选用图　·　82 镜</div><a href="../revisions/plan/v005/index.html">逐项审阅</a>　<a href="分镜试读.html">分镜试读 ↗</a></div></header>
-<section class="feature">
-<figure><a href="../inputs/art/v001/lead-d3.png" target="_blank"><img class="hero" src="../inputs/art/v001/lead-d3.png" alt="达妮卡正侧背三视图"></a>
+<body><main><header><div><small>EP 01　／　美术设定　·　V006</small><h1>钓一条就走</h1></div>
+<div><div>28 项设定　·　18 张选用图　·　82 镜</div><a href="../revisions/plan/v006/index.html">逐项审阅</a>　<a href="分镜试读.html">分镜试读 ↗</a></div></header>
+<section class="feature intro">
+<figure id="spot"></figure>
+<div class="copy"><figure><a href="../inputs/画风样帧-20261217.png" target="_blank" rel="noopener"><img alt="作者提供的画风样帧" src="../inputs/画风样帧-20261217.png"></a><figcaption>画风参照　／　作者来图</figcaption></figure>
+<div><span class="ref">本次修订　／　线条与光影</span><h2>眼神清楚，远景柔和</h2>
+<p>近看眼睛、发束和下颌的投影，再看毛毯与水面的亮部。角色用细彩线和整块硬影，远处的树影和建筑减淡。人物造型、服装和各场光色沿用本片设定。</p></div></div></section>
+<details id="prior"><summary>查看达妮卡的发饰、服装与预告截帧</summary><section class="feature">
+<figure><div id="turn"></div>
 <figcaption>达妮卡　／　正面、右向侧面、背面。点击任意图查看原尺寸。</figcaption></figure>
 <div><span class="ref">原片对照　／　锚刃旋游</span><h2>达妮卡的发饰与裙摆</h2>
 <p>小白饰贴近鬓角，长发低束成鱼尾。前裙的青色菱瓣止于大腿，黑色后摆垂至小腿，白袜配浅口高跟鞋。</p>
 <div class="sources" id="source"></div></div></section>
-<section><h2>本集选用图</h2><p>按使用部位查看。多格图分别表示视角、状态或比例，单镜取对应部分。</p></section>
-<nav id="groups"><span id="count"></span></nav><div id="items"></div>
+</details>
+<section><div class="row"><h2>本集选用图</h2><a href="../revisions/plan/v005/美术图册.html">查看上版图册 ↗</a></div><p>点图片打开原尺寸。左右对照时左边为返修前，右边为本次选用图。多格设定图按机位和动作分别取用。</p></section>
+<nav id="groups"><div id="tabs" aria-label="类别"></div><div id="mode" role="group" aria-label="查看版本"></div><span id="count" aria-live="polite"></span></nav><div id="items"></div>
 </main>
 <script>
 const data=[
@@ -55,14 +81,40 @@ function photo(url,label){return '<a target="_blank" rel="noopener" href="'+url+
 for(const [t,label] of [[11.7,'鬓角与白饰'],[56.8,'前片与领口'],[62.38,'袖口与裙摆'],[95.4,'低束与后发']]){
  el('source').insertAdjacentHTML('beforeend','<figure>'+photo('../drafts/art/ref-'+t+'.jpg',label)+'<figcaption>'+label+' · '+t+'s</figcaption></figure>');
 }
-function filter(g){
- const rows=data.filter(r=>g==='全部'||g===r[0]);
- el('items').innerHTML=rows.map(([group,file,title,note])=>'<article>'+photo('../inputs/art/v001/'+file+'.png',title)+'<div class="caption"><div class="row"><h3>'+title+'</h3><small>'+group+'</small></div><p>'+note+'</p></div></article>').join('');
- for(const b of el('groups').querySelectorAll('button'))b.setAttribute('aria-pressed',b.textContent===g);
+const files={"bg-garden": "inputs/art/v002/bg-garden.png", "bg-lake": "inputs/art/v002/bg-lake.png", "bg-pier": "inputs/art/v002/bg-pier.png", "bg-restaurant-clear": "inputs/art/v002/bg-restaurant-clear.png", "bg-shops": "inputs/art/v002/bg-shops.png", "bit-diners": "inputs/art/v002/bit-diners.png", "bit-hands-final": "inputs/art/v002/bit-hands-final.png", "lead-d3": "inputs/art/v002/lead-d3.png", "lead-dive3": "inputs/art/v002/lead-dive3.png", "lead-net": "inputs/art/v002/lead-net.png", "lead-v": "inputs/art/v002/lead-v.png", "lead-warm3": "inputs/art/v002/lead-warm3.png", "prop-break": "inputs/art/v002/prop-break.png", "prop-catch": "inputs/art/v002/prop-catch.png", "prop-creatures": "inputs/art/v002/prop-creatures.png", "prop-dusk": "inputs/art/v002/prop-dusk.png", "prop-rigging": "inputs/art/v002/prop-rigging.png", "prop-tackle": "inputs/art/v002/prop-tackle.png"};
+const notes={"lead-v": "删去背面内侧多出的短翅和左胯粉色布片。正背面各两对薄翼，发亮带、翼脉收简，粉结固定在本人右胯。", "lead-d3": "三面统一深青发色和分段亮带，保留贴鬓小白饰、低束鱼尾、腕带与前短后长的裙摆。", "lead-net": "让皮带从腰边接到金属扣，换腰时只移抄网。白手套与网柄留空，减少网眼叠线。", "lead-warm3": "毛毯只留棕包边和几块折影，按肩的四指顺着肩面，笑脸留细斜线，达妮卡只牵动嘴角。", "lead-dive3": "反光收在镜片边缘，隔镜看得清瞳色。推额后两片玻璃都透出原发色，去掉了右下格的错色。", "bit-hands-final": "拇指、食指夹住纸角，黑白手套与裸指各自可辨。减淡鳞光和叶面细纹，保留桶里两枚浅黄签。", "bit-diners": "降低远景对比，简化后排座席。临栏食客保留栗发、浅领和绿背心，闭眼后鼻尖与篷布留亮缝。", "prop-tackle": "压低竿柄纹路和银轮反光，保留金蓝双色结、梢铃、成对鱼钩、短柄网扣与双孔架。", "prop-catch": "鱼身用银灰大面和三处背斑，桶身分木板和两道箍。签纸完整、半揭与两尾入桶分别可认。", "prop-dusk": "毛毯、灯罩和饵盒改成大块亮暗面，毯角保留一滴水，两枚封纸跨过盖缝且完整无字。", "prop-break": "撤去示重石块，座布保留凹痕。杯底贴碟，只有茶面起伏。馅饼留缺口和最后一小角。", "prop-rigging": "锚面按平面分色，绳与锚刃分开。近景保留活结双绳尾、白流苏和深青索过铜环。", "prop-creatures": "鱼鳞改为大块硬影，保留闭目和睁眼两态。雪狐左跑时，近后腿蹬伸，远后腿收起，四足分开。", "bg-lake": "把水面高光分成几组，保留左上漏光、暗色石脊和开阔水域，夕阳倒影只在太阳下方集中。", "bg-pier": "远山、树丛和倒影收成大面。核对两只竿托和餐馆方向，清晨正面、夕照反向。", "bg-garden": "压低远处建筑和树叶的细节，留出亮池沿和深色叶墙。水池中轴对着喷泉，不提前画鱼。", "bg-shops": "简化屋面和石路，把街尾推远。用左蓝短帘和右红长帘区分鱼铺。", "bg-restaurant-clear": "降低远岸对比，聚拢桌下投影。保留左端红绳、白流苏和走道，门边换为与近景同款的铜包角双孔木架。"};
+const prev=file=>'../inputs/art/v001/'+file+'.png';
+const curr=file=>'../'+files[file];
+if(location.hash==='#compare') {
+ const intro=document.querySelector('.intro');intro.hidden=true;intro.style.display='none';
+ const b=document.createElement('button');b.textContent='展开样帧与近景';b.onclick=()=>{
+ intro.hidden=!intro.hidden;intro.style.display=intro.hidden?'none':'grid';
+ b.textContent=intro.hidden?'展开样帧与近景':'收起样帧与近景';
+ };document.querySelector('header').appendChild(b);
+}
+let currentGroup='全部',currentMode=location.hash==='#compare'?'左右对照':'适配后';
+function switcher(parent,labels,change){
+ for(const l of labels) {
+  const b=document.createElement('button');b.textContent=l;b.onclick=()=>{change(l);render()};el(parent).append(b);
+ }
+}
+function render(){
+ const rows=data.filter(r=>currentGroup==='全部'||currentGroup===r[0]);
+ const compare=currentMode==='左右对照',before=currentMode==='返修前';
+ const show=(file,title,early)=>photo(early?prev(file):curr(file),title+(early?' · 返修前':' · 适配后'));
+ el('items').classList.toggle('compare',compare);
+ el('items').innerHTML=rows.map(([group,file,title,note])=>{
+  const same=curr(file)===prev(file);
+  const pics=compare?'<div class="pair"><figure>'+show(file,title,true)+'<figcaption>返修前</figcaption></figure><figure>'+show(file,title,false)+'<figcaption>'+(same?'沿用':'适配后')+'</figcaption></figure></div>':show(file,title,before);
+  return '<article id="'+file+'">'+pics+'<div class="caption"><div class="row"><h3>'+title+'</h3><small>'+group+'</small></div><p>'+note+'</p><p class="change"><span class="label">'+(same?'复核':'修订')+'</span>'+notes[file]+'</p></div></article>';
+ }).join('');
+ for(const b of el('tabs').querySelectorAll('button'))b.setAttribute('aria-pressed',b.textContent===currentGroup);
+ for(const b of el('mode').querySelectorAll('button'))b.setAttribute('aria-pressed',b.textContent===currentMode);
  el('count').textContent=rows.length+' 张';
 }
-for(const g of ['全部','角色','空景','动物与道具']){
- const b=document.createElement('button');b.textContent=g;b.onclick=()=>filter(g);el('count').before(b)
-}
-filter('全部')
+el('spot').innerHTML=photo(curr("lead-warm3"),"哈欠、按肩与裹毯")+'<figcaption>本次选用　／　哈欠、按肩与裹毯　　<a href="#groups">查看全部 ↓</a></figcaption>';
+el('turn').innerHTML=photo(curr("lead-d3"),"达妮卡正侧背三视图");
+switcher('tabs',['全部','角色','空景','动物与道具'],v=>currentGroup=v);
+switcher('mode',['适配后','返修前','左右对照'],v=>currentMode=v);
+render();
 </script></body></html>

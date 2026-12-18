@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-18T13:42:30+00:00",
+  "updated_at": "2026-12-18T13:58:16+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -20,9 +20,9 @@
     },
     "assets": {
       "status": "completed",
-      "note": "完成28项设定，18张选用图已核对。按作者意见修正达妮卡三视图、白饰、服装及关联状态，图册见 results/美术图册.html。停在本阶段。",
-      "updated_at": "2026-12-18T13:42:30+00:00",
-      "output": "revisions/plan/v005/plan.json"
+      "note": "已按作者样帧逐张复核并更新18张选用图，保留修正后的造型，28项设定及82镜引用核对通过。新旧对照见 results/美术图册.html，问题记录见 results/画风复核.md。停在美术步骤。",
+      "updated_at": "2026-12-18T13:58:16+00:00",
+      "output": "revisions/plan/v006/plan.json"
     },
     "acting": {
       "status": "pending"

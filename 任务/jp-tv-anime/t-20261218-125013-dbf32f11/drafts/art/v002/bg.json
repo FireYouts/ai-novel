@@ -1,0 +1,257 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "version": "v002",
+  "stage": "assets",
+  "scope": "六处空景，五张选用母图。双联取所述单格做空间、方位和光色参考。版面不作原画。水平构图按 64∶27 另取景，不能将双联整体拉伸进成片。",
+  "method": "内置 image_gen 分别编辑五张 v001 已选原图。第二张参考为作者指定样帧，只取背景的用色、边线与明暗。逐张对照旧图与返修稿，保留原始 PNG 并核验解码。 餐馆对照渔具页做过局部二修，留存首轮候选。",
+  "source": [
+    "inputs/钓一条就走_漫剧剧本.md",
+    "inputs/钓一条就走_小说优化版.md",
+    "revisions/plan/v004/视觉设定.md",
+    "revisions/plan/v004/分镜.md",
+    "revisions/plan/v004/plan.json",
+    "drafts/art/bg.json"
+  ],
+  "style_review": [
+    "inputs/画风样帧-20261217.png"
+  ],
+  "assets": [
+    {
+      "id": "地点·湖底",
+      "kind": "scene",
+      "file": "inputs/art/v002/bg-lake.png",
+      "usage": "S01 青绿水色与透光、S02 青绿水色与透光、S03 青绿水色与透光、S04 青绿水色与透光、S05 青绿水色与透光、S07 青绿水色与透光、S32 青绿水色与透光、S33 青绿水色与透光、S34 青绿水色与透光、S35 青绿水色与透光、S36 青绿水色与透光、S37 青绿水色与透光",
+      "scale": "石背约占画宽四成，可托一人俯卧。草丛低于石脊，无眼形高光。",
+      "review": "上格左上透光分成几束，暗石外缘和一条斜缝分明。睁眼前无眼、嘴，右半无钩、无鱼。草尖、气泡和睁眼动作另画。 S01–05、S07、S32–37 取上格，画左伏石与画右双钩共用一片水域。",
+      "design": "## 地点 · 湖底\n\n- 外观特征：疏水草，左下大块深色石脊，右半是通透暗青水域。水面反光从左上漏下来，给双钩留干净背景。\n- 本集状态：片头和回到湖底用同一块石脊。睁眼前不画瞳孔、高光或嘴缝。吸水后草尖倒向鱼口，气泡才向斜上方冲开。",
+      "before": "水面焦散和林线细碎亮点太多，深色岩面锐利，石缝容易与后加的钓线混在一起。"
+    },
+    {
+      "id": "地点·湖畔钓台",
+      "kind": "scene",
+      "file": "inputs/art/v002/bg-pier.png",
+      "usage": "S08 板缝与台沿、S10 板缝与台沿、S11 板缝与台沿、S12 板缝与台沿、S13 板缝与台沿、S18 板缝与台沿、S19 板缝与台沿、S27 板缝与台沿、S38 板缝与台沿、S39 板缝与台沿、S49 板缝与台沿、S63 板缝与台沿、S64 板缝与台沿、S70 板缝与台沿",
+      "scale": "铺板横缝与两只竿托确定横移方向。两椅并排后，前方留窄桌位，背后保留一人宽通路。",
+      "review": "上格树丛转成明暗色面，淡金铺板上能读清两只竿托，钓台左开右接餐馆。下格餐馆在左，双托齐平，落日从画左投出一道宽光。绳头和流苏沿用原远景的简笔，近景穿绳与分叉须看餐馆及道具图。 S08、S10–13、S18–19、S27、S49 取上格定位。S38–39 取下格岸侧反打。S63–64、S70 沿用上格平面，参照下格湿板与暮色。",
+      "views": {
+        "主机位": "inputs/art/v002/bg-pier.png",
+        "反向": "inputs/art/v002/bg-pier.png"
+      },
+      "design": "## 地点 · 湖畔钓台\n\n- 外观特征：浅色木板并排伸向湖中，靠水沿有两个竿托。靠岸侧放一桌两椅，椅后留一人宽通道。右端接餐馆木栏。\n- 本集状态：晨光压低，板缝衬出椅脚横移。下午松影拉长。风浪时板面被打湿，薄暮小灯亮起，双竿已从餐馆取回。",
+      "before": "山坡碎花、树叶、近水石子及桩脚亮点太密，湿木地像镜面，暮色的竿托容易混进粼光。"
+    },
+    {
+      "id": "地点·湖面",
+      "kind": "scene",
+      "file": "inputs/art/v002/bg-lake.png",
+      "usage": "S08 水纹与天光、S09 水纹与天光、S26 水纹与天光、S38 水纹与天光、S39 水纹与天光、S40 水纹与天光、S41 水纹与天光、S42 水纹与天光、S43 水纹与天光、S44 水纹与天光、S45 水纹与天光、S46 水纹与天光、S47 水纹与天光、S48 水纹与天光、S49 水纹与天光、S50 水纹与天光、S58 水纹与天光、S59 水纹与天光、S62 水纹与天光",
+      "scale": "下格松林与湖面的交界在本格约半高，水面下半幅由细到粗。水上追逐向右留足横移，回掷向左。",
+      "review": "下格画左金色倒影收成少数横纹，远山松林为低对比色带。湖心留给追逐，线圈、风浪与回掷水花另画。 S08–09 晨景看钓台上格。S26、S38–50、S58–59、S62 取湖面下格，连看钓台下格的近岸高度。",
+      "views": {
+        "湖心": "inputs/art/v002/bg-lake.png",
+        "岸侧": "inputs/art/v002/bg-pier.png"
+      },
+      "design": "## 地点 · 湖面\n\n- 外观特征：浅蓝到青绿的开阔水面，远岸松林低低压一线。临岸木栏与湖心之间留够巨鱼翻身的空水。\n- 本集状态：抛线出两圈水纹，下午两漂不动。风浪从左下向右上顶起，鱼飞回后圆形白浪向岸扩散。",
+      "before": "水面焦散和林线细碎亮点太多，深色岩面锐利，石缝容易与后加的钓线混在一起。"
+    },
+    {
+      "id": "地点·餐馆栈台",
+      "kind": "scene",
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "usage": "S08 临水木构与空间朝向、S20 临水木构与空间朝向、S21 临水木构与空间朝向、S22 临水木构与空间朝向、S23 临水木构与空间朝向、S25 临水木构与空间朝向、S49 临水木构与空间朝向、S50 临水木构与空间朝向、S51 临水木构与空间朝向、S52 临水木构与空间朝向、S53 临水木构与空间朝向、S54 临水木构与空间朝向、S55 临水木构与空间朝向、S56 临水木构与空间朝向、S57 临水木构与空间朝向、S58 临水木构与空间朝向、S59 临水木构与空间朝向、S60 临水木构与空间朝向、S61 临水木构与空间朝向、S62 临水木构与空间朝向",
+      "scale": "红绳末端略高于桌面。短梯靠左柱，长凳低于桌面，过道足以从两列长桌中穿过。临栏落脚高度按成人腰部复核。",
+      "review": "同一机位的浅木桌凳和中间过道分开，左柱前矮梯，第一枚铜环垂红绳，白流苏独悬其旁。右后门开启，门边已换成与渔具图一致的矩形铜包角深木架，两孔皆空。周边窗花和远屋淡化。远处侧桩只作空间参照，接钓台看钓台正向。近景环数和活结按独立篷布图。 S08 远景看钓台上格。S20–23、S25 看正午左篷角，S49–62 复用左绳、临湖栏、过道与右后门，改为湖面下格的黄昏光。",
+      "views": {
+        "主机位": "inputs/art/v002/bg-restaurant-clear.png",
+        "岸侧": "inputs/art/v002/bg-pier.png"
+      },
+      "design": "## 地点 · 餐馆栈台\n\n- 外观特征：临湖一面是齐腰木栏，左邻钓台，右后店门，门旁竖伞架。长桌两侧坐人，中间留一道通路。左篷柱下有一架矮木梯，左端绳头垂到桌面上方。\n- 本集状态：午间从左角看捋丝，黄昏仍从同一侧认红绳。临湖一排客人正处于篷面最低点之下。黑鱼送回左边湖心，木栏和桌面保持完整。",
+      "before": "篷下梁柱、木纹斑点、远岸瓦片和窗花挤在一起，铜环高光太亮，多列桌脚和阴影容易连成一片。 旧图的伞架是圆筒，近景为方架。"
+    },
+    {
+      "id": "地点·岸街鱼铺",
+      "kind": "scene",
+      "file": "inputs/art/v002/bg-shops.png",
+      "usage": "S30 店面与柜沿、S31 店面与柜沿",
+      "scale": "两边柜台以成人腰高为准。同一深度的内端柜沿高度一致，街心够两人从容向两端分开。",
+      "review": "柜台两端等高，左短青帘右长红帘，两条木鱼招牌相向，石路变为浅暖大面。近景网和藤筐仍作店面标志，街心保持空白。分屏前移走左柜上的筐。 S30 两铺隔街，S31 取两侧柜沿作分屏参照。",
+      "design": "## 地点 · 岸街鱼铺\n\n- 外观特征：两家店隔街，西边短帘东边长帘，柜沿高度一致，柜面深棕衬浅色鱼腹。\n- 本集状态：下午街心留空各走一边。分屏左边白手套，右边黑手套，柜沿与两条鱼腹对齐。",
+      "before": "屋瓦、挂网、筐沿和石板的密集线条分散视线，街心的碎亮点会干扰两边分屏对齐。"
+    },
+    {
+      "id": "地点·王宫后花园",
+      "kind": "scene",
+      "file": "inputs/art/v002/bg-garden.png",
+      "usage": "S71 石池与树篱光色、S72 石池与树篱光色、S73 石池与树篱光色、S74 石池与树篱光色、S75 石池与树篱光色、S76 石池与树篱光色、S77 石池与树篱光色、S78 石池与树篱光色、S79 石池与树篱光色、S80 石池与树篱光色",
+      "scale": "池沿低于小腿，石砖横向连通，可并排两椅并留横移路径。下格墙脚缺口仅供暗部定位，桶径依专用道具和手部近景，不把整桶塞过叶隙。",
+      "review": "上格中轴喷泉和蓝顶王宫仍在，池面平缓无鱼。下格改成深浅绿树丛，零星浅叶留在上沿。浅色铺地留给横移的椅子，右下叶隙只作定位，手和桶须按特写另画。 S71–80 上格核中轴石池和喷泉，下格为池内朝岸的主机位，叶隙在画右。",
+      "views": {
+        "主机位": "inputs/art/v002/bg-garden.png",
+        "反向": "inputs/art/v002/bg-garden.png"
+      },
+      "design": "## 地点 · 王宫后花园\n\n- 外观特征：浅色石池见底，喷泉在中轴，月桂树篱压住远景。池边平铺石砖，树篱下部有一处通向池边的叶隙。\n- 本集状态：十七号白天，池子一直空着。椅子横移留下明亮石地。暗处的桶口低于叶丛，人手不越出树篱上缘。",
+      "before": "下格叶墙里反复出现一排排亮叶，池水反光过碎，容易挡住湿纸角和桶口轮廓。"
+    }
+  ],
+  "images": [
+    {
+      "id": "bg-pier",
+      "file": "inputs/art/v002/bg-pier.png",
+      "selected": true,
+      "source": "exec-de70a1e7-79f9-4059-86aa-51528e5c13c6.png",
+      "generated_id": "exec-de70a1e7-79f9-4059-86aa-51528e5c13c6",
+      "input_images": [
+        "inputs/art/v001/bg-pier.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit IMAGE 1 only. IMAGE 2 is the director's STYLE reference ONLY for the gentle painted BACKGROUND behind the character. Do not import any character, setting, subtitles, text or watermark from it. Keep the exact ultra-wide landscape frame, exact camera, original scene layout, directions, relative sizes and all continuity props in image 1. This is an EMPTY Japanese TV anime background plate for later cel compositing. Redraw its excessively fine procedural detail as in the background in image 2: warm ivory and honey ochre in sunlight, softer aqua shadows, large blended yet distinct painted surfaces, restrained local-color thin contours, pale airy perspective, simplified planar shading. Choose a few intentional accents in the foreground, calm tonal groups further back, no noisy granular brush work, harsh ink, 3D gloss, sparkles, bloom or artificial lens blur. Leave negative space for clear foreground acting. Do not add ANY figures, creatures, loose props, lettering, borders or logos. Preserve BOTH existing horizontal panorama strips stacked exactly as in image 1, split at original seam. Upper morning view from lake to shore: retain unrailed wooden fishing area at left and center with TWO individual U-shaped rod holders on the front edge, turquoise water and piles below. Restaurant ATTACHED on the RIGHT, red-and-white checked canopy with red rope and white tassel at its front LEFT brass grommet, short ladder at left post, wood X rails only on restaurant section. Keep the distant castle far left, simplify busy hillside flowers and trees to soft color masses and strip out gravel speckle and flecks on the water. Lower reverse from shore: attached restaurant canopy now far LEFT, two U-shaped rests on open dock, amber sunset from LEFT across misty hills and blue lake, wet planks. Reduce the shiny mirror streaks and busy wood grain so acting reads clearly. No rods or chairs.",
+      "before": "山坡碎花、树叶、近水石子及桩脚亮点太密，湿木地像镜面，暮色的竿托容易混进粼光。",
+      "review": "上格树丛转成明暗色面，淡金铺板上能读清两只竿托，钓台左开右接餐馆。下格餐馆在左，双托齐平，落日从画左投出一道宽光。绳头和流苏沿用原远景的简笔，近景穿绳与分叉须看餐馆及道具图。",
+      "entries": [
+        "地点·湖畔钓台"
+      ],
+      "format": "PNG",
+      "size_px": [
+        1932,
+        814
+      ],
+      "size": [
+        1932,
+        814
+      ]
+    },
+    {
+      "id": "bg-restaurant-clear",
+      "file": "drafts/art/v002/bg-restaurant-clear-candidate.png",
+      "selected": false,
+      "source": "exec-97af441e-c7a9-48ba-8038-9e3891cc11fb.png",
+      "generated_id": "exec-97af441e-c7a9-48ba-8038-9e3891cc11fb",
+      "input_images": [
+        "inputs/art/v001/bg-restaurant-clear.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit IMAGE 1 only. IMAGE 2 is the director's STYLE reference ONLY for the gentle painted BACKGROUND behind the character. Do not import any character, setting, subtitles, text or watermark from it. Keep the exact ultra-wide landscape frame, exact camera, original scene layout, directions, relative sizes and all continuity props in image 1. This is an EMPTY Japanese TV anime background plate for later cel compositing. Redraw its excessively fine procedural detail as in the background in image 2: warm ivory and honey ochre in sunlight, softer aqua shadows, large blended yet distinct painted surfaces, restrained local-color thin contours, pale airy perspective, simplified planar shading. Choose a few intentional accents in the foreground, calm tonal groups further back, no noisy granular brush work, harsh ink, 3D gloss, sparkles, bloom or artificial lens blur. Leave negative space for clear foreground acting. Do not add ANY figures, creatures, loose props, lettering, borders or logos. ONE continuous panoramic scene only. Keep the left-side lake, open central wooden walkway, bare long tables and benches at each side and timber-plaster gable restaurant on RIGHT. Keep the checker red-and-white awning overhead. Clarify straight awning edge, perspective checker grid and small evenly spaced brass eyelets, ONE red pull cord plus separate white tassel at the LEFT end and a short wooden ladder at the LEFT post. Keep arched doorway OPEN on the right, and preserve the dark wooden two-hole EMPTY umbrella stand by its right jamb, no umbrellas. Make wood lighter with a few fine seams only, eliminate noisy grain, simplify distant roofs, hill foliage and metallic highlights. Preserve the dappled warmth of ambient light, no stark checker shadows.",
+      "before": "篷下梁柱、木纹斑点、远岸瓦片和窗花挤在一起，铜环高光太亮，多列桌脚和阴影容易连成一片。",
+      "review": "未选。画风已做调整，但门外是圆筒，和渔具近景的矩形双孔木架不一致。",
+      "entries": [
+        "地点·餐馆栈台"
+      ],
+      "format": "PNG",
+      "size_px": [
+        1933,
+        813
+      ],
+      "size": [
+        1933,
+        813
+      ]
+    },
+    {
+      "id": "bg-lake",
+      "file": "inputs/art/v002/bg-lake.png",
+      "selected": true,
+      "source": "exec-2281adb0-4986-4f59-8e1b-2e12a0b781e2.png",
+      "generated_id": "exec-2281adb0-4986-4f59-8e1b-2e12a0b781e2",
+      "input_images": [
+        "inputs/art/v001/bg-lake.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit IMAGE 1 only. IMAGE 2 is the director's STYLE reference ONLY for the gentle painted BACKGROUND behind the character. Do not import any character, setting, subtitles, text or watermark from it. Keep the exact ultra-wide landscape frame, exact camera, original scene layout, directions, relative sizes and all continuity props in image 1. This is an EMPTY Japanese TV anime background plate for later cel compositing. Redraw its excessively fine procedural detail as in the background in image 2: warm ivory and honey ochre in sunlight, softer aqua shadows, large blended yet distinct painted surfaces, restrained local-color thin contours, pale airy perspective, simplified planar shading. Choose a few intentional accents in the foreground, calm tonal groups further back, no noisy granular brush work, harsh ink, 3D gloss, sparkles, bloom or artificial lens blur. Leave negative space for clear foreground acting. Do not add ANY figures, creatures, loose props, lettering, borders or logos. Preserve BOTH stacked panoramas at original division. TOP approximately 55 percent: underwater teal lake with gentle sunshafts angled from upper LEFT. Broad dark dome of slate rock occupying only lower LEFT part of underwater panel, a SINGLE faint diagonal seam, irregular clean silhouette, sparse blades of grass. It must read as one mass of stone. No emphasis on scales, no eyes, mouth, fish, creatures, hook or fin. Empty turquoise open water on the right. BOTTOM panorama: serene surface, LEFT warm orange sun over low pine forest, pale lavender mountains, broad blue-green lake with open space. Reduce endless sparkling dots, glitter, fractal foliage, small stone fragments and ripples. Use only a few long horizontal glints to lead toward the low sun.",
+      "before": "水面焦散和林线细碎亮点太多，深色岩面锐利，石缝容易与后加的钓线混在一起。",
+      "review": "上格左上透光分成几束，暗石外缘和斜缝分明，右半无绳无鱼。下格画左金色倒影收成少数横纹，远山松林为低对比色带，湖心留出追逐区域。上下接缝在约 55% 处。",
+      "entries": [
+        "地点·湖底",
+        "地点·湖面"
+      ],
+      "format": "PNG",
+      "size_px": [
+        1932,
+        814
+      ],
+      "size": [
+        1932,
+        814
+      ]
+    },
+    {
+      "id": "bg-shops",
+      "file": "inputs/art/v002/bg-shops.png",
+      "selected": true,
+      "source": "exec-736a975b-1a5c-4f20-9115-c50b95eda143.png",
+      "generated_id": "exec-736a975b-1a5c-4f20-9115-c50b95eda143",
+      "input_images": [
+        "inputs/art/v001/bg-shops.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit IMAGE 1 only. IMAGE 2 is the director's STYLE reference ONLY for the gentle painted BACKGROUND behind the character. Do not import any character, setting, subtitles, text or watermark from it. Keep the exact ultra-wide landscape frame, exact camera, original scene layout, directions, relative sizes and all continuity props in image 1. This is an EMPTY Japanese TV anime background plate for later cel compositing. Redraw its excessively fine procedural detail as in the background in image 2: warm ivory and honey ochre in sunlight, softer aqua shadows, large blended yet distinct painted surfaces, restrained local-color thin contours, pale airy perspective, simplified planar shading. Choose a few intentional accents in the foreground, calm tonal groups further back, no noisy granular brush work, harsh ink, 3D gloss, sparkles, bloom or artificial lens blur. Leave negative space for clear foreground acting. Do not add ANY figures, creatures, loose props, lettering, borders or logos. ONE wide, continuous empty fantasy fish-market lane in afternoon light from upper LEFT. Preserve two facing wooden stalls, short split muted teal valance on the LEFT, much longer muted brick red curtain at RIGHT, two opposed hanging fish silhouette signs one per side, bare walnut counters facing each other aligned at waist height, empty cobbled aisle in the middle. Preserve carpentry and perspective. Simplify repeated tiled roofs, foliage, wicker and nets to coherent planes, quiet the aggressively outlined cobblestones to a pale sunlit lane with select seams and fewer highlight flecks. Empty of shoppers, fish stock, writing and price labels.",
+      "before": "屋瓦、挂网、筐沿和石板的密集线条分散视线，街心的碎亮点会干扰两边分屏对齐。",
+      "review": "柜台两端等高，左短青帘右长红帘，两条木鱼招牌相向，石路变为浅暖大面。近景网和藤筐仍作店面标志，街心保持空白。分屏前移走左柜上的筐。",
+      "entries": [
+        "地点·岸街鱼铺"
+      ],
+      "format": "PNG",
+      "size_px": [
+        1932,
+        814
+      ],
+      "size": [
+        1932,
+        814
+      ]
+    },
+    {
+      "id": "bg-garden",
+      "file": "inputs/art/v002/bg-garden.png",
+      "selected": true,
+      "source": "exec-f8e37c73-4ea9-414d-ac71-07f4d49c40e8.png",
+      "generated_id": "exec-f8e37c73-4ea9-414d-ac71-07f4d49c40e8",
+      "input_images": [
+        "inputs/art/v001/bg-garden.png",
+        "inputs/画风样帧-20261217.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit IMAGE 1 only. IMAGE 2 is the director's STYLE reference ONLY for the gentle painted BACKGROUND behind the character. Do not import any character, setting, subtitles, text or watermark from it. Keep the exact ultra-wide landscape frame, exact camera, original scene layout, directions, relative sizes and all continuity props in image 1. This is an EMPTY Japanese TV anime background plate for later cel compositing. Redraw its excessively fine procedural detail as in the background in image 2: warm ivory and honey ochre in sunlight, softer aqua shadows, large blended yet distinct painted surfaces, restrained local-color thin contours, pale airy perspective, simplified planar shading. Choose a few intentional accents in the foreground, calm tonal groups further back, no noisy granular brush work, harsh ink, 3D gloss, sparkles, bloom or artificial lens blur. Leave negative space for clear foreground acting. Do not add ANY figures, creatures, loose props, lettering, borders or logos. Preserve BOTH stacked panoramas at original division. Upper panel: royal garden, distant elegant palace with blue turrets, symmetrical oval pale stone shallow reflecting pool with delicate central tiered fountain, soft water, broad empty stone paving and clipped hedges on both sides, daylight from high LEFT. Lower panel is the much closer reverse toward an EMPTY pale stone paved terrace for later seating, dense dark laurel hedge behind it, narrow strip of pool water at foreground, retain small gap beneath leaves on far RIGHT. Especially simplify all hedge and tree foliage: replace repeating leaf rosettes and sharp noise with broad softly painted shades of green, just a few leaf tips as accents. Eliminate glitter, use spare fountain highlights and simple water ripples. No chairs or animals.",
+      "before": "下格叶墙里反复出现一排排亮叶，池水反光过碎，容易挡住湿纸角和桶口轮廓。",
+      "review": "上格中轴喷泉和蓝顶王宫仍在，池面平缓无鱼。下格改成深浅绿树丛，零星浅叶留在上沿。浅色铺地留给横移的椅子，右下叶隙只作定位，手和桶须按特写另画。",
+      "entries": [
+        "地点·王宫后花园"
+      ],
+      "format": "PNG",
+      "size_px": [
+        1870,
+        841
+      ],
+      "size": [
+        1870,
+        841
+      ]
+    },
+    {
+      "id": "bg-restaurant-clear-r2",
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "selected": true,
+      "source": "exec-857adf4f-f442-41de-baae-5e74dce2bdef.png",
+      "generated_id": "exec-857adf4f-f442-41de-baae-5e74dce2bdef",
+      "input_images": [
+        "drafts/art/v002/bg-restaurant-clear-candidate.png",
+        "inputs/art/v002/prop-tackle.png"
+      ],
+      "prompt": "Local continuity correction for ONE SMALL OBJECT ONLY. Image 1 is the entire original extra-wide anime background to KEEP. Preserve the image 1 ultra-wide 2.38:1 framing and geometry, near posts and rail in the foreground, all colors and its soft painterly Japanese TV animation style. Near the right edge of image 1 beside the right rear arched restaurant doorway there is currently a small cylindrical dark fluted wooden umbrella stand on the floor against the wall. REPLACE THIS SINGLE PROP only with the short rectangular dark walnut wooden two-hole stand from the bottom row of image 2. It is the EMPTY rectangular low box with brass corner protectors and TWO clearly visible dark round open sockets on its top face. Sit it on the floor in proper perspective immediately outside the doorway, against the wall on the right side in the EXACT location previously occupied by the cylindrical stand. One little empty box, width about one half the width of door, twice as wide as tall, show its two holes, contact shadow below it. No cylinder anymore, no fishing equipment in the scene, no rods inserted. Preserve all else including left near copper eyelet with hanging red cord and separate white tassel, open ladder, awning with red and white checks, lakeside, wooden tables benches, empty central aisle, mountains. No people, no text, no inset. Do not add any other object from the second reference. No change to camera or design of background.",
+      "before": "篷下梁柱、木纹斑点、远岸瓦片和窗花挤在一起，铜环高光太亮，多列桌脚和阴影容易连成一片。 旧图的伞架是圆筒，近景为方架。",
+      "review": "同一机位的浅木桌凳和中间过道分开，左柱前矮梯，第一枚铜环垂红绳，白流苏独悬其旁。右后门开启，门边已换成与渔具图一致的矩形铜包角深木架，两孔皆空。周边窗花和远屋淡化。远处侧桩只作空间参照，接钓台看钓台正向。近景环数和活结按独立篷布图。",
+      "entries": [
+        "地点·餐馆栈台"
+      ],
+      "format": "PNG",
+      "size_px": [
+        1934,
+        813
+      ],
+      "size": [
+        1934,
+        813
+      ]
+    }
+  ],
+  "selected_plan": "revisions/plan/v004/plan.json",
+  "style_origin": "作者提供的 Snipaste_2026-12-17_02-06-18.png，原样留档于 inputs/画风样帧-20261217.png"
+}
