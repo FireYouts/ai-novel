@@ -6,9 +6,9 @@
 
 ## 人物和素材来源
 
-本轮重新创作《把“姐姐”划掉》，写薇斯纳和达妮卡同在冬契军受训的一个傍晚。薇斯纳连同伴该怎样跟自己拌嘴都写好了，达妮卡却要改词。故事由薇斯纳的恶作剧开头，收在两人临场合谋。两人是同门，“姐姐”是她们之间的玩笑。
+本版《再跳一盏灯》写两人看完演出回去的路上，薇斯纳越跳越起劲，把路灯当成舞台。按作者这次的解释，“魔丸”指性格过于活泼。她爱分享新鲜事，连等个掌声都能想出一桩小把戏。达妮卡看穿了，兴致一起也想试试。
 
-训练、争辩和老师分蜂蜜烤饼取自[达妮卡角色故事4的中文转录](https://wiki.biligame.com/ys/达妮卡)。两人一起闯祸和薇斯纳的长幼之争参考[薇斯纳语音「关于达妮卡·小时候」](https://wiki.biligame.com/ys/薇斯纳语音)。结合[薇斯纳官方介绍](https://www.hoyolab.com/article/46329024?reply=1)与[达妮卡官方介绍](https://www.hoyolab.com/article/47351623?reply=1)核对师承及两人日后的经历。当天切磋的胜负、写纸条、假吵架和藏饼是本篇新编，保留“队长”在旁无言递饼的反应。
+[《风仙亦是仙，古剑通幽玄！》结尾的剧院邀约](https://wiki.biligame.com/ys/风仙亦是仙，古剑通幽玄！)给出了同去看戏的可能。[薇斯纳语音](https://wiki.biligame.com/ys/薇斯纳语音)里提到她喜欢舞步、听现场、在散场后的合唱里当指挥。两人相处的分寸参考[薇斯纳官方介绍](https://www.hoyolab.com/article/46329024?reply=1)、[达妮卡官方介绍](https://www.hoyolab.com/article/47351623?reply=1)与[茶会剧情](https://wiki.biligame.com/ys/冬夜，淑女，茶会)。本篇取剑灵事件善后结束后两人都得空的夜晚。当天的演出、花园双人舞和路灯下的返场均为同人新编。
 
 - [《坐好，薇斯纳！》素材记录](../t-20261217-142948-ecf08dae/brief.md)记载了作者此前提供的《原神》角色预告《达妮卡·锚刃旋游》。可参考两人的互动和[分角色声样记录](../t-20261217-142948-ecf08dae/results/配音.md)。私人声样留在本机，后续试读前逐人核对声样与逐字稿。
 - [《借我十秒》简报](../t-20261218-055100-201ea3fa/brief.md)提供短片规格参考。[实拍复盘](../t-20261218-055100-201ea3fa/results/实拍复盘.md)指出，后段对话时人物只有嘴在动。新片要给听话的人留出察觉和回应的时间。
@@ -33,6 +33,6 @@
 
 本任务按作者要求升级为 [V3.11](workflow.snapshot.json)，第一步使用项目内的 `story-short-write`。保留[最初建档记录](revisions/intake-v3.9/brief.md)、[V3.9 快照](revisions/intake-v3.9/workflow.snapshot.json)、[V3.10 快照](revisions/plan/v001/workflow.snapshot.json)和[初稿《差一点点》](revisions/plan/v001/正文.md)。
 
-第 1 步交付[《把“姐姐”划掉》小说正文](revisions/plan/v005/正文.md)和[阅读页](revisions/plan/v005/index.html)。本版的[原作核对](drafts/short/原作核对.json)、[设定](drafts/short/设定.md)、[小节大纲](drafts/short/小节大纲.md)和[人物复核](drafts/short/人物复核.json)随稿保存。此前的[《请勿与司机交谈》](revisions/plan/v002/正文.md)、[《熄灯以后》](revisions/plan/v003/正文.md)和[《再吵一场！》](revisions/plan/v004/正文.md)各有独立档案。
+第 1 步交付[《再跳一盏灯》小说正文](revisions/plan/v006/正文.md)和[阅读页](revisions/plan/v006/index.html)。本版的[原作核对](drafts/short/原作核对.json)、[设定](drafts/short/设定.md)、[小节大纲](drafts/short/小节大纲.md)和[人物复核](drafts/short/人物复核.json)随稿保存。此前的[《请勿与司机交谈》](revisions/plan/v002/正文.md)、[《熄灯以后》](revisions/plan/v003/正文.md)、[《再吵一场！》](revisions/plan/v004/正文.md)和[《把“姐姐”划掉》](revisions/plan/v005/正文.md)各有独立档案。
 
-本轮停在小说。若选用本篇，下一步从正文改编动画短剧本，之后再排分镜。两位主角有对白，老师只需一只递饼的手。留意纸上的小靴印和实际跺脚的人，最后要分得清达妮卡藏起的饼和薇斯纳举起的那块。
+本轮停在小说。若选用本篇，下一步从正文改编动画短剧本，之后再排分镜。保留嘴里换乐器的节奏、指尖的雪和同一只手从拍雪到邀舞的变化。只有薇斯纳和达妮卡在场，奥黛塔只在叙述中被提及。
