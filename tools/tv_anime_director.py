@@ -310,12 +310,17 @@ def dispatch(root, args):
     production = None
     if args.action == "next":
         production = tv.planning().status(root)
-        if production and production["next"] in ("story", "script", "board"):
+        if production and (production["next"] in ("intake", "story", "script", "board")
+                           or production.get("needs_transfer")
+                           or (production["next"] == "assets" and tv.planning().supplied_board(root))):
             return dict(shots=[], ready_to_cut=False, production=production)
     board = tv.READ(tv.asset(root, "drafts/board.json"))
     tv.require(board["schema"] == "tv-cel/2", "导演返拍需要 tv-cel/2 任务板")
     if args.action == "next":
-        status = next_steps(root, board)
+        if production and production["next"] in ("acting", "animatic"):
+            status = dict(shots=[], ready_to_cut=False)
+        else:
+            status = next_steps(root, board)
         if production:
             status["production"] = production
         steps = tv.READ(root / "task.json")["steps"]

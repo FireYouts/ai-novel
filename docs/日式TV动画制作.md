@@ -1,8 +1,10 @@
-# 日式 AI 动画制作 V3.12 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.13 · 现代日系 TV 动画赛璐璐
 
-对 Codex 说「用日式 TV 动画工作流拍一位女站务员归还失物，先做一镜」「用这篇小说做 30 秒现代日系赛璐璐动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」即可。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。无需先建小说、游戏短片或通用分镜任务。
+可以说「这是我的小说、剧本和分镜，用日式 TV 动画工作流做第一步」「按这份分镜和选好的素材继续做动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。
 
-新片先按[从故事到成片](日式TV动画从故事到成片.md)确定从哪里进入。建档为第 0 步。新写小说按[项目短篇技能与二创核对](../.agents/skills/jp-tv-anime/references/short-fiction.md)预审构思、写作、独立试读和精修。二创在构思前核实原作，定稿前逐人复核。选定小说后改编短剧本，再按剧本设计分镜。三视图画几个角度、关键姿势需要几张，取决于本片交付范围和预演。已有镜头可直接沿用后文原生流程。
+新片按[从作者分镜到成片](日式TV动画从故事到成片.md)执行。第 0 步建档，接收作者提供的短篇小说、剧本和分镜，保留原稿。第 1 步按分镜制作[人物正侧背三视图、关键场景、道具及其他素材](../.agents/skills/jp-tv-anime/references/asset-poses.md)，复核已有图后可以沿用。只要求第一步就交付原图、选用记录和审阅页。作者无需准备 JSON，动画流程不重写小说、改编剧本或设计分镜。
+
+需要继续制片时，由 Codex 将原分镜转录为技术工作板，接续配音试演、动态预演、关键姿势原画、试拍和正式制作。原镜号、镜序、机位、动作和台词沿用作者版本。涉及改动时先说明冲突及受影响镜头，未经授权保留原决定。
 
 | S01 寻声转头 | S02 低头确认 |
 |---|---|
@@ -25,7 +27,7 @@
 新片的横屏 FL2VA 默认从模型直接生成 **1344 × 768、24 fps**，用标准采样 20 步。对照[达妮卡举指镜头实测](../任务/jp-tv-anime/t-20261217-160012-865180a2/results/实测结论.md)和 [ComfyUI 的 H3 分辨率说明](https://docs.comfy.org/tutorials/video/minimax/minimax-h3#setting-the-output-resolution)。本机 90 帧试片用时约 9 分 9 秒，整卡显存峰值 14.90 GiB，整机物理内存峰值 46.26 GiB。镜长、缓存和并发占用都会改变开销。
 
 1. 在 `tv-cel/2` 板顶层设 `"canvas": [1344, 768]`，每个正式 FL2VA 镜头写 `"engine": {"mode":"FL2VA","sampler":"standard","steps":20}`。用 W4A8、ClipProj 4B 和视频 INT8 VAE，BasicGuider 配 `res_multistep`、`simple`，不接 Turbo LoRA 和偏移节点。模型输出是 7∶4，要求精确 16∶9 时在构图阶段预留上下各 6 像素。按原比例从 1344 × 768 取 1344 × 756，再等比缩放。核对头饰和手势没有被切掉。可在入轨前按目标尺寸制成 External 源并保存原拍次、图和帧号对应关系，或在同比例母版剪完后统一裁切。
-2. 执行 `doctor --nodes` 和 `prepare`，核对 `default_canvas`、分镜画布和 `resolved_engine`。实际生成以后再查 `render.json` 的 graph，确认节点 7 的宽、高，节点 11 的步数和调度，节点 13 的采样器。若从 External 入轨，检查对应上游 H3 原片与记录。首尾、引导和裁切都要复看，尤其是闭眼、转面、指节及道具接触。失真集中在过渡帧时先检查原拍次，按风险选择重拍、分镜重切或摄影表修正，再做用户选定的高清处理。
+2. 执行 `doctor --nodes` 和 `prepare`，核对 `default_canvas`、分镜画布和 `resolved_engine`。实际生成以后再查 `render.json` 的 graph，确认节点 7 的宽、高，节点 11 的步数和调度，节点 13 的采样器。若从 External 入轨，检查对应上游 H3 原片与记录。首尾、引导和裁切都要复看，尤其是闭眼、转面、指节及道具接触。失真集中在过渡帧时先检查原拍次，按风险选择重拍、授权范围内的重切或摄影表修正，再做用户选定的高清处理。
 3. 旧片升级时另建任务承接原分镜、原画和已选声音。对照版优先锁住总帧数与剪辑点，逐段核对原声与拟音。用同一音轨和时钟排两版，分别检查相同时间和相同手势。原画或种子相同仍可能改变动作时机。改用其他镜头、缩短动作或保留旧版区间时，写清帧号和理由。
 4. 只做预演可另开 864 × 480 草稿，显式设 `turbo` 6 或 8 步，并准备对应比例的首尾图。正式镜回到 C。遇到显存、内存或加载问题，先排查占用、缓存和算子，再按镜头实际动作拆短。不得将低分辨率草稿放大后充作 C 的原生拍次。
 
@@ -57,7 +59,7 @@ py -3 tools/tv_anime.py example
 
 ## 新片与可复跑的四段练习
 
-项目根 PowerShell 中运行。新片用自己的片名，准备 `drafts/board.json` 和 `inputs`，按下面的字段写入。只有明确要用随附的四段练习时执行 `sample`。
+项目根 PowerShell 中运行。新片用自己的片名，先按[制作命令](日式TV动画从故事到成片.md#制作命令和原生资料)接收原稿、制作与登记素材。下文的 `drafts/board.json` 字段供后续技术转录使用。只有明确要用随附的四段练习时执行 `sample`。
 
 ```powershell
 $new = py -3 tools/novel_tasks.py new --scene jp-tv-anime --title '站台失物 · 四段练习' --goal '先试 S01，再按结果处理同轴接镜' | ConvertFrom-Json
@@ -66,7 +68,7 @@ py -3 tools/tv_anime.py sample $id
 py -3 tools/tv_anime.py check $id
 ```
 
-任务根是 `任务/jp-tv-anime/<ID>/`。把故事、来源、范围、对白和当次限制写进 brief.md，剧本和演出依据写入 `results/direction.md`。练习保留未勾选的原画检查项。先将原画与人物和构图基准并排看，再在本任务板中写 `key_review` 并将 `keys_ok` 设为 true。例如 S01 可记录人物居左、看向画左、右手在腰前持票夹、斜带向右上、发束与蓝眼符合近景。S02 随实际 S01 选段再审。只做分镜时可以没有图。
+任务根是 `任务/jp-tv-anime/<ID>/`。在 `brief.md` 记录原稿位置、采用版本、范围与限制。练习保留未勾选的原画检查项。先将原画与人物和构图基准并排看，再在本任务板中写 `key_review` 并将 `keys_ok` 设为 true。例如 S01 可记录人物居左、看向画左、右手在腰前持票夹、斜带向右上、发束与蓝眼符合近景。S02 随实际 S01 选段再审。技术转录时尚未验收的原画保留未核准状态。
 
 | 板字段 | 规则 |
 |---|---|
@@ -92,7 +94,7 @@ V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.js
 
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.8 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.13 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。收到作者分镜后，先完成 `assets`。将分镜转录到 `drafts/board.json` 后，依次完成 `acting`、`animatic` 和 `keys`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 
@@ -129,7 +131,7 @@ py -3 tools/tv_anime.py verify $id v001
 
 默认按选段保留原声，转成 48 kHz 双声道。可在板顶层加 `"mix": {"mode":"bed","file":"inputs/bgm.wav","source":"原创配乐","gain_db":-16}`。文件从成片零点对齐并覆盖全长。bed 叠加底声，replace 用完整混音替换原声。重做对白要检查是否混有旧人声，回贴不能改变已经生成的嘴型。
 
-剪辑输出新版本 `exports/vNNN/`。verify 检查剪辑依据、复验音视频流并完整解码，通过后写 delivery.json。最终交付带声 MP4、审片和复盘记录。登记每步使用 `py -3 tools/novel_tasks.py step $id --id board --status completed --output drafts/board.json` 等，按流程换成实际成果，最后运行 `py -3 tools/novel_tasks.py validate $id`。技术通过不能替代导演判断。只试拍时到 pilot 为止，明确告知未做阶段。
+剪辑输出新版本 `exports/vNNN/`。verify 检查剪辑依据、复验音视频流并完整解码，通过后写 delivery.json。最终交付带声 MP4、审片和复盘记录。例如登记第一步用 `py -3 tools/novel_tasks.py step $id --id assets --status completed --output revisions/plan/v001/plan.json`，按实际步骤和导出版号替换，最后运行 `py -3 tools/novel_tasks.py validate $id`。技术通过不能替代导演判断。只试拍时到 pilot 为止，明确告知未做阶段。
 
 ## 剪辑后的高清底片与局部补画
 
@@ -161,7 +163,7 @@ py -3 tools/tv_anime_director.py retake $id S01 v002 --change '仅加右向尾�
 py -3 tools/tv_anime_director.py compare $id S01 v002 v003 --anchors 30 9
 ```
 
-pack 在 revisions/inspect 留下截图、连续音轨、提问、时间码及相邻帧变化峰值。峰值只定位动作。compare 从两版对应帧向前后取共同区间并排，声音分轨切换。review 里的 use 绑定实审源段。更换选段后更新对应审片证据再选。同种条件换文件名不会触发 retake。旧父版已合格时可拍对照组。准备好独立试验分镜后可用 `py -3 tools/tv_anime.py trial $id drafts/ref2va.json`，单镜分支板须用正式片以外的镜号。核对后追加 --run，真实试拍记录留在 results/对应镜号。草样不自动进入成片。
+pack 在 revisions/inspect 留下截图、连续音轨、提问、时间码及相邻帧变化峰值。峰值只定位动作。compare 从两版对应帧向前后取共同区间并排，声音分轨切换。review 里的 use 绑定实审源段。更换选段后更新对应审片证据再选。同种条件换文件名不会触发 retake。旧父版已合格时可拍对照组。为已有镜头准备独立试拍工作板后可用 `py -3 tools/tv_anime.py trial $id drafts/ref2va.json`，单镜分支板须用正式片以外的镜号。核对后追加 --run，真实试拍记录留在 results/对应镜号。草样不自动进入成片。
 
 ## 局部修正与摄影表
 

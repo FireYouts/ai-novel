@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from tools import tv_anime as tv, tv_anime_plan as plan, tv_anime_short as short
+from tools.tests.test_tv_anime_plan import legacy_story_workflow
 from tools.tests.test_tv_anime_short_contract import SETTINGS, OUTLINE, BODY
 
 
@@ -30,7 +31,7 @@ class WritingTest(unittest.TestCase):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
-        flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
+        flow = legacy_story_workflow(12)
         self.task = dict(scene_id=tv.SCENE, workflow_manifest="workflow.snapshot.json",
                          steps={step["id"]: dict(status="pending") for step in flow["steps"]})
         tv.WRITE(self.root / self.task["workflow_manifest"], flow)
@@ -119,9 +120,7 @@ class WritingTest(unittest.TestCase):
 
     def test_v311_snapshot_preserves_design_and_handoff(self):
         manifest = self.root / self.task["workflow_manifest"]
-        flow = tv.READ(manifest)
-        flow["production"]["short_write"].pop("reader_review")
-        tv.WRITE(manifest, flow)
+        tv.WRITE(manifest, legacy_story_workflow(11))
         self.data["story_kind"] = "original"
         (self.folder / short.PREFLIGHT).unlink()
         before = short.design(self.root, self.data)

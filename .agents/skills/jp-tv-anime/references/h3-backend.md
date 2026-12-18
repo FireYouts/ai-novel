@@ -9,7 +9,7 @@
 | 同一镜头复查转头拖影、发束闪动 | `{"mode":"FL2VA","sampler":"turbo","steps":8}` | 固定种子和原画，只改步数 |
 | 分别指定人物、空间、表演或声源 | `{"mode":"Ref2VA","sampler":"standard","steps":20}` | 独立 Ref2VA 主模型和多参考节点。此档不接 `first` 或 `last`，V3 可用 `guides` 覆盖首尾及中间姿势 |
 
-两个常规档沿用本机 ComfyUI 的 `video_minimax_h3_i2v.json` 和 `video_minimax_h3_r2v.json` 模板中的 `res_multistep`、`simple`、BasicGuider 和 24 fps。6、8、20 步用于受控比较，不承诺画质随步数上升。换种子时保持原画、提示、画幅和档位相同，再换步数。比较同一动作区间的虹膜、脸型、颌下影、接触、声音和耗时。原画失误或动作因果不清时先改原画或拆镜。
+两个常规档沿用本机 ComfyUI 的 `video_minimax_h3_i2v.json` 和 `video_minimax_h3_r2v.json` 模板中的 `res_multistep`、`simple`、BasicGuider 和 24 fps。6、8、20 步用于受控比较，不承诺画质随步数上升。换种子时保持原画、提示、画幅和档位相同，再换步数。比较同一动作区间的虹膜、脸型、颌下影、接触、声音和耗时。原画失误或动作因果不清时先改原画，必要时在原镜内分段生成。
 
 ## 多参考镜头
 

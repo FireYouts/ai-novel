@@ -12,6 +12,18 @@ from tools import tv_anime as tv, tv_anime_plan as p, tv_anime_director as direc
 from tools.tests.test_tv_anime import approve, ffmpeg
 
 
+def legacy_story_workflow(minor):
+    """Keep the V3.10–12 planning fields independent of the template for new films."""
+    production = dict(entry=["idea", "novel", "script", "board", "keys"], idea_story_mode="novel")
+    if minor >= 11:
+        production["short_write"] = dict(skill="story-short-write", directory="drafts/short",
+                                         kinds=["original", "fanwork"])
+        if minor == 12:
+            production["short_write"]["reader_review"] = True
+    stages = "intake story script direction board acting animatic assets keys pilot takes cut finish delivery"
+    return dict(id=tv.SCENE, version=3, production=production, steps=[dict(id=s) for s in stages.split()])
+
+
 class ProductionTest(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()
@@ -60,8 +72,7 @@ class ProductionTest(unittest.TestCase):
         self.assertEqual("board", p.status(self.root)["next"])
 
     def test_v310_delivers_novel_then_script_then_board(self):
-        flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
-        flow["production"].pop("short_write")
+        flow = legacy_story_workflow(10)
         task = dict(scene_id=tv.SCENE, workflow_manifest="workflow.snapshot.json",
                     steps={s["id"]: dict(status="pending") for s in flow["steps"]})
         tv.WRITE(self.root / task["workflow_manifest"], flow)

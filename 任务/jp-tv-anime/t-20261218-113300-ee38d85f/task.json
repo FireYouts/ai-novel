@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-113300-ee38d85f",
+  "title": "日式 TV 动画 V3.13 · 接收作者分镜后直接制作素材",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T11:33:00+00:00",
+  "updated_at": "2026-12-18T11:41:10+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T11:33:14+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "results/制片入口.md",
+      "updated_at": "2026-12-18T11:40:14+00:00"
+    },
+    "replay": {
+      "status": "completed",
+      "output": "results/临时任务验证.md",
+      "updated_at": "2026-12-18T11:40:14+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/维护验收.md",
+      "updated_at": "2026-12-18T11:41:10+00:00"
+    }
+  }
+}

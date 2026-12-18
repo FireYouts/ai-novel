@@ -1,4 +1,4 @@
-"""Native TV story, performance beats, camera and key drawings in one production.
+"""Review supplied artwork, camera timing and key drawings in one TV production.
 
 Existing boards without a production file use the original camera workflow.
 No subprojects, inference, author approvals or task-state changes are implicit.
@@ -11,11 +11,12 @@ import sys
 
 if __package__:
     from . import tv_anime as tv, tv_anime_art as art, tv_anime_story as story
-    from . import tv_anime_shot_bridge as timing, tv_anime_short as short
+    from . import tv_anime_shot_bridge as timing, tv_anime_short as short, tv_anime_supplied as supplied
 else:
     import tv_anime as tv, tv_anime_art as art, tv_anime_story as story
     import tv_anime_shot_bridge as timing
     import tv_anime_short as short
+    import tv_anime_supplied as supplied
 
 DOC = "drafts/production.json"
 BOARD = "drafts/board.json"
@@ -51,6 +52,10 @@ def novel_first(root):
     return production_options(root).get("idea_story_mode") == "novel"
 
 
+def supplied_board(root):
+    return production_options(root).get("supplied_board") is True
+
+
 def uses_short_skill(root):
     config = production_options(root).get("short_write")
     if config is None:
@@ -75,7 +80,13 @@ def check_text_output(root, step, record, data, report):
 
 
 def check_registration(root, task, step):
-    """Only original V3.10 productions need these three successive deliverables."""
+    """Apply the checks of the bound workflow without upgrading an existing project."""
+    if supplied_board(root):
+        if step == "assets":
+            supplied.check_registration(root, task["steps"][step], inspect(root, step))
+        return
+    if step == "assets":
+        return
     if not novel_first(root):
         return
     data = read_plan(root)
@@ -89,9 +100,20 @@ def check_registration(root, task, step):
         check_text_output(root, step, task["steps"][step], data, report)
 
 
-def start(root, entry, frames=None, source=None, kind=None):
+def start(root, entry=None, frames=None, source=None, kind=None, *, novel=None, script=None):
+    received = supplied_board(root)
+    if received and entry is None:
+        entry = "board"
     tv.require(entry in ENTRIES, "未知起点")
     draft = dict(entry=entry)
+    if received:
+        tv.require(entry in ("board", "keys"), "新片请从作者分镜 board 或已有原画 keys 进入")
+        if novel is not None:
+            draft["novel_source"] = novel
+        if script is not None:
+            draft["script_source"] = script
+    else:
+        tv.require(novel is None and script is None, "请按旧片快照使用原入口")
     writing = entry == "idea" and uses_short_skill(root)
     if kind is not None:
         tv.require(writing and kind in short.KINDS, "--kind 只用于启用短篇技能的新作")
@@ -99,18 +121,21 @@ def start(root, entry, frames=None, source=None, kind=None):
     if frames is not None:
         tv.require(type(frames) is int and frames > 0, "成片目标需为正整数帧")
         draft["frames"] = frames
-    if source:
+    if source is not None:
         src = tv.asset(root, source)
         tv.require(src.is_file() and src.stat().st_size, "原稿为空或不可读")
         draft["source"] = source
     with tv.tasks.edit_lock(root):
         path = tv.asset(root, DOC)
         tv.require(not path.exists(), "已有演出资料，请继续编辑，不能用 init 覆盖")
+        if received:
+            supplied.sources(root, draft)
         path.parent.mkdir(parents=True, exist_ok=True)
         if writing:
             tv.asset(root, short.FOLDER).mkdir(exist_ok=True)
         tv.WRITE(path, draft)
-    return dict(file=DOC, **draft, next=next_stage(draft))
+    first = ("assets" if entry == "board" else "keys") if received else next_stage(draft)
+    return dict(file=DOC, **draft, next=first)
 
 
 def next_stage(data):
@@ -181,10 +206,18 @@ def inspect(root, through, *, data=None, board=None, shot=None):
     tv.require(isinstance(data, dict) and data.get("entry") in ENTRIES,
                "请先初始化 drafts/production.json，或使用普通动画板")
     entry = data["entry"]
+    received = supplied_board(root)
     original = entry == "idea" and novel_first(root)
     out = dict(entry=entry, through=through, fps=tv.FPS)
-    _source(root, data, out)
-    if entry == "idea" or "story" in data or through == "story":
+    if received:
+        tv.require(through not in ("story", "script"), "小说和剧本沿用作者原稿，请从 assets 开始")
+        out["sources"] = supplied.sources(root, data)
+        if through == "assets":
+            out.update(supplied.asset_report(root, data, out["sources"]))
+            return out
+    else:
+        _source(root, data, out)
+    if not received and (entry == "idea" or "story" in data or through == "story"):
         out["story"] = story.check_story(data.get("story"))
         if original:
             tv.require(out["story"]["mode"] == "novel", "第一步需要完整小说正文（story.mode=novel），不可只交梗概")
@@ -195,7 +228,7 @@ def inspect(root, through, *, data=None, board=None, shot=None):
     if original:
         steps = tv.READ(root / "task.json")["steps"]
         check_text_output(root, "story", steps["story"], data, out)
-    if entry in ("idea", "novel", "script") or "script" in data or through == "script":
+    if not received and (entry in ("idea", "novel", "script") or "script" in data or through == "script"):
         script = data.get("script")
         if entry == "script" and "source" in data and isinstance(script, dict):
             src = tv.asset(root, data["source"])
@@ -216,7 +249,7 @@ def inspect(root, through, *, data=None, board=None, shot=None):
         board = dict(board, shots=[{"camera": s["layout"], "assets": [], **s} for s in board["shots"]])
     if "assets" not in data and not any(s.get("assets") for s in board["shots"]):
         data = dict(data, assets=[])
-    out.update(timing.check_board(board, data.get("script")))
+    out.update(timing.check_board(board, None if received else data.get("script")))
     out["outside_cut"] = []
     out["cut_review"] = []
     previous = None
@@ -232,7 +265,7 @@ def inspect(root, through, *, data=None, board=None, shot=None):
                     left_frame=previous["use"][1] - 1, right_frame=a, state=s["start"]))
         previous = s
     _duration(data, out["frames"])
-    if through == "assets":
+    if through == "assets" or (received and through == "board"):
         out["art"] = art.check_assets(root, data, out)
     if through == "keys":
         out["art"] = _keys(root, data, board, shot)
@@ -258,7 +291,7 @@ def edit_signature(root, board):
         return None
     data = read_plan(root)
     result = inspect(root, "keys", data=data, board=board)
-    return tv.signature(dict(production=data, source=result.get("source"),
+    return tv.signature(dict(production=data, source=result.get("sources", result.get("source")),
                              art={p: tv.digest(tv.asset(root, p)) for p in result["art"]["files"]}))
 
 
@@ -273,6 +306,11 @@ def summary(report):
 
 def status(root, board=None):
     data = read_plan(root)
+    if supplied_board(root):
+        if data is None and (board is not None or (root / BOARD).is_file()):
+            # Keep native camera-only exercises and direct retakes usable without a manifest.
+            return None
+        return supplied.status(root, data, board)
     if data is None:
         if board is None and not (root / BOARD).exists() and novel_first(root):
             if uses_short_skill(root):
@@ -317,12 +355,14 @@ def sheet(root, through):
         import tv_anime_sheet as page
         import tv_anime_drawing as drawing
     data = read_plan(root)
-    board = tv.READ(tv.asset(root, BOARD)) if through in ("board", "assets", "keys") else None
+    use_board = through in ("board", "keys") or (through == "assets" and not supplied_board(root))
+    board = tv.READ(tv.asset(root, BOARD)) if use_board else None
     report = inspect(root, through, data=data, board=board)
     report["production_hash"] = tv.signature(data)
     if board is not None:
         report["board_hash"] = tv.signature(board)
-    report["files"] = {p: tv.digest(tv.asset(root, p)) for p in report.get("art", {}).get("files", [])}
+    if "files" not in report:
+        report["files"] = {p: tv.digest(tv.asset(root, p)) for p in report.get("art", {}).get("files", [])}
     orders = drawing.drawing_list(data, board, report) if board else None
     folder = tv.version(root, "revisions/plan")
     html = page.render(root, folder, data, board, report)
@@ -396,28 +436,37 @@ def example():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     actions = parser.add_subparsers(dest="action", required=True)
-    actions.add_parser("example", help="显示未核准的故事、分镜和作画范例，不写文件")
+    sample = actions.add_parser("example", help="显示作者来稿与素材登记范例，不写文件")
+    sample.add_argument("--legacy", action="store_true", help="显示旧任务的创作资料格式")
     for name in ("init", "check", "assemble", "sheet", "next"):
         p = actions.add_parser(name)
         p.add_argument("task")
         if name == "init":
-            p.add_argument("--entry", choices=ENTRIES, required=True)
-            p.add_argument("--kind", choices=short.KINDS, help="原创 original 或二创 fanwork")
-            p.add_argument("--source")
+            p.add_argument("--entry", choices=ENTRIES, help="新片默认 board，已有原画用 keys，其余仅供旧片")
+            p.add_argument("--kind", choices=short.KINDS, help="仅供旧任务的小说入口")
+            p.add_argument("--source", help="作者分镜或旧任务原稿，使用任务内相对路径")
+            p.add_argument("--novel", help="作者提供的小说文件")
+            p.add_argument("--script", help="作者提供的剧本文件")
             p.add_argument("--frames", type=int)
         if name in ("check", "sheet"):
             p.add_argument("--through", choices=STAGES, required=True)
     args = parser.parse_args()
     if args.action == "example":
-        tv.tasks.emit(example())
+        tv.tasks.emit(example() if args.legacy else supplied.example())
         return
     root = tv.project(args.task)
     if args.action == "init":
-        result = start(root, args.entry, args.frames, args.source, args.kind)
+        result = start(root, args.entry, args.frames, args.source, args.kind,
+                       novel=args.novel, script=args.script)
     elif args.action == "check":
         result = summary(inspect(root, args.through))
     elif args.action == "next":
-        result = status(root) or dict(next="board", action="沿用原生镜头板，按需初始化演出资料。")
+        result = status(root)
+        if result is None:
+            if supplied_board(root):
+                result = dict(next="assets", action="已有原生分镜，按需用 init --entry board 制作素材，已有原画可从 keys 接续。")
+            else:
+                result = dict(next="board", action="沿用原生镜头板，按需初始化演出资料。")
     else:
         with tv.tasks.edit_lock(root):
             result = assemble(root) if args.action == "assemble" else sheet(root, args.through)

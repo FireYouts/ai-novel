@@ -150,7 +150,7 @@ def _art(data, art, image):
                 pics.append(f"<figure>{thumb}<figcaption>{_e(title)}</figcaption></figure>")
         out.append(f'<article><h3><b>{_e(idx)}</b>{kinds.get(asset["kind"],"素材")}</h3>'
                    f'<div class="poses">{"".join(pics)}</div>' +
-                   _fields(("比例", asset.get("scale")), ("范围", asset.get("limited")),
+                   _fields(("镜号与用途", asset.get("usage")), ("比例", asset.get("scale")), ("范围", asset.get("limited")),
                            ("选用依据", asset.get("review"))) + "</article>")
     chart = data.get("scale_board", {})
     scale = image(chart.get("file"), "比例总览", art.get("files", []))
@@ -174,6 +174,18 @@ def render(root: Path, folder: Path, data: dict, board: dict | None, report: dic
     frames = report.get("frames", data.get("frames"))
     duration = f"{frames / 24:g} 秒 · {frames} 格" if type(frames) is int else "时长待定"
     sections = []
+    heading = f"{duration}　·　24 fps　·　{len(beats)} 拍　·　{len(shots)} 镜"
+    note = "帧号从零起，范围显示首格与末格。全片按剪辑计时，源片保留剪掉的头尾，选段从剪入处重新起算。"
+    if report.get("sources"):
+        names = {"novel": "小说", "script": "剧本", "board": "分镜"}
+        materials = report["sources"]
+        originals = _fields(*[(label, materials[k]["file"]) for k, label in names.items() if k in materials])
+        sections.append(("originals", "作者来稿", "<article>" + originals + "</article>"))
+        if stage == "assets":
+            heading = f"第 1 步　·　{len(art['selected'])} 项素材　·　{len(art['files'])} 张选用图"
+            note = "对照作者原分镜复看三视图、场景方向、道具状态和比例。点击缩图查看原件。"
+        else:
+            heading = f"{duration}　·　24 fps　·　{len(shots)} 镜"
 
     def image(name, label, allowed):
         if name not in art.get("files", []):
@@ -196,6 +208,8 @@ def render(root: Path, folder: Path, data: dict, board: dict | None, report: dic
         gallery = _art(data, art, image)
         if gallery:
             sections.append(("art", "选用素材", gallery))
+        elif data.get("assets_note"):
+            sections.append(("art", "素材说明", "<article>" + _e(data["assets_note"]) + "</article>"))
     nav = "".join(f'<a href="#{key}">{label}</a>' for key, label, _ in sections)
     body = "".join(f'<section id="{key}"><h2>{label}</h2>{content}</section>'
                    for key, label, content in sections)
@@ -205,8 +219,8 @@ def render(root: Path, folder: Path, data: dict, board: dict | None, report: dic
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
 <title>{title} · 导演审阅</title><style>{STYLE}</style></head><body>
 <header><div class="wrap"><small>导演审阅　/　核对至{labels[stage]}</small>
-<h1>{title}</h1><div>{duration}　·　24 fps　·　{len(beats)} 拍　·　{len(shots)} 镜</div>
+<h1>{title}</h1><div>{heading}</div>
 </div></header><nav><div class="wrap">{nav}</div></nav><main>
-<p class="notes">帧号从零起，范围显示首格与末格。全片按剪辑计时，源片保留剪掉的头尾，选段从剪入处重新起算。</p>
+<p class="notes">{note}</p>
 {body}<footer>结构及文件检查不代表画面通过。点击缩图看选用原图，再按实际速度复看动作、接镜与声音。移动审阅页时请保留任务内的目录关系。</footer>
 </main></body></html>"""

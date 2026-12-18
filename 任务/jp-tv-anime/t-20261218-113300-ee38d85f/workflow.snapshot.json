@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.13 · 接收作者分镜后直接制作素材",
+  "description": "动画制作流程维护与回归，不是影片。",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "工作流设计",
+      "dependencies": [],
+      "completion": "确定收稿、素材和后续制片顺序，明确保留范围。"
+    },
+    {
+      "id": "build",
+      "title": "项目技能与校验",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "新片按提供的分镜直接制图并验收，保留旧片入口。"
+    },
+    {
+      "id": "replay",
+      "title": "素材优先流程验证",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "临时任务中按原稿收件、素材核验和既有分镜衔接进行测试。"
+    },
+    {
+      "id": "verify",
+      "title": "回归检查",
+      "dependencies": [
+        "replay"
+      ],
+      "completion": "检验新旧入口、缺件与改稿路径。"
+    }
+  ],
+  "fl2va": {
+    "canvas": [
+      1344,
+      768
+    ],
+    "sampler": "standard",
+    "steps": 20
+  }
+}
