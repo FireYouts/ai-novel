@@ -1,0 +1,145 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "version": "v001",
+  "stage": "assets",
+  "scope": "配角与手部局部设定。母图各分区仅作选定部位的形色与姿态参照，不能把整页当单镜原画。",
+  "method": "内置 image_gen。保留早期袖口和客人间距返修输入，按新服装再修右下角左手红腕带。仅 selected 为真的图入选。",
+  "source": [
+    "inputs/钓一条就走_漫剧剧本.md",
+    "revisions/plan/v002/视觉设定.md",
+    "revisions/plan/v002/分镜.md",
+    "revisions/plan/v002/plan.json"
+  ],
+  "style_review": [
+    ".agents/skills/jp-tv-anime/assets/look.png",
+    ".agents/skills/jp-tv-anime/assets/look-R.png",
+    ".agents/skills/jp-tv-anime/assets/S01.png"
+  ],
+  "assets": [
+    {
+      "id": "人物·餐馆客人",
+      "kind": "character",
+      "file": "inputs/art/v001/bit-diners.png",
+      "usage": "S49 头肩位置与反应、S54 头肩位置与反应、S57 鼻尖高度和表情、S58 头肩位置与反应、S60 头肩位置与反应",
+      "limited": "群像只见坐姿头肩，近处第一位只取侧脸。",
+      "review": "临栏左前栗发食客、米白衣领与橄榄绿背心在三格可辨。从抬头看篷到闭眼，鼻尖上方保留亮缝。深处两排座位分开，中间能让人俯冲。主场景的木长凳、立柱、铜环和篷纹以 bg-restaurant-clear.png 为准，不沿用此图个别带靠背座椅和远景房屋。 S49、S54、S58、S60 看上排席位与抬头反应。S57 看下排临栏客人两幅侧脸。",
+      "scale": "右下格鼻尖与篷底相隔约 60 像素，约为该侧脸耳高的三分之二。用于核对“一寸”的视觉距离。S57 下压至窄亮缝可读后停八格，篷底不可贴鼻。",
+      "design": "## 人物 · 餐馆客人\n\n- 外观特征：数排常服食客，色彩低饱和。临栏第一位侧脸鼻尖略翘，浅色衣领方便在篷下的阴影中辨位。\n- 本集状态：满座，仰头、闭眼、听雨后才睁眼。近处那位始终坐在同一个位置。没有可听清的台词。"
+    },
+    {
+      "id": "人物·卫兵",
+      "kind": "character",
+      "file": "inputs/art/v001/bit-hands-final.png",
+      "usage": "S73 深袖和握桶手势、S80 深袖和握桶手势",
+      "limited": "按来稿只允许手与肘下袖段入画，不补脸或全身倒影。",
+      "review": "左侧深蓝袖口一枚黄铜色扣，宽掌托底，拇指抵桶壁。桶口留出两尾，手腕不遮纸签。树篱阴影可读，背景地砖按 bg-garden.png 的浅石池沿衔接。 S73、S80 左上区深袖宽掌托桶。",
+      "scale": "前景手宽约为桶口长径的三分之一，指腹托住最下方铁箍附近，不能拿提梁代替托底。",
+      "design": "## 人物 · 卫兵\n\n- 外观特征：只见前臂与手，深色制服袖口有一道金属扣，手掌宽，袖边干净。\n- 本集状态：树篱下托桶底、倾桶，被按住后扶正。脸、躯干和树篱上的倒影全部避开画面。"
+    },
+    {
+      "id": "人物·小女仆",
+      "kind": "character",
+      "file": "inputs/art/v001/bit-hands-final.png",
+      "usage": "S73 白袖与裸指、S80 白袖与裸指、S81 裸指捏角、S82 两指位置",
+      "limited": "只见裸指、手腕和白窄袖口，树篱以上无人。",
+      "review": "上排右手侧裸指压在桶边，近摄短指甲清楚，纸签半揭仍连尾鳍。没有脸和文字。左上区仅示范一手压桶，S73 另一手按剧本动作在桶口另一侧稳住，再腾出一手捏纸。 S73、S80 左上区白窄袖裸指按桶。S81、S82 右上区拇食指捏签。",
+      "scale": "裸指较卫兵窄。鱼尾纸签短边约一指、长边约两指宽。捏角时保留卷边及贴住尾鳍的半张。",
+      "design": "## 人物 · 小女仆\n\n- 外观特征：只见手和白色窄袖口。指甲短，裸指，露一点手腕。与达妮卡的黑手套清晰区分。\n- 本集状态：先按木桶，后腾出一手捏价签。惊喊时手抖，最后两指仍夹住纸角，始终不露脸。"
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "人物·薇斯纳",
+      "file": "inputs/art/v001/bit-hands-final.png",
+      "reference": "inputs/art/v001/lead-v.png",
+      "usage": "S11、S44 左下区，右手小指勾风的末姿。",
+      "review": "白手套与浅青、金边袖口衔接，拇指在远缘，三根长指相对舒展，小指独立向掌下弯。仅作手势参照，袖口金线细节跟三视图。",
+      "scale": "小指末节回扣，根部仍低于无名指，保留邻指间的细负形。"
+    },
+    {
+      "id": "人物·达妮卡",
+      "file": "inputs/art/v001/bit-hands-final.png",
+      "reference": "inputs/art/v001/lead-d3.png",
+      "usage": "S02 右下区，左手黑手套撕签时的拇食指支点。",
+      "review": "右下为左手，黑手套、红腕带、白色扇褶。S02 揭净，S82 留半张。",
+      "scale": "纸签依鱼尾宽度核对，拇指垫与食指尖夹住同一纸角，纸张朝画右带出。"
+    }
+  ],
+  "images": [
+    {
+      "file": "inputs/art/v001/bit-diners-initial.png",
+      "selected": false,
+      "source": "exec-4797a7f6-5661-43bf-8afd-94a758c6c1be.png",
+      "entries": [
+        "人物·餐馆客人"
+      ],
+      "input_images": [],
+      "prompt": "Use case: illustration-story. A beautifully precise professional production reference plate, full color, wide landscape 3:2 with narrow pure white gutters. Contemporary Japanese 2D TV anime, bright clean cel colors, exceptionally fine tapered chromatic contours, lively precise silhouettes, flat light and a second sharply edged shadow, restrained rim light. Crisp subjects against soft painted backgrounds; no texture filter, no 3D. Original world of a gentle comic fantasy by a lake. Absolutely wordless: no letters, numbers, speech balloons, signatures, logos, diagrams, little labels, marks, arrows or borders. No split-screen action streaks. The subject is the same adult male restaurant guest and the supporting diners. Compose three neatly aligned illustrated panels. One panoramic panel across the entire top half and two close-up panels of equal size below it. Keep exactly the same adult man in all three panels. His short, side-parted chestnut hair with a single little lock curled at the forehead, slightly upturned small nose, cream open-collar linen shirt, muted moss green vest, amber eyes and normal ears are distinctive. Two clean geometric bands of hair shine. Late afternoon warm light from frame left, luminous lower irises, clean small shadow beneath the jaw. \nTOP PANORAMA: Under a red and ivory gingham fabric awning on a wooden lakeside dining pier, a crowd of seated adult guests at long wooden tables, two rows with an open aisle between them. All suddenly glance up in different expressions of curiosity or surprise, heads still apart. Place our man nearest the left lakeside wooden railing, in right-facing profile in the left foreground, with his cream collar clearly visible. Different adult body types and haircuts in subdued clothes, including an elderly bearded guest and a middle-aged woman with her hair in a bun. Cozy muted rustic fantasy town dress. No modern urban items or uniforms. Golden reflections off the lake at the far left, sky shafts, simple ceramic crockery, the beam of the awning high over their heads.\nBOTTOM LEFT: Large readable strict side profile close-up of the same man facing right, head tilted almost straight back, eyes open wide, looking at the underside of the high awning above. Air and light between face and canopy. \nBOTTOM RIGHT: Comedic near miss. Exact matching profile and camera of this man, face almost horizontal, hair and ear to left, chin to right, nose highest point, both eyes now tightly squeezed shut. A sagging heavy bulge of the red and ivory checked cloth swoops down from above like a hammock, curving to a stop one inch directly above his upturned NOSE TIP. Highlight the delicate clean bright SLIVER OF EMPTY AIR between cloth and nose in silhouette, about the width of an eye. Cloth must never touch him. No fish, no hands covering faces, no text.",
+      "review": "初稿右下篷布几乎贴鼻，缩看不易辨出空隙，保留为返修输入。"
+    },
+    {
+      "file": "inputs/art/v001/bit-diners.png",
+      "selected": true,
+      "source": "exec-726c1b28-039c-40be-82ad-c72efd1c07ec.png",
+      "entries": [
+        "人物·餐馆客人"
+      ],
+      "input_images": [
+        "inputs/art/v001/bit-diners-initial.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit target is this completed 3-panel TV-anime production sheet. ONE very precise change in the BOTTOM RIGHT panel only. In the lower right panel move the curved underside of the hanging checked cloth upward by approximately 50 pixels. Reduce its sag slightly. Make a CLEAR AND VISIBLE AIR GAP of OPEN BLUE SKY between the man's upturned nose tip and the cloth, as wide as the height of his ear. Also leave clear sky between the edge of the cloth and his hair. The checked fabric still appears suspended above him like a hammock. Preserve the same dipped curve and red and ivory check pattern, palette, and cel colors. Keep the man completely unchanged, with eyes still closed. Keep the entire top panorama and the bottom left panel unchanged. Preserve all panel layout, all dimensions, identical composition, characters, line work and colors. No additional details, no letters, no captions, no marks.",
+      "review": "上排席位和客人特征保留，右下篷底与鼻尖间已露出蓝天。"
+    },
+    {
+      "file": "inputs/art/v001/bit-hands.png",
+      "selected": false,
+      "source": "exec-824528d8-507e-4875-97f7-ecd3f229fc20.png",
+      "entries": [
+        "人物·卫兵",
+        "人物·小女仆",
+        "人物·薇斯纳",
+        "人物·达妮卡"
+      ],
+      "input_images": [],
+      "prompt": "Use case: illustration-story. A beautifully precise professional production reference plate, full color, wide landscape 3:2 with narrow pure white gutters. Contemporary Japanese 2D TV anime, bright clean cel colors, exceptionally fine tapered chromatic contours, lively precise silhouettes, flat light and a second sharply edged shadow, restrained rim light. Crisp subjects against soft painted backgrounds; no texture filter, no 3D. Original world of a gentle comic fantasy by a lake. Absolutely wordless: no letters, numbers, speech balloons, signatures, logos, diagrams, little labels, marks, arrows or borders. No split-screen action streaks. A practical four-panel hand-acting reference sheet. Identical rectangular close-up quadrants, all elegant, precise hand anatomy, wrists at natural angles and legible gripping points. ONLY hands, lower forearms, props and small areas of background, absolutely no heads, faces, torsos, full people, or reflections of people. Correct fingers and thumbs. Each panel is a separate close-up with a distinct action.\nTOP LEFT: High three-quarter overhead view under a dark laurel hedge. A dark wooden stave bucket bound by dark iron hoops and a hinged arched handle, tipped a little. Only two silver grey bass fish tail fins, slightly forked with water beads, project upward side by side, each bears a small blank pale yellow paper sticker stuck directly onto the fin. At left an adult guard's broad bare hand grips under the bucket, uniform sleeve deep navy with one plain brass clasp at the dark cuff. From right an adult maid's slender BARE hand presses down firmly on the rim to stop the tipping bucket, narrow plain white cuff, a hint of bare wrist, short unpainted nails.\nTOP RIGHT: Macro corresponding insert at the hedge. Same slender bare fingers with short natural fingernails emerging from a narrow plain white cuff, thumb and index finger pinching one corner of a damp blank pale yellow paper sticker two finger-widths across. The tiny yellow rectangle is peeled halfway but still attached directly to the wet, silver, slightly forked tail fin; show a delicate bend and fine paper fibres. Dark green out-of-focus leaves behind. \nBOTTOM LEFT: Close-up of just one adult woman's RIGHT hand wearing a plain white fitted full-finger glove, wrist in from left. Graceful, playful little finger hook gesture. Back of the hand slightly toward viewer, three long fingers aligned naturally and relaxed, only the outermost short little finger distinctly curling into a hook downward in profile. Show all 5 fingers, anatomically plausible arc of pinky. Pale lake blue smooth backdrop.\nBOTTOM RIGHT: Underwater close-up, one adult woman's LEFT hand in a fitted matte black full-finger glove, short black sleeve edge off-frame right. Black gloved thumb and index peeling the same style pale yellow blank paper label from a silvery forked fish tail fin at left. Paper lifted clear but one corner contacting tail. A few tiny bubbles in deep teal water, turquoise rim glint on black fingers. \nNo paper strings, no jewelry, no fingernails on gloves, no added costume details. No writing anywhere, each label blank.",
+      "review": "初稿上排裸指可用，下排腕部露皮与已选主角三视图不合，保留为返修输入。"
+    },
+    {
+      "file": "inputs/art/v001/bit-hands-cuff.png",
+      "selected": false,
+      "source": "exec-50bc080b-36e8-49f3-94b6-13e20ef4da25.png",
+      "entries": [
+        "人物·卫兵",
+        "人物·小女仆",
+        "人物·薇斯纳",
+        "人物·达妮卡"
+      ],
+      "input_images": [
+        "inputs/art/v001/bit-hands.png",
+        "inputs/art/v001/lead-v.png",
+        "inputs/art/v001/lead-d.png"
+      ],
+      "prompt": "Use case: precise-object-edit. The first image is the 4-panel edit target. Maintain the precise poses, composition, lighting and hands of the target. Make only two tiny wardrobe corrections, each at an outer edge of the bottom half, to match the supplied approved drawings. Image 2 and 3 are strictly for wrist cuff details, do not show any faces, hair or body. Keep both top quadrants completely unchanged, pixel for pixel: both bare hands and the guard's dark sleeve, the other narrow plain white sleeve, the bare fingertips, bucket, paper labels, fishes, background. \nONLY replace the small piece of exposed wrist skin at the outer left edge of the bottom-left quadrant with the fitted white pointed cuff of the white glove from image 2, slim gold piping along the wrist guard and a tiny touch of mint sleeve at the edge. Retain the original completely white glove with its short outer pinky bent downward, three longer fingers straight and thumb in the distance, same five fingers, with nothing else changed.\nONLY replace the tiny bare sliver of wrist skin along the far outer right edge of the bottom-right quadrant with the edge of the structured white wrist guard with silver lozenge detail that goes over the black glove from image 3. Keep the underwater light. Keep the black thumb and black index pinching the same paper corner on the fish fin. No skin can be seen in either of the two lower panels.\nDo not introduce heads, extra hands or other elements. No words or writing. Preserve this exact 2 by 2 layout and shape.",
+      "review": "保留上排裸手和纸角。下排两处露腕已补成与主角设定对应的白护袖、金边与银菱。",
+      "superseded_by": "inputs/art/v001/bit-hands-final.png",
+      "decision": "按作者指出的白饰与服装差异返修，仅作过程留底。"
+    },
+    {
+      "file": "inputs/art/v001/bit-hands-final.png",
+      "selected": true,
+      "review": "右下格将旧银方扣改成达妮卡左腕红窄带与白色扇褶。右上裸指为小女仆。",
+      "source": "exec-a595852b-3060-4296-b784-e0ea736f384e.png",
+      "prompt": "对图一四格原图做最小局部编辑。仅右下角图里最右边缘达妮卡的黑手套腕口发生变化。请把手腕上现有的白色护甲银方钉，换成图二黑手套左手的白色窄边、细红腕圈与向外展开的白色折扇形褶袖口的一小角。腕部在画框边缘可只露一部分，恰好能看到红色窄带。其余像素尽可能保持一致。完整保留上格两张的动作和纸签、左下格的白手套小指单独勾下，其余手指伸直，右下格揭起纸签的黑手套手指和鱼尾、四格布局与白色细分隔线不变，日系动画平涂，纯图无字。不可出现任何人物面部或全身图。",
+      "input_images": [
+        "inputs/art/v001/bit-hands-cuff.png",
+        "inputs/art/v001/lead-d3.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7cadcd86c9628a598117897eae7e0534f34276b05aad72586def44b49f26c8f5"
+    }
+  ],
+  "selected_plan": "revisions/plan/v004/plan.json"
+}

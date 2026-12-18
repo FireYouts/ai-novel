@@ -1,0 +1,252 @@
+{
+  "version": "v001",
+  "stage": "assets",
+  "scope": "两位主角。散发、旧衣、旧白饰版本仅保留在返修记录中。",
+  "method": "内置 image_gen，对照作者提供的角色预告和同项目上一部的近景。所有图片以生成器原分辨率保存。脚本未更改图片。",
+  "source": [
+    "inputs/钓一条就走_漫剧剧本.md",
+    "revisions/plan/v002/视觉设定.md",
+    "revisions/plan/v002/分镜.md",
+    "revisions/plan/v002/plan.json",
+    "../t-20261217-142948-ecf08dae/brief.md",
+    "inputs/达妮卡白饰定位.png"
+  ],
+  "film": "作者提供的《原神》角色预告「达妮卡·锚刃旋游」。drafts/art/ref-秒数.jpg 是 FFmpeg 从本地原片直接读出的参考帧，其中近景仅取局部。16、22 秒为定位中间帧，分别是徽章与茶壶，未用作造型依据。43 秒核对刘海和侧发。82、85 秒确立两人轮廓，16.7、22.6、66.5 秒补脸与侧发，95.4 秒核对束口及分叉。未复制整条预告。 服装对照 11.7、14.65、15、56.8、62.38、91.4、93.27、94、107.32、134.18 秒。61.87、107.3、134.7、135.3、135.7 秒为定位过程样本，不参与人物定型。作者红框图用于定位，未将标记参与生成。",
+  "images": [
+    {
+      "file": "inputs/art/v001/lead-v.png",
+      "selected": true,
+      "review": "薇斯纳金发、白手套、青结、翼根和右胯蝴蝶结三面连贯。",
+      "source": "exec-0ff559c3-c05b-45f0-b3a3-4440ebbcb57b.png",
+      "prompt": "Adapt the provided character references into a finished, clean, professional 2D Japanese TV anime character turnaround model sheet on an almost-white warm solid background, very high fidelity to reference 1 for face, hair color and identity. Use other references only to understand the costume below shoulders and profile. A landscape image, wide enough for three separated full-length figures with wide gutters, at identical scale, parallel projection at torso height, arranged left to right: one perfectly frontal view, one strict 90-degree profile facing screen RIGHT, one straight back view. Identical comfortable symmetrical standing A-pose, straight posture, arms slightly out from sides, fingers naturally down, feet slightly apart, top of skull, shoulders, waist, knees and soles precisely aligned. Equal head size, exact same outfit. Show from very top of head to bottoms of shoes, margin all around. Sophisticated Japanese animation production art with fine tapered local-color ink outlines, elegant simple flat shapes and color fills, two clean cel shadow tones, small broken hair highlight bands, lively two-tone anime eyes. No labels, no words, no frames, no swatches, no logos, no character names, no props, no fishing gear, no environments, no vignette, no chibi, no rendering in 3D. Do not reproduce the scene in the supporting refs. Only the light golden-haired adult elf woman of reference one. Around 6.7 heads tall in proportion. Keep her playful bright green eyes, relaxed smile, long pointed ears, slim silver tiara with aqua diamond on the bangs, thick high golden ponytail tied with a large mint-teal ribbon, two curled side locks framing face. Long curled golden tail reaches almost to hips. Retain her high teal neck ornament holding a turquoise jewel set in gold, fitted white bodice with gold piping, off-shoulder mint puffed sleeves and gold trimmed flared WHITE gloves, short flared mint-and-ivory layered fantasy tunic skirt, coral pink bow on her anatomical right hip, opaque white tights and short white heeled boots with aqua tips and small gold wing details. Her wings are delicate, thin and translucent pink-gold dragonfly fairy wings with filigree veins, two narrow pairs originating together between shoulder blades and folded diagonally down close to her back, visible in profile and rear, restrained spread for the turnaround. Do not include dark haired woman.",
+      "input_images": [
+        "../t-20261217-142948-ecf08dae/inputs/keys/B1.png",
+        "drafts/art/ref-82.jpg",
+        "drafts/art/ref-85.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "fb28f7165a34a899efd5fc7e8537e87f470bb363843fb9091af8a6b2e5a6c55e"
+    },
+    {
+      "file": "inputs/art/v001/lead-d.png",
+      "selected": false,
+      "review": "旧近景没有露出后腰，初稿将长发误作披散。作者指出后按预告背影返修。",
+      "source": "exec-2f98e563-cfb7-4d5f-b2c0-8f3e61ea7d9a.png",
+      "prompt": "Adapt the provided character references into a finished, clean, professional 2D Japanese TV anime character turnaround model sheet on an almost-white warm solid background, very high fidelity to reference 1 for face, hair color and identity. Use other references only to understand the costume below shoulders and profile. A landscape image, wide enough for three separated full-length figures with wide gutters, at identical scale, parallel projection at torso height, arranged left to right: one perfectly frontal view, one strict 90-degree profile facing screen RIGHT, one straight back view. Identical comfortable symmetrical standing A-pose, straight posture, arms slightly out from sides, fingers naturally down, feet slightly apart, top of skull, shoulders, waist, knees and soles precisely aligned. Equal head size, exact same outfit. Show from very top of head to bottoms of shoes, margin all around. Sophisticated Japanese animation production art with fine tapered local-color ink outlines, elegant simple flat shapes and color fills, two clean cel shadow tones, small broken hair highlight bands, lively two-tone anime eyes. No labels, no words, no frames, no swatches, no logos, no character names, no props, no fishing gear, no environments, no vignette, no chibi, no rendering in 3D. Do not reproduce the scene in the supporting refs. Only the dark teal-haired adult woman from reference 1. Around 7 heads tall, tall, level and matter of fact. Follow the detailed face reference with her narrow pale blue-green eyes, straight brows, deep petrol-blue green long hair with split point sweeping bangs and face framing layered sidelocks, down to low waist in back. Her white ruffled maid headdress with a thin dark red ribbon sits high like in the reference. Maintain dark high collar with emerald diamond in silver mount and two red diamond details, black and white tailored fantasy palace head maid dress with white ruffled shoulder apron straps, short black puff sleeves, long fitted BLACK gloves with white cuffs, white pleated apron front, narrow cinched dark bodice, full black knee length A-line skirt with white pleated hem, dark teal and white pointed overskirt tails at back, opaque charcoal stockings and black heeled short boots with small silver trim. restrained accent of garnet. No elf ears, no blonde person, no anchor, no wings.",
+      "input_images": [
+        "../t-20261217-142948-ecf08dae/inputs/keys/A2.png",
+        "drafts/art/ref-82.jpg",
+        "drafts/art/ref-85.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "bedbbe80b23073392849613ae9bf701c598feef20d5f71bc3f0cf92c0f4c6534"
+    },
+    {
+      "file": "inputs/art/v001/lead-d2.png",
+      "selected": false,
+      "review": "原片 95.4 秒低位束口、两侧外翘的短层和鱼尾形发梢已还原。衣裙与黑靴沿用本片设定。",
+      "source": "exec-622c5dba-69b6-4a0e-af31-13516499cddd.png",
+      "prompt": "请精修第一张白底全身三视图中成人女性的发型和头部配件，第二张是她真正的背面发型，第三四五张是她真正的前侧面，必须逐项对照。以作者提供的几张原预告截帧为达妮卡发型的权威参考。最重要的是背面必须清晰还原：深石油蓝绿长发，内层是明亮水鸭青。耳后两侧各有上下错落如小鳍般尖而外翘的短层次，脸两侧内扣的短鬓发收尖在下颌附近，中间一绺饱满尖刘海落到眉间，千万不能有两根垂到胸前的长直发。长后发从后脑分为左右两大片光滑厚发束，中间有清晰瘦长的水滴形负空间，能透过它看见背部衣服。两大片头发在后腰下、臀部上沿的高度重新汇合，被一个窄黑红金属环束在一起，环下只留一小截非常有特点的青蓝渐变、向左右两边分叉的鱼尾鳍状发梢，尖瓣有层次，轮廓像燕尾。发梢是头发的一部分。绝不披头散发，不编辫子，不扎高马尾，不在长发上加蝴蝶结。后脑上方有一串纤细的小菱形发饰。女仆头饰的白色褶边、深红细带与银色尖冠框，耳上两块白色扇贝三角发饰均按原图。 从正面必须能看到左右明显外翘的短侧发，在两边肩上形成三层外翻剪影。侧面也要看得见低束发环、部分鱼尾尖和短发层次。背面必须保留一条后背衣服在两片长发中央露出来的间隙，发束在低处合拢后瞬间岔开成短鱼尾。色彩在光下偏青蓝，发梢更亮。三面发长统一。请保持第一张白底横向 3:2，三个人物全身严格正面、朝右90度纯侧面、纯背面，脚底线对齐，黑手套、黑白裙装、深色长袜、黑色短靴以及身高姿势沿用第一张，清爽细线日系TV动画平涂硬影，完整留头顶脚底。只做同一人物三视图，不显示任何特写附图。无字无水印，无杯子托盘，无动作背景。",
+      "input_images": [
+        "inputs/art/v001/lead-d.png",
+        "drafts/art/ref-95.4.jpg",
+        "drafts/art/ref-16.7.jpg",
+        "drafts/art/ref-22.6.jpg",
+        "drafts/art/ref-66.5.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "51f346448920190607b49c932243f01d81d3842a78dec4cc9a4d12cb476ad165",
+      "superseded_by": "inputs/art/v001/lead-d3.png",
+      "decision": "按作者指出的白饰与服装差异返修，仅作过程留底。"
+    },
+    {
+      "file": "inputs/art/v001/lead-warm.png",
+      "selected": false,
+      "review": "右列为旧散发，退回改发型。",
+      "source": "exec-6ae715f3-14a5-4f33-8cff-706db0015c65.png",
+      "prompt": "Create a supporting model sheet for the anime production, using the supplied turnaround(s) as exact character reference. Preserve all design details from the first two references, matching faces, hair, jewelry, complex costume colors. Clean Japanese TV cel drawing with fine colored ink and sharply defined, restrained shadows, not 3D. Wide landscape 3:2 white seamless paper with balanced negative space and crisp contours. No letters, numbers, grid lines, notes, signatures, labels, background, or logo. Two rows of TWO isolated head and shoulders acting designs each. Maintain their adult faces. TOP LEFT dragonfly-winged blonde has a quiet moment of concern, glancing down screen right, mouth catching a yawn and eyebrows lifting in worry. TOP RIGHT maid glances to screen left, rubbing her own RIGHT shoulder (viewer LEFT shoulder) with her own black-gloved LEFT hand crossing her chest. Their hair is dry in these two. BOTTOM row: two separate relaxed studies, the blonde facing right and laughing into the crook of her own soft oatmeal beige light brown wool blanket and the maid with an almost invisible smile glancing screen left, in her own matching separate simple beige wool blanket with narrow woven brown edging. Both wrapped individually to chin height, hair ends slightly damp. Stray warm light from below gently grazes their cheeks. Clear spacing between all four studies. Preserve the white gloves for the blonde, black gloves for the maid, absolutely no goggles, no props except the blankets. Restrained, charming expressive closeup quality.",
+      "input_images": [
+        "inputs/art/v001/lead-v.png",
+        "inputs/art/v001/lead-d.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7c108a6e0133f1ede9585a88faad08a4ee3b7e6a8916cdc3972b8577de434854"
+    },
+    {
+      "file": "inputs/art/v001/lead-dive.png",
+      "selected": false,
+      "review": "右列为旧散发，退回改发型。",
+      "source": "exec-04f7cd94-ed8f-4419-bfd5-50bdc78dac9c.png",
+      "prompt": "Create a supporting model sheet for the anime production, using the supplied turnaround(s) as exact character reference. Preserve all design details from the first two references, matching faces, hair, jewelry, complex costume colors. Clean Japanese TV cel drawing with fine colored ink and sharply defined, restrained shadows, not 3D. Wide landscape 3:2 white seamless paper with balanced negative space and crisp contours. No letters, numbers, grid lines, notes, signatures, labels, background, or logo. Four detailed bust turn studies, two equal rows, two portraits per row. Film model turnaround of two adult heroines; top LEFT is the blonde elf, top RIGHT the teal-haired maid; lower LEFT again the same blonde, lower RIGHT again the teal-haired maid. Blonde turns three-quarters toward the RIGHT, maid three-quarters toward the LEFT. CRITICAL: Both top-row characters wear exactly the same diving goggles from the lower left of the THIRD reference sheet over their EYES: black thin waterproof rim around two large clear blue-tinted connected lenses, dark strap around the head. In those lenses their green and pale aqua eyes are unobscured, blonde eyes full of surprise, maid composed and deadpan. Hair is floating a little, a couple of bubbles. BOTTOM ROW: wet hair with a few drops and ONLY ONE pair of the same goggles on each, now pushed UP onto the hair on their foreheads, leaving their eyes and eyebrows uncovered. Little smile for the blonde, serious alert look for the maid. Her frilly headband is behind the upper edge of the pushed-up goggles. No fishing gear except diving goggles. No cut-off top of the head or colliding silhouettes.",
+      "input_images": [
+        "inputs/art/v001/lead-v.png",
+        "inputs/art/v001/lead-d.png",
+        "inputs/art/v001/prop-tackle.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "4c69f12d7189f137f632e56fcdee8d41db1921d9e4c6ef813f6302883b5fac71"
+    },
+    {
+      "file": "inputs/art/v001/lead-warm2.png",
+      "selected": false,
+      "review": "右列返修，保留左手揉自身右肩和各裹一条毯子的表情参考。",
+      "source": "exec-29c06274-00fc-4bc4-91f0-36793bd22283.png",
+      "prompt": "对白底原图1做局部修正，原有 3:2 横幅，两排两列四个半身头像的分布保持原样。只重画右边上下两格深青发女仆的头发与发饰，采用图2的新版发型，两格必须是同样的新发型。左边两个金发角色和她的发饰、姿势、脸、表情、位置、尺寸、颜色都完全保留，右边女仆的黑白衣服、手势、表情也请保持。图3是原预告里头发侧面的轮廓参考。新发型：左右鬓发只到下颌，下巴以下的前胸绝不要有长头发！耳后左右各有两到三层短而尖的向外翻翘的鱼鳍状层次，肩上可见的醒目外翻发尖，上层深石油蓝绿、内侧明亮水鸭青，长后发在背后规整下垂并收在后腰，束口本身在本图取景外。耳侧两块白色三角装饰，银尖框和红色细带的白褶头饰对照图2。保留右上黑手套从胸前按到自身右肩的姿势，不改变手指。下排依然分别裹着浅褐毛毯，无眼镜。原有日系动画平涂细彩线，边缘干净。无字，无说明，不添加其他视图。",
+      "input_images": [
+        "inputs/art/v001/lead-warm.png",
+        "inputs/art/v001/lead-d2.png",
+        "drafts/art/ref-22.6.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "2498fc4075e91eca349505725eb35d04f20dbac7ff5475445adc74c2722f8acd",
+      "superseded_by": "inputs/art/v001/lead-warm3.png",
+      "decision": "按作者指出的白饰与服装差异返修，仅作过程留底。"
+    },
+    {
+      "file": "inputs/art/v001/lead-dive2.png",
+      "selected": false,
+      "review": "右列返修。罩眼与推额位置正确。只定镜框位置和湿发，人物朝向按各镜另排。",
+      "source": "exec-71f19f7e-497b-41aa-a8c4-2a3704fa59f8.png",
+      "prompt": "对白底原图1做局部修正，原有 3:2 横幅，两排两列四个半身头像的分布保持原样。只重画右边上下两格深青发女仆的头发与发饰，采用图2的新版发型，两格必须是同样的新发型。左边两个金发角色和她的发饰、姿势、脸、表情、位置、尺寸、颜色都完全保留，右边女仆的黑白衣服、手势、表情也请保持。图3是原预告里头发侧面的轮廓参考。新发型：左右鬓发只到下颌，下巴以下的前胸绝不要有长头发！耳后左右各有两到三层短而尖的向外翻翘的鱼鳍状层次，肩上可见的醒目外翻发尖，上层深石油蓝绿、内侧明亮水鸭青，长后发在背后规整下垂并收在后腰，束口本身在本图取景外。耳侧两块白色三角装饰，银尖框和红色细带的白褶头饰对照图2。两位上排头像仍将原款潜水镜罩在眼睛上，下排各自只有一副原款镜已推到额头，露出双眼，发梢有水滴。镜带可以盖住部分发饰。原有日系动画平涂细彩线，边缘干净。无字，无说明，不添加其他视图。",
+      "input_images": [
+        "inputs/art/v001/lead-dive.png",
+        "inputs/art/v001/lead-d2.png",
+        "drafts/art/ref-22.6.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "9a82979f676a7939000f7afe850d1a158534d4e581322b8fe0724eea44d9ad0c",
+      "superseded_by": "inputs/art/v001/lead-dive3.png",
+      "decision": "按作者指出的白饰与服装差异返修，仅作过程留底。"
+    },
+    {
+      "file": "inputs/art/v001/lead-net.png",
+      "selected": true,
+      "review": "两格右胯粉结都在观众左边，短网从粉结同侧换到另一侧，扣件可见。",
+      "source": "exec-e35ccbdd-586d-4c1b-aa11-a0cc5a1d1c9b.png",
+      "prompt": "Create a precise landscape 3:2 Japanese TV anime equipment fitting model sheet. Use the first reference exactly for this adult winged blonde elf's costume and colors, the second only for the small fishing landing net with a brass belt clip at the tip of its short wooden handle. Soft white background. Two large, side by side, clearly separated identical straight-on front view cropped details from shoulders to knees of the same woman, same pose, no head visible. In BOTH views her little pink bow is on the VIEWER LEFT, her white gloved hands held clear of the hips. Do NOT mirror the costume. The one difference is where her small fish landing net is clipped by the brass hook at the end of its short wooden handle. On the LEFT study: the net hangs at the LEFT edge of the picture on her anatomical right hip beside the pink bow. On the RIGHT study: the same net hangs on the RIGHT edge of the picture on her anatomical left hip, opposite from pink bow. Each net hangs wood handle vertically ABOVE the metal hoop, thin silver round hoop below, a fine white mesh bag, diameter approximately forearm length. Correct attachment to waist, one single net per study. Make the two poses clearly readable. Thin tapered ink, sharp cel shadows, original gold detailing. No lettering, no arrows, labels, other gear, logos or dividers.",
+      "input_images": [
+        "inputs/art/v001/lead-v.png",
+        "inputs/art/v001/prop-tackle.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d07d7354d55f589a0ab3f860f9d01120510340621ec307a6c216b298fd05b4e9"
+    },
+    {
+      "file": "inputs/art/v001/lead-d3.png",
+      "selected": true,
+      "review": "对照预告正侧背及部件重新立绘。鬓侧白片收小贴头，银色链坠、高领、肩褶、暗纹袖、腕带、尖瓣短前裙、长后摆、白袜与高跟鞋按新版。",
+      "source": "exec-ff8cad46-6454-4d5d-8e8b-63d6b3772871.png",
+      "prompt": "为图中的成年角色达妮卡按所给原预告截图还原一张专业日系TV动画三面全身设定。参考图全部为同一人。第一张的脸、深青蓝头发和白色女仆头饰、第二张的服饰结构与配色是基准，图三看侧面，图四看整个剪影和裙长，图五看背面与发束，图一还用于确定额前发和小白饰位置。干净暖白底、横版3:2，三人等大、全身、平视无透视压缩，左正面，中严格90度朝画右侧面，右背面。三人顶到鞋底全入画，同一放松A字站姿，双手离开裙摆，脚底共一水平线，肩线、腰、膝、头顶三面齐平，约7头身。完全复现服饰，不要自行替换成传统咖啡厅女仆装。\n头发：表情清冷平静、青蓝眼睛，刘海中央尖，鬓角只到下颌。耳后数层短发向外弯翘成鱼鳍。额上红底银冠白褶头饰。左右鬓角一对很小的、窄的、圆角白三角贝壳装饰，紧贴头发侧面，前视图每个白饰可见宽度仅约头宽的十分之一、高度约眼睛横向长度，不能像突出的猫耳。背面深石油青色长发沿背中线一分为二，两股顺滑宽缎带型后发中间有细窄的水滴形空隙，在后腰低处以黑红窄扣合拢成一束，然后发梢立刻向左右分成一对青绿尖瓣鱼尾鳍，内侧水蓝亮色。后脑垂一串小菱形饰物。\n服装要点按图二。黑色高领带小青菱宝石，银挂链下接V形银领口。黑色短泡袖，白色褶边肩饰。两侧从黑袖下沿到腕下整段是黑色暗纹半透花纹长袖，靠腕有醒目的白色扇形大褶袖口，双手黑色贴手短手套，真人左腕红束带、右腕黑底红菱。白色合身胸衣，黑色收腰侧片，腰腹正面白色盾形尖下摆，胸下青绿色菱宝。绝无白围裙。裙前是黑色多瓣短裙配海水青色菱形花瓣尖，裙前不到膝盖。裙子两侧和身后垂下黑色长燕尾外摆，前面敞开，中间完整露出两条腿；深墨色外面有银菱链细节，内衬非常浅的水蓝白色，沿边有深色褶裾和银色花纹，最长尖端垂至小腿下段。两腿白色过膝长袜，袜口有银黑菱形装饰，袜面延伸到足背。黑色浅口高跟单鞋，足背菱饰，后跟暗红。严禁黑长袜、黑靴、及膝围裙。角色设计精致，现代日本动画薄彩线平涂、清楚的硬边投影，头发断续亮带，保持自然光色，留白，画面干净无任何文字、标记、其他角色、道具、边框、标注。",
+      "input_images": [
+        "drafts/art/ref-56.8.jpg",
+        "drafts/art/ref-15.jpg",
+        "drafts/art/ref-62.38.jpg",
+        "drafts/art/ref-134.18.jpg",
+        "drafts/art/ref-95.4.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "9acf06c484135146d9c897dd59165641e0123dcd4469eb6c45665212de88a943"
+    },
+    {
+      "file": "inputs/art/v001/lead-dive3.png",
+      "selected": true,
+      "review": "按新衣修正衣领、肩褶、胸前链坠及小白饰。眼镜各一副，罩眼与推额两态明确。只看穿戴位置，实际视线服从分镜。",
+      "source": "exec-0b180752-8f45-4e2c-80e6-455b13a664e6.png",
+      "prompt": "图1是待修改的白底双排四格头像设定原图。图2是新版人物设定，图3、4是作者提供的原预告正侧面原型。只修改右侧上下两格中深青发达妮卡的服装和白色发饰的大小；以图2为准。特别注意！白色发饰须明显缩小，原来图1中颞侧的大三角现在仅保留一半面积、宽度约为之前的六成，约半个眼睛那么宽，贴在鬓角发际，边角圆润、轻巧偏扁，不能像尖耳或耳罩，也不能删掉。保留达妮卡白色头冠和额上的红色细带银框、尖刘海和左右耳后层层翘起的短发，长发只留在背后。衣服需要彻底换成图2、图3的服装，细心复原黑色独立的硬质高领、嵌着绿菱形和两侧红菱饰的小领结，银色镂空链坠从领结连接到白色上衣V形银色镶边，锁骨区域露出。短黑泡袖，白色风琴褶肩饰。去掉旧立领下的竖条扣子衬衫。保留图1中的姿势和头部朝向、表情、取景。左边两个金发人物所有发型、脸、姿势、服装和配色都保持不变。横幅 3:2，干净的白底，细线赛璐璐，无文字、无标记、无水印，不要画其他视图。保留上排两人罩眼水镜、下排双人各自额头上推的同款镜片。切记右上右下女仆两个白色发饰都要缩小到同一尺寸。",
+      "input_images": [
+        "inputs/art/v001/lead-dive2.png",
+        "inputs/art/v001/lead-d3.png",
+        "drafts/art/ref-56.8.jpg",
+        "drafts/art/ref-11.7.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "831e058a2593a3a88198ffb4dbc0cc2eb87da9935e325a8d8ae46c98a03d74d5"
+    },
+    {
+      "file": "inputs/art/v001/lead-warm3.png",
+      "selected": true,
+      "review": "按作者红框位置对照。女仆两侧小三角尺寸已缩小，暗红腕圈配白褶袖口，左手按右肩；裹毯状态重复相同尺寸。",
+      "source": "exec-92a05b3d-ea66-4585-849d-c9a0054e61ee.png",
+      "prompt": "图1是待修改的白底双排四格头像设定原图。图2是新版人物设定，图3、4是作者提供的原预告正侧面原型。只修改右侧上下两格中深青发达妮卡的服装和白色发饰的大小；以图2为准。特别注意！白色发饰须明显缩小，原来图1中颞侧的大三角现在仅保留一半面积、宽度约为之前的六成，约半个眼睛那么宽，贴在鬓角发际，边角圆润、轻巧偏扁，不能像尖耳或耳罩，也不能删掉。保留达妮卡白色头冠和额上的红色细带银框、尖刘海和左右耳后层层翘起的短发，长发只留在背后。衣服需要彻底换成图2、图3的服装，细心复原黑色独立的硬质高领、嵌着绿菱形和两侧红菱饰的小领结，银色镂空链坠从领结连接到白色上衣V形银色镶边，锁骨区域露出。短黑泡袖，白色风琴褶肩饰。去掉旧立领下的竖条扣子衬衫。保留图1中的姿势和头部朝向、表情、取景。左边两个金发人物所有发型、脸、姿势、服装和配色都保持不变。横幅 3:2，干净的白底，细线赛璐璐，无文字、无标记、无水印，不要画其他视图。右上格用自己的左手黑手套搭在自己右肩上，手腕改成红色窄腕圈配白色折扇形大袖口，下排两人都还分别裹着毛毯，毯子遮住衣服。",
+      "input_images": [
+        "inputs/art/v001/lead-warm2.png",
+        "inputs/art/v001/lead-d3.png",
+        "drafts/art/ref-56.8.jpg",
+        "drafts/art/ref-11.7.jpg"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "795b07ef6d42094f744748fc4dbc2b711c62c84f85c63356b17c3bb7a41426ba"
+    }
+  ],
+  "assets": [
+    {
+      "id": "人物·薇斯纳",
+      "kind": "character",
+      "file": "inputs/art/v001/lead-v.png",
+      "views": {
+        "front": "inputs/art/v001/lead-v.png",
+        "side": "inputs/art/v001/lead-v.png",
+        "back": "inputs/art/v001/lead-v.png",
+        "罩眼与推额": "inputs/art/v001/lead-dive3.png",
+        "揉肩与毛毯": "inputs/art/v001/lead-warm3.png",
+        "手部局部": "inputs/art/v001/bit-hands-final.png",
+        "抄网换腰": "inputs/art/v001/lead-net.png"
+      },
+      "review": "三面靴底共线。高马尾和后脑青结、额前水色菱饰、尖耳、两对薄翼与白手套均可辨。粉结固定本人右胯。S08–14 抄网同侧，S15 换去本人左腰，S52 取下，S54 扣回。网柄落点按坐姿移向背后。",
+      "scale": "两人同地面时，眼位低于达妮卡约半个眼高至一只眼高。以靴底和头顶为尺，马尾、蝴蝶结与翼尖不计入身高。",
+      "design": "## 人物 · 薇斯纳\n\n- 外观特征：浅金长发束高马尾，青绿大蝴蝶结，额间水色菱饰，尖耳、绿眼，眉眼动作大。白与浅青衣裙饰细金边，白手套、短靴。背后薄翼透着粉金色，近肩翅脉清晰，翼尖近乎透明。\n- 本集状态：湖底发尾漂起。晨间网挂右腰，达妮卡坐下后换到左腰，从此固定在左。水上左手握金竿，右小指引风，右臂接人。交竿后左手取网，扣回后右手扯红绳。弦断一瞬的圆脸缩身只作表情夸张，下一镜恢复。毯下翼收拢。花园干衣，无潜镜和网。\n- 角色声线：亮而轻，话赶在动作前面，关心右肩时把气口收小。最后一句从画外破音抢进。\n- 声音参考：待选型",
+      "usage": "S01 金发、眼神和托鱼手势、S02 肩部和白手套、S03 金发分束与白手套、S04 金发分束与白手套、S05 金发分束与白手套、S08 金发分束与白手套、S10 金发分束与白手套、S11 金发分束与白手套、S12 坐姿腿部、S13 金发分束与白手套、S14 金发分束与白手套、S15 金发分束与白手套、S16 眉眼高度、S17 眉眼与嘴形、S18 金发分束与白手套、S19 金发分束与白手套、S20 金发分束与白手套、S21 金发分束与白手套、S22 金发分束与白手套、S23 金发分束与白手套、S24 倒挂发束与脸朝向、S25 双腿与鞋尖间距、S27 金发分束与白手套、S29 眼神、发束与唇形、S30 金发分束与白手套、S31 白手套、S32 金发分束与白手套、S33 眼角与白指尖、S34 白指尖、S35 金发分束与白手套、S37 金发分束与白手套、S38 金发分束与白手套、S39 金发分束与白手套、S40 金发分束与白手套、S41 金发分束与白手套、S42 金发分束与白手套、S43 金发分束与白手套、S44 右小指与靴底、S45 金发分束与白手套、S46 错愕表情、S47 金发分束与白手套、S48 金发分束与白手套、S49 金发分束与白手套、S50 白手套左手、S52 金发分束与白手套、S54 金发分束与白手套、S55 金发分束与白手套、S58 金发分束与白手套、S63 白手套、S64 金发分束与白手套、S65 金发分束与白手套、S66 拇指与盒角接触、S67 金发分束与白手套、S68 白手套指尖、S69 金发分束与白手套、S70 金发分束与白手套、S71 金发分束与白手套、S72 金发分束与白手套、S74 金发分束与白手套、S75 金发分束与白手套、S77 金发分束与白手套、S78 翼尖与笑容"
+    },
+    {
+      "id": "人物·达妮卡",
+      "kind": "character",
+      "file": "inputs/art/v001/lead-d3.png",
+      "views": {
+        "front": "inputs/art/v001/lead-d3.png",
+        "side": "inputs/art/v001/lead-d3.png",
+        "back": "inputs/art/v001/lead-d3.png",
+        "罩眼与推额": "inputs/art/v001/lead-dive3.png",
+        "揉肩与毛毯": "inputs/art/v001/lead-warm3.png",
+        "手部局部": "inputs/art/v001/bit-hands-final.png"
+      },
+      "review": "贴鬓白色圆角三角片已收小，正面各露出约头宽一成。外翘短层、后脑菱饰、低束双片和青色鱼尾均对照预告。服装按预告 15 秒、56.8 秒、62.38 秒及 134.18 秒核对。高领坠链、暗纹袖、左红右黑腕带、扇褶、黑青菱瓣前裙、分片后摆、白袜黑高跟均清楚。标准站姿、静态衣褶及背部被发束遮住的花纹由本片补绘。S44、58、76、77、79 按此鞋袜。",
+      "scale": "同地面与薇斯纳相近，达妮卡眼位略高。以鞋底和眼线对齐，白发冠不计入。发环固定在后腰下缘，尾尖落在裙身上段。",
+      "design": "## 人物 · 达妮卡\n\n- 外观特征：浅青绿眼，深青发，尖刘海，贴颊发梢止于下颌。耳后有分层翘起的短发，两大片长后发之间透出一线背部，后腰低束，青色发梢左右分成鱼尾。白褶发冠衬红带和银边，两侧白饰是贴鬓的小圆角三角片，正面可见宽约头宽十分之一。黑高领以银链垂接白衣银色尖领，绿菱饰，黑短泡袖下接暗纹长袖。扇形白褶袖口，左红腕带、右黑腕带，贴手黑手套。白色收腰前片止于胯上，黑青短前裙有菱瓣纹，黑色分片燕尾外摆垂至小腿，内衬浅水蓝。白色过膝袜，黑色浅口高跟鞋，鞋背菱饰，暗红鞋跟。站直时视线略高于薇斯纳，脸上先动眼，嘴角最后才动。\n- 本集状态：水下左手撕签藏签，右手藏鱼。晨间左手端茶，正午右手控红绳，下午左手按自己右肩。水上左手握蓝竿兼接金竿，右手执锚索，双竿归架后左手助力。疲劳时右肩低半指。喷泉边用右手抽走对方的椅子。\n- 角色声线：清楚平稳，几乎不扬调。两次“哎呀”同样平读，一次等吞咽，一次等尾鳍过去。喊扯绳时提高音量，吐字仍短。\n- 声音参考：待选型",
+      "usage": "S02 只见左手黑手套、S04 深青发与黑手套、S05 深青发与黑手套、S06 右手黑手套、S08 深青发与黑手套、S10 深青发与黑手套、S11 深青发与黑手套、S12 膝盖与右脚落点、S13 深青发与黑手套、S14 深青发与黑手套、S15 深青发与黑手套、S16 唇形和吞咽、S17 近肩与深青发、S18 深青发与黑手套、S20 深青发与黑手套、S21 深青发与黑手套、S22 深青发与黑手套、S23 深青发与黑手套、S25 深青发与黑手套、S27 深青发与黑手套、S28 右肩、手指与视线、S30 深青发与黑手套、S31 右手黑手套、S32 深青发与黑手套、S33 左掌黑手套、S34 双手手位、S35 深青发与黑手套、S37 深青发与黑手套、S38 深青发与黑手套、S39 深青发与黑手套、S40 深青发与黑手套、S41 深青发与黑手套、S42 深青发与黑手套、S43 深青发与黑手套、S44 黑色高跟鞋底位置、S45 深青发与黑手套、S46 平静唇形、S47 深青发与黑手套、S48 深青发与黑手套、S49 深青发与黑手套、S50 左手接竿右手持索、S51 握竿左手、S53 画右侧脸、S56 深青发与黑手套、S58 深青发与黑手套、S60 画左黑手套、S61 深青发与黑手套、S63 黑手套、S64 深青发与黑手套、S65 深青发与黑手套、S67 深青发与黑手套、S69 深青发与黑手套、S70 深青发与黑手套、S71 深青发与黑手套、S72 深青发与黑手套、S74 深青发与黑手套、S75 深青发与黑手套、S76 下颌、鞋跟与坐姿、S77 深青发与黑手套、S79 眼神与鞋尖"
+    }
+  ],
+  "selected_plan": "revisions/plan/v004/plan.json"
+}

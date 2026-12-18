@@ -1,0 +1,293 @@
+{
+  "version": "v001",
+  "plan": "revisions/plan/v002/plan.json",
+  "source": [
+    "revisions/plan/v002/视觉设定.md",
+    "revisions/plan/v002/分镜.md"
+  ],
+  "method": "Codex 内置 image_gen，按文字独立生成 6 张母图，无输入图。已在任务内逐张打开复核。",
+  "note": "每个分区独立放大，按条目相对尺度统稿。特写中的鳞光、绒毛与金属亮面入动画时归为细彩线和两档色块。动作只按本版分镜，不据陈列次序移位。",
+  "sheets": [
+    {
+      "file": "inputs/art/v001/prop-tackle.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "source": "exec-70c57d4c-e140-4d28-ac43-2cd9ba3a21c0.png",
+      "sha256": "63ba16a7a7445d5050ac82e019f51861801b94abb52fff08cca1ba6aec4e24ba",
+      "prompt": "Create a professional production model sheet for an original modern Japanese TV fantasy-comedy anime. Beautiful fresh 2D drawings with delicately tapered chromatic outlines, clean flat cel fills and precisely shaped one-step hard cast shadows, restrained white wedge highlights and lively draftsmanship, bright diffuse upper-left key. No heavy black ink. Off-white seamless neutral background. Landscape 3:2 high-resolution canvas. Absolutely no words, numbers, letters, arrows, diagrams, borders, swatches, labels, watermarks or logos. Objects are fully visible, generous margins, editorial spacing, no overlap between studies. Each study is a separate cel-ready view. No humans or scenery. \nFishing equipment settei. Top band: exactly two matching slim long horizontal fantasy lake fishing rods laid parallel, each with a cork grip at left, ONE circular silver reel with projecting crank under the left handle and ONE tiny silver bell on the right tip. Delicate metallic gold trim. The upper grip has a short gold-yellow knotted cord; the lower has a vivid cobalt blue knot. Center band: two enlarged terminal line assemblies separately hanging in parallel, each one has a slim red and white float on a fine line and a single silver J hook directly underneath. A tiny gold knot IMMEDIATELY above one hook; blue knot directly above the other. To their right, one landing net: true round thin silver hoop, transparent gauze mesh pouch sagging behind rim, short wooden handle with brass belt clip, shown from front and side. Bottom band: diving goggles in front and three-quarter views; slim charcoal rim, paired oversized CLEAR transparent pale-aqua glass lenses with small highlights only at outside corners and one narrow dark elastic headstrap. At lower right, a simple low dark walnut umbrella stand, rectangular box with exactly two circular empty holes on the flat top, brass corner plates; alongside show identical stand with both rod handles in the holes, twin silver reels facing viewer just above top, only bottom section of the rods visible in this detail. Keep anatomy mechanically coherent.",
+      "ids": [
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·伞架"
+      ]
+    },
+    {
+      "file": "inputs/art/v001/prop-catch.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "source": "exec-272746cf-f64a-4a38-bae3-ba2cb5bd2460.png",
+      "sha256": "9553ccf1cbf6efbe1d8c4e77e20aa1e0478fa83171bb2c96a7a1ac17bb24a870",
+      "prompt": "Create a professional production model sheet for an original modern Japanese TV fantasy-comedy anime. Beautiful fresh 2D drawings with delicately tapered chromatic outlines, clean flat cel fills and precisely shaped one-step hard cast shadows, restrained white wedge highlights and lively draftsmanship, bright diffuse upper-left key. No heavy black ink. Off-white seamless neutral background. Landscape 3:2 high-resolution canvas. Absolutely no words, numbers, letters, arrows, diagrams, borders, swatches, labels, watermarks or logos. Objects are fully visible, generous margins, editorial spacing, no overlap between studies. Each study is a separate cel-ready view. No humans or scenery. \nA small silvery freshwater bass, its tag and a wooden market bucket. Upper half: one large full untagged fish in left-facing true lateral profile with white belly, silver-gray delicate scales, exactly THREE pale dark gray blotches along the back, translucent pale-grey forked tail. Beside it a much smaller straight front view and straight rear view of that same fish with aligned fins. Lower left: two detailed close-ups of its forked tail. In first, a blank pale butter-yellow rectangular thin paper price label is adhered along its short side directly to the tail fin, with a curled wet corner. In second, same label half peeled back at an angle with white paper fibers along peeled edge, one corner STILL attached. No tie, no string, no tag holes, no writing. Beside it a detail of two aligned loose pale yellow labels stacked flat showing two edges. Lower right, open dark brown wood-stave bucket in two views, pivoting metal bail handle and two iron bands. One empty bucket and one upright with just TWO copies of the same silver bass heads down in it, two forked tails protruding up, each tail still bearing a small blank yellow paper label. Each bass is forearm long, bucket opening just wide enough to contain two, labels two fingers wide.",
+      "ids": [
+        "人物·鲈鱼",
+        "道具·鱼尾价签",
+        "道具·木提桶"
+      ]
+    },
+    {
+      "file": "inputs/art/v001/prop-creatures.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "source": "exec-915763b1-eedf-4d30-8c70-d1be276d6df5.png",
+      "sha256": "68703c07ea843a9a624cdd30c5ce65c931577047acec4501668c4ff77fc883b0",
+      "prompt": "Create a professional production model sheet for an original modern Japanese TV fantasy-comedy anime. Beautiful fresh 2D drawings with delicately tapered chromatic outlines, clean flat cel fills and precisely shaped one-step hard cast shadows, restrained white wedge highlights and lively draftsmanship, bright diffuse upper-left key. No heavy black ink. Off-white seamless neutral background. Landscape 3:2 high-resolution canvas. Absolutely no words, numbers, letters, arrows, diagrams, borders, swatches, labels, watermarks or logos. Objects are fully visible, generous margins, editorial spacing, no overlap between studies. Each study is a separate cel-ready view. No humans or scenery. \nA pair of original animal model studies. Upper two thirds feature one enormous powerful black freshwater fish, a majestic broad-headed monster fish with a blunt mouth, charcoal slate stone-patterned scales on its back, lighter blue-gray underside, huge broad fan-shaped dark tail fin, glossy round amber eye. No whiskers, no teeth. Give it a clean large full side profile facing LEFT, one smaller true full frontal and one rear view, and two close-ups of exactly the same area of its rough stone-scale head. In one detail the closed eyelid is disguised as an oblique seam in rock with NO eye visible, in the other the seam is open revealing a perfectly round glossy eye with catchlight. Bottom third is a separate row of four views of an agile small white arctic fox, grey ear tips, bright attentive eyes, long flowing white single tail, sharply tapered wisps at tip curved like a silk tassel. Same fox: straight front standing, precise side view standing facing right, true rear standing, and full running low in profile to the right with the tail swept back and tip lifted into an S curve. Plain muted pale blue grey backdrop behind white fox for clear outline. Keep both animal groups clearly separate, use DIFFERENT scales for fish and fox, no interaction.",
+      "ids": [
+        "人物·巨型黑鱼",
+        "人物·雪狐"
+      ]
+    },
+    {
+      "file": "inputs/art/v001/prop-rigging.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "source": "exec-96fac263-5583-400d-ba06-7812c7a9857e.png",
+      "sha256": "3033d29e5be4ca8a776694429bf6e0323e8314d94ca9b3ce2d80a23b13d444a4",
+      "prompt": "Create a professional production model sheet for an original modern Japanese TV fantasy-comedy anime. Beautiful fresh 2D drawings with delicately tapered chromatic outlines, clean flat cel fills and precisely shaped one-step hard cast shadows, restrained white wedge highlights and lively draftsmanship, bright diffuse upper-left key. No heavy black ink. Off-white seamless neutral background. Landscape 3:2 high-resolution canvas. Absolutely no words, numbers, letters, arrows, diagrams, borders, swatches, labels, watermarks or logos. Objects are fully visible, generous margins, editorial spacing, no overlap between studies. Each study is a separate cel-ready view. No humans or scenery. \nA fantasy lake awning and its great support weapon. Top half: a huge elegant ice-blue sailing anchor, clean full frontal and three-quarter laid flat views. Recognizable symmetrical anchor silhouette with slender vertical shank, circular ring on top, two wide upturned hook tips, and a long broad flat horizontal footing surface across the crown between them, deep enough for two people to stand on like a surfboard. White-silver polished bevels, sky-blue planar facets with deeper blue shadow, tasteful brass collar. A flexible braided dark petrol rope knotted to its top eye, slack portion looping and ending with a narrow tapered brass aglet, no chain. Lower half: an elongated RED AND WHITE LARGE CHECKERBOARD fabric sun awning, square check pattern over entire textile, shown taut and in a separate gathered hammock-like pouch state. A single row of round copper eyelets evenly spaced along lake-facing long edge, WHITE silky tassel fringe hems. Prominent detail drawing of far LEFT corner: a bright RED drawcord tied to leftmost copper ring with a slipped quick-release loop knot and two distinct hanging tails, a silky WHITE tassel directly beside it. Show separate close-up of the narrow free blue rope threading a row of three copper eyelets on gathered red checked fabric, dark rope thin enough to pass through them. No scenery or characters, restrained ornament, structurally legible.",
+      "ids": [
+        "道具·巨锚与锚索",
+        "道具·格篷与红绳"
+      ]
+    },
+    {
+      "file": "inputs/art/v001/prop-break.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "source": "exec-cecd85b9-68be-4279-bc03-9577de40ad02.png",
+      "sha256": "92c0bc5fd66a836e3716b78c7ab1b59c2cafaa1c4303a24827ca9f0fdc004779",
+      "prompt": "Create a professional production model sheet for an original modern Japanese TV fantasy-comedy anime. Beautiful fresh 2D drawings with delicately tapered chromatic outlines, clean flat cel fills and precisely shaped one-step hard cast shadows, restrained white wedge highlights and lively draftsmanship, bright diffuse upper-left key. No heavy black ink. Off-white seamless neutral background. Landscape 3:2 high-resolution canvas. Absolutely no words, numbers, letters, arrows, diagrams, borders, swatches, labels, watermarks or logos. Objects are fully visible, generous margins, editorial spacing, no overlap between studies. Each study is a separate cel-ready view. No humans or scenery. \nLake picnic furniture and afternoon tea for a fantasy story. Top half: two matching pale cream canvas folding chairs, entirely visible, warm honey wooden straight back frames, wooden X-legs with brass pivots, slightly concave unoccupied canvas seats, no armrests. One in front three-quarter view and the other in pure side view. Narrow low rectangular plank side table of matching wood on right, tabletop just higher than chair seat but lower than a seated person's elbow. A small distinct side detail of the same canvas seat fabric depressed centrally by weight with the wooden frame still rigid. Bottom half: enlarged clean prop studies. On the left a small ivory porcelain teacup with curved handle, single fine teal line around rim and matching saucer, glowing translucent amber tea surface one finger-width below the rim. Beside it another view of the IDENTICAL cup tilted with tea reaching lip on one side ONLY, no spill. On right a small palm-sized golden flaky pastry hand pie with crimped edge resting on a plain ivory plate with thin teal rim, one crescent bite missing showing savory filling. Nearby the final little triangular corner of flaky crust with delicate oily highlight, tiny crumbs. Isolate each study with negative space. Charming quiet everyday detail.",
+      "ids": [
+        "道具·折椅与小桌",
+        "道具·茶具",
+        "道具·馅饼"
+      ]
+    },
+    {
+      "file": "inputs/art/v001/prop-dusk.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "source": "exec-60736368-9723-4639-b59a-0f531798b926.png",
+      "sha256": "9d3cbbae3b20a3b888b85e0c2676598b29927de6e68f09be97e69e07579cab08",
+      "prompt": "Create a professional production model sheet for an original modern Japanese TV fantasy-comedy anime. Beautiful fresh 2D drawings with delicately tapered chromatic outlines, clean flat cel fills and precisely shaped one-step hard cast shadows, restrained white wedge highlights and lively draftsmanship, bright diffuse upper-left key. No heavy black ink. Off-white seamless neutral background. Landscape 3:2 high-resolution canvas. Absolutely no words, numbers, letters, arrows, diagrams, borders, swatches, labels, watermarks or logos. Objects are fully visible, generous margins, editorial spacing, no overlap between studies. Each study is a separate cel-ready view. No humans or scenery. \nTwilight fishing props. Left half: two separate matching soft pale camel-tan short-pile wool blankets, each with a narrow slightly darker rolled binding. One neatly folded and one loosely draped in a curved tent of cloth with an anonymous small rectangular bulge hidden underneath. Detailed macro view below of one hanging blanket corner with darkened damp edge and ONE glistening drop of water about to fall from the wet fibers. Right half, upper: one charming small low hand-carried old-fashioned brass lamp, circular brass base, round transparent glass globe, short glowing warm wick, arched wire carry handle, cozy amber light source with no heavy bloom; include separate side view. Right lower quadrant, prominently feature exactly TWO identical low rectangular silver-gray tin bait boxes aligned side by side, rounded corners, short side toward camera, front blank and lids CLOSED. On EACH box one single pale cream intact sealing paper strip wraps over the lid's front edge and extends vertically onto the side wall crossing the horizontal lid seam like a security seal. Show a large magnified detail of ONE sealed corner below, so paper is obviously unbroken, no slit in paper at the seam. No printing anywhere. Both boxes never opened. Do not confuse the blankets with the tins. Separate airy groups, hand-drawn craftsmanship.",
+      "ids": [
+        "道具·毛毯",
+        "道具·小灯",
+        "道具·饵盒"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "道具·潜水镜",
+      "kind": "prop",
+      "design": "## 道具 · 潜水镜\n\n- 外观特征：两副透明大镜片，细暗边，贴头窄带。镜片反光偏在外角，露出眼睛。\n- 本集状态：湖底罩眼，出水翻至额头，戴到篷布归位。回钓台裹毯时已摘下。",
+      "usage": "S01 镜框位置与反光、S03 镜框位置与反光、S04 镜框位置与反光、S05 镜框位置与反光、S32 镜框位置与反光、S33 镜框位置与反光、S35 镜框位置与反光、S37 镜框位置与反光、S38 镜框位置与反光、S39 镜框位置与反光、S40 镜框位置与反光、S41 镜框位置与反光、S42 镜框位置与反光、S43 镜框位置与反光、S45 镜框位置与反光、S46 镜框位置与反光、S47 镜框位置与反光、S48 镜框位置与反光、S49 镜框位置与反光、S52 镜框位置与反光、S53 镜框位置与反光、S54 镜框位置与反光、S55 镜框位置与反光、S56 镜框位置与反光、S58 镜框位置与反光、S61 镜框位置与反光",
+      "file": "inputs/art/v001/prop-tackle.png",
+      "scale": "一副宽近一张脸，窄带贴太阳穴，镜片下沿不盖口鼻。",
+      "review": "左下正面、斜侧同款，细暗框、浅水色透明片，角上小反光。S38 两人翻上额头后不再遮眼。",
+      "views": {
+        "穿戴位置": "inputs/art/v001/lead-dive3.png"
+      }
+    },
+    {
+      "id": "道具·双竿钓组",
+      "kind": "prop",
+      "design": "## 道具 · 双竿钓组\n\n- 外观特征：两支细竿，银色圆线轮，各带一漂一钩一只梢铃。达妮卡的柄和钩上是蓝结，薇斯纳的是金结，结紧挨弯钩上方。\n- 本集状态：岸上金左蓝右，水下从另一面看双钩，蓝在左。两人互挂，脱钩后一并入伞架，线轮同朝外，松线交叉，灯下解线。喷泉只抛蓝竿。",
+      "usage": "S01 蓝金归属与线位、S03 蓝金归属与线位、S04 蓝金归属与线位、S06 蓝金归属与线位、S07 倒转的银色线轮、S08 蓝金归属与线位、S09 双钩落点、两漂间距、S10 蓝金归属与线位、S26 两漂间距、S27 蓝金归属与线位、S32 蓝金归属与线位、S34 蓝金归属与线位、S35 蓝金归属与线位、S37 蓝金归属与线位、S38 蓝金归属与线位、S39 蓝金归属与线位、S40 蓝金归属与线位、S41 蓝金归属与线位、S42 蓝金归属与线位、S45 蓝金归属与线位、S47 蓝金归属与线位、S48 蓝金归属与线位、S49 蓝金归属与线位、S50 蓝金归属与线位、S51 蓝金归属与线位、S63 蓝金归属与线位、S64 蓝金归属与线位、S65 蓝金归属与线位、S71 蓝金归属与线位、S72 蓝金归属与线位",
+      "file": "inputs/art/v001/prop-tackle.png",
+      "scale": "按全竿约一人身高稍长、轮径一掌宽排，挂钩和浮漂是放大细节。",
+      "review": "上金下蓝两柄各有银轮和一只梢铃，两枚弯钩上方各有同色结。钓台金左蓝右，湖底蓝左，图中陈列顺序不定机位。S51 两轮朝外，上端松线交叉另按分镜画。"
+    },
+    {
+      "id": "道具·小抄网",
+      "kind": "prop",
+      "design": "## 道具 · 小抄网\n\n- 外观特征：短柄带腰扣，圆形细金属框，网兜透，口径约一前臂，恰好套住黑鱼的一只眼。\n- 本集状态：先在薇斯纳右腰硌人，换左腰后柄朝后。左手交竿取网，网圈从眼睛移到流苏，俯冲时扣回原位。",
+      "usage": "S08 网圈尺度与腰扣、S10 网圈尺度与腰扣、S13 网圈尺度与腰扣、S14 网圈尺度与腰扣、S15 网圈尺度与腰扣、S18 网圈尺度与腰扣、S19 网圈尺度与腰扣、S22 网圈尺度与腰扣、S23 网圈尺度与腰扣、S30 网圈尺度与腰扣、S37 网圈尺度与腰扣、S38 网圈尺度与腰扣、S39 网圈尺度与腰扣、S40 网圈尺度与腰扣、S41 网圈尺度与腰扣、S42 网圈尺度与腰扣、S45 网圈尺度与腰扣、S48 网圈尺度与腰扣、S49 网圈尺度与腰扣、S50 网圈尺度与腰扣、S52 网圈尺度与腰扣、S53 网圈尺度与腰扣、S54 网圈尺度与腰扣、S55 网圈尺度与腰扣、S58 网圈尺度与腰扣",
+      "file": "inputs/art/v001/prop-tackle.png",
+      "scale": "圈径按薇斯纳一前臂定，短木柄约半个圈径，正对黑鱼时网内圈正好框眼。",
+      "review": "中排网框正面为圆，侧面可见浅透明网兜，木柄末端有金属腰扣。S15 调往左腰后柄朝后，S52 左手取网。",
+      "views": {
+        "挂扣位置": "inputs/art/v001/lead-net.png"
+      }
+    },
+    {
+      "id": "道具·伞架",
+      "kind": "prop",
+      "design": "## 道具 · 伞架\n\n- 外观特征：门柱旁深木双孔架，孔径容纳竿柄，正面低于线轮。\n- 本集状态：先空，双竿一起滑入，线轮朝外，竿线交叠。",
+      "usage": "S51 双孔间距",
+      "file": "inputs/art/v001/prop-tackle.png",
+      "scale": "并排两孔大于两只软木柄，孔心间距大于一只线轮，木架顶低于线轮。",
+      "review": "右下空架、入竿两态，深木、金属包角，轮柄同朝外。S51 门柱边以此双孔形制为准。",
+      "views": {
+        "门柱位置": "inputs/art/v001/bg-restaurant-clear.png"
+      }
+    },
+    {
+      "id": "人物·鲈鱼",
+      "kind": "character",
+      "design": "## 人物 · 鲈鱼\n\n- 外观特征：银灰细鳞，背部三道淡斑，腹白，尾鳍浅灰开叉。长度约一段前臂，单只手能托住中段。与黑鱼眼睛同量级。\n- 本集状态：鱼铺两尾各有一签。薇斯纳的先挂蓝结，达妮卡的后挂金结，水下并排时都已去签。花园桶里另两尾有签，只揭近处一张。",
+      "usage": "S01 银灰鳞色与尾鳍、S02 银灰鳞色与尾鳍、S03 银灰鳞色与尾鳍、S04 银灰鳞色与尾鳍、S05 银灰鳞色与尾鳍、S06 两尾相对高度、S07 气泡内双鱼倒影、S31 银灰鳞色与尾鳍、S32 银灰鳞色与尾鳍、S33 银灰鳞色与尾鳍、S34 银灰鳞色与尾鳍、S35 银灰鳞色与尾鳍、S36 两道剪影、S37 银灰鳞色与尾鳍、S73 银灰鳞色与尾鳍、S80 银灰鳞色与尾鳍、S81 尾鳍纹理、S82 尾鳍纹理",
+      "file": "inputs/art/v001/prop-catch.png",
+      "scale": "一尾约一前臂，鱼身宽可单手托住，约为网圈直径。",
+      "review": "上排左为侧身，右为正面与背向。银灰背三斑、亮腹、浅灰叉尾可辨。裸鱼供水下双钩，有签的尾部用于鱼铺与花园。",
+      "views": {
+        "front": "inputs/art/v001/prop-catch.png",
+        "side": "inputs/art/v001/prop-catch.png",
+        "back": "inputs/art/v001/prop-catch.png"
+      }
+    },
+    {
+      "id": "道具·鱼尾价签",
+      "kind": "prop",
+      "design": "## 道具 · 鱼尾价签\n\n- 外观特征：两指宽浅黄薄纸，短边贴在尾鳍，湿后边角卷起。纸层侧缘见白纤维，无须可读价格。\n- 本集状态：开头撕干净，达妮卡手心两张齐叠，随后收进袖口。花园新鱼上的纸只撕一半，最后仍与尾鳍相连。",
+      "usage": "S01 浅黄纸边与粘合状态、S02 浅黄纸边与粘合状态、S04 浅黄纸边与粘合状态、S31 浅黄纸边与粘合状态、S32 浅黄纸边与粘合状态、S33 浅黄纸边与粘合状态、S34 浅黄纸边与粘合状态、S73 浅黄纸边与粘合状态、S80 浅黄纸边与粘合状态、S81 浅黄纸边与粘合状态、S82 浅黄纸边与粘合状态",
+      "file": "inputs/art/v001/prop-catch.png",
+      "scale": "浅黄短边约两指宽，固定在一片尾鳍上，不能大过整个尾叉。",
+      "review": "左下示范整贴、湿角与半揭纤维，右端两签无字。两枚散签在图上分列，S33 要在左掌对齐叠放。S81–82 参照捏角手势，半张不离鳍。",
+      "views": {
+        "揭签指法": "inputs/art/v001/bit-hands-final.png"
+      }
+    },
+    {
+      "id": "道具·木提桶",
+      "kind": "prop",
+      "design": "## 道具 · 木提桶\n\n- 外观特征：深木条围成，桶口略大于两尾鱼并排的宽度，铁箍和可活动提梁。\n- 本集状态：两尾鲈鱼尾端朝上，卫兵刚倾桶就被按住，最后扶正，池子里始终没有鱼。",
+      "usage": "S73 桶沿与倾角、S80 桶沿与倾角",
+      "file": "inputs/art/v001/prop-catch.png",
+      "scale": "桶口并排容两尾鱼，直径约一前臂，桶高以两只尾鳍能露出为准。",
+      "review": "右下深木竖条、两道铁箍、带木握把的活动梁。提梁立起和垂下各一例。两尾鱼都朝上且各一张签。S73 倾斜后复正，不倒出。",
+      "views": {
+        "扶桶": "inputs/art/v001/bit-hands-final.png"
+      }
+    },
+    {
+      "id": "人物·巨型黑鱼",
+      "kind": "character",
+      "design": "## 人物 · 巨型黑鱼\n\n- 外观特征：背面深灰粗鳞连成石纹，闭眼时仅见斜缝。圆眼直径约一只抄网口，尾鳍宽过双人展臂，整鱼横放略短于餐馆长篷。腹部比背部亮。\n- 本集状态：片头只借背部当石头。重回湖底才睁眼。先吸倒水草，再吞两尾鱼。甩尾脱钩，近岸越栏，格布下坠后整条被送回湖心。",
+      "usage": "S01 只见石纹、S03 只见石纹、S35 只见石缝、S36 鳞缝与眼球直径、S37 暗鳞与轮廓、S43 尾鳍下缘与投影、S45 暗鳞与轮廓、S46 最后一线尾鳍、S49 暗鳞与轮廓、S52 眼与鳞片比例、S53 眼球与腹影、S56 暗鳞与轮廓、S57 布边尾端、S59 暗鳞与轮廓",
+      "file": "inputs/art/v001/prop-creatures.png",
+      "scale": "按画面内一只眼与一网口等径，尾宽超过两人展臂，鱼长略小于长篷。",
+      "review": "上排侧视，次排正背及闭眼、睁眼局部。背鳞深灰石纹，腹亮、尾鳍如扇。S01–35 只取鳞片或闭眼缝，避开嘴线，S36 才见琥珀眼。",
+      "views": {
+        "front": "inputs/art/v001/prop-creatures.png",
+        "side": "inputs/art/v001/prop-creatures.png",
+        "back": "inputs/art/v001/prop-creatures.png"
+      }
+    },
+    {
+      "id": "人物·雪狐",
+      "kind": "character",
+      "design": "## 人物 · 雪狐\n\n- 外观特征：小型白狐，耳尖灰，长尾末端毛细而尖，尾尖抬起时弧度与流苏一致。\n- 本集状态：清晨贴木台窜过，尾尖扫满前景，正午后离画。",
+      "usage": "S18 白尾弧度、S19 白尾弧度",
+      "file": "inputs/art/v001/prop-creatures.png",
+      "scale": "肩高低于膝盖，白尾从根到尖接近躯干长度。与上方黑鱼分区放大，不能同尺。",
+      "review": "下排站姿正侧背，灰耳尖，跑姿贴地朝画左，尾尖朝右上卷，与S19动作一致。侧立面只定结构，不据此调换奔跑方向。",
+      "views": {
+        "front": "inputs/art/v001/prop-creatures.png",
+        "side": "inputs/art/v001/prop-creatures.png",
+        "back": "inputs/art/v001/prop-creatures.png"
+      }
+    },
+    {
+      "id": "道具·巨锚与锚索",
+      "kind": "prop",
+      "design": "## 道具 · 巨锚与锚索\n\n- 外观特征：冰蓝宽刃，平面足放两双鞋。锚端固定软索，手侧留一段窄头活端，粗细能穿过铜环。受力的直段与松弛的垂弧分开。\n- 本集状态：达妮卡右腕控索，薇斯纳从刃底托风。抽锚时索还有余弯，收紧再回脚下。送出活端穿铜环，左手稳住锚端，回掷后索退出铜环。",
+      "usage": "S40 刃面方位与索弧、S41 刃面方位与索弧、S42 刃面方位与索弧、S44 刃面方位与索弧、S45 刃面方位与索弧、S47 刃面方位与索弧、S48 刃面方位与索弧、S49 刃面方位与索弧、S50 索的位置、S51 绷紧的索段、S56 刃面方位与索弧、S58 刃面方位与索弧、S59 刃面方位与索弧",
+      "file": "inputs/art/v001/prop-rigging.png",
+      "scale": "中央柄两侧各留一个人站位，刃面纵深可踩实整只鞋底，软索与细索头均窄于铜环内孔。",
+      "review": "上排正面及斜上视，冰蓝长平台、两侧上翘锚爪、上环固定深青软索、金色窄活端。S44 横抽留索弯，S56 才从环口穿进。"
+    },
+    {
+      "id": "道具·格篷与红绳",
+      "kind": "prop",
+      "design": "## 道具 · 格篷与红绳\n\n- 外观特征：红白格长篷，临湖长边一排铜环，最左环下垂红绳活结，紧邻一绺白流苏。布幅容纳整条黑鱼，格纹能看清形变。\n- 本集状态：午间拉长端收左角，兜住腰背。黄昏改扯活头解开，风翻布角，穿索收边才承重。回柱后仍是左端那绺丝翘起。",
+      "usage": "S08 格纹与左角绳位、S20 格纹与左角绳位、S21 格纹与左角绳位、S22 格纹与左角绳位、S23 格纹与左角绳位、S24 格纹与左角绳位、S25 格纹与左角绳位、S49 格纹与左角绳位、S53 左端白流苏与红绳、S54 格纹与左角绳位、S55 格纹与左角绳位、S56 格纹与左角绳位、S57 格纹与左角绳位、S58 格纹与左角绳位、S59 格纹与左角绳位、S60 格纹与左角绳位、S61 格纹与左角绳位、S62 左端一绺白丝",
+      "file": "inputs/art/v001/prop-rigging.png",
+      "scale": "篷面长过黑鱼，承重前格纹方正，环口大于索头，左角长绳应垂至桌面上方。",
+      "review": "中排平展及下坠兜形，局部有左端红活结、两尾绳、白流苏和深青索穿铜环。全长以展平图定位，收拢示意省略的环随褶遮住，勿增减实物。",
+      "views": {
+        "实际位置": "inputs/art/v001/bg-restaurant-clear.png"
+      }
+    },
+    {
+      "id": "道具·折椅与小桌",
+      "kind": "prop",
+      "design": "## 道具 · 折椅与小桌\n\n- 外观特征：相同高度的两把浅帆布折椅，木靠框和交叉支腿，坐面受重有弧度。窄木桌略低于手肘，椅间不拦侧坐路径。\n- 本集状态：清晨画右一把滑出再滑回。灯下椅背低于肩线。花园先并排，左椅滑至右椅斜前，椅面朝达妮卡，两只鞋落下后下陷。",
+      "usage": "S08 椅面与木框位置、S10 椅面与木框位置、S11 椅面与木框位置、S12 椅面与木框位置、S13 椅面与木框位置、S14 椅面与木框位置、S15 椅面与木框位置、S18 椅面与木框位置、S19 椅面与木框位置、S27 椅面与木框位置、S63 椅面与木框位置、S64 椅面与木框位置、S65 椅面与木框位置、S66 椅面与木框位置、S68 椅面与木框位置、S69 椅面与木框位置、S70 椅面与木框位置、S71 椅面与木框位置、S72 椅面与木框位置、S74 椅面与木框位置、S75 椅面与木框位置、S76 椅面与木框位置、S77 椅面与木框位置、S79 椅面与木框位置",
+      "file": "inputs/art/v001/prop-break.png",
+      "scale": "两张同款椅，座面到膝弯，桌板在座面以上、坐姿肘部以下。右方桌是独立缩图。",
+      "review": "斜视与侧视均为浅色帆布配木交叉支腿，旁图用小重物示凹陷，仅取布面受力，石块不入镜。桌子放到侧坐路径以外。"
+    },
+    {
+      "id": "道具·茶具",
+      "kind": "prop",
+      "design": "## 道具 · 茶具\n\n- 外观特征：浅色小瓷杯配同色托碟，杯沿一条细线，茶色透亮，液面距杯口一指。\n- 本集状态：左手端杯，侧坐时茶只荡到杯沿。咽完移杯才开口。起身换回原椅时仍端稳。",
+      "usage": "S08 杯沿与茶面、S10 杯沿与茶面、S11 杯沿与茶面、S13 杯沿与茶面、S14 杯沿与茶面、S15 杯沿与茶面、S16 杯沿与茶面、S18 杯沿与茶面",
+      "file": "inputs/art/v001/prop-break.png",
+      "scale": "杯身一掌可托，茶面较杯沿低约一指。",
+      "review": "下排象牙白杯碟各一圈青线，正常与倾斜两态，后者只参考茶到杯沿的极限，正式画面要保留手托支点且不洒。"
+    },
+    {
+      "id": "道具·馅饼",
+      "kind": "prop",
+      "design": "## 道具 · 馅饼\n\n- 外观特征：掌心大小的金黄酥皮，边缘缺了几口，最后一角有油光。\n- 本集状态：正午捋流苏时还剩一口，咽下后两手都空了才去打结。",
+      "usage": "S20 咬口大小、S21 咬口大小",
+      "file": "inputs/art/v001/prop-break.png",
+      "scale": "整只如掌心，最后一角约两指宽。",
+      "review": "右下金色叠层和压边清晰，盘中留缺口。S20–21 手里的最后一口照最右小角，吞下后两手空出。"
+    },
+    {
+      "id": "道具·毛毯",
+      "kind": "prop",
+      "design": "## 道具 · 毛毯\n\n- 外观特征：两条浅褐色短绒毯，各有一道窄滚边，湿处深半档。\n- 本集状态：各裹一条，左边毯底先盖住铁盒。绕椅换肩时整条跟薇斯纳走，不牵扯达妮卡。",
+      "usage": "S63 绒边与湿痕、S64 绒边与湿痕、S65 绒边与湿痕、S67 绒边与湿痕、S68 绒边与湿痕、S69 绒边与湿痕、S70 绒边与湿痕",
+      "file": "inputs/art/v001/prop-dusk.png",
+      "scale": "两人各一条，单条展开可由肩裹至腿。毯下顶出的小棱角按铁盒实宽画。",
+      "review": "左上折起，左中覆物，左下湿边一滴，浅褐绒面配窄包边。S63 毯尖对准流苏落点，S70 只让薇斯纳的毯跟她绕椅走。",
+      "views": {
+        "裹毯": "inputs/art/v001/lead-warm3.png"
+      }
+    },
+    {
+      "id": "道具·小灯",
+      "kind": "prop",
+      "design": "## 道具 · 小灯\n\n- 外观特征：手提小灯，圆玻璃罩，暖色灯芯，低于两人的下巴。\n- 本集状态：薄暮立在桌面右后，斜光能扫过铁盒盖缝，反光不盖住封条。",
+      "usage": "S63 光位与暖色范围、S64 光位与暖色范围、S65 光位与暖色范围、S69 光位与暖色范围、S70 光位与暖色范围",
+      "file": "inputs/art/v001/prop-dusk.png",
+      "scale": "桌上灯芯低于两人下巴，灯罩直径约一掌，光只暖到半臂内。",
+      "review": "右上两向，圆玻璃罩、短焰和铜提梁清楚。桌面右后只放一灯，旋钮朝向按正面图定，不让亮斑遮封条。"
+    },
+    {
+      "id": "道具·饵盒",
+      "kind": "prop",
+      "design": "## 道具 · 饵盒\n\n- 外观特征：同款扁铁盒两只，圆角，侧边有一条浅色封纸从盒盖跨过盖缝粘到盒身，正面无字。\n- 本集状态：达妮卡的先从右侧递来，薇斯纳的再从左侧毯下顶出。两条封纸自始至终完整，最后两盒边沿齐平。",
+      "usage": "S65 盒角和封条状态、S66 盒角和封条状态、S68 盒角和封条状态、S69 盒角和封条状态、S70 盒角和封条状态",
+      "file": "inputs/art/v001/prop-dusk.png",
+      "scale": "两个同尺寸圆角扁盒，可单手递出，封纸宽约一个指节。",
+      "review": "右中两盒并排、右下跨缝放大。封纸自盖面连续贴到侧壁，均完整无字。S65 只露一盒，S68 起才让第二盒入画。"
+    }
+  ],
+  "selected_plan": "revisions/plan/v004/plan.json"
+}

@@ -1,0 +1,167 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "version": "v001",
+  "stage": "assets",
+  "scope": "六处空景，五张选用母图。双联取所述单格做空间、方位和光色参考。版面不作原画。水平构图按 64∶27 另取景，不能将双联整体拉伸进成片。",
+  "method": "内置 image_gen 出图五次，餐馆按初稿局部返修一次。六张 PNG 原样复制，实看生成图和返修差异，核验文件尺寸与解码。",
+  "source": [
+    "inputs/钓一条就走_漫剧剧本.md",
+    "inputs/钓一条就走_小说优化版.md",
+    "revisions/plan/v002/视觉设定.md",
+    "revisions/plan/v002/分镜.md",
+    "revisions/plan/v002/plan.json"
+  ],
+  "style_review": [
+    ".agents/skills/jp-tv-anime/assets/look.png",
+    ".agents/skills/jp-tv-anime/assets/look-R.png",
+    ".agents/skills/jp-tv-anime/assets/S01.png"
+  ],
+  "assets": [
+    {
+      "id": "地点·湖底",
+      "kind": "scene",
+      "file": "inputs/art/v001/bg-lake.png",
+      "usage": "S01 青绿水色与透光、S02 青绿水色与透光、S03 青绿水色与透光、S04 青绿水色与透光、S05 青绿水色与透光、S07 青绿水色与透光、S32 青绿水色与透光、S33 青绿水色与透光、S34 青绿水色与透光、S35 青绿水色与透光、S36 青绿水色与透光、S37 青绿水色与透光",
+      "scale": "石背约占画宽四成，可托一人俯卧。草丛低于石脊，无眼形高光。",
+      "review": "左上漏金，岩背一条暗斜缝，画右水色清透，未提前露眼或嘴。睁眼及吸水后的草尖倾倒按巨鱼设定与动作另画，位置接这块暗石。 S01–05、S07、S32–37 取上格，画左伏石与画右双钩共用一片水域。",
+      "design": "## 地点 · 湖底\n\n- 外观特征：疏水草，左下大块深色石脊，右半是通透暗青水域。水面反光从左上漏下来，给双钩留干净背景。\n- 本集状态：片头和回到湖底用同一块石脊。睁眼前不画瞳孔、高光或嘴缝。吸水后草尖倒向鱼口，气泡才向斜上方冲开。"
+    },
+    {
+      "id": "地点·湖畔钓台",
+      "kind": "scene",
+      "file": "inputs/art/v001/bg-pier.png",
+      "usage": "S08 板缝与台沿、S10 板缝与台沿、S11 板缝与台沿、S12 板缝与台沿、S13 板缝与台沿、S18 板缝与台沿、S19 板缝与台沿、S27 板缝与台沿、S38 板缝与台沿、S39 板缝与台沿、S49 板缝与台沿、S63 板缝与台沿、S64 板缝与台沿、S70 板缝与台沿",
+      "scale": "铺板横缝与两只竿托确定横移方向。两椅并排后，前方留窄桌位，背后保留一人宽通路。",
+      "review": "上格湖侧看岸，双托前后齐平，左边钓台无栏，右接有栏餐馆。下格反打餐馆转到画左，夕照落在湿木板上。远景绳结省略了分叉，细节看餐馆近景。桌椅、灯和双竿单独布置。 S08、S10–13、S18–19、S27、S49 取上格定位。S38–39 取下格岸侧反打。S63–64、S70 沿用上格平面，参照下格湿板与暮色。",
+      "views": {
+        "主机位": "inputs/art/v001/bg-pier.png",
+        "反向": "inputs/art/v001/bg-pier.png"
+      },
+      "design": "## 地点 · 湖畔钓台\n\n- 外观特征：浅色木板并排伸向湖中，靠水沿有两个竿托。靠岸侧放一桌两椅，椅后留一人宽通道。右端接餐馆木栏。\n- 本集状态：晨光压低，板缝衬出椅脚横移。下午松影拉长。风浪时板面被打湿，薄暮小灯亮起，双竿已从餐馆取回。"
+    },
+    {
+      "id": "地点·湖面",
+      "kind": "scene",
+      "file": "inputs/art/v001/bg-lake.png",
+      "usage": "S08 水纹与天光、S09 水纹与天光、S26 水纹与天光、S38 水纹与天光、S39 水纹与天光、S40 水纹与天光、S41 水纹与天光、S42 水纹与天光、S43 水纹与天光、S44 水纹与天光、S45 水纹与天光、S46 水纹与天光、S47 水纹与天光、S48 水纹与天光、S49 水纹与天光、S50 水纹与天光、S58 水纹与天光、S59 水纹与天光、S62 水纹与天光",
+      "scale": "下格松林与湖面的交界在本格约半高，水面下半幅由细到粗。水上追逐向右留足横移，回掷向左。",
+      "review": "左端落日拉出金色倒影，松林低，远山淡。湖心没有船、鱼或固定道具。用全宽核对色温和视线，开场线圈、风浪、回掷水花另起动作层。 S08–09 晨景另看钓台上格。S26、S38–50、S58–59、S62 取下格，连看钓台下格的近岸高度。",
+      "views": {
+        "湖心": "inputs/art/v001/bg-lake.png",
+        "岸侧": "inputs/art/v001/bg-pier.png"
+      },
+      "design": "## 地点 · 湖面\n\n- 外观特征：浅蓝到青绿的开阔水面，远岸松林低低压一线。临岸木栏与湖心之间留够巨鱼翻身的空水。\n- 本集状态：抛线出两圈水纹，下午两漂不动。风浪从左下向右上顶起，鱼飞回后圆形白浪向岸扩散。"
+    },
+    {
+      "id": "地点·餐馆栈台",
+      "kind": "scene",
+      "file": "inputs/art/v001/bg-restaurant-clear.png",
+      "usage": "S08 临水木构与空间朝向、S20 临水木构与空间朝向、S21 临水木构与空间朝向、S22 临水木构与空间朝向、S23 临水木构与空间朝向、S25 临水木构与空间朝向、S49 临水木构与空间朝向、S50 临水木构与空间朝向、S51 临水木构与空间朝向、S52 临水木构与空间朝向、S53 临水木构与空间朝向、S54 临水木构与空间朝向、S55 临水木构与空间朝向、S56 临水木构与空间朝向、S57 临水木构与空间朝向、S58 临水木构与空间朝向、S59 临水木构与空间朝向、S60 临水木构与空间朝向、S61 临水木构与空间朝向、S62 临水木构与空间朝向",
+      "scale": "红绳末端略高于桌面。短梯靠左柱，长凳低于桌面，过道足以从两列长桌中穿过。临栏落脚高度按成人腰部复核。",
+      "review": "末版保留左端铜环、红绳及独垂白流苏，右后门外双孔架已空。远处侧桩仅作透视参照，接钓台时以双竿托、同高铺板为准。穿索和收边按独立道具选图，勿照抄远景环数。 S08 远景看钓台上格。S20–23、S25 看正午左篷角，S49–62 复用左绳、临湖栏、过道与右后门，改为湖面下格的黄昏光。",
+      "views": {
+        "主机位": "inputs/art/v001/bg-restaurant-clear.png",
+        "岸侧": "inputs/art/v001/bg-pier.png"
+      },
+      "design": "## 地点 · 餐馆栈台\n\n- 外观特征：临湖一面是齐腰木栏，左邻钓台，右后店门，门旁竖伞架。长桌两侧坐人，中间留一道通路。左篷柱下有一架矮木梯，左端绳头垂到桌面上方。\n- 本集状态：午间从左角看捋丝，黄昏仍从同一侧认红绳。临湖一排客人正处于篷面最低点之下。黑鱼送回左边湖心，木栏和桌面保持完整。"
+    },
+    {
+      "id": "地点·岸街鱼铺",
+      "kind": "scene",
+      "file": "inputs/art/v001/bg-shops.png",
+      "usage": "S30 店面与柜沿、S31 店面与柜沿",
+      "scale": "两边柜台以成人腰高为准。同一深度的内端柜沿高度一致，街心够两人从容向两端分开。",
+      "review": "画左短蓝帘，右边长红帘。无字木鱼招牌明确店别，角色从柜侧入铺，勿穿过柜面。近景分屏用两边深木色衬鱼腹，先移开左柜上的篮子。 S30 两铺隔街，S31 取两侧柜沿作分屏参照。",
+      "design": "## 地点 · 岸街鱼铺\n\n- 外观特征：两家店隔街，西边短帘东边长帘，柜沿高度一致，柜面深棕衬浅色鱼腹。\n- 本集状态：下午街心留空各走一边。分屏左边白手套，右边黑手套，柜沿与两条鱼腹对齐。"
+    },
+    {
+      "id": "地点·王宫后花园",
+      "kind": "scene",
+      "file": "inputs/art/v001/bg-garden.png",
+      "usage": "S71 石池与树篱光色、S72 石池与树篱光色、S73 石池与树篱光色、S74 石池与树篱光色、S75 石池与树篱光色、S76 石池与树篱光色、S77 石池与树篱光色、S78 石池与树篱光色、S79 石池与树篱光色、S80 石池与树篱光色",
+      "scale": "池沿低于小腿，石砖横向连通，可并排两椅并留横移路径。下格墙脚缺口仅供暗部定位，桶径依专用道具和手部近景，不把整桶塞过叶隙。",
+      "review": "上格池底浅亮，池内无鱼。下格绿篱压住远景，浅石地留空，暗叶衬湿纸；树篱后特写只取肘下与桶，正面不要加人物或鱼影。 S71–80 上格核中轴石池和喷泉，下格为池内朝岸的主机位，叶隙在画右。",
+      "views": {
+        "主机位": "inputs/art/v001/bg-garden.png",
+        "反向": "inputs/art/v001/bg-garden.png"
+      },
+      "design": "## 地点 · 王宫后花园\n\n- 外观特征：浅色石池见底，喷泉在中轴，月桂树篱压住远景。池边平铺石砖，树篱下部有一处通向池边的叶隙。\n- 本集状态：十七号白天，池子一直空着。椅子横移留下明亮石地。暗处的桶口低于叶丛，人手不越出树篱上缘。"
+    }
+  ],
+  "images": [
+    {
+      "file": "inputs/art/v001/bg-pier.png",
+      "selected": true,
+      "source": "exec-633768ea-469b-410a-876d-b345255d0a4e.png",
+      "prompt": "Use case: illustration-story. Professional Japanese TV anime background art (haikei), an original northern European fairytale lakeside kingdom. Richly composed, luminous and tranquil, airy soft hand-painted distances, clean fine tapered colored lines in foreground, subtly textured planar cel shadows, luminous watercolor skies, detailed restrained Japanese animation background painters' palette. Production quality animation setting plate, beautifully readable spatial depth. No figures, no humans, no characters, no animals, no written words, no numbers, no logos or captions, no border, no watermark, no dramatic effects, no modern tech, no vehicles, no 3D CGI or photograph. Precise art direction: landscape 1920 × 1620 canvas containing exactly two cinematic extra-wide different views stacked TOP and BOTTOM. Both panoramic horizontal strips of equal height, 64:27 aspect ratio EACH, touching with a clean hard horizontal cut at the exact midpoint, no margin, no separator. No panel divisions anywhere else. A master and genuine reverse view of a small lakeside fishing platform and its adjacent lakeside cafe in early summer. TOP: Look from the lake toward the shore, wide 32mm, eye slightly above the deck, clear morning, pale blue air with low warm sunlight. Center and left 60% is one rectangular expanse of bare honey-blonde horizontal wooden boards on piles extending over clear turquoise water, NO furniture or railing on this open fishing platform, two small empty U-shaped rod rests at the near water's edge, parallel board seams and room to slide folding chairs sideways. Behind the platform is a sunny grassy bank with pines and a few soft-focus cream and dark timber gabled roofs. Directly connected without a gap at the RIGHT third is a wood-railed cafe dining deck under one long rectangular RED AND WHITE CHECKERBOARD fabric canopy, straight hem with a single red pull rope hanging from a brass eyelet next to one white tassel at the LEFT front corner, short wooden ladder against that post, shaded long bare dining tables. No deck umbrellas. BOTTOM: Same place but camera has moved onto the shore near the bare platform looking directly back OUT TO LAKE at sunset, camera knee height. In this reverse composition the adjacent cafe railing and corner of the red-white checker canopy are at FAR LEFT only. Same bare honey planks, now wet and reflective, dominate lower half. Two small Y rod rests at outer edge. Lake open in middle distance, low dark pine line, lavender hills and orange sky at horizon. Warm last light from screen left. Keep both fishing areas completely clear for later character animation.",
+      "review": "上格晨间主视向，下格黄昏反打，双竿托在同一个无栏台面上。",
+      "size": [
+        1931,
+        814
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "inputs/art/v001/bg-restaurant.png",
+      "selected": false,
+      "source": "exec-3856983f-b00f-402c-84ca-c3340e89e82a.png",
+      "prompt": "Use case: illustration-story. Professional Japanese TV anime background art (haikei), an original northern European fairytale lakeside kingdom. Richly composed, luminous and tranquil, airy soft hand-painted distances, clean fine tapered colored lines in foreground, subtly textured planar cel shadows, luminous watercolor skies, detailed restrained Japanese animation background painters' palette. Production quality animation setting plate, beautifully readable spatial depth. No figures, no humans, no characters, no animals, no written words, no numbers, no logos or captions, no border, no watermark, no dramatic effects, no modern tech, no vehicles, no 3D CGI or photograph. Single seamless very wide cinematic panorama, 1920×810 aspect ratio 64:27, with clean medium and foreground staging space, edge-to-edge painting. An inviting empty lakeside dining terrace adjoining a fishing pier in a northern fairytale lake town at sunny high noon. 30mm from over the water looking obliquely through an unobstructed opening in the low wooden parapet onto the dining deck. RIGHT two-thirds under a large single, continuous red and white checkerboard canvas awning on square wooden posts with a perfectly straight brass-ringed hem. Very important foreground detail in sharp focus: the nearest front-left awning corner at the left third line shows a single long vivid red pull cord loosely knotted through the first brass ring, hanging down to just above table height and immediately adjacent a single white silky tassel. A low three-rung wood stepladder below that left post. A clear row of metal eyelets across the front hem. Pale honey planks. Long parallel bare wooden tables and empty benches on either side of an unobstructed central aisle, back right a single arched open cafe door in a cream plaster and dark timber facade and a little empty dark wood upright umbrella stand beside the jamb. Screen left beyond the post: continuation of wooden fishing deck, sparkling blue lake and distant pines. Hard patterned shadows on deck and beautiful turquoise water bounce in shade. No food, no draped curtains or extra cords, no writing, no diners. Show how high the canopy is above the tables.",
+      "review": "初稿柜旁伞架伸出三只弯把，挡住双竿入架，淘汰，保留作返修来源。",
+      "size": [
+        1931,
+        814
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "inputs/art/v001/bg-lake.png",
+      "selected": true,
+      "source": "exec-a1ae3133-1d22-4e1e-9983-e59cf8127565.png",
+      "prompt": "Use case: illustration-story. Professional Japanese TV anime background art (haikei), an original northern European fairytale lakeside kingdom. Richly composed, luminous and tranquil, airy soft hand-painted distances, clean fine tapered colored lines in foreground, subtly textured planar cel shadows, luminous watercolor skies, detailed restrained Japanese animation background painters' palette. Production quality animation setting plate, beautifully readable spatial depth. No figures, no humans, no characters, no animals, no written words, no numbers, no logos or captions, no border, no watermark, no dramatic effects, no modern tech, no vehicles, no 3D CGI or photograph. Precise art direction: landscape 1920 × 1620 canvas containing exactly two cinematic extra-wide different views stacked TOP and BOTTOM. Both panoramic horizontal strips of equal height, 64:27 aspect ratio EACH, touching with a clean hard horizontal cut at the exact midpoint, no margin, no separator. No panel divisions anywhere else. The same untouched alpine lake at sunset seen from below and above. TOP PANORAMA entirely SUBMERGED, slightly low view just above the lakebed looking out from shore into deep TEAL GREEN WATER. Upper left a few broken golden caustic shafts streaming diagonally down through the bright wavering underside of the surface. Lower left third is occupied by a massive dark graphite rock ridge that extends out beyond the left edge, its broad gently domed top big enough for a diver to lie on, textured with irregular, slightly overlapping broken slate-like facets, a single subtle short diagonal seam like a natural crack. Absolutely NO eye, mouth, face, fins or creature shape. Sparse short grass blades anchored at its base, a few pebbles. Entire right half and central space are uncluttered clear dark turquoise water for staging, minimal suspended motes. No fish, no hooks, no underwater architecture. BOTTOM PANORAMA above water, a panoramic view out onto the OPEN LAKE with no foreground objects and absolutely no dock. Cinematic waterline view, amber setting sun at far left bathing a low band of dark green pine forest and soft distant blue mountains in peach and lilac afterglow. Horizon on upper third. Ample open blue-to-jade gently rippled lake across frame for action, graphic fragmented glimmers of gold radiating from left, two-tone hand-drawn turquoise ripples with bolder shapes in foreground. Calm before the action. No breaking waves, no splash, no boat, no houses.",
+      "review": "上格深青水域、下格夕阳湖面。分界偏下，制作时按实际接缝选格。",
+      "size": [
+        1931,
+        814
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "inputs/art/v001/bg-shops.png",
+      "selected": true,
+      "source": "exec-65698396-f140-4362-9fa6-81f5ccb4e43d.png",
+      "prompt": "Use case: illustration-story. Professional Japanese TV anime background art (haikei), an original northern European fairytale lakeside kingdom. Richly composed, luminous and tranquil, airy soft hand-painted distances, clean fine tapered colored lines in foreground, subtly textured planar cel shadows, luminous watercolor skies, detailed restrained Japanese animation background painters' palette. Production quality animation setting plate, beautifully readable spatial depth. No figures, no humans, no characters, no animals, no written words, no numbers, no logos or captions, no border, no watermark, no dramatic effects, no modern tech, no vehicles, no 3D CGI or photograph. Single seamless very wide cinematic panorama, 1920×810 aspect ratio 64:27, with clean medium and foreground staging space, edge-to-edge painting. Charming empty fishmongers' lane in a northern lakeside fantasy town on a sunny early summer afternoon at five. 28 mm rectilinear lens, camera just above human eye level looking down the broad empty pale cobbled street toward a distant strip of clear lake and blue hills. Long gold light angled from frame LEFT casts shadows to right. The leftmost third and rightmost third show exactly two distinctive opposing small fishmongers, their open fronts angled symmetrically toward the viewer, dark timber and warm ivory plaster, steep slate roofs. The left shop doorway has a very SHORT blue-green split linen half-curtain dipping just below the lintel; the right doorway has a much LONGER faded brick-red split linen curtain reaching just above knees. Both dark walnut display counters have identical waist-high top edges, horizontal and at the same y-coordinate on either side of the artwork. Clear counter tops, wooden ice trays to sides, a wooden fish-shaped hanging silhouette sign without lettering at each storefront, a few baskets, subtle rope nets under the eaves. Leave the center third completely free, including walking routes across the foreground into both doors. Quiet golden shadows, soft pine reflections. Absolutely no people, no visible fish for sale, no text or glyphs, no writing anywhere. No paired split-screen collage.",
+      "review": "两店门帘长短清楚，街心可供分行，深色柜沿处于同一层。",
+      "size": [
+        1931,
+        814
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "inputs/art/v001/bg-garden.png",
+      "selected": true,
+      "source": "exec-c2b20085-9627-401f-bba6-f4ce0f68c0da.png",
+      "prompt": "Use case: illustration-story. Professional Japanese TV anime background art (haikei), an original northern European fairytale lakeside kingdom. Richly composed, luminous and tranquil, airy soft hand-painted distances, clean fine tapered colored lines in foreground, subtly textured planar cel shadows, luminous watercolor skies, detailed restrained Japanese animation background painters' palette. Production quality animation setting plate, beautifully readable spatial depth. No figures, no humans, no characters, no animals, no written words, no numbers, no logos or captions, no border, no watermark, no dramatic effects, no modern tech, no vehicles, no 3D CGI or photograph. Precise art direction: landscape 1920 × 1620 canvas containing exactly two cinematic extra-wide different views stacked TOP and BOTTOM. Both panoramic horizontal strips of equal height, 64:27 aspect ratio EACH, touching with a clean hard horizontal cut at the exact midpoint, no margin, no separator. No panel divisions anywhere else. Two complementary empty establishing plates of the same sunny European fantasy palace garden, summer midmorning. Ivory pale limestone, long rectangular shallow fountain pool with rounded ends and a graceful small tiered white carved stone fountain centered on the axis. Tidy dense dark laurel hedges taller than a person. Strong clear daylight from high left. TOP: symmetrical eye-level view looking across pool towards the distant palace, centered sculptural fountain spraying delicate arcs, pale bottom clearly visible under luminous transparent pale aqua water, ivory coping, neat dark laurel and soft trees framing a distant pale palace with blue slate turrets. Keep broad flat stone paving in foreground empty and unbroken for later staging. BOTTOM: camera now INSIDE THE POOL at one meter height, facing across the near lip at an empty stage of pavement backed by a single continuous deep green laurel hedge. The fountain and palace are behind the camera so NEVER visible in this bottom image. Close horizontally layered composition, low strip of clear pale water across bottom 12 percent, light stone rim then wide empty sunlit level ivory paving suitable for three people and sliding folding chairs, a crisp wall of dark green leaves running across the background. One small low dark gap beneath the leaves at far RIGHT near the paving, bucket-width and low, not a large arch. No furniture, no buckets, no flowers on the paving, no visual clutter, absolutely no people, no fish or animals.",
+      "review": "上格中轴全景，下格池内反打，对应喷泉外景与树篱前表演。",
+      "size": [
+        1870,
+        841
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "inputs/art/v001/bg-restaurant-clear.png",
+      "selected": true,
+      "source": "exec-6dcc9c23-6584-4fef-a121-d108cc1b339f.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact existing animation background painting. Change ONLY the three brown curved handles poking up out of the umbrella stand at the extreme right beside the door: REMOVE the umbrellas, the protruding handles and their small shadows, leaving a completely EMPTY dark walnut wooden umbrella rack with two open dark oval holes in its flat top and nothing sticking up. Preserve the original panorama aspect ratio, edges and every other detail unchanged: identical light, red-white checked awning, row of rings, red braided rope and single white tassel, ladder and architecture. No people or lettering.",
+      "edit_input": "inputs/art/v001/bg-restaurant.png",
+      "review": "返修后画右伞架两孔空，左端红绳与相邻白流苏保留，采用。",
+      "size": [
+        1933,
+        814
+      ],
+      "format": "PNG"
+    }
+  ],
+  "selected_plan": "revisions/plan/v004/plan.json"
+}
