@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.9 · 从故事到成片的原生制片整合",
+  "description": "动画制作流程维护与回归，不是影片。",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime",
+    "skill-creator"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "动画优先的设计",
+      "dependencies": [],
+      "completion": "确认进入条件、原生输出与旧片兼容。"
+    },
+    {
+      "id": "build",
+      "title": "原生制片工具",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "用一份演出资料和原镜头板覆盖主要步骤。"
+    },
+    {
+      "id": "replay",
+      "title": "联调与样例",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "复验连贯流程、原片和失败路径。"
+    },
+    {
+      "id": "verify",
+      "title": "验收与交付",
+      "dependencies": [
+        "replay"
+      ],
+      "completion": "全套回归及维护报告。"
+    }
+  ],
+  "fl2va": {
+    "canvas": [
+      1344,
+      768
+    ],
+    "sampler": "standard",
+    "steps": 20
+  }
+}

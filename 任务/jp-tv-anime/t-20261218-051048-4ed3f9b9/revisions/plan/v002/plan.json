@@ -1,0 +1,382 @@
+{
+  "entry": "idea",
+  "through": "keys",
+  "fps": 24,
+  "story": {
+    "mode": "story",
+    "chars": 83,
+    "emotion": "从差一点错过的着急，到看见两只手握住同一件失物的安心。",
+    "cast": [
+      "站务员",
+      "D01 画右外成年旅客"
+    ],
+    "keep": [
+      "旅客先喊，站务员闻声转头。",
+      "蓝夹合拢，斜带从左下指向右上。",
+      "从站务员持有到两人共持，再由旅客独自带走。"
+    ],
+    "sections": 0
+  },
+  "script": {
+    "fps": 24,
+    "frames": 218,
+    "seconds": 9.083333333333334,
+    "beats": [
+      {
+        "id": "B01",
+        "frames": 73,
+        "actor": "站务员",
+        "cause": "站务员在寻找失主，画右传来急促招呼。",
+        "action": "视线先转，脸随后向画右，短发稍迟甩开。她仍把票夹握在腰前。",
+        "result": "站务员看清画外的旅客。",
+        "sound": "准备远处车轮声与风声，喊声从画右引导转面。",
+        "hold": 10,
+        "lines": [
+          {
+            "speaker": "D01 画右外成年旅客",
+            "text": "等一下！",
+            "reading": "隔着几步急喊，等字短促，下字抬高后收住。",
+            "at": 8,
+            "frames": 16
+          }
+        ],
+        "range": [
+          0,
+          73
+        ],
+        "speech_frames": 16,
+        "free_frames": 47
+      },
+      {
+        "id": "B02",
+        "frames": 45,
+        "actor": "站务员",
+        "cause": "她认出了来人。",
+        "action": "嘴角弯起，下巴微收，目光从旅客落向腰前。",
+        "result": "视线把注意力带回那只蓝夹。",
+        "sound": "只留风声和一丝发梢轻响。",
+        "hold": 6,
+        "lines": [],
+        "range": [
+          73,
+          118
+        ],
+        "speech_frames": 0,
+        "free_frames": 39
+      },
+      {
+        "id": "B03",
+        "frames": 47,
+        "actor": "站务员",
+        "cause": "旅客已走到可以接物的距离。",
+        "action": "她捏着左下角平递，米白袖从画右伸入，拇指落在斜带上。",
+        "result": "两人同时握住票夹的对角。",
+        "sound": "袖口摩擦，接触时一声轻响。",
+        "hold": 4,
+        "lines": [],
+        "range": [
+          118,
+          165
+        ],
+        "speech_frames": 0,
+        "free_frames": 43
+      },
+      {
+        "id": "B04",
+        "frames": 53,
+        "actor": "D01 画右外成年旅客",
+        "cause": "右上角被旅客握稳。",
+        "action": "站务员松指，米白袖带着整只票夹从画右退出。",
+        "result": "画面留下站务员微张的空手。",
+        "sound": "皮面擦过指尖，恢复到站台底声。",
+        "hold": 9,
+        "lines": [],
+        "range": [
+          165,
+          218
+        ],
+        "speech_frames": 0,
+        "free_frames": 44
+      }
+    ]
+  },
+  "frames": 218,
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 73,
+      "assets": [
+        "attendant",
+        "case",
+        "platform"
+      ],
+      "beat_id": "B01",
+      "purpose": "反应先于回答，确认失主。",
+      "layout": "固定腰上中景，人物居左，右侧留白。",
+      "camera": "腰上中景，固定在站台内侧。右半留给画外声，转面时以制服金扣和票夹确认躯干没有随头漂移。",
+      "entry": "站务员略朝画左，右手持蓝票夹。",
+      "action": "转向画右找失主，发梢跟随。台词另轨。",
+      "exit": "站务员仍持票夹，看向画右失主。",
+      "poses": [
+        {
+          "frame": 0,
+          "phase": "start",
+          "pose": "脸略向画左，右手稳持腰前票夹。",
+          "source_frame": 0,
+          "edit_frame": 0
+        },
+        {
+          "frame": 72,
+          "phase": "result",
+          "pose": "脸转向画右，头发外扬，肩线和蓝夹仍稳。",
+          "source_frame": 72,
+          "edit_frame": 72
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 73,
+      "end": 118,
+      "assets": [
+        "attendant",
+        "platform"
+      ],
+      "beat_id": "B02",
+      "purpose": "她认出失主，笑意加深，看向手中待还的失物。",
+      "layout": "左侧脸部大近景，画右为视线方向。",
+      "camera": "同侧切近景，保留画右视线空间。等目光向下才切手部，核对实际出点是否读得到低头。",
+      "entry": "站务员仍持票夹，看向画右失主。",
+      "action": "闭口微笑，轻轻低头，眼神下落。",
+      "exit": "右手捏住合拢蓝票夹的下角，斜带朝上，视线落向票夹，失主位于画右外。",
+      "poses": [
+        {
+          "frame": 0,
+          "phase": "start",
+          "pose": "视线向右，已含浅笑，白领和短发入框。",
+          "source_frame": 0,
+          "edit_frame": 73
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 118,
+      "end": 165,
+      "assets": [
+        "attendant",
+        "case",
+        "traveler",
+        "platform"
+      ],
+      "beat_id": "B03",
+      "purpose": "让递出、接住在同一镜头内明确可见。",
+      "layout": "固定手部近景，蓝夹向右平移，失主从画右伸手。",
+      "camera": "固定手部近景，画右空位供接手。以蓝夹斜带和宽度为参照，看清双方握稳再切出。",
+      "entry": "右手捏住合拢蓝票夹的下角，斜带朝上，视线落向票夹，失主位于画右外。",
+      "action": "右手伸出，右侧的失主接住票夹的对角。",
+      "exit": "藏青袖站务员仍持左下，右侧米白袖失主已经抓住右上角。",
+      "poses": [
+        {
+          "frame": 0,
+          "phase": "contact",
+          "pose": "藏青袖从左入，蓝夹立面正对观众，右上角留给旅客。",
+          "contact": "站务员右手捏住票夹左下角，手指横在正面，握持期间票夹随手移动。",
+          "source_frame": 0,
+          "edit_frame": 118
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 165,
+      "end": 218,
+      "assets": [
+        "attendant",
+        "case",
+        "traveler",
+        "platform"
+      ],
+      "beat_id": "B04",
+      "purpose": "让观众亲眼看见失主带走票夹。",
+      "layout": "接上一镜，右手松开，左侧空手留在框内。",
+      "camera": "沿用手部角度和景别。让蓝夹自行出画，机位不追，到站务员的空手停住。",
+      "entry": "藏青袖站务员仍持左下，右侧米白袖失主已经抓住右上角。",
+      "action": "失主向右拿走票夹，站务员松手，指尖放松。",
+      "exit": "右手放松、空手回画，袖口可见。",
+      "poses": [
+        {
+          "frame": 52,
+          "phase": "result",
+          "pose": "画右无人持物，藏青袖还在画左，伸出的手指已分开。",
+          "source_frame": 55,
+          "edit_frame": 217
+        }
+      ]
+    }
+  ],
+  "speech": [
+    {
+      "speaker": "D01 画右外成年旅客",
+      "text": "等一下！",
+      "start": 8,
+      "end": 24,
+      "origin": "dub",
+      "beat_id": "B01",
+      "planned_frames": 16,
+      "reading": "隔着几步急喊，等字短促，下字抬高后收住。"
+    }
+  ],
+  "outside_cut": [
+    {
+      "id": "S02",
+      "source_frame": 55,
+      "file": "inputs/look-down.png"
+    },
+    {
+      "id": "S03",
+      "source_frame": 55,
+      "file": "inputs/S02-grip.png"
+    },
+    {
+      "id": "S04",
+      "source_frame": 0,
+      "file": "inputs/S02-grip.png"
+    }
+  ],
+  "cut_review": [
+    {
+      "before": "S03",
+      "after": "S04",
+      "file": "inputs/S02-grip.png",
+      "left_frame": 46,
+      "right_frame": 3,
+      "state": "藏青袖站务员仍持左下，右侧米白袖失主已经抓住右上角。"
+    }
+  ],
+  "art": {
+    "files": [
+      "inputs/S01-turn.png",
+      "inputs/S01.png",
+      "inputs/S02-away.png",
+      "inputs/S02-grip.png",
+      "inputs/S02.png",
+      "inputs/look-R.png",
+      "inputs/look-down.png",
+      "inputs/look.png"
+    ],
+    "files_by_shot": {
+      "S01": [
+        "inputs/S01-turn.png",
+        "inputs/S01.png",
+        "inputs/S02-away.png",
+        "inputs/S02-grip.png",
+        "inputs/S02.png",
+        "inputs/look-R.png",
+        "inputs/look-down.png",
+        "inputs/look.png"
+      ],
+      "S02": [
+        "inputs/S01-turn.png",
+        "inputs/S01.png",
+        "inputs/look-R.png",
+        "inputs/look-down.png",
+        "inputs/look.png"
+      ],
+      "S03": [
+        "inputs/S01-turn.png",
+        "inputs/S01.png",
+        "inputs/S02-away.png",
+        "inputs/S02-grip.png",
+        "inputs/S02.png",
+        "inputs/look-R.png",
+        "inputs/look-down.png",
+        "inputs/look.png"
+      ],
+      "S04": [
+        "inputs/S01-turn.png",
+        "inputs/S01.png",
+        "inputs/S02-away.png",
+        "inputs/S02-grip.png",
+        "inputs/S02.png",
+        "inputs/look-R.png",
+        "inputs/look-down.png",
+        "inputs/look.png"
+      ]
+    },
+    "files_by_asset": {
+      "attendant": [
+        "inputs/S01-turn.png",
+        "inputs/S01.png",
+        "inputs/look-R.png",
+        "inputs/look-down.png",
+        "inputs/look.png"
+      ],
+      "traveler": [
+        "inputs/S02-grip.png"
+      ],
+      "case": [
+        "inputs/S02-away.png",
+        "inputs/S02-grip.png",
+        "inputs/S02.png"
+      ],
+      "platform": [
+        "inputs/S01.png"
+      ]
+    },
+    "shots": {
+      "S01": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/S01.png",
+          "slot": "first"
+        },
+        {
+          "frame": 72,
+          "source_frame": 72,
+          "file": "inputs/S01-turn.png",
+          "slot": "last"
+        }
+      ],
+      "S02": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/look-R.png",
+          "slot": "first"
+        }
+      ],
+      "S03": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/S02.png",
+          "slot": "first"
+        }
+      ],
+      "S04": [
+        {
+          "frame": 52,
+          "source_frame": 55,
+          "file": "inputs/S02-away.png",
+          "slot": "last"
+        }
+      ]
+    },
+    "pilot": "S01"
+  },
+  "production_hash": "3b1c8bbf79f8e3771db186782446d4ede5ab11da19fb1b021135a2cee51116bf",
+  "board_hash": "009c7ba624d535360e06e7c332c28c3dc0ad8a14dd192690dbf6e1b42cc8b24a",
+  "files": {
+    "inputs/S01-turn.png": "597cd737cd6178cdb4d62d7017051366c91da0da9374c901bafcafc8a9b846e0",
+    "inputs/S01.png": "54f78d650127f8dcdc22bbe1452a88dc5ed35b6f966e326e2bc8b582bc05e9b8",
+    "inputs/S02-away.png": "b6fcfd2b98b4277c92588aad920ad2d568b41ed91f36e725327bdeadff9e8656",
+    "inputs/S02-grip.png": "3fee3be40bd1f71befdad846caa3d4517c2b3457b512ee1f6a33fdcd646b6a75",
+    "inputs/S02.png": "559819bb1f47e0d7143bd57beb6aaa7b9c534aefeca0862eb06731c1b0f46c0b",
+    "inputs/look-R.png": "97b17243e515c79c1908d0554394bbd7303cfd964ea5b6b0cccc629528f72ff5",
+    "inputs/look-down.png": "fb19fd56f2f3875c4653b9362db99d585ad17780eefb5fe3fb99aa25205fa243",
+    "inputs/look.png": "f5b029f176946785186e9b0926444f7d22fb5a97d67843748aca8a9d8b585804"
+  }
+}

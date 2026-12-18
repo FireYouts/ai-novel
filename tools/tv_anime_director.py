@@ -307,10 +307,17 @@ def dispatch(root, args):
         return pack(root, args.target, args.version, args.focus)
     if args.action == "compare":
         return compare(root, args.target, args.version, args.other, args.anchors)
+    production = None
+    if args.action == "next" and tv.asset(root, "drafts/production.json").is_file():
+        production = tv.planning().status(root)
+        if production["next"] in ("story", "script", "board"):
+            return dict(shots=[], ready_to_cut=False, production=production)
     board = tv.READ(tv.asset(root, "drafts/board.json"))
     tv.require(board["schema"] == "tv-cel/2", "导演返拍需要 tv-cel/2 任务板")
     if args.action == "next":
         status = next_steps(root, board)
+        if production:
+            status["production"] = production
         steps = tv.READ(root / "task.json")["steps"]
         if "acting" in steps:
             if __package__:

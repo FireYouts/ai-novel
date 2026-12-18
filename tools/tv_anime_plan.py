@@ -1,0 +1,347 @@
+"""Native TV story, performance beats, camera and key drawings in one production.
+
+Existing boards without a production file use the original camera workflow.
+No subprojects, inference, author approvals or task-state changes are implicit.
+"""
+from __future__ import annotations
+
+import argparse
+from copy import deepcopy
+import sys
+
+if __package__:
+    from . import tv_anime as tv, tv_anime_art as art, tv_anime_story as story
+    from . import tv_anime_shot_bridge as timing
+else:
+    import tv_anime as tv, tv_anime_art as art, tv_anime_story as story
+    import tv_anime_shot_bridge as timing
+
+DOC = "drafts/production.json"
+BOARD = "drafts/board.json"
+ENTRIES = ("idea", "novel", "script", "board", "keys")
+STAGES = ("story", "script", "board", "assets", "keys")
+HINTS = {
+    "story": "定观众感受、角色选择和情绪落点，需要小说时再写正文。",
+    "script": "把本片要拍的变化写成有动作、声音和留白的节拍。",
+    "board": "沿用 tv-cel/2，安排景别、机位、参考和选段内姿势。试听与预演后调整节拍。",
+    "assets": "根据预演可见范围核对造型、场景、关键道具与共同比例。",
+    "keys": "先看高风险样镜，再选画并核对实际源帧。补齐适用的姿势与接触关系。",
+}
+
+
+def read_plan(root):
+    path = tv.asset(root, DOC)
+    return tv.READ(path) if path.exists() else None
+
+
+def start(root, entry, frames=None, source=None):
+    tv.require(entry in ENTRIES, "未知起点")
+    draft = dict(entry=entry)
+    if frames is not None:
+        tv.require(type(frames) is int and frames > 0, "成片目标需为正整数帧")
+        draft["frames"] = frames
+    if source:
+        src = tv.asset(root, source)
+        tv.require(src.is_file() and src.stat().st_size, "原稿为空或不可读")
+        draft["source"] = source
+    with tv.tasks.edit_lock(root):
+        path = tv.asset(root, DOC)
+        tv.require(not path.exists(), "已有演出资料，请继续编辑，不能用 init 覆盖")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tv.WRITE(path, draft)
+    return dict(file=DOC, **draft, next=next_stage(draft))
+
+
+def next_stage(data):
+    return {"idea": "story", "novel": "script", "script": "script",
+            "board": "board", "keys": "board"}[data["entry"]]
+
+
+def _source(root, data, out):
+    if "source" not in data:
+        return
+    name = data["source"]
+    tv.require(isinstance(name, str) and name.strip(), "原稿须为任务内相对路径")
+    src = tv.asset(root, name)
+    tv.require(src.is_file() and src.stat().st_size, "来源文件为空或不存在")
+    out["source"] = dict(file=name, sha256=tv.digest(src))
+
+
+def _duration(data, count):
+    if "frames" in data:
+        tv.require(type(data["frames"]) is int and data["frames"] == count,
+                   f"成片约定 {data['frames']} 帧，本次 {count} 帧，请先重排节拍和镜头")
+
+
+def _anchors(shot):
+    positions = [(0, shot.get("first"), "first"), (shot["frames"] - 1, shot.get("last"), "last")]
+    positions.extend((g["frame"], g["file"], "guide") for g in shot.get("guides", []))
+    return sorted(p for p in positions if p[1])
+
+
+def _reuse_keys(board):
+    """Read only explicit timed bindings. Do not invent frames for untimed references."""
+    rows = []
+    for s in board["shots"]:
+        a, b = s["use"]
+        keys = [dict(frame=f-a, file=name, slot=slot) for f, name, slot in _anchors(s) if a <= f < b]
+        row = dict(id=s["id"], keys=keys)
+        if s["engine"]["mode"] == "External" and s.get("render_review"):
+            row["render"] = s["render_review"]
+        rows.append(row)
+    pilot = next(s for s in board["shots"] if s["id"] == board["pilot"])
+    return dict(pilot=pilot["id"], review=pilot.get("key_review"), shots=rows)
+
+
+def _keys(root, data, board, shot=None):
+    poses = data.get("poses")
+    if poses is None:
+        poses = _reuse_keys(board)
+    tv.require(isinstance(poses, dict), "需先选用原画或记录直接渲染的姿势")
+    if shot is None:
+        return art.check_poses(root, poses, data, board)
+    # A pilot can be shot before later drawings exist. A later shot must
+    # still refer to the same representative key review.
+    sid = shot["id"]
+    wanted = {sid, poses.get("pilot")}
+    part = dict(board, shots=[s for s in board["shots"] if s["id"] in wanted])
+    chosen = dict(poses, shots=[r for r in poses["shots"] if r["id"] in wanted])
+    ids = {idx for s in part["shots"] for idx in s["assets"]}
+    selected = dict(data, assets=[a for a in data.get("assets", []) if a["id"] in ids])
+    if "scale_board" in selected:
+        selected["assets"] = data["assets"]
+    return art.check_poses(root, chosen, selected, part)
+
+
+def inspect(root, through, *, data=None, board=None, shot=None):
+    """Derive each layer from the same text, edit and selected art, without side effects."""
+    tv.require(through in STAGES, "未知复核范围")
+    data = read_plan(root) if data is None else data
+    tv.require(isinstance(data, dict) and data.get("entry") in ENTRIES,
+               "请先初始化 drafts/production.json，或使用普通动画板")
+    entry = data["entry"]
+    out = dict(entry=entry, through=through, fps=tv.FPS)
+    _source(root, data, out)
+    if entry == "idea" or "story" in data or through == "story":
+        out["story"] = story.check_story(data.get("story"))
+    if through == "story":
+        return out
+    if entry in ("idea", "novel", "script") or "script" in data or through == "script":
+        script = data.get("script")
+        if entry == "script" and "source" in data and isinstance(script, dict):
+            src = tv.asset(root, data["source"])
+            if src.suffix.lower() in (".md", ".txt"):
+                script = dict(script, text=src.read_text(encoding="utf-8-sig"))
+        out["script"] = story.check_script(script, data.get("story"))
+        out["frames"] = out["script"]["frames"]
+        _duration(data, out["frames"])
+    if through == "script":
+        return out
+    if board is None:
+        board = tv.READ(tv.asset(root, BOARD))
+    tv.check(board)
+    if entry in ("board", "keys"):
+        # An existing layout can already contain the camera instructions.
+        board = dict(board, shots=[{"camera": s["layout"], "assets": [], **s} for s in board["shots"]])
+    if "assets" not in data and not any(s.get("assets") for s in board["shots"]):
+        data = dict(data, assets=[])
+    out.update(timing.check_board(board, data.get("script")))
+    out["outside_cut"] = []
+    out["cut_review"] = []
+    previous = None
+    for s in board["shots"]:
+        a, b = s["use"]
+        for f, file, _ in _anchors(s):
+            if not a <= f < b:
+                out["outside_cut"].append(dict(id=s["id"], source_frame=f, file=file))
+        if previous and a > 0 and previous["use"][1] < previous["frames"]:
+            if s.get("first") and previous.get("last") == s["first"]:
+                out["cut_review"].append(dict(
+                    before=previous["id"], after=s["id"], file=s["first"],
+                    left_frame=previous["use"][1] - 1, right_frame=a, state=s["start"]))
+        previous = s
+    _duration(data, out["frames"])
+    if through == "assets":
+        out["art"] = art.check_assets(root, data, out)
+    if through == "keys":
+        out["art"] = _keys(root, data, board, shot)
+    return out
+
+
+def shot_files(root, board, shot):
+    """Only attach design dependencies for the actual shot, never a separate trial."""
+    data = read_plan(root)
+    if data is None:
+        return []
+    # Standalone experiment boards need not satisfy the complete film's timeline.
+    main = tv.asset(root, BOARD)
+    if main.is_file() and shot["id"] not in {s["id"] for s in tv.READ(main)["shots"]}:
+        return []
+    result = inspect(root, "keys", data=data, board=board, shot=shot)
+    return result["art"]["files_by_shot"][shot["id"]]
+
+
+def edit_signature(root, board):
+    """Make a source revision or a changed approved input visible at cut and verify."""
+    if not (root / DOC).exists():
+        return None
+    data = read_plan(root)
+    result = inspect(root, "keys", data=data, board=board)
+    return tv.signature(dict(production=data, source=result.get("source"),
+                             art={p: tv.digest(tv.asset(root, p)) for p in result["art"]["files"]}))
+
+
+def summary(report):
+    return dict(through=report["through"], entry=report["entry"], frames=report.get("frames"),
+                beats=len(report.get("script", {}).get("beats", [])),
+                shots=len(report.get("shots", [])), files=len(report.get("art", {}).get("files", [])),
+                outside_cut=[(i["id"], i["source_frame"]) for i in report.get("outside_cut", [])],
+                cut_review=report.get("cut_review", []),
+                manual_review=True)
+
+
+def status(root, board=None):
+    data = read_plan(root)
+    if data is None:
+        return None
+    tv.require(data.get("entry") in ENTRIES, "未知制片起点")
+    first = next_stage(data)
+    for stage in STAGES[STAGES.index(first):]:
+        try:
+            current = inspect(root, stage, data=data, board=board)
+        except (TypeError, ValueError, OSError, LookupError, AttributeError) as exc:
+            return dict(next=stage, reason=str(exc), action=HINTS[stage])
+    return dict(next="pilot", action="检查动态分镜与原画审看证据，按实际试拍情况续制。", **summary(current))
+
+
+def assemble(root):
+    data = read_plan(root)
+    tv.require(data and data.get("poses"), "请先给出要装配的 poses")
+    board = tv.READ(tv.asset(root, BOARD))
+    candidate = art.assemble(board, data["poses"])
+    inspect(root, "assets", data=data, board=candidate)
+    path = tv.version(root, "revisions/assembly") / "board.json"
+    tv.WRITE(path, candidate)
+    return dict(candidate=path.relative_to(root).as_posix(),
+                changed=[s["id"] for s, before in zip(candidate["shots"], board["shots"]) if s != before],
+                action="将候选与原板对读，采纳后目检受影响镜头，保留原板历史。")
+
+
+def sheet(root, through):
+    if __package__:
+        from . import tv_anime_sheet as page, tv_anime_drawing as drawing
+    else:
+        import tv_anime_sheet as page
+        import tv_anime_drawing as drawing
+    data = read_plan(root)
+    board = tv.READ(tv.asset(root, BOARD)) if through in ("board", "assets", "keys") else None
+    report = inspect(root, through, data=data, board=board)
+    report["production_hash"] = tv.signature(data)
+    if board is not None:
+        report["board_hash"] = tv.signature(board)
+    report["files"] = {p: tv.digest(tv.asset(root, p)) for p in report.get("art", {}).get("files", [])}
+    orders = drawing.drawing_list(data, board, report) if board else None
+    folder = tv.version(root, "revisions/plan")
+    html = page.render(root, folder, data, board, report)
+    if orders:
+        tv.WRITE(folder / "drawing.json", orders)
+    if "story" in report and data["story"]["mode"] == "novel":
+        (folder / "正文.md").write_text(data["story"]["text"], encoding="utf-8")
+    if "script" in report:
+        (folder / "动画剧本.md").write_text(drawing.screenplay(report), encoding="utf-8")
+    tv.WRITE(folder / "plan.json", report)
+    (folder / "index.html").write_text(html, encoding="utf-8")
+    return dict(**summary(report), page=(folder / "index.html").relative_to(root).as_posix())
+
+
+def example():
+    """One unapproved production for studying the file formats. No selected art is invented."""
+    info = dict(entry="idea", frames=168, **story.templates(), **art.templates())
+    info["assets"][0]["design"] = "小雨浅黄色的右袖，圆袖扣在手腕外侧"
+    info["assets"][1]["design"] = "红色折边的象牙白纸船，船身中间有一条竖折痕"
+    info["assets"].extend([
+        dict(id="blue", kind="prop", file="inputs/blue.png", scale="比红船大半个折边。",
+             design="蓝色折边的象牙白纸船", review=""),
+        dict(id="pair", kind="character", file="inputs/pair.png",
+             limited="仅两人坐姿正面同框，注意小雨袖口与前两镜一致。", scale="小雨的眼高到外婆肩线。", review=""),
+    ])
+    look = dict(model="小雨黄袖、外婆绿袖，红蓝纸船。", line="近细远淡的彩色线条",
+                palette="蜜黄和海蓝", shadow="颌下和袖口一层硬影", light="左上窗光")
+    common = dict(engine={"mode": "FL2VA", "sampler": "standard", "steps": 20},
+                  lines=[], keys_ok=False)
+    plan = timing.template_shot()
+    shots = []
+    prev = "红船在左，小雨右手悬在船上方。"
+    setup = [
+        ("怕被发现", "木桌近景，小雨在左，右侧留白。",
+         "A little yellow sleeve covers a red paper boat, leaving the tip exposed.",
+         "Two footsteps stop behind the child.", plan),
+        ("外婆也要玩", "蓝船从桌面右边靠近左侧袖口。",
+         "A green cuff approaches from the right. The blue paper boat stops beside the sleeve. Fingers open.",
+         "A short paper scrape fades into room tone.",
+         dict(camera="同轴，固定桌面近景，给停船和松手留时间。", assets=["sleeve", "boat", "blue"],
+              poses=[dict(frame=0, pose="红尖在左，蓝船刚从右侧入画。"),
+                     dict(frame=36, pose="蓝船停，拇指仍贴着折边。", phase="contact",
+                          contact="船底贴桌，食指在折边后，松手后船不再跟手。")])),
+        ("得到回应", "小雨左、外婆右，桌沿在下。",
+         "The girl lifts her yellow sleeve to reveal the red boat. The two exchange a quiet smile.",
+         "A cuff rustles and the room falls quiet.",
+         dict(camera="双人中景，固定机位，看两人先后抬眼。", assets=["sleeve", "boat", "blue", "pair"],
+              poses=[dict(frame=0, pose="外婆看着小雨，蓝船已停在袖口前。"),
+                     dict(frame=47, pose="红船露出，两人对视微笑。")])),
+    ]
+    for i, (beat, scene) in enumerate(zip(info["script"]["beats"], setup, strict=True), 1):
+        sid = f"S{i:02}"
+        purpose, layout, action, sound, extras = scene
+        extras["beat_id"] = beat["id"]
+        shot = dict(**deepcopy(common), **extras, id=sid, frames=56 if i == 1 else 73,
+                    use=[0, beat["frames"]], seed=2000+i, first=f"inputs/{sid}/00.png",
+                    purpose=purpose, layout=layout, start=prev, action=beat["action"], end=beat["result"],
+                    description="Japanese 2D cel-shaded animation. Locked camera. " + action, soundscape=sound,
+                    refs={"layout": {"use": layout}, "action": {"use": beat["action"]}})
+        shots.append(shot)
+        prev = shot["end"]
+        if i != 1:
+            keys = [dict(frame=p["frame"], file=f"inputs/{sid}/{p['frame']:02}.png",
+                         slot="guide" if p["frame"] else "first") for p in extras["poses"]]
+            info["poses"]["shots"].append(dict(id=sid, keys=keys))
+    board = dict(schema="tv-cel/2", style=tv.STYLE, canvas=[1344, 768], edit_frames=168,
+                 look=look, shots=shots, pilot="S01")
+    return {"production": info, "board": art.assemble(board, info["poses"])}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    actions = parser.add_subparsers(dest="action", required=True)
+    actions.add_parser("example", help="显示未核准的故事、分镜和作画范例，不写文件")
+    for name in ("init", "check", "assemble", "sheet", "next"):
+        p = actions.add_parser(name)
+        p.add_argument("task")
+        if name == "init":
+            p.add_argument("--entry", choices=ENTRIES, required=True)
+            p.add_argument("--source")
+            p.add_argument("--frames", type=int)
+        if name in ("check", "sheet"):
+            p.add_argument("--through", choices=STAGES, required=True)
+    args = parser.parse_args()
+    if args.action == "example":
+        tv.tasks.emit(example())
+        return
+    root = tv.project(args.task)
+    if args.action == "init":
+        result = start(root, args.entry, args.frames, args.source)
+    elif args.action == "check":
+        result = summary(inspect(root, args.through))
+    elif args.action == "next":
+        result = status(root) or dict(next="board", action="沿用原生镜头板，按需初始化演出资料。")
+    else:
+        with tv.tasks.edit_lock(root):
+            result = assemble(root) if args.action == "assemble" else sheet(root, args.through)
+    tv.tasks.emit(result)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, LookupError, TypeError, AttributeError, OSError, RuntimeError) as error:
+        sys.exit(f"TV plan: {error}")

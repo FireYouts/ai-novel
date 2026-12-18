@@ -56,6 +56,14 @@ def asset(root, name):
     return tasks.local_path(root, root / p)
 
 
+def planning():
+    if __package__:
+        from . import tv_anime_plan
+    else:
+        import tv_anime_plan
+    return tv_anime_plan
+
+
 def project(ident):
     root = tasks.task_directory(ident)
     task = READ(root / "task.json")
@@ -307,6 +315,9 @@ def prepare(root, board, shot):
     described(shot, "key_review", shot["id"])
     require(shot.get("keys_ok") is True, "请先看原图并核准线色、角色、动作和接镜")
     files = {}
+    if asset(root, "drafts/production.json").is_file():
+        for name in planning().shot_files(root, board, shot):
+            files[name] = digest(asset(root, name))
     for ref in shot["refs"].values():
         if "file" in ref:
             files[ref["file"]] = digest(asset(root, ref["file"]))
@@ -492,6 +503,8 @@ def edl(root, board):
                 "请准备从成片零点对齐、覆盖完整时长的混音轨")
         mix = dict(mix, sha256=digest(file))
     edit = dict(shots=rows, board_hash=signature(board), mix=mix, frames=board["edit_frames"])
+    if asset(root, "drafts/production.json").is_file():
+        edit["production_hash"] = planning().edit_signature(root, board)
     if "master" in board:
         check_master(board, {r["id"] for r in rows})
         edit["master"] = board["master"]
@@ -757,6 +770,9 @@ def main():
     if cmd in ("example", "check"):
         result = dict(frames=board["edit_frames"], seconds=board["edit_frames"]/FPS,
                       prompts={sid: prompt(s) for sid, s in shots.items()})
+        if cmd == "check" and asset(root, "drafts/production.json").is_file():
+            plan = planning()
+            result["production"] = plan.summary(plan.inspect(root, "board", board=board))
         if cmd == "example":
             result.update(canvas=board["canvas"], engines={sid: shot_profile(s) for sid, s in shots.items()})
     elif cmd == "cut":

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-051048-4ed3f9b9",
+  "title": "日式 TV 动画 V3.9 · 从故事到成片的原生制片整合",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T05:10:48+00:00",
+  "updated_at": "2026-12-18T05:24:21+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T05:24:20+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "drafts/production.json",
+      "updated_at": "2026-12-18T05:24:20+00:00"
+    },
+    "replay": {
+      "status": "completed",
+      "output": "revisions/plan/v002/index.html",
+      "updated_at": "2026-12-18T05:24:20+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/维护验收.md",
+      "updated_at": "2026-12-18T05:24:21+00:00"
+    }
+  }
+}
