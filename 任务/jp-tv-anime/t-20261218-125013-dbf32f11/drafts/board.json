@@ -933,7 +933,7 @@
         48
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "A chair creaks and tea sloshes softly back into the cup. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -975,7 +975,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S13/00.png",
       "seed": 12180013,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed seated-height two-shot through the knees. The teal-haired angler follows the shift sideways onto the blonde's lap, knees right. Her left wrist levels the cup. The chair dips and the blonde's grin freezes as tea rolls back from the rim without spilling.",
       "sound_note": "左椅吱一声，乐句停在半空，只留茶水荡回杯底的轻响。",
@@ -988,7 +987,27 @@
       "animatic": {
         "file": "inputs/previz/v001/S13.mp4",
         "method": "分层动作预演 · 双人中景 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "重心偏左，躯干前倾、屈膝将落，右掌在膝面支撑，左杯持平。"
+        },
+        {
+          "frame": 40,
+          "pose": "两人同椅，达妮卡在前坐稳，右手落在自己膝上，左手杯口水平。",
+          "phase": "contact",
+          "contact": "达妮卡侧坐压住腿面，近侧肘弯曲，右掌顺着大腿方向落下。抄网尚在原侧。"
+        }
+      ],
+      "first": "inputs/keys/v002/S13-00c.png",
+      "guides": [
+        {
+          "frame": 40,
+          "file": "inputs/keys/v002/S13-40b.png"
+        }
+      ],
+      "key_review": "前倾到坐稳都能沿近侧右肩、肘、黑腕看到手指顺膝朝右，远侧红腕左手端杯。固定镜中椅背、栈台和网柄基本对齐，杯缘同为青金细边。后续要查落座时椅面下沉及发尾随动。"
     },
     {
       "id": "S14",
@@ -1011,7 +1030,7 @@
         64
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "A short pause before a small clasp ticks. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -1046,7 +1065,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S14/00.png",
       "seed": 12180014,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slightly high close two-shot over the cup. Follow the seated woman's gaze down as she raises herself slightly, speaks and points with her right hand to the trapped net handle. The blonde looks at her own right hip and reaches the catch.",
       "sound_note": "达妮卡：抄网挪挪，硌着我了。顿一下才有搭扣轻响。",
@@ -1059,7 +1077,27 @@
       "animatic": {
         "file": "inputs/previz/v001/S14.mp4",
         "method": "分层动作预演 · 双人近景 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "两人仍叠坐，达妮卡垂眼看网柄，近侧右手准备抬起。"
+        },
+        {
+          "frame": 36,
+          "pose": "右食指落向木柄，薇斯纳右手移到网扣。",
+          "phase": "contact",
+          "contact": "指尖触到网柄末端，白手套握在网圈和搭扣旁。"
+        }
+      ],
+      "first": "inputs/keys/v002/S14-00d.png",
+      "guides": [
+        {
+          "frame": 36,
+          "file": "inputs/keys/v002/S14-36b.png"
+        }
+      ],
+      "key_review": "从视线摇到网柄。右手从膝上移到柄端，食指伸出，另三指在画左收拢。后半下摇让脸退出宽幅，保留手指、网扣和两膝。左腕始终托杯。"
     },
     {
       "id": "S15",
@@ -1082,7 +1120,7 @@
         56
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "A small belt clip snaps shut softly. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -1117,7 +1155,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S15/00.png",
       "seed": 12180015,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Frontal medium close shot from slightly left. The blonde's right hand draws the net clear, passes it behind her back to her left hand and clips it to her left rear hip. Tilt up to her questioning face as she leans right. Her companion raises the cup to her lips.",
       "sound_note": "薇斯纳：好歹叫声哎呀嘛！网扣轻合，尾音向上挑。",
@@ -1130,7 +1167,25 @@
       "animatic": {
         "file": "inputs/previz/v001/S15.mp4",
         "method": "分层动作预演 · 中近景 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "白手握网圈旁的木柄，右腰金扣松开。黑腕右手回到膝面。"
+        },
+        {
+          "frame": 42,
+          "pose": "网已从腿面移走，薇斯纳探头，达妮卡红腕左手举杯。"
+        }
+      ],
+      "first": "inputs/keys/v002/S15-00b.png",
+      "guides": [
+        {
+          "frame": 42,
+          "file": "inputs/keys/v002/S15-42.png"
+        }
+      ],
+      "key_review": "先取白手和金扣，达妮卡的右手已经退回膝面。镜头抬起后网柄离开腿面，原扣空出，左手杯沿靠近嘴唇。背后换手被身体遮挡，试拍时检查网圈路径，接 S18 左腰位置。"
     },
     {
       "id": "S16",
@@ -1151,7 +1206,7 @@
         53
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "One quiet swallow followed by a pause. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -1180,7 +1235,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S16/00.png",
       "seed": 12180016,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level close two-shot. The teal-haired woman sips, lowers the cup and swallows visibly. Only after a pause do her lips move, eyes level and calm. The blonde slowly raises both eyebrows.",
       "sound_note": "先吞咽，隔半拍平声。达妮卡：哎呀。",
@@ -1193,7 +1247,15 @@
       "animatic": {
         "file": "inputs/previz/v001/S16.mp4",
         "method": "分层动作预演 · 双人面部近景 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "杯沿触唇，薇斯纳的视线落到杯口，近侧右手在画外。"
+        }
+      ],
+      "first": "inputs/keys/v002/S16-00.png",
+      "key_review": "接上镜的杯口与眼神。红腕左手持杯，画右是达妮卡，薇斯纳从后面探脸。只用首张，移杯、咽下以及开口间隔留给表演复核。"
     },
     {
       "id": "S17",
@@ -1213,7 +1275,7 @@
         26
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "A faint chair rattle from the right. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -1239,7 +1301,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S17/00.png",
       "seed": 12180017,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low frontal facial close-up, the other shoulder at the right edge. The blonde snaps her brows down, thrusts her face forward for a clipped retort and recoils through the shoulders.",
       "sound_note": "薇斯纳：晚了！末字收短，右侧椅脚轻颤。",
@@ -1252,7 +1313,15 @@
       "animatic": {
         "file": "inputs/previz/v001/S17.mp4",
         "method": "分层动作预演 · 面部特写 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "薇斯纳睁眼高挑眉毛，嘴唇还未张开。"
+        }
+      ],
+      "first": "inputs/keys/v002/S17-00b.png",
+      "key_review": "特写中眉毛高挑，视线向画右，画边有达妮卡的发梢和肩部。后续压眉与短句重音对齐，右手不入镜。"
     },
     {
       "id": "S18",
@@ -1277,7 +1346,7 @@
         40
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "Feet brush over boards, canvas takes the weight, grass rustles. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -1316,7 +1385,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S18/00.png",
       "seed": 12180018,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked low full two-shot. The teal-haired woman pushes through her toes and shifts back to the right. The sliding chair catches her just as she sits. Its four feet stop. The blonde notices a flash of white tail on the left bank.",
       "sound_note": "椅脚刷过木板，布面噗地接住重量，岸边草叶轻响。",
@@ -1329,7 +1397,25 @@
       "animatic": {
         "file": "inputs/previz/v001/S18.mp4",
         "method": "分层动作预演 · 双人全身 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "两人同坐左椅，右椅空着，达妮卡双脚触地，右手在膝上。"
+        },
+        {
+          "frame": 37,
+          "pose": "两人各坐一椅，薇斯纳转向画左。达妮卡手中杯沿水平。"
+        }
+      ],
+      "first": "inputs/keys/v002/S18-00b.png",
+      "guides": [
+        {
+          "frame": 37,
+          "file": "inputs/keys/v002/S18-37b.png"
+        }
+      ],
+      "key_review": "从同席到分坐，保留近侧右掌顺膝和远侧左腕端杯。两把椅子的椅脚、两人鞋底在交付画幅内，回到各自座位后网在薇斯纳左腰。起身和滑椅的先后仍需看试拍。"
     },
     {
       "id": "S19",
@@ -3713,7 +3799,7 @@
         51
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "Damped waves, the two handles click and a belt clasp ticks. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -3756,7 +3842,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S50/00.png",
       "seed": 12180050,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow motion, angled down over the blade. Track the gold handle to the blue one. The black left palm half opens around the blue grip, takes the gold grip too and closes its fingers before the white left glove releases. That glove returns to the net on the blonde's left hip. The black right hand retains the cable.",
       "sound_note": "压低浪声，突出双柄相碰与腰扣轻响。",
@@ -3769,7 +3854,35 @@
       "animatic": {
         "file": "inputs/previz/v003/S50.mp4",
         "method": "分层动作预演 · 双人中近景 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "两手各持一柄，金左蓝右相隔一掌，达妮卡右拳压索。"
+        },
+        {
+          "frame": 21,
+          "pose": "两柄合拢，达妮卡左手包住上段，薇斯纳左掌仍承下段。",
+          "phase": "contact",
+          "contact": "黑手套四指已收紧，白手套拇指压金柄、指尖绕到蓝柄外侧，右拳始终握索。"
+        },
+        {
+          "frame": 50,
+          "pose": "白手已撤回握住左腰抄网的硬柄，达妮卡左手独持两柄，右手仍扣住锚索。"
+        }
+      ],
+      "first": "inputs/keys/v002/S50-00d.png",
+      "guides": [
+        {
+          "frame": 21,
+          "file": "inputs/keys/v002/S50-21e.png"
+        },
+        {
+          "frame": 50,
+          "file": "inputs/keys/v002/S50-50e.png"
+        }
+      ],
+      "key_review": "三张都能从右肩沿后层袖管找到黑底红钉的右腕。右手手背朝镜头，四指由上向下扣索，拇指从画面右侧绕到索后。红腕带左手横过身前，先并竿，再由白手套撤去换网。两只线轮外向，裁幅内能看清右拳下缘。"
     },
     {
       "id": "S51",
@@ -3792,7 +3905,7 @@
         35
       ],
       "lines": [],
-      "keys_ok": false,
+      "keys_ok": true,
       "soundscape": "Two short knocks on wood, the second lighter. No intelligible dialogue or score.",
       "refs": {
         "layout": {
@@ -3833,7 +3946,6 @@
         "sampler": "standard",
         "steps": 20
       },
-      "first": "inputs/S51/00.png",
       "seed": 12180051,
       "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow medium shot at the doorway, empty two-hole stand on the right. The black left wrist turns both reels outward and sends both rods into the stand in passing. Tilt down right with the handles. The left grip opens as slack lines cross above. The right hand retains the cable.",
       "sound_note": "两记短促的碰架声，第二记稍轻。",
@@ -3846,7 +3958,35 @@
       "animatic": {
         "file": "inputs/previz/v001/S51.mp4",
         "method": "分层动作预演 · 中景 / FL2VA"
-      }
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "左手扶两柄对准空架，右手握索，双结悬在架前。"
+        },
+        {
+          "frame": 19,
+          "pose": "两根软木柄已各进一孔，左手仍扶稳，两个线轮朝外。",
+          "phase": "contact",
+          "contact": "木架前缘遮住两柄底部，孔间能看见木面，左掌尚未抽回。"
+        },
+        {
+          "frame": 34,
+          "pose": "红腕左手出画，双竿落稳，右拳扣索向左移。"
+        }
+      ],
+      "first": "inputs/keys/v002/S51-00d.png",
+      "guides": [
+        {
+          "frame": 19,
+          "file": "inputs/keys/v002/S51-19b.png"
+        },
+        {
+          "frame": 34,
+          "file": "inputs/keys/v002/S51-34.png"
+        }
+      ],
+      "key_review": "转到餐馆侧面。低处黑腕的右拳扣索，拇指仍在画右。高处红腕左手转出掌侧，拇指压住双柄。中段木板隔开两个孔，左手离开后两竿仍有支撑。试拍时继续看两孔位置和离手瞬间。"
     },
     {
       "id": "S52",

@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-18T14:50:14+00:00",
+  "updated_at": "2026-12-18T15:39:12+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -37,7 +37,10 @@
       "output": "revisions/animatic/v003/animatic.mp4"
     },
     "keys": {
-      "status": "pending"
+      "status": "running",
+      "note": "首批 8/82 镜、16 张原画已接入。S50–51 右手握索、左手接竿入架，S13–18 修正侧坐右腕与指向。余 74 镜，尚未试拍。",
+      "updated_at": "2026-12-18T15:39:12+00:00",
+      "output": "results/原画审阅.html"
     },
     "pilot": {
       "status": "pending"

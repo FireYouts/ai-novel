@@ -329,5 +329,147 @@
         "扶桶": "inputs/art/v002/bit-hands-final.png"
       }
     }
-  ]
+  ],
+  "poses": {
+    "pilot": "S50",
+    "review": "S50 先验共握再核两端。中段白手仍托柄，黑手已合上，右拳位置与索向连续。接 S51 左腕旋出掌侧引竿进两个孔，右手一直扣索。对照三视图与成片裁幅核过指向、腕带、握点和相邻选图。已看原画，尚未做运动试拍。",
+    "shots": [
+      {
+        "id": "S13",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S13-00c.png",
+            "sha256": "f3c207bf648b2933bac5dbe9a0b02dab2005d695004d3da66936ab2d3c0f6b64"
+          },
+          {
+            "frame": 40,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S13-40b.png",
+            "sha256": "66194c508bd4afdb45f7da2d4a4bc3e979989f2db6789a49b8fc247053176f82"
+          }
+        ]
+      },
+      {
+        "id": "S14",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S14-00d.png",
+            "sha256": "fb777e238914c045b71cd913433711118f7afb6d2376a59cb2504b9612fe6634"
+          },
+          {
+            "frame": 36,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S14-36b.png",
+            "sha256": "66d9be351aa3e8500ce40b82e324ac0b887ca8944a7083bc5e3c246465db51f2"
+          }
+        ]
+      },
+      {
+        "id": "S15",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S15-00b.png",
+            "sha256": "237313180b3604141c12acff1ae262e3904b61f73ef4773c35455d86bdd9a38e"
+          },
+          {
+            "frame": 42,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S15-42.png",
+            "sha256": "92c0165f71183e9395d0149e49a1d554bbcc9756f135e9a4fb3b9fb7c82a549c"
+          }
+        ]
+      },
+      {
+        "id": "S16",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S16-00.png",
+            "sha256": "685f9b53db442e741cea4bae2122b87655af4857e7c8ccdbe2621fc2759795ef"
+          }
+        ]
+      },
+      {
+        "id": "S17",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S17-00b.png",
+            "sha256": "a96b499342512367827d70753553b30d2c2428674762a283b2e0ab9725ab17d2"
+          }
+        ]
+      },
+      {
+        "id": "S18",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S18-00b.png",
+            "sha256": "7e7c595bd014168f50fbea6dd8057b1016bf6c8a8ae1ba22b28de118ffd008e6"
+          },
+          {
+            "frame": 37,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S18-37b.png",
+            "sha256": "1f49f81e86df920439a68c86eb47eff34734e1dea4f749926f1aeb6b3fa474e8"
+          }
+        ]
+      },
+      {
+        "id": "S50",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S50-00d.png",
+            "sha256": "2679cab50085ce0ef5617faadb9db078a4b667155ca8b5aa14b1a8d7ab3ca970"
+          },
+          {
+            "frame": 21,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S50-21e.png",
+            "sha256": "29dc64d75f8a45e7240e454152306c1d59176933a6b5c18809528452044eb852"
+          },
+          {
+            "frame": 50,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S50-50e.png",
+            "sha256": "64904a2c90c49833648fa6af7f738d29ae631104ff328685acb1292283930bb3"
+          }
+        ]
+      },
+      {
+        "id": "S51",
+        "keys": [
+          {
+            "frame": 0,
+            "slot": "first",
+            "file": "inputs/keys/v002/S51-00d.png",
+            "sha256": "d9cd024f71fb1c302a1081bb5793d7962a8c159927b961e58e310c2cd84e12f1"
+          },
+          {
+            "frame": 19,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S51-19b.png",
+            "sha256": "4fef15813fb7f70bbeafa4f1ad5ce007531f1317edf27b65f0ac2e7a7eee008e"
+          },
+          {
+            "frame": 34,
+            "slot": "guide",
+            "file": "inputs/keys/v002/S51-34.png",
+            "sha256": "6d4ee2b9e2ddd460ac398c4b67b8b5daef223edf6652dfbcad5a44610cd44f00"
+          }
+        ]
+      }
+    ]
+  }
 }
