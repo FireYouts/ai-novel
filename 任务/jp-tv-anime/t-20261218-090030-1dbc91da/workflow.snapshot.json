@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.12 · 短篇构思、独立试读与人物复核",
+  "description": "动画制作流程维护与回归，不是影片。",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime",
+    "story-short-write"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "工作流设计",
+      "dependencies": [],
+      "completion": "核对现有入口、分支、独立短篇和旧片约束。"
+    },
+    {
+      "id": "build",
+      "title": "项目技能与校验",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "设计时比较人物会做的事，试读只给正文及中立问题，修改后复读。"
+    },
+    {
+      "id": "replay",
+      "title": "原动画任务第一步实作",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "核对来源、预审、独立试读反馈及逐人复核，保留上一稿和暂停稿。"
+    },
+    {
+      "id": "verify",
+      "title": "回归检查",
+      "dependencies": [
+        "replay"
+      ],
+      "completion": "检验新旧入口、缺件与改稿路径。"
+    }
+  ],
+  "fl2va": {
+    "canvas": [
+      1344,
+      768
+    ],
+    "sampler": "standard",
+    "steps": 20
+  }
+}

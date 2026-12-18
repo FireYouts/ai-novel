@@ -101,3 +101,11 @@ class ShortContractTest(unittest.TestCase):
         regular = SETTINGS.replace("动画短片", "番茄").replace("不适用（动画整片播放）", "第 1 节末")
         self.design(regular, paid, animation=False, error="target-word-sum")
         self.design(regular.replace("110", "1000"), paid.replace("110", "1000"), animation=False)
+
+    def test_daily_comedy_needs_no_twist_in_either_mode(self):
+        settings = SETTINGS.replace("冷门：亲情日常", "日常轻喜剧").replace("认知反转", "无反转")
+        settings = settings.replace("第 1 节", "不适用（以外婆加入游戏收束）")
+        self.assertEqual(self.design(settings)["sections"], 1)
+        regular = settings.replace("动画短片", "番茄").replace("不适用（动画整片播放）", "第 1 节末")
+        paid = OUTLINE.replace("相视一笑", "相视一笑（付费点）")
+        self.design(regular.replace("110", "1000"), paid.replace("110", "1000"), animation=False)

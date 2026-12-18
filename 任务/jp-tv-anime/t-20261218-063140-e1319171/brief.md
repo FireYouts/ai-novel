@@ -6,9 +6,9 @@
 
 ## 人物和素材来源
 
-本版《再跳一盏灯》写两人看完演出回去的路上，薇斯纳越跳越起劲，把路灯当成舞台。按作者这次的解释，“魔丸”指性格过于活泼。她爱分享新鲜事，连等个掌声都能想出一桩小把戏。达妮卡看穿了，兴致一起也想试试。
+本版《这回归你》写两人还在冬契军当新兵、同在「队长」门下受训时的一个小插曲。薇斯纳本想教小雪地犬捡球，玩到后来，狗扔她捡。她特别想让达妮卡试一回，又特别想自己跑。沿用作者对“魔丸”的说明，写她过于活泼、藏不住事，也会照顾同伴的兴致。
 
-[《风仙亦是仙，古剑通幽玄！》结尾的剧院邀约](https://wiki.biligame.com/ys/风仙亦是仙，古剑通幽玄！)给出了同去看戏的可能。[薇斯纳语音](https://wiki.biligame.com/ys/薇斯纳语音)里提到她喜欢舞步、听现场、在散场后的合唱里当指挥。两人相处的分寸参考[薇斯纳官方介绍](https://www.hoyolab.com/article/46329024?reply=1)、[达妮卡官方介绍](https://www.hoyolab.com/article/47351623?reply=1)与[茶会剧情](https://wiki.biligame.com/ys/冬夜，淑女，茶会)。本篇取剑灵事件善后结束后两人都得空的夜晚。当天的演出、花园双人舞和路灯下的返场均为同人新编。
+[达妮卡角色故事 4](https://wiki.biligame.com/ys/达妮卡)记录了薇斯纳逗雪地犬、达妮卡整理沙袋的细节。[薇斯纳语音「关于达妮卡·小时候」](https://wiki.biligame.com/ys/薇斯纳语音)交代了达妮卡也会主动出馊主意。身份、师承与熟人间的说话分寸另参照[薇斯纳官方介绍](https://www.hoyolab.com/article/46329024?reply=1)和[达妮卡官方介绍](https://www.hoyolab.com/article/47351623?reply=1)。雪坡上的捡球游戏为同人新编，不改动后来的离营经历。
 
 - [《坐好，薇斯纳！》素材记录](../t-20261217-142948-ecf08dae/brief.md)记载了作者此前提供的《原神》角色预告《达妮卡·锚刃旋游》。可参考两人的互动和[分角色声样记录](../t-20261217-142948-ecf08dae/results/配音.md)。私人声样留在本机，后续试读前逐人核对声样与逐字稿。
 - [《借我十秒》简报](../t-20261218-055100-201ea3fa/brief.md)提供短片规格参考。[实拍复盘](../t-20261218-055100-201ea3fa/results/实拍复盘.md)指出，后段对话时人物只有嘴在动。新片要给听话的人留出察觉和回应的时间。
@@ -25,14 +25,22 @@
 | 声音 | 普通话双人对白，48 kHz 立体声。台词待改编，配音拟用本机 VoxCPM2 原声续读，未选音。 |
 | 制作 | 正式人物镜拟用 H3 FL2VA 方案 C，1344 × 768，标准 20 步，逐镜串行。转 16∶9 时为头饰、翅膀和手势留出上下裁切余量。 |
 
-初次建档检查时，`tv_anime.py doctor` 通过 H3 文件与文件头检查，找到 FFmpeg、FFprobe。VoxCPM2 的解释器、配置、模型、音频 VAE 和分词器文件在位。未加载模型、试读或试拍。
+初次建档检查时，`tv_anime.py doctor` 通过 H3 文件与文件头检查，找到 FFmpeg、FFprobe。VoxCPM2 的解释器、配置、模型、音频 VAE 和分词器文件在位。未加载模型、试配音或试拍。
 
 ## 验收和断点
 
 后续审片时，静音看一遍，能看出谁先做了什么、对方何时察觉、回应怎样改变了局面。合声再看一遍，核对视线、动作和语气是否接得上，尤其检查说话人切换时听者的表情和姿态。
 
-本任务按作者要求升级为 [V3.11](workflow.snapshot.json)，第一步使用项目内的 `story-short-write`。保留[最初建档记录](revisions/intake-v3.9/brief.md)、[V3.9 快照](revisions/intake-v3.9/workflow.snapshot.json)、[V3.10 快照](revisions/plan/v001/workflow.snapshot.json)和[初稿《差一点点》](revisions/plan/v001/正文.md)。
+本任务按作者要求升级到 [V3.12](workflow.snapshot.json)。沿用同一 ID，在项目内用 [story-short-write](../../../.agents/skills/story-short-write/SKILL.md) 写小说。建档记录、历次交稿和暂停稿均保留。
 
-第 1 步交付[《再跳一盏灯》小说正文](revisions/plan/v006/正文.md)和[阅读页](revisions/plan/v006/index.html)。本版的[原作核对](drafts/short/原作核对.json)、[设定](drafts/short/设定.md)、[小节大纲](drafts/short/小节大纲.md)和[人物复核](drafts/short/人物复核.json)随稿保存。此前的[《请勿与司机交谈》](revisions/plan/v002/正文.md)、[《熄灯以后》](revisions/plan/v003/正文.md)、[《再吵一场！》](revisions/plan/v004/正文.md)和[《把“姐姐”划掉》](revisions/plan/v005/正文.md)各有独立档案。
+本次第 1 步交付[《这回归你》小说正文](revisions/plan/v007/正文.md)和[阅读页](revisions/plan/v007/index.html)。[原作核对](drafts/short/原作核对.json)、[创意预审](drafts/short/预审.json)、[设定](drafts/short/设定.md)和[小节大纲](drafts/short/小节大纲.md)保留了本版的写前依据。
 
-本轮停在小说。若选用本篇，下一步从正文改编动画短剧本，之后再排分镜。保留嘴里换乐器的节奏、指尖的雪和同一只手从拍雪到邀舞的变化。只有薇斯纳和达妮卡在场，奥黛塔只在叙述中被提及。
+初稿的[第一次独立 AI 试读](revisions/reading/v007-a/试读.json)指出球的转向显得刻意，读者还得回头找抢跑的人。精修时删掉左右拐的安排，补写放球、让位置和起跑。[第二次独立 AI 试读](drafts/short/试读.json)换了未读过旧稿的新会话，读者认出了她想让又忍不住跑的心思。另见[终稿人物复核](drafts/short/人物复核.json)。两次均为文字试读，未向真人发稿，未生成语音。
+
+本轮停在小说。若选用，后续改编时保留刚说保密就凑过去说、隔几步就低头等小狗亲近、挽好的袖子和抱住松树这几个细节。两人有对白，雪地犬没有台词。
+
+### 旧版记录
+
+- [最初建档](revisions/intake-v3.9/brief.md)及 [V3.9 快照](revisions/intake-v3.9/workflow.snapshot.json)，[V3.10 快照](revisions/plan/v001/workflow.snapshot.json)及[《差一点点》](revisions/plan/v001/正文.md)。
+- [《请勿与司机交谈》](revisions/plan/v002/正文.md)、[《熄灯以后》](revisions/plan/v003/正文.md)、[《再吵一场！》](revisions/plan/v004/正文.md)、[《把“姐姐”划掉》](revisions/plan/v005/正文.md)、[《再跳一盏灯》](revisions/plan/v006/正文.md)及其 [V3.11 快照](revisions/plan/v006/workflow.snapshot.json)。
+- [《小狗说了算》暂停稿](revisions/paused-v3.11/说明.md)保留在调研前的断点，未交付。

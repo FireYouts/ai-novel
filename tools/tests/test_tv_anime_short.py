@@ -44,11 +44,28 @@ class WritingTest(unittest.TestCase):
         self.folder = self.root / short.FOLDER
         (self.folder / "设定.md").write_text(SETTINGS, encoding="utf-8")
         (self.folder / "小节大纲.md").write_text(OUTLINE, encoding="utf-8")
+        self.preflight = dict(intent="担心被收走到两个人一起玩", options=["再带一只船", "问还能玩多久"],
+                              choice="再带一只船", reason="外婆也想玩", trigger="外婆来了",
+                              action="小雨藏船", response="外婆拿出船", consequence="祖孙同玩",
+                              risk="外婆要有机会看见纸船", unresolved=[])
+        tv.WRITE(self.folder / short.PREFLIGHT, self.preflight)
+
+    def read_draft(self):
+        draft = short.reader(self.root, self.data)
+        self.assertEqual(draft["packet"], dict(body=BODY, questions=short.QUESTIONS))
+        report = dict(version=draft["version"], reader="independent_ai", excerpt="盖住纸船",
+                      answers=dict(story="祖孙玩船", character="舍不得停", motive="想接着玩",
+                                   confusion="没有", dialogue="没有", forced="没有", favorite="第二只船"),
+                      comparison="从怕被收走读到了舍不得", causality="露了船尖", voice="动作多于话",
+                      revision="保留第二只船", verdict="pass", unresolved=[])
+        tv.WRITE(self.folder / short.READING, report)
+        return report
 
     def test_original_story_and_stale_design(self):
         self.data["story_kind"] = "original"
         short.design(self.root, self.data)
         (self.folder / short.BODY).write_text(BODY, encoding="utf-8")
+        self.read_draft()
         short.finish(self.root, self.data)
         page = plan.sheet(self.root, "story")
         out = Path(page["page"]).parent / short.BODY
@@ -61,6 +78,59 @@ class WritingTest(unittest.TestCase):
         self.assertEqual(plan.status(self.root)["next"], "story")
         with self.assertRaisesRegex(ValueError, "design"):
             tv.tasks.validate_outputs(self.root, self.task)
+
+    def test_preflight_and_reader_must_match_the_draft(self):
+        self.data["story_kind"] = "original"
+        path = self.folder / short.PREFLIGHT
+        path.unlink()
+        with self.assertRaisesRegex(ValueError, "预审"):
+            short.design(self.root, self.data)
+        for changes in [dict(options=["同一个", " 同一个"]), dict(choice="未选"), dict(unresolved=["谁看到？"])]:
+            tv.WRITE(path, dict(self.preflight, **changes))
+            with self.assertRaisesRegex(ValueError, "预审"):
+                short.preflight(self.root)
+        fixed = dict(self.preflight, fixed_by_author="作者选定两只船")
+        del fixed["options"]
+        tv.WRITE(path, fixed)
+        short.design(self.root, self.data)
+        (self.folder / short.BODY).write_text(BODY, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "试读"):
+            short.finish(self.root, self.data)
+        self.assertIn("reader", short.guidance(self.root, self.data))
+        report = self.read_draft()
+        for changes, error in [(dict(reader="self"), "独立"), (dict(unresolved=["动机"]), "疑点"),
+                               (dict(answers=dict(report["answers"], forced=" ")), "forced"),
+                               (dict(excerpt="文中没有"), "摘录"), (dict(verdict="revise"), "疑点")]:
+            tv.WRITE(self.folder / short.READING, dict(report, **changes))
+            with self.assertRaisesRegex(ValueError, error):
+                short.evidence(self.root, self.data)
+        tv.WRITE(self.folder / short.READING, report)
+        novel, proof = short.evidence(self.root, self.data)
+        tv.WRITE(self.folder / short.READING, dict(report, revision="换了结论"))
+        with self.assertRaisesRegex(ValueError, "不一致"):
+            short.validate(self.root, dict(self.data, story=novel, short_write=proof))
+        tv.WRITE(path, dict(fixed, action="小雨抬手"))
+        with self.assertRaisesRegex(ValueError, "design"):
+            short.reader(self.root, self.data)
+        short.design(self.root, self.data)
+        with self.assertRaisesRegex(ValueError, "重新独立试读"):
+            short.evidence(self.root, self.data)
+        self.assertIn("重新独立试读", short.guidance(self.root, self.data))
+
+    def test_v311_snapshot_preserves_design_and_handoff(self):
+        manifest = self.root / self.task["workflow_manifest"]
+        flow = tv.READ(manifest)
+        flow["production"]["short_write"].pop("reader_review")
+        tv.WRITE(manifest, flow)
+        self.data["story_kind"] = "original"
+        (self.folder / short.PREFLIGHT).unlink()
+        before = short.design(self.root, self.data)
+        self.assertEqual(before["design"], tv.signature(["original", None, None, SETTINGS, OUTLINE]))
+        (self.folder / short.BODY).write_text(BODY, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "快照"):
+            short.reader(self.root, self.data)
+        self.assertNotIn("reading", short.finish(self.root, self.data)["short_write"])
+        plan.inspect(self.root, "story")
 
     def test_missing_and_secondary_sources_cannot_pass(self):
         self.assertIn("原作", plan.status(self.root)["action"])
@@ -89,6 +159,7 @@ class WritingTest(unittest.TestCase):
         self.data["source"] = source.name
         short.design(self.root, self.data)
         (self.folder / short.BODY).write_text(BODY, encoding="utf-8")
+        self.read_draft()
         _, _, _, version = short.manuscript(self.root, self.data)
         with self.assertRaisesRegex(ValueError, "人物复核"):
             short.finish(self.root, self.data)

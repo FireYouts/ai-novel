@@ -20,9 +20,29 @@ FOLDER = "drafts/short"
 CANON = "原作核对.json"
 REVIEW = "人物复核.json"
 DESIGN = "写前检查.json"
+PREFLIGHT = "预审.json"
+READING = "试读.json"
+QUESTIONS = {
+    "story": "你觉得这个故事讲了什么？",
+    "character": "主角是个什么样的人？",
+    "motive": "主角为什么要做这些事？",
+    "confusion": "哪个地方让你觉得莫名其妙？",
+    "dialogue": "哪句话不像这个人当时会说的话？",
+    "forced": "哪里让你感觉作者刻意安排了笑点或感动？",
+    "favorite": "读完最喜欢哪个瞬间？",
+}
 BODY = "正文.md"
 PLAN = "drafts/production.json"
 KINDS = ("original", "fanwork")
+
+
+def needs_reader(root):
+    config = tv.planning().production_options(root).get("short_write", {})
+    # V3.11 snapshots have no such flag. Preserve their original signatures.
+    if "reader_review" not in config:
+        return False
+    tv.require(config["reader_review"] is True, "请核对任务快照中的 reader_review")
+    return True
 
 
 def guidance(root, data):
@@ -32,10 +52,21 @@ def guidance(root, data):
         return prefix + "先在 production.json 指定 story_kind 为 original 或 fanwork。"
     if kind == "fanwork" and not file(root, CANON).is_file():
         return prefix + "先查原作和相关剧情，按人物整理原作核对.json，运行 research。"
+    independent = needs_reader(root)
+    if independent and not file(root, PREFLIGHT).is_file():
+        return prefix + "比较人物在场景里会做的选择，记录预审.json，再写设定和大纲。"
     if not file(root, DESIGN).is_file():
         return prefix + "确定情绪，写设定.md 和小节大纲.md，执行 design。"
+    if independent:
+        if not file(root, READING).is_file():
+            return prefix + "写出正文并填好 story，执行 reader，只给独立读者正文与七问，精修复检后记录本稿试读.json。"
+        try:
+            _, _, novel, version = manuscript(root, data)
+            check_reading(root, version, novel["text"])
+        except (ValueError, TypeError, LookupError, OSError) as exc:
+            return prefix + str(exc)
     if kind == "fanwork" and not file(root, REVIEW).is_file():
-        return prefix + "按大纲写作并精修，执行 review 后逐人对照原作，填写人物复核.json。"
+        return prefix + ("" if independent else "按大纲写作并精修，") + "执行 review 后逐人对照原作，填写人物复核.json。"
     return prefix + "核对正文和制作资料，执行 tv_anime_short.py finish 任务ID。"
 
 
@@ -109,6 +140,20 @@ def run(script, *args):
     return result
 
 
+def preflight(root):
+    plan = read(root, PREFLIGHT)
+    tv.described(plan, "intent choice reason trigger action response consequence risk", "创意预审")
+    tv.require(plan.get("unresolved") == [], "预审仍有疑点，请先核实动机与因果")
+    if "fixed_by_author" in plan:
+        tv.described(plan, "fixed_by_author", "作者指定情节")
+    else:
+        options = plan.get("options")
+        tv.require(isinstance(options, list) and all(isinstance(x, str) and x.strip() for x in options)
+                   and len({x.strip() for x in options}) >= 2 and plan["choice"] in options,
+                   "预审须比较不同构思并从中选定一项，作者已定情节时记明 fixed_by_author")
+    return plan
+
+
 def design_key(root, data, canon):
     # Hash decoded text to keep the same revision after a Git LF/CRLF checkout.
     settings = read(root, "设定.md")
@@ -122,7 +167,10 @@ def design_key(root, data, canon):
         digest = (tv.signature(path.read_text(encoding="utf-8-sig"))
                   if path.suffix.lower() in (".txt", ".md", ".json") else tv.digest(path))
         source = [data["source"], digest]
-    return tv.signature([data["story_kind"], source, canon, settings, read(root, "小节大纲.md")])
+    inputs = [data["story_kind"], source, canon, settings, read(root, "小节大纲.md")]
+    if needs_reader(root):
+        inputs.append(preflight(root))
+    return tv.signature(inputs)
 
 
 def delivery(root, contract, *, before=False):
@@ -160,9 +208,30 @@ def manuscript(root, data):
     return canon, before, novel, tv.signature([before, novel])
 
 
+def reader(root, data):
+    tv.require(needs_reader(root), "此任务快照未启用独立试读")
+    _, _, novel, version = manuscript(root, data)
+    # The caller retains version. Do not pass production notes or intent to the reader.
+    return dict(version=version, packet=dict(body=novel["text"], questions=QUESTIONS))
+
+
+def check_reading(root, version, body):
+    report = read(root, READING)
+    tv.described(report, "version reader excerpt comparison causality voice revision", "试读复盘")
+    tv.require(report["version"] == version, "试读未对应当前稿件，请执行 reader 并重新独立试读")
+    tv.require(report["reader"] in ("independent_ai", "human"), "请记录独立 AI 或真人试读，自读不能代替")
+    tv.described(report.get("answers"), " ".join(QUESTIONS), "七问反馈")
+    tv.require(report["excerpt"] in body, "试读摘录与正文不符")
+    tv.require(report.get("verdict") == "pass" and report.get("unresolved") == [],
+               "试读仍有疑点，请对照正文处理，改稿后重新试读")
+    return tv.signature(report)
+
+
 def evidence(root, data):
     canon, before, novel, version = manuscript(root, data)
     proof = dict(**before, version=version, kind=data["story_kind"])
+    if needs_reader(root):
+        proof["reading"] = check_reading(root, version, novel["text"])
     if canon:
         review = read(root, REVIEW)
         tv.require(review.get("version") == version, "人物复核未对应当前稿件，请先执行 review 再重读")
@@ -210,7 +279,7 @@ def validate(root, data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("research", "design", "review", "finish"))
+    parser.add_argument("action", choices=("research", "design", "reader", "review", "finish"))
     parser.add_argument("task")
     args = parser.parse_args()
     root = tv.project(args.task)
@@ -221,8 +290,12 @@ def main():
         if args.action == "research":
             canon = research(root, data)
             result = dict(kind=data["story_kind"], characters=list(canon["characters"]) if canon else [])
+        elif args.action == "reader":
+            result = reader(root, data)
         elif args.action == "review":
-            canon, _, _, version = manuscript(root, data)
+            canon, _, novel, version = manuscript(root, data)
+            if needs_reader(root):
+                check_reading(root, version, novel["text"])
             result = dict(version=version, review=REVIEW if canon else None,
                           note="只标识当前稿件。请回读并复核，不自动判定人物是否符合原作。")
         elif args.action == "design":

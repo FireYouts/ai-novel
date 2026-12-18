@@ -1,4 +1,4 @@
-# 日式 TV 动画 V3.11　从故事到成片
+# 日式 TV 动画 V3.12　从故事到成片
 
 [制片入口](../.agents/skills/jp-tv-anime/SKILL.md) · [摄影与交付](日式TV动画制作.md) · [站台失物演练](../任务/jp-tv-anime/t-20261218-051048-4ed3f9b9/revisions/plan/v002/index.html) · [演练记录](../任务/jp-tv-anime/t-20261218-051048-4ed3f9b9/results/演练.md)
 
@@ -12,7 +12,7 @@
 
 | 收到的材料 | 先做的创作工作 | 可省去的工作 |
 |---|---|---|
-| 角色、题材、梗概，`idea` | 先以人物视角写成完整短篇小说，回读精修，导出正文。 | 沿用短篇技能的小节大纲，无需另建小说任务。 |
+| 角色、题材、梗概，`idea` | 预审构思，写成完整短篇小说，独立试读并精修后导出正文。 | 沿用短篇技能的小节大纲，无需另建小说任务。 |
 | 现成故事或小说，`novel` | 读全本次范围，记录原文位置、事实、关系和不能改的内容。挑一条在片长内能兑现的变化。 | 原文直接保留，按需摘选，不重写小说。 |
 | 已定剧本，`script` | 只拆表演节拍和读法，按角色试听，保留台词原词和顺序。 | 省去重新写故事和剧情。 |
 | 已有分镜或选图，`board`、`keys` | 沿用原镜号和选段。检查时长、空间、缺失角度、关键姿势和文件用途。 | 省去上游文字创作。现有图够用就不重画。 |
@@ -24,9 +24,11 @@
 
 ### 1　写短篇小说
 
-新作从[短篇工作流](../scenarios/short-write/workflow.json)调用 [story-short-write](../.agents/skills/story-short-write/SKILL.md)，详见[动画短篇与二创核对](../.agents/skills/jp-tv-anime/references/short-fiction.md)。先定读者情绪，再构思、逐场写作和精修。`drafts/short/` 保存设定、小节大纲和正文，`finish` 校验后将正文同步至 `story.text`。
+从[短篇工作流](../scenarios/short-write/workflow.json)调用项目内的 [story-short-write](../.agents/skills/story-short-write/SKILL.md)。以下适用于 V3.12 从 `idea` 新写的原创和二创。旧任务快照未启用 `reader_review` 时沿用原流程。文件格式见[动画短篇与二创核对](../.agents/skills/jp-tv-anime/references/short-fiction.md)。
 
-二创先找权威资料，核实原作时间点、剧情、每个人的关系、认知、说话习惯和能力边界。先用这些依据筛掉不成立的情节。写完后逐人对照原文复核，保留疑点时不能进入剧本。
+1. **动笔前先试一遍人物的选择。** 二创先核实原作时点、剧情、人物关系、已知信息、说话习惯和能力边界。情节未定时至少比较两种构思，作者已定情节时记录原要求。想清楚刚发生了什么，人物为什么这样做，对方会怎样回应，接下来会有什么变化。日常轻喜剧可以靠两个人不同的反应逗笑读者，无需硬凑反转。把取舍写进 `drafts/short/预审.json`，与设定、小节大纲一起交给 `design` 检查。
+2. **写完让新读者试读。** 写成初稿、开始精修时，只把 `reader` 返回的 `packet`（正文和七个中立问题）交给不了解创作过程的人或独立 AI。保留 `version` 供登记，别给读者看人物设定、预期笑点或旧稿反馈。在 `试读.json` 里如实注明读者类型，记录回答，对照正文逐条判断。比如读者以为主角故意让同伴难堪，就回头看她当时想做什么，同伴有没有机会表态。改了正文须重新独立试读。
+3. **按本版交稿。** 二创逐人对照原作复核关键选择和台词，疑点解决后再交稿。`finish` 核对本版材料，将 `drafts/short/正文.md` 的正文同步至 `story.text`。试读、人物复核记录单独保存。
 
 ### 2　从正文改编动画短剧本
 
@@ -59,9 +61,12 @@
 
 ```powershell
 py -3 tools/novel_tasks.py new --scene jp-tv-anime --title "片名"
-# $id 取返回的真实任务 ID。已有任务不用再建。
-py -3 tools/tv_anime_plan.py init $id --entry idea --kind original --frames 720
-# 二创将 original 换成 fanwork。下方范例只展示制片字段。
+# $id 取返回的真实任务 ID。新建时填好 brief.md，核实范围、来源和暂定规格，再登记第 0 步。
+py -3 tools/novel_tasks.py step $id --id intake --status completed --output brief.md
+# 已建档的任务跳过以上两步。已有 production.json 时也跳过 init。
+$kind = 'original'  # 二创用 'fanwork'
+py -3 tools/tv_anime_plan.py init $id --entry idea --kind $kind --frames 720
+# 下方范例只展示制片字段。
 py -3 tools/tv_anime_plan.py example
 ```
 
@@ -75,14 +80,24 @@ py -3 tools/tv_anime_plan.py example
 | `drafts/acting.json`、原有动态分镜与拍次 | 实际试读、转面和表演轨迹，沿用动画原生工具及版本。 |
 
 ```powershell
-# 只运行当前需要的阶段。sheet 同时检查；check 只读。
+# 只运行当前需要的阶段。sheet 同时检查，check 只读。
 py -3 tools/tv_anime_plan.py next $id
-# 二创先写原作核对.json 并执行 research。两类都在原技能构思交付后执行 design。
+# 下列短篇命令只用于 V3.12 新写小说。续做时 $kind 取 production.json 的 story_kind。
+# 二创先查证并写原作核对.json。
+if ($kind -eq 'fanwork') { py -3 tools/tv_anime_short.py research $id }
+# 写好预审.json、设定.md 和小节大纲.md。
 py -3 tools/tv_anime_short.py design $id
-# 根据核验后的构思写作、精修。二创执行 review，逐人核对后写人物复核.json。
+# 初稿通过写作检查，补齐 production.json 中 story 的人物、情绪和保留项。
+py -3 tools/tv_anime_short.py reader $id
+# 对照独立试读反馈精修、复检。改文后重新执行 reader 并换读者试读，试读.json 对应最后一稿。
+if ($kind -eq 'fanwork') { py -3 tools/tv_anime_short.py review $id }
+# 二创逐人核对后写人物复核.json。
 py -3 tools/tv_anime_short.py finish $id
 py -3 tools/tv_anime_plan.py sheet $id --through story
-# 回读本版 正文.md，用实际版号登记 story。仅第一步到此为止。
+# 回读本版 正文.md，按实际输出替换示例中的 v001。
+py -3 tools/novel_tasks.py step $id --id story --status completed --output revisions/plan/v001/正文.md
+py -3 tools/novel_tasks.py validate $id
+# 仅执行第一步到此停止。选用小说并写好短剧本后才执行下列命令。
 py -3 tools/tv_anime_plan.py sheet $id --through script
 # 核对本版 动画剧本.md，登记 script 后再按节拍编写镜头板。
 py -3 tools/tv_anime.py check $id

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-090030-1dbc91da",
+  "title": "日式 TV 动画 V3.12 · 短篇构思、独立试读与人物复核",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T09:00:30+00:00",
+  "updated_at": "2026-12-18T09:11:50+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T09:00:41+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "results/写作修订.md",
+      "updated_at": "2026-12-18T09:04:13+00:00"
+    },
+    "replay": {
+      "status": "completed",
+      "output": "results/第一步复跑.md",
+      "updated_at": "2026-12-18T09:11:50+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/维护验收.md",
+      "updated_at": "2026-12-18T09:11:50+00:00"
+    }
+  }
+}
