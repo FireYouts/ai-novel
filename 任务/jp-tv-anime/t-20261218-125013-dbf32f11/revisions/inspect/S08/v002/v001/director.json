@@ -1,0 +1,182 @@
+{
+  "source": "results/S08/v002/take.mp4",
+  "media": {
+    "frames": 73,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "879852459991487555112b9bd4bfa11068a2c7bb0bde04b194057fa4debc5c4d"
+  },
+  "use": [
+    0,
+    68
+  ],
+  "review": "results/S08/v002/review.json",
+  "basis": "results/S08/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S08",
+    "storyboard_id": "SHOT-EP001-008",
+    "purpose": "从倒转的线轮回到难得同休的清晨，摆明两人的竿和邻桌的距离。",
+    "layout": "全景，湖面一侧正拍，略低于台面上的人腰。",
+    "camera": "从右侧线轮拉开，停在两人和画右餐馆同框。",
+    "action": "画右达妮卡向前挥竿。画左薇斯纳晚半拍跟上，金结钩从蓝结钩左边划出。下方水面留给后期叠字。",
+    "assets": [
+      "人物·达妮卡",
+      "人物·薇斯纳",
+      "道具·双竿钓组",
+      "道具·小抄网",
+      "地点·湖畔钓台",
+      "道具·折椅与小桌",
+      "道具·茶具",
+      "地点·湖面",
+      "地点·餐馆栈台",
+      "道具·格篷与红绳"
+    ],
+    "start": "银白线轮停在画右三分线中点，竿身斜向左上，停在抛竿前。 → 切至 晨光落在达妮卡的线轮上，蓝结钩悬在竿尖下方。",
+    "end": "蓝结钩在前，金结钩在后，两条线各自绷直。 → 切至 画右蓝结钩离水一指，左边的金结钩还在空中。",
+    "use": [
+      0,
+      68
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Two quick staggered runs of fishing line. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "全景，湖面一侧正拍，略低于台面上的人腰。 以薇斯纳三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（蓝金归属与线位）、小抄网（网圈尺度与腰扣）、折椅与小桌（椅面与木框位置）、茶具（杯沿与茶面）、格篷与红绳（格纹与左角绳位）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+          "道具·茶具": "inputs/art/v002/prop-break.png",
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（深青发与黑手套）、薇斯纳（金发分束与白手套）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）、湖面（水纹与天光）、餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png",
+          "地点·湖面": "inputs/art/v002/bg-lake.png",
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "网在本人右腰。"
+      }
+    },
+    "frames": 73,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180008,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low lake-side view. Pull back from the reel on the right to a wide view of both anglers and the restaurant to their right. The teal-haired angler casts first. The blonde follows half a beat later, her gold knot arcing left of the blue. Keep the water below clear.",
+    "sound_note": "倒放声收住，两记轻快的放线声一前一后。",
+    "overlay": "七点一刻　三个月来头回同休",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 低机位，画右黑手套握竿，银亮线轮的轴心在右三分线中点，竿身斜向左上，后方有一小点蓝结。背景水面朝阳碎金，木台边沿斜入画左。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      240,
+      308
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S08.mp4",
+      "method": "分层动作预演 · 全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "晨光下银轮轴心靠右三分线，达妮卡左手扣住软木把，竿身斜向左上。"
+      },
+      {
+        "frame": 34,
+        "pose": "画右达妮卡左臂已伸展，画左薇斯纳屈肘将钓竿举高，仍未跟出。"
+      },
+      {
+        "frame": 66,
+        "pose": "从水面望向晨间钓台，两人向外挥竿，金结在左、蓝结在右，薇斯纳右腰仍挂小网。"
+      }
+    ],
+    "first": "inputs/keys/v003/S08-00d.png",
+    "guides": [
+      {
+        "frame": 34,
+        "file": "inputs/keys/v004/S08-34.png"
+      },
+      {
+        "frame": 66,
+        "file": "inputs/keys/v003/S08-58d.png"
+      }
+    ],
+    "key_review": "近景黑手套左手握竿。全景达妮卡左手向外先甩，薇斯纳右手屈肘蓄力，小网挂在她右胯，钩线彼此分开。两钩停在水面之上。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 2.217,
+    "peaks": [
+      {
+        "frame": 34,
+        "delta": 36.388
+      },
+      {
+        "frame": 26,
+        "delta": 14.572
+      },
+      {
+        "frame": 24,
+        "delta": 13.06
+      },
+      {
+        "frame": 22,
+        "delta": 10.133
+      },
+      {
+        "frame": 28,
+        "delta": 8.374
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

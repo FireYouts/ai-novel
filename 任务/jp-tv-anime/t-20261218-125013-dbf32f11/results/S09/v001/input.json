@@ -1,0 +1,89 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S09",
+    "storyboard_id": "SHOT-EP001-009",
+    "purpose": "给两处落点做记号，下午再看这里。",
+    "layout": "近景，湖面正上方微偏岸侧，斜俯。",
+    "camera": "固定。",
+    "action": "蓝结入水，紧跟着金结点破左侧倒影，两圈波纹向中间相遇。",
+    "assets": [
+      "地点·湖面",
+      "道具·双竿钓组"
+    ],
+    "start": "蓝结钩在前，金结钩在后，两条线各自绷直。 → 切至 画右蓝结钩离水一指，左边的金结钩还在空中。",
+    "end": "两只浮漂一左一右立稳，水下的钩沉出视野。 → 切至 两竿已经朝水面放低，薇斯纳在左椅前，达妮卡在右椅前。",
+    "use": [
+      0,
+      24
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Two small plips, light then heavier. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "近景，湖面正上方微偏岸侧，斜俯。",
+        "file": "inputs/art/v002/bg-lake.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（双钩落点、两漂间距）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180009,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed oblique overhead close shot. The blue knot touches down on the right, then gold breaks the reflection to the left. The two ripples meet in the middle as the hooks sink and the floats settle.",
+    "sound_note": "水点两响，一轻一重。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。85mm 俯看浅蓝水面，右半蓝结钩贴近倒影，左上金结钩略高，晨光落在两根分开的线上。无鱼。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      308,
+      332
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S09.mp4",
+      "method": "分层动作预演 · 近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "浅蓝水面两根线分开垂下，右蓝先到，左金仍离水。"
+      }
+    ],
+    "first": "inputs/keys/v003/S09-00.png",
+    "key_review": "蓝结钩在画右贴近倒影，金结稍高，细线无交叉。湖面只见初晨亮斑和倒影，鱼、人和钓台均未入画。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed oblique overhead close shot. The blue knot touches down on the right, then gold breaks the reflection to the left. The two ripples meet in the middle as the hooks sink and the floats settle.\noverall_soundscape: Two small plips, light then heavier. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S09-00.png": "6d145440b0c401801f34eaa189b07c521ed97cd96b0c0949f322096bd7781e3e"
+  }
+}

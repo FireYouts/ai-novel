@@ -1,0 +1,34 @@
+{
+  "sid": "S12",
+  "parent": "v001",
+  "change": "F8 空椅先横移到黑鞋右侧，F16 仅余右缘椅脚，补出滑椅和脚掌转向。",
+  "keep": "前景白靴、左椅、机位和空位，人物不追椅坐下。",
+  "shots": [
+    {
+      "id": "S12",
+      "keys_ok": true,
+      "key_review": "右椅的叉架横过膝后，右画边仅剩一椅脚；黑鞋屈膝转回，左边白靴基本不动。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "贴木台看左侧白靴已坐稳，右侧黑鞋红跟处于屈膝将坐姿态，身后椅面还空。",
+          "file": "inputs/keys/v003/S12-00.png",
+          "sha256": "ec8dc3b558cf0f6ff9591a90f6bdd38770ddba522def3cbb75294750446cae53"
+        },
+        {
+          "file": "inputs/keys/v004/S12-08.png",
+          "frame": 8,
+          "pose": "右椅横移到黑鞋的画右，靴尖未动。",
+          "sha256": "00409441d50fcb596dcbec847a1614138de53bd043afcb087ee4e3ff3b3b2d8e"
+        },
+        {
+          "file": "inputs/keys/v004/S12-16.png",
+          "frame": 16,
+          "pose": "右椅几乎完全滑出，黑鞋压地转向镜头，膝尖向左。",
+          "sha256": "8bfae20951b2e1b9fc2718571a196d5e2e4397e6f53b14665df97261f846f560"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "a3b5a729c86f42048fb9de194e22006a1d102061977a659bd86262717ea672f1"
+}

@@ -1,0 +1,121 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S11",
+    "storyboard_id": "SHOT-EP001-011",
+    "purpose": "让观众提前看穿恶作剧，达妮卡仍只顾端茶。",
+    "layout": "近景，桌沿高度斜侧拍，前景手指与后景眼睛分层。",
+    "camera": "焦点自薇斯纳仰看的双眼转到桌沿下的白手套。",
+    "action": "达妮卡垂眼看茶。薇斯纳眼睛仍盯着她，右手小指在暗处向画右轻轻一勾。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·茶具",
+      "道具·折椅与小桌",
+      "地点·湖畔钓台"
+    ],
+    "start": "右椅还空着，达妮卡端茶屈膝，薇斯纳坐在左边。 → 切至 薇斯纳抬眼偷看右上方达妮卡的脸，右手藏在桌沿下。",
+    "end": "小指勾住，右椅椅布刚被风鼓起。 → 切至 右椅正对达妮卡弯下的膝窝，帆布椅面刚鼓起。",
+    "use": [
+      0,
+      35
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Saucer resonance fades into a rising breeze. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "近景，桌沿高度斜侧拍，前景手指与后景眼睛分层。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对茶具（杯沿与茶面）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·茶具": "inputs/art/v002/prop-break.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/bit-hands-final.png",
+        "use": "右手小指轻勾，余指收住。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180011,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Oblique close shot across the table edge. As her companion looks at the tea, rack focus from the blonde's raised eyes to her hidden white glove. She crooks her right little finger to screen right. The vacant chair fabric starts to billow.",
+    "sound_note": "托碟的余音消失，风声蓄起。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。65mm 斜侧近景，画左薇斯纳仰眼朝右，画右达妮卡的下半张脸与茶杯，桌沿下右手白手套小指仍伸直，右后空椅。晨光照亮薇斯纳眼睛。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      380,
+      415
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S11.mp4",
+      "method": "分层动作预演 · 近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳坐在左边仰看右上，右手白手套藏到桌沿下，五指可辨，小指伸直。达妮卡在空椅前端杯。"
+      },
+      {
+        "frame": 29,
+        "pose": "上方三根长指并拢保持，最下方的小指向掌内轻勾，右椅面仍然空着。"
+      }
+    ],
+    "first": "inputs/keys/v003/S11-00d.png",
+    "guides": [
+      {
+        "frame": 29,
+        "file": "inputs/keys/v003/S11-29b.png"
+      }
+    ],
+    "key_review": "重画端茶站位，右椅仍空。薇斯纳近侧右臂从薄荷绿袖口接进桌下，手背朝镜，拇指在上，食指、中指和无名指指向右，最下方的小指由直转勾。达妮卡本人左手端茶，右手藏在身后。宽裁保留杯、椅和勾指，下巴留在上边外。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Oblique close shot across the table edge. As her companion looks at the tea, rack focus from the blonde's raised eyes to her hidden white glove. She crooks her right little finger to screen right. The vacant chair fabric starts to billow.\noverall_soundscape: Saucer resonance fades into a rising breeze. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/keys/v003/S11-00d.png": "b26e742fea14352378add9801030468f941f4acbbcdda4ba0750595060bb5730",
+    "inputs/keys/v003/S11-29b.png": "884b1287fd748406d531f259047bfdb19b85996055629d5c33c2905795cab5b2"
+  }
+}
