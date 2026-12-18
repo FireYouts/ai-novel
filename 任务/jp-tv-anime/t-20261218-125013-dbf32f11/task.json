@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-125013-dbf32f11",
+  "title": "钓一条就走 · 薇斯纳与达妮卡",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T12:50:13+00:00",
+  "updated_at": "2026-12-18T13:04:00+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T12:51:46+00:00"
+    },
+    "storyboard": {
+      "status": "completed",
+      "output": "revisions/plan/v002/plan.json",
+      "note": "文字分镜 v002 已独立复审通过，试读见 results/分镜试读.html。按作者要求在此暂停，未进入美术素材制作。",
+      "updated_at": "2026-12-18T13:04:00+00:00"
+    },
+    "assets": {
+      "status": "pending"
+    },
+    "acting": {
+      "status": "pending"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}
