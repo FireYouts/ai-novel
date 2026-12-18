@@ -1,0 +1,84 @@
+{
+  "id": "S17",
+  "storyboard_id": "SHOT-EP001-017",
+  "purpose": "让薇斯纳抢回节拍，一声短促的抗议把椅子催回来。",
+  "layout": "面部特写，正面微仰，右缘留达妮卡近肩。",
+  "camera": "固定。",
+  "action": "她眉毛猛地压下来，探脸喊完，肩膀向后一弹。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡"
+  ],
+  "start": "杯口离唇，达妮卡已经说完，薇斯纳眉梢停在最高处。 → 切至 薇斯纳眉头高挑，仍瞪着画右达妮卡。",
+  "end": "薇斯纳收回下巴，画右传来椅脚动静。 → 切至 达妮卡坐在薇斯纳腿上，右边空椅开始滑回。",
+  "use": [
+    0,
+    26
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "A faint chair rattle from the right. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "面部特写，正面微仰，右缘留达妮卡近肩。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "use": "她眉毛猛地压下来，探脸喊完，肩膀向后一弹。",
+      "file": "inputs/art/v002/lead-v.png"
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（眉眼与嘴形）、达妮卡（近肩与深青发）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180017,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low frontal facial close-up, the other shoulder at the right edge. The blonde snaps her brows down, thrusts her face forward for a clipped retort and recoils through the shoulders.",
+  "sound_note": "薇斯纳：晚了！末字收短，右侧椅脚轻颤。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。85mm 微仰特写，薇斯纳两眉高悬，眼珠朝画右，画面右缘是达妮卡的右肩和一缕深青发。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    658,
+    684
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S17.mp4",
+    "method": "分层动作预演 · 面部特写 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "薇斯纳睁眼高挑眉毛，嘴唇还未张开。"
+    },
+    {
+      "frame": 6,
+      "pose": "薇斯纳朝画右探头压眉，开口喊。"
+    },
+    {
+      "frame": 20,
+      "pose": "肩膀弹回抬高，闭嘴鼓腮。"
+    }
+  ],
+  "first": "inputs/keys/v002/S17-00b.png",
+  "guides": [
+    {
+      "frame": 6,
+      "file": "inputs/keys/v004/S17-06.png"
+    },
+    {
+      "frame": 20,
+      "file": "inputs/keys/v004/S17-20.png"
+    }
+  ],
+  "key_review": "F6 身体前倾，眉向下、嘴打开、眼神朝画右。F20 后坐、收口，肩后为薄翼，未把翅膀误作衣袖。"
+}

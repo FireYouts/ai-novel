@@ -1,0 +1,107 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S19",
+    "storyboard_id": "SHOT-EP001-019",
+    "purpose": "让薇斯纳一见雪狐就飞走，借尾毛的形状跳到正午。",
+    "layout": "沿岸低位广角全景，狐在近处，椅子在右后方。",
+    "camera": "跟雪狐向左短移，尾巴掠过镜头时切走。",
+    "action": "雪狐贴近镜头向左窜开，薇斯纳薄翼一振离椅追远。狐尾末梢最后扫过左三分线，白毛铺满前景。",
+    "assets": [
+      "人物·雪狐",
+      "人物·薇斯纳",
+      "道具·小抄网",
+      "道具·折椅与小桌",
+      "地点·湖畔钓台"
+    ],
+    "start": "两人各坐一椅，达妮卡仍端着茶，薇斯纳已转头望向画左。 → 切至 画左雪狐贴着台边探出半身，右后方薇斯纳已俯身蓄力。",
+    "end": "白尾尖在左三分线向上翘，画面被白毛遮满。 → 切至 正午白流苏接住狐尾的弧度，一只黑手套捏住翘尖。",
+    "use": [
+      0,
+      35
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Grass brushes, wingbeats recede and fur swishes past. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "沿岸低位广角全景，狐在近处，椅子在右后方。",
+        "file": "inputs/art/v002/bg-pier.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-creatures.png",
+        "use": "核对雪狐（白尾弧度）、薇斯纳（金发分束与白手套）。",
+        "files_by_asset": {
+          "人物·雪狐": "inputs/art/v002/prop-creatures.png",
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180019,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low wide view along the bank. Track left briefly with a white fox darting past the lens. The blonde beats her wings and leaves the chair in pursuit. White fur sweeps across the left third to fill the foreground.",
+    "sound_note": "草叶刷响，翼声迅速远去，尾毛一擦衔接丝线声。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 贴岸低角度，画左近处雪狐压低前爪，白尾弯到右上；后方薇斯纳从折椅前倾，薄翼半开，左腰小网贴身。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      724,
+      759
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S19.mp4",
+      "method": "分层动作预演 · 沿岸低位广角全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "近处雪狐低身预备向左蹿，白尾上扬。薇斯纳从原折椅前倾，双掌压椅边、翼展开一半。"
+      }
+    ],
+    "first": "inputs/keys/v003/S19-00d.png",
+    "key_review": "修正椅扶手和裁幅。两手各压一侧椅面，左右拇指均朝向腿侧，小网已换到本人左腰。雪狐前扑朝左，前爪和白尾弧线都留在宽幅里。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low wide view along the bank. Track left briefly with a white fox darting past the lens. The blonde beats her wings and leaves the chair in pursuit. White fur sweeps across the left third to fill the foreground.\noverall_soundscape: Grass brushes, wingbeats recede and fur swishes past. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-creatures.png": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S19-00d.png": "1ab400e0e1fef634a133d6532f52d6ab899154eae911580dca6d13c2396cbfec"
+  }
+}

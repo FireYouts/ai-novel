@@ -1,0 +1,141 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S18",
+    "storyboard_id": "SHOT-EP001-018",
+    "purpose": "看清折椅先到、人才坐实，给薇斯纳腾出起飞的位置。",
+    "layout": "双人全身，中低机位正拍，右侧露出整把折椅。",
+    "camera": "固定。",
+    "action": "达妮卡脚尖点地稍稍起身，重心转回画右。椅面刚好滑到身下接住她，四脚停稳。左边薇斯纳被岸上一闪的白尾巴引走视线。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·折椅与小桌",
+      "道具·茶具",
+      "道具·小抄网",
+      "地点·湖畔钓台",
+      "人物·雪狐"
+    ],
+    "start": "薇斯纳收回下巴，画右传来椅脚动静。 → 切至 达妮卡坐在薇斯纳腿上，右边空椅开始滑回。",
+    "end": "两人各坐一椅，达妮卡仍端着茶，薇斯纳已转头望向画左。 → 切至 画左雪狐贴着台边探出半身，右后方薇斯纳已俯身蓄力。",
+    "use": [
+      0,
+      40
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Feet brush over boards, canvas takes the weight, grass rustles. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人全身，中低机位正拍，右侧露出整把折椅。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对折椅与小桌（椅面与木框位置）、茶具（杯沿与茶面）、小抄网（网圈尺度与腰扣）。",
+        "files_by_asset": {
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+          "道具·茶具": "inputs/art/v002/prop-break.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）、雪狐（白尾弧度）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·雪狐": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180018,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked low full two-shot. The teal-haired woman pushes through her toes and shifts back to the right. The sliding chair catches her just as she sits. Its four feet stop. The blonde notices a flash of white tail on the left bank.",
+    "sound_note": "椅脚刷过木板，布面噗地接住重量，岸边草叶轻响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 湖侧全身构图，左边一把椅子上两人前后叠坐，右边折椅空着。达妮卡双脚触地，杯在左手，薇斯纳网柄从左腰后探出。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      684,
+      724
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S18.mp4",
+      "method": "分层动作预演 · 双人全身 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两人同坐左椅，右椅空着，达妮卡双脚触地，右手在膝上。"
+      },
+      {
+        "frame": 10,
+        "pose": "压低上身，脚尖点板向右迈小步。右手贴膝，左手仍端杯。"
+      },
+      {
+        "frame": 18,
+        "pose": "两脚收拢，屈膝向右移，右椅即将滑入。"
+      },
+      {
+        "frame": 32,
+        "pose": "两人各坐一椅，薇斯纳转向画左。达妮卡手中杯沿水平。"
+      }
+    ],
+    "first": "inputs/keys/v002/S18-00b.png",
+    "guides": [
+      {
+        "frame": 10,
+        "file": "inputs/keys/v004/S18-10.png"
+      },
+      {
+        "frame": 18,
+        "file": "inputs/keys/v004/S18-18.png"
+      },
+      {
+        "frame": 32,
+        "file": "inputs/keys/v002/S18-37b.png"
+      }
+    ],
+    "key_review": "达妮卡两只手各自连到小臂，黑手套右手扶膝、左手稳杯。椅子在两人分开后滑回。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked low full two-shot. The teal-haired woman pushes through her toes and shifts back to the right. The sliding chair catches her just as she sits. Its four feet stop. The blonde notices a flash of white tail on the left bank.\noverall_soundscape: Feet brush over boards, canvas takes the weight, grass rustles. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-creatures.png": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v002/S18-00b.png": "7e7c595bd014168f50fbea6dd8057b1016bf6c8a8ae1ba22b28de118ffd008e6",
+    "inputs/keys/v002/S18-37b.png": "1f49f81e86df920439a68c86eb47eff34734e1dea4f749926f1aeb6b3fa474e8",
+    "inputs/keys/v004/S18-10.png": "ae2dcd2028bb487ffe23d5f4a608871aee14c6d3b2d13cd9b25213424b18d5a5",
+    "inputs/keys/v004/S18-18.png": "7741623ea823d3f64f02709b78e1dcf540766bd0f047dc8907c4660f81620526"
+  }
+}

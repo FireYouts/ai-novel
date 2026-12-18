@@ -1,0 +1,40 @@
+{
+  "sid": "S18",
+  "parent": "v001",
+  "change": "起身改用屈膝小步两姿，右掌按自己的膝，左手白杯在外侧，压低头部，避免扶椅多手。",
+  "keep": "沿用两端原画，右椅滑回，落座后向左望。",
+  "shots": [
+    {
+      "id": "S18",
+      "keys_ok": true,
+      "key_review": "达妮卡两只手各自连到小臂，黑手套右手扶膝、左手稳杯。椅子在两人分开后滑回。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "两人同坐左椅，右椅空着，达妮卡双脚触地，右手在膝上。",
+          "file": "inputs/keys/v002/S18-00b.png",
+          "sha256": "7e7c595bd014168f50fbea6dd8057b1016bf6c8a8ae1ba22b28de118ffd008e6"
+        },
+        {
+          "file": "inputs/keys/v004/S18-10.png",
+          "frame": 10,
+          "pose": "压低上身，脚尖点板向右迈小步。右手贴膝，左手仍端杯。",
+          "sha256": "ae2dcd2028bb487ffe23d5f4a608871aee14c6d3b2d13cd9b25213424b18d5a5"
+        },
+        {
+          "file": "inputs/keys/v004/S18-18.png",
+          "frame": 18,
+          "pose": "两脚收拢，屈膝向右移，右椅即将滑入。",
+          "sha256": "7741623ea823d3f64f02709b78e1dcf540766bd0f047dc8907c4660f81620526"
+        },
+        {
+          "frame": 32,
+          "pose": "两人各坐一椅，薇斯纳转向画左。达妮卡手中杯沿水平。",
+          "file": "inputs/keys/v002/S18-37b.png",
+          "sha256": "1f49f81e86df920439a68c86eb47eff34734e1dea4f749926f1aeb6b3fa474e8"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "c980dedc736434e23a9eb0776c82d03d61335ddc4425ec667b944e4f736991b3"
+}

@@ -1,0 +1,176 @@
+{
+  "source": "results/S19/v002/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "77408a8523f861bd8bd094dccd26f62b46a5558e7de30ef8ab1676fbbd26437a"
+  },
+  "use": [
+    0,
+    35
+  ],
+  "review": "results/S19/v002/review.json",
+  "basis": "results/S19/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S19",
+    "storyboard_id": "SHOT-EP001-019",
+    "purpose": "让薇斯纳一见雪狐就飞走，借尾毛的形状跳到正午。",
+    "layout": "沿岸低位广角全景，狐在近处，椅子在右后方。",
+    "camera": "跟雪狐向左短移，尾巴掠过镜头时切走。",
+    "action": "雪狐贴近镜头向左窜开，薇斯纳薄翼一振离椅追远。狐尾末梢最后扫过左三分线，白毛铺满前景。",
+    "assets": [
+      "人物·雪狐",
+      "人物·薇斯纳",
+      "道具·小抄网",
+      "道具·折椅与小桌",
+      "地点·湖畔钓台"
+    ],
+    "start": "两人各坐一椅，达妮卡仍端着茶，薇斯纳已转头望向画左。 → 切至 画左雪狐贴着台边探出半身，右后方薇斯纳已俯身蓄力。",
+    "end": "白尾尖在左三分线向上翘，画面被白毛遮满。 → 切至 正午白流苏接住狐尾的弧度，一只黑手套捏住翘尖。",
+    "use": [
+      0,
+      35
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Grass brushes, wingbeats recede and fur swishes past. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "沿岸低位广角全景，狐在近处，椅子在右后方。",
+        "file": "inputs/art/v002/bg-pier.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-creatures.png",
+        "use": "核对雪狐（白尾弧度）、薇斯纳（金发分束与白手套）。",
+        "files_by_asset": {
+          "人物·雪狐": "inputs/art/v002/prop-creatures.png",
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180019,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low wide view along the bank. Track left briefly with a white fox darting past the lens. The blonde beats her wings and leaves the chair in pursuit. White fur sweeps across the left third to fill the foreground.",
+    "sound_note": "草叶刷响，翼声迅速远去，尾毛一擦衔接丝线声。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 贴岸低角度，画左近处雪狐压低前爪，白尾弯到右上；后方薇斯纳从折椅前倾，薄翼半开，左腰小网贴身。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      724,
+      759
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S19.mp4",
+      "method": "分层动作预演 · 沿岸低位广角全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "近处雪狐低身预备向左蹿，白尾上扬。薇斯纳从原折椅前倾，双掌压椅边、翼展开一半。"
+      },
+      {
+        "frame": 10,
+        "pose": "雪狐前扑出画，薇斯纳收膝抬翼、松开椅沿。"
+      },
+      {
+        "frame": 20,
+        "pose": "飞离座位朝画左追去，白尾巴从左下擦来。"
+      },
+      {
+        "frame": 33,
+        "pose": "白色尾毛近贴镜面，仅余边角的蓝天。"
+      }
+    ],
+    "first": "inputs/keys/v003/S19-00d.png",
+    "guides": [
+      {
+        "frame": 10,
+        "file": "inputs/keys/v004/S19-10.png"
+      },
+      {
+        "frame": 20,
+        "file": "inputs/keys/v004/S19-20.png"
+      },
+      {
+        "frame": 33,
+        "file": "inputs/keys/v004/S19-33.png"
+      }
+    ],
+    "key_review": "前景雪狐朝左蹬板，薇斯纳收腿张翼，网仍挂腰间。身体腾空时白手在身后，空椅位置清楚。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 9.632,
+    "peaks": [
+      {
+        "frame": 28,
+        "delta": 45.471
+      },
+      {
+        "frame": 30,
+        "delta": 40.283
+      },
+      {
+        "frame": 26,
+        "delta": 36.147
+      },
+      {
+        "frame": 32,
+        "delta": 19.706
+      },
+      {
+        "frame": 24,
+        "delta": 17.862
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

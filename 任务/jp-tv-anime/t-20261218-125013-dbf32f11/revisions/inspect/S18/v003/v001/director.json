@@ -1,0 +1,258 @@
+{
+  "source": "results/S18/v003/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "364a1299c25f2fc1a681ce318bd0454f14e30f40400331144392253a9855abe2"
+  },
+  "use": [
+    0,
+    40
+  ],
+  "review": "results/S18/v003/review.json",
+  "basis": "results/S18/v003/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S18",
+    "storyboard_id": "SHOT-EP001-018",
+    "purpose": "看清折椅先到、人才坐实，给薇斯纳腾出起飞的位置。",
+    "layout": "双人全身，中低机位正拍，右侧露出整把折椅。",
+    "camera": "固定。",
+    "action": "达妮卡脚尖点地稍稍起身，重心转回画右。椅面刚好滑到身下接住她，四脚停稳。左边薇斯纳被岸上一闪的白尾巴引走视线。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·折椅与小桌",
+      "道具·茶具",
+      "道具·小抄网",
+      "地点·湖畔钓台",
+      "人物·雪狐"
+    ],
+    "start": "薇斯纳收回下巴，画右传来椅脚动静。 → 切至 达妮卡坐在薇斯纳腿上，右边空椅开始滑回。",
+    "end": "两人各坐一椅，达妮卡仍端着茶，薇斯纳已转头望向画左。 → 切至 画左雪狐贴着台边探出半身，右后方薇斯纳已俯身蓄力。",
+    "use": [
+      0,
+      40
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Feet brush over boards, canvas takes the weight, grass rustles. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人全身，中低机位正拍，右侧露出整把折椅。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对折椅与小桌（椅面与木框位置）、茶具（杯沿与茶面）、小抄网（网圈尺度与腰扣）。",
+        "files_by_asset": {
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+          "道具·茶具": "inputs/art/v002/prop-break.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）、雪狐（白尾弧度）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·雪狐": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180018,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked low full two-shot. The teal-haired woman pushes through her toes and shifts back to the right. The sliding chair catches her just as she sits. Its four feet stop. The blonde notices a flash of white tail on the left bank.",
+    "sound_note": "椅脚刷过木板，布面噗地接住重量，岸边草叶轻响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 湖侧全身构图，左边一把椅子上两人前后叠坐，右边折椅空着。达妮卡双脚触地，杯在左手，薇斯纳网柄从左腰后探出。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      684,
+      724
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S18.mp4",
+      "method": "分层动作预演 · 双人全身 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两人同坐左椅，右椅空着，达妮卡双脚触地，右手在膝上。"
+      },
+      {
+        "frame": 10,
+        "pose": "压低上身，脚尖点板向右迈小步。右手贴膝，左手仍端杯。"
+      },
+      {
+        "frame": 18,
+        "pose": "两脚收拢，屈膝向右移，右椅即将滑入。"
+      },
+      {
+        "frame": 32,
+        "pose": "两人各坐一椅，薇斯纳转向画左。达妮卡手中杯沿水平。"
+      }
+    ],
+    "first": "inputs/keys/v002/S18-00b.png",
+    "guides": [
+      {
+        "frame": 10,
+        "file": "inputs/keys/v004/S18-10.png"
+      },
+      {
+        "frame": 18,
+        "file": "inputs/keys/v004/S18-18.png"
+      },
+      {
+        "frame": 32,
+        "file": "inputs/keys/v002/S18-37b.png"
+      }
+    ],
+    "key_review": "达妮卡两只手各自连到小臂，黑手套右手扶膝、左手稳杯。椅子在两人分开后滑回。",
+    "correction": {
+      "parent": "v002",
+      "reason": "保留左手稳杯、右手随膝的两步屈膝姿势。避开身体和椅脚透叠，F25 左右让椅面接住。",
+      "windows": [
+        {
+          "range": [
+            0,
+            40
+          ],
+          "cells": [
+            [
+              "inputs/keys/v002/S18-00b.png",
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              "inputs/keys/v004/S18-10.png",
+              4
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              "inputs/keys/v004/S18-18.png",
+              4
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              28,
+              2
+            ],
+            [
+              29,
+              2
+            ],
+            [
+              32,
+              2
+            ],
+            [
+              34,
+              3
+            ],
+            [
+              "inputs/keys/v002/S18-37b.png",
+              6
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 2.751,
+    "peaks": [
+      {
+        "frame": 13,
+        "delta": 12.828
+      },
+      {
+        "frame": 9,
+        "delta": 12.519
+      },
+      {
+        "frame": 17,
+        "delta": 10.408
+      },
+      {
+        "frame": 3,
+        "delta": 9.837
+      },
+      {
+        "frame": 21,
+        "delta": 9.797
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

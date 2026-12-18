@@ -1,0 +1,60 @@
+{
+  "sid": "S20",
+  "parent": "v001",
+  "change": "按试演两短一长的风声补三次捋平和吹起，纠正黑手套始终捏住翘尖。",
+  "keep": "特写进入双人景，格篷左角与红活结，薇斯纳两手捧饼。",
+  "shots": [
+    {
+      "id": "S20",
+      "keys_ok": true,
+      "key_review": "食指上、拇指下，右手两指松开。捋平时丝线直垂，短风卷起一绺，长风把整束吹成弓形。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "红白格篷角下，达妮卡右手指尖捏起翘的白丝，红绳和流苏同环分挂。",
+          "phase": "contact",
+          "contact": "黑手套拇指和食指夹住白流苏末梢，旁边红索没有受力。",
+          "file": "inputs/keys/v003/S20-00.png",
+          "sha256": "91ce36b23b83bdd20170268f1de03bc3082fa5d5c4f5acf4f01cc059f4fb2796"
+        },
+        {
+          "file": "inputs/keys/v004/S20-10.png",
+          "frame": 10,
+          "pose": "第一回捋到底，右手松开。",
+          "sha256": "e74c90eb9f0f3a663e28a5d232a45df7cd13068bdd22f10fc91ec25f2be2ae90"
+        },
+        {
+          "file": "inputs/keys/v004/S20-36.png",
+          "frame": 16,
+          "pose": "薇斯纳吹气，尾端又翘起。",
+          "sha256": "343fb5012a54c394877898014dcdc870f7d3c55dc8739b33a913df8a956f91fc"
+        },
+        {
+          "file": "inputs/keys/v004/S20-28.png",
+          "frame": 28,
+          "pose": "第二次捋到下端，薇斯纳闭嘴捧饼。",
+          "sha256": "a177cf0470fde1e823c7a3782417f732832de5e83495331fd0a8a29b3c9e5ae0"
+        },
+        {
+          "file": "inputs/keys/v004/S20-36.png",
+          "frame": 36,
+          "pose": "指尖悬空，第二次翘起。",
+          "sha256": "343fb5012a54c394877898014dcdc870f7d3c55dc8739b33a913df8a956f91fc"
+        },
+        {
+          "file": "inputs/keys/v004/S20-28.png",
+          "frame": 53,
+          "pose": "沿丝捋到底，恢复齐平。",
+          "sha256": "a177cf0470fde1e823c7a3782417f732832de5e83495331fd0a8a29b3c9e5ae0"
+        },
+        {
+          "frame": 64,
+          "pose": "退成双人景，左下薇斯纳捧饼噘嘴，右上达妮卡指尖顺着被风吹弯的流苏滑动。",
+          "file": "inputs/keys/v003/S20-82.png",
+          "sha256": "714fe588c58689cb6187f5273b98ca615377b6576c1298b8b54fb3f4bb6488f9"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "f403725bda8738e5fd4e4690517534964e433a3c15aa494e8482034666d50e36"
+}

@@ -1,0 +1,125 @@
+{
+  "left": {
+    "source": "results/S18/v002/take.mp4",
+    "sha256": "c9c87d576d0028571b956ba35809282d58a01672f628a382864cd6b1d97dd9bf",
+    "use": [
+      0,
+      40
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      40
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "两人挤在左椅，右椅空置。",
+        "heard": "原片有旋律，试演起水声。"
+      },
+      {
+        "frame": 6,
+        "seen": "达妮卡前移，持杯手前端透成背景色。",
+        "heard": "试演传来短擦声。"
+      },
+      {
+        "frame": 18,
+        "seen": "两人已分开，右膝弯曲，右椅未到。",
+        "heard": "试演有水声。"
+      },
+      {
+        "frame": 26,
+        "seen": "茶杯还在，折椅叉架与双脚重叠成虚边。",
+        "heard": "试演出现短促碰声。"
+      },
+      {
+        "frame": 34,
+        "seen": "双脚放稳，两人各占一椅，薇斯纳望左。",
+        "heard": "原片有钝响，试演回到水声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.386,
+      "peaks": [
+        {
+          "frame": 18,
+          "delta": 6.109
+        },
+        {
+          "frame": 26,
+          "delta": 5.655
+        },
+        {
+          "frame": 4,
+          "delta": 4.759
+        },
+        {
+          "frame": 14,
+          "delta": 4.618
+        },
+        {
+          "frame": 22,
+          "delta": 4.602
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S18/v003/take.mp4",
+    "sha256": "364a1299c25f2fc1a681ce318bd0454f14e30f40400331144392253a9855abe2",
+    "use": [
+      0,
+      40
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      40
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 2.751,
+      "peaks": [
+        {
+          "frame": 13,
+          "delta": 12.828
+        },
+        {
+          "frame": 9,
+          "delta": 12.519
+        },
+        {
+          "frame": 17,
+          "delta": 10.408
+        },
+        {
+          "frame": 3,
+          "delta": 9.837
+        },
+        {
+          "frame": 21,
+          "delta": 9.797
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 40,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "6cbb3913229c747ea6b08a042558b521a04c2ac838c48743d59971e3a3e6a99d"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

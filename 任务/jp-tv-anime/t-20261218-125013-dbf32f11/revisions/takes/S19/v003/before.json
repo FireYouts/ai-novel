@@ -1,0 +1,106 @@
+{
+  "id": "S19",
+  "storyboard_id": "SHOT-EP001-019",
+  "purpose": "让薇斯纳一见雪狐就飞走，借尾毛的形状跳到正午。",
+  "layout": "沿岸低位广角全景，狐在近处，椅子在右后方。",
+  "camera": "跟雪狐向左短移，尾巴掠过镜头时切走。",
+  "action": "雪狐贴近镜头向左窜开，薇斯纳薄翼一振离椅追远。狐尾末梢最后扫过左三分线，白毛铺满前景。",
+  "assets": [
+    "人物·雪狐",
+    "人物·薇斯纳",
+    "道具·小抄网",
+    "道具·折椅与小桌",
+    "地点·湖畔钓台"
+  ],
+  "start": "两人各坐一椅，达妮卡仍端着茶，薇斯纳已转头望向画左。 → 切至 画左雪狐贴着台边探出半身，右后方薇斯纳已俯身蓄力。",
+  "end": "白尾尖在左三分线向上翘，画面被白毛遮满。 → 切至 正午白流苏接住狐尾的弧度，一只黑手套捏住翘尖。",
+  "use": [
+    0,
+    35
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Grass brushes, wingbeats recede and fur swishes past. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "沿岸低位广角全景，狐在近处，椅子在右后方。",
+      "file": "inputs/art/v002/bg-pier.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-tackle.png",
+      "use": "核对小抄网（网圈尺度与腰扣）、折椅与小桌（椅面与木框位置）。",
+      "files_by_asset": {
+        "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+        "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/prop-creatures.png",
+      "use": "核对雪狐（白尾弧度）、薇斯纳（金发分束与白手套）。",
+      "files_by_asset": {
+        "人物·雪狐": "inputs/art/v002/prop-creatures.png",
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-pier.png",
+      "use": "核对湖畔钓台（板缝与台沿）。",
+      "files_by_asset": {
+        "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+      }
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180019,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low wide view along the bank. Track left briefly with a white fox darting past the lens. The blonde beats her wings and leaves the chair in pursuit. White fur sweeps across the left third to fill the foreground.",
+  "sound_note": "草叶刷响，翼声迅速远去，尾毛一擦衔接丝线声。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 贴岸低角度，画左近处雪狐压低前爪，白尾弯到右上；后方薇斯纳从折椅前倾，薄翼半开，左腰小网贴身。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    724,
+    759
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S19.mp4",
+    "method": "分层动作预演 · 沿岸低位广角全景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "近处雪狐低身预备向左蹿，白尾上扬。薇斯纳从原折椅前倾，双掌压椅边、翼展开一半。"
+    },
+    {
+      "frame": 10,
+      "pose": "雪狐前扑出画，薇斯纳收膝抬翼、松开椅沿。"
+    },
+    {
+      "frame": 20,
+      "pose": "飞离座位朝画左追去，白尾巴从左下擦来。"
+    },
+    {
+      "frame": 33,
+      "pose": "白色尾毛近贴镜面，仅余边角的蓝天。"
+    }
+  ],
+  "first": "inputs/keys/v003/S19-00d.png",
+  "guides": [
+    {
+      "frame": 10,
+      "file": "inputs/keys/v004/S19-10.png"
+    },
+    {
+      "frame": 20,
+      "file": "inputs/keys/v004/S19-20.png"
+    },
+    {
+      "frame": 33,
+      "file": "inputs/keys/v004/S19-33.png"
+    }
+  ],
+  "key_review": "前景雪狐朝左蹬板，薇斯纳收腿张翼，网仍挂腰间。身体腾空时白手在身后，空椅位置清楚。"
+}
