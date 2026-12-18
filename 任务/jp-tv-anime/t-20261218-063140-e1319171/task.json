@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "id": "t-20261218-063140-e1319171",
-  "title": "薇丝娜和达尼卡｜双人动画短片",
+  "title": "薇斯纳和达妮卡｜双人动画短片",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T06:31:40+00:00",
-  "updated_at": "2026-12-18T06:42:25+00:00",
+  "updated_at": "2026-12-18T07:24:59+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
       "status": "completed",
       "output": "brief.md",
-      "updated_at": "2026-12-18T06:32:33+00:00"
+      "updated_at": "2026-12-18T07:24:58+00:00",
+      "note": "按作者要求沿用原任务，升级到 V3.11，旧版档案保存在 revisions/plan/v001。"
     },
     "story": {
       "status": "completed",
-      "updated_at": "2026-12-18T06:42:25+00:00",
-      "output": "revisions/plan/v001/正文.md",
-      "note": "《差一点点》小说初稿。回读已核对两行靴印的方向、月牙缺口、两次调整步幅与薇斯纳的回应。未进入短剧本。"
+      "updated_at": "2026-12-18T07:24:59+00:00",
+      "output": "revisions/plan/v002/正文.md",
+      "note": "按项目内 story-short-write 重写《请勿与司机交谈》。经原作核对、逐人复核和精修，一节 476 字。下一步为改编短剧本，本轮未执行。"
     },
     "script": {
       "status": "pending"
