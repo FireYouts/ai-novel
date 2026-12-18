@@ -1,0 +1,34 @@
+{
+  "sid": "S30",
+  "parent": "v001",
+  "change": "把挡路的柜面按可开启的矮门处理，补两人跨门和进店后空街。",
+  "keep": "两店位置、左青右红帘、鱼招牌和街道透视不变。",
+  "shots": [
+    {
+      "id": "S30",
+      "keys_ok": true,
+      "key_review": "F28 两道矮门已打开，帘子盖住背影上部，左白靴和右红跟黑鞋各落在门口。F44 人走进阴影，矮门仍开放，短青帘长红帘各归原位。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "薇斯纳向左转进青帘店，达妮卡朝右侧红帘迈步。",
+          "file": "inputs/keys/v003/S30-00.png",
+          "sha256": "7ecce25b91330f2956e41487a710bc06a54d5b171818135ef2cce5082f63bc2f"
+        },
+        {
+          "frame": 28,
+          "pose": "两人各迈进一家店，矮门推开，短青帘遮住金发，长红帘掠过青发。",
+          "file": "inputs/keys/v004/S30-28.png",
+          "sha256": "a88db2da27bd5066c7d035fa6e4f5df9ea3ab73f9bd0c4459ba9975eb5dde394"
+        },
+        {
+          "frame": 44,
+          "pose": "两人都进了店，门帘落回，街道无人。",
+          "file": "inputs/keys/v004/S30-44.png",
+          "sha256": "618e079e3bf53f816c44e1df1d6e299f0e03600b82f862832474054c052f1ac1"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "75f14b18f2bd46c6090d4bba14ec7a919da9dcc6c621a6a9b44e3b10d021169a"
+}

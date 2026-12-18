@@ -1,0 +1,34 @@
+{
+  "sid": "S31",
+  "parent": "v001",
+  "change": "补双手提鱼离柜、签角随惯性上摆后停稳。",
+  "keep": "左右手的颜色、鱼头相向、尾签、柜沿和分屏线不变。",
+  "shots": [
+    {
+      "id": "S31",
+      "keys_ok": true,
+      "key_review": "新增两幅的左右各有一条鱼，四指扣鱼背，拇指藏在鱼后，黑手套连着右侧花袖。F16 鱼腹离开柜面，水滴落下，两张签向上斜。F32 双鱼对齐，黄签落回尾鳍。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "两家鱼铺同拍，白手套和右黑手套分别扣住一尾鲈鱼。",
+          "file": "inputs/keys/v003/S31-00.png",
+          "sha256": "6f19e160dba867241fa13b3bac74ef0c672f7fdd01791bfcdac4eaf5b5800fe7"
+        },
+        {
+          "frame": 16,
+          "pose": "两手各抓着一尾鲈鱼提离柜面，水滴落下，两张尾签微斜。",
+          "file": "inputs/keys/v004/S31-16.png",
+          "sha256": "c38b9951eb59d627619963fe63c9006202cf0cefe8e90a4ba21dedb15d9c908d"
+        },
+        {
+          "frame": 32,
+          "pose": "双鱼悬空、头对头，尾签放平，保持一拍。",
+          "file": "inputs/keys/v004/S31-32.png",
+          "sha256": "1d2bc28cd9c35b4c340c462174fa6d206b2ea05183edeeb33417a352ed4cec23"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "dcf467995569e441e634e03bea2afb2fb5bec4a1aab3cd57a340d014ef379bbf"
+}

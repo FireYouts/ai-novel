@@ -1,0 +1,150 @@
+{
+  "source": "results/S31/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "dcf467995569e441e634e03bea2afb2fb5bec4a1aab3cd57a340d014ef379bbf"
+  },
+  "use": [
+    0,
+    38
+  ],
+  "review": "results/S31/v001/review.json",
+  "basis": "results/S31/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S31",
+    "storyboard_id": "SHOT-EP001-031",
+    "purpose": "揭开两个人瞒着对方做了同一件事，接回湖底那一双。",
+    "layout": "左右等宽分屏，柜台高度正面近景，两只手和鱼尾都在焦内。",
+    "camera": "双侧同时小幅上摇，停在与片头双鱼相同的位置。",
+    "action": "两手同时将鱼提离柜面，两张尾签随惯性摆起。两侧鱼身对齐，停半拍切回湖底。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "人物·鲈鱼",
+      "道具·鱼尾价签",
+      "地点·岸街鱼铺"
+    ],
+    "start": "两扇门帘落回，正中间空了。 → 切至 两间铺子各有一条贴价签的鲈鱼。左屏白手套、右屏达妮卡右手黑手套各握住一条。",
+    "end": "两条带签鲈鱼并排，左右间距和大小对准开场双鱼。 → 切至 薇斯纳在左，蓝结下挂着第一条鲈鱼。达妮卡在右，右手托着第二条，左拳扣在胸前。",
+    "use": [
+      0,
+      38
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Two wet lifts together, paper tapping fins, a muffled underwater sound at the cut. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "左右等宽分屏，柜台高度正面近景，两只手和鱼尾都在焦内。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-catch.png",
+        "use": "核对鱼尾价签（浅黄纸边与粘合状态）。",
+        "files_by_asset": {
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（白手套）、达妮卡（右手黑手套）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-shops.png",
+        "use": "核对岸街鱼铺（店面与柜沿）。",
+        "files_by_asset": {
+          "地点·岸街鱼铺": "inputs/art/v002/bg-shops.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180031,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Equal split screen, aligned counters in frontal close view. The white glove left and black right glove right each lift a bass. Tilt both halves up together. Tags swing with inertia. Match the two fish to their earlier spacing and pause.",
+    "sound_note": "两声湿响叠在一起，价签轻拍鱼尾，水下闷响从切点接进来。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 左右等分，两个鱼铺柜面高度齐平。左格薇斯纳白手套、右格达妮卡右手黑手套各握一条鲈鱼，鱼身仍贴柜，尾端两张小价签各自清楚，左侧夕光勾亮鳞片。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1378,
+      1416
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S31.mp4",
+      "method": "分层动作预演 · 左右等宽分屏 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两家鱼铺同拍，白手套和右黑手套分别扣住一尾鲈鱼。"
+      }
+    ],
+    "first": "inputs/keys/v003/S31-00.png",
+    "key_review": "柜沿与两条鱼的腹线对齐，尾鳍各贴一张浅黄签。右格黑底红钉腕从上方入画，手背向外，四指顺着鱼背弧度扣下，拇指藏在鱼后。两尾鱼尚未离开柜面。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.084,
+    "peaks": [
+      {
+        "frame": 34,
+        "delta": 3.916
+      },
+      {
+        "frame": 17,
+        "delta": 3.745
+      },
+      {
+        "frame": 18,
+        "delta": 3.252
+      },
+      {
+        "frame": 35,
+        "delta": 2.451
+      },
+      {
+        "frame": 1,
+        "delta": 2.416
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sid": "S28",
+  "parent": "v001",
+  "change": "补松肩时低头说话、收声抬眼两姿。",
+  "keep": "原机位、靠背、夕照和黑手套的左右关系不变。",
+  "shots": [
+    {
+      "id": "S28",
+      "keys_ok": true,
+      "key_review": "F22 视线向下，嘴张开，原位左手的指尖顺右臂滑到下缘。F44 双手均出画，肩头褶边完整，视线回向画左。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "达妮卡转眼向左，左手尚未松开右肩。",
+          "file": "inputs/keys/v003/S28-00.png",
+          "sha256": "63afb70dd8deb8af9b083ab8ed6ad2511cea1b0a499a80ab3912bbcf522fe544"
+        },
+        {
+          "frame": 22,
+          "pose": "达妮卡低头开口，左手沿右上臂滑落。",
+          "file": "inputs/keys/v004/S28-22.png",
+          "sha256": "5ec8a47030c676e9a7530cc8f519d8d7b9e5941fa7cf8777e48708a830e2d889"
+        },
+        {
+          "frame": 44,
+          "pose": "达妮卡手已放下，抬眼看薇斯纳，收住尾音。",
+          "file": "inputs/keys/v004/S28-44.png",
+          "sha256": "39055b3bc2907054c67f177832407ba2bfd48be513da6cf4a2613c2358940d4f"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "0ae8bfbb6e4523d8bff105ad37d0b497e3ec4f05901297325410b5c58e19f089"
+}

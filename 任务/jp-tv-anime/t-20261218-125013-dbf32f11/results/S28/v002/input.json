@@ -1,0 +1,110 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S28",
+    "storyboard_id": "SHOT-EP001-028",
+    "purpose": "达妮卡先顾及她的等待，两人都在替对方惋惜。",
+    "layout": "近景，达妮卡四分之三侧脸，视线朝画左，眼高。",
+    "camera": "固定。",
+    "action": "达妮卡松开压着肩头的指尖，朝下看了一眼竿尖，说到一天时把目光还给画左。",
+    "assets": [
+      "人物·达妮卡"
+    ],
+    "start": "薇斯纳认真看着达妮卡，达妮卡按肩的手停住。 → 切至 黑手套停在达妮卡右肩，脸偏向左边的薇斯纳。",
+    "end": "达妮卡看着薇斯纳，手从肩上落下。 → 切至 薇斯纳仍望着达妮卡，唇刚分开。",
+    "use": [
+      0,
+      60
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Gentle water remains in the pause. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "近景，达妮卡四分之三侧脸，视线朝画左，眼高。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "use": "达妮卡松开压着肩头的指尖，朝下看了一眼竿尖，说到一天时把目光还给画左。",
+        "file": "inputs/art/v002/lead-warm3.png"
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（右肩、手指与视线）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "左手按本人右肩。"
+      }
+    },
+    "frames": 73,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180028,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level three-quarter close-up facing left. The teal-haired woman releases the pressure on her right shoulder, glances down at the rod tip as she replies, then returns her gaze left before finishing.",
+    "sound_note": "达妮卡：可你都等了一天了。句尾放轻，留湖水声。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。75mm 眼平近景，达妮卡脸在右半，朝画左看，黑手套压着靠画心的右肩，夕光从左侧勾出深青发边。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1234,
+      1294
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S28.mp4",
+      "method": "分层动作预演 · 近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "达妮卡转眼向左，左手尚未松开右肩。"
+      },
+      {
+        "frame": 22,
+        "pose": "达妮卡低头开口，左手沿右上臂滑落。"
+      },
+      {
+        "frame": 44,
+        "pose": "达妮卡手已放下，抬眼看薇斯纳，收住尾音。"
+      }
+    ],
+    "first": "inputs/keys/v003/S28-00.png",
+    "guides": [
+      {
+        "frame": 22,
+        "file": "inputs/keys/v004/S28-22.png"
+      },
+      {
+        "frame": 44,
+        "file": "inputs/keys/v004/S28-44.png"
+      }
+    ],
+    "key_review": "F22 视线向下，嘴张开，原位左手的指尖顺右臂滑到下缘。F44 双手均出画，肩头褶边完整，视线回向画左。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level three-quarter close-up facing left. The teal-haired woman releases the pressure on her right shoulder, glances down at the rod tip as she replies, then returns her gaze left before finishing.\noverall_soundscape: Gentle water remains in the pause. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/keys/v003/S28-00.png": "63afb70dd8deb8af9b083ab8ed6ad2511cea1b0a499a80ab3912bbcf522fe544",
+    "inputs/keys/v004/S28-22.png": "5ec8a47030c676e9a7530cc8f519d8d7b9e5941fa7cf8777e48708a830e2d889",
+    "inputs/keys/v004/S28-44.png": "39055b3bc2907054c67f177832407ba2bfd48be513da6cf4a2613c2358940d4f"
+  }
+}

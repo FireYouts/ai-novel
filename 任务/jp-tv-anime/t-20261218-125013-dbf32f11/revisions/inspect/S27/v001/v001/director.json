@@ -1,0 +1,154 @@
+{
+  "source": "results/S27/v001/take.mp4",
+  "media": {
+    "frames": 90,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "317df2af2defaf9f90c4922bcd82d2a451b78d86651b3f42c6ec941c5450edfd"
+  },
+  "use": [
+    0,
+    74
+  ],
+  "review": "results/S27/v001/review.json",
+  "basis": "results/S27/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S27",
+    "storyboard_id": "SHOT-EP001-027",
+    "purpose": "让她先看见对方疼，才肯把自己没打完的哈欠咽回去。",
+    "layout": "双人中近景，湖侧眼高正拍，达妮卡右肩在两人之间。",
+    "camera": "固定。",
+    "action": "达妮卡偏头向左，正撞上薇斯纳的视线。薇斯纳目光落在她揉肩的手上，合嘴忍住哈欠，再抬眼提议收竿。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖畔钓台",
+      "道具·折椅与小桌",
+      "道具·双竿钓组"
+    ],
+    "start": "松针离开，漂尖依然平齐。 → 切至 两人各坐一椅。画右达妮卡用左手揉右肩，画左薇斯纳嘴张到一半。",
+    "end": "薇斯纳认真看着达妮卡，达妮卡按肩的手停住。 → 切至 黑手套停在达妮卡右肩，脸偏向左边的薇斯纳。",
+    "use": [
+      0,
+      74
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A half breath cuts short, a brief pause over lake ambience. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人中近景，湖侧眼高正拍，达妮卡右肩在两人之间。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对折椅与小桌（椅面与木框位置）、双竿钓组（蓝金归属与线位）。",
+        "files_by_asset": {
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "左手按本人右肩。"
+      }
+    },
+    "frames": 90,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180027,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Eye-level frontal two-shot from the lake. The teal-haired woman turns left while massaging her own right shoulder with her left hand. Their eyes meet. The blonde looks down at the glove, stifles a yawn, looks up and gently makes a suggestion. The glove stops.",
+    "sound_note": "半声吸气截住，短停。薇斯纳：又疼啦？收竿吧。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 正面双人，左侧薇斯纳眼角湿亮，嘴半张。右侧达妮卡左手黑手套搭在靠薇斯纳的右肩。两竿静卧前景，画左斜阳透过金发。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1160,
+      1234
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S27.mp4",
+      "method": "分层动作预演 · 双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳打哈欠，达妮卡左手按住右肩，尚未抬眼。"
+      }
+    ],
+    "first": "inputs/keys/v003/S27-00b.png",
+    "key_review": "换成稍宽的一版后，宽银幕裁幅内能同时看见两支静竿、金蓝两结、白手套掩嘴与黑手套搭肩。达妮卡画右的左前臂斜过胸口，四指覆在靠薇斯纳一侧的右肩，右手藏在桌后。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.01,
+    "peaks": [
+      {
+        "frame": 68,
+        "delta": 4.759
+      },
+      {
+        "frame": 17,
+        "delta": 4.757
+      },
+      {
+        "frame": 51,
+        "delta": 4.748
+      },
+      {
+        "frame": 34,
+        "delta": 4.718
+      },
+      {
+        "frame": 52,
+        "delta": 3.79
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

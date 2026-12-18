@@ -1,0 +1,109 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S26",
+    "storyboard_id": "SHOT-EP001-026",
+    "purpose": "用彻底静止的两只浮漂交代整天没鱼咬钩。",
+    "layout": "水面近景，同清晨落钩位斜俯，漂尖对齐上镜鞋尖。",
+    "camera": "固定。",
+    "action": "一枚松针从两漂中间漂过，浮漂纹丝不动。",
+    "assets": [
+      "道具·双竿钓组",
+      "地点·湖面"
+    ],
+    "start": "两只鞋尖一左一右并立在画面中段。 → 切至 画面中段两只浮漂与鞋尖同位，湖面已映出松林长影。",
+    "end": "松针离开，漂尖依然平齐。 → 切至 两人各坐一椅。画右达妮卡用左手揉右肩，画左薇斯纳嘴张到一半。",
+    "use": [
+      0,
+      44
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Quiet lapping and one distant evening bird. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "水面近景，同清晨落钩位斜俯，漂尖对齐上镜鞋尖。",
+        "file": "inputs/art/v002/bg-lake.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（两漂间距）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180026,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked oblique close-up on the lake. Two upright float tips match the previous boot tips. One pine needle drifts between them and past the dark pine reflection. Neither float moves.",
+    "sound_note": "湖水细响，隔岸传来一声暮鸟。",
+    "overlay": "下午五点",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。85mm 斜俯湖面，两个竖直漂尖分列画中，一条细松针在上缘，画左斜阳照出两道亮边，松林倒影压暗右侧。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1116,
+      1160
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S26.mp4",
+      "method": "分层动作预演 · 水面近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "斜俯湖面，两漂竖直，松针刚进入上方空隙。"
+      },
+      {
+        "frame": 21,
+        "pose": "松针从两只浮漂正中间经过，两漂水线平齐。"
+      },
+      {
+        "frame": 42,
+        "pose": "松针漂到近处，两只浮漂仍然直立。"
+      }
+    ],
+    "first": "inputs/keys/v003/S26-00.png",
+    "guides": [
+      {
+        "frame": 21,
+        "file": "inputs/keys/v004/S26-21.png"
+      },
+      {
+        "frame": 42,
+        "file": "inputs/keys/v004/S26-42.png"
+      }
+    ],
+    "key_review": "新增两幅的漂顶、入水点和倒影均在同处，F21 松针处在两漂间的水面，F42 已漂到倒影下方。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked oblique close-up on the lake. Two upright float tips match the previous boot tips. One pine needle drifts between them and past the dark pine reflection. Neither float moves.\noverall_soundscape: Quiet lapping and one distant evening bird. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S26-00.png": "ce02f49b97f748624fd1cffff1164e8e7fe4bd350c301ec20f7110c4c8d3a3bf",
+    "inputs/keys/v004/S26-21.png": "4ca74747ba66e35801e06d0712221dd106243b33d7e7a4050b19c37187aebc58",
+    "inputs/keys/v004/S26-42.png": "122efb6f2ecfe638d7442e5664fd5d53942595cb6ca306178f508f1ce01ebb52"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "left": {
+    "source": "results/S27/v002/take.mp4",
+    "sha256": "b1e74a9a672e627f4611d9b8dbb2128e2862f4f00879335dc3196bd5ccee7ad4",
+    "use": [
+      0,
+      74
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      74
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 4,
+        "seen": "白手放下，合嘴",
+        "heard": "吸气尚未开始"
+      },
+      {
+        "frame": 13,
+        "seen": "看向达妮卡",
+        "heard": "吸气"
+      },
+      {
+        "frame": 26,
+        "seen": "张口",
+        "heard": "又疼啦"
+      },
+      {
+        "frame": 47,
+        "seen": "嘴仍大开",
+        "heard": "停顿无人说话"
+      },
+      {
+        "frame": 58,
+        "seen": "再张口",
+        "heard": "收竿吧"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.042,
+      "peaks": [
+        {
+          "frame": 17,
+          "delta": 4.648
+        },
+        {
+          "frame": 68,
+          "delta": 4.64
+        },
+        {
+          "frame": 51,
+          "delta": 4.615
+        },
+        {
+          "frame": 34,
+          "delta": 4.431
+        },
+        {
+          "frame": 69,
+          "delta": 3.154
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S27/v003/take.mp4",
+    "sha256": "fa8096e3410d9a149fa42eae56d19cac9539660ab557428d0418f20be536c0e6",
+    "use": [
+      0,
+      74
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      74
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.068,
+      "peaks": [
+        {
+          "frame": 29,
+          "delta": 9.904
+        },
+        {
+          "frame": 25,
+          "delta": 8.44
+        },
+        {
+          "frame": 36,
+          "delta": 8.383
+        },
+        {
+          "frame": 53,
+          "delta": 8.321
+        },
+        {
+          "frame": 10,
+          "delta": 5.558
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 74,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "50928fa464d0f259eb84d4c9de0a9a9060962d1f353bea42d863e5dda7ff57b3"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

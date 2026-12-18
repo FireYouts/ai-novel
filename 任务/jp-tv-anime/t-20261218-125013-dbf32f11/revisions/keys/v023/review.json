@@ -1,0 +1,34 @@
+{
+  "sid": "S26",
+  "parent": "v001",
+  "change": "补松针过两漂中间和向前景漂走的姿势。",
+  "keep": "双漂全程直立且红白水线高度固定，保留斜阳与松影。",
+  "shots": [
+    {
+      "id": "S26",
+      "keys_ok": true,
+      "key_review": "新增两幅的漂顶、入水点和倒影均在同处，F21 松针处在两漂间的水面，F42 已漂到倒影下方。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "斜俯湖面，两漂竖直，松针刚进入上方空隙。",
+          "file": "inputs/keys/v003/S26-00.png",
+          "sha256": "ce02f49b97f748624fd1cffff1164e8e7fe4bd350c301ec20f7110c4c8d3a3bf"
+        },
+        {
+          "frame": 21,
+          "pose": "松针从两只浮漂正中间经过，两漂水线平齐。",
+          "file": "inputs/keys/v004/S26-21.png",
+          "sha256": "4ca74747ba66e35801e06d0712221dd106243b33d7e7a4050b19c37187aebc58"
+        },
+        {
+          "frame": 42,
+          "pose": "松针漂到近处，两只浮漂仍然直立。",
+          "file": "inputs/keys/v004/S26-42.png",
+          "sha256": "122efb6f2ecfe638d7442e5664fd5d53942595cb6ca306178f508f1ce01ebb52"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "1c1230f8751d764a60e5eb7a3e80c359cadee56ed95892bfb1b0a7d1a31552bf"
+}

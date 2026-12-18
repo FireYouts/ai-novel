@@ -1,0 +1,104 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S30",
+    "storyboard_id": "SHOT-EP001-030",
+    "purpose": "拉开两人的距离，让观众先以为她们各自回去了。",
+    "layout": "沿岸远景，略高正拍，东西两间鱼铺的门各占宽画幅一端。",
+    "camera": "固定。",
+    "action": "两人同时跨进各自那家店，左右门帘向内掀开，分别遮住背影。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·岸街鱼铺",
+      "道具·小抄网"
+    ],
+    "start": "薇斯纳看向画右，话音悬住。 → 切至 跳至岸街，薇斯纳在左向西，达妮卡在右向东，背向彼此，各离门槛两步。",
+    "end": "两扇门帘落回，正中间空了。 → 切至 两间铺子各有一条贴价签的鲈鱼。左屏白手套、右屏达妮卡右手黑手套各握住一条。",
+    "use": [
+      0,
+      48
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Footsteps separate in stereo and two curtains flap in succession. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "沿岸远景，略高正拍，东西两间鱼铺的门各占宽画幅一端。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-shops.png",
+        "use": "核对岸街鱼铺（店面与柜沿）。",
+        "files_by_asset": {
+          "地点·岸街鱼铺": "inputs/art/v002/bg-shops.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180030,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed high wide view of opposite shops. The blonde heads left and the teal-haired woman right. Both step into their separate shops together. The short blue-green and long red curtains fall back behind them, leaving the street empty.",
+    "sound_note": "左右脚步逐渐分开，两扇门帘先后扑响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 略高广角，岸街中段留空，左端鱼铺门帘短、右端门帘长。薇斯纳面向画左，左腰小网贴身；达妮卡面向画右。落日从左拉长两人的影子。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1330,
+      1378
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S30.mp4",
+      "method": "分层动作预演 · 沿岸远景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳向左转进青帘店，达妮卡朝右侧红帘迈步。"
+      }
+    ],
+    "first": "inputs/keys/v003/S30-00.png",
+    "key_review": "短青帘在左、长红帘在右，两人分头向店门走，中间留出完整街面。小网垂在薇斯纳腰后，达妮卡背向镜头，右黑手套在画右侧随步下垂，双手均空。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed high wide view of opposite shops. The blonde heads left and the teal-haired woman right. Both step into their separate shops together. The short blue-green and long red curtains fall back behind them, leaving the street empty.\noverall_soundscape: Footsteps separate in stereo and two curtains flap in succession. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-shops.png": "e6fa069c1dcbc5aa0cd4793b9b77e8819fc03bd844ea00b026ee4a3ef74a31d1",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S30-00.png": "7ecce25b91330f2956e41487a710bc06a54d5b171818135ef2cce5082f63bc2f"
+  }
+}

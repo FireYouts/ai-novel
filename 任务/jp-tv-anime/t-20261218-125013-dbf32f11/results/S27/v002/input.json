@@ -1,0 +1,147 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S27",
+    "storyboard_id": "SHOT-EP001-027",
+    "purpose": "让她先看见对方疼，才肯把自己没打完的哈欠咽回去。",
+    "layout": "双人中近景，湖侧眼高正拍，达妮卡右肩在两人之间。",
+    "camera": "固定。",
+    "action": "达妮卡偏头向左，正撞上薇斯纳的视线。薇斯纳目光落在她揉肩的手上，合嘴忍住哈欠，再抬眼提议收竿。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖畔钓台",
+      "道具·折椅与小桌",
+      "道具·双竿钓组"
+    ],
+    "start": "松针离开，漂尖依然平齐。 → 切至 两人各坐一椅。画右达妮卡用左手揉右肩，画左薇斯纳嘴张到一半。",
+    "end": "薇斯纳认真看着达妮卡，达妮卡按肩的手停住。 → 切至 黑手套停在达妮卡右肩，脸偏向左边的薇斯纳。",
+    "use": [
+      0,
+      74
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A half breath cuts short, a brief pause over lake ambience. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人中近景，湖侧眼高正拍，达妮卡右肩在两人之间。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对折椅与小桌（椅面与木框位置）、双竿钓组（蓝金归属与线位）。",
+        "files_by_asset": {
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "左手按本人右肩。"
+      }
+    },
+    "frames": 90,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180027,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Eye-level frontal two-shot from the lake. The teal-haired woman turns left while massaging her own right shoulder with her left hand. Their eyes meet. The blonde looks down at the glove, stifles a yawn, looks up and gently makes a suggestion. The glove stops.",
+    "sound_note": "半声吸气截住，短停。薇斯纳：又疼啦？收竿吧。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 正面双人，左侧薇斯纳眼角湿亮，嘴半张。右侧达妮卡左手黑手套搭在靠薇斯纳的右肩。两竿静卧前景，画左斜阳透过金发。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1160,
+      1234
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S27.mp4",
+      "method": "分层动作预演 · 双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳打哈欠，达妮卡左手按住右肩，尚未抬眼。"
+      },
+      {
+        "frame": 24,
+        "pose": "薇斯纳放下白手套，朝右开口问，达妮卡侧脸回应她的视线。"
+      },
+      {
+        "frame": 43,
+        "pose": "两人睁着眼对视，薇斯纳暂时合嘴。"
+      },
+      {
+        "frame": 59,
+        "pose": "薇斯纳重新开口劝收竿。"
+      },
+      {
+        "frame": 70,
+        "pose": "话音落下，薇斯纳望着达妮卡等回答。"
+      }
+    ],
+    "first": "inputs/keys/v003/S27-00b.png",
+    "guides": [
+      {
+        "frame": 24,
+        "file": "inputs/keys/v004/S27-24.png"
+      },
+      {
+        "frame": 43,
+        "file": "inputs/keys/v004/S27-43.png"
+      },
+      {
+        "frame": 59,
+        "file": "inputs/keys/v004/S27-24.png"
+      },
+      {
+        "frame": 70,
+        "file": "inputs/keys/v004/S27-43.png"
+      }
+    ],
+    "key_review": "薇斯纳白手已落进桌后，眼睛抬向达妮卡。达妮卡转脸向左，左手四指仍沿右肩压住花袖。F24、59 开口，F43、70 收口，视线仍接住。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Eye-level frontal two-shot from the lake. The teal-haired woman turns left while massaging her own right shoulder with her left hand. Their eyes meet. The blonde looks down at the glove, stifles a yawn, looks up and gently makes a suggestion. The glove stops.\noverall_soundscape: A half breath cuts short, a brief pause over lake ambience. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S27-00b.png": "5f4284023c98f0ddf8eb850e32ba7b26ba244d19a785f6258e08b8081ae1c60f",
+    "inputs/keys/v004/S27-24.png": "9f6365062a8a1a0883f65dc48a02a075defa264983400260543f22b56b9af991",
+    "inputs/keys/v004/S27-43.png": "da5bb9af18d6ed83ea1431ff0b090d2872bf77d5b1a7c274cc66d3756c9ed6bc"
+  }
+}

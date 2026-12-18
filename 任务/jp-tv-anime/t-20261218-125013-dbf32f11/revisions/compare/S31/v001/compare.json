@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S31/v001/take.mp4",
+    "sha256": "dcf467995569e441e634e03bea2afb2fb5bec4a1aab3cd57a340d014ef379bbf",
+    "use": [
+      0,
+      38
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      38
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "两鱼相向贴在柜面，尾签平放。",
+        "heard": "试映轻底声。"
+      },
+      {
+        "frame": 10,
+        "seen": "两手仍压在鱼身上，腹下没有空隙。",
+        "heard": "试映第一下短响。"
+      },
+      {
+        "frame": 14,
+        "seen": "鱼仍贴台，尾签未摆。",
+        "heard": "试映第二下短响。"
+      },
+      {
+        "frame": 37,
+        "seen": "两条鱼都留在原处。",
+        "heard": "试映声音淡出。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.084,
+      "peaks": [
+        {
+          "frame": 34,
+          "delta": 3.916
+        },
+        {
+          "frame": 17,
+          "delta": 3.745
+        },
+        {
+          "frame": 18,
+          "delta": 3.252
+        },
+        {
+          "frame": 35,
+          "delta": 2.451
+        },
+        {
+          "frame": 1,
+          "delta": 2.416
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S31/v002/take.mp4",
+    "sha256": "291bcbbb4f1532b0b3dfd13ac38c3faa479948e9803e228c7ea7da96815ae8ab",
+    "use": [
+      0,
+      38
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      38
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 2.604,
+      "peaks": [
+        {
+          "frame": 16,
+          "delta": 19.553
+        },
+        {
+          "frame": 14,
+          "delta": 18.882
+        },
+        {
+          "frame": 12,
+          "delta": 11.053
+        },
+        {
+          "frame": 18,
+          "delta": 4.899
+        },
+        {
+          "frame": 17,
+          "delta": 4.854
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 38,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "bdcfe44667d12719523a0109ba0424e645a463be5fcb7102cf47c2901e08e7de"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

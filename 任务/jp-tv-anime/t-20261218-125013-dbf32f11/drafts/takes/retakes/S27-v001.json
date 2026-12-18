@@ -1,0 +1,46 @@
+{
+  "sid": "S27",
+  "parent": "v001",
+  "change": "补薇斯纳放下手向达妮卡说话，两句之间停一拍，末尾两人相视。",
+  "keep": "达妮卡左手搭住右肩，保留桌前金蓝两结、杆架和夕阳。",
+  "shots": [
+    {
+      "id": "S27",
+      "keys_ok": true,
+      "key_review": "薇斯纳白手已落进桌后，眼睛抬向达妮卡。达妮卡转脸向左，左手四指仍沿右肩压住花袖。F24、59 开口，F43、70 收口，视线仍接住。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "薇斯纳打哈欠，达妮卡左手按住右肩，尚未抬眼。",
+          "file": "inputs/keys/v003/S27-00b.png",
+          "sha256": "5f4284023c98f0ddf8eb850e32ba7b26ba244d19a785f6258e08b8081ae1c60f"
+        },
+        {
+          "frame": 24,
+          "pose": "薇斯纳放下白手套，朝右开口问，达妮卡侧脸回应她的视线。",
+          "file": "inputs/keys/v004/S27-24.png",
+          "sha256": "9f6365062a8a1a0883f65dc48a02a075defa264983400260543f22b56b9af991"
+        },
+        {
+          "frame": 43,
+          "pose": "两人睁着眼对视，薇斯纳暂时合嘴。",
+          "file": "inputs/keys/v004/S27-43.png",
+          "sha256": "da5bb9af18d6ed83ea1431ff0b090d2872bf77d5b1a7c274cc66d3756c9ed6bc"
+        },
+        {
+          "frame": 59,
+          "pose": "薇斯纳重新开口劝收竿。",
+          "file": "inputs/keys/v004/S27-24.png",
+          "sha256": "9f6365062a8a1a0883f65dc48a02a075defa264983400260543f22b56b9af991"
+        },
+        {
+          "frame": 70,
+          "pose": "话音落下，薇斯纳望着达妮卡等回答。",
+          "file": "inputs/keys/v004/S27-43.png",
+          "sha256": "da5bb9af18d6ed83ea1431ff0b090d2872bf77d5b1a7c274cc66d3756c9ed6bc"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "317df2af2defaf9f90c4922bcd82d2a451b78d86651b3f42c6ec941c5450edfd"
+}

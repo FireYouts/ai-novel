@@ -1,0 +1,148 @@
+{
+  "source": "results/S30/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "75f14b18f2bd46c6090d4bba14ec7a919da9dcc6c621a6a9b44e3b10d021169a"
+  },
+  "use": [
+    0,
+    48
+  ],
+  "review": "results/S30/v001/review.json",
+  "basis": "results/S30/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S30",
+    "storyboard_id": "SHOT-EP001-030",
+    "purpose": "拉开两人的距离，让观众先以为她们各自回去了。",
+    "layout": "沿岸远景，略高正拍，东西两间鱼铺的门各占宽画幅一端。",
+    "camera": "固定。",
+    "action": "两人同时跨进各自那家店，左右门帘向内掀开，分别遮住背影。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·岸街鱼铺",
+      "道具·小抄网"
+    ],
+    "start": "薇斯纳看向画右，话音悬住。 → 切至 跳至岸街，薇斯纳在左向西，达妮卡在右向东，背向彼此，各离门槛两步。",
+    "end": "两扇门帘落回，正中间空了。 → 切至 两间铺子各有一条贴价签的鲈鱼。左屏白手套、右屏达妮卡右手黑手套各握住一条。",
+    "use": [
+      0,
+      48
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Footsteps separate in stereo and two curtains flap in succession. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "沿岸远景，略高正拍，东西两间鱼铺的门各占宽画幅一端。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-shops.png",
+        "use": "核对岸街鱼铺（店面与柜沿）。",
+        "files_by_asset": {
+          "地点·岸街鱼铺": "inputs/art/v002/bg-shops.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180030,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed high wide view of opposite shops. The blonde heads left and the teal-haired woman right. Both step into their separate shops together. The short blue-green and long red curtains fall back behind them, leaving the street empty.",
+    "sound_note": "左右脚步逐渐分开，两扇门帘先后扑响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 略高广角，岸街中段留空，左端鱼铺门帘短、右端门帘长。薇斯纳面向画左，左腰小网贴身；达妮卡面向画右。落日从左拉长两人的影子。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1330,
+      1378
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S30.mp4",
+      "method": "分层动作预演 · 沿岸远景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳向左转进青帘店，达妮卡朝右侧红帘迈步。"
+      }
+    ],
+    "first": "inputs/keys/v003/S30-00.png",
+    "key_review": "短青帘在左、长红帘在右，两人分头向店门走，中间留出完整街面。小网垂在薇斯纳腰后，达妮卡背向镜头，右黑手套在画右侧随步下垂，双手均空。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.065,
+    "peaks": [
+      {
+        "frame": 17,
+        "delta": 4.375
+      },
+      {
+        "frame": 34,
+        "delta": 4.291
+      },
+      {
+        "frame": 18,
+        "delta": 3.89
+      },
+      {
+        "frame": 9,
+        "delta": 3.132
+      },
+      {
+        "frame": 35,
+        "delta": 2.865
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

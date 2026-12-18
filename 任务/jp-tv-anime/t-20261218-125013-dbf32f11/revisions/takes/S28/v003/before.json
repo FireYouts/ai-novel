@@ -1,0 +1,86 @@
+{
+  "id": "S28",
+  "storyboard_id": "SHOT-EP001-028",
+  "purpose": "达妮卡先顾及她的等待，两人都在替对方惋惜。",
+  "layout": "近景，达妮卡四分之三侧脸，视线朝画左，眼高。",
+  "camera": "固定。",
+  "action": "达妮卡松开压着肩头的指尖，朝下看了一眼竿尖，说到一天时把目光还给画左。",
+  "assets": [
+    "人物·达妮卡"
+  ],
+  "start": "薇斯纳认真看着达妮卡，达妮卡按肩的手停住。 → 切至 黑手套停在达妮卡右肩，脸偏向左边的薇斯纳。",
+  "end": "达妮卡看着薇斯纳，手从肩上落下。 → 切至 薇斯纳仍望着达妮卡，唇刚分开。",
+  "use": [
+    0,
+    60
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Gentle water remains in the pause. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "近景，达妮卡四分之三侧脸，视线朝画左，眼高。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "use": "达妮卡松开压着肩头的指尖，朝下看了一眼竿尖，说到一天时把目光还给画左。",
+      "file": "inputs/art/v002/lead-warm3.png"
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-d3.png",
+      "use": "核对达妮卡（右肩、手指与视线）。",
+      "files_by_asset": {
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-warm3.png",
+      "use": "左手按本人右肩。"
+    }
+  },
+  "frames": 73,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180028,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level three-quarter close-up facing left. The teal-haired woman releases the pressure on her right shoulder, glances down at the rod tip as she replies, then returns her gaze left before finishing.",
+  "sound_note": "达妮卡：可你都等了一天了。句尾放轻，留湖水声。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。75mm 眼平近景，达妮卡脸在右半，朝画左看，黑手套压着靠画心的右肩，夕光从左侧勾出深青发边。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    1234,
+    1294
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S28.mp4",
+    "method": "分层动作预演 · 近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "达妮卡转眼向左，左手尚未松开右肩。"
+    },
+    {
+      "frame": 22,
+      "pose": "达妮卡低头开口，左手沿右上臂滑落。"
+    },
+    {
+      "frame": 44,
+      "pose": "达妮卡手已放下，抬眼看薇斯纳，收住尾音。"
+    }
+  ],
+  "first": "inputs/keys/v003/S28-00.png",
+  "guides": [
+    {
+      "frame": 22,
+      "file": "inputs/keys/v004/S28-22.png"
+    },
+    {
+      "frame": 44,
+      "file": "inputs/keys/v004/S28-44.png"
+    }
+  ],
+  "key_review": "F22 视线向下，嘴张开，原位左手的指尖顺右臂滑到下缘。F44 双手均出画，肩头褶边完整，视线回向画左。"
+}
