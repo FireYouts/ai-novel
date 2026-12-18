@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-063140-e1319171",
+  "title": "薇斯纳和达妮卡｜双人动画短片",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T06:31:40+00:00",
+  "updated_at": "2026-12-18T07:33:32+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T07:24:58+00:00",
+      "note": "按作者要求沿用原任务，升级到 V3.11，旧版档案保存在 revisions/plan/v001。"
+    },
+    "story": {
+      "status": "completed",
+      "updated_at": "2026-12-18T07:33:32+00:00",
+      "output": "revisions/plan/v003/正文.md",
+      "note": "V3.11 用项目内 story-short-write 换思路重写《熄灯以后》，一节 429 字。已复核两人受训时期设定及离营时间线。旧版保留。本轮止于小说。"
+    },
+    "script": {
+      "status": "pending"
+    },
+    "direction": {
+      "status": "pending"
+    },
+    "board": {
+      "status": "pending"
+    },
+    "acting": {
+      "status": "pending"
+    },
+    "animatic": {
+      "status": "pending"
+    },
+    "assets": {
+      "status": "pending"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}

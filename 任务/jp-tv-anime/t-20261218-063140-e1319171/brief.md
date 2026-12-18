@@ -6,9 +6,9 @@
 
 ## 人物和素材来源
 
-作者要求重写上一版，继续突出薇斯纳爱捣乱的“魔丸”性格，保持人物和前后剧情一致。本次改写她与达妮卡在军营里的最后一晚。薇斯纳拿一根细绳和一只军靴跟达妮卡较劲。
+按作者要求换一个故事，沿用薇斯纳与达妮卡两位主角，突出薇斯纳爱捣乱、反应快的“魔丸”性格。两人的工作、动机、称呼和应对要符合原作。新作《再吵一场！》写一场办完案还舍不得散场的闹剧。
 
-[达妮卡角色故事 4 的中文转录](https://wiki.biligame.com/ys/达妮卡)提到受训时她睡前要把军靴摆齐，也写了临别时薇斯纳赌气说不去送行。[薇斯纳官方介绍](https://www.hoyolab.com/article/46329024?reply=1)和[达妮卡官方介绍](https://www.hoyolab.com/article/47351623?reply=1)分别提供恶作剧习惯、秩序感与师承的依据。参考[薇斯纳的回忆](https://wiki.biligame.com/ys/薇斯纳语音)保留达妮卡主动捣蛋的一面。前夜的营房安排、拉绳逗弄、起床时刻和对白为本篇新编。两人是刚结束受训的同门，后来的职称不提前出现。
+起点取自[薇斯纳语音「关于达妮卡·吵架」的中文转录](https://wiki.biligame.com/ys/薇斯纳语音)。薇斯纳得知有人想趁大赛做非法交易，替达妮卡报名争取查案时间。语音讲到计划为止。本篇自行设想了参赛和抓捕的经过、换帽起哄与最后的回敬。参考[薇斯纳官方介绍](https://www.hoyolab.com/article/46329024?reply=1)、[达妮卡官方介绍](https://www.hoyolab.com/article/47351623?reply=1)、[达妮卡语音](https://wiki.biligame.com/ys/达妮卡语音)及[茶会剧情](https://wiki.biligame.com/ys/冬夜，淑女，茶会)核对二人私下的玩笑尺度和称呼。“妹妹”是薇斯纳逗同门时用的称呼。
 
 - [《坐好，薇斯纳！》素材记录](../t-20261217-142948-ecf08dae/brief.md)记载了作者此前提供的《原神》角色预告《达妮卡·锚刃旋游》。可参考两人的互动和[分角色声样记录](../t-20261217-142948-ecf08dae/results/配音.md)。私人声样留在本机，后续试读前逐人核对声样与逐字稿。
 - [《借我十秒》简报](../t-20261218-055100-201ea3fa/brief.md)提供短片规格参考。[实拍复盘](../t-20261218-055100-201ea3fa/results/实拍复盘.md)指出，后段对话时人物只有嘴在动。新片要给听话的人留出察觉和回应的时间。
@@ -33,6 +33,6 @@
 
 本任务按作者要求升级为 [V3.11](workflow.snapshot.json)，第一步使用项目内的 `story-short-write`。保留[最初建档记录](revisions/intake-v3.9/brief.md)、[V3.9 快照](revisions/intake-v3.9/workflow.snapshot.json)、[V3.10 快照](revisions/plan/v001/workflow.snapshot.json)和[初稿《差一点点》](revisions/plan/v001/正文.md)。
 
-第 1 步交付[《熄灯以后》小说正文](revisions/plan/v003/正文.md)和[阅读页](revisions/plan/v003/index.html)。[原作核对](drafts/short/原作核对.json)、[设定](drafts/short/设定.md)、[小节大纲](drafts/short/小节大纲.md)及[人物复核](drafts/short/人物复核.json)与本篇对应。[上一版《请勿与司机交谈》](revisions/plan/v002/正文.md)及其[创作记录](revisions/plan/v002/brief.md)已经存档。
+第 1 步交付[《再吵一场！》小说正文](revisions/plan/v004/正文.md)和[阅读页](revisions/plan/v004/index.html)。本版有[原作核对](drafts/short/原作核对.json)、[设定](drafts/short/设定.md)、[小节大纲](drafts/short/小节大纲.md)和[人物复核](drafts/short/人物复核.json)。[《请勿与司机交谈》](revisions/plan/v002/正文.md)和[《熄灯以后》](revisions/plan/v003/正文.md)各有独立存档。
 
-本轮止于小说。后续如选用本篇，先改编动画短剧本，再据剧本排分镜。保留薇斯纳故意挑时机捣蛋、达妮卡用枕头骗她出手，以及两人说完起床时间后短暂的安静。原作次日站台上的送别留在篇外。
+本轮只交小说。后续若选用本篇，先改编动画短剧本，再据剧本排分镜。要能分清薇斯纳三次露面的位置和帽子，认出最先开口的小红帽。对手和观众只作背景反应。留出达妮卡最后戴正帽子的时间。
