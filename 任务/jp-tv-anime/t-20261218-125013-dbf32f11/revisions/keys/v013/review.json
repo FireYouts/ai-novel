@@ -1,0 +1,34 @@
+{
+  "sid": "S16",
+  "parent": "v001",
+  "change": "左手降杯后闭口吞咽，F36 加说话口型，防止整句都被挡住。",
+  "keep": "维持双人近景、持杯手势与斜眼方向。",
+  "shots": [
+    {
+      "id": "S16",
+      "keys_ok": true,
+      "key_review": "红腕左手持续握住杯柄在画右，杯沿低于嘴。薇斯纳只挑眉，达妮卡先吞后开口。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "杯沿触唇，薇斯纳的视线落到杯口，近侧右手在画外。",
+          "file": "inputs/keys/v002/S16-00.png",
+          "sha256": "685f9b53db442e741cea4bae2122b87655af4857e7c8ccdbe2621fc2759795ef"
+        },
+        {
+          "file": "inputs/keys/v004/S16-24.png",
+          "frame": 24,
+          "pose": "杯沿移到下巴下方，达妮卡抿唇。",
+          "sha256": "ecbd7099a26b10ab2e819ccea9fab9967f2b5691447d46926f15111c81e8399b"
+        },
+        {
+          "file": "inputs/keys/v004/S16-36.png",
+          "frame": 36,
+          "pose": "达妮卡平静地开口，薇斯纳挑高双眉。",
+          "sha256": "50911e897a331486e9880d141a3362edfa6c0931eed90322d26bae0aea7629d8"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "08b495dda67f32e05480e8a460df2656b268c6344b3b110b0454e2a9d03a17c3"
+}

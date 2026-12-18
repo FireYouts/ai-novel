@@ -1,0 +1,166 @@
+{
+  "source": "results/S12/v002/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "c2010116503e4a1ea41aae43646aea652775bbd6d24b2aff91750fbf48a09888"
+  },
+  "use": [
+    0,
+    22
+  ],
+  "review": "results/S12/v002/review.json",
+  "basis": "results/S12/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S12",
+    "storyboard_id": "SHOT-EP001-012",
+    "purpose": "在落座前的一瞬抽掉支撑，记住以后抽锚的风声。",
+    "layout": "膝下近景，贴钓台木板正拍，右侧给椅脚留出滑道。",
+    "camera": "固定。",
+    "action": "一股横风将整把折椅抽向画右，四脚沿板缝齐滑。达妮卡右脚掌压实，膝尖转向画左。",
+    "assets": [
+      "人物·达妮卡",
+      "人物·薇斯纳",
+      "道具·折椅与小桌",
+      "地点·湖畔钓台"
+    ],
+    "start": "小指勾住，右椅椅布刚被风鼓起。 → 切至 右椅正对达妮卡弯下的膝窝，帆布椅面刚鼓起。",
+    "end": "右椅停到画右边缘，原处空了，达妮卡重心已偏左。 → 切至 达妮卡右脚撑住，腰已向画左偏，左手把杯端平。薇斯纳还笑着等她出丑。",
+    "use": [
+      0,
+      22
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "One short whistle of wind over scraping chair feet. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "膝下近景，贴钓台木板正拍，右侧给椅脚留出滑道。 以薇斯纳三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（膝盖与右脚落点）、薇斯纳（坐姿腿部）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180012,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked frontal shot below the knees. All four feet of the right chair slide right along the board seams in one gust. The black shoe plants on its right forefoot and the knee pivots to screen left. Leave the vacated space visible.",
+    "sound_note": "[SFX] 咻！短风响压过椅脚摩擦，留作抽锚与反抽椅的同一声。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 贴木板，画左坐姿双腿和左椅脚，画右达妮卡屈膝，膝窝后绷起椅布，右侧一段空板缝正接椅脚。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      415,
+      437
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S12.mp4",
+      "method": "分层动作预演 · 膝下近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "贴木台看左侧白靴已坐稳，右侧黑鞋红跟处于屈膝将坐姿态，身后椅面还空。"
+      },
+      {
+        "frame": 8,
+        "pose": "右椅横移到黑鞋的画右，靴尖未动。"
+      },
+      {
+        "frame": 16,
+        "pose": "右椅几乎完全滑出，黑鞋压地转向镜头，膝尖向左。"
+      }
+    ],
+    "first": "inputs/keys/v003/S12-00.png",
+    "guides": [
+      {
+        "frame": 8,
+        "file": "inputs/keys/v004/S12-08.png"
+      },
+      {
+        "frame": 16,
+        "file": "inputs/keys/v004/S12-16.png"
+      }
+    ],
+    "key_review": "右椅的叉架横过膝后，右画边仅剩一椅脚；黑鞋屈膝转回，左边白靴基本不动。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 3.267,
+    "peaks": [
+      {
+        "frame": 9,
+        "delta": 9.832
+      },
+      {
+        "frame": 5,
+        "delta": 8.188
+      },
+      {
+        "frame": 7,
+        "delta": 7.411
+      },
+      {
+        "frame": 11,
+        "delta": 6.253
+      },
+      {
+        "frame": 3,
+        "delta": 5.97
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sid": "S17",
+  "parent": "v001",
+  "change": "首拍没开口。加压眉探脸开口和闭口弹肩的两次表情。",
+  "keep": "正面低机位，保持右侧肩、耳尖和眼神目标。",
+  "shots": [
+    {
+      "id": "S17",
+      "keys_ok": true,
+      "key_review": "F6 身体前倾，眉向下、嘴打开、眼神朝画右。F20 后坐、收口，肩后为薄翼，未把翅膀误作衣袖。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "薇斯纳睁眼高挑眉毛，嘴唇还未张开。",
+          "file": "inputs/keys/v002/S17-00b.png",
+          "sha256": "a96b499342512367827d70753553b30d2c2428674762a283b2e0ab9725ab17d2"
+        },
+        {
+          "file": "inputs/keys/v004/S17-06.png",
+          "frame": 6,
+          "pose": "薇斯纳朝画右探头压眉，开口喊。",
+          "sha256": "1ff4bd890d6fa58da09bb0b762d2fbe14365f38b29eae7aefdd4d7436b9cb903"
+        },
+        {
+          "file": "inputs/keys/v004/S17-20.png",
+          "frame": 20,
+          "pose": "肩膀弹回抬高，闭嘴鼓腮。",
+          "sha256": "7302a3049c399d15cdb2e1b3900165d38aa55089e29de4f54fa7218268d9f967"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "aabbcc1a91791211109f822f0e1665afb3079745b89fb6e05e3bbd23d2032bc9"
+}

@@ -1,0 +1,40 @@
+{
+  "sid": "S15",
+  "parent": "v001",
+  "change": "F14 白手提网柄，F22 肘弯向后将抄网送至背后，防止松手坠网。",
+  "keep": "左手端杯，右手在膝，原有起幅和探脸收势不动。",
+  "shots": [
+    {
+      "id": "S15",
+      "keys_ok": true,
+      "key_review": "白手套右拳扣稳网柄，网圈抬至翼侧，右肘后撤，网没入腰后，左手接网在遮挡内。黑手套位置未变。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "白手握网圈旁的木柄，右腰金扣松开。黑腕右手回到膝面。",
+          "file": "inputs/keys/v002/S15-00b.png",
+          "sha256": "237313180b3604141c12acff1ae262e3904b61f73ef4773c35455d86bdd9a38e"
+        },
+        {
+          "file": "inputs/keys/v004/S15-14.png",
+          "frame": 14,
+          "pose": "右手提起小网，抄网离开腿面。",
+          "sha256": "8fd1f815fabe6d8028201d2e3cc47b7d7b463d4c2a916a8f8b38d69cfbbb4417"
+        },
+        {
+          "file": "inputs/keys/v004/S15-22.png",
+          "frame": 22,
+          "pose": "屈肘把网送入背后，只剩少许网沿露在蝴蝶结旁。",
+          "sha256": "cbcb060376c459a446cc8816952b0f62fdac77e8ee159b104481117b924b9941"
+        },
+        {
+          "frame": 42,
+          "pose": "网已从腿面移走，薇斯纳探头，达妮卡红腕左手举杯。",
+          "file": "inputs/keys/v002/S15-42.png",
+          "sha256": "92c0165f71183e9395d0149e49a1d554bbcc9756f135e9a4fb3b9fb7c82a549c"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "3c3c9da89f0fb488cf4d8a2fb0740bc0ef02e7da432f4a9ac9e4080782b32fb3"
+}

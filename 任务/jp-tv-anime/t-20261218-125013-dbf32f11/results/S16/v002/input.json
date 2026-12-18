@@ -1,0 +1,115 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S16",
+    "storyboard_id": "SHOT-EP001-016",
+    "purpose": "把反应延迟到茶咽下去以后，定下两声惊叹共用的平调。",
+    "layout": "双人面部近景，坐姿眼高，杯缘下方留出喉部。",
+    "camera": "固定。",
+    "action": "达妮卡喝一口，移杯，喉间轻动。等吞咽落下才张口，眼神始终平静。薇斯纳的眉毛慢慢抬高。",
+    "assets": [
+      "人物·达妮卡",
+      "人物·薇斯纳",
+      "道具·茶具"
+    ],
+    "start": "抄网挂牢在薇斯纳左腰，柄朝后，达妮卡嘴唇刚碰杯。 → 切至 杯沿抵住达妮卡嘴唇，薇斯纳从左边探脸等着。",
+    "end": "杯口离唇，达妮卡已经说完，薇斯纳眉梢停在最高处。 → 切至 薇斯纳眉头高挑，仍瞪着画右达妮卡。",
+    "use": [
+      0,
+      53
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "One quiet swallow followed by a pause. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人面部近景，坐姿眼高，杯缘下方留出喉部。 以薇斯纳三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对茶具（杯沿与茶面）。",
+        "files_by_asset": {
+          "道具·茶具": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（唇形和吞咽）、薇斯纳（眉眼高度）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180016,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level close two-shot. The teal-haired woman sips, lowers the cup and swallows visibly. Only after a pause do her lips move, eyes level and calm. The blonde slowly raises both eyebrows.",
+    "sound_note": "先吞咽，隔半拍平声。达妮卡：哎呀。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。85mm 眼高近景，右侧达妮卡双唇抵杯缘，深青发映晨光，左侧薇斯纳探进来，眼睛盯着杯口。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      605,
+      658
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S16.mp4",
+      "method": "分层动作预演 · 双人面部近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "杯沿触唇，薇斯纳的视线落到杯口，近侧右手在画外。"
+      },
+      {
+        "frame": 24,
+        "pose": "杯沿移到下巴下方，达妮卡抿唇。"
+      },
+      {
+        "frame": 36,
+        "pose": "达妮卡平静地开口，薇斯纳挑高双眉。"
+      }
+    ],
+    "first": "inputs/keys/v002/S16-00.png",
+    "guides": [
+      {
+        "frame": 24,
+        "file": "inputs/keys/v004/S16-24.png"
+      },
+      {
+        "frame": 36,
+        "file": "inputs/keys/v004/S16-36.png"
+      }
+    ],
+    "key_review": "红腕左手持续握住杯柄在画右，杯沿低于嘴。薇斯纳只挑眉，达妮卡先吞后开口。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level close two-shot. The teal-haired woman sips, lowers the cup and swallows visibly. Only after a pause do her lips move, eyes level and calm. The blonde slowly raises both eyebrows.\noverall_soundscape: One quiet swallow followed by a pause. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/keys/v002/S16-00.png": "685f9b53db442e741cea4bae2122b87655af4857e7c8ccdbe2621fc2759795ef",
+    "inputs/keys/v004/S16-24.png": "ecbd7099a26b10ab2e819ccea9fab9967f2b5691447d46926f15111c81e8399b",
+    "inputs/keys/v004/S16-36.png": "50911e897a331486e9880d141a3362edfa6c0931eed90322d26bae0aea7629d8"
+  }
+}

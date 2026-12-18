@@ -1,0 +1,272 @@
+{
+  "source": "results/S15/v003/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "2df5f701c1229563fa71878802bc6040293e2f811b5f189b672b8a661a0adaea"
+  },
+  "use": [
+    0,
+    56
+  ],
+  "review": "results/S15/v003/review.json",
+  "basis": "results/S15/v003/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S15",
+    "storyboard_id": "SHOT-EP001-015",
+    "purpose": "边照办边抱怨，交代后面摘网要用的左腰。",
+    "layout": "中近景，正面略偏左，从腰线看到两张脸。",
+    "camera": "从右腰解扣的手抬到薇斯纳向右探出的脸。",
+    "action": "薇斯纳右手把网抽离腿面，从身后递到左手，扣在自己左腰后侧，探出脸讨一句回应。达妮卡把杯沿送到唇边。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·小抄网",
+      "道具·茶具",
+      "道具·折椅与小桌"
+    ],
+    "start": "网柄露出来，薇斯纳右手摸到扣子。 → 切至 右腰扣子已打开，达妮卡抬身腾出空隙，杯在左手。",
+    "end": "抄网挂牢在薇斯纳左腰，柄朝后，达妮卡嘴唇刚碰杯。 → 切至 杯沿抵住达妮卡嘴唇，薇斯纳从左边探脸等着。",
+    "use": [
+      0,
+      56
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A small belt clip snaps shut softly. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "中近景，正面略偏左，从腰线看到两张脸。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、茶具（杯沿与茶面）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·茶具": "inputs/art/v002/prop-break.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "右腰解扣，经背后递往左腰。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180015,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Frontal medium close shot from slightly left. The blonde's right hand draws the net clear, passes it behind her back to her left hand and clips it to her left rear hip. Tilt up to her questioning face as she leans right. Her companion raises the cup to her lips.",
+    "sound_note": "薇斯纳：好歹叫声哎呀嘛！网扣轻合，尾音向上挑。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 腰部近景，画左白手套握住薇斯纳右腰的网扣，网柄露在两人之间，画右黑手套托着茶杯，椅布下沉。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      549,
+      605
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S15.mp4",
+      "method": "分层动作预演 · 中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "白手握网圈旁的木柄，右腰金扣松开。黑腕右手回到膝面。"
+      },
+      {
+        "frame": 14,
+        "pose": "右手提起小网，抄网离开腿面。"
+      },
+      {
+        "frame": 22,
+        "pose": "屈肘把网送入背后，只剩少许网沿露在蝴蝶结旁。"
+      },
+      {
+        "frame": 42,
+        "pose": "网已从腿面移走，薇斯纳探头，达妮卡红腕左手举杯。"
+      }
+    ],
+    "first": "inputs/keys/v002/S15-00b.png",
+    "guides": [
+      {
+        "frame": 14,
+        "file": "inputs/keys/v004/S15-14.png"
+      },
+      {
+        "frame": 22,
+        "file": "inputs/keys/v004/S15-22.png"
+      },
+      {
+        "frame": 42,
+        "file": "inputs/keys/v002/S15-42.png"
+      }
+    ],
+    "key_review": "白手套右拳扣稳网柄，网圈抬至翼侧，右肘后撤，网没入腰后，左手接网在遮挡内。黑手套位置未变。",
+    "correction": {
+      "parent": "v002",
+      "reason": "保留净握、提网、藏至背后的三步，避开交叠坏格。插入眨眼间隙，再接第二句的开口，等网收好再松手。",
+      "windows": [
+        {
+          "range": [
+            13,
+            56
+          ],
+          "cells": [
+            [
+              17,
+              3
+            ],
+            [
+              "inputs/keys/v004/S15-14.png",
+              4
+            ],
+            [
+              "inputs/keys/v004/S15-22.png",
+              4
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              30,
+              2
+            ],
+            [
+              32,
+              2
+            ],
+            [
+              26,
+              3
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              28,
+              3
+            ],
+            [
+              29,
+              3
+            ],
+            [
+              30,
+              2
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              34,
+              1
+            ],
+            [
+              36,
+              1
+            ],
+            [
+              38,
+              1
+            ],
+            [
+              40,
+              1
+            ],
+            [
+              42,
+              1
+            ],
+            [
+              44,
+              1
+            ],
+            [
+              46,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 2.007,
+    "peaks": [
+      {
+        "frame": 13,
+        "delta": 53.704
+      },
+      {
+        "frame": 16,
+        "delta": 9.043
+      },
+      {
+        "frame": 24,
+        "delta": 8.751
+      },
+      {
+        "frame": 20,
+        "delta": 5.507
+      },
+      {
+        "frame": 49,
+        "delta": 4.741
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

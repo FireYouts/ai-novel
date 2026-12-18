@@ -1,0 +1,117 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S14",
+    "storyboard_id": "SHOT-EP001-014",
+    "purpose": "观众和薇斯纳一起等惊叫，等来的却是挪东西的请求。",
+    "layout": "双人近景，略俯过杯沿，取到两人腰间。",
+    "camera": "随达妮卡目光轻摇下去，停在压住的网柄。",
+    "action": "达妮卡略抬身让出缝隙，右手点点网柄。薇斯纳顺着指头看向自己右腰。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·茶具",
+      "道具·小抄网",
+      "道具·折椅与小桌"
+    ],
+    "start": "薇斯纳在左后，达妮卡坐稳在右前，茶一滴没洒，小抄网的柄横抵座侧。 → 切至 茶面恢复平静，薇斯纳偏着脸看达妮卡，达妮卡目光落到座侧。",
+    "end": "网柄露出来，薇斯纳右手摸到扣子。 → 切至 右腰扣子已打开，达妮卡抬身腾出空隙，杯在左手。",
+    "use": [
+      0,
+      64
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A short pause before a small clasp ticks. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人近景，略俯过杯沿，取到两人腰间。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对茶具（杯沿与茶面）、小抄网（网圈尺度与腰扣）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·茶具": "inputs/art/v002/prop-break.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "网在本人右腰。"
+      }
+    },
+    "frames": 73,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180014,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slightly high close two-shot over the cup. Follow the seated woman's gaze down as she raises herself slightly, speaks and points with her right hand to the trapped net handle. The blonde looks at her own right hip and reaches the catch.",
+    "sound_note": "达妮卡：抄网挪挪，硌着我了。顿一下才有搭扣轻响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。55mm 略俯双人，左后薇斯纳睁圆眼，近前达妮卡目光低垂，左手捧水平茶杯，右下缘露出网柄，两人仍共用一把椅。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      485,
+      549
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S14.mp4",
+      "method": "分层动作预演 · 双人近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两人仍叠坐，达妮卡垂眼看网柄，近侧右手准备抬起。"
+      },
+      {
+        "frame": 36,
+        "pose": "右食指落向木柄，薇斯纳右手移到网扣。",
+        "phase": "contact",
+        "contact": "指尖触到网柄末端，白手套握在网圈和搭扣旁。"
+      }
+    ],
+    "first": "inputs/keys/v002/S14-00d.png",
+    "guides": [
+      {
+        "frame": 36,
+        "file": "inputs/keys/v002/S14-36b.png"
+      }
+    ],
+    "key_review": "从视线摇到网柄。右手从膝上移到柄端，食指伸出，另三指在画左收拢。后半下摇让脸退出宽幅，保留手指、网扣和两膝。左腕始终托杯。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slightly high close two-shot over the cup. Follow the seated woman's gaze down as she raises herself slightly, speaks and points with her right hand to the trapped net handle. The blonde looks at her own right hip and reaches the catch.\noverall_soundscape: A short pause before a small clasp ticks. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v002/S14-00d.png": "fb777e238914c045b71cd913433711118f7afb6d2376a59cb2504b9612fe6634",
+    "inputs/keys/v002/S14-36b.png": "66d9be351aa3e8500ce40b82e324ac0b887ca8944a7083bc5e3c246465db51f2"
+  }
+}

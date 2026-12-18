@@ -1,0 +1,130 @@
+{
+  "left": {
+    "source": "results/S15/v001/take.mp4",
+    "sha256": "3c3c9da89f0fb488cf4d8a2fb0740bc0ef02e7da432f4a9ac9e4080782b32fb3",
+    "use": [
+      0,
+      56
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      56
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "白手正握在右腰的网柄上，黑手在膝头。",
+        "heard": "试映底声中有一声短响，拍次有音乐。"
+      },
+      {
+        "frame": 8,
+        "seen": "网依旧横在膝旁，右手指节贴柄。",
+        "heard": "试映仍是水声。"
+      },
+      {
+        "frame": 15,
+        "seen": "白手放开，网环和金柄左斜下去。",
+        "heard": "试映响起“好歹”。"
+      },
+      {
+        "frame": 20,
+        "seen": "白手已扶住椅侧，金柄独自下坠到左下角。",
+        "heard": "试映的中文台词在继续。"
+      },
+      {
+        "frame": 33,
+        "seen": "原扣已空，薇斯纳探脸，达妮卡举杯。",
+        "heard": "原拍有人声重叠，试映可听“哎呀”。"
+      },
+      {
+        "frame": 51,
+        "seen": "薇斯纳期待地看着达妮卡，杯子在嘴边。",
+        "heard": "试映人声已收，只剩水声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 6.482,
+      "peaks": [
+        {
+          "frame": 2,
+          "delta": 27.125
+        },
+        {
+          "frame": 4,
+          "delta": 25.053
+        },
+        {
+          "frame": 3,
+          "delta": 24.603
+        },
+        {
+          "frame": 10,
+          "delta": 23.023
+        },
+        {
+          "frame": 9,
+          "delta": 21.989
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S15/v002/take.mp4",
+    "sha256": "17afa722e75af627972ce14f5f1967b76c5eb9dc79099e5b8856bbf562a324d1",
+    "use": [
+      0,
+      56
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      56
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 2.222,
+      "peaks": [
+        {
+          "frame": 14,
+          "delta": 53.393
+        },
+        {
+          "frame": 13,
+          "delta": 5.723
+        },
+        {
+          "frame": 17,
+          "delta": 5.378
+        },
+        {
+          "frame": 34,
+          "delta": 4.836
+        },
+        {
+          "frame": 51,
+          "delta": 4.526
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "dbf856fe5785f665542d2264a23fcceb60aeb11137c39d3ea6a22ce1b923fc18"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

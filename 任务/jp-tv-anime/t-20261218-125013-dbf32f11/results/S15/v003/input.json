@@ -1,0 +1,233 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S15",
+    "storyboard_id": "SHOT-EP001-015",
+    "purpose": "边照办边抱怨，交代后面摘网要用的左腰。",
+    "layout": "中近景，正面略偏左，从腰线看到两张脸。",
+    "camera": "从右腰解扣的手抬到薇斯纳向右探出的脸。",
+    "action": "薇斯纳右手把网抽离腿面，从身后递到左手，扣在自己左腰后侧，探出脸讨一句回应。达妮卡把杯沿送到唇边。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·小抄网",
+      "道具·茶具",
+      "道具·折椅与小桌"
+    ],
+    "start": "网柄露出来，薇斯纳右手摸到扣子。 → 切至 右腰扣子已打开，达妮卡抬身腾出空隙，杯在左手。",
+    "end": "抄网挂牢在薇斯纳左腰，柄朝后，达妮卡嘴唇刚碰杯。 → 切至 杯沿抵住达妮卡嘴唇，薇斯纳从左边探脸等着。",
+    "use": [
+      0,
+      56
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A small belt clip snaps shut softly. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "中近景，正面略偏左，从腰线看到两张脸。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、茶具（杯沿与茶面）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·茶具": "inputs/art/v002/prop-break.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "右腰解扣，经背后递往左腰。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180015,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Frontal medium close shot from slightly left. The blonde's right hand draws the net clear, passes it behind her back to her left hand and clips it to her left rear hip. Tilt up to her questioning face as she leans right. Her companion raises the cup to her lips.",
+    "sound_note": "薇斯纳：好歹叫声哎呀嘛！网扣轻合，尾音向上挑。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 腰部近景，画左白手套握住薇斯纳右腰的网扣，网柄露在两人之间，画右黑手套托着茶杯，椅布下沉。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      549,
+      605
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S15.mp4",
+      "method": "分层动作预演 · 中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "白手握网圈旁的木柄，右腰金扣松开。黑腕右手回到膝面。"
+      },
+      {
+        "frame": 14,
+        "pose": "右手提起小网，抄网离开腿面。"
+      },
+      {
+        "frame": 22,
+        "pose": "屈肘把网送入背后，只剩少许网沿露在蝴蝶结旁。"
+      },
+      {
+        "frame": 42,
+        "pose": "网已从腿面移走，薇斯纳探头，达妮卡红腕左手举杯。"
+      }
+    ],
+    "first": "inputs/keys/v002/S15-00b.png",
+    "guides": [
+      {
+        "frame": 14,
+        "file": "inputs/keys/v004/S15-14.png"
+      },
+      {
+        "frame": 22,
+        "file": "inputs/keys/v004/S15-22.png"
+      },
+      {
+        "frame": 42,
+        "file": "inputs/keys/v002/S15-42.png"
+      }
+    ],
+    "key_review": "白手套右拳扣稳网柄，网圈抬至翼侧，右肘后撤，网没入腰后，左手接网在遮挡内。黑手套位置未变。",
+    "correction": {
+      "parent": "v002",
+      "reason": "保留净握、提网、藏至背后的三步，避开交叠坏格。插入眨眼间隙，再接第二句的开口，等网收好再松手。",
+      "windows": [
+        {
+          "range": [
+            13,
+            56
+          ],
+          "cells": [
+            [
+              17,
+              3
+            ],
+            [
+              "inputs/keys/v004/S15-14.png",
+              4
+            ],
+            [
+              "inputs/keys/v004/S15-22.png",
+              4
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              30,
+              2
+            ],
+            [
+              32,
+              2
+            ],
+            [
+              26,
+              3
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              28,
+              3
+            ],
+            [
+              29,
+              3
+            ],
+            [
+              30,
+              2
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              34,
+              1
+            ],
+            [
+              36,
+              1
+            ],
+            [
+              38,
+              1
+            ],
+            [
+              40,
+              1
+            ],
+            [
+              42,
+              1
+            ],
+            [
+              44,
+              1
+            ],
+            [
+              46,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Frontal medium close shot from slightly left. The blonde's right hand draws the net clear, passes it behind her back to her left hand and clips it to her left rear hip. Tilt up to her questioning face as she leans right. Her companion raises the cup to her lips.\noverall_soundscape: A small belt clip snaps shut softly. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v002/S15-00b.png": "237313180b3604141c12acff1ae262e3904b61f73ef4773c35455d86bdd9a38e",
+    "inputs/keys/v002/S15-42.png": "92c0165f71183e9395d0149e49a1d554bbcc9756f135e9a4fb3b9fb7c82a549c",
+    "inputs/keys/v004/S15-14.png": "8fd1f815fabe6d8028201d2e3cc47b7d7b463d4c2a916a8f8b38d69cfbbb4417",
+    "inputs/keys/v004/S15-22.png": "cbcb060376c459a446cc8816952b0f62fdac77e8ee159b104481117b924b9941",
+    "results/S15/v002/take.mp4": "17afa722e75af627972ce14f5f1967b76c5eb9dc79099e5b8856bbf562a324d1",
+    "results/S15/v002/review.json": "98f5bd5214aebe2403bff404fdccca08cf76e3583c339508daba2786199f6ab4"
+  }
+}
