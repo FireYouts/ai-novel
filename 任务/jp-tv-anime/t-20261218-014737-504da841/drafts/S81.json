@@ -1,0 +1,53 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "canvas": [
+    1344,
+    768
+  ],
+  "pilot": "S81",
+  "edit_frames": 73,
+  "look": {
+    "model": "旅馆外婆盘发金丝眼镜，女孩栗色短发。",
+    "line": "暖褐面线，发梢收尖",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "shots": [
+    {
+      "id": "S81",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "frames": 73,
+      "use": [
+        0,
+        73
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "祖孙同框",
+      "layout": "窗前中景，女孩左外婆右",
+      "start": "孩子的笑引向双人镜。",
+      "action": "两人俯向餐巾船，笑着相互靠近。",
+      "end": "以两船为接点，进入想象。",
+      "description": "Locked camera single continuous shot. Hand-drawn Japanese TV anime, precise 2D cel shading. An elderly woman with beautiful gold spectacles and her little granddaughter exchange an affectionate look. Together they tilt their heads forward and look down at the center of the empty wooden tabletop. They both smile with a shared secret and close their eyes happily, leaning a little closer to each other. A curl of hair and the pearl earrings swing gently. Closed lips, no speaking. The table remains empty. No hands visible. Absolutely stationary framing.",
+      "soundscape": "A distant soft sea breeze in the quiet room. No voices, no music.",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "两人俯向餐巾船，笑着相互靠近。"
+        }
+      },
+      "first": "inputs/pair-C.png",
+      "seed": 8409,
+      "key_review": "左侧小女孩抬眼，右侧外婆回望，桌面完整，留足下方两船位置。"
+    }
+  ]
+}

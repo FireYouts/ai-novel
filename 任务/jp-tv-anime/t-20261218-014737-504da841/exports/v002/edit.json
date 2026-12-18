@@ -1,0 +1,120 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "version": "v001",
+      "use": [
+        0,
+        72
+      ],
+      "input_hash": "5132890c7a56df89cbd2fc4b12c94516acc48de3d5826303703e7400e50e00b0",
+      "sha256": "7e2dae766a9ab2a7345947886d1f843c4f37057653dcef739dab091d6c760826",
+      "review_hash": "af7d65bdd332e76c4c34207a7fe4f41e3365b6f2174904da5990bbe150e4cd54"
+    },
+    {
+      "id": "S02",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "d6e99bb8746adeebdd5b89a1a16c14d41ff30a5e7764c900c591f264077d1489",
+      "sha256": "65dc726953488154df47cd2aa45af29e00d813dbb0e59d615abc73c603ed50e4",
+      "review_hash": "51a4bb4cb9ad0df54a04925a208afa5a2b73549e12cfdc58e9e4b72cfd655f68"
+    },
+    {
+      "id": "S03",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "4ec8c5396f3158588611a43f3f40eb9423f84b26a36fecf57e118c9f2b702ad9",
+      "sha256": "8ec1aa6281529e9b672ac6d386347cd6a424e69052dda8ae33b20b0da749a9d5",
+      "review_hash": "82ec05663c998706d7faa0a10c125db08569d866315a1de86488f5544b08ed5a"
+    },
+    {
+      "id": "S04",
+      "version": "v001",
+      "use": [
+        0,
+        72
+      ],
+      "input_hash": "1f6300d02df2977ab2799cf0965aec93e8030e03270e9c3fa51feb884ed28fa0",
+      "sha256": "f757d505fe83a76fd68e77c1ee482a73e8352011a145a6ba8992f933f4d63361",
+      "review_hash": "9bfb76562c8a80032a540bd32d4b39c7173a48851c3ca2e6189406ffac0e4037"
+    },
+    {
+      "id": "S05",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "d8abfadb8f6c6422844f1a42891d5bdae5b029bce91ede3a85820cf6bf30a634",
+      "sha256": "9b6c323b1dde3490fb7fbbe58242e959aadf6539eedf487880468fe5736ded21",
+      "review_hash": "76332d95e1fde3167ab368bf5c5bc3726e86fc43b8c19edb7c5b2d09e9765aa9"
+    },
+    {
+      "id": "S06",
+      "version": "v001",
+      "use": [
+        0,
+        108
+      ],
+      "input_hash": "c93e72f9222158e1a549bf8ede0af5be5c20e9e3158edf7e30e64e3f248d6a9e",
+      "sha256": "7b3ac7299d9c5efe3d6b729bebff92d4a81b0cf32a7a7ad266d9f89fc40ef963",
+      "review_hash": "27ae6d21aafc6a4bf7e6567b9a8593ea8d7f7105adb51062ce35eb8efa0f0cc2"
+    },
+    {
+      "id": "S07",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "dc1cdf3750462bf0ae931a1ac24bf4709e763835b872f944275491dc1022262c",
+      "sha256": "0cb58cf14a73b073a3557541379289faaff2222f8b4de1910f891dc01dfe4cc4",
+      "review_hash": "7febccd471e0e6cb6f4e755a3f7289968267282d875c30ec507b8ba6414dd804"
+    },
+    {
+      "id": "S08",
+      "version": "v001",
+      "use": [
+        0,
+        60
+      ],
+      "input_hash": "4b72162072d39d0fb1e80a0fa944abd14cf195cb7bc5b14ebd92fb16a5fafa05",
+      "sha256": "d3b36f3a0df6b56a2824c2725930d4eb4765d135c0aa925430ba6704a1e09f6a",
+      "review_hash": "7c8b56292c86003efcaf5d3f429cf5a89191494801f9f13163365d67871275b5"
+    },
+    {
+      "id": "S09",
+      "version": "v001",
+      "use": [
+        0,
+        72
+      ],
+      "input_hash": "e69ee85557685bb9ecfab66f8988573299c73bccb74dda17edc0df5ee990dd61",
+      "sha256": "06ca80c871d17a95bd469a52505003414a4eafdbacba2e635af5fae857a3de10",
+      "review_hash": "6a1e3cfa8a9f5eae404ef02d345c61361e42efc4fffc2d63bbf2b10401ba2aff"
+    }
+  ],
+  "board_hash": "bede1799620f7f42df2223b419713927bbd60dfe5024ea2abf4769bd0247f6f4",
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/music.wav",
+    "source": "原创琴曲与海风、布料拟音合成",
+    "gain_db": 0,
+    "sha256": "6d444a8ffad3d53078075e40d9e840cd87bfcf2f27cb95d38b7f6383303f02ab"
+  },
+  "frames": 720,
+  "finish": {
+    "version": "v001",
+    "prepared": "a829d40d74d8ab88416534beea1a8ac4cdc28d4fbfef80307171e3d3a6482e42",
+    "sheets": [],
+    "composite": "e41c80073f02ee29731359f273e7b398ba8b16eab721b834173d0ea207cacecf",
+    "sha256": "c85fd4d32f9fd8b5097399921c14d5b1135f9906aefd3940dffa9b4f581863fc",
+    "mode": "final"
+  }
+}

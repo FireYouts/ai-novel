@@ -1,0 +1,63 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S04",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S04.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S04.mp4"
+    },
+    "frames": 72,
+    "use": [
+      0,
+      72
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "以为要挨训",
+    "layout": "孩子近景，脸向右",
+    "start": "外婆盯着桌面。",
+    "action": "女孩抬眼、合眼，缩到桌边。",
+    "end": "孩子只敢从桌沿偷看。",
+    "description": "孩子近景，脸向右。女孩抬眼、合眼，缩到桌边。",
+    "soundscape": "短促木琴与衣料声",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "女孩抬眼、合眼，缩到桌边。"
+      },
+      "layout": {
+        "file": "inputs/child.png",
+        "use": "小女孩左侧，双发卡、金棕眼、针织领，目光朝右。"
+      }
+    },
+    "key_review": "小女孩左侧，双发卡、金棕眼、针织领，目光朝右。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/child.png": "a427e419a931b65e86d75e84d641b7d159aee28e5ceb9e3d611ab7c309bea9b2",
+    "inputs/S04.mp4": "0db89060319e4d76c5fbc6044abf47f37e7b98044e0d28a7d41848ca3e9f3a52"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

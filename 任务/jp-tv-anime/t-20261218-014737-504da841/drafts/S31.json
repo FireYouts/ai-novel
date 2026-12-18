@@ -1,0 +1,53 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "canvas": [
+    1344,
+    768
+  ],
+  "pilot": "S31",
+  "edit_frames": 90,
+  "look": {
+    "model": "旅馆外婆盘发金丝眼镜，女孩栗色短发。",
+    "line": "暖褐面线，发梢收尖",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "shots": [
+    {
+      "id": "S31",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "frames": 90,
+      "use": [
+        0,
+        90
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "外婆发现小船",
+      "layout": "外婆近景，脸向左",
+      "start": "第一艘小船停住，身边传来脚步。",
+      "action": "外婆朝左下移眼，低头从眼镜上方看。",
+      "end": "外婆盯着桌面。",
+      "description": "Locked camera single continuous shot. Hand-drawn Japanese TV anime, precise 2D cel shading. An elegant elderly woman with gold reading glasses, lavender grey hair in a pinned braided bun and green dress stands by a sunlit window. She moves her eyes down towards the lower left, tilts her chin down to peer over her glasses with a strict frown and holds the look. Then her eyebrows relax, the corners of her closed mouth lift into a tender smile, and she closes both eyes gently, tipping her head slightly to one side with affection. Her pearl earrings sway a little and the loose curls settle. The window and lighting stay still. Closed lips, silent acting throughout.",
+      "soundscape": "A distant soft sea breeze in the quiet room. No voices, no music.",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "外婆朝左下移眼，低头从眼镜上方看。"
+        }
+      },
+      "first": "inputs/matron-C.png",
+      "seed": 8359,
+      "key_review": "外婆右侧三分面，细金镜架，耳坠与盘发有光，眉心收紧，左侧窗帘留有视线空间。"
+    }
+  ]
+}

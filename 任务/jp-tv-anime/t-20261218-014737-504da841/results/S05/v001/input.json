@@ -1,0 +1,63 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S05",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S05.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S05.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "大人也会玩",
+    "layout": "外婆特写，左下为孙女",
+    "start": "孩子只敢从桌沿偷看。",
+    "action": "眉眼放松，外婆微笑，垂头。",
+    "end": "外婆在桌边弯下腰。",
+    "description": "外婆特写，左下为孙女。眉眼放松，外婆微笑，垂头。",
+    "soundscape": "旋律轻轻回来，餐巾窸窣",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "眉眼放松，外婆微笑，垂头。"
+      },
+      "layout": {
+        "file": "inputs/matron.png",
+        "use": "从同一外婆拍次接续眉眼变化，服装与光位不变。"
+      }
+    },
+    "key_review": "从同一外婆拍次接续眉眼变化，服装与光位不变。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/matron.png": "b6487519078e7fdc2bd77af23e3aeaa0bba71a61a3be17cc93064a4ff462e24a",
+    "inputs/S05.mp4": "6164e1779a802694f428a7070aae0b0c359b2b7698f1082ae38aed9d21e7082c"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

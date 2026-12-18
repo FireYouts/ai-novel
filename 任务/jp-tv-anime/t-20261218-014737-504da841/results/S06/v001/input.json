@@ -1,0 +1,63 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S06",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S06.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S06.mp4"
+    },
+    "frames": 108,
+    "use": [
+      0,
+      108
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "陪她出海",
+    "layout": "桌面同轴，左小右大",
+    "start": "外婆在桌边弯下腰。",
+    "action": "外婆的手从右推入第二艘船，撤手，两只船相伴。",
+    "end": "第二艘船停在第一艘旁边。",
+    "description": "桌面同轴，左小右大。外婆的手从右推入第二艘船，撤手，两只船相伴。",
+    "soundscape": "摩擦声随船向左，亮音落在停船处",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "外婆的手从右推入第二艘船，撤手，两只船相伴。"
+      },
+      "layout": {
+        "file": "inputs/table.png",
+        "use": "右手从画面右缘伸入，弯曲三指与伸直食指可见，青边船在红边船右侧。"
+      }
+    },
+    "key_review": "右手从画面右缘伸入，弯曲三指与伸直食指可见，青边船在红边船右侧。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/table.png": "c59c8cb7074840ca4b632b4d48948c0c94404b92e9fe0c2863e95b516551cbfd",
+    "inputs/S06.mp4": "026aee56714bafe6b3c0af94ad4585eed0c72958248f1ddcff44c8c875c83bcf"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

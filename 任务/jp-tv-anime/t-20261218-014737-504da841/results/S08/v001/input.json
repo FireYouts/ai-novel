@@ -1,0 +1,63 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S08",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S08.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S08.mp4"
+    },
+    "frames": 60,
+    "use": [
+      0,
+      60
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "祖孙同框",
+    "layout": "窗前中景，女孩左外婆右",
+    "start": "孩子的笑引向双人镜。",
+    "action": "两人俯向餐巾船，笑着相互靠近。",
+    "end": "以两船为接点，进入想象。",
+    "description": "窗前中景，女孩左外婆右。两人俯向餐巾船，笑着相互靠近。",
+    "soundscape": "双音与渐强的潮声",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "两人俯向餐巾船，笑着相互靠近。"
+      },
+      "layout": {
+        "file": "inputs/pair.png",
+        "use": "外婆右，少女左，桌面在画幅下方，预留餐巾船的位置。"
+      }
+    },
+    "key_review": "外婆右，少女左，桌面在画幅下方，预留餐巾船的位置。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/pair.png": "55d76c8ada61129bfef4e91d40397fc41d7af842a1d0bec43ee4725077446ed7",
+    "inputs/S08.mp4": "dca48ccd792c2b268eac1310196cdff98fbe6845b477359e6a13a63bfcaee35d"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S02",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S02.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S02.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "给餐巾找个新用途",
+    "layout": "桌面，左侧来手",
+    "start": "镜头落向旅馆窗内。",
+    "action": "孩子推着小船溜进桌面，指尖撤开。",
+    "end": "第一艘小船停住，身边传来脚步。",
+    "description": "桌面，左侧来手。孩子推着小船溜进桌面，指尖撤开。",
+    "soundscape": "布料滑动与两下脚步",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "孩子推着小船溜进桌面，指尖撤开。"
+      },
+      "layout": {
+        "file": "inputs/table.png",
+        "use": "手背上亮，食指推红边餐巾船，船心亮，船底有投影。"
+      }
+    },
+    "key_review": "手背上亮，食指推红边餐巾船，船心亮，船底有投影。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/table.png": "c59c8cb7074840ca4b632b4d48948c0c94404b92e9fe0c2863e95b516551cbfd",
+    "inputs/S02.mp4": "d91f64f2775b39bc29fe9140ef9b7ccabd29b52891fb6139ac48a105dc5b407c"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

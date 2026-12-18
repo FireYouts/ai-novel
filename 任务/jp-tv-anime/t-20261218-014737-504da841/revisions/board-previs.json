@@ -1,0 +1,341 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "canvas": [
+    2048,
+    1152
+  ],
+  "pilot": "S06",
+  "edit_frames": 720,
+  "look": {
+    "model": "旅馆外婆盘发金丝眼镜，女孩栗色短发。",
+    "line": "暖褐面线，发梢收尖",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S01.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S01.mp4"
+      },
+      "frames": 72,
+      "use": [
+        0,
+        72
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "先听海",
+      "layout": "冬港全景，灯塔居右",
+      "start": "日落，旅馆外。",
+      "action": "海面反光闪烁，海鸥掠过太阳。",
+      "end": "镜头落向旅馆窗内。",
+      "description": "冬港全景，灯塔居右。海面反光闪烁，海鸥掠过太阳。",
+      "soundscape": "浪声和高音琴键",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "海面反光闪烁，海鸥掠过太阳。"
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S02.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S02.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "给餐巾找个新用途",
+      "layout": "桌面，左侧来手",
+      "start": "镜头落向旅馆窗内。",
+      "action": "孩子推着小船溜进桌面，指尖撤开。",
+      "end": "第一艘小船停住，身边传来脚步。",
+      "description": "桌面，左侧来手。孩子推着小船溜进桌面，指尖撤开。",
+      "soundscape": "布料滑动与两下脚步",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "孩子推着小船溜进桌面，指尖撤开。"
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S03.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S03.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "外婆发现小船",
+      "layout": "外婆近景，脸向左",
+      "start": "第一艘小船停住，身边传来脚步。",
+      "action": "外婆朝左下移眼，低头从眼镜上方看。",
+      "end": "外婆盯着桌面。",
+      "description": "外婆近景，脸向左。外婆朝左下移眼，低头从眼镜上方看。",
+      "soundscape": "低音应答后停顿",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "外婆朝左下移眼，低头从眼镜上方看。"
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S04.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S04.mp4"
+      },
+      "frames": 72,
+      "use": [
+        0,
+        72
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "以为要挨训",
+      "layout": "孩子近景，脸向右",
+      "start": "外婆盯着桌面。",
+      "action": "女孩抬眼、合眼，缩到桌边。",
+      "end": "孩子只敢从桌沿偷看。",
+      "description": "孩子近景，脸向右。女孩抬眼、合眼，缩到桌边。",
+      "soundscape": "短促木琴与衣料声",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "女孩抬眼、合眼，缩到桌边。"
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S05.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S05.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "大人也会玩",
+      "layout": "外婆特写，左下为孙女",
+      "start": "孩子只敢从桌沿偷看。",
+      "action": "眉眼放松，外婆微笑，垂头。",
+      "end": "外婆在桌边弯下腰。",
+      "description": "外婆特写，左下为孙女。眉眼放松，外婆微笑，垂头。",
+      "soundscape": "旋律轻轻回来，餐巾窸窣",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "眉眼放松，外婆微笑，垂头。"
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S06.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S06.mp4"
+      },
+      "frames": 108,
+      "use": [
+        0,
+        108
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "陪她出海",
+      "layout": "桌面同轴，左小右大",
+      "start": "外婆在桌边弯下腰。",
+      "action": "外婆的手从右推入第二艘船，撤手，两只船相伴。",
+      "end": "第二艘船停在第一艘旁边。",
+      "description": "桌面同轴，左小右大。外婆的手从右推入第二艘船，撤手，两只船相伴。",
+      "soundscape": "摩擦声随船向左，亮音落在停船处",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "外婆的手从右推入第二艘船，撤手，两只船相伴。"
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S07.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S07.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "这回不怕了",
+      "layout": "孩子近景，维持右向",
+      "start": "第二艘船停在第一艘旁边。",
+      "action": "女孩探出头，看船，再看外婆，笑开。",
+      "end": "孩子的笑引向双人镜。",
+      "description": "孩子近景，维持右向。女孩探出头，看船，再看外婆，笑开。",
+      "soundscape": "高声部答句",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "女孩探出头，看船，再看外婆，笑开。"
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S08.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S08.mp4"
+      },
+      "frames": 60,
+      "use": [
+        0,
+        60
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "祖孙同框",
+      "layout": "窗前中景，女孩左外婆右",
+      "start": "孩子的笑引向双人镜。",
+      "action": "两人俯向餐巾船，笑着相互靠近。",
+      "end": "以两船为接点，进入想象。",
+      "description": "窗前中景，女孩左外婆右。两人俯向餐巾船，笑着相互靠近。",
+      "soundscape": "双音与渐强的潮声",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "两人俯向餐巾船，笑着相互靠近。"
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S09.mp4",
+      "animatic": {
+        "method": "逐帧绘制预演",
+        "file": "drafts/S09.mp4"
+      },
+      "frames": 72,
+      "use": [
+        0,
+        72
+      ],
+      "keys_ok": false,
+      "lines": [],
+      "purpose": "抵达想象中的海",
+      "layout": "水面全景，回到开头的灯塔",
+      "start": "以两船为接点，进入想象。",
+      "action": "两条船随浪摇晃，片名在天际出现。",
+      "end": "在余晖中结束。",
+      "description": "水面全景，回到开头的灯塔。两条船随浪摇晃，片名在天际出现。",
+      "soundscape": "长音落入浪声",
+      "refs": {
+        "space": {
+          "file": "inputs/harbour.png",
+          "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+        },
+        "action": {
+          "use": "两条船随浪摇晃，片名在天际出现。"
+        }
+      }
+    }
+  ],
+  "animatic_audio": [
+    {
+      "file": "inputs/music.wav",
+      "frames": [
+        0,
+        720
+      ],
+      "gain_db": 0
+    }
+  ],
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/music.wav",
+    "source": "原创琴曲与海风、布料拟音合成",
+    "gain_db": 0
+  }
+}

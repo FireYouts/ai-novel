@@ -1,0 +1,108 @@
+{
+  "source": "results/S01/v001/take.mp4",
+  "media": {
+    "frames": 72,
+    "fps": 24,
+    "canvas": [
+      2048,
+      1152
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "7e2dae766a9ab2a7345947886d1f843c4f37057653dcef739dab091d6c760826"
+  },
+  "use": [
+    0,
+    72
+  ],
+  "review": "results/S01/v001/review.json",
+  "basis": "results/S01/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物的形状与原画是否相符？预演模型不能判断的部分请标明。",
+    "动作 · 重心和接触顺序是否成立？起势、受力与收势各发生在哪几帧？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 视线、轴线、构图及光向与相邻镜头是否连续？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S01",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S01.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S01.mp4"
+    },
+    "frames": 72,
+    "use": [
+      0,
+      72
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "先听海",
+    "layout": "冬港全景，灯塔居右",
+    "start": "日落，旅馆外。",
+    "action": "海面反光闪烁，海鸥掠过太阳。",
+    "end": "镜头落向旅馆窗内。",
+    "description": "冬港全景，灯塔居右。海面反光闪烁，海鸥掠过太阳。",
+    "soundscape": "浪声和高音琴键",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "海面反光闪烁，海鸥掠过太阳。"
+      },
+      "layout": {
+        "file": "inputs/harbour.png",
+        "use": "港湾远景，暖光在左，灯塔在右侧，留足水面。"
+      }
+    },
+    "key_review": "港湾远景，暖光在左，灯塔在右侧，留足水面。"
+  },
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "diagnostic": {
+    "mean_delta": 2.019,
+    "peaks": [
+      {
+        "frame": 8,
+        "delta": 12.363
+      },
+      {
+        "frame": 6,
+        "delta": 12.34
+      },
+      {
+        "frame": 7,
+        "delta": 11.842
+      },
+      {
+        "frame": 9,
+        "delta": 11.7
+      },
+      {
+        "frame": 10,
+        "delta": 11.217
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

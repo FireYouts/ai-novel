@@ -1,0 +1,301 @@
+{
+  "board_hash": "bf2d67d5958e6d40260b56f89781c1e582725f93e75b5f403d4b239f96d2173f",
+  "fps": 24,
+  "frames": 720,
+  "shots": [
+    {
+      "id": "S01",
+      "edit": [
+        0,
+        72
+      ],
+      "use": [
+        0,
+        72
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S01.mp4",
+          "source": [
+            0,
+            72
+          ],
+          "kind": "video",
+          "edit": [
+            0,
+            72
+          ]
+        }
+      ],
+      "action": "海面反光闪烁，海鸥掠过太阳。",
+      "purpose": "先听海"
+    },
+    {
+      "id": "S02",
+      "edit": [
+        72,
+        156
+      ],
+      "use": [
+        0,
+        84
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S02.mp4",
+          "source": [
+            0,
+            84
+          ],
+          "kind": "video",
+          "edit": [
+            72,
+            156
+          ]
+        }
+      ],
+      "action": "孩子推着小船溜进桌面，指尖撤开。",
+      "purpose": "给餐巾找个新用途"
+    },
+    {
+      "id": "S03",
+      "edit": [
+        156,
+        240
+      ],
+      "use": [
+        0,
+        84
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S03.mp4",
+          "source": [
+            0,
+            84
+          ],
+          "kind": "video",
+          "edit": [
+            156,
+            240
+          ]
+        }
+      ],
+      "action": "外婆朝左下移眼，低头从眼镜上方看。",
+      "purpose": "外婆发现小船"
+    },
+    {
+      "id": "S04",
+      "edit": [
+        240,
+        312
+      ],
+      "use": [
+        0,
+        72
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S04.mp4",
+          "source": [
+            0,
+            72
+          ],
+          "kind": "video",
+          "edit": [
+            240,
+            312
+          ]
+        }
+      ],
+      "action": "女孩抬眼、合眼，缩到桌边。",
+      "purpose": "以为要挨训"
+    },
+    {
+      "id": "S05",
+      "edit": [
+        312,
+        396
+      ],
+      "use": [
+        0,
+        84
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S05.mp4",
+          "source": [
+            0,
+            84
+          ],
+          "kind": "video",
+          "edit": [
+            312,
+            396
+          ]
+        }
+      ],
+      "action": "眉眼放松，外婆微笑，垂头。",
+      "purpose": "大人也会玩"
+    },
+    {
+      "id": "S06",
+      "edit": [
+        396,
+        504
+      ],
+      "use": [
+        0,
+        108
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S06.mp4",
+          "source": [
+            0,
+            108
+          ],
+          "kind": "video",
+          "edit": [
+            396,
+            504
+          ]
+        }
+      ],
+      "action": "外婆的手从右推入第二艘船，撤手，两只船相伴。",
+      "purpose": "陪她出海"
+    },
+    {
+      "id": "S07",
+      "edit": [
+        504,
+        588
+      ],
+      "use": [
+        0,
+        84
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S07.mp4",
+          "source": [
+            0,
+            84
+          ],
+          "kind": "video",
+          "edit": [
+            504,
+            588
+          ]
+        }
+      ],
+      "action": "女孩探出头，看船，再看外婆，笑开。",
+      "purpose": "这回不怕了"
+    },
+    {
+      "id": "S08",
+      "edit": [
+        588,
+        648
+      ],
+      "use": [
+        0,
+        60
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S08.mp4",
+          "source": [
+            0,
+            60
+          ],
+          "kind": "video",
+          "edit": [
+            588,
+            648
+          ]
+        }
+      ],
+      "action": "两人俯向餐巾船，笑着相互靠近。",
+      "purpose": "祖孙同框"
+    },
+    {
+      "id": "S09",
+      "edit": [
+        648,
+        720
+      ],
+      "use": [
+        0,
+        72
+      ],
+      "mode": "External",
+      "method": "逐帧绘制预演",
+      "parts": [
+        {
+          "file": "drafts/S09.mp4",
+          "source": [
+            0,
+            72
+          ],
+          "kind": "video",
+          "edit": [
+            648,
+            720
+          ]
+        }
+      ],
+      "action": "两条船随浪摇晃，片名在天际出现。",
+      "purpose": "抵达想象中的海"
+    }
+  ],
+  "audio": [
+    {
+      "file": "inputs/music.wav",
+      "frames": [
+        0,
+        720
+      ],
+      "gain_db": 0
+    }
+  ],
+  "sha256": {
+    "drafts/S01.mp4": "569c27908c5ac6b60bcc8766d30cad25956633255ecb58d5ed268b3619a599e6",
+    "drafts/S02.mp4": "122fcb9968c95c436a446bc1233d72ee544e5603e43bc239d39fdbb79420ab30",
+    "drafts/S03.mp4": "70900cd3328628e6a958e2aadc4c647f571fb976bb44e19723fca2ff5d81af8a",
+    "drafts/S04.mp4": "37c0611508150e27a4b3023ab974fb749cef81837f1f4a374502aadbac9882a6",
+    "drafts/S05.mp4": "6ff4d970aba3d28308a100b25d6004e2ab2724f44b395c55992430c6aa4a2898",
+    "drafts/S06.mp4": "6c0c15b34371eba4594f30c6e25d236b219dd0c9c192ff3b32546151bd38337b",
+    "drafts/S07.mp4": "0c319ee2e2bbc34325928e05ff8c76f96d7c09e049c84063892375d7f8403594",
+    "drafts/S08.mp4": "f2d23e7624ec243cb6efb4b5b357fb03c9d0371c4200cca5bc628f5278146a37",
+    "drafts/S09.mp4": "cece81d1e6738b44c5ae5fb46fc46fa2942f956e1eca432c1ccf60684778c6e3",
+    "inputs/music.wav": "6d444a8ffad3d53078075e40d9e840cd87bfcf2f27cb95d38b7f6383303f02ab"
+  },
+  "media": {
+    "frames": 720,
+    "fps": 24,
+    "canvas": [
+      1280,
+      772
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "dd460c739d412744cdfaee2ab8c7c38506b53d89c15e0c75eb7230bc3e96dca9"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S01",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S01.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S01.mp4"
+    },
+    "frames": 72,
+    "use": [
+      0,
+      72
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "先听海",
+    "layout": "冬港全景，灯塔居右",
+    "start": "日落，旅馆外。",
+    "action": "海面反光闪烁，海鸥掠过太阳。",
+    "end": "镜头落向旅馆窗内。",
+    "description": "冬港全景，灯塔居右。海面反光闪烁，海鸥掠过太阳。",
+    "soundscape": "浪声和高音琴键",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "海面反光闪烁，海鸥掠过太阳。"
+      },
+      "layout": {
+        "file": "inputs/harbour.png",
+        "use": "港湾远景，暖光在左，灯塔在右侧，留足水面。"
+      }
+    },
+    "key_review": "港湾远景，暖光在左，灯塔在右侧，留足水面。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/S01.mp4": "4002b6357e2bdbc2b5c922d0f3e8eed3583f8f98cf5d74c7118f667d29ae263f"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

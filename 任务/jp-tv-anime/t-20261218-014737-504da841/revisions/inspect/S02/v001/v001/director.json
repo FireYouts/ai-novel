@@ -1,0 +1,108 @@
+{
+  "source": "results/S02/v001/take.mp4",
+  "media": {
+    "frames": 84,
+    "fps": 24,
+    "canvas": [
+      2048,
+      1152
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "65dc726953488154df47cd2aa45af29e00d813dbb0e59d615abc73c603ed50e4"
+  },
+  "use": [
+    0,
+    84
+  ],
+  "review": "results/S02/v001/review.json",
+  "basis": "results/S02/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物的形状与原画是否相符？预演模型不能判断的部分请标明。",
+    "动作 · 重心和接触顺序是否成立？起势、受力与收势各发生在哪几帧？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 视线、轴线、构图及光向与相邻镜头是否连续？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S02",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S02.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S02.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "给餐巾找个新用途",
+    "layout": "桌面，左侧来手",
+    "start": "镜头落向旅馆窗内。",
+    "action": "孩子推着小船溜进桌面，指尖撤开。",
+    "end": "第一艘小船停住，身边传来脚步。",
+    "description": "桌面，左侧来手。孩子推着小船溜进桌面，指尖撤开。",
+    "soundscape": "布料滑动与两下脚步",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "孩子推着小船溜进桌面，指尖撤开。"
+      },
+      "layout": {
+        "file": "inputs/table.png",
+        "use": "手背上亮，食指推红边餐巾船，船心亮，船底有投影。"
+      }
+    },
+    "key_review": "手背上亮，食指推红边餐巾船，船心亮，船底有投影。"
+  },
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "diagnostic": {
+    "mean_delta": 0.375,
+    "peaks": [
+      {
+        "frame": 34,
+        "delta": 1.185
+      },
+      {
+        "frame": 33,
+        "delta": 1.155
+      },
+      {
+        "frame": 35,
+        "delta": 1.152
+      },
+      {
+        "frame": 36,
+        "delta": 1.136
+      },
+      {
+        "frame": 37,
+        "delta": 1.132
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

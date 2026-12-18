@@ -1,0 +1,34 @@
+{
+  "context": "650ee4c6ee473f8481ee7e773249a5104a3d8763e54bd450dd06bde66506c228",
+  "audio": "c173166a2057744b400a8bf7d38c3dc63ad923456bb9d26f407ce93657f09155",
+  "files": {
+    "base.mp4": "c85fd4d32f9fd8b5097399921c14d5b1135f9906aefd3940dffa9b4f581863fc"
+  },
+  "renders": {
+    "base.mp4": {
+      "kind": "anime",
+      "model": "Real-ESRGAN AnimeVideo-v3",
+      "version": "v0.2.5.0",
+      "native_scale": 4,
+      "scale": 2,
+      "frames_processed": 720,
+      "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "torch": "2.7.0+cu128",
+      "precision": "fp16",
+      "tiled": false,
+      "opencv": "4.11.0",
+      "resample": "RGB16 INTER_LANCZOS4",
+      "input_filter": "scale=iw:ih:flags=bicubic:in_color_matrix=bt709:in_range=tv:out_range=full,format=rgb48le",
+      "output_filter": "scale=iw:ih:out_color_matrix=bt709:in_range=full:out_range=tv,format=yuv420p",
+      "weights_sha256": "b8a8376811077954d82ca3fcf476f1ac3da3e8a68a4f4d71363008000a18b75d",
+      "seconds": 139.72,
+      "width": 4096,
+      "height": 2304,
+      "fps": 24,
+      "audio": "AAC stream copy",
+      "video": "libx264 CRF 13 medium",
+      "temporal_filter": false
+    }
+  },
+  "offsets": []
+}

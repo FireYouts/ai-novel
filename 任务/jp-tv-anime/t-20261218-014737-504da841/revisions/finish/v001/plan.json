@@ -1,0 +1,27 @@
+{
+  "plan": {
+    "source": "v001",
+    "mode": "final",
+    "base": "anime",
+    "reference": "base",
+    "groups": [],
+    "canvas": [
+      4096,
+      2304
+    ],
+    "holds": [],
+    "cuts": [
+      72,
+      156,
+      240,
+      312,
+      396,
+      504,
+      588,
+      648
+    ],
+    "frames": 720
+  },
+  "source_sha256": "a61edf8f03fbd8aff27d7f6b7127e5965cb1ece3972bd6ea4c0ae2994e731f92",
+  "edit_hash": "3292b1c931a7dd055b500a1c3bfb1756c44f97c7441316c002a913b94c8f2300"
+}

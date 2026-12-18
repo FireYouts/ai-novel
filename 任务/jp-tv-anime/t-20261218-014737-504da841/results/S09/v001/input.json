@@ -1,0 +1,62 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S09",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S09.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S09.mp4"
+    },
+    "frames": 72,
+    "use": [
+      0,
+      72
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "抵达想象中的海",
+    "layout": "水面全景，回到开头的灯塔",
+    "start": "以两船为接点，进入想象。",
+    "action": "两条船随浪摇晃，片名在天际出现。",
+    "end": "在余晖中结束。",
+    "description": "水面全景，回到开头的灯塔。两条船随浪摇晃，片名在天际出现。",
+    "soundscape": "长音落入浪声",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "两条船随浪摇晃，片名在天际出现。"
+      },
+      "layout": {
+        "file": "inputs/harbour.png",
+        "use": "与片头同光色，海面及片名上方不加文字。"
+      }
+    },
+    "key_review": "与片头同光色，海面及片名上方不加文字。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/S09.mp4": "2cf364f738aef87954a56ca2d336b9eb19055611b9087ecc47cd04ee748dca88"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

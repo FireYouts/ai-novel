@@ -1,0 +1,108 @@
+{
+  "source": "results/S05/v001/take.mp4",
+  "media": {
+    "frames": 84,
+    "fps": 24,
+    "canvas": [
+      2048,
+      1152
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "9b6c323b1dde3490fb7fbbe58242e959aadf6539eedf487880468fe5736ded21"
+  },
+  "use": [
+    0,
+    84
+  ],
+  "review": "results/S05/v001/review.json",
+  "basis": "results/S05/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物的形状与原画是否相符？预演模型不能判断的部分请标明。",
+    "动作 · 重心和接触顺序是否成立？起势、受力与收势各发生在哪几帧？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 视线、轴线、构图及光向与相邻镜头是否连续？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S05",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S05.mp4",
+    "animatic": {
+      "method": "逐帧绘制预演",
+      "file": "drafts/S05.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "大人也会玩",
+    "layout": "外婆特写，左下为孙女",
+    "start": "孩子只敢从桌沿偷看。",
+    "action": "眉眼放松，外婆微笑，垂头。",
+    "end": "外婆在桌边弯下腰。",
+    "description": "外婆特写，左下为孙女。眉眼放松，外婆微笑，垂头。",
+    "soundscape": "旋律轻轻回来，餐巾窸窣",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "眉眼放松，外婆微笑，垂头。"
+      },
+      "layout": {
+        "file": "inputs/matron.png",
+        "use": "从同一外婆拍次接续眉眼变化，服装与光位不变。"
+      }
+    },
+    "key_review": "从同一外婆拍次接续眉眼变化，服装与光位不变。"
+  },
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "diagnostic": {
+    "mean_delta": 0.92,
+    "peaks": [
+      {
+        "frame": 4,
+        "delta": 4.743
+      },
+      {
+        "frame": 50,
+        "delta": 3.592
+      },
+      {
+        "frame": 24,
+        "delta": 3.508
+      },
+      {
+        "frame": 43,
+        "delta": 3.48
+      },
+      {
+        "frame": 77,
+        "delta": 3.233
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

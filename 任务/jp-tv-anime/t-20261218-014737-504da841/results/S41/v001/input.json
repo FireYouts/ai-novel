@@ -1,0 +1,53 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "旅馆外婆盘发金丝眼镜，女孩栗色短发。",
+    "line": "暖褐面线，发梢收尖",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S41",
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "frames": 90,
+    "use": [
+      0,
+      90
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "以为要挨训",
+    "layout": "孩子近景，脸向右",
+    "start": "外婆盯着桌面。",
+    "action": "女孩抬眼、合眼，缩到桌边。",
+    "end": "孩子只敢从桌沿偷看。",
+    "description": "Locked camera single continuous shot. Hand-drawn Japanese TV anime, precise 2D cel shading. A little girl with short auburn hair wearing a yellow scarf is sitting in a sunlit dining room at a table. She anxiously glances up to her right, then slowly ducks her head down, squeezing her eyes closed as she hunches in embarrassment. She stays low briefly. Suddenly her eyes pop open in surprise at something low in front of her, she straightens up and looks up to screen right with a delighted joyful wide smile, eyes curving into happy arcs. Hair tips bounce softly and settle. Keep the lighting warm and background still, silent reaction, no speaking. No other people or objects appear.",
+    "soundscape": "A distant soft sea breeze in the quiet room. No voices, no music.",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "女孩抬眼、合眼，缩到桌边。"
+      }
+    },
+    "first": "inputs/child-C.png",
+    "seed": 8369,
+    "key_review": "女孩朝右仰视，嘴角收紧，眼下雀斑、蜂蜜色围巾、两枚发夹，桌面在最下方。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Locked camera single continuous shot. Hand-drawn Japanese TV anime, precise 2D cel shading. A little girl with short auburn hair wearing a yellow scarf is sitting in a sunlit dining room at a table. She anxiously glances up to her right, then slowly ducks her head down, squeezing her eyes closed as she hunches in embarrassment. She stays low briefly. Suddenly her eyes pop open in surprise at something low in front of her, she straightens up and looks up to screen right with a delighted joyful wide smile, eyes curving into happy arcs. Hair tips bounce softly and settle. Keep the lighting warm and background still, silent reaction, no speaking. No other people or objects appear.\noverall_soundscape: A distant soft sea breeze in the quiet room. No voices, no music.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/child-C.png": "87ed6014681710b17d62ed7d74033bca08336e2bfac081b5c35f37cfc5a5ffe1"
+  }
+}
