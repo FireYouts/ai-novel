@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-18T13:58:16+00:00",
+  "updated_at": "2026-12-18T14:20:20+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -25,7 +25,10 @@
       "output": "revisions/plan/v006/plan.json"
     },
     "acting": {
-      "status": "pending"
+      "status": "completed",
+      "note": "VoxCPM2 两人27句试演和3段笑声已复听。82镜按原分镜转录，123段视线及38段转面，干声和临时环境试听均160秒。入口 results/配音试演.html。停在 acting。",
+      "updated_at": "2026-12-18T14:20:20+00:00",
+      "output": "results/acting.json"
     },
     "animatic": {
       "status": "pending"

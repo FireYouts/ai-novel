@@ -1,0 +1,32 @@
+{
+  "engine": "VoxCPM2",
+  "mode": "continuation",
+  "prompt": {
+    "rate": 48000,
+    "samples": 168240,
+    "seconds": 3.505,
+    "sha256": "e38e112c80303dcce42cd7184179ddbcc83e7b6d205eca9ac1f4ec8afce9d730",
+    "start": 0.0,
+    "end": 3.505
+  },
+  "options": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 12,
+    "max_len": 96,
+    "normalize": false,
+    "denoise": false,
+    "retry_badcase": true
+  },
+  "transcript_sha256": "e3ca424bb100ec47445b11daaf69247b8b7bc9a3da85bdbf16cceb7286f1569b",
+  "source": "作者提供的《锚刃旋游》预告。达妮卡，分离人声取 [[51.78, 54.1], [61.38, 62.44]] 秒。",
+  "request": {
+    "text": "扯红的！",
+    "seed": 1071
+  },
+  "output": {
+    "rate": 48000,
+    "samples": 53760,
+    "seconds": 1.12,
+    "sha256": "606d3cb2c642f237970a05804fef8f97807fee830c750289fa186bbe71db6e54"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "engine": "VoxCPM2",
+  "mode": "continuation",
+  "prompt": {
+    "rate": 48000,
+    "samples": 114360,
+    "seconds": 2.3825,
+    "sha256": "c2e1c80bbdda660eae78e7d1fe7b49b6a424fb1af573fe4d5d8f531442763e8a",
+    "start": 0.0,
+    "end": 2.3825
+  },
+  "options": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 12,
+    "max_len": 96,
+    "normalize": false,
+    "denoise": false,
+    "retry_badcase": true
+  },
+  "transcript_sha256": "c80fa25180d7d1cd94ac8486c6c2752d58e22464e900b323ef0b7d36de80e1d3",
+  "source": "作者提供的《锚刃旋游》预告。达妮卡，分离人声取 [[51.78, 54.1]] 秒。",
+  "request": {
+    "text": "怕你把油蹭上去。",
+    "seed": 122
+  },
+  "output": {
+    "rate": 48000,
+    "samples": 115200,
+    "seconds": 2.4,
+    "sha256": "f76bf9eb21d10e753e9a3b035187c55c72b1e9893391e8fdbfd3badd37c6a1d4"
+  }
+}

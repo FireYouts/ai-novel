@@ -1,0 +1,32 @@
+{
+  "engine": "VoxCPM2",
+  "mode": "continuation",
+  "prompt": {
+    "rate": 48000,
+    "samples": 176640,
+    "seconds": 3.68,
+    "sha256": "c6a21f868d59921db25ac1b3d7150b5bc3835a33553b87f6f2553988212a06a2",
+    "start": 0.0,
+    "end": 3.68
+  },
+  "options": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 12,
+    "max_len": 96,
+    "normalize": false,
+    "denoise": false,
+    "retry_badcase": true
+  },
+  "transcript_sha256": "98e7200f81376921c5079ed03eb8eb9b39b2887e1d0c456ce0f309a5673075c3",
+  "source": "作者提供的《锚刃旋游》预告。薇斯纳，分离人声取 [[138.86, 141.385], [141.74, 142.77]] 秒。",
+  "request": {
+    "text": "达妮卡，什么时候还我？",
+    "seed": 1536
+  },
+  "output": {
+    "rate": 48000,
+    "samples": 115200,
+    "seconds": 2.4,
+    "sha256": "0cdc17c411efe4a390b16cb61b1e175344b5cb622de3d0357dcf27fd0541e313"
+  }
+}

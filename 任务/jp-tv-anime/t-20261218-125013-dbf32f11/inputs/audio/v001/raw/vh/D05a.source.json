@@ -1,0 +1,32 @@
+{
+  "engine": "VoxCPM2",
+  "mode": "continuation",
+  "prompt": {
+    "rate": 48000,
+    "samples": 138360,
+    "seconds": 2.8825,
+    "sha256": "790e371a960ee8cedd650f806145cd4984aad97c33823fd34e7a96890e939d9c",
+    "start": 0.0,
+    "end": 2.8825
+  },
+  "options": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 12,
+    "max_len": 96,
+    "normalize": false,
+    "denoise": false,
+    "retry_badcase": true
+  },
+  "transcript_sha256": "f5d77f2bb5788ff4afac2c05bd27b4af428dc8607571f23dde00c45ac799e354",
+  "source": "作者提供的《锚刃旋游》预告。薇斯纳，分离人声取 [[88.33, 91.15]] 秒。",
+  "request": {
+    "text": "晚了！",
+    "seed": 1071
+  },
+  "output": {
+    "rate": 48000,
+    "samples": 53760,
+    "seconds": 1.12,
+    "sha256": "36d8e7aef76da25a24e89d1f67fe16bee49063d4905c4b86ea5e432c46bc458a"
+  }
+}

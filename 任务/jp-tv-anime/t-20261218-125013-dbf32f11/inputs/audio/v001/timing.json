@@ -1,0 +1,1089 @@
+{
+  "rate": 48000,
+  "frames": 3840,
+  "frame_samples": 2000,
+  "origin": "VoxCPM2 原声续读。取样范围按预告秒数，裁切范围按生成文件单声道采样。",
+  "references": {
+    "d": [
+      "达妮卡",
+      [
+        [
+          51.78,
+          54.1
+        ]
+      ],
+      "怎么会呢？我相信你能躲开。"
+    ],
+    "dl": [
+      "达妮卡",
+      [
+        [
+          51.78,
+          54.1
+        ],
+        [
+          61.38,
+          62.44
+        ]
+      ],
+      "怎么会呢？我相信你能躲开。到此为止了。"
+    ],
+    "vl": [
+      "薇斯纳",
+      [
+        [
+          138.86,
+          141.385
+        ],
+        [
+          141.74,
+          142.77
+        ]
+      ],
+      "能从维修厂偷零件组装出这家伙，倒也有点本事。"
+    ],
+    "vh": [
+      "薇斯纳",
+      [
+        [
+          88.33,
+          91.15
+        ]
+      ],
+      "怎么说扔就扔啊？你还有基本的良心吗？"
+    ]
+  },
+  "clips": [
+    {
+      "id": "D01",
+      "range": [
+        341,
+        370
+      ],
+      "file": "inputs/audio/v001/clips/D01.wav",
+      "source": "inputs/audio/v001/raw/d/D01b.wav",
+      "crop_samples": [
+        86160,
+        143520
+      ],
+      "output_samples": [
+        682000,
+        739360
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "钓一条，就走。",
+        "seed": 122
+      },
+      "gain_db": -1.886,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.66
+    },
+    {
+      "id": "D02",
+      "range": [
+        490,
+        532
+      ],
+      "file": "inputs/audio/v001/clips/D02.wav",
+      "source": "inputs/audio/v001/raw/dl/D02a.wav",
+      "crop_samples": [
+        9360,
+        92160
+      ],
+      "output_samples": [
+        980000,
+        1062800
+      ],
+      "prompt": "dl",
+      "take": {
+        "text": "抄网挪挪，硌着我了。",
+        "seed": 1071
+      },
+      "gain_db": -2.329,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.32
+    },
+    {
+      "id": "D03",
+      "range": [
+        562,
+        597
+      ],
+      "file": "inputs/audio/v001/clips/D03.wav",
+      "source": "inputs/audio/v001/raw/vl/D03b.wav",
+      "crop_samples": [
+        7968,
+        77376
+      ],
+      "output_samples": [
+        1124000,
+        1193408
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "好歹叫声“哎呀”嘛！",
+        "seed": 1071
+      },
+      "gain_db": -4.04,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.89
+    },
+    {
+      "id": "D04",
+      "range": [
+        637,
+        649
+      ],
+      "file": "inputs/audio/v001/clips/D04.wav",
+      "source": "inputs/audio/v001/raw/d/D04a.wav",
+      "crop_samples": [
+        46464,
+        69072
+      ],
+      "output_samples": [
+        1274000,
+        1296608
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "哎呀。",
+        "seed": 1071
+      },
+      "gain_db": -2.53,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.27
+    },
+    {
+      "id": "D05",
+      "range": [
+        660,
+        676
+      ],
+      "file": "inputs/audio/v001/clips/D05.wav",
+      "source": "inputs/audio/v001/raw/vh/D05a.wav",
+      "crop_samples": [
+        16944,
+        48144
+      ],
+      "output_samples": [
+        1320000,
+        1351200
+      ],
+      "prompt": "vh",
+      "take": {
+        "text": "晚了！",
+        "seed": 1071
+      },
+      "gain_db": -3.626,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -5.38
+    },
+    {
+      "id": "D06",
+      "range": [
+        994,
+        1041
+      ],
+      "file": "inputs/audio/v001/clips/D06.wav",
+      "source": "inputs/audio/v001/raw/vl/D06a.wav",
+      "crop_samples": [
+        8016,
+        101712
+      ],
+      "output_samples": [
+        1988000,
+        2081696
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "还等我吃完？怕我噎着呀？",
+        "seed": 1536
+      },
+      "gain_db": -4.232,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -5.79
+    },
+    {
+      "id": "D07",
+      "range": [
+        1061,
+        1092
+      ],
+      "file": "inputs/audio/v001/clips/D07.wav",
+      "source": "inputs/audio/v001/raw/d/D07b.wav",
+      "crop_samples": [
+        43200,
+        105024
+      ],
+      "output_samples": [
+        2122000,
+        2183824
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "怕你把油蹭上去。",
+        "seed": 122
+      },
+      "gain_db": -0.76,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.27
+    },
+    {
+      "id": "D08",
+      "range": [
+        1166,
+        1229
+      ],
+      "file": "inputs/audio/v001/clips/D08.wav",
+      "source": "inputs/audio/v001/raw/vl/D08b.wav",
+      "crop_samples": [
+        3024,
+        128640
+      ],
+      "output_samples": [
+        2332000,
+        2457616
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "又疼啦？收竿吧……",
+        "seed": 1071
+      },
+      "gain_db": -2.208,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.09
+    },
+    {
+      "id": "D09",
+      "range": [
+        1251,
+        1281
+      ],
+      "file": "inputs/audio/v001/clips/D09.wav",
+      "source": "inputs/audio/v001/raw/d/D09b.wav",
+      "crop_samples": [
+        42720,
+        101568
+      ],
+      "output_samples": [
+        2502000,
+        2560848
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "可你都等了一天了。",
+        "seed": 122
+      },
+      "gain_db": 0.006,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.32
+    },
+    {
+      "id": "D10",
+      "range": [
+        1296,
+        1318
+      ],
+      "file": "inputs/audio/v001/clips/D10.wav",
+      "source": "inputs/audio/v001/raw/vl/D10b.wav",
+      "crop_samples": [
+        24240,
+        66480
+      ],
+      "output_samples": [
+        2592000,
+        2634240
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "你不也，",
+        "seed": 1071
+      },
+      "gain_db": -6.952,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -9.4
+    },
+    {
+      "id": "D11",
+      "range": [
+        1825,
+        1843
+      ],
+      "file": "inputs/audio/v001/clips/D11.wav",
+      "source": "inputs/audio/v001/raw/vh/D11a.wav",
+      "crop_samples": [
+        35664,
+        70128
+      ],
+      "output_samples": [
+        3650000,
+        3684464
+      ],
+      "prompt": "vh",
+      "take": {
+        "text": "再来一回！",
+        "seed": 1071
+      },
+      "gain_db": -3.338,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -4.47
+    },
+    {
+      "id": "D12",
+      "range": [
+        1861,
+        1879
+      ],
+      "file": "inputs/audio/v001/clips/D12.wav",
+      "source": "inputs/audio/v001/raw/dl/D12a.wav",
+      "crop_samples": [
+        8640,
+        43584
+      ],
+      "output_samples": [
+        3722000,
+        3756944
+      ],
+      "prompt": "dl",
+      "take": {
+        "text": "它同意了。",
+        "seed": 1071
+      },
+      "gain_db": -1.582,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.27
+    },
+    {
+      "id": "D13",
+      "range": [
+        1969,
+        1981
+      ],
+      "file": "inputs/audio/v001/clips/D13.wav",
+      "source": "inputs/audio/v001/raw/d/D04a.wav",
+      "crop_samples": [
+        46464,
+        69072
+      ],
+      "output_samples": [
+        3938000,
+        3960608
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "哎呀。",
+        "seed": 1071
+      },
+      "gain_db": -2.53,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.27
+    },
+    {
+      "id": "D14",
+      "range": [
+        2000,
+        2029
+      ],
+      "file": "inputs/audio/v001/clips/D14.wav",
+      "source": "inputs/audio/v001/raw/vh/D14a.wav",
+      "crop_samples": [
+        15936,
+        73824
+      ],
+      "output_samples": [
+        4000000,
+        4057888
+      ],
+      "prompt": "vh",
+      "take": {
+        "text": "偏挑这时候？！",
+        "seed": 1071
+      },
+      "gain_db": -1.631,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.27
+    },
+    {
+      "id": "D15",
+      "range": [
+        2052,
+        2073
+      ],
+      "file": "inputs/audio/v001/clips/D15.wav",
+      "source": "inputs/audio/v001/raw/dl/D15a.wav",
+      "crop_samples": [
+        9024,
+        50976
+      ],
+      "output_samples": [
+        4104000,
+        4145952
+      ],
+      "prompt": "dl",
+      "take": {
+        "text": "这回晚了吗？",
+        "seed": 1071
+      },
+      "gain_db": -1.651,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.84
+    },
+    {
+      "id": "D16",
+      "range": [
+        2270,
+        2288
+      ],
+      "file": "inputs/audio/v001/clips/D16.wav",
+      "source": "inputs/audio/v001/raw/dl/D16a.wav",
+      "crop_samples": [
+        9888,
+        45888
+      ],
+      "output_samples": [
+        4540000,
+        4576000
+      ],
+      "prompt": "dl",
+      "take": {
+        "text": "扯红的！",
+        "seed": 1071
+      },
+      "gain_db": -2.769,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.35
+    },
+    {
+      "id": "D17",
+      "range": [
+        2291,
+        2327
+      ],
+      "file": "inputs/audio/v001/clips/D17.wav",
+      "source": "inputs/audio/v001/raw/vh2/D17e.wav",
+      "crop_samples": [
+        720,
+        72720
+      ],
+      "output_samples": [
+        4582000,
+        4654000
+      ],
+      "prompt": "vh",
+      "take": {
+        "text": "我能不认识吗？！",
+        "seed": 2377
+      },
+      "gain_db": -2.092,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -2.82
+    },
+    {
+      "id": "D18",
+      "range": [
+        2671,
+        2685
+      ],
+      "file": "inputs/audio/v001/clips/D18.wav",
+      "source": "inputs/audio/v001/raw/dl/D18a.wav",
+      "crop_samples": [
+        1152,
+        28320
+      ],
+      "output_samples": [
+        5342000,
+        5369168
+      ],
+      "prompt": "dl",
+      "take": {
+        "text": "薇斯纳。",
+        "seed": 1071
+      },
+      "gain_db": 0.431,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.0
+    },
+    {
+      "id": "D19",
+      "range": [
+        2782,
+        2822
+      ],
+      "file": "inputs/audio/v001/clips/D19.wav",
+      "source": "inputs/audio/v001/raw/dl/D19a.wav",
+      "crop_samples": [
+        1536,
+        81072
+      ],
+      "output_samples": [
+        5564000,
+        5643536
+      ],
+      "prompt": "dl",
+      "take": {
+        "text": "那条，算一人半条。",
+        "seed": 1071
+      },
+      "gain_db": -2.823,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.37
+    },
+    {
+      "id": "D20",
+      "range": [
+        2828,
+        2884
+      ],
+      "file": "inputs/audio/v001/clips/D20.wav",
+      "source": "inputs/audio/v001/raw/vl/D20b.wav",
+      "crop_samples": [
+        8064,
+        118464
+      ],
+      "output_samples": [
+        5656000,
+        5766400
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "还差半条，借我点饵？",
+        "seed": 1071
+      },
+      "gain_db": -2.699,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -4.29
+    },
+    {
+      "id": "D21",
+      "range": [
+        2947,
+        2963
+      ],
+      "file": "inputs/audio/v001/clips/D21.wav",
+      "source": "inputs/audio/v001/raw/d/D21b.wav",
+      "crop_samples": [
+        44064,
+        74160
+      ],
+      "output_samples": [
+        5894000,
+        5924096
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "你的呢。",
+        "seed": 122
+      },
+      "gain_db": -1.333,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -6.59
+    },
+    {
+      "id": "D22",
+      "range": [
+        3176,
+        3231
+      ],
+      "file": "inputs/audio/v001/clips/D22.wav",
+      "source": "inputs/audio/v001/raw/vl/D22b.wav",
+      "crop_samples": [
+        6720,
+        115152
+      ],
+      "output_samples": [
+        6352000,
+        6460432
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "特意挑的。一条鱼都没有！",
+        "seed": 1071
+      },
+      "gain_db": -4.988,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -5.03
+    },
+    {
+      "id": "D23",
+      "range": [
+        3381,
+        3438
+      ],
+      "file": "inputs/audio/v001/clips/D23.wav",
+      "source": "inputs/audio/v001/raw/vl2/D23d.wav",
+      "crop_samples": [
+        13440,
+        126144
+      ],
+      "output_samples": [
+        6762000,
+        6874704
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "哎呀。忘了我会飞啦？",
+        "seed": 1551
+      },
+      "gain_db": -4.839,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -6.61
+    },
+    {
+      "id": "D24",
+      "range": [
+        3457,
+        3470
+      ],
+      "file": "inputs/audio/v001/clips/D24.wav",
+      "source": "inputs/audio/v001/raw/d/D24b.wav",
+      "crop_samples": [
+        73440,
+        97920
+      ],
+      "output_samples": [
+        6914000,
+        6938480
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "没忘。",
+        "seed": 122
+      },
+      "gain_db": -2.346,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -4.65
+    },
+    {
+      "id": "D25",
+      "range": [
+        3562,
+        3616
+      ],
+      "file": "inputs/audio/v001/clips/D25.wav",
+      "source": "inputs/audio/v001/raw/vl/D25a.wav",
+      "crop_samples": [
+        6912,
+        113424
+      ],
+      "output_samples": [
+        7124000,
+        7230512
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "达妮卡，什么时候还我？",
+        "seed": 1536
+      },
+      "gain_db": -2.71,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.56
+    },
+    {
+      "id": "D26",
+      "range": [
+        3632,
+        3673
+      ],
+      "file": "inputs/audio/v001/clips/D26.wav",
+      "source": "inputs/audio/v001/raw/d/D26b.wav",
+      "crop_samples": [
+        83424,
+        163536
+      ],
+      "output_samples": [
+        7264000,
+        7344112
+      ],
+      "prompt": "d",
+      "take": {
+        "text": "钓一条，就还你。",
+        "seed": 122
+      },
+      "gain_db": -1.707,
+      "gap_attenuation_seconds": [
+        2.5,
+        2.79
+      ],
+      "peak_dbfs": -3.69
+    },
+    {
+      "id": "D27",
+      "range": [
+        3779,
+        3836
+      ],
+      "file": "inputs/audio/v001/clips/D27.wav",
+      "source": "inputs/audio/v001/raw/vh2/D27c.wav",
+      "crop_samples": [
+        11232,
+        125232
+      ],
+      "output_samples": [
+        7558000,
+        7672000
+      ],
+      "prompt": "vh",
+      "take": {
+        "text": "别撕了！连签儿一块儿倒！",
+        "seed": 960
+      },
+      "gain_db": -3.084,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -3.24
+    },
+    {
+      "id": "L1",
+      "range": [
+        3065,
+        3100
+      ],
+      "file": "inputs/audio/v001/clips/L1.wav",
+      "source": "inputs/audio/v001/raw/vl2/N01.wav",
+      "crop_samples": [
+        4368,
+        72480
+      ],
+      "output_samples": [
+        6130000,
+        6198112
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "噗，哈哈，哈哈哈！",
+        "seed": 1071
+      },
+      "gain_db": -8.542,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -9.28,
+      "intent": "一小声气息先漏出来，笑着埋进右肩。",
+      "speaker": "薇斯纳"
+    },
+    {
+      "id": "L1b",
+      "range": [
+        3103,
+        3121
+      ],
+      "file": "inputs/audio/v001/clips/L1b.wav",
+      "source": "inputs/audio/v001/raw/vl2/N03.wav",
+      "crop_samples": [
+        69504,
+        104304
+      ],
+      "output_samples": [
+        6206000,
+        6240800
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "呵呵，哈哈哈哈！",
+        "seed": 1370
+      },
+      "gain_db": -7.613,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -8.49,
+      "intent": "肩头卸力，笑着起身，经过椅背时停一口气。",
+      "speaker": "薇斯纳"
+    },
+    {
+      "id": "L2",
+      "range": [
+        3141,
+        3166
+      ],
+      "file": "inputs/audio/v001/clips/L2.wav",
+      "source": "inputs/audio/v001/raw/vl2/N01.wav",
+      "crop_samples": [
+        76320,
+        125808
+      ],
+      "output_samples": [
+        6282000,
+        6331488
+      ],
+      "prompt": "vl",
+      "take": {
+        "text": "噗，哈哈，哈哈哈！",
+        "seed": 1071
+      },
+      "gain_db": -5.332,
+      "gap_attenuation_seconds": null,
+      "peak_dbfs": -6.12,
+      "intent": "绕到另一侧，吸一口气，笑着靠稳。",
+      "speaker": "薇斯纳"
+    }
+  ],
+  "dub": [
+    {
+      "speaker": "达妮卡",
+      "text": "钓一条就走。",
+      "tag": "",
+      "shot": "S10",
+      "frames": [
+        341,
+        370
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "抄网挪挪，硌着我了。",
+      "tag": "",
+      "shot": "S14",
+      "frames": [
+        490,
+        532
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "好歹叫声哎呀嘛！",
+      "tag": "",
+      "shot": "S15",
+      "frames": [
+        562,
+        597
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "哎呀。",
+      "tag": "",
+      "shot": "S16",
+      "frames": [
+        637,
+        649
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "晚了！",
+      "tag": "",
+      "shot": "S17",
+      "frames": [
+        660,
+        676
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "还等我吃完？怕我噎着呀？",
+      "tag": "",
+      "shot": "S24",
+      "frames": [
+        994,
+        1041
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "怕你把油蹭上去。",
+      "tag": "",
+      "shot": "S25",
+      "frames": [
+        1061,
+        1092
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "又疼啦？收竿吧。",
+      "tag": "",
+      "shot": "S27",
+      "frames": [
+        1166,
+        1229
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "可你都等了一天了。",
+      "tag": "",
+      "shot": "S28",
+      "frames": [
+        1251,
+        1281
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "你不也……",
+      "tag": "",
+      "shot": "S29",
+      "frames": [
+        1296,
+        1318
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "再来一回！",
+      "tag": "",
+      "shot": "S42",
+      "frames": [
+        1825,
+        1843
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "它同意了。",
+      "tag": "",
+      "shot": "S43",
+      "frames": [
+        1861,
+        1879
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "哎呀。",
+      "tag": "",
+      "shot": "S46",
+      "frames": [
+        1969,
+        1981
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "偏挑这时候？！",
+      "tag": "",
+      "shot": "S47",
+      "frames": [
+        2000,
+        2029
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "这回晚了吗？",
+      "tag": "",
+      "shot": "S48",
+      "frames": [
+        2052,
+        2073
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "扯红的！",
+      "tag": "",
+      "shot": "S53",
+      "frames": [
+        2270,
+        2288
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "我能不认识吗！",
+      "tag": "",
+      "shot": "S54",
+      "frames": [
+        2291,
+        2327
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "薇斯纳。",
+      "tag": "",
+      "shot": "S61",
+      "frames": [
+        2671,
+        2685
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "那条，算一人半条。",
+      "tag": "",
+      "shot": "S64",
+      "frames": [
+        2782,
+        2822
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "还差半条。借我点饵？",
+      "tag": "",
+      "shot": "S65",
+      "frames": [
+        2828,
+        2884
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "你的呢？",
+      "tag": "",
+      "shot": "S67",
+      "frames": [
+        2947,
+        2963
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "特意挑的，一条鱼都没有！",
+      "tag": "",
+      "shot": "S71",
+      "frames": [
+        3176,
+        3231
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "哎呀，忘了我会飞啦？",
+      "tag": "",
+      "shot": "S75",
+      "frames": [
+        3381,
+        3438
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "没忘。",
+      "tag": "",
+      "shot": "S76",
+      "frames": [
+        3457,
+        3470
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "达妮卡，什么时候还我？",
+      "tag": "",
+      "shot": "S78",
+      "frames": [
+        3562,
+        3616
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "钓一条就还你。",
+      "tag": "",
+      "shot": "S79",
+      "frames": [
+        3632,
+        3673
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "别撕了！连签儿一块儿倒！",
+      "tag": "OS",
+      "shot": "S82",
+      "frames": [
+        3779,
+        3836
+      ]
+    }
+  ]
+}
