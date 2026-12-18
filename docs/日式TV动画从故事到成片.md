@@ -1,4 +1,4 @@
-# 日式 TV 动画 V3.10　从故事到成片
+# 日式 TV 动画 V3.11　从故事到成片
 
 [制片入口](../.agents/skills/jp-tv-anime/SKILL.md) · [摄影与交付](日式TV动画制作.md) · [站台失物演练](../任务/jp-tv-anime/t-20261218-051048-4ed3f9b9/revisions/plan/v002/index.html) · [演练记录](../任务/jp-tv-anime/t-20261218-051048-4ed3f9b9/results/演练.md)
 
@@ -12,7 +12,7 @@
 
 | 收到的材料 | 先做的创作工作 | 可省去的工作 |
 |---|---|---|
-| 角色、题材、梗概，`idea` | 先以人物视角写成完整短篇小说，回读精修，导出正文。 | 可省去另列大纲，梗概不能代替正文。 |
+| 角色、题材、梗概，`idea` | 先以人物视角写成完整短篇小说，回读精修，导出正文。 | 沿用短篇技能的小节大纲，无需另建小说任务。 |
 | 现成故事或小说，`novel` | 读全本次范围，记录原文位置、事实、关系和不能改的内容。挑一条在片长内能兑现的变化。 | 原文直接保留，按需摘选，不重写小说。 |
 | 已定剧本，`script` | 只拆表演节拍和读法，按角色试听，保留台词原词和顺序。 | 省去重新写故事和剧情。 |
 | 已有分镜或选图，`board`、`keys` | 沿用原镜号和选段。检查时长、空间、缺失角度、关键姿势和文件用途。 | 省去上游文字创作。现有图够用就不重画。 |
@@ -24,11 +24,13 @@
 
 ### 1　写短篇小说
 
-按[故事与演出剧本](../.agents/skills/jp-tv-anime/references/story-to-script.md)从结尾倒推。写清观众知道什么、人物误会什么、哪个动作改变了关系。将小说全文写进 `story.text`，设 `story.mode=novel`。回读人物行为、视角、场景变化与文句，交付给读者的正文不夹制作指示。
+新作从[短篇工作流](../scenarios/short-write/workflow.json)调用 [story-short-write](../.agents/skills/story-short-write/SKILL.md)，详见[动画短篇与二创核对](../.agents/skills/jp-tv-anime/references/short-fiction.md)。先定读者情绪，再构思、逐场写作和精修。`drafts/short/` 保存设定、小节大纲和正文，`finish` 校验后将正文同步至 `story.text`。
+
+二创先找权威资料，核实原作时间点、剧情、每个人的关系、认知、说话习惯和能力边界。先用这些依据筛掉不成立的情节。写完后逐人对照原文复核，保留疑点时不能进入剧本。
 
 ### 2　从正文改编动画短剧本
 
-对照正文逐段写成 `script.beats`。改编时保留人物做决定的理由，检查删掉一句或一场会损失什么。把“他终于放心了”改成观众能看见的信号，如确认对方已握稳才松开拇指。需要停顿时给呼吸留格，不用固定对白占比和切镜频率。
+按[故事与演出剧本](../.agents/skills/jp-tv-anime/references/story-to-script.md)对照正文逐段写成 `script.beats`。改编时保留人物做决定的理由，检查删掉一句或一场会损失什么。把“他终于放心了”改成观众能看见的信号，如确认对方已握稳才松开拇指。需要停顿时给呼吸留格，不用固定对白占比和切镜频率。
 
 ### 3　从短剧本设计分镜
 
@@ -58,7 +60,8 @@
 ```powershell
 py -3 tools/novel_tasks.py new --scene jp-tv-anime --title "片名"
 # $id 取返回的真实任务 ID。已有任务不用再建。
-py -3 tools/tv_anime_plan.py init $id --entry idea --frames 720
+py -3 tools/tv_anime_plan.py init $id --entry idea --kind original --frames 720
+# 二创将 original 换成 fanwork。下方范例只展示制片字段。
 py -3 tools/tv_anime_plan.py example
 ```
 
@@ -74,6 +77,10 @@ py -3 tools/tv_anime_plan.py example
 ```powershell
 # 只运行当前需要的阶段。sheet 同时检查；check 只读。
 py -3 tools/tv_anime_plan.py next $id
+# 二创先写原作核对.json 并执行 research。两类都在原技能构思交付后执行 design。
+py -3 tools/tv_anime_short.py design $id
+# 根据核验后的构思写作、精修。二创执行 review，逐人核对后写人物复核.json。
+py -3 tools/tv_anime_short.py finish $id
 py -3 tools/tv_anime_plan.py sheet $id --through story
 # 回读本版 正文.md，用实际版号登记 story。仅第一步到此为止。
 py -3 tools/tv_anime_plan.py sheet $id --through script

@@ -11,10 +11,11 @@ import sys
 
 if __package__:
     from . import tv_anime as tv, tv_anime_art as art, tv_anime_story as story
-    from . import tv_anime_shot_bridge as timing
+    from . import tv_anime_shot_bridge as timing, tv_anime_short as short
 else:
     import tv_anime as tv, tv_anime_art as art, tv_anime_story as story
     import tv_anime_shot_bridge as timing
+    import tv_anime_short as short
 
 DOC = "drafts/production.json"
 BOARD = "drafts/board.json"
@@ -34,16 +35,29 @@ def read_plan(root):
     return tv.READ(path) if path.exists() else None
 
 
-def novel_first(root):
+def production_options(root):
     """Read the bound workflow, keeping older productions on their original rules."""
     path = root / "task.json"
     if not path.is_file():
-        return False
+        return {}
     task = tv.READ(path)
     if task.get("scene_id") != tv.SCENE or not task.get("workflow_manifest"):
-        return False
+        return {}
     flow = tv.READ(tv.asset(root, task["workflow_manifest"]))
-    return flow.get("production", {}).get("idea_story_mode") == "novel"
+    return flow.get("production", {})
+
+
+def novel_first(root):
+    return production_options(root).get("idea_story_mode") == "novel"
+
+
+def uses_short_skill(root):
+    config = production_options(root).get("short_write")
+    if config is None:
+        return False
+    tv.require(config.get("skill") == short.SKILL and config.get("directory") == short.FOLDER,
+               "短篇技能或目录与任务快照不符")
+    return True
 
 
 def check_text_output(root, step, record, data, report):
@@ -75,9 +89,13 @@ def check_registration(root, task, step):
         check_text_output(root, step, task["steps"][step], data, report)
 
 
-def start(root, entry, frames=None, source=None):
+def start(root, entry, frames=None, source=None, kind=None):
     tv.require(entry in ENTRIES, "未知起点")
     draft = dict(entry=entry)
+    writing = entry == "idea" and uses_short_skill(root)
+    if kind is not None:
+        tv.require(writing and kind in short.KINDS, "--kind 只用于启用短篇技能的新作")
+        draft["story_kind"] = kind
     if frames is not None:
         tv.require(type(frames) is int and frames > 0, "成片目标需为正整数帧")
         draft["frames"] = frames
@@ -89,6 +107,8 @@ def start(root, entry, frames=None, source=None):
         path = tv.asset(root, DOC)
         tv.require(not path.exists(), "已有演出资料，请继续编辑，不能用 init 覆盖")
         path.parent.mkdir(parents=True, exist_ok=True)
+        if writing:
+            tv.asset(root, short.FOLDER).mkdir(exist_ok=True)
         tv.WRITE(path, draft)
     return dict(file=DOC, **draft, next=next_stage(draft))
 
@@ -168,6 +188,8 @@ def inspect(root, through, *, data=None, board=None, shot=None):
         out["story"] = story.check_story(data.get("story"))
         if original:
             tv.require(out["story"]["mode"] == "novel", "第一步需要完整小说正文（story.mode=novel），不可只交梗概")
+            if uses_short_skill(root):
+                out["short_write"] = short.validate(root, data)
     if through == "story":
         return out
     if original:
@@ -253,11 +275,15 @@ def status(root, board=None):
     data = read_plan(root)
     if data is None:
         if board is None and not (root / BOARD).exists() and novel_first(root):
+            if uses_short_skill(root):
+                return dict(next="story", action="读取 story-short-write。新作用 init --entry idea --kind original 或 fanwork，二创先查原作。")
             return dict(next="story", action="新作先用 init --entry idea 建立制作资料。" + HINTS["story"])
         return None
     tv.require(data.get("entry") in ENTRIES, "未知制片起点")
     first = next_stage(data)
     original = data["entry"] == "idea" and novel_first(root)
+    if original and uses_short_skill(root) and "short_write" not in data:
+        return dict(next="story", action=short.guidance(root, data))
     for stage in STAGES[STAGES.index(first):]:
         if original and ((stage in ("story", "script") and stage not in data) or
                          (stage == "board" and board is None and not (root / BOARD).is_file())):
@@ -376,6 +402,7 @@ def main():
         p.add_argument("task")
         if name == "init":
             p.add_argument("--entry", choices=ENTRIES, required=True)
+            p.add_argument("--kind", choices=short.KINDS, help="原创 original 或二创 fanwork")
             p.add_argument("--source")
             p.add_argument("--frames", type=int)
         if name in ("check", "sheet"):
@@ -386,7 +413,7 @@ def main():
         return
     root = tv.project(args.task)
     if args.action == "init":
-        result = start(root, args.entry, args.frames, args.source)
+        result = start(root, args.entry, args.frames, args.source, args.kind)
     elif args.action == "check":
         result = summary(inspect(root, args.through))
     elif args.action == "next":

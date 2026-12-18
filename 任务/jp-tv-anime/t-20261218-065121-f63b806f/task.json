@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-065121-f63b806f",
+  "title": "日式 TV 动画 V3.11 · 短篇创作技能接入与二创人物核对",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T06:51:21+00:00",
+  "updated_at": "2026-12-18T06:59:48+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T06:59:47+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "results/接入.md",
+      "updated_at": "2026-12-18T06:59:47+00:00"
+    },
+    "replay": {
+      "status": "completed",
+      "output": "results/人物核对演练.md",
+      "updated_at": "2026-12-18T06:59:47+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/维护验收.md",
+      "updated_at": "2026-12-18T06:59:48+00:00"
+    }
+  }
+}

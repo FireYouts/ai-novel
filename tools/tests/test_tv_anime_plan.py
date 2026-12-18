@@ -59,8 +59,9 @@ class ProductionTest(unittest.TestCase):
         self.assertFalse((where/"动画剧本.md").exists())
         self.assertEqual("board", p.status(self.root)["next"])
 
-    def test_original_film_delivers_novel_then_script_then_board(self):
+    def test_v310_delivers_novel_then_script_then_board(self):
         flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
+        flow["production"].pop("short_write")
         task = dict(scene_id=tv.SCENE, workflow_manifest="workflow.snapshot.json",
                     steps={s["id"]: dict(status="pending") for s in flow["steps"]})
         tv.WRITE(self.root / task["workflow_manifest"], flow)
