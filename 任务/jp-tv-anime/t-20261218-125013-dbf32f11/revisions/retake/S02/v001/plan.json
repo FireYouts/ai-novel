@@ -1,0 +1,68 @@
+{
+  "id": "S02",
+  "parent": "v001",
+  "parent_sha256": "a04287a059152e133c7ecc468fe364898986d6035d528a4a0f6e5530be15af43",
+  "parent_input": "393806f5360c0d79419f2eee46f4f52fb065c23609732399e55ce0f12e470b42",
+  "parent_review": {
+    "sha256": "a04287a059152e133c7ecc468fe364898986d6035d528a4a0f6e5530be15af43",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "画左金发和绿肩，右侧黑手，蓝灰尾鳍与黄签可区分。",
+      "line_shadow": "尾鳍线条平稳，F4–7 黑手后侧弯指像独立指节。",
+      "acting": "两指越过肩头直接去揭签，少了前面的触肩动作。",
+      "contact": "F12–15 夹住纸，F16 起纸离开尾鳍，指尖没有到达左下肩头。",
+      "space": "画右入手，左下肩头留在画内，黄签没有重叠。",
+      "speech": "没有听到对白。",
+      "sound": "原片为持续乐音和短响，试映两声闷拍后是撕纸声。"
+    },
+    "evidence": [
+      {
+        "frame": 2,
+        "seen": "手离肩头尚远。",
+        "heard": "宽幅版第一下闷声。"
+      },
+      {
+        "frame": 9,
+        "seen": "指尖已张开对着黄签。",
+        "heard": "第二下闷声。"
+      },
+      {
+        "frame": 22,
+        "seen": "纸夹在食指和拇指之间，鱼尾已经干净。",
+        "heard": "宽幅版撕纸声明显，原片有乐音。"
+      }
+    ],
+    "repair": "补左手两指触肩的原画，保留揭下纸签位置，检查手掌朝向及两声闷拍。",
+    "use": [
+      0,
+      34
+    ],
+    "coverage": "按时间戳看听原片、逐格通看全镜，原尺寸复查动作风险区。单听完整原音及试演混音。未使用实时播放器，正式接镜另核。"
+  },
+  "purpose": "repair",
+  "change": "增加 F8 达妮卡左手两指搭肩。先拍肩，再夹取黄签。",
+  "keep": "原始 F0、F22、尾鳍、袖色、原机位与选段。",
+  "changed": {
+    "guides": {
+      "before": [
+        [
+          22,
+          "62a5012bcedc673399b553d89b5f6443d26c196fe72828e93d46e6dbd959bca2"
+        ]
+      ],
+      "after": [
+        [
+          8,
+          "0f55efbfed3622768bfcd1be174d16d55df4846f6c1e97f391d4c24bbf2fb84f"
+        ],
+        [
+          22,
+          "62a5012bcedc673399b553d89b5f6443d26c196fe72828e93d46e6dbd959bca2"
+        ]
+      ]
+    }
+  },
+  "input_hash": "9a712ca142337d9a288cdfacc1d3606aec53b00d2d527f06ff8f5afafbfb8994"
+}

@@ -1,0 +1,34 @@
+{
+  "sid": "S03",
+  "parent": "v001",
+  "change": "补 F16 向左侧游与 F30 靴尖留画。纠正下潜离画，保持蓝结鱼不动。",
+  "keep": "原 F0、钓线与鱼的位置、原镜长。",
+  "shots": [
+    {
+      "id": "S03",
+      "keys_ok": true,
+      "key_review": "起势两手在胸前，F16 转过肩胯后朝画左蹬水，发尾和翅翼朝右。F30 露在画左的一对绿靴尖并齐，与下一镜开头方向一致。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "水下侧面，薇斯纳平悬在暗石上方，双手收于胸前，隔着潜水镜看向右侧吊起的银鲈。",
+          "file": "inputs/keys/v003/S03-00.png",
+          "sha256": "f03776902b77db134ac7cdeb50b5b61b769b7ae203e57b06ef4c4e92339cc6ab"
+        },
+        {
+          "file": "inputs/keys/v004/S03-16.png",
+          "frame": 16,
+          "pose": "薇斯纳头朝画左游动，双手收紧，屈一膝蹬水，金发拖向右侧。",
+          "sha256": "6a79cebbe1c66e4f0088f9737df42fcc5b1026d3d96197a856b1967562bdd8b1"
+        },
+        {
+          "file": "inputs/keys/v004/S03-30.png",
+          "frame": 30,
+          "pose": "身体已游出画左。只露出一双并齐的绿靴尖，右侧的鱼仍竖直。",
+          "sha256": "1412fb070bcd4a73428eb7640cc33c0d9ffe8393020ee2624563a8e3e465ff1b"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "575ddc64fe3a29207453b8b5ff91036c54bc415ecbf8d5349b099cad76bdb436"
+}

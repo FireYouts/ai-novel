@@ -1,0 +1,38 @@
+{
+  "sid": "S02",
+  "parent": "v001",
+  "change": "增加 F8 达妮卡左手两指搭肩。先拍肩，再夹取黄签。",
+  "keep": "原始 F0、F22、尾鳍、袖色、原机位与选段。",
+  "shots": [
+    {
+      "id": "S02",
+      "keys_ok": true,
+      "key_review": "画左下绿肩和黄签分层。F8 从小指侧看左手手背，伸直的食指和中指触肩。拇指在上缘，环指和小指弯入掌心。F22 纸从尾鳍分离，夹持边缘和签数清楚。",
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S02-00b.png",
+          "pose": "左下是薄荷绿肩头和金发，鱼尾的黄签角刚翘，达妮卡左手两指自画右探进。",
+          "sha256": "5bfe3bf8c9d9aeb0a2b7ba14548661bc72bfe0f417ba6716308d4dd6b3784fc5"
+        },
+        {
+          "frame": 8,
+          "file": "inputs/keys/v004/S02-08.png",
+          "pose": "达妮卡左手两指并排轻触肩带，视线仍可见鱼尾上的黄签。",
+          "phase": "contact",
+          "contact": "左手食指、中指指腹贴近绿肩金边。",
+          "sha256": "0f55efbfed3622768bfcd1be174d16d55df4846f6c1e97f391d4c24bbf2fb84f"
+        },
+        {
+          "frame": 22,
+          "file": "inputs/keys/v003/S02-22.png",
+          "pose": "黄签离开干净的尾鳍，黑手套两指夹着纸移向右侧。",
+          "phase": "contact",
+          "contact": "相对的两枚黑手套指尖分压纸签右缘，纸签已与尾鳍分开。",
+          "sha256": "62a5012bcedc673399b553d89b5f6443d26c196fe72828e93d46e6dbd959bca2"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "a04287a059152e133c7ecc468fe364898986d6035d528a4a0f6e5530be15af43"
+}

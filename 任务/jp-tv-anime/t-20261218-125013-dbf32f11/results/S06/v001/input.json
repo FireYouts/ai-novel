@@ -1,0 +1,94 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S06",
+    "storyboard_id": "SHOT-EP001-006",
+    "purpose": "把两条鱼的距离和方向记在观众眼里，供鱼铺切回。",
+    "layout": "鱼身高度的并列近景，正面，65mm。",
+    "camera": "定机，鱼身齐平时定格。",
+    "action": "右手被发现后稍稍放低，两道鱼腹并到一条水平线上，定住末十二格。",
+    "assets": [
+      "人物·达妮卡",
+      "人物·鲈鱼",
+      "道具·双竿钓组"
+    ],
+    "start": "黑手套右手和鱼一同露出，薇斯纳眼睛睁圆。 → 切至 一条鲈鱼在蓝结钩下，右边一条还在黑手套里，鱼身一高一低。",
+    "end": "两条鱼并排，只有一根线承重。 → 切至 上沿一颗气泡映出刚才并排的两条小鱼。",
+    "use": [
+      0,
+      25
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "The resonance dies away, leaving a few small bubbles. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "鱼身高度的并列近景，正面，65mm。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（蓝金归属与线位）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（右手黑手套）、鲈鱼（两尾相对高度）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180006,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked frontal close shot at fish height. One bass hangs from the blue knot. The right black glove lowers the other to match belly heights. Freeze both aligned bodies for the last twelve frames.",
+    "sound_note": "补回那一拍的余韵被抽走，定格里留一串小泡响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。鱼身高度的并列近景，正面，65mm。左侧蓝结下悬一条银灰鲈鱼，右侧黑手套提住另一条，右高左低，尾鳍分开，无价签，后景单纯水色。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      195,
+      220
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S06.mp4",
+      "method": "分层动作预演 · 鱼身高度的并列近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "银鲈左右相向，左鱼悬在蓝结钩上，右鱼由黑手套平托，腹线略高。"
+      }
+    ],
+    "first": "inputs/keys/v003/S06-00b.png",
+    "key_review": "替换拇指朝近侧的首稿。达妮卡的右手从画右伸入，掌心朝上，四指并拢朝左，拇指藏于鱼后。只有左鱼连线，右鱼稍高，两条鱼身都没有纸签。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked frontal close shot at fish height. One bass hangs from the blue knot. The right black glove lowers the other to match belly heights. Freeze both aligned bodies for the last twelve frames.\noverall_soundscape: The resonance dies away, leaving a few small bubbles. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S06-00b.png": "15d7347e5eac4f87ca569e67687795ef6c59efd1fc7586dfa84576ab7081813d"
+  }
+}

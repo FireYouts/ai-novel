@@ -1,0 +1,115 @@
+{
+  "left": {
+    "source": "results/S01/v001/take.mp4",
+    "sha256": "97a2389e43403462d67fe06b4f69efc47d89a8751990924aa7db1fd6ba515a02",
+    "use": [
+      0,
+      46
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      46
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "两掌托着鱼，钩悬在鱼嘴前。",
+        "heard": "低沉的水下声。"
+      },
+      {
+        "frame": 30,
+        "seen": "发丝回到开头附近，挂点仍有空隙。",
+        "heard": "听见短促吸气声收尾。"
+      },
+      {
+        "frame": 45,
+        "seen": "白手还在鱼腹和尾下，未挂住。",
+        "heard": "回到低频环境声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.537,
+      "peaks": [
+        {
+          "frame": 18,
+          "delta": 4.978
+        },
+        {
+          "frame": 30,
+          "delta": 4.673
+        },
+        {
+          "frame": 34,
+          "delta": 3.956
+        },
+        {
+          "frame": 17,
+          "delta": 3.767
+        },
+        {
+          "frame": 35,
+          "delta": 3.151
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S01/v002/take.mp4",
+    "sha256": "218f20f15669e694f9ac0da239e508082a8fee333761b8c6ed56900eca1bbe4d",
+    "use": [
+      0,
+      46
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      46
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.736,
+      "peaks": [
+        {
+          "frame": 12,
+          "delta": 6.539
+        },
+        {
+          "frame": 18,
+          "delta": 5.786
+        },
+        {
+          "frame": 10,
+          "delta": 5.272
+        },
+        {
+          "frame": 8,
+          "delta": 5.043
+        },
+        {
+          "frame": 16,
+          "delta": 4.808
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 46,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "8e619124cdbc5251453e133b8956d79f83f7e63cc122083ca8fd7eb11798b692"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

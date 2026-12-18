@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-18T16:49:33+00:00",
+  "updated_at": "2026-12-18T17:40:06+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -50,8 +50,9 @@
     },
     "takes": {
       "status": "running",
-      "note": "续拍 S01–S49、S51–S82 共 81 镜。沿用 S50 v003，H3 1344 × 768 标准 20 步逐镜串行，先留原始拍次，再逐镜看听与复核。",
-      "updated_at": "2026-12-18T16:49:33+00:00"
+      "note": "本轮 81 镜，S50 沿用。S01、S02 已复核选用，S03–S06 首拍看听后补入返拍单。其余按镜序串行，进度见逐镜审阅页。",
+      "updated_at": "2026-12-18T17:40:06+00:00",
+      "output": "results/逐镜审阅.html"
     },
     "cut": {
       "status": "pending"
