@@ -16,9 +16,10 @@ section{border-top:1px solid #abbab5;padding-top:18px;margin-top:24px}#sources{d
 @media print{main{max-width:none;padding:0}.layout,nav,#directory,.links,button{display:none}#full{display:block}#full article{break-inside:avoid;border-top:1px solid #999;margin-top:14pt;padding:10pt 0}body{font-size:10pt}h2{font-size:13pt}}
 </style>
 <main>
-<header><div class="links"><span class="sub">导演复盘　/　30 秒　·　9 镜　·　24 帧/秒</span><a href="样片对照.md">完整报告与本地证据 ↗</a></div>
-<h1>第二艘船 · 逐镜对照</h1>
-<p>先看女孩笑后切回对视的瞬间，再对照外片如何延续同一个动作。按编号选问题，按帧号停在对应画面。</p></header>
+<header><div class="links"><span class="sub">导演复盘　/　30 秒　·　9 镜　·　24 帧/秒</span><a href="动画质量复盘.md">四类问题与制作证据 ↗</a><a href="样片对照.md">原始观察记录 ↗</a></div>
+<h1>第二艘船 · 动画质量复盘</h1>
+<p>先播放选段，再点帧号看动作经过。下方保留 26 个观察点，方便查找同一问题在不同镜头里的表现。</p>
+<nav id="topics" aria-label="四类问题"></nav></header>
 <div class="layout">
 <figure><video id="film" controls preload="metadata" playsinline src="../exports/v001/film.mp4"></video>
 <div class="tools"><button id="slice" class="primary">播放选段</button><button id="all">从头看全片</button><output id="time"></output></div>
@@ -30,7 +31,7 @@ section{border-top:1px solid #abbab5;padding-top:18px;margin-top:24px}#sources{d
 <nav><select id="select" aria-label="按编号选择问题"></select></nav>
 <article id="detail" aria-live="polite"></article></div>
 </div>
-<section id="directory"><div class="bar"><h2>全部检查点</h2><select id="phase" aria-label="按制作环节筛选"><option value="">全部制作环节</option></select></div><nav id="list" aria-label="问题索引"></nav></section>
+<section id="directory"><div class="bar"><h2>原始观察 · 26 项</h2><select id="phase" aria-label="按制作环节筛选"><option value="">全部制作环节</option></select></div><nav id="list" aria-label="问题索引"></nav></section>
 <section><h2>外片与作者原文</h2><div id="sources"></div></section>
 <div id="full"></div>
 <noscript>请打开同一目录中的《样片对照.md》阅读全部检查项。</noscript>
@@ -71,9 +72,11 @@ const sources={
 const el=id=>document.getElementById(id),v=el('film'),pick=el('select'),filt=el('phase'),list=el('list');
 const ext=(url,txt)=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+txt+' ↗</a>';
 const piece=(k,n)=>ext(sources[k][1]+('AB'.includes(k)?'&t='+n+'s':''),k+' · '+n+' 秒');
-let idx=11,stopAt=null;
+const topics=[["流畅性 · 关键动作突然跨过去。25.875–26.000 秒的四格依次取自 42、46、46、50。先跳、停一格、再跳。再点 F587、588，看跨镜复位造成的另一种顿挫。","《坐好，薇斯纳！》也曾因跳过两张失真源画而转头突跳。日本对照中没有相同速度、相同幅度的动作。","选片删掉变形姿势，没补回动作经过的路程。切点两边只确认了眼神方向，人物已经做到哪一步仍有冲突。","减慢时先确定要保留的动作阶段。旧项目的试剪曾让脸更清楚，却丢了回头动作，最后退回重排。","先按原速看动作能否跟上，再逐格看间距。缺少过渡就补姿势，接镜复位就换切点。长停顿、短促动作都可以有意保留。","流畅性",25.25,26.8,"621 622 623 624 587 588","C24"],["物理可信度 · 接触以后，双方的运动是否互相解释。先看 18.75–19.25 秒的施力与脱离，再比较 F648 与 F702。远处主体变小，两者的水平中心距却保持不变。","《After Echos》先在同一场地检查落脚、接触和重心。《雨の夜は、》可参照落键和后续反应。都没有展示同类水面运动解法。","指尖按物体位置反推，先后和接触点可控，指节形状没有独立变化。结尾两物分别缩小，横向中心距固定。这会让等距远去读成逐渐分开。","先用共用场地验证支点和可达性。浮动、滑动和受力还要另看运动过程。","先说清想表现的重量、支撑和运动关系。检查发力点、离开后的结果和环境反馈。若结尾有意分流，保留分开的运动。","物理可信度",18.25,19.88,"450 457 462 648 702","C24 D10"],["运镜 · 镜头是在揭示信息，还是让目标更难追。F396 到 F441，桌面静物、窗框和灯塔各左移 264 像素。主体同时向左，屏幕位移峰值估算比固定机位高 27%。","《After Echos》拉开后能看清人物蹲姿与柜面关系。《见习女神》切到脚下帮助理解恐惧。都用机位给出新信息。","背景整层平移，主体的自身位移又叠上机位位移。S03 整幅推近，同期人物末姿用同一源画维持 14 格。","先用同一场地预演机位，再比较移动前后能获得哪些新信息。","同一动作先看固定机位，再看移动版。要揭示画外信息，就查揭示时点。要跟拍，就查主体在画幅内的速度和落点。平摇可以没有明显视差。","运镜",16.5,20,"396 426 441 457 156 226 239","C24 B10"],["人体结构 · 先看静态姿势能否成立，再看关节怎么动。F113、F457 的掌部厚度不清，蜷起的三指像排在同一条边上。F450、457、462 可连续看撤手时各指的相对形状。","《prompt // heart》扶书段可对照手和接触点。《After Echos》以三维姿势检查可达性。两者都不能证明每根手指的画法正确。","两镜的手由程序绘制，共用一套轮廓。动作只给整只手平移和转角，各指没有独立弯曲。这种限制在生成视频之前就能发现。","可借鉴候选原画对照和姿势预排。未见作者公开通用的自动纠错办法。","先在关键姿势上辨认掌块、指根、关节和遮挡，再看动作中哪些部位应带动、哪些应固定。遮挡可能藏住拇指，不能只据可见指头数量判断。","人体结构",18.35,19.64,"457 113 450 462","A13 C24"]];
+const entry=i=>i<0?topics[i+topics.length]:rows[i];
+let idx=-topics.length,stopAt=null;
 function block(i){
- const [line,ref,cause,method,fix,stage,start,end,frames,links]=rows[i];
+ const [line,ref,cause,method,fix,stage,start,end,frames,links]=entry(i);
  const [name,...other]=line.split('。');
  return '<div class="sub">'+stage+'　/　'+start+'–'+end+' 秒</div><h2>'+name+'</h2><p>'+other.join('。')+
  '</p><h3>外片在相似段落的表现</h3><p>'+ref+'</p><div class="links" style="justify-content:start;gap:16px">'+links.split(' ').map(x=>piece(x[0],x.slice(1))).join('')+'</div>'+
@@ -86,15 +89,21 @@ function goTo(t,stop=null,play=false){
  if(play)v.play().catch(()=>{el('time').textContent='请使用播放器播放'});
 }
 function update(i){
- idx=i;pick.value=String(i);const r=rows[i];
- el('count').textContent=(i+1)+' / '+rows.length;el('detail').innerHTML=block(i);
- el('prev').disabled=i===0;el('next').disabled=i===rows.length-1;
+ idx=i;pick.value=String(i);const r=entry(i);
+ el('count').textContent=i<0?'主题 '+(topics.length+i+1)+' / '+topics.length:'观察 '+(i+1)+' / '+rows.length;el('detail').innerHTML=block(i);
+ el('prev').disabled=i===-topics.length;el('next').disabled=i===rows.length-1;
+ [...el('topics').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i+topics.length)));
  const box=el('frames');box.replaceChildren();
  for(const n of r[8].split(' '))box.append(button('F'+n,()=>goTo((+n+0.5)/24)));
  [...list.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
  if(v.readyState>=1)goTo((+r[8].split(' ')[0]+.5)/24);
 }
 const phases=new Set();
+topics.forEach((r,j)=>{
+ const i=j-topics.length;
+ pick.add(new Option(r[0].split('。')[0],i));
+ el('topics').append(button(r[5],()=>update(i)));
+});
 rows.forEach((r,i)=>{
  const lbl=r[0].split('。')[0];
  pick.add(new Option(lbl,i));phases.add(r[5]);
@@ -104,10 +113,10 @@ rows.forEach((r,i)=>{
 for(const p of phases)filt.add(new Option(p,p));
 filt.onchange=()=>[...list.children].forEach((b,i)=>{b.style.display=!filt.value||rows[i][5]===filt.value?'flex':'none'});
 el('sources').innerHTML=Object.entries(sources).map(([k,[n,url,note,msg]])=>'<div>'+ext(url,k+' · '+n)+'<p class="small">'+msg+'</p>'+ext(note,'作者记录')+'</div>').join('');
-el('full').innerHTML=rows.map((r,i)=>'<article>'+block(i)+'</article>').join('');
+el('full').innerHTML=topics.concat(rows).map((r,i)=>'<article>'+block(i-topics.length)+'</article>').join('');
 el('prev').onclick=()=>update(idx-1);el('next').onclick=()=>update(idx+1);pick.onchange=()=>update(+pick.value);
 el('all').onclick=()=>goTo(0,null,true);
-el('slice').onclick=()=>goTo(rows[idx][6],rows[idx][7],true);
+el('slice').onclick=()=>goTo(entry(idx)[6],entry(idx)[7],true);
 function checkTime(){
  if(stopAt!==null&&v.currentTime>=stopAt){v.pause();stopAt=null}
  const frame=Math.min(719,Math.floor(v.currentTime*24));
