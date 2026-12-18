@@ -30,7 +30,10 @@ def example():
 
 def sources(root, data):
     """Record references without interpreting opaque documents as text or executable boards."""
-    tv.require(data.get("entry") in ("board", "keys"), "本片从作者分镜或已有原画进入，请保留作者原稿")
+    ai = data.get("entry") == "script" and tv.planning().ai_storyboard(root)
+    tv.require(ai or data.get("entry") in ("board", "keys"), "本片从作者分镜或已有原画进入，请保留作者原稿")
+    if ai:
+        tv.require(data.get("script_source") and "source" not in data, "无作者分镜时请提供 --script 剧本原稿")
     result = {}
     for key, role in (("source", "board"), ("novel_source", "novel"), ("script_source", "script")):
         if key not in data:
@@ -50,7 +53,7 @@ def sources(root, data):
         else:
             digest = tv.digest(path)
         result[role] = dict(file=data[key], signature=digest)
-    if "board" not in result:
+    if not ai and "board" not in result:
         # A pre-existing native board is mutable working data, not a second author copy.
         path = tv.asset(root, "drafts/board.json")
         tv.require(path.is_file(), "请用 --source 指定作者分镜，或沿用已有 drafts/board.json")
@@ -86,32 +89,46 @@ def check_registration(root, step, report):
 
 def status(root, data, board):
     """Before a technical board exists, guide the artist without requesting new writing."""
-    if data is None:
-        return dict(next="intake", action=INTAKE)
     plan = tv.planning()
-    steps = tv.READ(root / "task.json")["steps"]
+    intake = ("有剧本无分镜用 init --entry script --script 原稿路径，可加 --novel。已有分镜沿用 board 或 keys。"
+              if plan.ai_storyboard(root) else INTAKE)
+    if data is None:
+        return dict(next="intake", action=intake)
+    task = tv.READ(root / "task.json")
+    steps = task["steps"]
     try:
-        sources(root, data)
+        inputs = sources(root, data)
     except (ValueError, OSError, LookupError, TypeError) as exc:
-        return dict(next="intake", action=INTAKE, reason=str(exc))
+        return dict(next="intake", action=intake, reason=str(exc))
+    ai = data["entry"] == "script"
+    # Only share the read-only design inside this one status call. Revalidate on prepare/cut.
+    design = None
+    if plan.ai_storyboard(root):
+        try:
+            design = plan.check_storyboard(root, task, data)
+        except (ValueError, OSError, LookupError, TypeError) as exc:
+            hint = plan.storyboard.ACTION if ai else "沿用并登记已有分镜：" + inputs["board"]["file"]
+            return dict(next="storyboard", action=hint, reason=str(exc))
     ready_keys = data["entry"] == "keys"
     if not ready_keys:
         try:
-            check_registration(root, steps["assets"], plan.inspect(root, "assets", data=data))
+            check_registration(root, steps["assets"], plan.inspect(root, "assets", data=data, _checked=design))
         except (ValueError, OSError, LookupError, TypeError) as exc:
-            return dict(next="assets", action=ASSETS, reason=str(exc))
+            hint = "按已审分镜 plan.json 的 assets 逐项制作、复核并登记实图和素材页。" if ai else ASSETS
+            return dict(next="assets", action=hint, reason=str(exc))
     stage = "keys" if ready_keys else "acting"
     try:
-        plan.inspect(root, "board", data=data, board=board)
+        plan.inspect(root, "board", data=data, board=board, _checked=design)
     except (ValueError, OSError, LookupError, TypeError) as exc:
-        return dict(next=stage, action=TRANSFER, reason=str(exc), needs_transfer=True)
+        hint = "用本版 board.draft.json 补全技术板并核对台词、时码与素材。" if ai else TRANSFER
+        return dict(next=stage, action=hint, reason=str(exc), needs_transfer=True)
     if not ready_keys:
         for key, hint in (("acting", "按原台词配音试演，核对视线、转面与停顿。"),
                           ("animatic", "按原分镜预演，核对声画、动作与切点。")):
             if steps[key]["status"] != "completed":
                 return dict(next=key, action=hint)
     try:
-        report = plan.inspect(root, "keys", data=data, board=board)
+        report = plan.inspect(root, "keys", data=data, board=board, _checked=design)
     except (ValueError, OSError, LookupError, TypeError) as exc:
         return dict(next="keys", action="按既定镜头和表演补齐原画，核对接触和摄影输入。", reason=str(exc))
     return dict(next="pilot", action="核对代表镜原画，按既有制片流程试拍并复看。", **plan.summary(report))

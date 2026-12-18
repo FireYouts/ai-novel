@@ -190,7 +190,7 @@ def validate_work_binding(path, task):
 
 
 def validate_animation_step(path, task, step):
-    if task.get("scene_id") == "jp-tv-anime" and step in ("story", "script", "board", "assets"):
+    if task.get("scene_id") == "jp-tv-anime" and step in ("story", "script", "storyboard", "board", "assets"):
         if __package__:
             from . import tv_anime_plan
         else:

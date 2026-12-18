@@ -1,10 +1,10 @@
-# 日式 AI 动画制作 V3.13 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.14 · 现代日系 TV 动画赛璐璐
 
-可以说「这是我的小说、剧本和分镜，用日式 TV 动画工作流做第一步」「按这份分镜和选好的素材继续做动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。
+可以说「这是小说和漫剧剧本，用日式 TV 动画流程做分镜，一直做到成片」「按这份分镜和选好的素材继续做动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。
 
-新片按[从作者分镜到成片](日式TV动画从故事到成片.md)执行。第 0 步建档，接收作者提供的短篇小说、剧本和分镜，保留原稿。第 1 步按分镜制作[人物正侧背三视图、关键场景、道具及其他素材](../.agents/skills/jp-tv-anime/references/asset-poses.md)，复核已有图后可以沿用。只要求第一步就交付原图、选用记录和审阅页。作者无需准备 JSON，动画流程不重写小说、改编剧本或设计分镜。
+新片按[从剧本到成片](日式TV动画从故事到成片.md)执行。第 0 步 `intake` 建档并保留原稿。随后进入 `storyboard`。已有作者分镜或原画时优先接用。只有小说和漫剧剧本时，Codex 直接[设计并复核 AI 文字分镜](../.agents/skills/jp-tv-anime/references/ai-storyboard.md)，不改写小说或剧本。作者无需补交分镜、整理 JSON 或另行确认。只要求分镜时交稿即停。
 
-需要继续制片时，由 Codex 将原分镜转录为技术工作板，接续配音试演、动态预演、关键姿势原画、试拍和正式制作。原镜号、镜序、机位、动作和台词沿用作者版本。涉及改动时先说明冲突及受影响镜头，未经授权保留原决定。
+第 1 步 `assets` 按分镜制作[人物正侧背三视图、关键场景、道具及其他素材](../.agents/skills/jp-tv-anime/references/asset-poses.md)，复核已有图后可以沿用。只要求第一步就交付原图、选用记录和审阅页。继续制片时，由 Codex 将选定分镜接入技术工作板，接续配音试演、动态预演、关键姿势原画、试拍和正式制作。保留镜号对照、镜序、机位、动作和台词。若需改动作者定稿，先说明冲突及受影响镜头，未经授权保留原决定。
 
 | S01 寻声转头 | S02 低头确认 |
 |---|---|
@@ -59,7 +59,7 @@ py -3 tools/tv_anime.py example
 
 ## 新片与可复跑的四段练习
 
-项目根 PowerShell 中运行。新片用自己的片名，先按[制作命令](日式TV动画从故事到成片.md#制作命令和原生资料)接收原稿、制作与登记素材。下文的 `drafts/board.json` 字段供后续技术转录使用。只有明确要用随附的四段练习时执行 `sample`。
+项目根 PowerShell 中运行。新片用自己的片名，先按[制作命令](日式TV动画从故事到成片.md#制作命令和原生资料)接收原稿、登记分镜、制作并验收素材。下文的 `drafts/board.json` 字段供后续技术转录使用。只有明确要用随附的四段练习时执行 `sample`。
 
 ```powershell
 $new = py -3 tools/novel_tasks.py new --scene jp-tv-anime --title '站台失物 · 四段练习' --goal '先试 S01，再按结果处理同轴接镜' | ConvertFrom-Json
@@ -94,7 +94,7 @@ V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.js
 
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.13 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。收到作者分镜后，先完成 `assets`。将分镜转录到 `drafts/board.json` 后，依次完成 `acting`、`animatic` 和 `keys`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.14 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。新片按 `intake → storyboard → assets` 依次接稿、落实分镜和验收实图。将分镜转录到 `drafts/board.json` 后，依次完成 `acting`、`animatic` 和 `keys`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 
@@ -131,7 +131,7 @@ py -3 tools/tv_anime.py verify $id v001
 
 默认按选段保留原声，转成 48 kHz 双声道。可在板顶层加 `"mix": {"mode":"bed","file":"inputs/bgm.wav","source":"原创配乐","gain_db":-16}`。文件从成片零点对齐并覆盖全长。bed 叠加底声，replace 用完整混音替换原声。重做对白要检查是否混有旧人声，回贴不能改变已经生成的嘴型。
 
-剪辑输出新版本 `exports/vNNN/`。verify 检查剪辑依据、复验音视频流并完整解码，通过后写 delivery.json。最终交付带声 MP4、审片和复盘记录。例如登记第一步用 `py -3 tools/novel_tasks.py step $id --id assets --status completed --output revisions/plan/v001/plan.json`，按实际步骤和导出版号替换，最后运行 `py -3 tools/novel_tasks.py validate $id`。技术通过不能替代导演判断。只试拍时到 pilot 为止，明确告知未做阶段。
+剪辑输出新版本 `exports/vNNN/`。verify 检查剪辑依据、复验音视频流并完整解码，通过后写 delivery.json。最终交付带声 MP4、审片和复盘记录。分镜页与素材页按[各次导出版号](日式TV动画从故事到成片.md#制作命令和原生资料)分别登记。最后运行 `py -3 tools/novel_tasks.py validate $id`。技术通过不能替代导演判断。只试拍时到 pilot 为止，明确告知未做阶段。
 
 ## 剪辑后的高清底片与局部补画
 

@@ -180,10 +180,11 @@ def render(root: Path, folder: Path, data: dict, board: dict | None, report: dic
         names = {"novel": "小说", "script": "剧本", "board": "分镜"}
         materials = report["sources"]
         originals = _fields(*[(label, materials[k]["file"]) for k, label in names.items() if k in materials])
-        sections.append(("originals", "作者来稿", "<article>" + originals + "</article>"))
+        title_source = "作者来稿与 AI 分镜" if data["entry"] == "script" else "作者来稿"
+        sections.append(("originals", title_source, "<article>" + originals + "</article>"))
         if stage == "assets":
             heading = f"第 1 步　·　{len(art['selected'])} 项素材　·　{len(art['files'])} 张选用图"
-            note = "对照作者原分镜复看三视图、场景方向、道具状态和比例。点击缩图查看原件。"
+            note = "对照选定分镜复看三视图、场景方向、道具状态和比例。点击缩图查看原件。"
         else:
             heading = f"{duration}　·　24 fps　·　{len(shots)} 镜"
 

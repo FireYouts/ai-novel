@@ -21,7 +21,13 @@ class SuppliedTest(unittest.TestCase):
         home = Path(temp.name)
         scene = home / "scenarios" / tv.SCENE
         scene.mkdir(parents=True)
-        tv.WRITE(scene / "workflow.json", tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json"))
+        # Exercise existing V3.13 snapshots independently of the new script option.
+        flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
+        flow["production"].pop("ai_storyboard", None)
+        flow["production"]["entry"] = ["board", "keys"]
+        flow["steps"] = [s for s in flow["steps"] if s["id"] != "storyboard"]
+        flow["steps"][1]["dependencies"] = ["intake"]
+        tv.WRITE(scene / "workflow.json", flow)
         for key, value in (("ROOT", home), ("TASK_ROOT", home / "任务"), ("SCENE_ROOT", scene.parent)):
             swap = patch.object(tv.tasks, key, value)
             swap.start()

@@ -1,25 +1,26 @@
 # 给动画镜头做设定图和关键姿势
 
-跟随[日式动画制片技能](../SKILL.md)。V3.13 在同一任务里先按作者原分镜制作角色、场景和关键道具，选入 `drafts/production.json` 的 `assets`。逐镜动作原画在配音、预演后制作。旧片按绑定快照安排顺序。
+跟随[日式动画制片技能](../SKILL.md)。V3.14 在同一任务里按作者分镜或[已审 AI 分镜](ai-storyboard.md)制作角色、场景和关键道具，选入 `drafts/production.json` 的 `assets`。逐镜动作原画在配音、预演后制作。旧片按绑定快照安排顺序。
 
 ## 第 0 步　接收原稿
 
 对照任务内原件、简报和作者指定版本。核实人物所处时期、造型、服装、场景、关键道具和分镜页码或镜号。给出的参考图、已定资产和声样先确认用途与对应角色。二创核对作者素材及可靠原作资料，留存出处。未给尺寸时可先采用画面相对尺度。互相矛盾的稿件，标出影响哪组图，先做不受影响的部分。
 
-下例在仓库根执行。以实际任务 ID 和任务内相对路径替换示例。已有建档或初始化结果就复用。
+已有作者分镜时按下例在仓库根执行。无分镜时先按[剧本入口](ai-storyboard.md)登记文字分镜，再从下文第 1 步继续。以实际任务 ID 和任务内相对路径替换示例。已有建档或初始化结果就复用。
 
 ```powershell
 py -3 tools/novel_tasks.py new --scene jp-tv-anime --title "片名"
 # $id 取新任务 ID。将作者原件保存到 inputs/，填好 brief.md 后登记。
 py -3 tools/novel_tasks.py step $id --id intake --status completed --output brief.md
 py -3 tools/tv_anime_plan.py init $id --entry board --source inputs/分镜.md --novel inputs/小说.md --script inputs/剧本.md
+py -3 tools/novel_tasks.py step $id --id storyboard --status completed --output inputs/分镜.md
 ```
 
 `--source` 指向作者分镜，`--novel` 和 `--script` 按实际来稿填写，分别记录为 `source`、`novel_source`、`script_source`。合并稿可共用一份原件。已有原生 `drafts/board.json` 可省 `--source`。作者已有原画并指定从原画核验续做时可用 `--entry keys`。不要要求作者转文件格式、手填数据或重复提交资料。
 
 ## 第 1 步　按分镜制作关键素材
 
-1. 直接逐页读原分镜，按原镜号或页码标出人物、服装、固定场景、动作道具、表演前后状态和光源。共用素材只登记一次。为各项给出稳定编号，用 `usage` 写明镜号和用途。这里可以先做出整套图，无需先把分镜转成 `board.json`。
+1. 直接逐页读原分镜，按原镜号或页码标出人物、服装、固定场景、动作道具、表演前后状态和光源。共用素材只登记一次。AI 分镜沿用本版 plan.json 的 assets 编号、类别和镜号用途，作者原件按需分配稳定编号，用 `usage` 写明镜号和用途。这里可以先做出整套图，无需先把分镜转成 `board.json`。
 2. 已定素材先看原图，合用就沿用。对缺口按[画风样帧](look.md)确定线色。先完成共用三视图、空间和道具状态，再放回原分镜的代表景别复查。角色身份、空间布局、光色、动作分别指定参考职责。优先沿用本机已确认的作画方式，新图要实际出图并打开核对。提示词或计划路径只能用于规划。
 3. 新生成的图随候选保存输入图、实际提示、生成方法、选用或淘汰原因。程序出图保留脚本、相机和姿势参数。建议 `drafts/art/<编号>/v001/` 放尝试，选用图用带版本的 `inputs/` 相对路径。改画留旧版，替换 `file` 和涉及的 `views` 后重新检查受影响镜头。手动绘制、作者给图、已有定稿只需记录能查到的来源，不编造提示词。
 

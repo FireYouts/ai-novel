@@ -17,13 +17,13 @@
 | 经作者授权的番茄长篇建卷、上传、续传和核对 | `scenarios/fanqie-upload/` |
 | 小说改编漫剧、切集或诊断已有剧本 | `scenarios/manju/` |
 | 提供立绘、插画集和背景信息制作角色 PV、静止画 MAD、动态海报，或续剪返修 | [立绘 PV](scenarios/portrait-pv/workflow.json) · [Remotion + Codex](.agents/skills/portrait-pv/SKILL.md) |
-| 日式 AI 动画、现代日系 TV 赛璐璐短片，按作者提供的小说、剧本和分镜制作人物三视图、关键场景与素材，再预演、作画、试拍、返修及交付 | [日式动画 V3.13](scenarios/jp-tv-anime/workflow.json) · [制片技能](.agents/skills/jp-tv-anime/SKILL.md) |
+| 日式 AI 动画、现代日系 TV 赛璐璐短片，用小说和漫剧剧本设计分镜，或沿用作者分镜，接续三视图、场景、原画、试拍和成片 | [日式动画 V3.14](scenarios/jp-tv-anime/workflow.json) · [制片技能](.agents/skills/jp-tv-anime/SKILL.md) |
 | 《绝区零》剧情动画短视频，从角色创意或批准稿到分镜、配音、试拍、成片和返修 | [动画短视频](scenarios/zzz-shorts/workflow.json) · [统一技能](.agents/skills/zzz-animation-shorts/SKILL.md) |
 | 任意游戏音乐剪辑指定 A 版或 Shotcut，包括《原神》《绝区零》 | [游戏 Funk A 版](scenarios/genshin-shotcut/workflow.json) · [项目技能](.agents/skills/genshin-shotcut-edit/SKILL.md) |
 | 任意游戏音乐剪辑指定 B 版或 DIRECT-Claw，包括《原神》《绝区零》 | [游戏 Funk B 版](scenarios/genshin-direct-claw/workflow.json) · [项目技能](.agents/skills/genshin-direct-claw-edit/SKILL.md) |
 | 未指定 A/B 引擎的《绝区零》放克二创、角色 GMV，续剪、返修、混音或配套封面标题 | [绝区零放克短片](scenarios/zzz-funk/workflow.json) · [项目技能](.agents/skills/zzz-funk-edit/SKILL.md) |
 | 未指定 A/B 引擎的《原神》Funk、Phonk、放克卡点短片或角色 GMV，续剪、返修、混音或配套封面标题 | [原神放克短片](scenarios/genshin-funk/workflow.json) · [项目技能](.agents/skills/genshin-funk-edit/SKILL.md) |
-| 已有剧本转 AI 分镜、人物三视图、场景资产或 Seedance 提示词 | `scenarios/storyboard/` |
+| 独立委托剧本转 AI 分镜、人物三视图、场景资产或 Seedance 提示词 | `scenarios/storyboard/` |
 | 已有镜头表和选用资产，实际生成、返修并验收每镜关键帧 | `scenarios/storyboard-keyframes/` |
 | 独立制作或整理视觉素材、修订素材画风、核对原作尺寸、制作全素材比例总览 | `scenarios/storyboard-assets/` |
 
@@ -33,7 +33,8 @@
 
 - [立绘 PV](docs/立绘PV制作.md)独立使用 `portrait-pv`。静态立绘为主时即使角色来自游戏也按此入口。Codex 看图、理解背景并设计镜头，Remotion 渲染。仅给图片和背景即可开工，配乐可选。按 ID 和版本续做，无 ID 用 `py -3 tools/portrait_pv.py list` 排除演示任务。视频源 GMV、人物表演动画仍走原入口。
 
-- [日式 TV 动画](docs/日式TV动画制作.md)新片使用独立 `jp-tv-anime` V3.13。按[从作者分镜到成片](docs/日式TV动画从故事到成片.md)在同一任务中制作。第 0 步接收作者提供的短篇小说、剧本和分镜，原样保存，登记版本与范围。第 1 步按分镜制作[人物正侧背三视图、关键场景与关键素材](.agents/skills/jp-tv-anime/references/asset-poses.md)，可沿用已选图。只要求第一步就交付实图与审阅页并停下。新片不代写小说、改编剧本或设计分镜，作者无需整理 JSON。继续制片时由 Codex 将原分镜转录为 `tv-cel/2` 工作板，保留原镜号、镜序、动作、机位和台词，接续配音试演、动态预演、原画与试拍。旧任务按快照续做。按[运动复核指南](docs/日式TV动画运动复核.md)先排关节与支点、动作和机位，再按事件检查实际动画的流畅性、物理可信度、运镜和人体结构。剪辑后多镜复核优先用 `tv_anime_batch.py` 合并重复说明，保留每镜声画和原始证据。正式横屏 H3 FL2VA 用 C 方案，原生 1344 × 768，标准 20 步，单镜串行。预演和正式镜分开，沿用已选原配音。新任务按[审片指南](docs/日式TV动画审片.md)精简回传，完整看听原片，保留原始报告与疑点逐帧复核。角色配音默认本机 VoxCPM2 原声续读，用各自声样和逐字稿。人物戏先按[人物表演指南](docs/日式TV动画人物表演.md)试听配音、排视线和转面姿势。动态分镜、三维预演、原画、H3 多参关键姿势试拍、程序渲染入轨、逐轮导演复核、摄影表和独立声音均沿该入口。剪辑后按需做[高清补画](docs/日式TV动画高清补画.md)，默认本机 Qwen Image 2.1 定稿，Klein 仅预览。以逐帧底片约束轮廓，按需用 Canny 或线稿控制生成，蒙版外留原片并复查接点。从任务快照续做，排除没有 intake 的维护任务。原画按样帧的明亮细彩线、平涂硬影和柔背景核对。只讨论画风或查看环境不建项。普通分镜、游戏剧情和音乐剪辑仍有各自入口。
+- [日式 TV 动画](docs/日式TV动画制作.md)新片用 `jp-tv-anime` V3.14，在同一任务里[从剧本到成片](docs/日式TV动画从故事到成片.md)。第 0 步 `intake` 原样保存来稿，登记版本与范围。接着完成 `storyboard`。作者已有分镜或原画时优先沿用。只给小说和漫剧剧本时，Codex 按[AI 分镜与审稿](.agents/skills/jp-tv-anime/references/ai-storyboard.md)直接设计并复核文字分镜，保留剧情、动作和台词，无需作者补交分镜、填写 JSON 或另行确认。只要分镜时交稿即停。
+- 第 1 步 `assets` 按选定分镜制作[人物正侧背三视图、关键场景与关键素材](.agents/skills/jp-tv-anime/references/asset-poses.md)，可沿用已选图。只要求第一步就交付实图与审阅页并停下。继续制片时由 Codex 将分镜接入 `tv-cel/2` 工作板，保留镜号对照、镜序、动作、机位和台词，接续配音试演、动态预演、原画与试拍。旧任务按快照续做。按[运动复核指南](docs/日式TV动画运动复核.md)先排关节与支点、动作和机位，再按事件检查实际动画的流畅性、物理可信度、运镜和人体结构。剪辑后多镜复核优先用 `tv_anime_batch.py` 合并重复说明，保留每镜声画和原始证据。正式横屏 H3 FL2VA 用 C 方案，原生 1344 × 768，标准 20 步，单镜串行。预演和正式镜分开，沿用已选原配音。新任务按[审片指南](docs/日式TV动画审片.md)精简回传，完整看听原片，保留原始报告与疑点逐帧复核。角色配音默认本机 VoxCPM2 原声续读，用各自声样和逐字稿。人物戏先按[人物表演指南](docs/日式TV动画人物表演.md)试听配音、排视线和转面姿势。动态分镜、三维预演、原画、H3 多参关键姿势试拍、程序渲染入轨、逐轮导演复核、摄影表和独立声音均沿该入口。剪辑后按需做[高清补画](docs/日式TV动画高清补画.md)，默认本机 Qwen Image 2.1 定稿，Klein 仅预览。以逐帧底片约束轮廓，按需用 Canny 或线稿控制生成，蒙版外留原片并复查接点。从任务快照续做，排除没有 intake 的维护任务。原画按样帧的明亮细彩线、平涂硬影和柔背景核对。只讨论画风或查看环境不建项。普通分镜、游戏剧情和音乐剪辑仍有各自入口。
 
 - [游戏 Funk A/B 版](docs/游戏Funk双版本.md)共用 V3.2。先按已有任务 ID 续做或按指定版本选引擎，再按本次游戏、角色和片源建项。A 版用 Shotcut MCP，B 版用 DIRECT-Claw，均支持任意游戏。场景 ID 和目录中的 genshin 只为兼容历史任务。只有音乐时可暂不指定游戏。两版都要时分开建项，使用同一套核准片源和音乐段落。仅要求对比两种剪法时，保留当前引擎。历史 genshin-motionui 任务保留原快照，转入新 A 版时另建任务。
 - 无 ID 续做 A/B 版用 `py -3 tools/funk_ab.py A list --game 绝区零` 等按对应引擎和游戏找任务，再核对角色、音乐和状态。只说“新版”且无法从上下文判定版本时请作者选择。

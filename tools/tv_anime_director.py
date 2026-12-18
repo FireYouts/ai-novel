@@ -310,7 +310,7 @@ def dispatch(root, args):
     production = None
     if args.action == "next":
         production = tv.planning().status(root)
-        if production and (production["next"] in ("intake", "story", "script", "board")
+        if production and (production["next"] in ("intake", "story", "script", "storyboard", "board")
                            or production.get("needs_transfer")
                            or (production["next"] == "assets" and tv.planning().supplied_board(root))):
             return dict(shots=[], ready_to_cut=False, production=production)

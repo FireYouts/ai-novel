@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.14 · 原剧本转 AI 分镜接入制片",
+  "description": "工作流维护与验证，非影片",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "接入边界",
+      "dependencies": [],
+      "completion": "核对版本、许可与兼容性"
+    },
+    {
+      "id": "pilot",
+      "title": "独立验证",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "上游整集校验、站台新拆与连戏评审"
+    },
+    {
+      "id": "build",
+      "title": "制片对接",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "接稿和文字分镜接入素材与工作板"
+    },
+    {
+      "id": "verify",
+      "title": "维护验收",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "核对新旧入口、错误拦截和回归测试"
+    }
+  ]
+}
