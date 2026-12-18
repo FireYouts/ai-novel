@@ -6,9 +6,9 @@
 
 ## 人物和素材来源
 
-按作者最新要求使用《原神》角色名薇斯纳、达妮卡，从角色点子重新写一篇小说。重点写薇斯纳爱捣乱的“魔丸”劲儿。达妮卡越想让她消停，她越能顺着规矩编出新花样。
+作者要求重写上一版，继续突出薇斯纳爱捣乱的“魔丸”性格，保持人物和前后剧情一致。本次改写她与达妮卡在军营里的最后一晚。薇斯纳拿一根细绳和一只军靴跟达妮卡较劲。
 
-[薇斯纳的官方介绍](https://www.hoyolab.com/article/46329024?reply=1)写到她肯花心思捉弄人，[达妮卡的官方介绍](https://www.hoyolab.com/article/47351623?reply=1)写到禁驾前后的玩笑和她忍笑的样子。参照[茶会剧情转录](https://wiki.biligame.com/ys/冬夜，淑女，茶会)核对称呼、说话分寸与双方已知的事。故事安排在禁驾生效后、茶会前的一次私人茶歇。餐车游戏和两位姜饼乘客均为本篇虚构。
+[达妮卡角色故事 4 的中文转录](https://wiki.biligame.com/ys/达妮卡)提到受训时她睡前要把军靴摆齐，也写了临别时薇斯纳赌气说不去送行。[薇斯纳官方介绍](https://www.hoyolab.com/article/46329024?reply=1)和[达妮卡官方介绍](https://www.hoyolab.com/article/47351623?reply=1)分别提供恶作剧习惯、秩序感与师承的依据。参考[薇斯纳的回忆](https://wiki.biligame.com/ys/薇斯纳语音)保留达妮卡主动捣蛋的一面。前夜的营房安排、拉绳逗弄、起床时刻和对白为本篇新编。两人是刚结束受训的同门，后来的职称不提前出现。
 
 - [《坐好，薇斯纳！》素材记录](../t-20261217-142948-ecf08dae/brief.md)记载了作者此前提供的《原神》角色预告《达妮卡·锚刃旋游》。可参考两人的互动和[分角色声样记录](../t-20261217-142948-ecf08dae/results/配音.md)。私人声样留在本机，后续试读前逐人核对声样与逐字稿。
 - [《借我十秒》简报](../t-20261218-055100-201ea3fa/brief.md)提供短片规格参考。[实拍复盘](../t-20261218-055100-201ea3fa/results/实拍复盘.md)指出，后段对话时人物只有嘴在动。新片要给听话的人留出察觉和回应的时间。
@@ -31,8 +31,8 @@
 
 后续审片时，静音看一遍，能看出谁先做了什么、对方何时察觉、回应怎样改变了局面。合声再看一遍，核对视线、动作和语气是否接得上，尤其检查说话人切换时听者的表情和姿态。
 
-本任务按作者要求升级为 [V3.11](workflow.snapshot.json)，第一步使用项目内的 `story-short-write`。保留[最初建档记录](revisions/intake-v3.9/brief.md)、[V3.9 快照](revisions/intake-v3.9/workflow.snapshot.json)、[V3.10 快照](revisions/plan/v001/workflow.snapshot.json)和[上版《差一点点》](revisions/plan/v001/正文.md)。
+本任务按作者要求升级为 [V3.11](workflow.snapshot.json)，第一步使用项目内的 `story-short-write`。保留[最初建档记录](revisions/intake-v3.9/brief.md)、[V3.9 快照](revisions/intake-v3.9/workflow.snapshot.json)、[V3.10 快照](revisions/plan/v001/workflow.snapshot.json)和[初稿《差一点点》](revisions/plan/v001/正文.md)。
 
-第 1 步交付[《请勿与司机交谈》小说正文](revisions/plan/v002/正文.md)，另有[阅读页](revisions/plan/v002/index.html)。从[原作核对](drafts/short/原作核对.json)可回查人物和剧情来源，创作依据见[设定](drafts/short/设定.md)与[小节大纲](drafts/short/小节大纲.md)。[人物复核](drafts/short/人物复核.json)对应本次新稿。
+第 1 步交付[《熄灯以后》小说正文](revisions/plan/v003/正文.md)和[阅读页](revisions/plan/v003/index.html)。[原作核对](drafts/short/原作核对.json)、[设定](drafts/short/设定.md)、[小节大纲](drafts/short/小节大纲.md)及[人物复核](drafts/short/人物复核.json)与本篇对应。[上一版《请勿与司机交谈》](revisions/plan/v002/正文.md)及其[创作记录](revisions/plan/v002/brief.md)已经存档。
 
-本轮停在小说。后续如选用本篇，先改编动画短剧本，再据剧本排分镜。保留达妮卡对薇斯纳的反击，乘客的两副嗓子都由薇斯纳临场模仿。
+本轮止于小说。后续如选用本篇，先改编动画短剧本，再据剧本排分镜。保留薇斯纳故意挑时机捣蛋、达妮卡用枕头骗她出手，以及两人说完起床时间后短暂的安静。原作次日站台上的送别留在篇外。
