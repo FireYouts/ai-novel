@@ -1,0 +1,102 @@
+{
+  "id": "S21",
+  "storyboard_id": "SHOT-EP001-021",
+  "purpose": "给达妮卡等她吃完的细心留一个能回看的眼神。",
+  "layout": "中近景，桌面略仰，薇斯纳在左，达妮卡的脸从右上入画。",
+  "camera": "焦点从馅饼移到达妮卡低垂的眼睛。",
+  "action": "薇斯纳把馅饼送进口中，腮帮一瘪咽了下去。达妮卡的视线从她嘴边移到红绳，黑手套仍没拉。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "道具·馅饼",
+    "道具·格篷与红绳",
+    "地点·餐馆栈台"
+  ],
+  "start": "黑手套停在半空，流苏横翘，薇斯纳手里还剩最后一口馅饼。 → 切至 薇斯纳捧着最后一口，达妮卡从上面看她。",
+  "end": "白手套空了，薇斯纳抬眼盯住流苏，达妮卡看着绳头。 → 切至 薇斯纳仰脸，空手抬高，达妮卡右手虚拢着红绳。",
+  "use": [
+    0,
+    35
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Pastry snaps, a swallow, a soft flap of canvas. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "中近景，桌面略仰，薇斯纳在左，达妮卡的脸从右上入画。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-break.png",
+      "use": "核对馅饼（咬口大小）、格篷与红绳（格纹与左角绳位）。",
+      "files_by_asset": {
+        "道具·馅饼": "inputs/art/v002/prop-break.png",
+        "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "use": "核对餐馆栈台（临水木构与空间朝向）。",
+      "files_by_asset": {
+        "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+      }
+    },
+    "continuity": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180021,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low medium close-up at table level. Rack from the last bite of pie to the lowered eyes above right. The blonde swallows. The teal-haired woman waits, eyes moving from the empty mouth to the red cord, her glove still.",
+  "sound_note": "酥皮咔嚓，吞咽一声，篷布轻拍。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。65mm 桌高微仰，画左薇斯纳两只白手套间夹着一小口金黄酥皮。右上达妮卡低眼看她，身侧垂着红绳，格篷投下短影。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    855,
+    890
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S21.mp4",
+    "method": "分层动作预演 · 中近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "薇斯纳双手拈住最后一小角酥皮，抬头看右上方的达妮卡，流苏与绳从两人之间垂下。"
+    },
+    {
+      "frame": 9,
+      "pose": "薇斯纳闭眼咬住最后一点馅饼。"
+    },
+    {
+      "frame": 25,
+      "pose": "咽下抬眼，空手稍分开，达妮卡看向红绳。"
+    }
+  ],
+  "first": "inputs/keys/v003/S21-00b.png",
+  "guides": [
+    {
+      "frame": 9,
+      "file": "inputs/keys/v004/S21-09.png"
+    },
+    {
+      "frame": 25,
+      "file": "inputs/keys/v004/S21-25.png"
+    }
+  ],
+  "key_review": "酥皮接在嘴边，两手指尖捏持，咽下后空手，嘴闭合，达妮卡视线移向绳头。"
+}

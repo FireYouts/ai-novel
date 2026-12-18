@@ -1,0 +1,34 @@
+{
+  "sid": "S21",
+  "parent": "v001",
+  "change": "补最后一口入口和咽下后两手分开的姿势，避免饼掉出画面。",
+  "keep": "同一双人机位，红绳暂不拉动。",
+  "shots": [
+    {
+      "id": "S21",
+      "keys_ok": true,
+      "key_review": "酥皮接在嘴边，两手指尖捏持，咽下后空手，嘴闭合，达妮卡视线移向绳头。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "薇斯纳双手拈住最后一小角酥皮，抬头看右上方的达妮卡，流苏与绳从两人之间垂下。",
+          "file": "inputs/keys/v003/S21-00b.png",
+          "sha256": "009ab50b663e19072efb45ed9ad4e3170527ea0ccf3ce15545c22d2622495487"
+        },
+        {
+          "file": "inputs/keys/v004/S21-09.png",
+          "frame": 9,
+          "pose": "薇斯纳闭眼咬住最后一点馅饼。",
+          "sha256": "d47b38535e6fa1ad1184db6d5a436ea962009ab3ea0f920efd427f93e4f6b8bf"
+        },
+        {
+          "file": "inputs/keys/v004/S21-25.png",
+          "frame": 25,
+          "pose": "咽下抬眼，空手稍分开，达妮卡看向红绳。",
+          "sha256": "8ab1454d5130d42449be35d449479fd32acbf6e9356692ef27d3bab2d419cdb5"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "f7ef46a49bfc6a51ca23fb3167444ead3292cef192f72a807a13528f8c4f1f07"
+}

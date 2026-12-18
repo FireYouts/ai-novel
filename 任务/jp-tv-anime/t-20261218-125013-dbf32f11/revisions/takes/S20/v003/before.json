@@ -1,0 +1,136 @@
+{
+  "id": "S20",
+  "storyboard_id": "SHOT-EP001-020",
+  "purpose": "让观众比达妮卡早一拍看见是谁捣乱，记住篷布左端的机关。",
+  "layout": "餐馆篷下中景，湖侧平视，左下薇斯纳、右上达妮卡，白流苏在左三分线。",
+  "camera": "从白丝特写拉开到上下两层同框，第三次翘起时停稳。",
+  "action": "达妮卡立在矮梯上，伸手捋平一绺。左下捧着馅饼的薇斯纳噘嘴一吹，尖又翘起。第二次更快，第三次达妮卡沿丝捋到底，长风偏把整绺托成弓。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "道具·格篷与红绳",
+    "地点·餐馆栈台",
+    "道具·馅饼"
+  ],
+  "start": "白尾尖在左三分线向上翘，画面被白毛遮满。 → 切至 正午白流苏接住狐尾的弧度，一只黑手套捏住翘尖。",
+  "end": "黑手套停在半空，流苏横翘，薇斯纳手里还剩最后一口馅饼。 → 切至 薇斯纳捧着最后一口，达妮卡从上面看她。",
+  "use": [
+    0,
+    96
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Two short puffs and one long one, each just after the fingertips leave the silk. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "餐馆篷下中景，湖侧平视，左下薇斯纳、右上达妮卡，白流苏在左三分线。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "核对格篷与红绳（格纹与左角绳位）、馅饼（咬口大小）。",
+      "files_by_asset": {
+        "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+        "道具·馅饼": "inputs/art/v002/prop-break.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "use": "核对餐馆栈台（临水木构与空间朝向）。",
+      "files_by_asset": {
+        "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+      }
+    },
+    "continuity": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+    }
+  },
+  "frames": 107,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180020,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Pull back from the white tassel on the left third to a lake-side medium shot. Above right the teal-haired woman on the low ladder smooths a lock. Below left the blonde holding pie blows the tip up twice, faster the second time. After the third full stroke a longer puff bows the entire lock.",
+  "sound_note": "[SFX] 两短一长。噗，噗，噗—— 每次都等手指离开丝尖才起音。",
+  "overlay": "正午",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 近摄，正午红白格篷左端，一绺白丝在左三分线向上钩，画右黑手套捏着尖，旁边垂红绳，铜环亮一星。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    759,
+    855
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S20.mp4",
+    "method": "分层动作预演 · 餐馆篷下中景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "红白格篷角下，达妮卡右手指尖捏起翘的白丝，红绳和流苏同环分挂。",
+      "phase": "contact",
+      "contact": "黑手套拇指和食指夹住白流苏末梢，旁边红索没有受力。"
+    },
+    {
+      "frame": 10,
+      "pose": "第一回捋到底，右手松开。"
+    },
+    {
+      "frame": 16,
+      "pose": "薇斯纳吹气，尾端又翘起。"
+    },
+    {
+      "frame": 28,
+      "pose": "第二次捋到下端，薇斯纳闭嘴捧饼。"
+    },
+    {
+      "frame": 36,
+      "pose": "指尖悬空，第二次翘起。"
+    },
+    {
+      "frame": 53,
+      "pose": "沿丝捋到底，恢复齐平。"
+    },
+    {
+      "frame": 64,
+      "pose": "退成双人景，左下薇斯纳捧饼噘嘴，右上达妮卡指尖顺着被风吹弯的流苏滑动。"
+    }
+  ],
+  "first": "inputs/keys/v003/S20-00.png",
+  "guides": [
+    {
+      "frame": 10,
+      "file": "inputs/keys/v004/S20-10.png"
+    },
+    {
+      "frame": 16,
+      "file": "inputs/keys/v004/S20-36.png"
+    },
+    {
+      "frame": 28,
+      "file": "inputs/keys/v004/S20-28.png"
+    },
+    {
+      "frame": 36,
+      "file": "inputs/keys/v004/S20-36.png"
+    },
+    {
+      "frame": 53,
+      "file": "inputs/keys/v004/S20-28.png"
+    },
+    {
+      "frame": 64,
+      "file": "inputs/keys/v003/S20-82.png"
+    }
+  ],
+  "key_review": "食指上、拇指下，右手两指松开。捋平时丝线直垂，短风卷起一绺，长风把整束吹成弓形。"
+}

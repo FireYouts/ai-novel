@@ -1,0 +1,42 @@
+{
+  "sid": "S23",
+  "parent": "v001",
+  "change": "补 F11 握绳下拉与松手，F25 篷布兜住腰部、双腿翻高。",
+  "keep": "维持黑手套的左右分工、矮梯和 F48 原姿。",
+  "shots": [
+    {
+      "id": "S23",
+      "keys_ok": true,
+      "key_review": "达妮卡右拳扣绳，左手放在身侧。薇斯纳白手离开丝线后才翻，头仍在画左。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "薇斯纳屈膝悬空，把白丝交成小环。达妮卡在矮梯旁一脚踩阶，右手已扣实红绳。",
+          "file": "inputs/keys/v003/S23-00b.png",
+          "sha256": "9638d4cfc2d9d2d2c3cae7e139dfe5525a633902965f771e6f3995eb5f68d5ee"
+        },
+        {
+          "file": "inputs/keys/v004/S23-11.png",
+          "frame": 11,
+          "pose": "达妮卡右手下扯，白手松开，膝盖收起。",
+          "sha256": "7085c2ee7d2dc044e7f0a05c27d75ee518787db964828f061b87f15d8a6a937a"
+        },
+        {
+          "file": "inputs/keys/v004/S23-25.png",
+          "frame": 25,
+          "pose": "格篷从下方兜住腰，脚尖甩高，篷布下沉。",
+          "sha256": "ad415cf5421158eea33a08e21085c202cb7b2a0d0399b6471583b3bba4d1e1e2"
+        },
+        {
+          "frame": 48,
+          "pose": "格布兜起腰背，薇斯纳头发倒垂、双脚并起。右侧达妮卡维持原支点，右拳下拉红绳。",
+          "phase": "contact",
+          "contact": "红绳自铜眼拉至右掌，布兜承住薇斯纳的腰背，倒垂的头颈和两只鞋都在布外。",
+          "file": "inputs/keys/v003/S23-48b.png",
+          "sha256": "b9e98f4f6a2169c58a05f761dcc1c942efe2e6c25bcd8b86d2c8186ecefab04b"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "932836a6fb0d4062b7de3641da8ac4d6c35c3857b7054ddf1fc786b0d45c02fa"
+}

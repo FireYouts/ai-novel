@@ -1,0 +1,125 @@
+{
+  "left": {
+    "source": "results/S23/v001/take.mp4",
+    "sha256": "932836a6fb0d4062b7de3641da8ac4d6c35c3857b7054ddf1fc786b0d45c02fa",
+    "use": [
+      0,
+      54
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      54
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "薇斯纳悬着抓白丝，达妮卡握绳手腕平胸。",
+        "heard": "试映底声轻。"
+      },
+      {
+        "frame": 11,
+        "seen": "左侧身体已上冲，黑腕仍在原处。",
+        "heard": "试映响起脆声。"
+      },
+      {
+        "frame": 24,
+        "seen": "篷布高出顶沿，双翼与一片金发冒在外面。",
+        "heard": "试映有布面擦响。"
+      },
+      {
+        "frame": 42,
+        "seen": "红绳已拉低，左边兜里头下脚上的姿势明确。",
+        "heard": "试映一声闷响。"
+      },
+      {
+        "frame": 53,
+        "seen": "姿势稳住，双靴在上，发束下垂。",
+        "heard": "试映只余轻底声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.99,
+      "peaks": [
+        {
+          "frame": 22,
+          "delta": 5.703
+        },
+        {
+          "frame": 26,
+          "delta": 5.498
+        },
+        {
+          "frame": 12,
+          "delta": 5.356
+        },
+        {
+          "frame": 34,
+          "delta": 5.207
+        },
+        {
+          "frame": 30,
+          "delta": 5.131
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S23/v002/take.mp4",
+    "sha256": "cfd620a589fec1c622d89d72a306ac312abbcb6a80ee3edbc90addb6cfafdd3a",
+    "use": [
+      0,
+      54
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      54
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.365,
+      "peaks": [
+        {
+          "frame": 18,
+          "delta": 5.676
+        },
+        {
+          "frame": 34,
+          "delta": 4.599
+        },
+        {
+          "frame": 17,
+          "delta": 4.595
+        },
+        {
+          "frame": 51,
+          "delta": 4.529
+        },
+        {
+          "frame": 13,
+          "delta": 4.46
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 54,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "6d0b6cff0f7c761709a45fe870527d2db602c2685bfca89cf448faf888c95377"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

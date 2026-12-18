@@ -1,0 +1,94 @@
+{
+  "id": "S22",
+  "storyboard_id": "SHOT-EP001-022",
+  "purpose": "把薇斯纳引进将要卷起的篷角。",
+  "layout": "中景，篷下斜侧仰拍，左端铜环在上，右边黑手套和红绳入画。",
+  "camera": "跟随薇斯纳上摇，从张翼起身停在手里的两股白丝。",
+  "action": "薇斯纳扇翼飞到左篷角下，双手各拢一股流苏交成环，膝盖收起。达妮卡右手握紧。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "道具·格篷与红绳",
+    "地点·餐馆栈台",
+    "道具·小抄网"
+  ],
+  "start": "白手套空了，薇斯纳抬眼盯住流苏，达妮卡看着绳头。 → 切至 薇斯纳仰脸，空手抬高，达妮卡右手虚拢着红绳。",
+  "end": "两股白丝刚交叉，薇斯纳悬在卷边内侧，红绳已握实。 → 切至 画左薇斯纳悬在左端铜环内侧，两手拢丝，画右达妮卡握住红绳。",
+  "use": [
+    0,
+    40
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Light wingbeats, silk sliding and a tiny brass clink. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "中景，篷下斜侧仰拍，左端铜环在上，右边黑手套和红绳入画。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "核对格篷与红绳（格纹与左角绳位）、小抄网（网圈尺度与腰扣）。",
+      "files_by_asset": {
+        "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+        "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "use": "核对餐馆栈台（临水木构与空间朝向）。",
+      "files_by_asset": {
+        "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+      }
+    },
+    "continuity": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180022,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low oblique medium shot. Tilt up with the blonde as she beats her wings to reach the left awning corner. Knees tucked, she crosses two white locks into a loop. At right the black right glove closes around the red cord.",
+  "sound_note": "薄翼轻振，丝线窸窣，铜环碰出一点脆音。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 斜仰，金发薇斯纳在画左下方抬起空手，左腰小抄网，薄翼微张。上方篷角伸出白丝和铜环，画右黑手套虚拢红绳。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    890,
+    930
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S22.mp4",
+    "method": "分层动作预演 · 中景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "左下薇斯纳振翼抬起空手，达妮卡右手虚拢红绳，流苏从铜环另一侧垂下。"
+    },
+    {
+      "frame": 28,
+      "pose": "薇斯纳双手各捏一股流苏，交出小环。达妮卡右手收紧。"
+    }
+  ],
+  "first": "inputs/keys/v003/S22-00c.png",
+  "guides": [
+    {
+      "frame": 28,
+      "file": "inputs/keys/v004/S22-28.png"
+    }
+  ],
+  "key_review": "白手套一高一低分握两股流苏，右边黑手套指头环在绳身上，末姿可清楚看见丝环。"
+}

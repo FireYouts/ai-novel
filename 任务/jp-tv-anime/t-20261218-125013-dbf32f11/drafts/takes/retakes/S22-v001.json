@@ -1,0 +1,28 @@
+{
+  "sid": "S22",
+  "parent": "v001",
+  "change": "加 F28 两股丝交环，维持黑手握住红绳，消除交环前松手。",
+  "keep": "原景别、两手分工和绳结。",
+  "shots": [
+    {
+      "id": "S22",
+      "keys_ok": true,
+      "key_review": "白手套一高一低分握两股流苏，右边黑手套指头环在绳身上，末姿可清楚看见丝环。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "左下薇斯纳振翼抬起空手，达妮卡右手虚拢红绳，流苏从铜环另一侧垂下。",
+          "file": "inputs/keys/v003/S22-00c.png",
+          "sha256": "e261527952b712ecfc1661db7caba6ab39f5b340c3f8a9be59a291de65dc15c2"
+        },
+        {
+          "file": "inputs/keys/v004/S22-28.png",
+          "frame": 28,
+          "pose": "薇斯纳双手各捏一股流苏，交出小环。达妮卡右手收紧。",
+          "sha256": "ab2d3594f68f33050c9cc0da535daf8d204662e8ec763193f0920ac09e4f5759"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "c3bd55bd3672598954c97a344034bab5db7b509f7b69f57ff891c99ce023236e"
+}

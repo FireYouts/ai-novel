@@ -1,0 +1,164 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S21",
+    "storyboard_id": "SHOT-EP001-021",
+    "purpose": "给达妮卡等她吃完的细心留一个能回看的眼神。",
+    "layout": "中近景，桌面略仰，薇斯纳在左，达妮卡的脸从右上入画。",
+    "camera": "焦点从馅饼移到达妮卡低垂的眼睛。",
+    "action": "薇斯纳把馅饼送进口中，腮帮一瘪咽了下去。达妮卡的视线从她嘴边移到红绳，黑手套仍没拉。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·馅饼",
+      "道具·格篷与红绳",
+      "地点·餐馆栈台"
+    ],
+    "start": "黑手套停在半空，流苏横翘，薇斯纳手里还剩最后一口馅饼。 → 切至 薇斯纳捧着最后一口，达妮卡从上面看她。",
+    "end": "白手套空了，薇斯纳抬眼盯住流苏，达妮卡看着绳头。 → 切至 薇斯纳仰脸，空手抬高，达妮卡右手虚拢着红绳。",
+    "use": [
+      0,
+      35
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Pastry snaps, a swallow, a soft flap of canvas. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "中近景，桌面略仰，薇斯纳在左，达妮卡的脸从右上入画。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对馅饼（咬口大小）、格篷与红绳（格纹与左角绳位）。",
+        "files_by_asset": {
+          "道具·馅饼": "inputs/art/v002/prop-break.png",
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180021,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low medium close-up at table level. Rack from the last bite of pie to the lowered eyes above right. The blonde swallows. The teal-haired woman waits, eyes moving from the empty mouth to the red cord, her glove still.",
+    "sound_note": "酥皮咔嚓，吞咽一声，篷布轻拍。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。65mm 桌高微仰，画左薇斯纳两只白手套间夹着一小口金黄酥皮。右上达妮卡低眼看她，身侧垂着红绳，格篷投下短影。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      855,
+      890
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S21.mp4",
+      "method": "分层动作预演 · 中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳双手拈住最后一小角酥皮，抬头看右上方的达妮卡，流苏与绳从两人之间垂下。"
+      },
+      {
+        "frame": 9,
+        "pose": "薇斯纳闭眼咬住最后一点馅饼。"
+      },
+      {
+        "frame": 25,
+        "pose": "咽下抬眼，空手稍分开，达妮卡看向红绳。"
+      }
+    ],
+    "first": "inputs/keys/v003/S21-00b.png",
+    "guides": [
+      {
+        "frame": 9,
+        "file": "inputs/keys/v004/S21-09.png"
+      },
+      {
+        "frame": 25,
+        "file": "inputs/keys/v004/S21-25.png"
+      }
+    ],
+    "key_review": "酥皮接在嘴边，两手指尖捏持，咽下后空手，嘴闭合，达妮卡视线移向绳头。",
+    "correction": {
+      "parent": "v002",
+      "reason": "入口用原画补清嘴和酥皮，结尾落在 F28 的仰视与双手姿势，保住接举手的动作。",
+      "windows": [
+        {
+          "range": [
+            8,
+            12
+          ],
+          "cells": [
+            [
+              "inputs/keys/v004/S21-09.png",
+              4
+            ]
+          ]
+        },
+        {
+          "range": [
+            30,
+            35
+          ],
+          "cells": [
+            [
+              28,
+              5
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low medium close-up at table level. Rack from the last bite of pie to the lowered eyes above right. The blonde swallows. The teal-haired woman waits, eyes moving from the empty mouth to the red cord, her glove still.\noverall_soundscape: Pastry snaps, a swallow, a soft flap of canvas. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/keys/v003/S21-00b.png": "009ab50b663e19072efb45ed9ad4e3170527ea0ccf3ce15545c22d2622495487",
+    "inputs/keys/v004/S21-09.png": "d47b38535e6fa1ad1184db6d5a436ea962009ab3ea0f920efd427f93e4f6b8bf",
+    "inputs/keys/v004/S21-25.png": "8ab1454d5130d42449be35d449479fd32acbf6e9356692ef27d3bab2d419cdb5",
+    "results/S21/v002/take.mp4": "56f0453abbb584521f0e108a0bc106e2caf400b097df2829a0e21afa9a2f0852",
+    "results/S21/v002/review.json": "5c8e76de83447d6f25a8071338b8d69104dc2a67f24028bef3f9d71b53c948b7"
+  }
+}

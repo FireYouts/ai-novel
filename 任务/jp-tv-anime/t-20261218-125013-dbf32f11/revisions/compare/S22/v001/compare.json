@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S22/v001/take.mp4",
+    "sha256": "c3bd55bd3672598954c97a344034bab5db7b509f7b69f57ff891c99ce023236e",
+    "use": [
+      0,
+      40
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      40
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "左边两只白手套抬起，右边黑手套握住绳。",
+        "heard": "原声有音乐，试映轻底声。"
+      },
+      {
+        "frame": 15,
+        "seen": "近手到达白丝上端，远手碰铜环，白丝仍是一束。",
+        "heard": "试映有轻擦声。"
+      },
+      {
+        "frame": 28,
+        "seen": "黑手套指尖开始离开绳子。",
+        "heard": "试映铜铃似的短促一响。"
+      },
+      {
+        "frame": 39,
+        "seen": "达妮卡掌心已张开，红绳向左摆走。",
+        "heard": "试映回到轻底声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.585,
+      "peaks": [
+        {
+          "frame": 39,
+          "delta": 15.99
+        },
+        {
+          "frame": 36,
+          "delta": 8.451
+        },
+        {
+          "frame": 9,
+          "delta": 6.848
+        },
+        {
+          "frame": 12,
+          "delta": 6.064
+        },
+        {
+          "frame": 33,
+          "delta": 5.957
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S22/v002/take.mp4",
+    "sha256": "a94f9e5c74c4760b92d669f6f16183083c31b8dc4ddd89449165450d8d299221",
+    "use": [
+      0,
+      40
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      40
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 2.17,
+      "peaks": [
+        {
+          "frame": 2,
+          "delta": 7.08
+        },
+        {
+          "frame": 34,
+          "delta": 6.336
+        },
+        {
+          "frame": 4,
+          "delta": 6.226
+        },
+        {
+          "frame": 6,
+          "delta": 4.325
+        },
+        {
+          "frame": 17,
+          "delta": 4.03
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 40,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "5b705c026634fa4429a1c8080de08b6eb3d26cc4c29f0153334be4ad84895d97"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}
