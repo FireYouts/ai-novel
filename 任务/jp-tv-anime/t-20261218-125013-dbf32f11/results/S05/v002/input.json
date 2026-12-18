@@ -1,0 +1,131 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S05",
+    "storyboard_id": "SHOT-EP001-005",
+    "purpose": "薇斯纳发现对方也来替她作弊。",
+    "layout": "双人近景，稍低于胸口，前后错开，50mm。",
+    "camera": "随薇斯纳第二次探头横移，绕开右肘，停在第二条鱼。",
+    "action": "达妮卡往同一边挪了半掌。薇斯纳立刻改从低处探头，越过她的肘弯，看见右手提着的另一条鲈鱼。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·潜水镜",
+      "人物·鲈鱼",
+      "地点·湖底"
+    ],
+    "start": "两双眼睛在同一高度，达妮卡右肘在腰后凸出一点。 → 切至 薇斯纳在左，头刚偏向达妮卡肩外。达妮卡右肘挡住背后，左拳未张开。",
+    "end": "黑手套右手和鱼一同露出，薇斯纳眼睛睁圆。 → 切至 一条鲈鱼在蓝结钩下，右边一条还在黑手套里，鱼身一高一低。",
+    "use": [
+      0,
+      39
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Soft cloth moving through water. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人近景，稍低于胸口，前后错开，50mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜罩眼，发束贴镜。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180005,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low staggered close two-shot. The teal-haired diver shifts to block the first peek. Track the blonde's second, lower peek past the right elbow to reveal a second bass in the concealed right hand. The blonde's eyes widen.",
+    "sound_note": "布料拂水，第二条鱼露出时，补回刚才漏掉的拨弦。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。双人近景，稍低于胸口，前后错开，50mm。水下双人错位，左侧潜水镜后绿眼睛斜瞄右下，右侧深青长发与收紧的黑袖形成遮挡，达妮卡戴潜水镜，背后的鱼还不可见。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      156,
+      195
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S05.mp4",
+      "method": "分层动作预演 · 双人近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳左低右望，达妮卡右高回看，深色袖子挡住身后的鱼。"
+      },
+      {
+        "frame": 15,
+        "pose": "左边低头绕过花袖，手和鱼在画外。"
+      },
+      {
+        "frame": 32,
+        "pose": "视线穿过弯肘下方，薇斯纳睁圆双眼，画右黑手套托着第二条银鲈。"
+      }
+    ],
+    "first": "inputs/keys/v003/S05-00.png",
+    "guides": [
+      {
+        "frame": 15,
+        "file": "inputs/keys/v004/S05-15.png"
+      },
+      {
+        "frame": 32,
+        "file": "inputs/keys/v003/S05-32.png"
+      }
+    ],
+    "key_review": "F15 袖子在中间挡住视线，左下绿眼睛向下看，右手仍不可见。F32 顺着肘弯才看见右手托鱼，拇指在鱼的远侧。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low staggered close two-shot. The teal-haired diver shifts to block the first peek. Track the blonde's second, lower peek past the right elbow to reveal a second bass in the concealed right hand. The blonde's eyes widen.\noverall_soundscape: Soft cloth moving through water. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S05-00.png": "75dfd2598663038621611eb5837384adb3a93b2974c6b89e0c953b180334d883",
+    "inputs/keys/v003/S05-32.png": "845ddf29caf988ba28297b1437d3869a00d91e67231cf9c1e5c593f85f373377",
+    "inputs/keys/v004/S05-15.png": "de0a564a3e2e7a97387c6d1fe2681714d21e781e0eaeed5b822bbbb7dc8dad47"
+  }
+}

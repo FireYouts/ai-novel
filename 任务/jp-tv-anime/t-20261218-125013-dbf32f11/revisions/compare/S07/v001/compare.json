@@ -1,0 +1,115 @@
+{
+  "left": {
+    "source": "results/S07/v001/take.mp4",
+    "sha256": "3312d9e42f2f50baace109eb358290a0dea9d1b947e405bb9dafab7139a7ceb6",
+    "use": [
+      0,
+      20
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      20
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "小鱼相向在泡内。",
+        "heard": "试演气泡响。"
+      },
+      {
+        "frame": 8,
+        "seen": "切到蓝金竿。",
+        "heard": "原拍有亮音。"
+      },
+      {
+        "frame": 15,
+        "seen": "轮后露出多余的气泡。",
+        "heard": "试演尾音已止。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 7.989,
+      "peaks": [
+        {
+          "frame": 8,
+          "delta": 107.272
+        },
+        {
+          "frame": 18,
+          "delta": 7.473
+        },
+        {
+          "frame": 5,
+          "delta": 6.553
+        },
+        {
+          "frame": 9,
+          "delta": 5.702
+        },
+        {
+          "frame": 17,
+          "delta": 5.02
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S07/v002/take.mp4",
+    "sha256": "4f72d2df0ee36fa0709afefb2ae371446c34fac1b067a437239972029bdf6e24",
+    "use": [
+      0,
+      20
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      20
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 6.192,
+      "peaks": [
+        {
+          "frame": 8,
+          "delta": 100.318
+        },
+        {
+          "frame": 7,
+          "delta": 1.963
+        },
+        {
+          "frame": 1,
+          "delta": 1.901
+        },
+        {
+          "frame": 3,
+          "delta": 1.766
+        },
+        {
+          "frame": 4,
+          "delta": 1.751
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 20,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "0fd36709e92b74113ac72ea376d6d71ba0f6527c247ffc83c4e8c915ba64cb33"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

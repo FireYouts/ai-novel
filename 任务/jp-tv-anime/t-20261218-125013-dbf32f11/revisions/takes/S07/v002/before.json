@@ -1,0 +1,86 @@
+{
+  "id": "S07",
+  "storyboard_id": "SHOT-EP001-007",
+  "purpose": "交代接下来的清晨在湖底之前。",
+  "layout": "气泡极近，正视，85mm，右三分线下方留空。",
+  "camera": "固定。第八格后硬切，下一格轮轴对准泡心。",
+  "action": "前八格气泡倒坠到画面右三分线中点。第九格切同圆心、同直径的线轮，棘轮逆转，边缘的暮金退成晨光。末两格轮轴不动。",
+  "assets": [
+    "地点·湖底",
+    "人物·鲈鱼",
+    "道具·双竿钓组"
+  ],
+  "start": "两条鱼并排，只有一根线承重。 → 切至 上沿一颗气泡映出刚才并排的两条小鱼。",
+  "end": "银白线轮停在画右三分线中点，竿身斜向左上，停在抛竿前。 → 切至 晨光落在达妮卡的线轮上，蓝结钩悬在竿尖下方。",
+  "use": [
+    0,
+    20
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Reversed bubbles and reel ratchet, both gone for the final two frames. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "气泡极近，正视，85mm，右三分线下方留空。",
+      "file": "inputs/art/v002/bg-lake.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-tackle.png",
+      "use": "核对双竿钓组（倒转的银色线轮）。",
+      "files_by_asset": {
+        "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/prop-catch.png",
+      "use": "核对鲈鱼（气泡内双鱼倒影）。",
+      "files_by_asset": {
+        "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-lake.png",
+      "use": "核对湖底（青绿水色与透光）。",
+      "files_by_asset": {
+        "地点·湖底": "inputs/art/v002/bg-lake.png"
+      }
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180007,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Static extreme close shot. A bubble sinks backwards to the right third for eight frames. On frame nine match cut to the reel on the same centre and diameter. The ratchet reverses as dusk changes to morning. Hold the spindle still for the final two frames.",
+  "sound_note": "倒放气泡和棘轮，最后两格断干净，让下一场的线声先出头。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。气泡极近，正视，85mm，右三分线下方留空。暗青水里，一粒明亮圆泡悬在右上三分点，里面倒映两条并排的鱼，四周留出向下的暗水。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    220,
+    240
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S07.mp4",
+    "method": "分层动作预演 · 气泡极近 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "暗青水中一枚亮泡映出相向的两尾银鲈，悬在右上三分处。"
+    },
+    {
+      "frame": 8,
+      "pose": "第九格切到右侧金轴银轮，达妮卡左手握住蓝竿，左下木台与朝阳水纹换入。"
+    }
+  ],
+  "first": "inputs/keys/v003/S07-00b.png",
+  "guides": [
+    {
+      "frame": 8,
+      "file": "inputs/keys/v003/S08-00d.png"
+    }
+  ],
+  "key_review": "双鱼在完整亮泡内相对，圆心在画宽约67%，下方留白。第8格按原分镜硬切，复用S08同一线轮首帧锁住切点，泡径与轮面均约全高26%。轮轴约在宽64.5%、高52%，后续倒落时以轮轴为终点对齐。"
+}

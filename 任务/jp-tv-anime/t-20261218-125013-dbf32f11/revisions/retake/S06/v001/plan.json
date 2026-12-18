@@ -1,0 +1,59 @@
+{
+  "id": "S06",
+  "parent": "v001",
+  "parent_sha256": "55a2ad8106f0bace42ec8dbfa1ca2bc709c13155bbc886a98812d53cd58cef98",
+  "parent_input": "4eae3ae1161d8cfa61384e2094fd82ad82cfeb7082b794427bdd7a43f83c2a00",
+  "parent_review": {
+    "sha256": "55a2ad8106f0bace42ec8dbfa1ca2bc709c13155bbc886a98812d53cd58cef98",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "两条鱼的朝向、左侧蓝结与画右黑底红钉腕带可辨。",
+      "line_shadow": "鱼眼和手腕清楚，鱼尾略动。",
+      "acting": "右手没有实际降低，反而左鱼略往下移。",
+      "contact": "右掌朝上，四指朝左，指腹始终接住鱼腹。F24 右鱼仍高一截。",
+      "space": "固定机位，左右关系没有变化。",
+      "speech": "无对白。",
+      "sound": "原片是乐音，试映三声短泡。"
+    },
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "左低右高。",
+        "heard": "持续乐音。"
+      },
+      {
+        "frame": 13,
+        "seen": "右侧手掌仍在高处。",
+        "heard": "试映为冒泡声。"
+      },
+      {
+        "frame": 24,
+        "seen": "鱼腹高度差没有缩小。",
+        "heard": "原片音乐持续。"
+      }
+    ],
+    "repair": "以同高的托鱼姿势引导 F13，再按成片留 12 格。",
+    "use": [
+      0,
+      25
+    ],
+    "coverage": "按时间戳看听原片、逐格通看全镜，原尺寸复查动作风险区。单听完整原音及试演混音。未使用实时播放器，正式接镜另核。"
+  },
+  "purpose": "repair",
+  "change": "加 F13 右腕放低后的双鱼等高姿势，保留末段定格。",
+  "keep": "两只鱼、左侧单钩和右掌拇指隐藏关系不变。",
+  "changed": {
+    "guides": {
+      "before": null,
+      "after": [
+        [
+          13,
+          "8bd4c1e35bb3a13f284bdf140f6c1f1592723dc7eaf7649dcd81d1c4a9e2cc78"
+        ]
+      ]
+    }
+  },
+  "input_hash": "b331c2c5a5fa357c9d38ac39d2a75fa20a37adf4699523352b96ebb809f1153e"
+}

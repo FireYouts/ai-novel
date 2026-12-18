@@ -1,0 +1,246 @@
+{
+  "source": "results/S07/v002/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "4f72d2df0ee36fa0709afefb2ae371446c34fac1b067a437239972029bdf6e24"
+  },
+  "use": [
+    0,
+    20
+  ],
+  "review": "results/S07/v002/review.json",
+  "basis": "results/S07/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S07",
+    "storyboard_id": "SHOT-EP001-007",
+    "purpose": "交代接下来的清晨在湖底之前。",
+    "layout": "气泡极近，正视，85mm，右三分线下方留空。",
+    "camera": "固定。第八格后硬切，下一格轮轴对准泡心。",
+    "action": "前八格气泡倒坠到画面右三分线中点。第九格切同圆心、同直径的线轮，棘轮逆转，边缘的暮金退成晨光。末两格轮轴不动。",
+    "assets": [
+      "地点·湖底",
+      "人物·鲈鱼",
+      "道具·双竿钓组"
+    ],
+    "start": "两条鱼并排，只有一根线承重。 → 切至 上沿一颗气泡映出刚才并排的两条小鱼。",
+    "end": "银白线轮停在画右三分线中点，竿身斜向左上，停在抛竿前。 → 切至 晨光落在达妮卡的线轮上，蓝结钩悬在竿尖下方。",
+    "use": [
+      0,
+      20
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Reversed bubbles and reel ratchet, both gone for the final two frames. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "气泡极近，正视，85mm，右三分线下方留空。",
+        "file": "inputs/art/v002/bg-lake.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（倒转的银色线轮）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-catch.png",
+        "use": "核对鲈鱼（气泡内双鱼倒影）。",
+        "files_by_asset": {
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180007,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Static extreme close shot. A bubble sinks backwards to the right third for eight frames. On frame nine match cut to the reel on the same centre and diameter. The ratchet reverses as dusk changes to morning. Hold the spindle still for the final two frames.",
+    "sound_note": "倒放气泡和棘轮，最后两格断干净，让下一场的线声先出头。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。气泡极近，正视，85mm，右三分线下方留空。暗青水里，一粒明亮圆泡悬在右上三分点，里面倒映两条并排的鱼，四周留出向下的暗水。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      220,
+      240
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S07.mp4",
+      "method": "分层动作预演 · 气泡极近 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "暗青水中一枚亮泡映出相向的两尾银鲈，悬在右上三分处。"
+      },
+      {
+        "frame": 8,
+        "pose": "第九格切到右侧金轴银轮，达妮卡左手握住蓝竿，左下木台与朝阳水纹换入。"
+      }
+    ],
+    "first": "inputs/keys/v003/S07-00b.png",
+    "guides": [
+      {
+        "frame": 8,
+        "file": "inputs/keys/v003/S08-00d.png"
+      }
+    ],
+    "key_review": "双鱼在完整亮泡内相对，圆心在画宽约67%，下方留白。第8格按原分镜硬切，复用S08同一线轮首帧锁住切点，泡径与轮面均约全高26%。轮轴约在宽64.5%、高52%，后续倒落时以轮轴为终点对齐。",
+    "correction": {
+      "parent": "v001",
+      "reason": "F0–7 沿用首拍的泡面、双鱼倒影与暗水，倒落到银轮金轴。F8 同心硬切，以 S08-00d 锁定手、蓝竿和水面，独立计算 12 孔卷线盘和曲柄绕轴逆转。暖金退为晨色，F18–19 在 S08 原画上停稳，无切点叠化。",
+      "windows": [
+        {
+          "range": [
+            0,
+            20
+          ],
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              "inputs/takes/S07/F01.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F02.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F03.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F04.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F05.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F06.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F07.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F08.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F09.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F10.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F11.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F12.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F13.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F14.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F15.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F16.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F17.png",
+              1
+            ],
+            [
+              "inputs/keys/v003/S08-00d.png",
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 6.192,
+    "peaks": [
+      {
+        "frame": 8,
+        "delta": 100.318
+      },
+      {
+        "frame": 7,
+        "delta": 1.963
+      },
+      {
+        "frame": 1,
+        "delta": 1.901
+      },
+      {
+        "frame": 3,
+        "delta": 1.766
+      },
+      {
+        "frame": 4,
+        "delta": 1.751
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

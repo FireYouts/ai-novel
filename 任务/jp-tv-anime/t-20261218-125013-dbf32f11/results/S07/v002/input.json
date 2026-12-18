@@ -1,0 +1,217 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S07",
+    "storyboard_id": "SHOT-EP001-007",
+    "purpose": "交代接下来的清晨在湖底之前。",
+    "layout": "气泡极近，正视，85mm，右三分线下方留空。",
+    "camera": "固定。第八格后硬切，下一格轮轴对准泡心。",
+    "action": "前八格气泡倒坠到画面右三分线中点。第九格切同圆心、同直径的线轮，棘轮逆转，边缘的暮金退成晨光。末两格轮轴不动。",
+    "assets": [
+      "地点·湖底",
+      "人物·鲈鱼",
+      "道具·双竿钓组"
+    ],
+    "start": "两条鱼并排，只有一根线承重。 → 切至 上沿一颗气泡映出刚才并排的两条小鱼。",
+    "end": "银白线轮停在画右三分线中点，竿身斜向左上，停在抛竿前。 → 切至 晨光落在达妮卡的线轮上，蓝结钩悬在竿尖下方。",
+    "use": [
+      0,
+      20
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Reversed bubbles and reel ratchet, both gone for the final two frames. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "气泡极近，正视，85mm，右三分线下方留空。",
+        "file": "inputs/art/v002/bg-lake.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（倒转的银色线轮）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-catch.png",
+        "use": "核对鲈鱼（气泡内双鱼倒影）。",
+        "files_by_asset": {
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180007,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Static extreme close shot. A bubble sinks backwards to the right third for eight frames. On frame nine match cut to the reel on the same centre and diameter. The ratchet reverses as dusk changes to morning. Hold the spindle still for the final two frames.",
+    "sound_note": "倒放气泡和棘轮，最后两格断干净，让下一场的线声先出头。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。气泡极近，正视，85mm，右三分线下方留空。暗青水里，一粒明亮圆泡悬在右上三分点，里面倒映两条并排的鱼，四周留出向下的暗水。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      220,
+      240
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S07.mp4",
+      "method": "分层动作预演 · 气泡极近 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "暗青水中一枚亮泡映出相向的两尾银鲈，悬在右上三分处。"
+      },
+      {
+        "frame": 8,
+        "pose": "第九格切到右侧金轴银轮，达妮卡左手握住蓝竿，左下木台与朝阳水纹换入。"
+      }
+    ],
+    "first": "inputs/keys/v003/S07-00b.png",
+    "guides": [
+      {
+        "frame": 8,
+        "file": "inputs/keys/v003/S08-00d.png"
+      }
+    ],
+    "key_review": "双鱼在完整亮泡内相对，圆心在画宽约67%，下方留白。第8格按原分镜硬切，复用S08同一线轮首帧锁住切点，泡径与轮面均约全高26%。轮轴约在宽64.5%、高52%，后续倒落时以轮轴为终点对齐。",
+    "correction": {
+      "parent": "v001",
+      "reason": "F0–7 沿用首拍的泡面、双鱼倒影与暗水，倒落到银轮金轴。F8 同心硬切，以 S08-00d 锁定手、蓝竿和水面，独立计算 12 孔卷线盘和曲柄绕轴逆转。暖金退为晨色，F18–19 在 S08 原画上停稳，无切点叠化。",
+      "windows": [
+        {
+          "range": [
+            0,
+            20
+          ],
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              "inputs/takes/S07/F01.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F02.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F03.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F04.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F05.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F06.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F07.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F08.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F09.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F10.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F11.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F12.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F13.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F14.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F15.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F16.png",
+              1
+            ],
+            [
+              "inputs/takes/S07/F17.png",
+              1
+            ],
+            [
+              "inputs/keys/v003/S08-00d.png",
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Static extreme close shot. A bubble sinks backwards to the right third for eight frames. On frame nine match cut to the reel on the same centre and diameter. The ratchet reverses as dusk changes to morning. Hold the spindle still for the final two frames.\noverall_soundscape: Reversed bubbles and reel ratchet, both gone for the final two frames. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S07-00b.png": "2fbf0a16842c6b7e47ec22a11331d6a0e53d8a64f86a5dac370845b81c651c1f",
+    "inputs/keys/v003/S08-00d.png": "8ed932c5a1176c7a86db5a0545f9e16558cb0acc9e22d0965b9d242dd99868ef",
+    "results/S07/v001/take.mp4": "3312d9e42f2f50baace109eb358290a0dea9d1b947e405bb9dafab7139a7ceb6",
+    "results/S07/v001/review.json": "06de435f3219cb148133295aa1d39df9af5f229fe9c75d2c4cf0f18ca9a19a93",
+    "inputs/takes/S07/F01.png": "f5f93d134df5326ada00dca64809a4c319428e10bc1ea8460c744ea2ade7d95d",
+    "inputs/takes/S07/F02.png": "8094d1ee06061db07f9526ec4e8d661a7997ca5b9a62757ae9bd4488dc57522b",
+    "inputs/takes/S07/F03.png": "3780833fd710c27d3afb1fe5f9b3e9c8a6841727e6058ac4b754ba6bb41e5b71",
+    "inputs/takes/S07/F04.png": "59515248495549a33a8e2c73d154711393284a68dd70187aa2531773ab092b9f",
+    "inputs/takes/S07/F05.png": "8c8fc490dcfd6397947563802f5bf71a56aac0fb6bd51292934ad1e0412fa767",
+    "inputs/takes/S07/F06.png": "c6d37231dcf80e79ba735f5a63e0303ad479a5fc44b17ac2e54b93da2e9e8ee7",
+    "inputs/takes/S07/F07.png": "6d95d9655814a9f8b6b7240b9a01b47bef1b051c01efbb2fa70dbacfba577cdf",
+    "inputs/takes/S07/F08.png": "9f4f5d5bd690e7c3c837af6843aa8b7cf13b9286ce6ec576572ae3b619cd51d4",
+    "inputs/takes/S07/F09.png": "0311c10a4adbd7fb1211397509c1961926d2b367a2cf07f8cbee402dc0f779f0",
+    "inputs/takes/S07/F10.png": "ddc94364835f3a63c10140245c924542f7765fa249b4f1101352d238e67218ad",
+    "inputs/takes/S07/F11.png": "02efdfe5ecb7bce0d31d4313649616e897e5e889d9eb57d2137d6823c4456d58",
+    "inputs/takes/S07/F12.png": "6c051044f58dba6013386ca0c36209fc2ec266a5f35c4cc3ad351f20981031d9",
+    "inputs/takes/S07/F13.png": "a2c2a066787dbf3affb83cc9968df7bf1d7ec9e2157e16d6931ed28120c866ee",
+    "inputs/takes/S07/F14.png": "e9d62637f81704a331c8a259fc1e28c7570ca78a967257e029eb0ad9ca43cbd4",
+    "inputs/takes/S07/F15.png": "9506ad7842aba6f90922fa7f3ec0029d6ef2ba104f996bc321bc643a0b82fc3a",
+    "inputs/takes/S07/F16.png": "6bb8d9b2562d4e973687a42d01389dee6200a61aec1e0a1eae859168ce01a2db",
+    "inputs/takes/S07/F17.png": "baf76bf954492b3a938ff5e42df17fa53456ed49f7d9dcf7e8ae290a9d1bf899"
+  }
+}

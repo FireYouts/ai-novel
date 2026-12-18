@@ -1,0 +1,125 @@
+{
+  "left": {
+    "source": "results/S03/v002/take.mp4",
+    "sha256": "5dc299ebfa8086bd67dc2598c73976178938e8c72a869175d2524ba808393bb0",
+    "use": [
+      0,
+      33
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      33
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 5,
+        "seen": "双膝屈起，肩开始朝镜头转。",
+        "heard": "试映第一声拨弦。"
+      },
+      {
+        "frame": 10,
+        "seen": "脸部和镜框几乎消失，头发糊到身前。",
+        "heard": "拍次有高音滑响，试映前一声在减弱。"
+      },
+      {
+        "frame": 17,
+        "seen": "脸向画左，手贴身，蹬腿游离。",
+        "heard": "试映第二声拨弦。"
+      },
+      {
+        "frame": 29,
+        "seen": "画左只剩一双并近的靴尖，右边是蓝结鱼。",
+        "heard": "试映拨弦消退。"
+      },
+      {
+        "frame": 32,
+        "seen": "脚完全出了左边，少了双靴停住的姿势。",
+        "heard": "试映底声很轻。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 7.845,
+      "peaks": [
+        {
+          "frame": 14,
+          "delta": 21.011
+        },
+        {
+          "frame": 16,
+          "delta": 20.58
+        },
+        {
+          "frame": 13,
+          "delta": 17.451
+        },
+        {
+          "frame": 12,
+          "delta": 16.062
+        },
+        {
+          "frame": 5,
+          "delta": 15.602
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S03/v004/take.mp4",
+    "sha256": "d7b5df7694ed0f271d74820904b20f4df60c82e00b710b446c23d43fd4016493",
+    "use": [
+      0,
+      33
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      33
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 6.373,
+      "peaks": [
+        {
+          "frame": 12,
+          "delta": 26.201
+        },
+        {
+          "frame": 8,
+          "delta": 24.021
+        },
+        {
+          "frame": 5,
+          "delta": 21.741
+        },
+        {
+          "frame": 15,
+          "delta": 18.148
+        },
+        {
+          "frame": 11,
+          "delta": 17.513
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 33,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "378327270c3987d7b4ca76b620c7787d302ea2ae7cc36223af0ed253f96a74e4"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

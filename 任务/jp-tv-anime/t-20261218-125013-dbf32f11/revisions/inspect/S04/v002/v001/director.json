@@ -1,0 +1,176 @@
+{
+  "source": "results/S04/v002/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "c07ab11928e7e5b1c1a2c94cecd741f4399286661be8dc4e695f174120a3f300"
+  },
+  "use": [
+    0,
+    43
+  ],
+  "review": "results/S04/v002/review.json",
+  "basis": "results/S04/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S04",
+    "storyboard_id": "SHOT-EP001-004",
+    "purpose": "揭开黑手套的主人，让观众看清她一直没动。",
+    "layout": "平视双人中近景，50mm，留两副镜片间的空隙。",
+    "camera": "接靴尖向右小摇，黑手套主人出现就锁住。",
+    "action": "两只靴尖领着薇斯纳向画右倒游，脚、膝、肩依次退回画内。她扭头顺着黑手套抬眼。达妮卡稳稳悬在右边，左手合着，右臂藏在背后。两人隔着镜片互看。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖底",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "人物·鲈鱼",
+      "道具·鱼尾价签"
+    ],
+    "start": "画面左缘剩一对僵住的靴尖，右边没有人追。 → 切至 靴尖从画左探回，蓝结的鱼在前景下沿，后方仅有一只攥着纸的黑手套。",
+    "end": "两双眼睛在同一高度，达妮卡右肘在腰后凸出一点。 → 切至 薇斯纳在左，头刚偏向达妮卡肩外。达妮卡右肘挡住背后，左拳未张开。",
+    "use": [
+      0,
+      43
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A single small bubble breaks away beside a mask. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "平视双人中近景，50mm，留两副镜片间的空隙。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、鱼尾价签（浅黄纸边与粘合状态）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜罩眼，发束贴镜。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180004,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Eye-level two-shot. Pan slightly right with the reversing boots, knees then shoulders. The blonde turns and looks up along the black glove. Stop as the teal-haired diver appears on the right, left fist shut and right arm concealed behind her back. Their masked eyes meet.",
+    "sound_note": "只有面镜旁一颗小气泡脱开。人物出现就上身份字，跨到探头一镜再淡出。",
+    "overlay": "达妮卡，宫廷女仆长",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。平视双人中近景，50mm，留两副镜片间的空隙。两只靴尖横在左沿，前景蓝结和银灰鱼背失焦，画面右沿只露黑手套和一角浅黄纸，水面投下的淡金光在两者中间。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      113,
+      156
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S04.mp4",
+      "method": "分层动作预演 · 平视双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左沿并着两只薄荷尖白靴，右沿黑手套左拳仅露黄纸角，中央蓝结和吊鱼虚焦。"
+      },
+      {
+        "frame": 14,
+        "pose": "靴尖退到鱼线左边，双膝已入画，纸角留在拳里。"
+      },
+      {
+        "frame": 37,
+        "pose": "薇斯纳退回左侧，与右侧达妮卡隔镜对视。达妮卡的红边左腕抬到胸前，仍攥着纸。"
+      }
+    ],
+    "first": "inputs/keys/v003/S04-00b.png",
+    "guides": [
+      {
+        "frame": 14,
+        "file": "inputs/keys/v004/S04-14.png"
+      },
+      {
+        "frame": 37,
+        "file": "inputs/keys/v003/S04-37.png"
+      }
+    ],
+    "key_review": "F14 两只白靴和小腿都向画右。膝部在画左，前景蓝结清楚，达妮卡的黑手仍合拳，没有提前露出第二尾鱼。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 2.438,
+    "peaks": [
+      {
+        "frame": 23,
+        "delta": 42.549
+      },
+      {
+        "frame": 9,
+        "delta": 4.959
+      },
+      {
+        "frame": 11,
+        "delta": 4.668
+      },
+      {
+        "frame": 22,
+        "delta": 4.366
+      },
+      {
+        "frame": 34,
+        "delta": 4.283
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

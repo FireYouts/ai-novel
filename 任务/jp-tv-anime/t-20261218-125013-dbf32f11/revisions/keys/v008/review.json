@@ -1,0 +1,28 @@
+{
+  "sid": "S06",
+  "parent": "v001",
+  "change": "加 F13 右腕放低后的双鱼等高姿势，保留末段定格。",
+  "keep": "两只鱼、左侧单钩和右掌拇指隐藏关系不变。",
+  "shots": [
+    {
+      "id": "S06",
+      "keys_ok": true,
+      "key_review": "左鱼是唯一有蓝结钓钩的鱼。F13 两条鱼嘴、眼睛和鱼腹都等高。右侧托住鱼腹的黑手套掌心朝上，四指向左，远侧拇指未外翻。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "银鲈左右相向，左鱼悬在蓝结钩上，右鱼由黑手套平托，腹线略高。",
+          "file": "inputs/keys/v003/S06-00b.png",
+          "sha256": "15d7347e5eac4f87ca569e67687795ef6c59efd1fc7586dfa84576ab7081813d"
+        },
+        {
+          "file": "inputs/keys/v004/S06-13.png",
+          "frame": 13,
+          "pose": "右掌放低，两条银鲈腹线对齐，左鱼挂线，右鱼压掌。",
+          "sha256": "8bd4c1e35bb3a13f284bdf140f6c1f1592723dc7eaf7649dcd81d1c4a9e2cc78"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "55a2ad8106f0bace42ec8dbfa1ca2bc709c13155bbc886a98812d53cd58cef98"
+}
