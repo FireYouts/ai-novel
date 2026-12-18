@@ -1,0 +1,123 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S02",
+    "storyboard_id": "SHOT-EP001-002",
+    "purpose": "让观众先于她发现，这双手根本不该在这里。",
+    "layout": "肩后切入的近景，斜俯，65mm，右侧卡在腕骨。",
+    "camera": "沿黑手套下摇半掌，落到鱼尾。",
+    "action": "黑手套两指轻拍两下肩，顺手捏住纸角揭下，收向画右。薇斯纳只管看鱼尾。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "人物·鲈鱼",
+      "道具·鱼尾价签",
+      "地点·湖底"
+    ],
+    "start": "鱼身随线悬停，尾尖露一角浅色纸片。 → 切至 白手套刚松开，鱼尾带签贴着她的肩线，画右探进一只黑手套。",
+    "end": "撕净的尾鳍弹回，纸签攥在黑手套里离画。 → 切至 薇斯纳朝画右，蓝结上的鲈鱼浮在身侧，身下黑石纹路连成一片。",
+    "use": [
+      0,
+      34
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Two muffled taps and an unusually clear paper rip halfway through the peel. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "肩后切入的近景，斜俯，65mm，右侧卡在腕骨。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-catch.png",
+        "use": "核对鱼尾价签（浅黄纸边与粘合状态）。",
+        "files_by_asset": {
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（肩部和白手套）、达妮卡（只见左手黑手套）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/bit-hands-final.png",
+        "use": "黑手套左手揭纸，拇指贴食指。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180002,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Over her shoulder, 65 mm, angle down. A black left glove enters from the right, taps her shoulder twice and pinches the paper corner. Tilt down half a hand to the tail as the tag peels away to the right. The fin springs back.",
+    "sound_note": "两下隔水闷拍。揭到一半突然插入干净的“嘶啦”，原声留给片尾复用。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。肩后切入的近景，斜俯，65mm，右侧卡在腕骨。薇斯纳肩头在左下，鱼尾朝下摆，浅黄纸签边角掀起，画右只见达妮卡的黑手套指尖，不露脸。暗青水纹衬出那一小片纸。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      46,
+      80
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S02.mp4",
+      "method": "分层动作预演 · 肩后切入的近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左下是薄荷绿肩头和金发，鱼尾的黄签角刚翘，达妮卡左手两指自画右探进。"
+      },
+      {
+        "frame": 22,
+        "pose": "黄签离开干净的尾鳍，黑手套两指夹着纸移向右侧。",
+        "phase": "contact",
+        "contact": "相对的两枚黑手套指尖分压纸签右缘，纸签已与尾鳍分开。"
+      }
+    ],
+    "first": "inputs/keys/v003/S02-00b.png",
+    "guides": [
+      {
+        "frame": 22,
+        "file": "inputs/keys/v003/S02-22.png"
+      }
+    ],
+    "key_review": "换掉提前捏签的一稿。起幅只露黑手套两指，至第22格纸片已经离尾，手腕始终在画外。比对两张的尾鳍分叉、肩头和发卷，纸签数量始终为一。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Over her shoulder, 65 mm, angle down. A black left glove enters from the right, taps her shoulder twice and pinches the paper corner. Tilt down half a hand to the tail as the tag peels away to the right. The fin springs back.\noverall_soundscape: Two muffled taps and an unusually clear paper rip halfway through the peel. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/keys/v003/S02-00b.png": "5bfe3bf8c9d9aeb0a2b7ba14548661bc72bfe0f417ba6716308d4dd6b3784fc5",
+    "inputs/keys/v003/S02-22.png": "62a5012bcedc673399b553d89b5f6443d26c196fe72828e93d46e6dbd959bca2"
+  }
+}

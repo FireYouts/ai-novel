@@ -1,0 +1,158 @@
+{
+  "source": "results/S01/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "97a2389e43403462d67fe06b4f69efc47d89a8751990924aa7db1fd6ba515a02"
+  },
+  "use": [
+    0,
+    46
+  ],
+  "review": "results/S01/v001/review.json",
+  "basis": "results/S01/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S01",
+    "storyboard_id": "SHOT-EP001-001",
+    "purpose": "先让观众看见总司令在干一件得偷偷干的小事。",
+    "layout": "贴着石背的中近景，水平方向略仰，35mm。",
+    "camera": "从蓝色绳结小幅后移到她紧张的侧脸即止。",
+    "action": "她把鱼挂实，撤掉托腹的手，余光向水面瞟了一眼。尾巴上有一小块纸，刚好在她视线外。",
+    "assets": [
+      "人物·薇斯纳",
+      "地点·湖底",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "人物·鲈鱼",
+      "道具·鱼尾价签",
+      "人物·巨型黑鱼"
+    ],
+    "start": "薇斯纳趴在画左的黑石上，双手捧鲈鱼，鱼嘴抵住蓝结钩。",
+    "end": "鱼身随线悬停，尾尖露一角浅色纸片。 → 切至 白手套刚松开，鱼尾带签贴着她的肩线，画右探进一只黑手套。",
+    "use": [
+      0,
+      46
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Muted underwater rumble, a single taut line vibrating. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "贴着石背的中近景，水平方向略仰，35mm。",
+        "file": "inputs/art/v002/bg-lake.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、鱼尾价签（浅黄纸边与粘合状态）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发、眼神和托鱼手势）、鲈鱼（银灰鳞色与尾鳍）、巨型黑鱼（只见石纹）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png",
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜罩眼，发束贴镜。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180001,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low 35 mm underwater medium close-up. Ease back from the blue knot to the blonde diver lying on a dark ridge. She seats the bass on the hook, withdraws her supporting glove and glances up, missing the paper corner on its tail. The ridge stays featureless.",
+    "sound_note": "水下低鸣压住岸声，鱼线轻绷一下。先不出旋律。",
+    "overlay": "薇斯纳，冬契军总司令",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。贴着石背的中近景，水平方向略仰，35mm。近处是虚焦的暗石粗纹，左上方金发贴着潜水镜，白手套托住银灰鲈鱼，鱼嘴靠右侧蓝结下的弯钩，尾签在画面下缘。石面无眼。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      0,
+      46
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S01.mp4",
+      "method": "分层动作预演 · 贴着石背的中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "戴潜水镜的薇斯纳悬在暗石上方，托着一条银鲈对准右侧蓝结钩，鱼尾黄签朝镜。"
+      }
+    ],
+    "first": "inputs/keys/v003/S01-00.png",
+    "key_review": "两只白手套均从薇斯纳袖口接进，近侧右掌承尾根，远侧指尖托鱼腹。黄签露在尾鳍，蓝结钩和鱼嘴之间尚有空隙，横裁后两处都清楚。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.537,
+    "peaks": [
+      {
+        "frame": 18,
+        "delta": 4.978
+      },
+      {
+        "frame": 30,
+        "delta": 4.673
+      },
+      {
+        "frame": 34,
+        "delta": 3.956
+      },
+      {
+        "frame": 17,
+        "delta": 3.767
+      },
+      {
+        "frame": 35,
+        "delta": 3.151
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

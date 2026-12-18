@@ -140,6 +140,11 @@ def stage_inputs(root, temp, data, board, ids):
     for shot in board["shots"]:
         if shot["id"] in ids:
             names.update(ref["file"] for ref in shot["refs"].values() if "file" in ref)
+            # 已选镜可能使用摄影表。候选 prepare 仍需核验其母片及原始审片依据。
+            if "correction" in shot:
+                base = f"results/{shot['id']}/{shot['correction']['parent']}"
+                names.update(f"{base}/{item}" for item in ("input.json", "media.json", "take.mp4", "review.json"))
+                names.update(cell for cell in tv.cels().timeline(shot) if isinstance(cell, str))
     for row in data["poses"]["shots"]:
         if row["id"] in ids:
             names.update(key["file"] for key in row["keys"])

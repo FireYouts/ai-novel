@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file: 'self'; img-src file: 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>钓一条就走 · 逐镜审阅</title>
+<style>
+:root{color-scheme:dark;--ink:#f2f5ef;--muted:#a3b8be;--base:#0b171e;--panel:#12242d;--line:#2c424c;--blue:#8ec4ff;--mint:#8ee3cf;--sand:#f4cb92;--red:#fe9a8a}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--base);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{max-width:1700px;margin:auto;padding:0 clamp(14px,3vw,55px)}
+h1,h2,p,dl,dd{margin:0}h1,h2{font-size:clamp(19px,1.7vw,25px);letter-spacing:.05em}
+small,footer,.muted,dt{color:var(--muted);font-size:13px}.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.between{justify-content:space-between}
+header{padding-block:18px 20px;gap:16px}.brand{gap:15px}.brand svg{width:53px;height:53px;color:var(--mint)}
+.brand small{letter-spacing:.19em;color:var(--mint);font-weight:600}#totals{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px;font-size:14px}
+#totals b{font-size:18px;color:var(--mint);margin:0 3px}#meter{grid-column:1/-1;height:3px;background:var(--line);display:flex}
+#meter i{flex:1;margin-right:1px;background:var(--tone)}
+[data-state="已选"]{--tone:var(--mint)}[data-state="待审"]{--tone:var(--sand)}[data-state="返修"]{--tone:var(--red)}[data-state="未拍"]{--tone:#69818c}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(290px,24vw,370px);gap:22px;align-items:start}
+article{min-width:0}a{color:var(--mint);text-underline-offset:4px}button,select,input{font:inherit;color:inherit;accent-color:var(--mint);margin:0}
+button,select,input[type=text]{border:1px solid var(--line);font-size:14px;border-radius:7px;background:var(--panel);padding:6px 11px}
+input[type=text]{min-width:0;flex:1;padding:6px 9px}button,select,input[type=range]{cursor:pointer}button[disabled],select[disabled],input[disabled]{opacity:.45;cursor:default}
+button:not(:disabled):hover,select:not(:disabled):hover{border-color:var(--mint);color:var(--mint)}
+button[aria-pressed=true],button.primary{background:var(--mint);border-color:var(--mint);color:#10232a;font-weight:650}
+button.primary:not(:disabled):hover,button[aria-pressed=true]:not(:disabled):hover{background:#b7f3e4;color:#10232a}
+:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+#bar{min-height:51px;padding-bottom:12px}.mono,output{font:600 14px/1.4 Consolas,monospace}#id{font-size:21px;color:var(--mint)}
+#state{font-size:13px;color:var(--tone);font-weight:600}#state::before,.shot::before{content:'';display:inline-block;background:var(--tone);border-radius:50%;width:7px;height:7px;flex:none}#state::before{margin-right:6px}
+#player,aside{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+#player:fullscreen{display:flex;flex-direction:column;justify-content:center;background:#05090d;border:0}
+#image{position:relative;width:100%;display:grid;place-items:center;overflow:hidden;aspect-ratio:7/4;max-height:62vh;background:#04090d}
+#player:fullscreen #image{aspect-ratio:auto;max-height:none;flex:1}
+video,#still{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#msg{position:absolute;bottom:12px;left:15px;color:var(--sand);background:#071117eb;padding:5px 10px;font-size:14px;border-radius:6px}
+#msg:empty,#note:empty,#lines:empty,#reason:empty,[hidden]{display:none!important}
+#transport{padding:11px 14px 13px;display:grid;gap:11px}#transport .row{gap:7px}#range{min-width:64px;flex:1}#frame{width:10ch;color:var(--mint)}
+#speed,#mode,#transport button{padding:5px 9px}#clock{color:var(--muted)}#source{padding:0 5px}
+#controls{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:3px;gap:2px}
+#controls button{border:0;padding:3px 10px;border-radius:5px}#notes{padding:16px 2px}
+#lines{color:var(--sand);white-space:pre-line;margin-top:12px;font-weight:600}
+#action{font-size:16px;margin:10px 0}#note,#reason{color:var(--red);margin:8px 0}
+summary{cursor:pointer;padding:10px 0;font-weight:600}details{border-top:1px solid var(--line);margin-top:15px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:7px 17px;font-size:14px;color:#d8e6ea}
+#evidence{display:grid;gap:7px;margin-top:12px}#evidence button{text-align:left;display:grid;grid-template-columns:46px 1fr;align-items:center;gap:10px}
+#evidence small{display:block}#evidence b{color:var(--mint);font-family:Consolas,monospace}
+aside{position:sticky;top:15px;display:flex;flex-direction:column;max-height:calc(100vh - 117px)}
+#nav{padding:14px;display:grid;gap:12px;border-bottom:1px solid var(--line)}
+#filters{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}#filters button{padding:4px 0;font-size:13px}
+#list{overflow:auto;scrollbar-color:#3e5966 transparent;padding-block:6px}
+.shot{width:100%;border:0;border-radius:0;display:flex;align-items:center;gap:12px;text-align:left;padding:9px 14px}
+.shot .mono{color:var(--muted)}.shot span:nth-child(2){overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:1}
+.shot small{font-size:12px;color:var(--tone)}.shot[aria-current=true]{background:#223e48;box-shadow:inset 3px 0 var(--mint)}
+.shot[aria-current=true] .mono{color:var(--mint)}.shot:hover{background:#193440}#empty{text-align:center;padding:24px;font-size:14px}
+footer{padding-block:15px 28px}
+@media(max-width:1080px){main{gap:14px;grid-template-columns:minmax(0,1fr) 260px}.shot{gap:8px;padding:8px 10px}}
+@media(max-width:850px){main{grid-template-columns:1fr}aside{position:static;max-height:490px}header{padding-block:12px}#totals{gap:4px 12px}#image{max-height:60vh}#filters{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:600px){#filters{grid-template-columns:repeat(3,1fr)}#totals{width:100%}#totals>span+span{text-align:right}#transport{padding:9px}#transport button,#speed,#mode{padding:4px 7px}.brand svg{width:44px;height:44px}#clock{font-size:12px}.row{gap:7px}}
+</style>
+<header class="row between">
+  <div class="row brand">
+    <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true">
+      <circle cx="28" cy="28" r="26" stroke-opacity=".32"/>
+      <path d="M7 31 Q14 21 24 23 T44 30 L48 22 Q43 23 39 26 M7 31 Q15 41 28 36 L44 28 L48 35 L40 32 M16 25 Q22 29 16 36"/>
+      <path d="M30 5 V19 Q30 23 26 22 L24 20" stroke="#f4cb92"/><circle cx="13" cy="30" r="1" fill="currentColor"/>
+      <path d="M12 42 Q16 45 20 42 T28 42 T36 42 T44 42" opacity=".6"/>
+    </svg>
+    <div><small>EP 01　/　逐镜审阅</small><h1>钓一条就走</h1></div>
+  </div>
+  <div id="totals"><span>已拍 <b id="done"></b></span><span>已选 <b id="picked"></b></span><div id="meter"></div></div>
+</header>
+<main>
+  <article>
+    <div id="bar" class="row between">
+      <div class="row"><b id="id" class="mono"></b><h2 id="title"></h2><span id="state"></span></div>
+      <div class="row">
+        <select id="version" aria-label="切换拍次"></select>
+        <div id="controls"><button id="wide">宽幅试映</button><button id="raw">原片</button></div>
+      </div>
+    </div>
+    <section id="player" aria-label="拍次播放器">
+      <div id="image"><video id="video" playsinline preload="metadata"></video><img id="still" alt="本镜首帧原画" hidden><div id="msg" role="status"></div></div>
+      <div id="transport">
+        <div class="row"><output id="frame"></output><input id="range" type="range" min="0" max="1" value="0" aria-label="逐格定位"><output id="clock"></output></div>
+        <div class="row between">
+          <div class="row">
+            <button id="prev" title="上一镜（↑）">上镜</button><button id="back" title="退一格（←）">−1</button>
+            <button id="play" class="primary" title="播放或暂停（空格）">播放</button>
+            <button id="forward" title="进一格（→）">+1</button><button id="next" title="下一镜（↓）">下镜</button>
+          </div>
+          <div class="row">
+            <select id="mode" aria-label="播放方式">
+              <option value="one">单镜停</option><option value="loop">单镜循环</option><option value="chain">顺序连播</option>
+            </select>
+            <select id="speed" aria-label="播放速度"><option>0.25×</option><option>0.5×</option><option selected>1×</option><option>1.5×</option></select>
+            <button id="mute">静音</button><button id="full">全屏</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="notes">
+      <div class="row between">
+        <small id="meta"></small>
+        <div class="row"><a target="_blank" rel="noopener" id="art">对照原画</a><a target="_blank" rel="noopener" id="source">打开视频 ↗</a></div>
+      </div>
+      <p id="note"></p><p id="action"></p><dl id="plan"></dl><p id="lines"></p><p id="reason"></p>
+      <details id="review"><summary>审片记录与证据格</summary><dl id="checks"></dl><div id="evidence"></div></details>
+    </section>
+  </article>
+  <aside>
+    <div id="nav">
+      <form id="jump" class="row"><input id="query" type="text" autocomplete="off" placeholder="输入镜号，如 50" aria-label="跳转镜号"><button>跳转</button></form>
+      <div id="filters" aria-label="按镜头状态筛选"></div>
+    </div>
+    <div id="list"></div>
+  </aside>
+</main>
+<footer>空格 播放或暂停　·　← → 逐格　·　↑ ↓ 切镜　·　顺序连播仅播放筛选范围内的有效拍次。每镜默认打开选用版，未选镜头打开最新有效拍次。</footer>
+<script>
+'use strict';
+const {shots, fps, total} = {"shots":[{"id":"S01","action":"她把鱼挂实，撤掉托腹的手，余光向水面瞟了一眼。尾巴上有一小块纸，刚好在她视线外。","camera":"从蓝色绳结小幅后移到她紧张的侧脸即止。","sound_note":"水下低鸣压住岸声，鱼线轻绷一下。先不出旋律。","edit_span":[0,46],"use":[0,46],"takes":[{"name":"v001","use":[0,46],"state":"返修","wide":true,"evidence":[{"frame":0,"seen":"两掌托着鱼，钩悬在鱼嘴前。","heard":"低沉的水下声。"},{"frame":30,"seen":"发丝回到开头附近，挂点仍有空隙。","heard":"听见短促吸气声收尾。"},{"frame":45,"seen":"白手还在鱼腹和尾下，未挂住。","heard":"回到低频环境声。"}],"repair":"增加同构图的挂钩后收手抬眼姿势，保留黄签指向下一镜。","checks":{"identity":"潜水镜、绿蝴蝶结和带黄签鲈鱼始终可辨。","line_shadow":"头发和气泡循环，F30 附近发尾回跳，鱼身轮廓没有变化。","acting":"人物保持低头托鱼，未完成挂鱼、撤手或抬眼。","contact":"两只白手始终托住鱼，右缘钩与嘴始终隔着水。","space":"石背和鱼线稳定，近景没有预期的轻退。","speech":"原片有吸气声，无清楚对白。","sound":"原片水下低声中有短促的吸气，宽幅版用原试演水声。"},"passed":false}],"note":"v002 尚无完整拍次","lines":[],"key":"../inputs/keys/v003/S01-00.png","title":"替谁挂鱼","state":"返修","preferred":"v001"},{"id":"S02","action":"黑手套两指轻拍两下肩，顺手捏住纸角揭下，收向画右。薇斯纳只管看鱼尾。","camera":"沿黑手套下摇半掌，落到鱼尾。","sound_note":"两下隔水闷拍。揭到一半突然插入干净的“嘶啦”，原声留给片尾复用。","edit_span":[46,80],"use":[0,34],"takes":[{"name":"v001","use":[0,34],"state":"返修","wide":true,"evidence":[{"frame":2,"seen":"手离肩头尚远。","heard":"宽幅版第一下闷声。"},{"frame":9,"seen":"指尖已张开对着黄签。","heard":"第二下闷声。"},{"frame":22,"seen":"纸夹在食指和拇指之间，鱼尾已经干净。","heard":"宽幅版撕纸声明显，原片有乐音。"}],"repair":"补左手两指触肩的原画，保留揭下纸签位置，检查手掌朝向及两声闷拍。","checks":{"identity":"画左金发和绿肩，右侧黑手，蓝灰尾鳍与黄签可区分。","line_shadow":"尾鳍线条平稳，F4–7 黑手后侧弯指像独立指节。","acting":"两指越过肩头直接去揭签，少了前面的触肩动作。","contact":"F12–15 夹住纸，F16 起纸离开尾鳍，指尖没有到达左下肩头。","space":"画右入手，左下肩头留在画内，黄签没有重叠。","speech":"没有听到对白。","sound":"原片为持续乐音和短响，试映两声闷拍后是撕纸声。"},"passed":false}],"note":"","lines":[],"key":"../inputs/keys/v003/S02-00b.png","title":"还有个尾巴","state":"返修","preferred":"v001"},{"id":"S03","action":"她朝右认真点头。肩膀带着腰胯转向画左，发尾慢半拍扫过眼角。蹬水游开半米，头先出画，两脚突然并住。","camera":"定机让她几乎游出左边。","sound_note":"两颗气泡接两下拨弦，预期的第三下留空。","edit_span":[80,113],"use":[0,33],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S03-00.png","title":"谢错人了","state":"未拍","preferred":""},{"id":"S04","action":"两只靴尖领着薇斯纳向画右倒游，脚、膝、肩依次退回画内。她扭头顺着黑手套抬眼。达妮卡稳稳悬在右边，左手合着，右臂藏在背后。两人隔着镜片互看。","camera":"接靴尖向右小摇，黑手套主人出现就锁住。","sound_note":"只有面镜旁一颗小气泡脱开。人物出现就上身份字，跨到探头一镜再淡出。","edit_span":[113,156],"use":[0,43],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S04-00b.png","title":"原地等她","state":"未拍","preferred":""},{"id":"S05","action":"达妮卡往同一边挪了半掌。薇斯纳立刻改从低处探头，越过她的肘弯，看见右手提着的另一条鲈鱼。","camera":"随薇斯纳第二次探头横移，绕开右肘，停在第二条鱼。","sound_note":"布料拂水，第二条鱼露出时，补回刚才漏掉的拨弦。","edit_span":[156,195],"use":[0,39],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S05-00.png","title":"背后那只手","state":"未拍","preferred":""},{"id":"S06","action":"右手被发现后稍稍放低，两道鱼腹并到一条水平线上，定住末十二格。","camera":"定机，鱼身齐平时定格。","sound_note":"补回那一拍的余韵被抽走，定格里留一串小泡响。","edit_span":[195,220],"use":[0,25],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S06-00b.png","title":"一人一条","state":"未拍","preferred":""},{"id":"S07","action":"前八格气泡倒坠到画面右三分线中点。第九格切同圆心、同直径的线轮，棘轮逆转，边缘的暮金退成晨光。末两格轮轴不动。","camera":"固定。第八格后硬切，下一格轮轴对准泡心。","sound_note":"倒放气泡和棘轮，最后两格断干净，让下一场的线声先出头。","edit_span":[220,240],"use":[0,20],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S07-00b.png","title":"线轮往回跑","state":"未拍","preferred":""},{"id":"S08","action":"画右达妮卡向前挥竿。画左薇斯纳晚半拍跟上，金结钩从蓝结钩左边划出。下方水面留给后期叠字。","camera":"从右侧线轮拉开，停在两人和画右餐馆同框。","sound_note":"倒放声收住，两记轻快的放线声一前一后。","edit_span":[240,308],"use":[0,68],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S08-00d.png","title":"两道晨光","state":"未拍","preferred":""},{"id":"S09","action":"蓝结入水，紧跟着金结点破左侧倒影，两圈波纹向中间相遇。","camera":"固定。","sound_note":"水点两响，一轻一重。","edit_span":[308,332],"use":[0,24],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S09-00.png","title":"先蓝后金","state":"未拍","preferred":""},{"id":"S10","action":"达妮卡把自己的竿搁稳，朝左说话。薇斯纳也放好竿，先一步坐下。达妮卡左手端起茶杯。","camera":"固定。","sound_note":"第一声竿柄落架。达妮卡：钓一条就走。第二声轻轻跟在句尾。","edit_span":[332,380],"use":[0,48],"takes":[],"note":"","lines":["达妮卡　钓一条就走。"],"key":"../inputs/keys/v003/S10-00c.png","title":"一句约定","state":"未拍","preferred":""},{"id":"S11","action":"达妮卡垂眼看茶。薇斯纳眼睛仍盯着她，右手小指在暗处向画右轻轻一勾。","camera":"焦点自薇斯纳仰看的双眼转到桌沿下的白手套。","sound_note":"托碟的余音消失，风声蓄起。","edit_span":[380,415],"use":[0,35],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S11-00d.png","title":"桌沿下的小指","state":"未拍","preferred":""},{"id":"S12","action":"一股横风将整把折椅抽向画右，四脚沿板缝齐滑。达妮卡右脚掌压实，膝尖转向画左。","camera":"固定。","sound_note":"[SFX] 咻！短风响压过椅脚摩擦，留作抽锚与反抽椅的同一声。","edit_span":[415,437],"use":[0,22],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S12-00.png","title":"椅子跑了","state":"未拍","preferred":""},{"id":"S13","action":"达妮卡顺势侧坐到薇斯纳腿上，膝朝画右，手腕向回找平。椅面一沉，薇斯纳的笑僵住，茶面晃到杯沿又退下。","camera":"固定。","sound_note":"左椅吱一声，乐句停在半空，只留茶水荡回杯底的轻响。","edit_span":[437,485],"use":[0,48],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v002/S13-00c.png","title":"茶没洒","state":"未拍","preferred":""},{"id":"S14","action":"达妮卡略抬身让出缝隙，右手点点网柄。薇斯纳顺着指头看向自己右腰。","camera":"随达妮卡目光轻摇下去，停在压住的网柄。","sound_note":"达妮卡：抄网挪挪，硌着我了。顿一下才有搭扣轻响。","edit_span":[485,549],"use":[0,64],"takes":[],"note":"","lines":["达妮卡　抄网挪挪，硌着我了。"],"key":"../inputs/keys/v002/S14-00d.png","title":"等错了动静","state":"未拍","preferred":""},{"id":"S15","action":"薇斯纳右手把网抽离腿面，从身后递到左手，扣在自己左腰后侧，探出脸讨一句回应。达妮卡把杯沿送到唇边。","camera":"从右腰解扣的手抬到薇斯纳向右探出的脸。","sound_note":"薇斯纳：好歹叫声哎呀嘛！网扣轻合，尾音向上挑。","edit_span":[549,605],"use":[0,56],"takes":[],"note":"","lines":["薇斯纳　好歹叫声哎呀嘛！"],"key":"../inputs/keys/v002/S15-00b.png","title":"挪到另一边","state":"未拍","preferred":""},{"id":"S16","action":"达妮卡喝一口，移杯，喉间轻动。等吞咽落下才张口，眼神始终平静。薇斯纳的眉毛慢慢抬高。","camera":"固定。","sound_note":"先吞咽，隔半拍平声。达妮卡：哎呀。","edit_span":[605,658],"use":[0,53],"takes":[],"note":"","lines":["达妮卡　哎呀。"],"key":"../inputs/keys/v002/S16-00.png","title":"先把茶咽了","state":"未拍","preferred":""},{"id":"S17","action":"她眉毛猛地压下来，探脸喊完，肩膀向后一弹。","camera":"固定。","sound_note":"薇斯纳：晚了！末字收短，右侧椅脚轻颤。","edit_span":[658,684],"use":[0,26],"takes":[],"note":"","lines":["薇斯纳　晚了！"],"key":"../inputs/keys/v002/S17-00b.png","title":"晚了","state":"未拍","preferred":""},{"id":"S18","action":"达妮卡脚尖点地稍稍起身，重心转回画右。椅面刚好滑到身下接住她，四脚停稳。左边薇斯纳被岸上一闪的白尾巴引走视线。","camera":"固定。","sound_note":"椅脚刷过木板，布面噗地接住重量，岸边草叶轻响。","edit_span":[684,724],"use":[0,40],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v002/S18-00b.png","title":"原座归还","state":"未拍","preferred":""},{"id":"S19","action":"雪狐贴近镜头向左窜开，薇斯纳薄翼一振离椅追远。狐尾末梢最后扫过左三分线，白毛铺满前景。","camera":"跟雪狐向左短移，尾巴掠过镜头时切走。","sound_note":"草叶刷响，翼声迅速远去，尾毛一擦衔接丝线声。","edit_span":[724,759],"use":[0,35],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S19-00d.png","title":"白尾巴","state":"未拍","preferred":""},{"id":"S20","action":"达妮卡立在矮梯上，伸手捋平一绺。左下捧着馅饼的薇斯纳噘嘴一吹，尖又翘起。第二次更快，第三次达妮卡沿丝捋到底，长风偏把整绺托成弓。","camera":"从白丝特写拉开到上下两层同框，第三次翘起时停稳。","sound_note":"[SFX] 两短一长。噗，噗，噗—— 每次都等手指离开丝尖才起音。","edit_span":[759,855],"use":[0,96],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S20-00.png","title":"理一绺翘一绺","state":"未拍","preferred":""},{"id":"S21","action":"薇斯纳把馅饼送进口中，腮帮一瘪咽了下去。达妮卡的视线从她嘴边移到红绳，黑手套仍没拉。","camera":"焦点从馅饼移到达妮卡低垂的眼睛。","sound_note":"酥皮咔嚓，吞咽一声，篷布轻拍。","edit_span":[855,890],"use":[0,35],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S21-00b.png","title":"咽下去才动","state":"未拍","preferred":""},{"id":"S22","action":"薇斯纳扇翼飞到左篷角下，双手各拢一股流苏交成环，膝盖收起。达妮卡右手握紧。","camera":"跟随薇斯纳上摇，从张翼起身停在手里的两股白丝。","sound_note":"薄翼轻振，丝线窸窣，铜环碰出一点脆音。","edit_span":[890,930],"use":[0,40],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S22-00c.png","title":"蝴蝶结没打完","state":"未拍","preferred":""},{"id":"S23","action":"达妮卡右手向下一扯，绳穿铜环收紧。左篷角自下兜起薇斯纳的腰，她松开流苏、收翼，双腿顺势翻高。兜布一沉又回弹。","camera":"固定。","sound_note":"绳索滑响，铜环叮地一碰，布面哗啦卷起，绷紧时闷响。","edit_span":[930,984],"use":[0,54],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S23-00b.png","title":"扯红的这根","state":"未拍","preferred":""},{"id":"S24","action":"她先睁圆眼看向画右下方，第一问后停一拍，嘴角挑起来，歪头追问。","camera":"随兜布回摆轻跟一小段，脸停时定住。","sound_note":"布褶轻响后让出对白。薇斯纳：还等我吃完？怕我噎着呀？","edit_span":[984,1054],"use":[0,70],"takes":[],"note":"","lines":["薇斯纳　还等我吃完？怕我噎着呀？"],"key":"../inputs/keys/v003/S24-00.png","title":"倒着讨一句关心","state":"未拍","preferred":""},{"id":"S25","action":"达妮卡平静回答。布上两条腿一晃，脚尖分开一点，摆至顶端切水面。","camera":"前半固定，尾字后沿绳上摇，停在伸出篷口的两条腿。","sound_note":"达妮卡：怕你把油蹭上去。布面吱呀一声，切点抽掉餐馆底声。","edit_span":[1054,1116],"use":[0,62],"takes":[],"note":"","lines":["达妮卡　怕你把油蹭上去。"],"key":"../inputs/keys/v003/S25-00b.png","title":"只怕蹭油","state":"未拍","preferred":""},{"id":"S26","action":"一枚松针从两漂中间漂过，浮漂纹丝不动。","camera":"固定。","sound_note":"湖水细响，隔岸传来一声暮鸟。","edit_span":[1116,1160],"use":[0,44],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S26-00.png","title":"两根不动的漂","state":"未拍","preferred":""},{"id":"S27","action":"达妮卡偏头向左，正撞上薇斯纳的视线。薇斯纳目光落在她揉肩的手上，合嘴忍住哈欠，再抬眼提议收竿。","camera":"固定。","sound_note":"半声吸气截住，短停。薇斯纳：又疼啦？收竿吧。","edit_span":[1160,1234],"use":[0,74],"takes":[],"note":"","lines":["薇斯纳　又疼啦？收竿吧。"],"key":"../inputs/keys/v003/S27-00b.png","title":"哈欠收回去","state":"未拍","preferred":""},{"id":"S28","action":"达妮卡松开压着肩头的指尖，朝下看了一眼竿尖，说到一天时把目光还给画左。","camera":"固定。","sound_note":"达妮卡：可你都等了一天了。句尾放轻，留湖水声。","edit_span":[1234,1294],"use":[0,60],"takes":[],"note":"","lines":["达妮卡　可你都等了一天了。"],"key":"../inputs/keys/v003/S28-00.png","title":"等了一天","state":"未拍","preferred":""},{"id":"S29","action":"她反问到一半，目光短短偏向下方，又抬回去。嘴合上，话没说完。","camera":"固定。","sound_note":"薇斯纳：你不也…… 尾音散去，静半拍。","edit_span":[1294,1330],"use":[0,36],"takes":[],"note":"","lines":["薇斯纳　你不也……"],"key":"../inputs/keys/v003/S29-00.png","title":"后半句","state":"未拍","preferred":""},{"id":"S30","action":"两人同时跨进各自那家店，左右门帘向内掀开，分别遮住背影。","camera":"固定。","sound_note":"左右脚步逐渐分开，两扇门帘先后扑响。","edit_span":[1330,1378],"use":[0,48],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S30-00.png","title":"各走一边","state":"未拍","preferred":""},{"id":"S31","action":"两手同时将鱼提离柜面，两张尾签随惯性摆起。两侧鱼身对齐，停半拍切回湖底。","camera":"双侧同时小幅上摇，停在与片头双鱼相同的位置。","sound_note":"两声湿响叠在一起，价签轻拍鱼尾，水下闷响从切点接进来。","edit_span":[1378,1416],"use":[0,38],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S31-00.png","title":"各买一条","state":"未拍","preferred":""},{"id":"S32","action":"薇斯纳笑得肩膀直抖，右手越过空着的金结钩去摸第二条鱼的尾巴。达妮卡左手在鱼尾下翻掌。","camera":"固定。","sound_note":"水下闷响，笑气一串接一串。","edit_span":[1416,1459],"use":[0,43],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S32-00b.png","title":"两条都在","state":"未拍","preferred":""},{"id":"S33","action":"薇斯纳停手，笑眼睁圆。最后一颗气泡沿镜框上浮，唇边再没有第二颗。","camera":"从两道纸边移焦到左缘镜片下的眼睛。","sound_note":"笑出的气泡声戛然而止，空八格。","edit_span":[1459,1490],"use":[0,31],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S33-00.png","title":"多一条纸边","state":"未拍","preferred":""},{"id":"S34","action":"达妮卡左指合住价签收进袖口，空出的左手稳住金线，右手送上鱼嘴，等线吃重才从鱼腹下撤走。","camera":"固定。","sound_note":"细线轻颤一声，水下低鸣。","edit_span":[1490,1532],"use":[0,42],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S34-00.png","title":"金结的那条","state":"未拍","preferred":""},{"id":"S35","action":"薇斯纳朝达妮卡亮起右拇指，达妮卡右食指把它轻轻按回拳里，手腕一翻指向脚下。两人视线随指尖下垂。","camera":"顺指尖下摇，停在两人脚下的石面。","sound_note":"手套相触一声闷擦，低音渐近。","edit_span":[1532,1566],"use":[0,34],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S35-00.png","title":"这边看","state":"未拍","preferred":""},{"id":"S36","action":"窄缝两边分开，湿亮的眼珠转向两条鱼。缝旁水草同时往一侧伏倒。","camera":"固定。","sound_note":"极低的滚动声，吸水声起。","edit_span":[1566,1592],"use":[0,26],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S36-00.png","title":"石头有眼皮","state":"未拍","preferred":""},{"id":"S37","action":"黑鱼仰头张口，水草倒伏的方向汇进嘴里，两尾鲈鱼一同没入。达妮卡左臂揽住薇斯纳，薇斯纳薄翼张开，借风向斜上方脱出。","camera":"急拉开，露出鱼头全宽及人物脱身方向。","sound_note":"吞下时水声骤然抽空，留一瞬真空。","edit_span":[1592,1622],"use":[0,30],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S37-00e.png","title":"一口","state":"未拍","preferred":""},{"id":"S38","action":"铃舌撞响，双翼卷着一束水破出，水流把两副潜水镜冲翻到额头。达妮卡松开左臂，两人借风分扑各自的竿柄。","camera":"从竿铃往上摇到越过台沿的两张脸。","sound_note":"钓铃双响，鼓点抢进，出水的碎响压在鼓后。","edit_span":[1622,1672],"use":[0,50],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S38-00.png","title":"铃先响","state":"未拍","preferred":""},{"id":"S39","action":"两只左手抓实，各有一只前脚掌踩上木板。竿弓先加深再弹起，手臂、肩、后脚相继被带出，鞋尖犁开水面。","camera":"顺绷直的钓线向画右跟出平台，止于两道白浪。","sound_note":"线轮尖啸，鼓点跟着两次落脚加密。","edit_span":[1672,1714],"use":[0,42],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S39-00c.png","title":"只踩了一脚","state":"未拍","preferred":""},{"id":"S40","action":"达妮卡右手攥索猛提，巨锚破水横起。薇斯纳右掌反压，风从刃底灌入，刃面托住两双鞋底，膝盖一同压低。","camera":"贴浪平移，跟冰蓝刃口上抬到两人膝下。","sound_note":"接一记破浪声，接着两声鞋底落铁的钝响。","edit_span":[1714,1766],"use":[0,52],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S40-00d.png","title":"锚刃分浪","state":"未拍","preferred":""},{"id":"S41","action":"薇斯纳右掌由下往上挑，贴水的风把飞沫压成两道弧。锚头顺坡抬起，两人屈膝顶住上升的刃面，过浪尖后发梢和索弯才浮起。","camera":"从水墙根部沿斜坡摇升，到锚刃冲出浪尖时停。","sound_note":"风由低到高，离水一瞬抽掉鼓底。","edit_span":[1766,1816],"use":[0,50],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S41-00c.png","title":"风从底下进","state":"未拍","preferred":""},{"id":"S42","action":"薇斯纳挺身张翼迎风喊，左手的竿仍斜向外。达妮卡微抬下巴，视线越过她的翼尖。","camera":"随锚短暂平行，锁住翼尖与上身。","sound_note":"薇斯纳：再来一回！扬声，尾音随翼展开，风声漏进来。","edit_span":[1816,1854],"use":[0,38],"takes":[],"note":"","lines":["薇斯纳　再来一回！"],"key":"../inputs/keys/v003/S42-00.png","title":"还想再玩","state":"未拍","preferred":""},{"id":"S43","action":"达妮卡看着高处答话。薇斯纳循她的视线抬眼，只盯住迎头压来的尾鳍。","camera":"从达妮卡的目光上摇到遮住夕阳的尾鳍。","sound_note":"达妮卡：它同意了。平声，句尾压进低沉的风啸。","edit_span":[1854,1889],"use":[0,35],"takes":[],"note":"","lines":["达妮卡　它同意了。"],"key":"../inputs/keys/v003/S43-00.png","title":"她先看见","state":"未拍","preferred":""},{"id":"S44","action":"右小指一勾，风横掠鞋底，巨锚平抽向画右，索弯跟着放长。","camera":"固定。","sound_note":"咻！复用抽走折椅的同一声，短促干净。","edit_span":[1889,1910],"use":[0,21],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S44-00b.png","title":"又勾了一下","state":"未拍","preferred":""},{"id":"S45","action":"薇斯纳薄翼向后刹住，右臂兜住达妮卡肩背，顺势沉肘让两人一起仰低。两人左手的竿各自偏开，尾鳍从右往左贴鼻尖扫过。","camera":"跟两人重心下移，停在尾缘与鼻尖间隙。","sound_note":"扫尾声从右掠到左，最近处压掉风声。","edit_span":[1910,1952],"use":[0,42],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S45-00c.png","title":"擦着鼻尖","state":"未拍","preferred":""},{"id":"S46","action":"尾尖退出，飞溅的白沫定成一圈粉花。达妮卡只动嘴，薇斯纳的目光这才落回她脸上。","camera":"固定，浪花转粉花的时点由后期卡住。","sound_note":"琴声刚起，达妮卡：哎呀。沿用喝茶后那一声的平调，字收净再断。","edit_span":[1952,1996],"use":[0,44],"takes":[],"note":"","lines":["达妮卡　哎呀。"],"key":"../inputs/keys/v003/S46-00.png","title":"刚刚好","state":"未拍","preferred":""},{"id":"S47","action":"琴弦一断，粉花散回水花。薇斯纳瞬间缩成Q版，金发炸开，右肘慌忙往上一托。达妮卡依然平躺，黑手套收短松索。","camera":"固定，断弦时切换Q版比例。","sound_note":"弦音“嘣”地断掉，浪声猛地拍回来。薇斯纳：偏挑这时候？！","edit_span":[1996,2034],"use":[0,38],"takes":[],"note":"","lines":["薇斯纳　偏挑这时候？！"],"key":"../inputs/keys/v003/S47-00b.png","title":"琴弦断了","state":"未拍","preferred":""},{"id":"S48","action":"达妮卡右手收索让刃面转平，薇斯纳右臂送她起身。两双脚落刃屈膝，达妮卡回头问，薇斯纳松手。","camera":"下摇跟两人回落，落脚后停稳。","sound_note":"踏铁声后达妮卡：这回晚了吗？尾音微扬，线轮突然停转。","edit_span":[2034,2078],"use":[0,44],"takes":[],"note":"","lines":["达妮卡　这回晚了吗？"],"key":"../inputs/keys/v003/S48-00b.png","title":"脚底的回程","state":"未拍","preferred":""},{"id":"S49","action":"黑鱼腾空，蓝金空钩向两侧弹回。达妮卡偏头避过，巨鱼从湖面越过栈台外沿，红白格篷下坐满了人。","camera":"顺水线向右摇，停在鱼腹越过临水栏杆的一刻。","sound_note":"双线弹响，水声拉长，餐馆人声含混，无可辨台词。","edit_span":[2078,2126],"use":[0,48],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S49-00b.png","title":"目标换了","state":"未拍","preferred":""},{"id":"S50","action":"薇斯纳把金竿柄并到蓝柄旁。达妮卡左掌张开半边接住，指节合紧后白手套才抽出，折回摸向自己左腰。","camera":"慢放，跟金竿柄平移到两只黑白手套重合处。","sound_note":"压低浪声，突出双柄相碰与腰扣轻响。","edit_span":[2126,2177],"use":[0,51],"takes":[{"name":"v003","use":[0,51],"state":"已选","wide":true,"evidence":[{"frame":0,"seen":"一人一竿，右拳握索。","heard":"原声有旋律，试映仅有轻水声。"},{"frame":12,"seen":"金柄靠到蓝柄旁，黑手手指打开，不再有第三道竿影。","heard":"拍次有音乐，试映水声持续。"},{"frame":18,"seen":"左掌已握稳两支竿，白手托在下方。","heard":"试映听到较低的短促碰响。"},{"frame":21,"seen":"黑手和白手共握，两只线轮分别在外侧。","heard":"试映回落到水声。"},{"frame":27,"seen":"白手向身侧退，两根竿都留在红腕手里。","heard":"试映中只听到背景的水声。"},{"frame":36,"seen":"白手拇指绕到网柄内侧。","heard":"试映中一声较亮的腰扣轻响。"},{"frame":50,"seen":"白手握网，红腕左手持两柄，右手仍握索。","heard":"拍次还有音乐，试映以水声收尾。"}],"repair":"","checks":{"identity":"绿袖白手向右递竿。红边腕饰的左手从画右接双竿。下方黑底红钉腕饰对应右拳，手背向外，拇指从画右绕入索下，未见翻手。","line_shadow":"首拍 F10–11 的双摇柄、松手时的透明指影已避开。F9–11 运动中的金轮边缘还有轻微虚边。未见补帧版的虚竿。","acting":"送竿后左掌张开包住双柄，白手等到对面握紧才抽回，沿身侧回握小网。F11→12 和 F30→31 位移偏快，保留首拍里手势清楚的姿势作试拍。","contact":"F12 黑手食指张开，F14–21 握稳，F26 白手仍抵金柄，F27 已离开，F34 手指探向网柄，F40 握住。右下拳头始终压索。","space":"机位近乎固定，跟移动作比预演设计弱。横幅保留两只线轮、共握区、右拳和网柄，网圈下缘在画外。","speech":"拍次和试映均没有可辨识的对白。","sound":"原始拍次内的旋律和敲击声只作留档。试映以原时间线的独立混音替换，水声衬底，约 F18 一声闷碰，约 F36 清脆短响，无配乐。"},"passed":true},{"name":"v002","use":[0,51],"state":"返修","wide":false,"evidence":[{"frame":0,"seen":"双手各执一柄，黑底红钉手环在右下。","heard":"音乐从开头响起。"},{"frame":12,"seen":"金竿在两个位置重叠，接竿手还未完全合拢。","heard":"前一声短响刚过，旋律持续。"},{"frame":30,"seen":"白手向左下撤，指尖有淡影。","heard":"高音短响的尾声。"},{"frame":50,"seen":"左边握网，右侧双竿并拢，右拳依旧握索。","heard":"音乐延续，无人声。"}],"repair":"去掉交接处的补帧，重新安排首拍清晰动作的曝光格数。","checks":{"identity":"角色、腕饰颜色和右下握索手的正反面延续首拍。","line_shadow":"金竿轮初段的重影减轻，但 F12–13 有透明的第三道竿身。白手过渡格还有叠影。","acting":"并竿后再放手，回身抓网的顺序可读。","contact":"F12–13 补帧令金柄一度弯折，与原来位置同时显影。F27、30–31 白手松指的轮廓不实。F37–38 抓网时指尖与柄透叠。","space":"栏杆、索和右下拳头稳定，镜位没有跳变。","speech":"未听见对白。","sound":"与首拍同一段旋律和短促的敲击声，留作拍次参考。"},"passed":false},{"name":"v001","use":[0,51],"state":"返修","wide":false,"evidence":[{"frame":0,"seen":"金、蓝结各在一只左手，右下右拳紧握绳索。","heard":"响起一段有音高起伏的音乐。"},{"frame":10,"seen":"金柄接近，线轮与摇柄同时拉出数道轮廓。","heard":"旋律上叠了一下短促脆响。"},{"frame":21,"seen":"黑手包住双柄，白手拇指仍压在金柄，右拳未离索。","heard":"音乐未停，随后有亮的金属响。"},{"frame":27,"seen":"白手离开竿尾的部分近乎透明。","heard":"听到前一声亮音的尾巴。"},{"frame":39,"seen":"白指收紧在网柄上，达妮卡独持双竿。","heard":"另一记短响后音乐还在。"}],"repair":"保留右拳、双手共持与握网结果，重算送竿和松指时的局部过渡。保留 H3 源声作对照，另用无配乐的拟音轨输出。","checks":{"identity":"右边深色袖和黑手套、左边绿袖白手套可区分。黑底红钉的握索拳始终在右下，方向未反。","line_shadow":"指节阴影稳定，金竿轮在 F5–11 有双轮廓，F10–11 最重，F26–27、30–31、36–37 白手出现拖影。","acting":"白手先并柄，黑手收紧，F21 仍共握。白手后撤，F39 后能看出另握小网。","contact":"两线轮不互穿。F12 黑手食指展开，F13–21 围住两竿，F25 白手仍承下缘，F28 已分开。F26–27 的白手接触边界不清，须修。","space":"近景中两柄向中间靠拢，栏杆留在背后，镜头近乎固定。收拳、腰扣和网头均在宽裁内。","speech":"全镜没有听到可辨认的人声或对白。","sound":"起头即有一段明显的旋律，夹有短促的击响和金属亮音。原声保留供追溯，试映改用独立拟音。"},"passed":false}],"note":"","lines":[],"key":"../inputs/keys/v002/S50-00d.png","title":"换手","state":"已选","preferred":"v003"},{"id":"S51","action":"达妮卡左腕外翻对齐线轮，借锚掠过门前的速度顺势送出双竿。两柄滑入架中，松线在上方交叠。","camera":"慢放，随两个竿尾向右下短摇，落在架口。","sound_note":"两记短促的碰架声，第二记稍轻。","edit_span":[2177,2212],"use":[0,35],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v002/S51-00d.png","title":"整整齐齐","state":"未拍","preferred":""},{"id":"S52","action":"左手拔网举高，网口朝向掠过头顶的黑鱼。鳞片过后，一只圆眼恰好塞满网圈。","camera":"慢放，贴网柄抬起到眼睛正中。","sound_note":"金属网圈轻鸣，音乐拖住一个长音。","edit_span":[2212,2252],"use":[0,40],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S52-00c.png","title":"只够一只眼","state":"未拍","preferred":""},{"id":"S53","action":"前十二格网圈滑离鱼眼，框住最左一绺白流苏。第十三至十八格看清上方的红绳活结。第十九格鱼腹影压住结，恢复原速，画右达妮卡侧脸露出，张嘴喊。","camera":"开镜就跟网圈向右下摇，焦点从黑鱼切到篷角。","sound_note":"第十九格起音，达妮卡：扯红的！第三十六格收音，留一格再切。","edit_span":[2252,2289],"use":[0,37],"takes":[],"note":"","lines":["达妮卡　扯红的！"],"key":"../inputs/keys/v003/S53-00.png","title":"圈里换了东西","state":"未拍","preferred":""},{"id":"S54","action":"她左手把网柄按回左腰扣，收窄双翼掠进篷下，右肩前送，白手套对准红绳。","camera":"沿桌面后退，退到红绳垂下的位置。","sound_note":"第三格起音，薇斯纳：我能不认识吗！俯冲中一口喊完，第三十八格末字落在伸手那拍。","edit_span":[2289,2329],"use":[0,40],"takes":[],"note":"","lines":["薇斯纳　我能不认识吗！"],"key":"../inputs/keys/v003/S54-00b.png","title":"还用你教","state":"未拍","preferred":""},{"id":"S55","action":"她合指顺飞势一扯，活结沿边散开。右手松绳改抓布角，薄翼向下一扇，风兜住布底往上翻。","camera":"从右手跟摇到掀起的篷角，停在一排露出的铜环。","sound_note":"活结轻擦，乐声收细，只剩铜环一串脆响。","edit_span":[2329,2371],"use":[0,42],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S55-00.png","title":"扯开左角","state":"未拍","preferred":""},{"id":"S56","action":"达妮卡右腕先沉再抖，索头带着一道波穿过整排铜环。她左手压稳靠锚的一端，右手收掉余弯。","camera":"随索头从靠湖一端掠过铜环，止于远环。","sound_note":"脆响由近及远，最后一枚环撞紧时止住。","edit_span":[2371,2411],"use":[0,40],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S56-00c.png","title":"一串穿过","state":"未拍","preferred":""},{"id":"S57","action":"鱼落进布兜，边缘先一紧，布肚带着重量砸低。客人闭眼，格纹被拉长，兜底在鼻尖上方一寸猛停。","camera":"固定，让篷布自己冲进画面。","sound_note":"布面一声闷扑，收住时绳索绷响，留白。","edit_span":[2411,2457],"use":[0,46],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S57-00b.png","title":"一寸","state":"未拍","preferred":""},{"id":"S58","action":"达妮卡左脚踏实栏顶，屈膝卸力，拧髋带肩，右腕翻向湖面。薇斯纳顺摆托高布角，格布擦过众人头顶，越过栏杆才松手撤风。","camera":"从脚踏栏处向左跟摇，留出整条抛物线。","sound_note":"绳索绷响由低转高，翻腕处一声急促滑索。","edit_span":[2457,2513],"use":[0,56],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S58-00b.png","title":"借它下坠","state":"未拍","preferred":""},{"id":"S59","action":"黑鱼借余势翻离篷布，越过空水面砸回湖心。空布回飘向餐馆，溅起的水墙追着它翻过栏杆。","camera":"跟黑鱼向左压下，切在水柱翻顶处。","sound_note":"落水一记重音，余响收在第一滴敲上篷布前。","edit_span":[2513,2561],"use":[0,48],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S59-00b.png","title":"送回湖心","state":"未拍","preferred":""},{"id":"S60","action":"一片凹点从临湖侧密密扫过整幅。风托着篷角回到柱头，四边重新绷平。最后几滴落下，客人才试着睁眼。左端黑手套顺势扣回活结。","camera":"固定，整整三秒不切。","sound_note":"足72格只听水珠敲打篷面，先密后疏，末滴落完即停，不垫乐。","edit_span":[2561,2633],"use":[0,72],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S60-00.png","title":"三秒钟的雨","state":"未拍","preferred":""},{"id":"S61","action":"她把长出的那一截往回送。画左最边上一绺流苏悄悄翘起。她只斜眼看它，拉齐两截绳头才开口。","camera":"固定，焦点从手中绳头移到左边流苏。","sound_note":"雨后短静，达妮卡：薇斯纳。平静点名，尾字落后留六格。","edit_span":[2633,2691],"use":[0,58],"takes":[],"note":"","lines":["达妮卡　薇斯纳。"],"key":"../inputs/keys/v003/S61-00c.png","title":"又是这一绺","state":"未拍","preferred":""},{"id":"S62","action":"丝尖慢慢伏下，与身边几绺齐平。水珠沿丝线滑到最末端，拉长，脱离。","camera":"固定，水珠离丝一刻切毯角。","sound_note":"只留轻轻的湖水声，滴声留给下一镜。","edit_span":[2691,2736],"use":[0,45],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S62-00.png","title":"听话了","state":"未拍","preferred":""},{"id":"S63","action":"水珠坠出底边。灯下两双手各扯一头，线结越拉越小，又一起放松。","camera":"前八格不动，随后移焦到灯下的乱线。","sound_note":"最后一滴落在木板，雨声已停，只剩线擦过毯面。","edit_span":[2736,2778],"use":[0,42],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S63-00b.png","title":"还有一滴","state":"未拍","preferred":""},{"id":"S64","action":"达妮卡一面解线，一面用两指把线环摊成差不多大的两个圈。薇斯纳抬眼看她。","camera":"固定，让手和侧脸同时可读。","sound_note":"达妮卡：那条，算一人半条。把“半”说得跟报账一样，湖水轻拍木桩。","edit_span":[2778,2826],"use":[0,48],"takes":[],"note":"","lines":["达妮卡　那条，算一人半条。"],"key":"../inputs/keys/v003/S64-00c.png","title":"半条的算法","state":"未拍","preferred":""},{"id":"S65","action":"她松开一指，等了半拍，索性把整只手从毯子下伸向达妮卡。达妮卡从自己一侧把铁盒推来。","camera":"沿桌面向右平移一小段，跟到她摊开的掌心。","sound_note":"薇斯纳：还差半条。借我点饵？第一句落下等半拍，再把后半句说得漫不经心。","edit_span":[2826,2886],"use":[0,60],"takes":[],"note":"","lines":["薇斯纳　还差半条。借我点饵？"],"key":"../inputs/keys/v003/S65-00b.png","title":"再借点饵","state":"未拍","preferred":""},{"id":"S66","action":"薇斯纳转盒。斜光照到横跨盖缝的纸条，拇指沿纸边走到一半便停住，没有掀盖。","camera":"跟住盒子转过小半圈，封条正对光时停足一秒。","sound_note":"铁皮擦桌后留一拍清楚的湖水声，不给提示音。","edit_span":[2886,2940],"use":[0,54],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S66-00.png","title":"第一道封条","state":"未拍","preferred":""},{"id":"S67","action":"达妮卡向左摊开黑手套。薇斯纳停了一下，低头缩回手。","camera":"固定，留左侧视线空间。","sound_note":"达妮卡：你的呢？尾音平，不催。毯子窸窣。","edit_span":[2940,2980],"use":[0,40],"takes":[],"note":"","lines":["达妮卡　你的呢？"],"key":"../inputs/keys/v003/S67-00c.png","title":"轮到你了","state":"未拍","preferred":""},{"id":"S68","action":"另一只同款铁盒从毯下分两次顶出来。白手套退开，第二条封纸露全。最后二十六格留给两盒同框。","camera":"不动，先留空半个盒宽，等它自己挤进来。","sound_note":"铁皮先蹭布，后碰桌。第二下比第一下轻。两人都不出声。","edit_span":[2980,3044],"use":[0,64],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S68-00.png","title":"第二道封条","state":"未拍","preferred":""},{"id":"S69","action":"黑手套只往前推了半指。两盖齐平，薇斯纳肩头抖了两下，一头埋进达妮卡右肩。","camera":"由盒沿缓抬到肩线。","sound_note":"盒角微微一嗒，压着的笑从鼻子里漏出来。","edit_span":[3044,3092],"use":[0,48],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S69-00b.png","title":"推齐","state":"未拍","preferred":""},{"id":"S70","action":"她瞥见被压低的肩，嘴角仍弯着，先抬下巴卸力。裹毯起身绕过相邻的椅背，越过达妮卡身后从画右探回，轻靠左肩。达妮卡的头向她偏了一点。","camera":"守住达妮卡中轴，轻轻拉开半人宽，整次换边不切。","sound_note":"笑声中间只断一口气，重心移开时椅子轻响，到左肩上把那口笑接完。","edit_span":[3092,3168],"use":[0,76],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S70-00.png","title":"换一边接着笑","state":"未拍","preferred":""},{"id":"S71","action":"画左的薇斯纳伸手指着清澈见底的池子，回头等达妮卡看。达妮卡手握蓝竿站在自己的折椅前，目光沿池底走一圈。","camera":"从空水底缓抬到池沿，椅子、树篱与两个人同框。","sound_note":"喷泉落水。薇斯纳：特意挑的，一条鱼都没有！“都”字扬起来。","edit_span":[3168,3244],"use":[0,76],"takes":[],"note":"","lines":["薇斯纳　特意挑的，一条鱼都没有！"],"key":"../inputs/keys/v003/S71-00.png","title":"空池保证","state":"未拍","preferred":""},{"id":"S72","action":"达妮卡下眼睑微弯，抛竿后把竿柄压进支架。竿尖回弹，背景树篱跟着动了一下。","camera":"前半定机，后半顺钓线朝右带过亮水面。","sound_note":"卷线器一声轻响，浮漂点水。远处传来很轻的木桶磕碰。","edit_span":[3244,3294],"use":[0,50],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S72-00b.png","title":"她满意了","state":"未拍","preferred":""},{"id":"S73","action":"卫兵把桶口倾向池子，女仆两手从另一头按住边沿。鱼身滑回桶里，两张小纸签粘在尾鳍上。","camera":"定机，不随手向上摇。","sound_note":"桶水咣当一声，金属扣被手按哑。","edit_span":[3294,3341],"use":[0,47],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S73-00.png","title":"险些多出来两条","state":"未拍","preferred":""},{"id":"S74","action":"黑手套骤然向画右抽，椅子沿铺石斜滑至达妮卡膝前，薇斯纳还在往下坐。","camera":"画面钉在左椅原来的位置。","sound_note":"第三次用晨间抽椅的同一声短风“咻！”，结尾补一记椅脚擦石。","edit_span":[3341,3375],"use":[0,34],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S74-00.png","title":"这回是黑手套","state":"未拍","preferred":""},{"id":"S75","action":"双翼扇下，她在原椅面高度悬住，慢条斯理翘起腿，朝右扬下巴。达妮卡只看那把椅子。","camera":"微退到翼尖和鞋底都入画，停住。","sound_note":"翼声托起一句。薇斯纳：哎呀，忘了我会飞啦？故意学对方先前的平调，到“飞”才扬高。","edit_span":[3375,3444],"use":[0,69],"takes":[],"note":"","lines":["薇斯纳　哎呀，忘了我会飞啦？"],"key":"../inputs/keys/v003/S75-00b.png","title":"还会飞呢","state":"未拍","preferred":""},{"id":"S76","action":"达妮卡略向后靠，把两只脚一先一后搁上椅面。第二只鞋跟落稳，布面下陷。","camera":"从达妮卡的眼睛往下摇至鞋跟，跟住落点。","sound_note":"达妮卡：没忘。两字说完才听到第二只鞋跟那一声。","edit_span":[3444,3496],"use":[0,52],"takes":[],"note":"","lines":["达妮卡　没忘。"],"key":"../inputs/keys/v003/S76-00b.png","title":"早算在内","state":"未拍","preferred":""},{"id":"S77","action":"水柱起落两轮。第一轮薇斯纳还昂着下巴，第二轮翘起的脚往下滑了一点。达妮卡安然不动。","camera":"锁定机位，完整等两拍。","sound_note":"两拍只听喷泉哗啦啦。撤掉配乐、翅膀声和环境闲声。","edit_span":[3496,3552],"use":[0,56],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S77-00c.png","title":"两拍","state":"未拍","preferred":""},{"id":"S78","action":"翅膀越拍越快。她把膝盖偷偷往上提，脸上还端着笑，一句话问到最后，身体又沉下一寸。","camera":"轻跟她下沉的那一点，随即停住。","sound_note":"翼声从稀到密。薇斯纳：达妮卡，什么时候还我？开口前先换一口气。","edit_span":[3552,3624],"use":[0,72],"takes":[],"note":"","lines":["薇斯纳　达妮卡，什么时候还我？"],"key":"../inputs/keys/v003/S78-00.png","title":"悬不住的架子","state":"未拍","preferred":""},{"id":"S79","action":"她朝空池子望一眼，再把视线递回画左。说完，眼睛在笑，嘴角不动。","camera":"固定，台词说完仍不切。","sound_note":"达妮卡：钓一条就还你。重音和清晨“钓一条就走”对齐，尾音收平。","edit_span":[3624,3678],"use":[0,54],"takes":[],"note":"","lines":["达妮卡　钓一条就还你。"],"key":"../inputs/keys/v003/S79-00.png","title":"一条的期限","state":"未拍","preferred":""},{"id":"S80","action":"小女仆腾出两指，捏起最近一枚价签的一角，先抿平弯折处，再换个舒服的捏法。","camera":"先对准两条尾鳍，焦点落到其中一枚纸角。","sound_note":"喷泉隔着叶墙发闷，指甲轻刮湿纸，先不出撕裂声。","edit_span":[3678,3727],"use":[0,49],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S80-00.png","title":"又是那只手","state":"未拍","preferred":""},{"id":"S81","action":"纸层从粘接处裂开，走到正中间，半张纸翘在空中，手指还没松。","camera":"沿揭起的纸角短移半寸，停。","sound_note":"重放片头那条干净的“嘶啦”，只用撕到一半的长度，响度压过喷泉。","edit_span":[3727,3765],"use":[0,38],"takes":[],"note":"","lines":[],"key":"../inputs/keys/v003/S81-00.png","title":"撕到一半","state":"未拍","preferred":""},{"id":"S82","action":"第一声惊喊让手抖了一下。纸角颤了两次便僵住，始终没有撕断。第七十一格最后一个字落下，硬切黑。","camera":"定机不回人物，最后四格黑场。","sound_note":"[OS] 薇斯纳：别撕了！连签儿一块儿倒！第一句破音，两句之间抢半口气，喊到“倒”一起断声。","edit_span":[3765,3840],"use":[0,75],"takes":[],"note":"","lines":["薇斯纳　别撕了！连签儿一块儿倒！"],"key":"../inputs/keys/v003/S82-00.png","title":"别撕了","state":"未拍","preferred":""}],"fps":24,"total":3840};
+const $ = id => document.getElementById(id);
+const v = $('video'), slider = $('range'), list = $('list');
+let shot, take, from, until, offset, cursor, sequence=0, clock=0;
+let filter='全部', wantWide=true;
+const pad = n => String(n).padStart(2,'0');
+function tc(n){return [Math.floor(n/fps/60),Math.floor(n/fps)%60,n%fps].map(pad).join(':')}
+function items(mode=filter){
+  return shots.filter(s=>mode==='全部' || (mode==='可播' ? s.takes.length : s.state===mode));
+}
+function node(tag,text,parent){
+  const el=document.createElement(tag); el.textContent=text; parent.append(el); return el;
+}
+function describe(id,entries){
+  const dl=$(id);dl.replaceChildren();
+  for(const [label,text] of entries) if(text){node('dt',label,dl);node('dd',text,dl)}
+}
+function index(){
+  $('done').textContent=items('可播').length+' / '+shots.length;
+  $('picked').textContent=items('已选').length+' / '+shots.length;
+  for(const s of shots)node('i','',$('meter')).dataset.state=s.state;
+  for(const kind of ['全部','可播','已选','待审','返修','未拍']){
+    const b=node('button',kind+' '+items(kind).length,$('filters'));
+    b.dataset.filter=kind;
+    b.onclick=()=>{filter=kind;drawList()};
+  }
+}
+function drawList(){
+  for(const b of $('filters').children)b.setAttribute('aria-pressed',b.dataset.filter===filter);
+  const y=list.scrollTop;
+  list.replaceChildren();
+  for(const s of items()){
+    const b=node('button','',list);
+    b.dataset.state=s.state;b.className='shot';b.title=s.title;
+    b.setAttribute('aria-current',s===shot);
+    node('span',s.id,b).className='mono';node('span',s.title,b);node('small',s.state,b);
+    b.onclick=()=>show(s);
+  }
+  if(!list.children.length)node('p','此状态下暂无镜头',list).id='empty';
+  list.scrollTop=y;
+  const active=list.querySelector('[aria-current=true]');
+  if(active){
+    const a=active.getBoundingClientRect(),p=list.getBoundingClientRect();
+    if(a.top<p.top || a.bottom>p.bottom)list.scrollTop+=a.top-p.top-(p.height-a.height)/2;
+  }
+  $('prev').disabled=!neighbor(-1);$('next').disabled=!neighbor(1);
+}
+function neighbor(direction,playable=false){
+  const rows=items().filter(s=>!playable || s.takes.length);
+  return direction>0 ? rows.find(s=>s.id>shot.id) : rows.reverse().find(s=>s.id<shot.id);
+}
+function change(direction){
+  const s=neighbor(direction);
+  if(s)show(s);
+}
+function inspect(){
+  $('reason').textContent=take?.repair||'';
+  const labels={identity:'角色',line_shadow:'线影',acting:'表演',contact:'接触',space:'空间',speech:'对白',sound:'声音'};
+  const notes=Object.entries(take?.checks||{}).map(([k,t])=>[labels[k]||k,t]);
+  describe('checks',notes);
+  const area=$('evidence');area.replaceChildren();
+  for(const e of take?.evidence||[]){
+    const b=node('button','',area);
+    node('b','F'+e.frame,b);
+    const copy=node('span',e.seen,b);
+    node('small',e.heard,copy);
+    b.disabled=e.frame<from || e.frame>=until;
+    b.onclick=()=>seek(e.frame);
+  }
+  $('review').hidden=!area.children.length && !$('checks').children.length;
+}
+function show(s,version=s.preferred,frame=null,start=false){
+  shot=s;
+  take=s.takes.find(t=>t.name===version)||s.takes.find(t=>t.name===s.preferred);
+  [from,until]=take?.use||s.use;
+  const wide=wantWide && take?.wide;
+  offset=wide?from:0;
+  const token=++sequence;
+  cancelAnimationFrame(clock);v.pause();
+  $('title').textContent=s.title;$('id').textContent=s.id;
+  $('state').dataset.state=$('state').textContent=take?.state||s.state;
+  $('note').textContent=s.note;$('action').textContent=s.action;$('lines').textContent=s.lines.join('\n');
+  describe('plan',[['机位',s.camera],['声音',s.sound_note]]);
+  $('art').href='原画审阅.html#'+s.id;
+  const ver=$('version');ver.replaceChildren();
+  for(const t of s.takes)ver.add(new Option(t.name+' · '+(t.state==='待审'&&t.passed?'已审待选':t.state),t.name));
+  ver.hidden=!take;
+  if(take)ver.value=take.name;
+  $('wide').disabled=!take?.wide;
+  $('wide').title=take?.wide?'宽幅画面与独立试演混音':'暂无匹配的试映文件';
+  $('wide').setAttribute('aria-pressed',!!wide);$('raw').setAttribute('aria-pressed',!!take&&!wide);
+  for(const id of ['range','play','back','forward','mute','speed','raw'])$(id).disabled=!take;
+  $('meta').textContent='全片 '+tc(s.edit_span[0])+'　/　'+(until-from)+' 格　/　'+fps+' fps　/　'+
+    (take?(wide?'宽幅 · 试演混音':'原片 · 参考声'):'首帧原画');
+  $('source').hidden=!take;v.hidden=!take;$('still').hidden=!!take;
+  slider.min=from;slider.max=until-1;
+  display(frame??from);
+  $('play').textContent='播放';
+  drawList();inspect();
+  const ref='#'+s.id+(take?'/'+take.name:'');
+  // 部分浏览器的本地文件页禁用 history 写入，播放不依赖地址栏。
+  if(location.hash!==ref){
+    try{history.replaceState(null,'',ref)}catch(e){if(e.name!=='SecurityError')throw e}
+  }
+  if(!take){
+    v.onloadedmetadata=null;v.onerror=null;v.removeAttribute('src');v.load();
+    $('still').src=s.key;$('msg').textContent='未拍 · 仅显示原画';
+    return;
+  }
+  $('msg').textContent='';
+  const file=wide?s.id+'/preview/'+take.name+'/'+s.id+'.mp4':s.id+'/'+take.name+'/take.mp4';
+  $('source').href=file;
+  v.onloadedmetadata=()=>{
+    if(token!==sequence)return;
+    v.playbackRate=parseFloat($('speed').value);
+    v.currentTime=(cursor-offset)/fps;
+    if(start)play();
+  };
+  v.onerror=()=>{$('msg').textContent='视频读取失败，请核对本地文件或切换拍次'};
+  v.src=file;
+}
+function display(frame){
+  cursor=Math.min(until-1,Math.max(from,frame));
+  slider.value=cursor;
+  $('frame').value='F'+pad(cursor)+' / '+pad(until-1);
+  $('clock').value=tc(shot.edit_span[0]+cursor-from);
+}
+function seek(frame){
+  if(!take)return;
+  v.pause();cancelAnimationFrame(clock);
+  display(frame);
+  if(v.readyState)v.currentTime=(cursor-offset+.08)/fps;
+}
+function play(){
+  if(!take)return;
+  const token=sequence;
+  v.play().catch(()=>{if(token===sequence)$('msg').textContent='未能开始播放，请点击播放或打开视频'});
+}
+function toggle(){
+  if(!take)return;
+  if(!v.paused){v.pause();return}
+  if(cursor===until-1)seek(from);
+  play();
+}
+function end(){
+  if(!take)return;
+  const mode=$('mode').value, next=neighbor(1,true);
+  if(mode==='chain' && next){show(next,next.preferred,null,true);return}
+  if(mode==='loop'){seek(from);play();return}
+  seek(until-1);
+}
+function tick(){
+  if(v.paused||!take)return;
+  const f=v.currentTime*fps+offset;
+  if(f>=until){end();return}
+  if(!v.seeking)display(Math.floor(f+.0001));
+  clock=requestAnimationFrame(tick);
+}
+v.onplay=()=>{cancelAnimationFrame(clock);$('msg').textContent='';$('play').textContent='暂停';tick()};
+v.onpause=()=>{if(v.paused){$('play').textContent='播放';cancelAnimationFrame(clock)}};
+v.onended=()=>{if(v.ended)end()};
+v.onclick=toggle;
+$('play').onclick=toggle;
+$('back').onclick=()=>seek(cursor-1);$('forward').onclick=()=>seek(cursor+1);
+$('prev').onclick=()=>change(-1);$('next').onclick=()=>change(1);
+slider.oninput=()=>seek(+slider.value);
+$('speed').onchange=()=>{v.playbackRate=parseFloat($('speed').value)};
+$('version').onchange=e=>show(shot,e.target.value,cursor,!v.paused);
+for(const key of ['wide','raw'])$(key).onclick=()=>{
+  wantWide=key==='wide';show(shot,take.name,cursor,!v.paused);
+};
+$('mute').onclick=()=>{v.muted=!v.muted;$('mute').textContent=v.muted?'开声':'静音'};
+$('full').hidden=!document.fullscreenEnabled;
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('player').requestFullscreen();
+document.onfullscreenchange=()=>{$('full').textContent=document.fullscreenElement?'退出全屏':'全屏'};
+function jump(s,version){
+  if(!items().includes(s))filter='全部';
+  show(s,version);
+}
+$('query').oninput=e=>e.target.setCustomValidity('');
+$('jump').onsubmit=e=>{
+  e.preventDefault();
+  const q=$('query'),id=q.value.trim().replace(/^s/i,'');
+  const s=shots.find(row=>/^\d+$/.test(id)&&+row.id.slice(1)===+id);
+  if(!s){q.setCustomValidity('请输入 1 至 '+shots.length+' 之间的镜号');q.reportValidity();return}
+  q.value='';q.blur();jump(s);
+};
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||['SELECT','TEXTAREA'].includes(e.target.tagName) || e.target.type==='text')return;
+  const actions={ArrowLeft:()=>seek(cursor-1),ArrowRight:()=>seek(cursor+1),
+                 ArrowUp:()=>change(-1),ArrowDown:()=>change(1),Space:toggle};
+  if(!Object.hasOwn(actions,e.code))return;
+  e.preventDefault();actions[e.code]();
+});
+function openHash(){
+  const [id,version]=location.hash.slice(1).split('/');
+  jump(shots.find(s=>s.id===id)||items('可播')[0]||shots[0],version);
+}
+index();openHash();window.addEventListener('hashchange',openHash);
+</script>
+</html>
