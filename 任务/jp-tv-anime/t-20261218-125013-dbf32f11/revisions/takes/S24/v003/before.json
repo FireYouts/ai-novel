@@ -1,0 +1,98 @@
+{
+  "id": "S24",
+  "storyboard_id": "SHOT-EP001-024",
+  "purpose": "让薇斯纳从被捉的错愕转成得意，她发现达妮卡是在等她咽完。",
+  "layout": "倒挂面部近景，机位水平，布口在上方，保留画右视线。",
+  "camera": "随兜布回摆轻跟一小段，脸停时定住。",
+  "action": "她先睁圆眼看向画右下方，第一问后停一拍，嘴角挑起来，歪头追问。",
+  "assets": [
+    "人物·薇斯纳",
+    "道具·格篷与红绳"
+  ],
+  "start": "薇斯纳腰背被兜住，头从左侧布口倒垂，双腿在上。达妮卡在右侧稳住绳。 → 切至 格布口外，薇斯纳金发朝下，倒垂的脸还在轻摆。",
+  "end": "薇斯纳笑着等答案，目光落向画右达妮卡。 → 切至 达妮卡在右边稳稳握着绳，抬眼望着左上方倒挂的薇斯纳。",
+  "use": [
+    0,
+    70
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "A rustle of folds fades to a quiet background. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "倒挂面部近景，机位水平，布口在上方，保留画右视线。",
+      "file": "inputs/art/v002/lead-v.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "核对格篷与红绳（格纹与左角绳位）。",
+      "files_by_asset": {
+        "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（倒挂发束与脸朝向）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+      }
+    },
+    "continuity": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+    }
+  },
+  "frames": 73,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180024,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Level close shot of the blonde hanging upside down. Follow the pouch through a small return swing and stop with her face. Eyes round toward the lower right, she asks a question, pauses, then tilts her head with a teasing half smile for the follow-up.",
+  "sound_note": "布褶轻响后让出对白。薇斯纳：还等我吃完？怕我噎着呀？",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。75mm 水平近景，红白格布在画面上沿勒成兜口，金发向下垂，薇斯纳倒挂的脸偏左，眼睛朝右下，发梢反着午光。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    984,
+    1054
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S24.mp4",
+    "method": "分层动作预演 · 倒挂面部近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "倒挂的薇斯纳从红白兜口探出，金发垂向下缘，圆睁双眼看向画右。"
+    },
+    {
+      "frame": 31,
+      "pose": "第一问完，挑眉闭口笑。"
+    },
+    {
+      "frame": 48,
+      "pose": "偏头再次开口。"
+    },
+    {
+      "frame": 60,
+      "pose": "回正，收声。"
+    }
+  ],
+  "first": "inputs/keys/v003/S24-00.png",
+  "guides": [
+    {
+      "frame": 31,
+      "file": "inputs/keys/v004/S24-31.png"
+    },
+    {
+      "frame": 48,
+      "file": "inputs/keys/v004/S24-48.png"
+    },
+    {
+      "frame": 60,
+      "file": "inputs/keys/v004/S24-31.png"
+    }
+  ],
+  "key_review": "眉眼与倒悬方向一致，目光在画右。两问之间有明显闭口，第二次开口略偏头。"
+}

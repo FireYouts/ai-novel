@@ -1,0 +1,125 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S24",
+    "storyboard_id": "SHOT-EP001-024",
+    "purpose": "让薇斯纳从被捉的错愕转成得意，她发现达妮卡是在等她咽完。",
+    "layout": "倒挂面部近景，机位水平，布口在上方，保留画右视线。",
+    "camera": "随兜布回摆轻跟一小段，脸停时定住。",
+    "action": "她先睁圆眼看向画右下方，第一问后停一拍，嘴角挑起来，歪头追问。",
+    "assets": [
+      "人物·薇斯纳",
+      "道具·格篷与红绳"
+    ],
+    "start": "薇斯纳腰背被兜住，头从左侧布口倒垂，双腿在上。达妮卡在右侧稳住绳。 → 切至 格布口外，薇斯纳金发朝下，倒垂的脸还在轻摆。",
+    "end": "薇斯纳笑着等答案，目光落向画右达妮卡。 → 切至 达妮卡在右边稳稳握着绳，抬眼望着左上方倒挂的薇斯纳。",
+    "use": [
+      0,
+      70
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A rustle of folds fades to a quiet background. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "倒挂面部近景，机位水平，布口在上方，保留画右视线。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对格篷与红绳（格纹与左角绳位）。",
+        "files_by_asset": {
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（倒挂发束与脸朝向）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 73,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180024,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Level close shot of the blonde hanging upside down. Follow the pouch through a small return swing and stop with her face. Eyes round toward the lower right, she asks a question, pauses, then tilts her head with a teasing half smile for the follow-up.",
+    "sound_note": "布褶轻响后让出对白。薇斯纳：还等我吃完？怕我噎着呀？",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。75mm 水平近景，红白格布在画面上沿勒成兜口，金发向下垂，薇斯纳倒挂的脸偏左，眼睛朝右下，发梢反着午光。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      984,
+      1054
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S24.mp4",
+      "method": "分层动作预演 · 倒挂面部近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "倒挂的薇斯纳从红白兜口探出，金发垂向下缘，圆睁双眼看向画右。"
+      },
+      {
+        "frame": 31,
+        "pose": "第一问完，挑眉闭口笑。"
+      },
+      {
+        "frame": 48,
+        "pose": "偏头再次开口。"
+      },
+      {
+        "frame": 60,
+        "pose": "回正，收声。"
+      }
+    ],
+    "first": "inputs/keys/v003/S24-00.png",
+    "guides": [
+      {
+        "frame": 31,
+        "file": "inputs/keys/v004/S24-31.png"
+      },
+      {
+        "frame": 48,
+        "file": "inputs/keys/v004/S24-48.png"
+      },
+      {
+        "frame": 60,
+        "file": "inputs/keys/v004/S24-31.png"
+      }
+    ],
+    "key_review": "眉眼与倒悬方向一致，目光在画右。两问之间有明显闭口，第二次开口略偏头。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Level close shot of the blonde hanging upside down. Follow the pouch through a small return swing and stop with her face. Eyes round toward the lower right, she asks a question, pauses, then tilts her head with a teasing half smile for the follow-up.\noverall_soundscape: A rustle of folds fades to a quiet background. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/keys/v003/S24-00.png": "09c00e9b3135851a066cb0aab815c7026fd79530885c142ce63de2a22737f5fc",
+    "inputs/keys/v004/S24-31.png": "ca11da6df2d5516d1462ec6adeeb452db1959665761e479e12c71120c4ec0d3c",
+    "inputs/keys/v004/S24-48.png": "c263044ff2e89540ce5ac211a12fba3879ac8963f800afd37e5ffab22090b911"
+  }
+}

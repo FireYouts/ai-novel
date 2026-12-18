@@ -1,0 +1,46 @@
+{
+  "sid": "S25",
+  "parent": "v001",
+  "change": "补达妮卡回答时的闭唇与再开口，F36 收口后再抬镜到鞋尖。",
+  "keep": "保持原构图、红绳右拳、F59 鞋尖和原配音。",
+  "shots": [
+    {
+      "id": "S25",
+      "keys_ok": true,
+      "key_review": "两幅新增近景中达妮卡始终抬眼朝画左上，右腕花袖、四指扣绳、拇指在绳侧，支点与原画一致。F15 闭唇，F21 窄开口，F36 恢复闭唇。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "画右达妮卡抬脸看向左上方格篷，右手稳握穿过铜环的绷直红绳。",
+          "file": "inputs/keys/v003/S25-00b.png",
+          "sha256": "7148179a9451e8b6d2ddeab1707fa7aff2a0a6698a1a2ad8d226584fe612beac"
+        },
+        {
+          "frame": 15,
+          "pose": "答句中唇短暂合上，右手没有松绳。",
+          "file": "inputs/keys/v004/S25-15.png",
+          "sha256": "61e52bfca2794f5e2863beab929de0b7bf8bf0f1bac23310dd32607991d64ef6"
+        },
+        {
+          "frame": 21,
+          "pose": "仍抬眼望向画左上，嘴唇再次微开。",
+          "file": "inputs/keys/v004/S25-21.png",
+          "sha256": "d2ba2f8cbcef60d71184ccb7fb873b338fcd30e7d583d3a54617fa1eaceae575"
+        },
+        {
+          "frame": 36,
+          "pose": "答完闭唇，机位准备沿红绳上摇。",
+          "file": "inputs/keys/v004/S25-15.png",
+          "sha256": "61e52bfca2794f5e2863beab929de0b7bf8bf0f1bac23310dd32607991d64ef6"
+        },
+        {
+          "frame": 59,
+          "pose": "镜头抬到兜口，金边薄荷靴尖朝天略分开，红白格前沿留蓝色穿索与两枚铜环。",
+          "file": "inputs/keys/v003/S25-59b.png",
+          "sha256": "0ae42badf79dad6da0be02666248ca0c77395ceaa563a35fcf56a578d0c9cd89"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "681fc240daaef07171b3063ffc36a7b5db52320c7575f733e538acaf715dad52"
+}

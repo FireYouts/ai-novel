@@ -1,0 +1,120 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S25",
+    "storyboard_id": "SHOT-EP001-025",
+    "purpose": "一句实在话顶回去，留两条腿晃出下一镜的形状。",
+    "layout": "近景，达妮卡在画右，略低机位仰拍，左上留出兜布边。",
+    "camera": "前半固定，尾字后沿绳上摇，停在伸出篷口的两条腿。",
+    "action": "达妮卡平静回答。布上两条腿一晃，脚尖分开一点，摆至顶端切水面。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·格篷与红绳",
+      "地点·餐馆栈台"
+    ],
+    "start": "薇斯纳笑着等答案，目光落向画右达妮卡。 → 切至 达妮卡在右边稳稳握着绳，抬眼望着左上方倒挂的薇斯纳。",
+    "end": "两只鞋尖一左一右并立在画面中段。 → 切至 画面中段两只浮漂与鞋尖同位，湖面已映出松林长影。",
+    "use": [
+      0,
+      62
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A fabric creak, then cut the restaurant ambience. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "近景，达妮卡在画右，略低机位仰拍，左上留出兜布边。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对格篷与红绳（格纹与左角绳位）。",
+        "files_by_asset": {
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（双腿与鞋尖间距）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 73,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180025,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low close shot toward the right. The teal-haired woman steadies the rope and answers evenly. After her mouth closes tilt up the rope to two legs protruding above the awning. Boot tips part slightly at the top of the swing.",
+    "sound_note": "达妮卡：怕你把油蹭上去。布面吱呀一声，切点抽掉餐馆底声。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。55mm 略仰，画右达妮卡黑手套扣住绷直的红绳，抬脸向左上，画左格布兜边一角。篷下阴影干净，铜环映着午光。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1054,
+      1116
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S25.mp4",
+      "method": "分层动作预演 · 近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "画右达妮卡抬脸看向左上方格篷，右手稳握穿过铜环的绷直红绳。"
+      },
+      {
+        "frame": 59,
+        "pose": "镜头抬到兜口，金边薄荷靴尖朝天略分开，红白格前沿留蓝色穿索与两枚铜环。"
+      }
+    ],
+    "first": "inputs/keys/v003/S25-00b.png",
+    "guides": [
+      {
+        "frame": 59,
+        "file": "inputs/keys/v003/S25-59b.png"
+      }
+    ],
+    "key_review": "右肩经花纹袖连到有红钉的黑腕饰，手背朝镜、四指扣绳，拇指在对侧锁紧。达妮卡抬眼向左上方回答。第59格兜口内一双靴尖分开，接水面双漂。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low close shot toward the right. The teal-haired woman steadies the rope and answers evenly. After her mouth closes tilt up the rope to two legs protruding above the awning. Boot tips part slightly at the top of the swing.\noverall_soundscape: A fabric creak, then cut the restaurant ambience. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/keys/v003/S25-00b.png": "7148179a9451e8b6d2ddeab1707fa7aff2a0a6698a1a2ad8d226584fe612beac",
+    "inputs/keys/v003/S25-59b.png": "0ae42badf79dad6da0be02666248ca0c77395ceaa563a35fcf56a578d0c9cd89"
+  }
+}

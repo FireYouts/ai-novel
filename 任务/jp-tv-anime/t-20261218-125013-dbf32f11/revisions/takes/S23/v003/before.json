@@ -1,0 +1,112 @@
+{
+  "id": "S23",
+  "storyboard_id": "SHOT-EP001-023",
+  "purpose": "同一镜看清红绳、铜环和篷角如何把人兜住。",
+  "layout": "中全景，篷下正面微仰，卷边与吊点全部在画内。",
+  "camera": "固定。",
+  "action": "达妮卡右手向下一扯，绳穿铜环收紧。左篷角自下兜起薇斯纳的腰，她松开流苏、收翼，双腿顺势翻高。兜布一沉又回弹。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "道具·格篷与红绳",
+    "地点·餐馆栈台",
+    "道具·小抄网"
+  ],
+  "start": "两股白丝刚交叉，薇斯纳悬在卷边内侧，红绳已握实。 → 切至 画左薇斯纳悬在左端铜环内侧，两手拢丝，画右达妮卡握住红绳。",
+  "end": "薇斯纳腰背被兜住，头从左侧布口倒垂，双腿在上。达妮卡在右侧稳住绳。 → 切至 格布口外，薇斯纳金发朝下，倒垂的脸还在轻摆。",
+  "use": [
+    0,
+    54
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Rope runs through brass, a sharp ring, canvas rolls up with a muffled thump. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "中全景，篷下正面微仰，卷边与吊点全部在画内。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "核对格篷与红绳（格纹与左角绳位）、小抄网（网圈尺度与腰扣）。",
+      "files_by_asset": {
+        "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+        "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "use": "核对餐馆栈台（临水木构与空间朝向）。",
+      "files_by_asset": {
+        "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+      }
+    },
+    "continuity": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180023,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed low medium wide shot including the suspension point. The right black glove pulls down. The cord tightens through the brass ring. Checked cloth lifts the blonde at the waist. She releases the tassel and folds her wings as her legs flip up. The pouch dips and rebounds.",
+  "sound_note": "绳索滑响，铜环叮地一碰，布面哗啦卷起，绷紧时闷响。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 轻仰中全景，画左金发薇斯纳屈膝悬空，左腰别网，两股白丝在指间交叉。格布折边尚平，铜环和沿环垂下的红绳通向画右黑手套。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    930,
+    984
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S23.mp4",
+    "method": "分层动作预演 · 中全景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "薇斯纳屈膝悬空，把白丝交成小环。达妮卡在矮梯旁一脚踩阶，右手已扣实红绳。"
+    },
+    {
+      "frame": 11,
+      "pose": "达妮卡右手下扯，白手松开，膝盖收起。"
+    },
+    {
+      "frame": 25,
+      "pose": "格篷从下方兜住腰，脚尖甩高，篷布下沉。"
+    },
+    {
+      "frame": 48,
+      "pose": "格布兜起腰背，薇斯纳头发倒垂、双脚并起。右侧达妮卡维持原支点，右拳下拉红绳。",
+      "phase": "contact",
+      "contact": "红绳自铜眼拉至右掌，布兜承住薇斯纳的腰背，倒垂的头颈和两只鞋都在布外。"
+    }
+  ],
+  "first": "inputs/keys/v003/S23-00b.png",
+  "guides": [
+    {
+      "frame": 11,
+      "file": "inputs/keys/v004/S23-11.png"
+    },
+    {
+      "frame": 25,
+      "file": "inputs/keys/v004/S23-25.png"
+    },
+    {
+      "frame": 48,
+      "file": "inputs/keys/v003/S23-48b.png"
+    }
+  ],
+  "key_review": "达妮卡右拳扣绳，左手放在身侧。薇斯纳白手离开丝线后才翻，头仍在画左。"
+}
