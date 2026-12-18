@@ -1,0 +1,566 @@
+{
+  "shots": [
+    {
+      "id": "S26",
+      "key_review": "两只漂位于斜阳与松林倒影之间，红白分界、窄倒影均可辨。松针在两漂上方留足下行距离。此镜仅动松针与水纹，两根漂尖要钉稳。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S26-00.png",
+          "pose": "斜俯湖面，两漂竖直，松针刚进入上方空隙。"
+        }
+      ]
+    },
+    {
+      "id": "S27",
+      "key_review": "换成稍宽的一版后，宽银幕裁幅内能同时看见两支静竿、金蓝两结、白手套掩嘴与黑手套搭肩。达妮卡画右的左前臂斜过胸口，四指覆在靠薇斯纳一侧的右肩，右手藏在桌后。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S27-00b.png",
+          "pose": "薇斯纳打哈欠，达妮卡左手按住右肩，尚未抬眼。"
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "key_review": "接前镜，黑手套从画右下方搭至靠画心的肩头，指节贴着右肩圆面，近处四指分开、拇指被肩头挡住。视线朝向画左，留出下看竿尖再回看的空间。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S28-00.png",
+          "pose": "达妮卡转眼向左，左手尚未松开右肩。"
+        }
+      ]
+    },
+    {
+      "id": "S29",
+      "key_review": "薇斯纳位于左半幅，目光朝画右接达妮卡，嘴略张。发束左沿和岸树的夕照方向与上一镜相同，掩口的手已放下。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S29-00.png",
+          "pose": "薇斯纳向右看，反问刚起。"
+        }
+      ]
+    },
+    {
+      "id": "S30",
+      "key_review": "短青帘在左、长红帘在右，两人分头向店门走，中间留出完整街面。小网垂在薇斯纳腰后，达妮卡背向镜头，右黑手套在画右侧随步下垂，双手均空。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S30-00.png",
+          "pose": "薇斯纳向左转进青帘店，达妮卡朝右侧红帘迈步。"
+        }
+      ]
+    },
+    {
+      "id": "S31",
+      "key_review": "柜沿与两条鱼的腹线对齐，尾鳍各贴一张浅黄签。右格黑底红钉腕从上方入画，手背向外，四指顺着鱼背弧度扣下，拇指藏在鱼后。两尾鱼尚未离开柜面。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S31-00.png",
+          "pose": "两家鱼铺同拍，白手套和右黑手套分别扣住一尾鲈鱼。"
+        }
+      ]
+    },
+    {
+      "id": "S32",
+      "key_review": "换回黑底红钉的右腕后，右掌从下方平托第二条鱼，红腕带左拳留在达妮卡胸前。蓝结连左鱼，金钩与右鱼唇间有水隙，两人潜水镜均盖眼。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S32-00b.png",
+          "pose": "左鱼已挂蓝结，右鱼由达妮卡右掌托住，薇斯纳笑得闭眼。"
+        }
+      ]
+    },
+    {
+      "id": "S33",
+      "key_review": "摊开的是达妮卡红腕带左掌。手腕从画右进，四指朝左，拇指沿画面下缘，价签两张错开。白指尖和银尾有间隙，薇斯纳笑眼尚闭。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S33-00.png",
+          "pose": "达妮卡左掌翻开两张价签，白指尖停在银尾下方。"
+        }
+      ]
+    },
+    {
+      "id": "S34",
+      "key_review": "上方黑底红钉右手托鱼腹，下方红腕左掌托签，手腕互不遮挡。金钩和鱼唇中间留蓝水，白指尖只在左边缘出现。第 27 格右鱼挂实，红腕左手拇、食指捏线，右掌与鱼腹间露出蓝水。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S34-00.png",
+          "pose": "右鱼尚未挂钩，两张尾签摊在下方左掌。"
+        },
+        {
+          "frame": 27,
+          "file": "inputs/keys/v003/S34-27.png",
+          "pose": "左手稳金线，金钩吃重，右手离开鱼腹。",
+          "phase": "contact",
+          "contact": "右鱼唇贴上金钩，右掌开始撤托。"
+        }
+      ]
+    },
+    {
+      "id": "S35",
+      "key_review": "两鱼挂牢，薇斯纳从画左举起右拳。接触时达妮卡黑底红钉右腕翻出掌心，食指向画左轻抵白拇指尖，黑拇指压在自己屈起的中指上，两只手的掌背朝向可辨。随后食指斜指下方，两人的目光落到暗鳞上。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S35-00.png",
+          "pose": "白拳贴胸，达妮卡右手刚撤离鱼腹。"
+        },
+        {
+          "frame": 15,
+          "file": "inputs/keys/v003/S35-15b.png",
+          "pose": "薇斯纳竖起右拇指，达妮卡右食指轻按。",
+          "phase": "contact",
+          "contact": "黑手套食指腹碰到白手套拇指尖。"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v003/S35-28b.png",
+          "pose": "达妮卡右食指转而向下，薇斯纳右拳收回胸前。"
+        }
+      ]
+    },
+    {
+      "id": "S36",
+      "key_review": "闭合的窄缝与开眼后的上睑走向一致，两道鲈鱼影仍在上方。琥珀色眼珠上转，画边水草弯倒，暗鳞轮廓可跟。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S36-00.png",
+          "pose": "两条小鱼的影子投在暗鳞上，眼缝闭紧。"
+        },
+        {
+          "frame": 19,
+          "file": "inputs/keys/v003/S36-19.png",
+          "pose": "黑鱼睁眼，瞳孔转向上方两道鱼影。"
+        }
+      ]
+    },
+    {
+      "id": "S37",
+      "key_review": "改为从达妮卡身后看，红腕左手越过薇斯纳腰带，黑底红钉右腕在画右外展。小网还在薇斯纳左腰。左下琥珀眼睁开，蓝、金两线下仍各一鱼，两人潜水镜都在眼前。脱出时达妮卡左手收住腰侧，另一臂离画，鱼嘴里只余两截鱼尾。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S37-00e.png",
+          "pose": "巨眼与两尾鲈鱼隔水相对，达妮卡左臂已贴近薇斯纳腰侧。"
+        },
+        {
+          "frame": 21,
+          "file": "inputs/keys/v003/S37-21.png",
+          "pose": "黑鱼吞入两尾鲈鱼，达妮卡左臂收紧，薇斯纳展翼脱出。",
+          "phase": "contact",
+          "contact": "两根鱼线都进入黑鱼口中，红腕黑手套贴住薇斯纳腰带。"
+        }
+      ]
+    },
+    {
+      "id": "S38",
+      "key_review": "前景金结在左、蓝结在右，双铃和弯竿包住中间水花。破水一拍能看见两副潜镜翻上额头，双臂低探，手掌仍被水花遮着，尚未接触竿柄。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S38-00.png",
+          "pose": "两竿被压弯，竿梢银铃下垂，湖面先翻白。"
+        },
+        {
+          "frame": 32,
+          "file": "inputs/keys/v003/S38-32.png",
+          "pose": "薇斯纳、达妮卡一左一右冲出水花，潜镜已到额头。"
+        }
+      ]
+    },
+    {
+      "id": "S39",
+      "key_review": "已把两个竿柄移到掌下。两人正面向右扑，画右前伸的都是左手，拇指分别朝各自身内侧，达妮卡左腕红带、后伸的右腕黑带红钉。金结在后，蓝结在前，网仍挂在薇斯纳左腰。带离时四只鞋尖分开，右手手背朝镜头，五指张开，拇指在画右。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S39-00c.png",
+          "pose": "双手还未抓实，左掌分别对着软木握柄，前脚尖刚蹭板。"
+        },
+        {
+          "frame": 29,
+          "file": "inputs/keys/v003/S39-29b.png",
+          "pose": "左手各握一竿向右离板，达妮卡空出的右掌探向浪面。"
+        }
+      ]
+    },
+    {
+      "id": "S40",
+      "key_review": "右拳已重画，黑底红钉腕下四指并排扣索，拇指绕在画右后侧。绳从拳左缘斜落水中，未穿过指缝。提锚后绳弯回到锚环，四只鞋踩实刃面，薇斯纳空出的右掌与锚尖留有间隔。白手套朝下平压，四长指与拇指分开。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S40-00d.png",
+          "pose": "两人左手持竿，达妮卡右手扣住水中绷紧的索。"
+        },
+        {
+          "frame": 40,
+          "file": "inputs/keys/v003/S40-40c.png",
+          "pose": "横锚出水，双膝压低，薇斯纳右手朝下压风。",
+          "phase": "contact",
+          "contact": "四只鞋落在横刃上，右拳仍扣索，索弯回到锚环。"
+        }
+      ]
+    },
+    {
+      "id": "S41",
+      "key_review": "冰蓝锚刃横承四只鞋，一上一下两根竿引向画右浪坡。达妮卡近侧右手扣索，索弯回到锚环，远侧左手仍握蓝竿。薇斯纳右手向后掠水。已去掉达妮卡发间误画的尖耳。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S41-00c.png",
+          "pose": "两人并蹲在横锚上，竿梢指向陡浪，锚尖还没上坡。"
+        }
+      ]
+    },
+    {
+      "id": "S42",
+      "key_review": "两人都用自己的左手握竿。达妮卡右臂在画心侧，黑底红钉右腕下四指由上扣住弯索，红腕带左手握蓝结竿柄。两根竿都避开了脸。展翼喊话时，手和索的前后关系保留，达妮卡抬眼看向右上。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S42-00.png",
+          "pose": "两人俯身冲上浪尖，薇斯纳收翼，达妮卡右拳握索。"
+        },
+        {
+          "frame": 24,
+          "file": "inputs/keys/v003/S42-24.png",
+          "pose": "薇斯纳挺身张翼喊话，两竿与右拳索弯仍在。"
+        }
+      ]
+    }
+  ],
+  "prompts": [
+    {
+      "file": "inputs/keys/v003/S26-00.png",
+      "refs": [
+        "inputs/art/v002/prop-tackle.png",
+        "inputs/art/v002/bg-lake.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Quiet location insert at 5 pm. 85mm close oblique down shot, entire image is calm lake surface only, cool teal reflecting a peach sunset stripe on the left and soft dark pine silhouettes on right. ONLY two separate small identical upright red-and-white fishing bobbers, just like image 1's two lower floats, spaced at 36% and 64% across, both about y=51%, small thin oval waterline and a delicate reflected red glint under each. They are motionless. A single slim brown pine needle floating horizontally in the upper middle gap at y=29%. No human, sky, horizon, fish, rods, hooks, net, fishing box, line nor numbers. A clean restful cel composition."
+    },
+    {
+      "file": "inputs/keys/v003/S27-00b.png",
+      "refs": [
+        "inputs/keys/v003/S27-00.png",
+        "inputs/art/v002/lead-warm3.png",
+        "inputs/art/v002/prop-tackle.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Carefully match reference 1's exact animation cel, shoulder pose, fingers and body direction. Make only a slight framing adjustment: WIDEN the camera about 20 percent so that the two rods in the immediate foreground rise to y=75% of canvas height and their wooden rest is clearly visible at y=80%, plus more deck at bottom. Keep the two characters' expressions and hands unchanged, looking the same direction, heads a little smaller. Keep the dark-haired woman's LEFT forearm rising diagonally from screen right across her own chest to her right shoulder, a red-edged black bracelet beneath a pleated white cuff. The other arm is tucked down, not touching anything, hand hidden. Warm peach sunset from screen left."
+    },
+    {
+      "file": "inputs/keys/v003/S28-00.png",
+      "refs": [
+        "inputs/keys/v003/S27-00.png",
+        "inputs/art/v002/lead-warm3.png",
+        "inputs/art/v002/lead-d3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Matching next cut from image 1. Tight eye-level 75mm singles closeup, ONLY the dark teal-haired woman from image 1, top of head naturally cropped, her eyes at 39% height with her face centered at x65%. Turn her head subtly toward SCREEN LEFT and LIFT her gaze to meet her seated friend's eyes off screen left, sleepy deadpan, lips just parted about to speak. Same exact hair, silver red crown, black collar and white ruffles. Exactly match reference 1 with the back of her black gloved LEFT hand crossing her own body and resting firmly on her right shoulder low in very CENTER of frame. Four black finger outlines curling naturally down over the shoulder on the LEFT of her face. Scarlet trimmed wristband, flared white pleated ruffle. No right hand. Leave a breathing space on frame left of soft peach-lit sunset reflected in blue lake and shore trees, golden outline around tips of her dark hair, seatback at edge. No rods, other people, goggles or blankets."
+    },
+    {
+      "file": "inputs/keys/v003/S29-00.png",
+      "refs": [
+        "inputs/keys/v003/S27-00.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/lead-warm3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Matched reverse shot to image 1. Tight eye-level 75mm single closeup of ONLY the golden blonde adult elf at LEFT of image 1. Face centered at x=36%, clear large green eyes in focus at y=42% looking SCREEN RIGHT, brows raised in a half-formed thought, lips parted, done yawning. Top hair and chest naturally cropped. Hands lowered and OUT of shot; NO gloves. Same large mint hair ribbon, diamond teal forehead ornament, delicate gold braid, long pointed ear, eyes turned toward her off-screen friend at screen right, warm rim light glints through golden curls at screen left. Keep the right half breathable distant soft lake, sunset-lit green trees and village as in image 1. No rods, other people, goggles or blankets."
+    },
+    {
+      "file": "inputs/keys/v003/S30-00.png",
+      "refs": [
+        "inputs/art/v002/bg-shops.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-net.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. 28mm wide view, compose exactly the town as image 1 but in late afternoon sunlight from the left with long shadows. Two small full-body adults split up walking away from camera in opposite directions at same distance, seen in back three-quarter view. Keep the entire central street empty, lake visible behind. On left third blonde long corkscrew ponytail elf and four narrow translucent pink wings, facing LEFT poised to step toward short turquoise shop curtain. Pink bow on her anatomical right hip, a small round net hanging off anatomical LEFT hip from short strap. On right third dark teal long low fish-tailed ponytail maid with fan-frilled white hairband and long split dark coat over white stockings and black heels, facing RIGHT poised to enter the longer red curtain. See both shop curtains, wooden fish signs and untouched ground shadows. Hands relaxed at sides in white or black gloves respectively, natural slight bend, nothing in either hand. No fishing gear except small belt net. No fish for sale yet, no goggles, no other people. Keep each figure small, heads at y=23% feet at y=78%."
+    },
+    {
+      "file": "inputs/keys/v003/S31-00.png",
+      "refs": [
+        "inputs/art/v002/prop-catch.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/bg-shops.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. One deliberate cinematic split-screen match cut. Adjacent shop counters at exactly same height separated by ONLY a single narrow vertical split at dead center, no other grid. Tight level detail of TWO almost identical silver trout-like bass as in reference 1 with exactly three blue-grey flank spots, one full fish filling each side, lying horizontally on two wooden counters in sunset, bellies still touching wood at 65% height. Their noses face inward toward the center divider, their tails point to opposite outer edges with one small rectangular blank pale golden paper price sticker adhered to each tail FIN. LEFT panel: a white fully gloved hand with gold cuff and mint sleeve from top of frame grips left fish lightly over its back, keeping fins free. RIGHT panel: the dark-haired maid's own RIGHT black glove takes a natural mirrored grip over the right fish from ABOVE. Her black patterned forearm enters vertically FROM THE TOP, white ruffle just above a BLACK wristband with small red round studs, not a solid red band; dorsal back of her glove facing camera, four distinct curled fingertips hang over the near side of fish, index on viewer's right, pinky on viewer's left, thumb hidden behind fish. No faces. Two single, correctly connected arms and two hands total; no other fish. Match shop colors with soft defocused turquoise behind left, red behind right, sunset rim from screen left."
+    },
+    {
+      "file": "inputs/keys/v003/S32-00b.png",
+      "refs": [
+        "inputs/keys/v003/S32-00.png",
+        "inputs/keys/v003/S31-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Reference 1 is a finished key cel. Make an extremely small continuity paint correction to reference 1 ONLY. Do not change composition or lighting, poses, goggles, costumes, gloves, fish or lines. Change only the maid's black wristband just below the palm that supports the right-hand fish, at 67% width and 80% height. Repaint the little silver diamond-shaped studs as ROUND RED studs on the BLACK band exactly like the black right wrist reference in image 2. All else unchanged, one single underwater shot, no split."
+    },
+    {
+      "file": "inputs/keys/v003/S33-00.png",
+      "refs": [
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/prop-catch.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/bg-lake.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. 85mm tight underwater detail shot looking diagonally DOWN from above a blonde shoulder. A young adult elf's smiling shut eye in round underwater goggles and blurred golden locks barely enter from far LEFT EDGE (like top left in ref 1). One silver tail fin slips into the image along top edge. In sharp focus in the middle right, the maid's ANATOMICAL LEFT HAND, in snug black glove, its palm facing UP toward camera, fingers gently extended leftwards, wrist entering from screen RIGHT, exactly FOUR visible relaxed fingers pointing LEFT and the ONE opposable thumb along the LOWER near edge pointing down-left. Scarlet red band around the wrist, white pleated cuff, dark patterned sleeve. On the center of her palm lie exactly TWO small loose rectangular pale yellow paper price stickers, offset 25 percent so BOTH papers can be counted easily. Stacked flat, no writing. On bottom-left just the tips of white-gloved fingers reach in toward the tail but do not touch the palm. A final round bubble rises by the lens. Turquoise lake water and soft upper-left filtered sun, no horizon. No other hand, no full fish, no labels, no coins, no visible maid's face."
+    },
+    {
+      "file": "inputs/keys/v003/S34-00.png",
+      "refs": [
+        "inputs/keys/v003/S32-00.png",
+        "inputs/keys/v003/S33-00.png",
+        "inputs/keys/v003/S31-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. 65mm eye-level insert underwater, push in to JUST the two fish, hook and gloves from image 1. NO faces. Keep the two fish the same size, hanging side by side in upper half. Blue knot and line in left bass lip exactly as image 1; gold line from top center ending in EMPTY golden hook with an unmistakable strip of blue water between this hook and the right fish's mouth. Overlapping turquoise sunflecks, slate gravel and grass softly defocused. From screen RIGHT enter EXACTLY two black gloves on SEPARATE arms, each with a white frill. Upper black RIGHT palm supports the right fish from beneath like image 1, fingers pointing left and grouped, thumb hidden behind fish, black wristband with ROUND RED studs like image 3. Below the fish comes her other open LEFT palm in a red band, foreshortened and angled towards camera like image 2, holding exactly TWO loose pale yellow rectangular stickers centered at y=72%. Left thumb on lower near edge. Keep a clean gap between hands, two price slips on lower palm only. No other stickers. Just two white gloved fingertip ends at left edge. Fill screen with fish and hands, all important details between 24% and 79% height. No panels or split screen."
+    },
+    {
+      "file": "inputs/keys/v003/S34-27.png",
+      "refs": [
+        "inputs/keys/v003/S34-00.png",
+        "inputs/keys/v003/S35-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Same camera as image 1, a later animation keyframe. Keep both fish the same scale, but now the right bass has just been lifted onto the gold hook and the gold hook sits in its upper lip. The blue left and gold right fishing lines now both hang taut barely apart at the center, each attached to its own fish, no other hooks. Stage the two fish at mid-height. There are two different black gloves, each from a different height from the right edge. The existing black RIGHT hand with black bracelet and red studs stays almost touching the underside of the right fish but begins to LOWER; a narrow blue strip of water now visible between the silver belly and the supporting palm just as the thread takes the load. The second black glove, LEFT hand with a red wristband, now enters from UPPER RIGHT and gently pinches the taut GOLD line between the pads of thumb and index finger just above the gold knot. Fingers anatomically sound, three others curled. The two stickers have been put away. Blonde's white hand has left the frame. No stickers, faces or other hands."
+    },
+    {
+      "file": "inputs/keys/v003/S35-00.png",
+      "refs": [
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/prop-catch.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/bg-lake.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. 50mm level two shot, from the waist up underwater, dappled teal lake water with soft upper-left sunlight and a few bubbles, slate rock ledge visible low. The blonde elf at left looks proudly at her friend, dark teal maid at right looks back, both wear their single pair of goggles OVER eyes as in top row image 1. Between the two women hang EXACTLY TWO equal small horizontal silver bass with three dark dots on each side, left one facing right, right one facing left, noses close but distinct. Two vertical fishing lines from above, left BLUE knot at left fish lip and right GOLD knot at right fish lip; both fish now hang freely. No stickers. Blonde's WHITE RIGHT glove is a closed fist, thumb still folded onto the curl, at her own chest on screen left. Maid's black gloved RIGHT hand just drawing back in front of her near shoulder from the right fish, fingers gently curling into a half closed fist, anatomically connected to the arm at picture center side of her body. BLACK wristband with red studs, white frill. Other hands low, out of picture. Keep both fists apart below faces, fish clear between."
+    },
+    {
+      "file": "inputs/keys/v003/S35-15b.png",
+      "refs": [
+        "inputs/keys/v003/S35-15.png",
+        "inputs/keys/v003/S35-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Precise small anatomical paint correction only to the black gloved hand in reference 1. Match reference 1 exactly including composition, clothes, single scene, eye lines, the two fish and the existing white-gloved thumbs-up. At the center-right, the dark-haired woman's black glove is her RIGHT hand, thus when her index points left and the other fingers curl up underneath, show the PALM side facing the viewer. Keep the black index pointing left, same position and contact on white thumb. Draw her black THUMB folded comfortably ACROSS her curled middle and ring fingers on the side facing us. Three curled fingers under the straight index, one thumb over them. Exactly five digits. Do NOT show back of the black hand. Keep black wristband and red studs. No other change."
+    },
+    {
+      "file": "inputs/keys/v003/S35-28b.png",
+      "refs": [
+        "inputs/keys/v003/S35-15.png",
+        "inputs/keys/v003/S35-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Same continuous underwater take as reference 1 a half-second later. Same two women in their diving goggles, the two small fish high between them. Both faces now looking DOWN with sudden concern. Blonde white glove now closed fist close to her own chest. Maid's RIGHT hand in black glove now points diagonally DOWN and left toward lake bottom, just above slate rock. Very specific RIGHT hand anatomy. Wrist at x=62% y=52% with black bracelet and red studs. Index fingertip at x=48% y=67%, pointing DOWN LEFT. PALM facing the viewer with her THUMB visibly folded across her other three curled fingers, all visible just to the RIGHT of her straight pointing index. Exactly 5 digits and no extra hands. Entire black hand held high enough at chest height, broad open space below it. No text or inset."
+    },
+    {
+      "file": "inputs/keys/v003/S36-00.png",
+      "refs": [
+        "inputs/art/v002/prop-creatures.png",
+        "inputs/art/v002/bg-lake.png",
+        "inputs/art/v002/prop-catch.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. A suspenseful 100mm underwater macro. Top left light filtered through a clear turquoise lake. Close enough that a huge slate-black fish's stonelike layered scales look like a rocky ledge and fill the full frame. A single curved narrow dark CLOSED eyelid seam through center, EXACTLY like image 1 lower left closeup of the almost-closed eye but fully shut with absolutely NO visible iris or eyeball. Two little FISH-SHAPED SOFT DARK SHADOWS fall side by side across the eyelid from above, silhouettes only, no actual little fish in frame. A very few slender blades of aquatic grass standing upright at bottom corners. No humans, no open eye, no dogs or foxes, no labels. Economical clean forms, blue-purple scale edges with a few flecks of surface light."
+    },
+    {
+      "file": "inputs/keys/v003/S36-19.png",
+      "refs": [
+        "inputs/keys/v003/S36-00.png",
+        "inputs/art/v002/prop-creatures.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Held camera on the EXACT closeup in image 1. KEYFRAME B. Preserve the two shadow silhouettes of the little fish along the top and the scale pattern. The previously closed seam parts to reveal ONE open wet glowing amber fish eye with distinct round black pupil tracking UP towards the two tiny fish shadows above, as in ref 2 middle right eye detail. It is embedded between the very same slate scales, the eyelids now pulled apart at the center, round visible eyeball about 40% of frame height. Water grass at both lower corners now bent over toward the left in the sudden current. Same blue-green water, sun from upper left. No other creatures or actual fish silhouettes outside the two shadows."
+    },
+    {
+      "file": "inputs/keys/v003/S37-00e.png",
+      "refs": [
+        "inputs/keys/v003/S37-00d.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/keys/v003/S33-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Make two small continuity fixes to reference 1. Keep the camera, staging, costumes, postures, fish, goggles, water light, positions and everyone's faces IDENTICAL. First fix: the arm holding the blonde around the waist is the dark-haired woman's LEFT arm, so the bracelet at x69% y44% needs to be SCARLET RED like image 3, replacing the black studded one there. Show a little of the black glove coming out of the red cuff over the blonde's thin belt, not a disconnected frill. Second fix: the dark-haired woman's right hand trailing at far right edge of reference 1 has a black wristband with red studs. Keep that band, but correct that relaxed hand. Show the BACK of the woman's RIGHT black glove. Precisely four closed-together fingers pointing diagonally down right, pinky shortest on screen LEFT, one short THUMB along the UPPER SCREEN RIGHT edge, no extra fingers. Do not alter anything else."
+    },
+    {
+      "file": "inputs/keys/v003/S37-21.png",
+      "refs": [
+        "inputs/keys/v003/S37-00d.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/keys/v003/S33-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Critical later keyframe of the fantasy underwater escape in image 1, exactly same composition. Now giant slate-black fish's snout lifts toward the surface. Its mouth is WIDE OPEN, taking in the two small silver fish. The two small fish are already INSIDE, only little tails visible, both taut blue and gold fishing lines sweep into the great mouth. Bubbles, plants and water pulled inward. Simultaneously the two adult companions dart upward diagonally to upper right, now a little farther from the giant. Teal-haired maid from BEHIND like image 1, her own LEFT forearm firmly encircling the blonde's waist, with RED band and black glove visible against blonde's waist, same as image 4 wrist color. Her spare right arm out of frame on right. Blonde unfolds translucent pale pink wings widely, little hand net still at belt. Both keep goggles OVER eyes, bodies well clear of the mouth. Their feet kick downward away from the light. Human faces around 24% height. The fish's eye remains in left half and girls in right half. No extra fish, no gore."
+    },
+    {
+      "file": "inputs/keys/v003/S38-00.png",
+      "refs": [
+        "inputs/art/v002/prop-tackle.png",
+        "inputs/art/v002/bg-pier.png",
+        "inputs/art/v002/bg-lake.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Urgent low angle 32mm shot from deck planks looking outward toward the mountain lake at peach-gold sunset as in lower background of references 2 and 3. Strictly two strongly bowed taut navy fishing rods on deck angled in perspective from BOTH bottom corners pointing toward the center lake. Left rod has small yellow-gold silk tassel on cork butt, right rod small royal blue tassel. Each rod has a silver round reel, gold fittings, its small silver fishing bell hanging at the far curved tip. Both tips and two metallic bells distinct against bright rippling water in middle of frame, left bell x40% y46%, right bell x63% y46%. Two fine lines angle down from the tips toward a single rising patch of agitated white water in middle distance, warm left light catching its crest. Front deck in bottom fifth only. No people yet. No goggles, hooks, nets, fish or other items."
+    },
+    {
+      "file": "inputs/keys/v003/S38-32.png",
+      "refs": [
+        "inputs/keys/v003/S38-00.png",
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-net.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Continue image 1 with LOCKED CAMERA and identical sunset horizon, two bent rods and bells, dock and unheld cork grips. Through the middle patch of whitewater, the two costumed adult female companions BURST out of a fan of spray in the space above and BETWEEN the two fishing rods, flying toward the camera together. Blonde on left with open translucent pink insect wings, dark teal maid on right. Water pouring off them. Both pairs of goggles have JUST flipped to foreheads as on BOTTOM row of image 2, both faces exposed, intense expressions; heads at about y=28% and eyes at y=36%, looking downward toward their respective rod grips. Their torsos and upper thighs above the water, lower bodies hidden in the fan of spray. Both their arms braced low, hands just obscured by the slashing white spray, two people separating as they fly out, neither touching rods yet. Upper left sunlight. No fish, no boat, no rope. No other image panels."
+    },
+    {
+      "file": "inputs/keys/v003/S39-00c.png",
+      "refs": [
+        "inputs/keys/v003/S39-00b.png",
+        "inputs/art/v002/prop-tackle.png",
+        "inputs/keys/v003/S42-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Technical correction of image 1. KEEP exact character poses, perspective, costumes, sunset and faces in reference 1. SLIDE THE TWO FISHING RODS TO THE RIGHT ALONG THE DECK, towards the water, so that their beige cork grips come to rest just UNDER the reaching hands. Far gold cork butt grip center x=35% y=73% immediately below white fingertips. Near blue cork butt grip center x=80% y=79% immediately below black fingertips. Reels to the right of both cork grips, rods flexed off screen RIGHT. Lift angle of the planks a little to fit under grips at this height. Keep small air gap beneath BOTH reaching hands, not touching yet. Both are left hands, back of each glove visible, four long fingers and thumb to screen left, anatomically connected to wrist. Reaching maid's wristband red. Add black wristband and red studs to her trailing RIGHT arm at the image center-left, same as ref 3. Make no other changes."
+    },
+    {
+      "file": "inputs/keys/v003/S39-29b.png",
+      "refs": [
+        "inputs/keys/v003/S39-29.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-net.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Isolated anatomy fix for the black-haired woman's legs in image 1. Preserve composition, both faces, rods and ALL hand poses from image 1 exactly, especially her RIGHT hand with the five fingers spread down against the spray and thumb on screen RIGHT. The dark-haired maid needs TWO fully visible shoe tips, just as the blonde's two legs are visible. Add her shorter near shin from the existing bent knee diagonally down and left, BEHIND the lace forearm but IN FRONT of the far leg, with matching white stocking and her second black high heeled pump trailing the water at x=46% y=80% to the LEFT of the reaching glove and clearly to the RIGHT of her existing shoe. Keep the straight far leg visible ending at the existing pump x=36%, y=74%. Anatomical single knee to each ankle, one nearer bent, one further extended. Exactly TWO shins and TWO shoes for the maid. Keep everything else unchanged."
+    },
+    {
+      "file": "inputs/keys/v003/S40-00d.png",
+      "refs": [
+        "inputs/keys/v003/S40-00c.png",
+        "inputs/keys/v003/S40-40c.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Make ONLY one tiny finger-count continuity edit on image 1. At x7%, y70%, the blonde elf's trailing RIGHT white glove, its back visible, palm facing the water, has a hidden little finger. Make all FOUR fingers pointing to screen LEFT clearly visible, slender and separated slightly like the same white hand in image 2. Little finger on TOP, ring finger below it, then middle finger, index finger, and the single thumb sticking downward on the LOWER side of this hand. Exactly five digits in the white glove. DO NOT CHANGE the dark-haired maid or the strong black right hand gripping the rope or any existing gear, faces, bodies or poses in image 1. Keep the lake surface exactly as it appears in image 1, no visible anchor yet."
+    },
+    {
+      "file": "inputs/keys/v003/S40-40c.png",
+      "refs": [
+        "inputs/keys/v003/S40-40b.png",
+        "inputs/keys/v003/S41-00c.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. An extremely small continuity correction to image 1 ONLY. Lift the blonde's empty white glove and forearm about ONE hand-width UP so there is a clear strip of pink open sky between this white glove and the left point of the anchor. That hand is casting wind and cannot be touching the blade. Exactly match its pose in image 2 with fingers pointing left and back of glove up. Rest of image 1 is finished. Do not move anyone else, the rope, the anchors, the fishing rods, feet or the horizon; retain original colors."
+    },
+    {
+      "file": "inputs/keys/v003/S41-00c.png",
+      "refs": [
+        "inputs/keys/v003/S41-00b.png",
+        "inputs/art/v002/lead-d3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. ONE TINY COSTUME CONTINUITY FIX only. The dark-haired maid at center in image 1 is human. REMOVE the pointed elf ear sticking out of the DARK TEAL HAIR at center, x55% y42%, paint the space with swept-back dark teal hair covering her ear, like the side view reference 2. Do not change a single other part of image 1. The golden blonde on the LEFT MUST KEEP HER OWN POINTED EAR. Keep the four hand poses, two fishing rods, entire giant ice-blue anchor blade supporting both companions, rope, distant peaks, steep wave, and same clear composition."
+    },
+    {
+      "file": "inputs/keys/v003/S42-00.png",
+      "refs": [
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/keys/v002/S50-00d.png",
+        "inputs/art/v002/bg-lake.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. 40mm dramatic low angle front WAIST UP action two-shot, from slightly below two adult women in a crouch at the crest of a lake wave. Bright open sky with peach sunset clouds behind and a few droplets of water. Blonde on left, teal maid on right, leaning forward looking ahead with determined faces at y=36%, hair and clothes swept back, wet goggles sitting on FOREHEADS as in BOTTOM row of image 1. Blonde's four pale pink wings folded back. Hand continuity like reference 4. EXACTLY TWO cork grips, each grasped by that woman's LEFT hand. On left the blonde uses her LEFT white glove at picture center-left gripping the gold tassel rod tilted up to the space between the faces; her empty RIGHT arm spread behind her. On right the maid uses her own LEFT black glove with RED wristband at far screen right holding a blue tassel rod diagonally outward to upper right. The maid's RIGHT black fist with BLACK band and RED studs low at center, clearly connected to HER right shoulder (screen LEFT of her torso), holds a loose loop of thick dark navy rope, like lower hand in image 4. No crossing arms. Keep all three grips clearly visible around y=65%. No rod crosses a face. No boat, shore, dock, extra arms or add-ons. Warm rim light from screen left."
+    },
+    {
+      "file": "inputs/keys/v003/S42-24.png",
+      "refs": [
+        "inputs/keys/v003/S42-00.png",
+        "inputs/art/v002/lead-dive3.png",
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/lead-d3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Later pose of the same action shot, continue image 1. Keep every single hand exactly assigned and oriented like image 1: BOTH LEFT hands still grip the same two cork handles. The maid's black RIGHT fist holds the same loop of rope at the center of the lower image y=73%. Both goggles still pushed UP to wet foreheads. Main change: blonde on screen left straightens up, opens her mouth wide in an excited delighted shout, spreads her four pink wings widely to catch wind, arms in the same positions, hair and bow billowing more. Dark-haired maid on right now raises her chin and eyes, looking up and right, sensing danger, a subtle narrow band of shadow just falls across her forehead. Keep top clear, faces in central 60% of height, bright gold lake clouds and scattered spray, pull the lens slightly wider if needed. No extra props or figures."
+    }
+  ],
+  "wrists": {
+    "S30-00.png": [
+      78.3,
+      58.5
+    ],
+    "S31-00.png": [
+      71.2,
+      49
+    ],
+    "S32-00b.png": [
+      60.6,
+      73
+    ],
+    "S34-00.png": [
+      70,
+      44
+    ],
+    "S34-27.png": [
+      70,
+      67
+    ],
+    "S35-00.png": [
+      62,
+      61
+    ],
+    "S35-15b.png": [
+      54,
+      57
+    ],
+    "S35-28b.png": [
+      54.5,
+      64
+    ],
+    "S37-00e.png": [
+      97,
+      58.5
+    ],
+    "S39-00c.png": [
+      36.7,
+      29.2
+    ],
+    "S39-29b.png": [
+      53.8,
+      79
+    ],
+    "S40-00d.png": [
+      52,
+      68
+    ],
+    "S40-40c.png": [
+      57.5,
+      52
+    ],
+    "S41-00c.png": [
+      44.5,
+      67.7
+    ],
+    "S42-00.png": [
+      59.5,
+      78.5
+    ],
+    "S42-24.png": [
+      61.6,
+      78
+    ]
+  }
+}

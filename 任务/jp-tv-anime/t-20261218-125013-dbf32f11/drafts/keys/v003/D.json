@@ -1,0 +1,588 @@
+{
+  "shots": [
+    {
+      "id": "S63",
+      "key_review": "水滴在画宽约三分之一处，接流苏丝尖。湿痕与水珠清楚，后景白手从左、黑手从右伸向乱线，两侧指尖都留在宽幅内。此处有意虚焦，黑手按下镜承接为右手，指序需在移焦时再核。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S63-00b.png",
+          "pose": "浅褐毯角悬着水珠，右侧小灯亮着，双手还没拉紧线。"
+        }
+      ]
+    },
+    {
+      "id": "S64",
+      "key_review": "已经拉开构图，桌面线团和两只手均在宽幅内。达妮卡的黑腕带在她身前靠画面中央，右掌朝镜，画右拇指与食指合圈，另三指在画左侧弯收。白手捏线，没抢走分线动作。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S64-00c.png",
+          "pose": "两人各裹一条毯子低头靠拢，达妮卡右手从线团挑起一环。"
+        }
+      ]
+    },
+    {
+      "id": "S65",
+      "key_review": "黑手套亮出掌纹，拇指根在画右、拇指向左横压收起的两指。食、中指竖起，各挂一线环，白手保留线头。右下仅露铁盒暗面。试拍时留意两圈分开，食指别和线一起变形。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S65-00b.png",
+          "pose": "白手尚未松线，黑色右手的食指、中指各挑一圈，准备开口讨盒。"
+        }
+      ]
+    },
+    {
+      "id": "S66",
+      "key_review": "木纹斜光位置一致。起始只有两指抵住短边，背面封条只见小段。第28格盒转正，白手从左托底，拇指停在纸条左边，跨过盖缝的封条完整。此后还有26格可停。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S66-00.png",
+          "pose": "一只铁盒侧对灯光，白手套刚抵住左角。"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v003/S66-28.png",
+          "pose": "铁盒转正，白手套拇指摸到横跨盖缝的封条。",
+          "phase": "contact",
+          "contact": "拇指压纸边，四指承托盒底，不抬盖。"
+        }
+      ]
+    },
+    {
+      "id": "S67",
+      "key_review": "瞳孔朝画左湿金发。回看宽幅，达妮卡黑手套四指朝下并拢，手背对镜，小指在画左，拇指分在画右，腕口黑底红钉，指尖在画内。下个动作需旋前臂翻掌，避免只把拇指换边。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S67-00c.png",
+          "pose": "达妮卡虚搭右手，抬眼等薇斯纳回应。"
+        }
+      ]
+    },
+    {
+      "id": "S68",
+      "key_review": "起始右侧单盒朝光，左侧只有鼓起的毯边。第38格两盒都能读到完整封条，左盒有轻微偏角，留出26格对照。试拍固定右盒，防止第二盒挤入时带着它缩放。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S68-00.png",
+          "pose": "右边一盒封条朝前，左边留空。"
+        },
+        {
+          "frame": 38,
+          "file": "inputs/keys/v003/S68-38.png",
+          "pose": "毯边退开，第二盒歪斜着停在第一盒左侧。"
+        }
+      ]
+    },
+    {
+      "id": "S69",
+      "key_review": "已按第14镜右手点物的姿势重画。黑底红钉腕下手背朝前，收起的三指在画左，下点的食指在其右，拇指贴右侧。指尖落在歪盒右角，两条封纸可见，薇斯纳嘴已埋进毯子。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S69-00b.png",
+          "pose": "达妮卡右食指刚触到左盒一角，尚未推齐。",
+          "phase": "contact",
+          "contact": "食指落在盒盖右角，推动时保持指腹接触，不能穿进金属。"
+        }
+      ]
+    },
+    {
+      "id": "S70",
+      "key_review": "起势金发靠画左，达妮卡右肩略低。第35格金发和薄荷绿结被前面的深青发挡住，左椅空出。第71格金发靠向画右，达妮卡偏头接住。已按同机位校正后两张空椅的布靠背、灯和封盒落点，双手均在毯下。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S70-00.png",
+          "pose": "薇斯纳在画左笑着靠住达妮卡右肩。",
+          "phase": "contact",
+          "contact": "脸颊压住右肩毯褶。"
+        },
+        {
+          "frame": 35,
+          "file": "inputs/keys/v003/S70-35b.png",
+          "pose": "薇斯纳背向镜头从达妮卡身后绕过，左椅露出来。"
+        },
+        {
+          "frame": 71,
+          "file": "inputs/keys/v003/S70-71b.png",
+          "pose": "薇斯纳从画右轻靠达妮卡左肩，达妮卡转眼。",
+          "phase": "contact",
+          "contact": "靠点换到画右左肩，两条毯子的包边仍然分开。"
+        }
+      ]
+    },
+    {
+      "id": "S71",
+      "key_review": "水面只有椅背倒影和池底亮纹，镜内不添鱼和日期字。第53格上摇后两人的头与鞋都在裁幅中，薇斯纳从左指向池底。达妮卡白袜黑浅口高跟，红腕左手抓蓝结竿，黑腕右手垂在裙边。抬镜中别把椅子倒影当成第三把椅子。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S71-00.png",
+          "pose": "清澈水面只见两张折椅的倒影，浅色石缝透在下方。"
+        },
+        {
+          "frame": 53,
+          "file": "inputs/keys/v003/S71-53c.png",
+          "pose": "薇斯纳回望，达妮卡看向下方，树篱和两把折椅都在身后。"
+        }
+      ]
+    },
+    {
+      "id": "S72",
+      "key_review": "后方是整幅月桂绿墙，接上镜池边反打。画右红腕左手从线轮下方包住软木柄，拇指与四指相对，竿尾垂蓝结。画中偏右的黑腕是达妮卡右手，空手自然下垂，宽幅会截掉部分指尖。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S72-00b.png",
+          "pose": "薇斯纳在左回望，达妮卡红腕左手举起蓝结竿。"
+        }
+      ]
+    },
+    {
+      "id": "S73",
+      "key_review": "两张均裁在前臂，左侧深袖从远近两处托稳桶，右侧留出拦截动作。第19格两只白窄袖裸手分开压边，拇指各依握向，手腕没交叉。两枚黄纸签仍各贴一尾，桶沿不挡签。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S73-00.png",
+          "pose": "卫兵用两手稳住木桶，两道银尾朝上。"
+        },
+        {
+          "frame": 19,
+          "file": "inputs/keys/v003/S73-19.png",
+          "pose": "女仆双手从画右按住桶沿。",
+          "phase": "contact",
+          "contact": "两只裸手分别压住右侧前后两处桶沿，两只深袖手从左侧反向支撑。"
+        }
+      ]
+    },
+    {
+      "id": "S74",
+      "key_review": "达妮卡从自己的右肩伸出暗纹袖，白褶和黑底红钉腕相连，指尖越过画左椅背上沿，掌心被靠框遮住。第23格左椅原位已净空，黑腕右手和红腕左手都落回膝头。试拍核对抽椅离手的瞬间，别让指尖黏住靠框。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S74-00.png",
+          "pose": "左侧衣摆尚未落座，达妮卡黑腕右手扣住左椅靠框。",
+          "phase": "contact",
+          "contact": "指弯压在椅背上沿，受力点紧邻靠框右柱。"
+        },
+        {
+          "frame": 23,
+          "file": "inputs/keys/v003/S74-23b.png",
+          "pose": "空椅已滑到达妮卡膝前，右手收回膝头，薇斯纳仍在下坐。"
+        }
+      ]
+    },
+    {
+      "id": "S75",
+      "key_review": "已把空椅调转朝向达妮卡，左边不留任何支撑。薇斯纳双靴和地面投影有间隙，两膝未交叠，翼已抬起。达妮卡黑底红钉右腕在远侧、红带左腕在近侧，两只黑手套并落膝头。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S75-00b.png",
+          "pose": "薇斯纳悬坐，达妮卡看着两人之间的空椅面。"
+        }
+      ]
+    },
+    {
+      "id": "S76",
+      "key_review": "拉开构图后两只黑鞋都能看清着地。右手黑腕在后，左手红腕在前，手指顺膝面下垂。第44格两只鞋后帮已落座，布面受压下凹。下摇过程先后搁脚和景别变化留给试拍核对。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S76-00b.png",
+          "pose": "达妮卡垂眼看空椅，黑鞋仍在铺石上。"
+        },
+        {
+          "frame": 44,
+          "file": "inputs/keys/v003/S76-44.png",
+          "pose": "两只黑鞋挨次上椅，第二只已放实。",
+          "phase": "contact",
+          "contact": "着力在鞋的后帮，红色细跟向左，鞋尖朝上，布边在两脚下方下沉。"
+        }
+      ]
+    },
+    {
+      "id": "S77",
+      "key_review": "喷泉居中，薇斯纳翘起一膝，悬着的靴底和投影间有亮地。右侧两椅都落地，白袜两腿微屈，黑鞋后帮同落前椅，鞋尖分开朝上。达妮卡双手黑手套搭放膝上，右手在远侧有遮挡。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S77-00c.png",
+          "pose": "薇斯纳空中翘腿，达妮卡靠椅，第二把椅子托脚。"
+        }
+      ]
+    },
+    {
+      "id": "S78",
+      "key_review": "薇斯纳朝右，绿眼斜看对手，嘴角绷住并带一颗汗珠。粉翼分层露在金发后，白手套环抱，画幅下沿见交叠的膝。试拍保住肩后翼根，发丝不与翼缘黏在一起。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S78-00.png",
+          "pose": "翅膀抬高，薇斯纳坐姿悬空勉强微笑。"
+        }
+      ]
+    },
+    {
+      "id": "S79",
+      "key_review": "深青发和两鬓小白饰可见，双眼看向画左。画面左下虚入两只黑鞋尖，下方水面有亮斑，接上镜的视线，未给画外手添动作。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S79-00.png",
+          "pose": "达妮卡倚着椅背，嘴角平直，眼神投向画左。"
+        }
+      ]
+    },
+    {
+      "id": "S80",
+      "key_review": "左侧深色制服袖扶桶，右侧裸指接近近尾签角，拇指与食指尚未夹拢。两尾两签可分辨，远侧小签未被前尾遮完。没有露配角脸。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S80-00.png",
+          "pose": "女仆指尖刚到近侧纸签的右上角，纸仍平贴。"
+        }
+      ]
+    },
+    {
+      "id": "S81",
+      "key_review": "侧光勾出拇指指甲和纸角暗面，另一根食指从后上方夹住。薄纸只绷起右上角，左下水滴在宽画幅下缘仍见，位置可接下镜。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S81-00.png",
+          "pose": "拇指、食指捏紧纸角的小三角。",
+          "phase": "contact",
+          "contact": "上层纸角夹在两指间，纸主体仍贴紧银蓝尾鳍。"
+        }
+      ]
+    },
+    {
+      "id": "S82",
+      "key_review": "沿前镜的右上斜角揭起，原来纸面左半还在，断口有白色湿纤维牵着，指尖未松。画外喊声不切回人物。硬切黑场由后期执行，原画不提前烧黑或写字。",
+      "keys_ok": true,
+      "keys": [
+        {
+          "frame": 0,
+          "file": "inputs/keys/v003/S82-00.png",
+          "pose": "半张黄签悬起，另一半仍粘在鱼尾上。",
+          "phase": "contact",
+          "contact": "两指夹住翘起处，裂口中段连着纸丝，停住不撕断。"
+        }
+      ]
+    }
+  ],
+  "prompts": [
+    {
+      "file": "inputs/keys/v003/S63-00b.png",
+      "refs": [
+        "inputs/keys/v003/S63-00.png",
+        "inputs/keys/v003/S64-00c.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Polish image 1, keep camera, lighting, silhouette, droplet, focus and blurred background exactly the same. Small corrections only to the two OUT-OF-FOCUS glove cuffs and tangled fishing line low in frame: the white glove at left should be plain white with no red band; the black glove at right has the thin BLACK wristband with tiny RED studs and white fan cuff just as seen on the single black glove in image 2. Make the fine loose tangle of fishing line on the wood between the fingertips a little taller with a visible knot at 70% height. Two hands remain blurred and natural, behind the wet blanket. Preserve the water bead at left third in perfect sharp focus, the lamp and the sunset. NO faces at all."
+    },
+    {
+      "file": "inputs/keys/v003/S64-00c.png",
+      "refs": [
+        "inputs/keys/v003/S64-00b.png",
+        "inputs/keys/v003/S65-00b.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Surgical correction: keep EXACTLY picture 1 as it is except REDRAW the teal woman’s black-gloved RIGHT HAND above the tangle. Use the hand in picture 2 for orientation, with the PALM VISIBLE to viewer, upright wrist coming from BELOW at screen center. Her right thumb on SCREEN RIGHT of the hand and her right index finger directly beside it meet in a neat round O as they pinch up one single loop of fishing line. All three fingers on the screen LEFT side loosely curled toward her palm. Same white pleated cuff with a BLACK band with red dots. Keep hand small just above table. White glove still catching another end of line, tangle ON the table. Both heads and their poses, colors, composition, lamp, facial features, all unchanged. No boxes."
+    },
+    {
+      "file": "inputs/keys/v003/S65-00b.png",
+      "refs": [
+        "inputs/keys/v003/S64-00b.png",
+        "inputs/keys/v003/S66-00.png",
+        "inputs/art/v002/lead-warm3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Make a new table-height close two shot from near the blonde side based on picture 1. The blonde on screen LEFT still pinches an end of thin fishing line with her white glove, watching her friend’s hand with interest. The teal haired woman at right lifts her own anatomical RIGHT hand under her chin, to the LEFT of her own face, black glove with BLACK wrist band with small red studs and white fan cuff. The RIGHT PALM FACES THE CAMERA with her INDEX AND MIDDLE FINGERS RAISED UPRIGHT in a short V. Crucial anatomy: the ring and little fingers are curled on the SCREEN LEFT side of her hand, the THUMB lies across the palm from the viewer RIGHT side. A small loop of fishing line hangs over each upright finger, two loops altogether. Her left hand is completely hidden. The tangle of fishing line lies on the table beneath. Far right table corner a small silver metal box from image 2 in shadow just visible at height 70%, no visible seal on the side facing us. Same separate blankets, soft lamplight on faces, same night lake, no extra hands or objects. Keep empty wood planks as bottom 20%."
+    },
+    {
+      "file": "inputs/keys/v003/S66-00.png",
+      "refs": [
+        "inputs/art/v002/prop-dusk.png",
+        "inputs/art/v002/lead-warm3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Transform the bottom right metal tin from image 1 into one cinematic tabletop insert, 90mm macro, slight overhead, see the lid edge, at dusk by warm lamplight. A single small, shallow, smooth silver-gray metal tin with rounded rectangular corners and a close-fitting lid sits at 52% of frame on a wood grain tabletop. About 43 percent of full frame width. It is turned to shade the taped side: one narrow light cream paper adhesive strip affixed centrally across its closed lid seam on the far-facing side in shadow, only the top end of this tape visible. The lid stays closed. From left edge only two slim WHITE GLOVED fingertips barely touch the tin left corner. A diagonal pool of gold lamplight from just out of frame on right illuminates wood grain, blue-violet soft shadows. No other objects, no lettering or engraving. No faces or bodies. No black gloves."
+    },
+    {
+      "file": "inputs/keys/v003/S66-28.png",
+      "refs": [
+        "inputs/keys/v003/S66-00.png",
+        "inputs/keys/v003/S68-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Edit picture 1 to the NEXT pose, tabletop macro. The same SINGLE flat silver tin has rotated halfway around and now its front catches the golden light. The sealed side is turned toward viewer so you can see the entire unbroken flat narrow cream paper strip crossing the center of the lid seam as in image 2. A WHITE gloved hand enters from the lower LEFT, palm UP and four fingers tucked beneath left side of closed box with thumb gently resting just touching the LEFT edge of the paper seal, still showing the entire continuous strip, no obstruction. Thumb points RIGHT. Preserve picture 1 lens and scale, golden light and soft cool shadows. Do not open lid or peel seal. One box only. No blankets."
+    },
+    {
+      "file": "inputs/keys/v003/S67-00c.png",
+      "refs": [
+        "inputs/keys/v003/S67-00b.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Maintain exact image 1 pose, do NOT change finger geometry or expression. Recompose slightly wider to include her ENTIRE black gloved RIGHT hand with all four fingers hanging loosely straight down together and thumb on screen RIGHT visible against the blanket, back of hand facing camera. Pull camera back 25%. The tips of her fingers should be at 72% of image height, including plenty of tan blanket below, the entire white ruffled headdress with air above it. No other hand. Preserve the wet golden hair blurred at lower left, and teal woman looking left."
+    },
+    {
+      "file": "inputs/keys/v003/S68-00.png",
+      "refs": [
+        "inputs/keys/v003/S66-00.png",
+        "inputs/art/v002/prop-dusk.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Recompose shot of same dark wood tabletop. Wider 75mm slight overhead. A SINGLE tin identical to image 1 at the RIGHT of frame, at x=71%, y=54%, occupying 31 percent of picture width, its full frontal long side turned to face the camera and warm light, SHOW the intact blank cream paper seal vertically spanning the lid seam EXACTLY as drawn in image 2 lower right. No hand, no second tin visible yet. The whole left half of the table is empty oak surface, EXCEPT the edge of a soft beige blanket with tan border from image 2 which just enters along the left frame edge and bulges slightly. Soft warm gold lamplight from the right edge, cooler soft shadow. Preserve the silver tin shape, lid thickness, one strip, direction of light."
+    },
+    {
+      "file": "inputs/keys/v003/S68-38.png",
+      "refs": [
+        "inputs/keys/v003/S68-00.png",
+        "inputs/art/v002/prop-dusk.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Make a strict continuity edit of image 1. Lock framing, shadows, wood grain and right box. Slide the left blanket hem away until only a little fold remains at upper left. Now there is a SECOND tin immediately to the left of the original tin. Both tins identical in size, shape, color, lid and unbroken single cream seal, like in image 2, each entirely visible and separated by a very narrow gap. The new LEFT tin is just SLIGHTLY crooked relative to the right tin (rotated a few degrees), its nearest corner extending a little toward camera. No hands or faces. Both seals completely visible, unbroken, blank."
+    },
+    {
+      "file": "inputs/keys/v003/S69-00b.png",
+      "refs": [
+        "inputs/keys/v003/S64-00b.png",
+        "inputs/keys/v003/S68-38.png",
+        "inputs/keys/v002/S14-36b.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Transform image 1. Slightly closer shot looking a little down. The blonde on the left buries just her mouth in her tan blanket as if suppressing a laugh, eyes down, hands hidden. The woman on right looks down and raises ONE hand, her own RIGHT hand. Her RIGHT glove gesture must be an EXACT COPY OF THE BLACK GLOVE POINTING DOWN AT THE WOODEN NET HANDLE IN IMAGE 3, but here it is pointing STRAIGHT DOWN at the left silver tin. White pleated cuff, black wristband red studs. Wrist directly above the hand and forearm vertical. Back of hand towards viewer. From screen LEFT to RIGHT put little finger curled, ring finger curled, middle finger curled, then INDEX FINGER extended straight down ON THE RIGHT EDGE OF THE FIST just like the downward pointing glove in image 3. Thumb on screen right behind the index finger. Do not mirror this. The right hand of the dark-haired woman comes from the blanket near her inner shoulder. Replace the fishing line with two closed silver tins as shown in image 2 at x=43% and x=59% on table, y=67%. Index touches the crooked left tin. Keep small lantern to right, lake night, two tan blankets from image 1. No cup, no net, no other hands. Empty tabletop bottom 20%."
+    },
+    {
+      "file": "inputs/keys/v003/S70-00.png",
+      "refs": [
+        "inputs/keys/v003/S64-00b.png",
+        "inputs/keys/v003/S68-00.png",
+        "inputs/art/v002/lead-warm3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Next pose on same night pier with the identical two wrapped characters, light and table of image 1. A wider symmetrical 40mm eye-level two-shot. The teal haired woman is now precisely at the center seated. Her face half smiles and looks down-left. The blonde on screen LEFT with closed laughing eyes is leaning her forehead gently INTO the teal woman’s anatomical RIGHT shoulder (screen LEFT slope), compressing their SEPARATE tan blankets together at the point of contact. Keep teal-haired woman center x=51%. Important leave empty space at right of her for a later shot. The two women are smiling softly and huddled, all hands entirely under the blankets. REPLACE the tangle of fishing line on table with exactly TWO matching palm sized closed rectangular silver tins from image 2, lined up neatly in front of them, one narrow cream seal on each, both fully visible at y=69%. Lamp at right. Low wooden chair backs below shoulder height. Empty dark wood table foreground below y=78%."
+    },
+    {
+      "file": "inputs/keys/v003/S70-35b.png",
+      "refs": [
+        "inputs/keys/v003/S70-35.png",
+        "inputs/art/v002/prop-break.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Precise local correction to picture 1: change ONLY the back of the vacant chair at left to CREAM BEIGE CANVAS slung between two low wood side posts as in image 2. Remove vertical spindles. Keep the exact coordinates of everything in picture 1, the seated dark-haired woman, the blonde facing away from us walking behind, table, two sealed tins, lamp and setting. Do not alter the layout, do not zoom."
+    },
+    {
+      "file": "inputs/keys/v003/S70-71b.png",
+      "refs": [
+        "inputs/keys/v003/S70-35.png",
+        "inputs/keys/v003/S70-71.png",
+        "inputs/art/v002/prop-break.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Use image 1 for the LOCKED CAMERA stage. Keep table, boxes at x=39 and 50 percent, lit lantern x=68 percent, pier and sky EXACTLY where they are in picture 1. Replace the wood slats in the empty left chair ONLY with cream canvas like the chair in image 3. The two wrapped women now take the POSE of image 2: teal-haired woman still seated at x=46% and lightly turning toward her left, blonde now on screen RIGHT at x=58%, leaning on the teal-haired woman’s anatomical LEFT shoulder laughing with eyes closed. Natural occlusion: the lamp is in FRONT of part of the blonde blanket, must NOT move the lamp out of its original spot. Preserve the scale and framing of image 1, hands stay entirely hidden."
+    },
+    {
+      "file": "inputs/keys/v003/S71-00.png",
+      "refs": [
+        "inputs/art/v002/bg-garden.png",
+        "inputs/art/v002/prop-break.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Repaint view of the same palace garden from inside its fountain, 32mm lens looking DOWN at the still clear shallow turquoise pool. The entire frame is a single horizontal water surface, through which luminous sun caustics cross the warm ivory limestone flagstones of the pool bottom. Near the top third of frame two adjacent simple beige canvas X-leg wooden folding chairs like image 2 are visible ONLY AS INVERTED RIPPLING REFLECTIONS on the sunlit blue-green water with the dark reflection of a laurel hedge against the top edge. Reflection of one chair left of center, one right of center. No objects are actually in the water. Airy and bright morning. No people, no fish, no floating objects, no castle, no lettering."
+    },
+    {
+      "file": "inputs/keys/v003/S71-53c.png",
+      "refs": [
+        "inputs/keys/v003/S71-53b.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Edit this exact frame ONLY for the vertical composition. Keep foreground, reflected water, stone rim, both full body characters, legwear and white stockings, seated gear, rod, colors, gestures and positions relative to each other. Change only camera height and distance: PULL BACK slightly, put more HEDGE above the heads and slightly LESS pool on the bottom. Place the top of the white headdress at 21% of the full image height, leave a full fifth of green leaves above the top of the heads. Their feet on the ground at 75 percent. The sky does not have to be visible. Same tidy film style and line, no text."
+    },
+    {
+      "file": "inputs/keys/v003/S72-00b.png",
+      "refs": [
+        "inputs/keys/v003/S72-00.png",
+        "inputs/art/v002/bg-garden.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Correct the BACKGROUND ONLY in image 1. Both characters, faces, outfits, poses, chair backs and the single blue-knotted rod with its reel, glove grips and wristbands all EXACTLY unchanged. Remove the fountain, pool and castle from the background entirely as this is the REVERSE angle looking FROM the fountain toward the shore. The whole background behind them is now a single lush long continuous well trimmed green laurel hedge, sunlit on the upper edge, as in the lower strip of image 2. Warm pale limestone paving. Give their heads a little space above the hair, pull the camera back slightly without altering the actual poses."
+    },
+    {
+      "file": "inputs/keys/v003/S73-00.png",
+      "refs": [
+        "inputs/art/v002/bit-hands-final.png",
+        "inputs/art/v002/prop-catch.png",
+        "inputs/art/v002/bg-garden.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Recompose the upper-left panel of image 1 as a new standalone cinematic near-vertical overhead shot hidden between dense bright laurel leaves. A dark brown wooden bucket, two dark riveted iron hoops and bail lowered against the bucket, held slightly tilted in a gap in a garden hedge. From upper left two adult guard arms each ending in a bare hand in dark navy uniform cuffs with gold buttons firmly brace the far and left rim, natural thumb placement. A sliver of sunlit stone pavement in foliage, turquoise fountain reflection. Tight crop below elbows. No heads or torsos. No other hands yet. Inside, exactly two silvery-blue spotted sea bass head down parallel, only their two distinct wet forked tails sticking up into light, both visible with one small plain butter-yellow rectangular sticker firmly adhered to each as in image 2. The left one is closer. NO characters from lower panels, no writing."
+    },
+    {
+      "file": "inputs/keys/v003/S73-19.png",
+      "refs": [
+        "inputs/keys/v003/S73-00.png",
+        "inputs/art/v002/bit-hands-final.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Paint next pose of image 1. Same top down view, same two guard hands with navy cuffs on left, same barrel, both fish tails and their two yellow paper stickers, greens and light. A very small clockwise lean of the bucket toward the pool on the right is stopped by a second person reaching in from screen RIGHT. IMPORTANT: add precisely two small BARE pale hands with NARROW WHITE wrist cuffs, one from upper RIGHT and one lower RIGHT. These hands are firmly pressing down on separate places of the rim on the RIGHT side, an upper hand and a lower hand with a visible gap. Reference only the white cuff from the top left panel of image 2. Both guard and maid have one left hand and one right hand, arms never cross. FOUR hands altogether on bucket, two either side. Hands never cover yellow tags, crop at forearms. No faces, no other figures."
+    },
+    {
+      "file": "inputs/keys/v003/S74-00.png",
+      "refs": [
+        "inputs/keys/v003/S72-00.png",
+        "inputs/art/v002/prop-break.png",
+        "inputs/art/v002/lead-d3.png",
+        "inputs/art/v002/lead-v.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. New 65mm low oblique view at KNEE level in the sunlit stone palace garden. Two separate cream canvas wooden X folding chairs from image 2 side by side on limestone pavement. At left the BLONDE is facing right in the act of bending both knees to sit just above the LEFT chair but the short green skirt hem has not yet touched it. White tights, white green boots. At right the teal-haired woman has just sat down on her OWN chair, white stockings and black heels. Crop to their WAISTS AND KNEES. Important story point in the screen CENTER: from the teal woman at right, her anatomical RIGHT arm (inner arm, on viewer left of her bodice) extends across toward screen LEFT BEHIND the left chair back. Patterned sleeve, fan shaped white cuff and BLACK wristband with small red studs. A black-gloved RIGHT hand grips the TOP CROSSBAR of the left chair from behind near the chair’s right post. Four gloved fingers curve over the top and down its front toward camera, pinky at left, thumb curls behind wood, wrist and fingers connect naturally. Keep that hand fully visible and on the chair, center height. No other hands visible, no rods. Frame out faces and heads."
+    },
+    {
+      "file": "inputs/keys/v003/S74-23b.png",
+      "refs": [
+        "inputs/keys/v003/S74-00.png",
+        "inputs/keys/v003/S75-00b.png",
+        "inputs/art/v002/lead-d3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Advance the poses in picture 1, preserve its low camera crop on the knees. The moving cream canvas chair has slipped away to the right and come to rest in front of the seated woman like image 2, its backrest on left. Now the space under the blonde’s hips is entirely EMPTY and her bent knees have not yet crossed. She has dropped a tiny bit. Her white gloved hands stay on her thighs. The woman seated on the right has let go and now rests her two black gloved hands side by side on her lap EXACTLY as in picture 2. Right hand black wristband with red studs, left hand RED ribbon on wrist, white pleated cuffs. Keep the black high heels and white stockings of image 3. Frame as in image 1, no heads, same background and sunlight, no extra chair."
+    },
+    {
+      "file": "inputs/keys/v003/S75-00b.png",
+      "refs": [
+        "inputs/keys/v003/S75-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Continuity correction in this exact 2D animation frame. Pull the camera BACK 20% to include empty pavement across entire bottom 22% of the picture. Keep the fountain exactly centered, the hovering blonde fairy in the air as is and both black heels of the seated woman firmly on the ground visible at about y=75%. Crucial change: turn the unoccupied canvas chair on the right in front of the brunette’s knees AROUND so its tall backrest post is on its LEFT facing the seated woman on the right. The open empty chair faces toward the seated woman so she can easily put her feet up on it later, both her heels still on ground for now. Keep the figures’ poses, size relative to one another, identity and costumes, fountain park background and sunshine as before, just zoom out. Only TWO chairs, both in the right half of the image."
+    },
+    {
+      "file": "inputs/keys/v003/S76-00b.png",
+      "refs": [
+        "inputs/keys/v003/S76-00.png",
+        "inputs/keys/v003/S75-00b.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Reframe image 1 zoom OUT BY 30 percent. Keep same chair facing same direction but move it one chair width closer to the woman like in picture 2, gap of just one shoe length between chairs. The seated woman remains same clothes and pose with white stockings and court shoes both firmly on the ground and both hands resting on lap, right glove black wristband, left glove red wristband, white fan cuffs. Most important leave EMPTY PAVING IN BOTTOM 22 PERCENT under both shoes, plenty of air and sky over her head. Top of head y=19%, bottom of shoes y=77%. The camera remains low at 50 mm with soft out-of-focus fountain water and hedge behind. No blonde woman in this shot."
+    },
+    {
+      "file": "inputs/keys/v003/S76-44.png",
+      "refs": [
+        "inputs/keys/v003/S76-00.png",
+        "inputs/keys/v003/S77-00.png",
+        "inputs/art/v002/lead-d3.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. New shot, camera tilted down to the heels. A clear close-up detail on BOTH shoes now resting on the cloth seat of the second chair. Use pose and angle of lower legs in image 2 but closer. View from side of wood X-leg cream canvas folding chair with its backrest on left like image 1. Two distinct shins in pure WHITE stockings enter from screen RIGHT at a shallow diagonal and extend horizontally to the left, ending in two identical black low-cut court pumps with bright red soles and slim heels as image 3. Both toes point UP. The backs of the heels settle into the cream canvas and visibly weigh it down, projecting small contact shadows under each heel. Heel spikes point horizontally to left and are clear of chair back. Capture both complete shoes in the middle third. Soft palace garden paving and pool highlights. No faces or hands, no other body parts. Modest composition, focus on the sag in the chair."
+    },
+    {
+      "file": "inputs/keys/v003/S77-00c.png",
+      "refs": [
+        "inputs/keys/v003/S77-00b.png",
+        "inputs/keys/v003/S76-44.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Correct ONLY the pair of black heels on the footrest chair to match the orientation and clothing of image 2. Keep picture 1 as the scene, all poses and hands unaltered. The seated woman is wearing two matching black low-cut high heels with red soles. Show her two raised feet clearly separated side by side, toes pointing straight UP with light reflecting off both, backs of both shoes contacting the cream canvas. Use exactly the position of the stockings and shoes relative to the chair of picture 2, at the proper scale for this wide shot. Preserve her bent knees, the design of the chair, the blue fountain, the blonde in midair, landscape, full width with no crop, everything else."
+    },
+    {
+      "file": "inputs/keys/v003/S78-00.png",
+      "refs": [
+        "inputs/art/v002/lead-v.png",
+        "inputs/art/v002/bg-garden.png",
+        "inputs/keys/v002/S13-40b.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Reframe just the blonde woman from image 1. A single cinematic intimate medium close shot from head to raised knees in the palace fountain garden of image 2. Use image 3 for face and line quality only, not the pose. Blonde fairy facing to SCREEN RIGHT in three-quarter profile at eye level, caught HOVERING in a seated posture with no chair, chin up but her little smile held just a little too firmly, tiny single sweat bead on her temple, green eyes glancing to the right. Two pairs of finely veined translucent pink wings, golden edges, rise from her back behind her to above her shoulder, one pair larger than the other. Mint bow ties a high blonde ponytail, long pointed ear, her waist bow at her anatomical right hip nearest us, forearms folded, white gloved hands tucked under her elbows. The tips of her crossed knees may enter bottom right. Soft out-of-focus sunlit fountain jet, turquoise water and hedge behind, blue sky. No chair, no other person, no rod, no net."
+    },
+    {
+      "file": "inputs/keys/v003/S79-00.png",
+      "refs": [
+        "inputs/art/v002/lead-d3.png",
+        "inputs/keys/v003/S76-00.png",
+        "inputs/keys/v003/S77-00.png",
+        "inputs/keys/v003/S72-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. A fresh intimate 75mm close up of the face of the teal-haired woman only as she leans back against beige canvas folding chair. Camera looking at her face from the side of her raised feet, angle similar to image 4 for facial detail. Her white frilled headband with turquoise gems, small white triangular clips at each temple against dark teal hair and short outward flicks at cheeks all preserved. Her blue eyes glance toward screen LEFT, mouth in a perfectly straight neutral line, sly amusement in her eyelids. Portrait of her face and shoulders in focus at center right, cream chair back behind her. The tips of two raised black shoes very out of focus enter along the bottom LEFT edge very small, as her own feet rest on a second chair in the foreground. Soft blur of reflected sun on aqua fountain water and green hedge. No hands or other characters, no fishing rod."
+    },
+    {
+      "file": "inputs/keys/v003/S80-00.png",
+      "refs": [
+        "inputs/keys/v003/S73-00.png",
+        "inputs/art/v002/bit-hands-final.png",
+        "inputs/keys/v003/S81-00.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Match the hedge, bucket and two tags of image 1. A much closer 85mm slightly downward telephoto view under dense green laurel leaves, the same wet forked blue-silver fish tails, same bucket now upright, its front rim lowest quarter of picture. The nearer tail now fills the center, the second behind on its left. Both have one horizontal pale yellow intact price sticker, a naturally visible wet shine and not a single letter. From far left navy blue cuff of guard and part of his bare hand firmly holding far side of bucket. From RIGHT the small bare hand and narrow simple white cuff of the maid in the UPPER RIGHT of image 2 reaches toward the nearer label. One curved index fingertip and natural thumbnail hover just above the upper right corner of the label as if about to pinch it, leave a narrow air gap before contact. Image 3 is next shot, do not lift the paper yet. No heads, no full bodies, no gloves, no faces, no more than one visible hand per person."
+    },
+    {
+      "file": "inputs/keys/v003/S81-00.png",
+      "refs": [
+        "inputs/art/v002/bit-hands-final.png",
+        "inputs/art/v002/prop-catch.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Adapt TOP RIGHT detail in image 1 as an even tighter standalone 100 mm macro anime film shot of price sticker on a single recently caught fish tail. Just one silver blue ribbed forked fin on lower left, glistening water bead underneath, very soft out of focus dark green sunlit laurel behind. A pale yellow horizontal rectangular paper sticker on fin, still whole and adhered. The only visible parts of a human are the natural bare thumbnail and curved tip of index finger coming in from upper right pinching ONLY the very tiny triangular upper right corner of this sticker, just beginning to lift it a few millimeters. Not yet peeling the rest. Close enough to see the fine rim light along nails and damp paper grain. Put the pinch in center and the label about 31% of frame width. Absolutely no gloves, faces, wrist, other fish, extra objects."
+    },
+    {
+      "file": "inputs/keys/v003/S82-00.png",
+      "refs": [
+        "inputs/keys/v003/S81-00.png",
+        "inputs/art/v002/prop-catch.png"
+      ],
+      "prompt": "One single production-ready 2D Japanese TV anime episode frame, 16:9 horizontal, full bleed. Keep the important action and eyes in the central 72% of height for a cinema scope extraction. Fine tapered colored outlines, clean shapes, restrained two-tone cel shadows, airy warm light on clear local colors, soft painted background. No grids, no lettering, no insets, no borders, no subtitles, no watermark, no 3D or game modeling, no sparkly poster effects. Use image 1 as exact first frame. Advance the same action, matching composition, same fish and ribbing, same light, same right thumbnail and index pinch, same green background. The important change: the fingertips now move diagonally UP and a little LEFT carrying the yellow paper corner with them, so the upper right HALF of the yellow paper label has peeled up away from the fin into a large curled triangular flap. The left and lower half of the paper rectangle stays exactly where it was, firmly attached to wet fin. Thin rough white damp paper fibers stretch across a small jagged tear between the two halves, which MUST STILL CONNECT near the middle with an unbroken paper hinge. Use bottom-left illustration of image 2 only as fiber reference. A small clear water droplet stays under the left edge of the blue fin, lower but in frame. Two fingertips ONLY, upper right, pinch in mid-frame. NO detached piece, no cutaway, absolutely no text."
+    }
+  ],
+  "wrists": {
+    "S63-00b.png": [
+      84,
+      75
+    ],
+    "S64-00c.png": [
+      52,
+      62
+    ],
+    "S65-00b.png": [
+      53,
+      53
+    ],
+    "S67-00c.png": [
+      50,
+      68
+    ],
+    "S69-00b.png": [
+      50,
+      64
+    ],
+    "S71-53c.png": [
+      53,
+      54
+    ],
+    "S72-00b.png": [
+      55,
+      87
+    ],
+    "S74-00.png": [
+      43,
+      29
+    ],
+    "S74-23b.png": [
+      84,
+      39
+    ],
+    "S75-00b.png": [
+      75,
+      50
+    ],
+    "S76-00b.png": [
+      58,
+      51
+    ],
+    "S77-00c.png": [
+      78,
+      51
+    ]
+  }
+}

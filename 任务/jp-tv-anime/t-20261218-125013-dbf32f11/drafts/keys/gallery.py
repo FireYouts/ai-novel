@@ -112,7 +112,8 @@ section>div{min-width:0}.monitor{background:#030a0e;border:1px solid var(--line)
 button[aria-pressed=true]{background:var(--mint);color:#092c32;font-weight:bold}
 #original{font-size:14px}#current{font-size:14px}.viewport{display:grid;place-items:center}
 #view{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:var(--ar);max-width:calc(var(--ar) * 60vh)}
-#view img{position:absolute;display:block;width:100%;height:100%;left:0;top:0}
+#view img{position:absolute;display:block;width:100%;height:100%;left:0;top:0;cursor:zoom-in}
+#view.zoom img{cursor:zoom-out}
 #view.cut{aspect-ratio:var(--cut);max-width:calc(var(--cut) * 60vh)}
 #view.cut img{width:var(--w);height:var(--h);left:var(--x);top:var(--y)}
 #bounds{position:absolute;pointer-events:none;width:var(--rw);height:var(--rh);left:var(--rx);top:var(--ry);
@@ -172,12 +173,12 @@ footer{margin-top:18px}.warning{color:var(--warm)}
 <section><div>
 <figure class="monitor" id="monitor">
 <div class="row toolbar">
-<div class="switch" aria-label="查看范围"><button id="all">全图</button><button id="crop">交付区域</button><button id="hand" hidden>放大右手</button></div>
+<div class="switch" aria-label="查看范围"><button id="all">全图</button><button id="crop">交付区域</button><button id="hand" hidden>达妮卡右手 ×3</button></div>
 <label class="dim" id="lineControl"><input type="checkbox" id="lines" checked> 画幅线</label>
 <a id="original" target="_blank" rel="noopener">打开原图 ↗</a>
 </div>
 <div class="viewport"><div id="view">
-<a id="imageLink" target="_blank" rel="noopener"><img id="image" alt=""></a><div id="bounds"></div>
+<a id="imageLink" title="点画面任意位置放大，再点还原" target="_blank" rel="noopener"><img id="image" alt=""></a><div id="bounds"></div>
 <div class="hold" id="hold"><div class="num" id="emptyId"></div><p id="message"></p><small>这里只展示工作板选用的原画</small></div>
 </div></div>
 <figcaption class="row"><span id="current"></span><span id="dimensions"></span></figcaption>
@@ -199,11 +200,11 @@ footer{margin-top:18px}.warning{color:var(--warm)}
 </section>
 <div class="index">
 <div class="row"><h3>镜号索引</h3><div class="filters">
-<button id="every">全部</button><button id="have">有原画</button><button id="wait">待制及待补</button><button id="passed">已核准</button>
+<button id="every">全部</button><button id="wrists">达妮卡右手</button><button id="have">有原画</button><button id="wait">待制及待补</button><button id="passed">已核准</button>
 </div></div>
 <div id="grid"></div><small id="none" hidden>暂无符合条件的镜头。</small>
 </div>
-<footer>索引中绿色为已核准，橙色为待复核或待补正，灰色为待制。← → 切换原画，Shift 加方向键切换镜头。<br>
+<footer>点画面任意位置放大三倍，再点还原。← → 切换原画，Shift 加方向键切换镜头。<br>
 本页只读静态原画。动态预演用于核对节奏和走位，另页查看。时码末两位为帧数，出点不含该帧。</footer>
 </main>
 <script type="application/json" id="data">__DATA__</script>
@@ -233,7 +234,7 @@ function el(tag,text){
   return item;
 }
 for(const [value,name] of [[count+' / '+shots.length,'镜已核准'],[withArt.length,'镜有图'],
-    [shots.reduce((n,s)=>n+s.found,0),'张原画'],[shots.length-withArt.length,'镜无图']]){
+    [new Set(withArt.flatMap(s=>s.keys.map(k=>k.url).filter(Boolean))).size,'张原画'],[shots.length-withArt.length,'镜无图']]){
   const item=el('span','');
   item.append(el('b',value),el('small',name));
   $('counts').append(item);
@@ -243,13 +244,14 @@ put('pilot','样镜 '+shots[pilotIndex].id);
 put('all','全图 '+px(canvas));
 put('crop','交付区域 '+px([cw,ch]));
 put('legend','全图裁去顶部 '+y+' 像素、底部 '+(h-y-ch)+' 像素，交付区等比放大至 '+px(output)+'。原画文件保持原尺寸。');
-const filters={every:s=>true,have:s=>s.found>0,wait:s=>!s.found||s.found<s.keys.length,passed:approved};
+const marked=k=>wrists[decodeURIComponent((k.url||'').split('/').pop())];
+const filters={every:s=>true,wrists:s=>s.keys.some(marked),have:s=>s.found>0,wait:s=>!s.found||s.found<s.keys.length,passed:approved};
 const grid=shots.map((s,i)=>{
   const b=el('button',s.id);
   b.className=approved(s)?'ready':s.state==='待制'?'':'partial';
   b.title=[s.id,s.label,s.state].join(' · ');
   b.setAttribute('aria-label',b.title);
-  b.onclick=()=>jump(i);
+  b.onclick=()=>jump(i,filter==='wrists'?Math.max(0,s.keys.findIndex(marked)):0);
   $('grid').append(b);
   return b;
 });
@@ -260,22 +262,25 @@ function choose(id){
   $('none').hidden=grid.some(b=>!b.hidden);
 }
 for(const f in filters)$(f).onclick=()=>choose(f);
-function setView(value,zoom=detail){
+let manual=false;
+function setView(value,zoom=detail&&!manual,point=null){
   cut=value;
-  const url=shots[focus].keys[key].url||'';
-  const pos=wrists[decodeURIComponent(url.split('/').pop())];
-  $('hand').hidden=!pos||!$('hold').hidden;
-  detail=zoom&&!$('hand').hidden;
+  const wrist=marked(shots[focus].keys[key]);
+  const pos=point||wrist;
+  $('hand').hidden=!wrist||!$('hold').hidden;
+  manual=!!point;
+  detail=!!(zoom&&pos&&$('hold').hidden);
   $('all').setAttribute('aria-pressed',!detail&&!cut);
   $('crop').setAttribute('aria-pressed',!detail&&cut);
-  $('hand').setAttribute('aria-pressed',detail);
+  $('hand').setAttribute('aria-pressed',detail&&!manual);
+  $('view').classList.toggle('zoom',detail);
   $('view').classList.toggle('cut',!detail&&cut);
   $('lineControl').hidden=detail||cut||!$('hold').hidden;
   $('bounds').hidden=detail||!$('lines').checked||!$('hold').hidden;
   const shift=t=>Math.min(100,Math.max(0,(3*t-50)/2))+'%';
   $('image').style.transformOrigin=detail?shift(pos[0])+' '+shift(pos[1]):'center';
   $('image').style.transform=detail?'scale(3)':'';
-  if(detail)put('dimensions','达妮卡右手 · 3 倍');
+  if(detail)put('dimensions',manual?'局部 · 3 倍':'达妮卡右手 · 3 倍');
   else if($('hold').hidden)put('dimensions','原图 '+px(shots[focus].keys[key].size));
 }
 function showKey(){
@@ -380,7 +385,14 @@ $('art').onclick=()=>{
 $('lines').onchange=()=>setView(cut);
 $('all').onclick=()=>setView(false,false);
 $('crop').onclick=()=>setView(true,false);
-$('hand').onclick=()=>setView(cut,!detail);
+$('hand').onclick=()=>setView(cut,manual||!detail);
+$('imageLink').onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||!e.detail)return;
+  e.preventDefault();
+  if(detail){setView(cut,false);return}
+  const r=$('image').getBoundingClientRect();
+  setView(cut,true,[100*(e.clientX-r.left)/r.width,100*(e.clientY-r.top)/r.height]);
+};
 window.addEventListener('hashchange',readHash);
 document.addEventListener('keydown',e=>{
   if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;
