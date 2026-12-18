@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第二艘船 · 逐镜对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f3ed;color:#172e35;font:16px/1.66 system-ui,"Microsoft YaHei",sans-serif;margin:0}main{margin:auto;max-width:1250px;padding:32px 4% 64px}
+a{color:#155762;text-underline-offset:4px}a:hover{color:#a63924}header{border-bottom:2px solid;padding-bottom:20px;margin-bottom:24px}
+h1{font-size:clamp(27px,4vw,46px);margin:4px 0;line-height:1.35;font-family:Georgia,SimSun,serif}h2,h3,p,figure{margin:0}h2{font-size:23px;line-height:1.4}h3{color:#9c4023;font-size:14px;margin:13px 0 2px}
+.sub{font-size:13px;font-weight:600;color:#396165;letter-spacing:.05em}.links,.bar,.tools,nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.links,.bar{justify-content:space-between}
+.links{font-size:14px}nav,.tools{margin:13px 0}button,select{color:inherit;font:inherit;font-size:14px;background:#fffdf7;padding:7px 10px;border:1px solid #a4b5b1;border-radius:5px;cursor:pointer;min-height:38px;max-width:100%}
+button:hover,select:hover{border-color:#154553}.primary,[aria-pressed=true]{background:#194e4c;color:white;border-color:#194e4c}button:disabled{opacity:.45;cursor:default}
+.layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:30px;align-items:start}figure{position:sticky;top:12px}
+video{width:100%;display:block;aspect-ratio:16/9;background:#132f3b;border-radius:6px}.small{font-size:14px;color:#435b5a}#detail{padding:20px 23px;background:#fffefa;border-top:3px solid #bd582b}.note{padding-top:12px;border-top:1px solid #bbc9c4;margin-top:16px}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:7px}#list button{text-align:left;display:flex;align-items:center;gap:8px}#list b{min-width:22px;font-variant-numeric:tabular-nums}#list span{font-size:12px;margin-left:auto;white-space:nowrap}
+section{border-top:1px solid #abbab5;padding-top:18px;margin-top:24px}#sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:22px;margin-top:14px}
+#sources a{font-weight:600}output{font-variant-numeric:tabular-nums}#full{display:none}@media(max-width:820px){.layout{grid-template-columns:1fr;gap:14px}figure{position:static}#detail{padding:16px}main{padding-top:16px}}
+@media print{main{max-width:none;padding:0}.layout,nav,#directory,.links,button{display:none}#full{display:block}#full article{break-inside:avoid;border-top:1px solid #999;margin-top:14pt;padding:10pt 0}body{font-size:10pt}h2{font-size:13pt}}
+</style>
+<main>
+<header><div class="links"><span class="sub">导演复盘　/　30 秒　·　9 镜　·　24 帧/秒</span><a href="样片对照.md">完整报告与本地证据 ↗</a></div>
+<h1>第二艘船 · 逐镜对照</h1>
+<p>先看女孩笑后切回对视的瞬间，再对照外片如何延续同一个动作。按编号选问题，按帧号停在对应画面。</p></header>
+<div class="layout">
+<figure><video id="film" controls preload="metadata" playsinline src="../exports/v001/film.mp4"></video>
+<div class="tools"><button id="slice" class="primary">播放选段</button><button id="all">从头看全片</button><output id="time"></output></div>
+<div id="frames" class="tools" aria-label="关键帧"></div>
+<p class="small">本地播放剪辑版，帧号从 0 起。可用 <a href="../exports/v002/film.mp4">高清版</a> 另查线条。外片按秒数标出观察位置，X 和猫短片需手动定位。</p>
+<div class="note"><b>四部片只比较相似段落</b><p class="small">没有同类场景时只作类比。时间为约数，未见某问题不代表全片都没有。“可查”指能核实本片制作选择。末项为返修建议，尚未试拍。</p></div>
+</figure>
+<div><div class="bar"><button id="prev">← 上一项</button><output id="count"></output><button id="next">下一项 →</button></div>
+<nav><select id="select" aria-label="按编号选择问题"></select></nav>
+<article id="detail" aria-live="polite"></article></div>
+</div>
+<section id="directory"><div class="bar"><h2>全部检查点</h2><select id="phase" aria-label="按制作环节筛选"><option value="">全部制作环节</option></select></div><nav id="list" aria-label="问题索引"></nav></section>
+<section><h2>外片与作者原文</h2><div id="sources"></div></section>
+<div id="full"></div>
+<noscript>请打开同一目录中的《样片对照.md》阅读全部检查项。</noscript>
+</main>
+<script>
+const rows=[["01 · 人物像精修插画。6.5–16.5 秒，碎发、眼内高光、服饰纹理都很突出。","A 14–20 秒，头发大色块、眼口醒目。B 22–35 秒也有华丽逆光和繁饰，繁饰本身不构成错误。","推断 · 演出与原画。定稿强调线色与配饰，缺少同景别下细节密度的对照。","A 实作 · 两色平涂作底，再加轻微摄影渐变，按镜头主次调整细节。","拿近景和双人镜各做一张简化版，保留外婆年龄特征。缩到手机大小，第一眼仍能读出眉眼变化。","原画",6.5,16.5,"156 240 312","A14 B22"],
+["02 · 女孩眼睛换画法。12.96 与 21.00 秒，F311、504 的瞳孔线和下方亮斑不同。","A 14–20 秒红发女孩两次近景，未见同等突出的换笔触。B 作者曾遇到角色漂移。","可查 · 后期覆画。两帧都取自 S41 的 F46，只有 S04 经过 gaze.py，S07 保留原眼。","A 类比 · 统一六个镜头里的花形线稿，按人设重画多个起始画。未披露逐帧修眼工具。","以同一眼睛样稿处理两镜，统一眼白边缘、瞳孔和亮斑。把同底图并排，视向可变，画法不变。","合成",12.5,13.5,"311 504","A14 B22"],
+["03 · 手、船和人物像分属不同画面。4.7、18.8、24.5 秒。","A 13 秒手扶书脊，袖口、手指、书的轮廓和受光连贯。D 17–18 秒猫爪和按键也有共同环境光。","可查 · 原画与合成。脸由 H3 生成，手、船另外绘制。推断 · 两层线粗、材质和光色差距留下拼贴感。","A 实作 · 在程序与生成镜头间统一反复出现的图形，区分补光和重画。","先在最终背景上合一张脸、袖、手、船同框画。统一暗面颜色和接触影，再分别制作。切到特写时不应像换了画师。","合成",3.8,5.7,"113 451 588","A13 D17"],
+["04 · 祖孙手型雷同。4.71 和 19.04 秒，弯指、手背和指尖轮廓相似。","无直接年龄对照。A 13、19 秒能对照两种手势，无法证明作者解决过老幼手型。","可查 · 道具和手部设计。master.py 共用 hand，外婆手水平翻转、放大约 5%，另加皱纹和袖色。","C 类比 · 独立人物设定和手位预排。未公开老幼手比例规范。","分开画较圆短的孩子手与骨节更明显的长者手。遮住袖口、统一尺寸后仍能看出差别。","原画",17.5,20,"113 457","A13 A19 C26"],
+["05 · 动作里局部变软。F220 镜框上沿、F554–556 脸颊、F622–623 镜框和耳坠。","无同速低头加细金丝眼镜的等价镜头。D 13–16 秒曾有另一类形变，后做局修。","可查 · 选片与高清。源片已有软边，选段时部分保留，v002 整体放大且没有局部重绘。放大没有制造这些时序问题。","D 类比 · 分离受影响层，修指定范围并核对范围外内容。","先解决 10 的运动，再修仍可见的脸和镜框。原速不闪，逐格看鼻梁、镜腿和耳坠不跳，区间外不动。","高清",25.4,26.4,"220 555 622 624","D13"],
+["06 · 紧张只剩眼神。10–13 秒，肩膀基本不动，桌沿不入画。","C 24–37 秒，双掌、蹲姿和肩背都在表达入迷。B 14–20 秒从咬牙到张臂。","可查 · 预演转试拍。预演有缩身，S41 只给首帧，90 帧要求躲、停、发现、起身、笑。S04 审片接受移眼替代。","C 实作 · 在场地里摆重心、手和终点，大动作给首尾图。","先构图容纳桌沿，单拍“收肩、遮船、偷看”。遮住眼睛仍能凭身体看出她有点心虚。","表演",9.4,13.7,"245 280 311","C24 B14"],
+["07 · 女孩为何笑缺一拍。21–21.63 秒，眼向右上，接着闭眼，没看清她发现新船。","A 18–20 秒，女孩和逗她笑的小生物同框。B 10–16 秒先让观众看见脚下，再给惊恐反应。","可查 · 分镜转表演。plan.py 有看船再看人，acting.json 和原画核对只保留右上回望。镜头提示虽写了发现，选段未呈现。","A 实作 · 为笑起来之前的表演选四套起稿中的一套重制。B 实作 · 人审发现因果缺口后补过程。","蓝船停稳，瞳孔先落在船上，略停，再抬眼找外婆。静音首看能指出女孩在哪一刻看懂外婆的回应。","表演",18.5,23.6,"503 504 515 519","A18 B10"],
+["08 · 推船像整只手滑动。4–5.5、18–19.8 秒。指尖有接触，关节变化少。","A 约 1 秒按 Enter、13 秒扶书能看清着力点。D 10–18 秒有悬停和落键，爪形本身也动得少。","可查 · 动作设计。手的路径、角度变化，弯指轮廓固定，指尖跟船的位置公式联动。","C 类比 · 排手位与接触。A 实作 · 对不满意的竖拇指镜重画并重新生成。","分别画接近、接触施力、船停指离三姿。慢放核对先接触再移动，收指时船不回拉。","表演",17.5,20.2,"113 121 451 464","A0 A13 D10 C26"],
+["09 · 两人像听口令一起低头。25.8–26.2 秒。","A 23–27 秒，女孩抱膝，男孩走近后停下，人物节奏各异。无同题双人俯身可直接比。","可查 · 预演交接。film.py 让外婆在镜内 0.16 秒先动，女孩 0.70 秒跟随。S81 明确改成同时低头。","C 实作 · 为两人写不同的入画先后和停点。","恢复预演的先后次序做对照，容许孩子先动的另一版。静音能看出谁发起、谁回应。同步也可保留，但要有共同触发。","表演",24.5,27,"614 621 624","A23 C24"],
+["10 · 俯身像跳过去。25.875–26.000 秒，F621–624。","C 24–35 秒保持扶柜姿势，镜头拉开仍能跟住身体。对方没有同幅度快低头，不能据此比较模型。","可查 · 摄影表。为绕开变形，取 S81 的 42、46、46、50。主要位移只跨 3 个帧间隔，即 0.125 秒。","C 类比 · 大动作控制起止姿势，按表演需要剪长短。无公开坏帧插补配方。","补真正的半俯身姿势或重拍。先看肩线和鼻尖运动是否连贯，再查镜框。只多停一张糊帧无效。","剪辑",25.2,26.8,"621 622 623 624","C24"],
+["11 · 桌后的空间断开。18.79 秒手后是空窗，24.50 秒人和椅背紧挨桌沿。","C 24–39 秒从柜后到柜内，双手和柜面始终能定位身体。D 也到片尾才给全貌。","可查 · 布局。S02、06 使用空桌底图，S08 另用双人图贴船。推断 · 景别可以裁掉身体，但宽阔空窗让两处难以相认。","C 实作 · 共用三维场地，空景保留门窗位置，带人布局规定遮挡和手位。作者也承认细物会变。","锁定窗、椅和船的平面位置。推船时让袖口连到手臂，或收紧景别裁掉不合理的空景。确认能指出手从谁身边伸来。","分镜",18.5,25.5,"451 503 588","C24 D26"],
+["12 · 切镜像倒带。24.46 → 24.50 秒，低头闭眼变为抬头睁眼，随后又低一次。","C 35–39 秒，背面转玻璃内侧仍保持扶柜动作。A 20–23 秒换场也有情绪跳跃，但有纸张过渡，场次已变。","可查 · 选段与终审。S07 批准低头停住，S08 从对视开始，两镜各自通过。终审记了视线方向，没有化解前后姿势冲突。","C 实作 · 依镜号顺序并看原画、内容、台词，复核前后接续。","先试在女孩低头前切同向双人镜，或让双人镜承接低头。连看切点前后各约一秒，不能凭一次剪切多出一次抬头。","剪辑",23,26.8,"587 588 621 624","C35 A20"],
+["13 · 正反打多，共同表演短。30 秒中海景 6 秒、独立桌面 8 秒、单人近景 13.5 秒、同框 2.5 秒。","A 18–20、23–27 秒让对象同框。D 约 26 秒才给全景，晚交代本身可成立。","可查 · 分镜与剪辑。到 S08 才同时见到两人与两船。推断 · 两人的回应戏没有足够时间展开。","C 实作 · 按表演和情绪留时间。没有通用同框比例。","不增加片长，尝试让 S06 结尾就进入带肩双人构图。第一次看能确认两人在同一桌边玩，仍要保留蓝船的惊喜。","分镜",16.5,27,"439 504 588","A18 A23 D26 C24"],
+["14 · 前后景各自存在，互动少。桌面像一条独立展示带。","A 13 秒书架遮挡、手和书处在不同距离，40 秒透过齿轮看人。C 37–39 秒从柜内看角色。","推断 · 机位。全程从客人侧看桌子有助于守住轴线，少有借物遮挡、透过物件看人的变化。","C 实作 · 同一场地按人物和小物调整取景。","试一镜从两船间看外婆，保留红左蓝右。前景能交代距离且不挡住笑容，避免为换机位而越轴。","分镜",3,10,"113 156 588","A13 A40 C37"],
+["15 · 缺少女孩亲眼看到的过程。16.5–21 秒观众先看见蓝船，却难判断女孩何时看见。","B 5–16 秒先看背影，再看鞋尖与深渊，最后看反应。","推断 · 分镜。桌面插镜使用第三人称角度，没带上女孩肩部或视线落点。和 07 同一缺口，可二选一修。","B 画面示范 · 有主观镜效果，未公开该镜的机位生成办法。","换成孩子肩后看蓝船滑入，或保留原镜补眼动。只要第一次看能认出是谁看见了什么，即可省去额外镜头。","分镜",16.5,23,"451 504 511","B5"],
+["16 · 餐巾看起来像纸船。3–6.5、16.5–21 秒。","没有同材质对照。A 8–9 秒手机倒影、D 7 秒杯中反光让人一眼认出各自材质，只宜类比。","可查 · 设定与道具。船有缝线细节，轮廓和折线仍很直，没给平展餐巾或最后一折。","未公开 · 四篇都没有布餐巾变形方法。","若“借旅馆餐巾玩”重要，就给桌上同纹餐巾和软折边。若只讲陪伴，纸船读法也成立，不必重画。","原画",3,6.5,"113 451","A8 D7"],
+["17 · 桌面和手、船的光不太像来自同一个窗户。4.7、18.8 秒。","A 13、40 秒暖侧光落在人物和物件上。D 12–18 秒猫脸、爪和键帽共同受冷暖光。","可查 · 合成。手和船有固定高光及投影。推断 · 穿过桌面强反光带时明暗变化不足。","A 实作 · 给四镜头发和衣缘补环境光，单独处理需要重画的镜头。","取入光、最亮、离光三帧比对，沿桌面亮区调指缘、船底反光和接触影。勿全画面增亮。","合成",3,6.5,"103 113 457","A13 A40 D12"],
+["18 · 背景抢眼。6.5–16.5 秒窗格、海面亮斑和眼镜反光争夺注意。","A 14–20 秒蓝背景衬出红发，D 12–16 秒眼睛锐、远灯虚。B 神殿段也相当华丽。","推断 · 色彩设计和摄影。背景已有虚化，亮度和高对比窗框仍很强，继续加模糊未必有用。","A 实作 · 按主次控制描写量。D 仅能从画面观察焦点处理。","同一镜只压低窗外强亮点，和原版以小屏对照。先注意到人物眼神且仍认得港口即保留。","合成",6.5,13,"156 240 312","A14 D12 B22"],
+["19 · 听到摩擦却找不到对应动作。11.44–12.28、21.35–21.97 秒，俯身时衣料反馈反而弱。","外片缺少同等独立声轨证据，不能判哪部完全没有错位。","可查 · 混音。预演在 11.41–12.31 秒有缩身，正式改成移眼。声音表仍在原处。S04 把轻响解释为回避，音源仍难辨。","C 类比 · 依表演剪接和局部调声。B 按场景停乐。未公开同款衣料重对时方法。","按最终动作用声。无可见声源就移除或做成清楚的画外声。分别听无音乐版和合成版，能指出谁动了什么。","声音",10,13,"275 295 516 622","C24 B10"],
+["20 · 船到了海上仍有贴图感。27–30 秒。","D 7、19–21 秒反光和水纹能读出液体。没有相同船体漂浮对照。","可查 · 合成。两船已有位移、摇摆、缩放和船底亮纹，主要浪线来自固定背景，缺少浪花越过船底的遮挡。","D 类比 · 分开主体和背景控制运动。未公开船体与水面的算法。","保留 F647→648 两船位置匹配，让近处浪线先遮住再露出一小段船底，倒影随波破碎，别让整片背景跟船摇。","合成",26,30,"647 648 685","D7 D19"],
+["21 · 像会动的插画。0–3 秒海上有闪光和鸟，大片水纹不走。人物镜里环境变化少。","D 0–7 秒近处雨滴与远灯变化有层次，猫脸也有静画感。C 24–35 秒人物几乎定姿，机位仍揭示信息。","可查 · 动画与摄影。海景是底图叠闪光和鸟，人物提示要求稳定背景。推断 · 多层同时静止放大了停滞感。","D 类比 · 分层保住固定背景。C 区分主体表演和摄影机运动。","每个长静镜只选一种有原因的变化，如浪线推进或帘角微起。固定窗框不漂移，环境变化不抢戏。","合成",0,3,"12 36 65","D0 C24"],
+["22 · 前半段等得久，女孩笑到低头也拖。6.5–13、21–24.5 秒。","C 11–23 秒商品扫过也慢，24–35 秒拉远才看清蹲姿。A 25–28 秒人物近乎静止，有纸张飘动。","可查 · 时间分配。S03 的 29 张源画铺 84 格，末姿占 14 格，仍有推近。预演改动作后，原有镜长未随之缩短。","C 实作 · 等反应可以留白，快速动作缩短。节奏取决于观众在等什么。","先剪一版缩短等待，挪给蓝船停住后的反应。两版静音比较，保留紧张感，避免已经看懂还在等。","剪辑",6.5,13,"156 238 275 547","C11 A25"],
+["23 · 女孩为什么怕、老太太是谁，要靠猜。3–13 秒。","B 10–16 秒让人直接看懂恐高。A 20–23 秒从笑到抱膝也省略了原因，OP 的目标不同。","推断 · 演出与铺垫。原意是动了旅馆餐巾，成片只见成品船，撤去躲桌动作后，违规线索更少。","B 实作 · 为城镇起火补冲撞与倒塌过程。此处只能借鉴因果补足。","若保留紧张，给脚步响起时欲藏船的短动作。若保留纯陪伴，不必硬解释亲属和职业。先问观众她在等谁的反应。","分镜",3,13,"113 156 240","B10 A20"],
+["24 · 人物声音存在感弱。21–27 秒，有笑容、低头，音乐和海浪占主导。","D 靠音乐、字幕和物件也能成立，说明无对白可以保留。B 有对白，不作同条件听感比较。","可查 · 声音选择。S07 的生成笑声、S08 的气声未入轨，统一使用独立混音。是否欠缺是审美判断。","B 类比 · 调整停乐点和结尾衔接。未见必须给无对白人物加气声的证据。","试原混音与仅留一次轻笑或吸气的版本。若抢掉蓝船出现的安静感，保留原版。","声音",21,27,"519 624","D17 B10"],
+["25 · 结尾没看清两人在做什么，忽然就到海上了。24.5–30 秒。","D 10–21 秒给出爪悬停、猫脸、落键和水纹，26 秒回全景。B 20–22 秒从山顶跳到神殿，同样有跳转感。","可查 · 分镜和提示。原稿写靠近后进入想象，S81 指定闭唇、空桌。没有安排吹船动作。推断 · 两人突然低头，容易被读成鞠躬或吹气。","B 类比 · 补转变的中间事件。D 只示范了动作与意象呼应，未公开对应转场技术。","首选保留想象，用桌面水光和提前的潮声引向海，给靠近留停顿。若另选吹船，需同步重做嘴、气息、船动。不能把吹气当作漏拍。","分镜",24,30,"621 640 647 648","D10 B20"],
+["26 · 亲密表情被船尖挡住。约 26.67 秒，F640 蓝船遮到外婆嘴边。","A 18–20 秒小生物在脸外，托腮也留出嘴部。C 37–39 秒两手在脸侧。","可查 · 分层合成。S81 在空桌生成表演，master.py 给双人镜加固定坐标的船。最终最低头时未给嘴留足空间。","C 类比 · 在带人物布局上核对手脚与物件位置，按镜号检查遮挡。","在最深俯身姿势叠上实际船形再定构图。调船位置或头部落点，重新核对海面接点。能看清嘴角也能看到船。","合成",25.7,27.4,"622 640 647 648","A18 C37"]];
+const sources={
+ A:['prompt // heart','https://www.youtube.com/watch?v=bC5lUDXeedk','https://note.com/m4n4c/n/ned58fc1cc369','重选微笑前的原画，按问题分别补光或重拍。'],
+ B:['见习女神','https://www.youtube.com/watch?v=FSfrz3F8OHI','https://note.com/zundoka/n/nf10d480651d5','人审指出因果缺口，补拍事件过程，重新安排配乐。'],
+ C:['After Echos · 第七集','https://x.com/_3912657840/status/2117822895866945835','https://note.com/kakunihoshimaru/n/nbe143c296cf7','共用三维场景，分开定义站位、道具和人物造型。'],
+ D:['雨の夜は、','https://neko-typing.com/story','https://note.com/okushiro/n/n6e9722eac64c','分开主体与背景，只改问题区间，核对剩余画面和声音。']
+};
+const el=id=>document.getElementById(id),v=el('film'),pick=el('select'),filt=el('phase'),list=el('list');
+const ext=(url,txt)=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+txt+' ↗</a>';
+const piece=(k,n)=>ext(sources[k][1]+('AB'.includes(k)?'&t='+n+'s':''),k+' · '+n+' 秒');
+let idx=11,stopAt=null;
+function block(i){
+ const [line,ref,cause,method,fix,stage,start,end,frames,links]=rows[i];
+ const [name,...other]=line.split('。');
+ return '<div class="sub">'+stage+'　/　'+start+'–'+end+' 秒</div><h2>'+name+'</h2><p>'+other.join('。')+
+ '</p><h3>外片在相似段落的表现</h3><p>'+ref+'</p><div class="links" style="justify-content:start;gap:16px">'+links.split(' ').map(x=>piece(x[0],x.slice(1))).join('')+'</div>'+
+ '<h3>本片在哪一步偏离</h3><p>'+cause+'</p><h3>有可借鉴的做法吗？</h3><p>'+method+'</p><h3>返修与复核</h3><p>'+fix+'</p>';
+}
+function button(txt,run){const b=document.createElement('button');b.textContent=txt;b.onclick=run;return b}
+function goTo(t,stop=null,play=false){
+ v.pause();v.controls=play;stopAt=stop;
+ v.currentTime=t;
+ if(play)v.play().catch(()=>{el('time').textContent='请使用播放器播放'});
+}
+function update(i){
+ idx=i;pick.value=String(i);const r=rows[i];
+ el('count').textContent=(i+1)+' / '+rows.length;el('detail').innerHTML=block(i);
+ el('prev').disabled=i===0;el('next').disabled=i===rows.length-1;
+ const box=el('frames');box.replaceChildren();
+ for(const n of r[8].split(' '))box.append(button('F'+n,()=>goTo((+n+0.5)/24)));
+ [...list.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+ if(v.readyState>=1)goTo((+r[8].split(' ')[0]+.5)/24);
+}
+const phases=new Set();
+rows.forEach((r,i)=>{
+ const lbl=r[0].split('。')[0];
+ pick.add(new Option(lbl,i));phases.add(r[5]);
+ const b=button('',()=>{update(i);document.querySelector('.layout').scrollIntoView({block:'start'})});
+ b.innerHTML='<b>'+lbl.slice(0,2)+'</b>'+lbl.slice(5)+'<span>'+r[5]+'</span>'; list.append(b);
+});
+for(const p of phases)filt.add(new Option(p,p));
+filt.onchange=()=>[...list.children].forEach((b,i)=>{b.style.display=!filt.value||rows[i][5]===filt.value?'flex':'none'});
+el('sources').innerHTML=Object.entries(sources).map(([k,[n,url,note,msg]])=>'<div>'+ext(url,k+' · '+n)+'<p class="small">'+msg+'</p>'+ext(note,'作者记录')+'</div>').join('');
+el('full').innerHTML=rows.map((r,i)=>'<article>'+block(i)+'</article>').join('');
+el('prev').onclick=()=>update(idx-1);el('next').onclick=()=>update(idx+1);pick.onchange=()=>update(+pick.value);
+el('all').onclick=()=>goTo(0,null,true);
+el('slice').onclick=()=>goTo(rows[idx][6],rows[idx][7],true);
+function checkTime(){
+ if(stopAt!==null&&v.currentTime>=stopAt){v.pause();stopAt=null}
+ const frame=Math.min(719,Math.floor(v.currentTime*24));
+ el('time').textContent='F'+frame+' · '+(frame/24).toFixed(2)+' 秒';
+}
+v.onseeked=checkTime;
+v.onclick=()=>{if(!v.controls)v.controls=true};
+v.onplay=()=>{const tick=()=>{checkTime();if(!v.paused)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
+v.onloadedmetadata=()=>update(idx);
+v.onerror=()=>el('time').textContent='请从本地任务目录打开报告';
+update(idx);
+</script></html>
