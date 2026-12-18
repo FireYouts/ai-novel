@@ -1,0 +1,61 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S04",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S04.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S04.mp4"
+    },
+    "frames": 72,
+    "use": [
+      0,
+      72
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "担心",
+    "layout": "孩子近景，脸向右",
+    "start": "外婆严肃地看着左下。",
+    "action": "女孩从桌面望向外婆，怯怯移开眼睛，试探着再看她。",
+    "end": "女孩等待右上方的回答。",
+    "description": "孩子近景，脸向右。女孩从桌面望向外婆，怯怯移开眼睛，试探着再看她。",
+    "soundscape": "琴音收短，移眼不配衣料声。",
+    "refs": {
+      "action": {
+        "use": "女孩从桌面望向外婆，怯怯移开眼睛，试探着再看她。"
+      },
+      "continuity": {
+        "use": "外婆严肃地看着左下。 女孩等待右上方的回答。"
+      },
+      "layout": {
+        "file": "inputs/child-C.png",
+        "use": "两枚金夹、栗发和黄领，向右上留空。视线走到下缘仍须保留睫线。"
+      }
+    },
+    "key_review": "两枚金夹、栗发和黄领，向右上留空。视线走到下缘仍须保留睫线。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/child-C.png": "87ed6014681710b17d62ed7d74033bca08336e2bfac081b5c35f37cfc5a5ffe1",
+    "inputs/S04.mp4": "3840c1141449c672c3dee04350cf3093843a0fa9343bff3318ddb08fac9490aa"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

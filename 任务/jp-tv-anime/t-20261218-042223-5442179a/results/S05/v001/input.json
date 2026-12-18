@@ -1,0 +1,61 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S05",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S05.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S05.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "松动",
+    "layout": "外婆特写，左下为孙女",
+    "start": "女孩等待右上方的回答。",
+    "action": "外婆的表情松弛，微笑垂眼，准备回应。",
+    "end": "外婆笑着看向桌面。",
+    "description": "外婆特写，左下为孙女。外婆的表情松弛，微笑垂眼，准备回应。",
+    "soundscape": "和弦回来，袖子轻响。",
+    "refs": {
+      "action": {
+        "use": "外婆的表情松弛，微笑垂眼，准备回应。"
+      },
+      "continuity": {
+        "use": "女孩等待右上方的回答。 外婆笑着看向桌面。"
+      },
+      "layout": {
+        "file": "inputs/matron-C.png",
+        "use": "沿用上镜的肩线、耳坠与领饰。微笑取原片后半段，不能重复上一镜的起势。"
+      }
+    },
+    "key_review": "沿用上镜的肩线、耳坠与领饰。微笑取原片后半段，不能重复上一镜的起势。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/matron-C.png": "7a5c25aaad6cc486a8acda17d41560c0dbe7957e7c75cdf18d1948c937b83d10",
+    "inputs/S05.mp4": "74b8b2e09b39cf3624b68471c488d0eca3f31550b32cf39fa2d80a1240b84f6d"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

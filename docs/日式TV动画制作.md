@@ -1,4 +1,4 @@
-# 日式 AI 动画制作 V3.7 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.8 · 现代日系 TV 动画赛璐璐
 
 对 Codex 说「用日式 TV 动画工作流拍一位女站务员归还失物，先做一镜」「用这篇小说做 30 秒现代日系赛璐璐动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」即可。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。无需先建小说、游戏短片或通用分镜任务。
 
@@ -11,6 +11,12 @@
 [逐轮导演复核](../.agents/skills/jp-tv-anime/references/director-loop.md) · [模型和档位](../.agents/skills/jp-tv-anime/references/h3-backend.md) · [普通话与混音](../.agents/skills/jp-tv-anime/references/voice.md) · [高清底片与局部补画](日式TV动画高清补画.md)
 
 [作者样帧提炼与色指定](../.agents/skills/jp-tv-anime/references/look.md) · [作画、声音与返修](../.agents/skills/jp-tv-anime/references/cel-direction.md) · [原画生成提示词](../.agents/skills/jp-tv-anime/references/image-prompts.md) · [日本作者六次制作记录研究](日本作者H3动画制作研究.md)
+
+## V3.8 按事件复核运动
+
+按照[运动复核指南](日式TV动画运动复核.md)先排人体结构、支点、物体响应和机位，最难的连续动作先试拍。成片按正常速度先看事件，再定位源姿势与切点。返修中，局部改善若破坏主要表演，应退回重做。流程主版本仍为 3，原分镜、审片记录与历史任务均可沿用。
+
+导出后可用 `py -3 tools/tv_anime_dynamics.py $id v001 --out revisions/dynamics-v001.json` 查实际剪辑的停顿、突跳与全部切点。对照旧任务用 `--baseline 旧任务ID v001`，外部曝光表与镜内切点见指南。检查结果与试拍时确定的演出要求一起复核。
 
 ## V3.6 正式镜用方案 C
 
@@ -63,7 +69,7 @@ py -3 tools/tv_anime.py check $id
 | 板字段 | 规则 |
 |---|---|
 | `schema/style/look` | 见[四段工作表](../.agents/skills/jp-tv-anime/assets/station-v2.json)。新板用 tv-cel/2 和固定风格名，model、line、palette、shadow、light 写本片具体基准。 |
-| `canvas/pilot/edit_frames` | H3 工作画布宽高为 32 的倍数。新片的横屏 FL2VA 与 V3.7 练习使用 1344 × 768。指定最易失败的一镜和整片剪辑总帧数。 |
+| `canvas/pilot/edit_frames` | H3 工作画布宽高为 32 的倍数。新片的横屏 FL2VA 与 V3.8 练习使用 1344 × 768。指定最易失败的一镜和整片剪辑总帧数。 |
 | `shots` | 按放映顺序。每镜唯一 id 如 S01，写 purpose、layout、start、action、end。上镜 end 与下镜 start 共用同一句交接说明。跳时写完整转场事件。 |
 | `refs` | 每镜按需选 identity、space、layout、action、state、continuity。各项 use 说明约束，file 可选，路径相对任务根。 |
 | `first/last` | FL2VA 首帧必填，可加尾帧。单张 RGB PNG，至少画布尺寸，V2 允许高度 2 像素取整差。Ref2VA 省略两项。画面不带字幕和色卡。 |
@@ -84,7 +90,7 @@ V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.js
 
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.7 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.8 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。自 V3.1 起，新任务在 `board` 与 `keys` 之间依次安排 `acting` 和 `animatic`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 

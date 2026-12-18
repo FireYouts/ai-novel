@@ -1,0 +1,112 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "version": "v001",
+      "use": [
+        0,
+        72
+      ],
+      "input_hash": "6d7cdeb33776f439ea7e220f3360b0bdf6d9819aaf9eff7eabc149e0d3f06048",
+      "sha256": "7061335591936e12285f54c71c16de9b0de89daf209638ab2bc68358a429613a",
+      "review_hash": "a4b5dec6c5c8a1a7138cde7eb7c89c2e01c0739a7955b084c357d0150422f90e"
+    },
+    {
+      "id": "S02",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "1c401ed1efa9aa82cb02d2cd84ed787703722fe281989a1d66347e70436b106c",
+      "sha256": "7e1972b92d0f39f31e92c6a9ba71af98c55bfbe10080f3a8c27e8aa7b3480a37",
+      "review_hash": "1a73389358d1c2914c0c1de763bd309f4633ebcf04eb3af053473def0af94699"
+    },
+    {
+      "id": "S03",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "c528a4def1dcd002b2537ed923241beec2478933116baf27ab1686b5dc981c14",
+      "sha256": "22be868ff683808656e1e937fc39777abe7bc3325315998bb94250be6a75892d",
+      "review_hash": "556c3df8b1505f3e2fb1ad8a8752d8a3d3adefcdc2d8b29a1635d01a59aa2511"
+    },
+    {
+      "id": "S04",
+      "version": "v001",
+      "use": [
+        0,
+        72
+      ],
+      "input_hash": "afd3953f5276c9a92138f76ccd7db37dbc1ca17c32f4fb06e7cb1e0a2b06dbf1",
+      "sha256": "de609bb2859ade40a3dfb6c10c386c67e2e69fc337100b372d29c062f1237bfb",
+      "review_hash": "be4a4a6dd4cabefa7523fda3eb28cc682dba5a5180dd918aa522598f696d035f"
+    },
+    {
+      "id": "S05",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "8b318bf87133cb1ba4ebe5b10c9bee7fb7cde13325a6e182f90d5c0bfbb7345a",
+      "sha256": "73faa033149d0c8d1c8ec3206fa660b7c038149209f4a90887a2ab4b4044d22e",
+      "review_hash": "1bf4b60b0ea4d257856eeab62c88fb392d20518e39b9cb5439f21377db5d19c5"
+    },
+    {
+      "id": "S06",
+      "version": "v001",
+      "use": [
+        0,
+        108
+      ],
+      "input_hash": "f63c7a1d598577c2362beb13160850cd56c1191ae28c0fc6fb9fd40276030ce7",
+      "sha256": "4bafedb62bc9426395d17f61554e01a3c12631622c0e02ab6008a254d61b4c81",
+      "review_hash": "083e60df310a265b35f17100c23b1b547524fb299ef538dba54eb8522f5fc5f5"
+    },
+    {
+      "id": "S07",
+      "version": "v001",
+      "use": [
+        0,
+        60
+      ],
+      "input_hash": "74903d4987766754d41130d443266bdb6d06a871170fa9e92a20b546b2a5c9f3",
+      "sha256": "dfa2bb1f92ca17e16a4c68827ebc016cae62964db8e54e102e9c78d314bac74a",
+      "review_hash": "6df13094a4688da96eba959aa4811f44271f1c5226ff77cd0e0377d8541a748d"
+    },
+    {
+      "id": "S08",
+      "version": "v001",
+      "use": [
+        0,
+        84
+      ],
+      "input_hash": "20806302d660f1fec10a1b065ce22bdaf5b6621a1fd6a19886dc8717f7b42770",
+      "sha256": "3cb498e53d9a70e2c5f97d929f4922e7fc592281ccd627b8a7f25b08125b1a87",
+      "review_hash": "dfccb5b66a3d7736ad4164ee8af843b8445dd535aa36a313bd417424d2339f31"
+    },
+    {
+      "id": "S09",
+      "version": "v001",
+      "use": [
+        0,
+        72
+      ],
+      "input_hash": "d60670a39c18d8f4e71d4635ca760cdb22aa8bc64cff977ff1d5a398ac4a9ab4",
+      "sha256": "66d0e616e91cadb6eb038d62d42f82e098c7d4da69ba24eb57a554073b6512a8",
+      "review_hash": "b80cbbaa496f2fa397cabd46d0c562aa92b496c4a8012cc208930ea0c81ebf2c"
+    }
+  ],
+  "board_hash": "ec6cec51783e6006ee4ccc1038763d8aad245ab7737bb2f5860ad2fd2cb2ee6f",
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/final.wav",
+    "source": "原曲主题、港口、桌面、脚步和衣料。按新底片另混 S82 第一次短笑气声，无对白。",
+    "gain_db": 0,
+    "sha256": "251e7bb447379d5ba0ea11cce87f7af9d87c217b9af745f779575fd8e8af0941"
+  },
+  "frames": 720
+}

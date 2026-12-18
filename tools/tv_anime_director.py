@@ -81,6 +81,7 @@ def pack(root, target, v, focus=None):
         questions=[
             "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
             "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+            "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
             "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。",
         ],
         range_note="use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。")
@@ -143,7 +144,7 @@ def compare(root, sid, left, right, anchors=None):
                    alignment="指定动作帧" if anchors is not None else "各自选段开头",
                    note=("两版从片头原速播放，先结束的一侧切为空屏和静音。左声轨 1，右声轨 2。" if whole else
                          "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。"),
-                   questions="哪一版先读懂动作？写下前后证据、改善、退步与保留项。两版均可退修。")
+                   questions="按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。")
     tv.WRITE(out / "compare.json", summary)
     return dict(video=str(preview), report=str(out / "compare.json"), **summary)
 

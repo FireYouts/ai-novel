@@ -1,0 +1,33 @@
+{
+  "sha256": "dfa2bb1f92ca17e16a4c68827ebc016cae62964db8e54e102e9c78d314bac74a",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "金夹栗发与 S04 一致。",
+    "line_shadow": "笑线细，口周补色接近肤色。",
+    "acting": "视线由下转上，张口再浅笑，头颈运动有限。",
+    "contact": "瞳孔沿上下睑受遮挡。",
+    "space": "推近到眼神找到外婆为止。",
+    "speech": "小口张开吸气状，无对白。",
+    "sound": "高音答句，未加假说话声。"
+  },
+  "evidence": [
+    {
+      "frame": 17,
+      "seen": "嘴张开，仍看向下方。",
+      "heard": "琴音连着和声。"
+    },
+    {
+      "frame": 43,
+      "seen": "嘴角弯起，眼睛高亮，头保持抬起。",
+      "heard": "听见明亮的收音。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    60
+  ],
+  "coverage": "看听源文件全段，按时序取帧、风险镜局部加密，听完整音轨。入轨后再看连续画面。原速真人试映未做。"
+}

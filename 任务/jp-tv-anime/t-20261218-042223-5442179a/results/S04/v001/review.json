@@ -1,0 +1,33 @@
+{
+  "sha256": "de609bb2859ade40a3dfb6c10c386c67e2e69fc337100b372d29c062f1237bfb",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "双金夹与黄领，栗色头发。",
+    "line_shadow": "新瞳孔在睑线内。",
+    "acting": "抬眼、下看、再看，头肩偏静。",
+    "contact": "无持物，虹膜没有穿过睑线。",
+    "space": "视线接右上。",
+    "speech": "抿嘴无话。",
+    "sound": "短高音后下行，移眼没有突兀拟音。"
+  },
+  "evidence": [
+    {
+      "frame": 14,
+      "seen": "眼珠上移，停向右上。",
+      "heard": "两三个亮音。"
+    },
+    {
+      "frame": 46,
+      "seen": "视线降至下边缘。",
+      "heard": "低弱的延音。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    72
+  ],
+  "coverage": "看听源文件全段，按时序取帧、风险镜局部加密，听完整音轨。入轨后再看连续画面。原速真人试映未做。"
+}

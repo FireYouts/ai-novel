@@ -1,0 +1,382 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "canvas": [
+    2048,
+    1152
+  ],
+  "pilot": "S08",
+  "edit_frames": 720,
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S01.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S01.mp4"
+      },
+      "frames": 72,
+      "use": [
+        0,
+        72
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "看海港",
+      "layout": "冬港全景，灯塔居右",
+      "start": "港口，夕照。",
+      "action": "海面亮纹向近处传播，海鸥经过。",
+      "end": "视线随光带切回木桌。",
+      "description": "冬港全景，灯塔居右。海面亮纹向近处传播，海鸥经过。",
+      "soundscape": "潮声、钢片琴和鸥声。",
+      "refs": {
+        "action": {
+          "use": "海面亮纹向近处传播，海鸥经过。"
+        },
+        "continuity": {
+          "use": "港口，夕照。 视线随光带切回木桌。"
+        },
+        "layout": {
+          "file": "inputs/harbour.png",
+          "use": "光带在左，灯塔在右，远山清楚。天空给鸥鸟留出横向路径。"
+        }
+      },
+      "key_review": "光带在左，灯塔在右，远山清楚。天空给鸥鸟留出横向路径。"
+    },
+    {
+      "id": "S02",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S02.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S02.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "偷偷玩",
+      "layout": "同一张木桌，机位固定，红左蓝右。",
+      "start": "视线随光带切回木桌。",
+      "action": "孩子从左侧送出红船，船身先停，松指后收回手。",
+      "end": "红船停在左侧，脚步逼近。",
+      "description": "同一张木桌，机位固定，红左蓝右。孩子从左侧送出红船，船身先停，松指后收回手。",
+      "soundscape": "擦桌声随运动停下，脚步从右入。",
+      "refs": {
+        "action": {
+          "use": "孩子从左侧送出红船，船身先停，松指后收回手。"
+        },
+        "continuity": {
+          "use": "视线随光带切回木桌。 红船停在左侧，脚步逼近。"
+        },
+        "layout": {
+          "file": "inputs/table.png",
+          "use": "木面下半段留给布船和手，桌面反光与光源同侧。手从左入，船停后撤手。"
+        }
+      },
+      "key_review": "木面下半段留给布船和手，桌面反光与光源同侧。手从左入，船停后撤手。"
+    },
+    {
+      "id": "S03",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S03.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S03.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "察觉",
+      "layout": "外婆近景，脸向左",
+      "start": "红船停在左侧，脚步逼近。",
+      "action": "外婆先转眼、再略压下巴，低头看向左下，在等待中收住。",
+      "end": "外婆严肃地看着左下。",
+      "description": "外婆近景，脸向左。外婆先转眼、再略压下巴，低头看向左下，在等待中收住。",
+      "soundscape": "低音落下，旋律变轻。",
+      "refs": {
+        "action": {
+          "use": "外婆先转眼、再略压下巴，低头看向左下，在等待中收住。"
+        },
+        "continuity": {
+          "use": "红船停在左侧，脚步逼近。 外婆严肃地看着左下。"
+        },
+        "layout": {
+          "file": "inputs/matron-C.png",
+          "use": "鼻梁细金镜、盘辫和白耳坠清晰。眼神向左下，孩子在画外。"
+        }
+      },
+      "key_review": "鼻梁细金镜、盘辫和白耳坠清晰。眼神向左下，孩子在画外。"
+    },
+    {
+      "id": "S04",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S04.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S04.mp4"
+      },
+      "frames": 72,
+      "use": [
+        0,
+        72
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "担心",
+      "layout": "孩子近景，脸向右",
+      "start": "外婆严肃地看着左下。",
+      "action": "女孩从桌面望向外婆，怯怯移开眼睛，试探着再看她。",
+      "end": "女孩等待右上方的回答。",
+      "description": "孩子近景，脸向右。女孩从桌面望向外婆，怯怯移开眼睛，试探着再看她。",
+      "soundscape": "琴音收短，移眼不配衣料声。",
+      "refs": {
+        "action": {
+          "use": "女孩从桌面望向外婆，怯怯移开眼睛，试探着再看她。"
+        },
+        "continuity": {
+          "use": "外婆严肃地看着左下。 女孩等待右上方的回答。"
+        },
+        "layout": {
+          "file": "inputs/child-C.png",
+          "use": "两枚金夹、栗发和黄领，向右上留空。视线走到下缘仍须保留睫线。"
+        }
+      },
+      "key_review": "两枚金夹、栗发和黄领，向右上留空。视线走到下缘仍须保留睫线。"
+    },
+    {
+      "id": "S05",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S05.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S05.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "松动",
+      "layout": "外婆特写，左下为孙女",
+      "start": "女孩等待右上方的回答。",
+      "action": "外婆的表情松弛，微笑垂眼，准备回应。",
+      "end": "外婆笑着看向桌面。",
+      "description": "外婆特写，左下为孙女。外婆的表情松弛，微笑垂眼，准备回应。",
+      "soundscape": "和弦回来，袖子轻响。",
+      "refs": {
+        "action": {
+          "use": "外婆的表情松弛，微笑垂眼，准备回应。"
+        },
+        "continuity": {
+          "use": "女孩等待右上方的回答。 外婆笑着看向桌面。"
+        },
+        "layout": {
+          "file": "inputs/matron-C.png",
+          "use": "沿用上镜的肩线、耳坠与领饰。微笑取原片后半段，不能重复上一镜的起势。"
+        }
+      },
+      "key_review": "沿用上镜的肩线、耳坠与领饰。微笑取原片后半段，不能重复上一镜的起势。"
+    },
+    {
+      "id": "S06",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S06.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S06.mp4"
+      },
+      "frames": 108,
+      "use": [
+        0,
+        108
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "加入",
+      "layout": "同一张木桌，机位固定，红左蓝右。",
+      "start": "外婆笑着看向桌面。",
+      "action": "蓝船从右入，停在红船旁，手指放开，镜头留在两船上。",
+      "end": "两船并排，蓝船停在右侧。",
+      "description": "同一张木桌，机位固定，红左蓝右。蓝船从右入，停在红船旁，手指放开，镜头留在两船上。",
+      "soundscape": "摩擦声在高音附近停下。",
+      "refs": {
+        "action": {
+          "use": "蓝船从右入，停在红船旁，手指放开，镜头留在两船上。"
+        },
+        "continuity": {
+          "use": "外婆笑着看向桌面。 两船并排，蓝船停在右侧。"
+        },
+        "layout": {
+          "file": "inputs/table.png",
+          "use": "窗格和桌面维持同一位置。蓝船从右进，不能越过左侧红船。"
+        }
+      },
+      "key_review": "窗格和桌面维持同一位置。蓝船从右进，不能越过左侧红船。"
+    },
+    {
+      "id": "S07",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S07.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S07.mp4"
+      },
+      "frames": 60,
+      "use": [
+        0,
+        60
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "看懂",
+      "layout": "孩子近景，维持右向",
+      "start": "两船并排，蓝船停在右侧。",
+      "action": "先看右下的新船，略停，抬眼向右上找外婆，嘴角微扬。",
+      "end": "女孩睁眼看着右上方的外婆，头未垂下。",
+      "description": "孩子近景，维持右向。先看右下的新船，略停，抬眼向右上找外婆，嘴角微扬。",
+      "soundscape": "高音答句，留出看清的时间。",
+      "refs": {
+        "action": {
+          "use": "先看右下的新船，略停，抬眼向右上找外婆，嘴角微扬。"
+        },
+        "continuity": {
+          "use": "两船并排，蓝船停在右侧。 女孩睁眼看着右上方的外婆，头未垂下。"
+        },
+        "layout": {
+          "file": "inputs/child-C.png",
+          "use": "两枚发夹留在画面内。保持抬头看向右上，嘴角与眼神另绘。"
+        }
+      },
+      "key_review": "两枚发夹留在画面内。保持抬头看向右上，嘴角与眼神另绘。"
+    },
+    {
+      "id": "S08",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S08.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S08.mp4"
+      },
+      "frames": 84,
+      "use": [
+        0,
+        84
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "回应",
+      "layout": "窗前中景，女孩左外婆右",
+      "start": "女孩睁眼看着右上方的外婆，头未垂下。",
+      "action": "对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。",
+      "end": "两人俯身微笑，下方红左蓝右。",
+      "description": "窗前中景，女孩左外婆右。对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。",
+      "soundscape": "外婆张口时一声很轻的笑气，两处衣料响，海声提前。",
+      "refs": {
+        "action": {
+          "use": "对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。",
+          "file": "inputs/lead.png"
+        },
+        "continuity": {
+          "use": "女孩睁眼看着右上方的外婆，头未垂下。 两人俯身微笑，下方红左蓝右。"
+        },
+        "layout": {
+          "file": "inputs/pair-C.png",
+          "use": "左小右大。眼镜落在鼻梁，窗格方向正确。中间参考图只给先后，底片须重查轮廓和耳坠。"
+        },
+        "state": {
+          "file": "inputs/land.png",
+          "use": "笑着停在桌边，两人的脸留在船尖之上。"
+        }
+      },
+      "key_review": "左小右大。眼镜落在鼻梁，窗格方向正确。中间参考图只给先后，底片须重查轮廓和耳坠。"
+    },
+    {
+      "id": "S09",
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S09.mp4",
+      "animatic": {
+        "method": "带声动态分镜，预演画面不入轨",
+        "file": "drafts/S09.mp4"
+      },
+      "frames": 72,
+      "use": [
+        0,
+        72
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "想象",
+      "layout": "水面全景，回到开头的灯塔",
+      "start": "两人俯身微笑，下方红左蓝右。",
+      "action": "两船沿着相同的透视向远方漂，片名浮现。",
+      "end": "海面、远航与淡出。",
+      "description": "水面全景，回到开头的灯塔。两船沿着相同的透视向远方漂，片名浮现。",
+      "soundscape": "琴音收束，海声淡去。",
+      "refs": {
+        "action": {
+          "use": "两船沿着相同的透视向远方漂，片名浮现。"
+        },
+        "continuity": {
+          "use": "两人俯身微笑，下方红左蓝右。 海面、远航与淡出。"
+        },
+        "layout": {
+          "file": "inputs/harbour.png",
+          "use": "日光方向和远山接回片首。红左蓝右，落水位置接双人镜。"
+        }
+      },
+      "key_review": "日光方向和远山接回片首。红左蓝右，落水位置接双人镜。"
+    }
+  ],
+  "animatic_audio": [
+    {
+      "file": "inputs/music.wav",
+      "frames": [
+        0,
+        720
+      ],
+      "gain_db": 0
+    }
+  ],
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/final.wav",
+    "source": "原曲主题、港口、桌面、脚步和衣料。按新底片另混 S82 第一次短笑气声，无对白。",
+    "gain_db": 0
+  }
+}

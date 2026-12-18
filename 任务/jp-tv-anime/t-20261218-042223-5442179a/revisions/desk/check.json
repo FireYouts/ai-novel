@@ -1,0 +1,51 @@
+{
+  "scope": "2-D control points at 1024x576. Tip centers are not contour contact points. Length differences include rounding to .001 px. No automatic anatomical verdict.",
+  "S02": {
+    "frames": 84,
+    "projected_bone_max_length_range_design_px": 0.002132,
+    "index_thumb_tip_center_gaps_design_px": {
+      "46": 14.411,
+      "47": 14.331,
+      "48": 14.33,
+      "49": 14.331,
+      "50": 16.058,
+      "51": 20.727,
+      "52": 27.556,
+      "53": 35.712,
+      "54": 44.337,
+      "55": 52.555,
+      "56": 59.489,
+      "57": 63.816,
+      "58": 64.292,
+      "59": 62.24,
+      "60": 59.553
+    },
+    "boat_peak_speed_2048_px_per_frame": 34.459,
+    "boat_stop_frame_local": 48,
+    "boat_peak_drift_after_stop_2048_px": 0.0
+  },
+  "S06": {
+    "frames": 108,
+    "projected_bone_max_length_range_design_px": 0.002117,
+    "index_thumb_tip_center_gaps_design_px": {
+      "58": 16.603,
+      "59": 16.511,
+      "60": 16.511,
+      "61": 16.511,
+      "62": 18.501,
+      "63": 23.882,
+      "64": 31.748,
+      "65": 41.146,
+      "66": 51.083,
+      "67": 60.552,
+      "68": 68.542,
+      "69": 73.527,
+      "70": 74.075,
+      "71": 71.71,
+      "72": 68.616
+    },
+    "boat_peak_speed_2048_px_per_frame": 29.32,
+    "boat_stop_frame_local": 60,
+    "boat_peak_drift_after_stop_2048_px": 0.0
+  }
+}

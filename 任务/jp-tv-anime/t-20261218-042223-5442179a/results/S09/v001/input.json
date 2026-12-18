@@ -1,0 +1,61 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S09",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S09.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S09.mp4"
+    },
+    "frames": 72,
+    "use": [
+      0,
+      72
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "想象",
+    "layout": "水面全景，回到开头的灯塔",
+    "start": "两人俯身微笑，下方红左蓝右。",
+    "action": "两船沿着相同的透视向远方漂，片名浮现。",
+    "end": "海面、远航与淡出。",
+    "description": "水面全景，回到开头的灯塔。两船沿着相同的透视向远方漂，片名浮现。",
+    "soundscape": "琴音收束，海声淡去。",
+    "refs": {
+      "action": {
+        "use": "两船沿着相同的透视向远方漂，片名浮现。"
+      },
+      "continuity": {
+        "use": "两人俯身微笑，下方红左蓝右。 海面、远航与淡出。"
+      },
+      "layout": {
+        "file": "inputs/harbour.png",
+        "use": "日光方向和远山接回片首。红左蓝右，落水位置接双人镜。"
+      }
+    },
+    "key_review": "日光方向和远山接回片首。红左蓝右，落水位置接双人镜。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/S09.mp4": "183e13a50e4e8c6b1deb1f3fdc2002a04af29e575cb7f293380151c8e2f94cce"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

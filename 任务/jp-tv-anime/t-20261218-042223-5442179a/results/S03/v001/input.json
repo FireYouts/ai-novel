@@ -1,0 +1,61 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S03",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S03.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S03.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "察觉",
+    "layout": "外婆近景，脸向左",
+    "start": "红船停在左侧，脚步逼近。",
+    "action": "外婆先转眼、再略压下巴，低头看向左下，在等待中收住。",
+    "end": "外婆严肃地看着左下。",
+    "description": "外婆近景，脸向左。外婆先转眼、再略压下巴，低头看向左下，在等待中收住。",
+    "soundscape": "低音落下，旋律变轻。",
+    "refs": {
+      "action": {
+        "use": "外婆先转眼、再略压下巴，低头看向左下，在等待中收住。"
+      },
+      "continuity": {
+        "use": "红船停在左侧，脚步逼近。 外婆严肃地看着左下。"
+      },
+      "layout": {
+        "file": "inputs/matron-C.png",
+        "use": "鼻梁细金镜、盘辫和白耳坠清晰。眼神向左下，孩子在画外。"
+      }
+    },
+    "key_review": "鼻梁细金镜、盘辫和白耳坠清晰。眼神向左下，孩子在画外。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/matron-C.png": "7a5c25aaad6cc486a8acda17d41560c0dbe7957e7c75cdf18d1948c937b83d10",
+    "inputs/S03.mp4": "d27c9acf929fc0b513b9b0a789b701ab726b311570413a15a737ee01f6119e98"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

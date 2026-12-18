@@ -1,0 +1,61 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S02",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S02.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S02.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "偷偷玩",
+    "layout": "同一张木桌，机位固定，红左蓝右。",
+    "start": "视线随光带切回木桌。",
+    "action": "孩子从左侧送出红船，船身先停，松指后收回手。",
+    "end": "红船停在左侧，脚步逼近。",
+    "description": "同一张木桌，机位固定，红左蓝右。孩子从左侧送出红船，船身先停，松指后收回手。",
+    "soundscape": "擦桌声随运动停下，脚步从右入。",
+    "refs": {
+      "action": {
+        "use": "孩子从左侧送出红船，船身先停，松指后收回手。"
+      },
+      "continuity": {
+        "use": "视线随光带切回木桌。 红船停在左侧，脚步逼近。"
+      },
+      "layout": {
+        "file": "inputs/table.png",
+        "use": "木面下半段留给布船和手，桌面反光与光源同侧。手从左入，船停后撤手。"
+      }
+    },
+    "key_review": "木面下半段留给布船和手，桌面反光与光源同侧。手从左入，船停后撤手。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/table.png": "c59c8cb7074840ca4b632b4d48948c0c94404b92e9fe0c2863e95b516551cbfd",
+    "inputs/S02.mp4": "3f8730474dcb60915f3adebfb34ca1c8185fee6bca412e0a666c6cccc024033c"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

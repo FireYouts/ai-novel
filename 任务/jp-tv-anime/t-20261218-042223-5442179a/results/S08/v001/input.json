@@ -1,0 +1,68 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S08",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S08.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S08.mp4"
+    },
+    "frames": 84,
+    "use": [
+      0,
+      84
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "回应",
+    "layout": "窗前中景，女孩左外婆右",
+    "start": "女孩睁眼看着右上方的外婆，头未垂下。",
+    "action": "对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。",
+    "end": "两人俯身微笑，下方红左蓝右。",
+    "description": "窗前中景，女孩左外婆右。对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。",
+    "soundscape": "外婆张口时一声很轻的笑气，两处衣料响，海声提前。",
+    "refs": {
+      "action": {
+        "use": "对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。",
+        "file": "inputs/lead.png"
+      },
+      "continuity": {
+        "use": "女孩睁眼看着右上方的外婆，头未垂下。 两人俯身微笑，下方红左蓝右。"
+      },
+      "layout": {
+        "file": "inputs/pair-C.png",
+        "use": "左小右大。眼镜落在鼻梁，窗格方向正确。中间参考图只给先后，底片须重查轮廓和耳坠。"
+      },
+      "state": {
+        "file": "inputs/land.png",
+        "use": "笑着停在桌边，两人的脸留在船尖之上。"
+      }
+    },
+    "key_review": "左小右大。眼镜落在鼻梁，窗格方向正确。中间参考图只给先后，底片须重查轮廓和耳坠。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/lead.png": "61e1071c442ea19cbf914c520ec73de285bc43c2538c423536ee949db01dbb0d",
+    "inputs/pair-C.png": "fbb51d46756fa17f5e43c42022a183ba0d24bc8b7fe2da9e2f627ace479bd7dc",
+    "inputs/land.png": "a288eb35efc910cb2485988f0b3f7e984883a2eb0453eb10eacff17fad5238a1",
+    "inputs/S08.mp4": "94fda44e1fddb1401cd6bbb4d467dd3fa488c300ab7c2f1fdfb1b3ed2fa78b90"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

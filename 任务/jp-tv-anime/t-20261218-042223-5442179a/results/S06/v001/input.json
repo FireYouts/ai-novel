@@ -1,0 +1,61 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S06",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S06.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S06.mp4"
+    },
+    "frames": 108,
+    "use": [
+      0,
+      108
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "加入",
+    "layout": "同一张木桌，机位固定，红左蓝右。",
+    "start": "外婆笑着看向桌面。",
+    "action": "蓝船从右入，停在红船旁，手指放开，镜头留在两船上。",
+    "end": "两船并排，蓝船停在右侧。",
+    "description": "同一张木桌，机位固定，红左蓝右。蓝船从右入，停在红船旁，手指放开，镜头留在两船上。",
+    "soundscape": "摩擦声在高音附近停下。",
+    "refs": {
+      "action": {
+        "use": "蓝船从右入，停在红船旁，手指放开，镜头留在两船上。"
+      },
+      "continuity": {
+        "use": "外婆笑着看向桌面。 两船并排，蓝船停在右侧。"
+      },
+      "layout": {
+        "file": "inputs/table.png",
+        "use": "窗格和桌面维持同一位置。蓝船从右进，不能越过左侧红船。"
+      }
+    },
+    "key_review": "窗格和桌面维持同一位置。蓝船从右进，不能越过左侧红船。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/table.png": "c59c8cb7074840ca4b632b4d48948c0c94404b92e9fe0c2863e95b516551cbfd",
+    "inputs/S06.mp4": "4db390b40e4b573ef76b5d0447d7499a421978aa1d0019b5d860ed2ee85c7607"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

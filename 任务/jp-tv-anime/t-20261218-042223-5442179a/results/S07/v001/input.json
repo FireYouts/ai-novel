@@ -1,0 +1,61 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "外婆盘辫配细金镜架和珍珠耳坠，女孩琥珀眼、栗色短发和两枚金夹。",
+    "line": "TV 赛璐璐的细彩线和分束发丝，眼睑上深下浅。",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S07",
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S07.mp4",
+    "animatic": {
+      "method": "带声动态分镜，预演画面不入轨",
+      "file": "drafts/S07.mp4"
+    },
+    "frames": 60,
+    "use": [
+      0,
+      60
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "看懂",
+    "layout": "孩子近景，维持右向",
+    "start": "两船并排，蓝船停在右侧。",
+    "action": "先看右下的新船，略停，抬眼向右上找外婆，嘴角微扬。",
+    "end": "女孩睁眼看着右上方的外婆，头未垂下。",
+    "description": "孩子近景，维持右向。先看右下的新船，略停，抬眼向右上找外婆，嘴角微扬。",
+    "soundscape": "高音答句，留出看清的时间。",
+    "refs": {
+      "action": {
+        "use": "先看右下的新船，略停，抬眼向右上找外婆，嘴角微扬。"
+      },
+      "continuity": {
+        "use": "两船并排，蓝船停在右侧。 女孩睁眼看着右上方的外婆，头未垂下。"
+      },
+      "layout": {
+        "file": "inputs/child-C.png",
+        "use": "两枚发夹留在画面内。保持抬头看向右上，嘴角与眼神另绘。"
+      }
+    },
+    "key_review": "两枚发夹留在画面内。保持抬头看向右上，嘴角与眼神另绘。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/child-C.png": "87ed6014681710b17d62ed7d74033bca08336e2bfac081b5c35f37cfc5a5ffe1",
+    "inputs/S07.mp4": "9b70ac41f3734b801bcb42db08b5b74ac0ec93a079b5e4e750299b878ce0e275"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "original"
+  }
+}

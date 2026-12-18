@@ -1,0 +1,62 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "旅馆外婆盘发金丝眼镜，女孩栗色短发。",
+    "line": "暖褐面线，发梢收尖",
+    "palette": "铜橙与松绿",
+    "shadow": "颌下和发际一层硬影",
+    "light": "左上夕阳与海蓝反光"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S82",
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "frames": 73,
+    "use": [
+      0,
+      73
+    ],
+    "keys_ok": true,
+    "lines": [],
+    "purpose": "分开起动，保留最后的对视和一起靠近",
+    "layout": "窗前中景，女孩左外婆右",
+    "start": "女孩睁眼看着右上方的外婆，头未垂下。",
+    "action": "对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。",
+    "end": "两人俯身微笑，下方红左蓝右。",
+    "description": "Single locked camera. Traditional hand-drawn Japanese 2D TV anime. Crisp colored outlines and clean cel shading. A quiet, affectionate exchange in three fluid beats. The girl on the left smiles up at the woman on the right. FIRST only the elderly woman gently leans forward and down in a smooth arc, smiling and closing her eyes, her gold oval spectacles stay firmly on the bridge of her nose. Her pearl earrings follow with a small delayed swing. The child keeps watching her. THEN the child imitates her with a little delighted dip, eyes curving into a closed smile as the short hair follows with a soft bounce. They settle together just above the edge of the table. Unhurried, gentle ease in and ease out, stable proportions. Closed lips throughout. Their hands stay below the table. Empty wooden table, steady lighting, motionless background.",
+    "soundscape": "A distant soft sea breeze in the quiet room. No voices, no music.",
+    "refs": {
+      "space": {
+        "file": "inputs/harbour.png",
+        "use": "灯塔居右，夕照向左，沿同一海平线取景。"
+      },
+      "action": {
+        "use": "对视后外婆先向桌面俯身，孩子随后靠近，停在共同的笑容里。"
+      }
+    },
+    "first": "inputs/pair-C.png",
+    "seed": 8409,
+    "key_review": "起点两人对望，F36 中间姿势为女孩仍抬眼、外婆已先弯腰，终点笑容和耳坠在上方，预留桌面贴合两船。中图接缝限于参考，不入轨。",
+    "last": "inputs/land.png",
+    "guides": [
+      {
+        "frame": 36,
+        "file": "inputs/lead.png"
+      }
+    ]
+  },
+  "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 3.04-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Single locked camera. Traditional hand-drawn Japanese 2D TV anime. Crisp colored outlines and clean cel shading. A quiet, affectionate exchange in three fluid beats. The girl on the left smiles up at the woman on the right. FIRST only the elderly woman gently leans forward and down in a smooth arc, smiling and closing her eyes, her gold oval spectacles stay firmly on the bridge of her nose. Her pearl earrings follow with a small delayed swing. The child keeps watching her. THEN the child imitates her with a little delighted dip, eyes curving into a closed smile as the short hair follows with a soft bounce. They settle together just above the edge of the table. Unhurried, gentle ease in and ease out, stable proportions. Closed lips throughout. Their hands stay below the table. Empty wooden table, steady lighting, motionless background.\noverall_soundscape: A distant soft sea breeze in the quiet room. No voices, no music.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/harbour.png": "1db0e910469663b9678f093f15534509de0503b009256ec5b2c1c6535cd02061",
+    "inputs/pair-C.png": "fbb51d46756fa17f5e43c42022a183ba0d24bc8b7fe2da9e2f627ace479bd7dc",
+    "inputs/land.png": "a288eb35efc910cb2485988f0b3f7e984883a2eb0453eb10eacff17fad5238a1",
+    "inputs/lead.png": "61e1071c442ea19cbf914c520ec73de285bc43c2538c423536ee949db01dbb0d"
+  }
+}

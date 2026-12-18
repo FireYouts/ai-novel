@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第二艘船 · 新旧同屏</title>
+<style>
+:root{--ink:#17333a;--sea:#126665;--rust:#b14c34;--paper:#f6f4ed;--border:#c8d1cc;--muted:#536b6e;--chip:#fffefa;--gold:#ecb56c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit}
+button,select,input[type=number]{background:var(--chip);border:1px solid var(--border);border-radius:7px;padding:.35em .72em;min-height:34px}
+button,select,input[type=range]{cursor:pointer}
+button:hover:not(:disabled),select:hover{border-color:var(--sea);color:var(--sea)}
+button:disabled,select:disabled{opacity:.46;cursor:default}
+:focus-visible{outline:3px solid #e19a42;outline-offset:3px}
+button[aria-pressed=true],button.primary{color:white;background:var(--sea);border-color:var(--sea)}
+button.primary:hover:not(:disabled),button[aria-pressed=true]:hover:not(:disabled){background:#094d50;color:white}
+h1,h2,p,figure{margin:0}
+h1,.serif{font-family:"Songti SC",SimSun,serif}
+h1{font-size:clamp(25px,2.2vw,36px);letter-spacing:.09em;line-height:1.2}
+h2{font-size:17px}
+main{width:min(98%,1820px);margin:auto;padding:20px clamp(12px,2vw,28px) 32px}
+header,.row,.bar,figcaption,.group{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--border);padding-bottom:13px}
+.title{display:flex;align-items:center;gap:14px}
+.title svg{width:75px;height:46px}
+.note,small,.muted{color:var(--muted);font-size:13px}
+.meta{font-size:12px;color:var(--sea);letter-spacing:.12em;font-weight:bold}
+.status{color:var(--sea);background:#e3efea;border-radius:20px;padding:5px 12px;font-size:13px}
+.status.warn{background:#ffeddb;color:#8f3d27}
+#err{color:#78260e;background:#fce3cf;margin-top:14px;padding:10px;border-radius:8px}
+#err a{color:inherit}
+.films{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+figure{min-width:0;background:#fffefa;border-radius:10px;overflow:hidden;border:1px solid var(--border)}
+figcaption{padding:8px 13px;justify-content:space-between;gap:4px}
+figure:first-child{--key:var(--rust)}
+figure:last-child{--key:var(--sea)}
+figcaption b{font-size:16px;color:var(--key)}
+.slot{display:flex;align-items:center;gap:6px}
+.slot i{height:8px;width:8px;border-radius:50%;background:var(--key)}
+.frame{font-family:ui-monospace,Consolas,monospace;color:var(--key);font-weight:700}
+video{display:block;aspect-ratio:16/9;object-fit:contain;width:100%;background:#132a31}
+.local{padding:8px 12px;font-size:13px;gap:6px}
+.local input{width:72px;font-family:Consolas,monospace;font-size:15px}
+.local button{width:35px}
+.local .muted{margin-left:auto}
+.panel{padding:14px 18px;background:var(--ink);color:#f7f6eb;border-radius:10px;font-size:14px}
+.panel .group{gap:7px}
+.panel button,.panel select{background:#284951;border:1px solid #557377}
+.panel button:not(:disabled):hover,.panel select:hover,.panel button[aria-pressed=true]{color:#fff7e2;background:#3a6167;border-color:var(--gold)}
+.panel button.primary{min-width:110px;background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:bold}
+.panel button.primary:hover:not(:disabled){background:#fed69d;color:var(--ink)}
+.panel small{color:#c9d9d7}
+.panel output{font-family:ui-monospace,Consolas,monospace;letter-spacing:.025em}
+.timeline{margin:12px 4px 10px}
+#seek{display:block;width:100%;height:19px;margin:0;appearance:none;background:transparent}
+#seek::-webkit-slider-runnable-track{background:var(--fill);height:5px;border-radius:4px}
+#seek::-webkit-slider-thumb{appearance:none;height:15px;width:15px;background:white;border-radius:50%;margin-top:-5px}
+#seek::-moz-range-track{height:5px;background:var(--fill);border-radius:4px}
+#seek::-moz-range-thumb{background:white;border-radius:50%;border:0}
+#seek:disabled{opacity:.45}
+.ruler{height:19px;font-size:12px;color:#b5cdcd;display:flex;justify-content:space-between}
+#span{color:#ffdcab}
+.actions{border-top:1px solid #38575c;padding-top:11px}
+.actions button{min-height:29px;padding:3px 9px}
+#topics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:11px 0 12px}
+#topics button{text-align:left;padding:9px 12px;font-size:15px}
+#topics small{display:block;margin-top:2px}
+#topics [aria-pressed=true] small{color:#cdf1e6}
+section{padding-top:18px}
+#hint{background:#fffefa;border-left:3px solid var(--rust);padding:12px 14px;border-radius:0 8px 8px 0}
+#marks{margin-top:9px;gap:6px}
+#marks button{font-size:13px;min-height:30px}
+#marks button.pair{border-color:#a96446;color:#8f3823}
+footer{padding-top:13px;color:var(--muted);font-size:13px}
+kbd{font:12px Consolas,monospace;font-weight:bold;padding:2px 5px;border:1px solid var(--border);border-radius:4px}
+@media(max-width:1000px){#topics{grid-template-columns:repeat(3,1fr)}.local .muted{display:none}main{width:100%}.panel{padding:12px}.films{gap:8px}}
+@media(max-width:680px){.films{grid-template-columns:1fr}.title svg{width:55px}.local{padding:5px 10px}.panel{font-size:13px}#topics{grid-template-columns:1fr 1fr}.local .muted{display:block}main{padding-top:10px}.group{gap:4px}header{gap:6px}}
+</style>
+<main>
+<header>
+ <div class="title">
+  <svg viewBox="0 0 90 54" aria-hidden="true">
+    <path d="M1 27 15 43H39L54 27 27 34Z" fill="#fffdf4" stroke="#b14c34" stroke-width="1.6"/>
+    <path d="M12 30 27 9 44 30 27 34Z" fill="#fffdf5" stroke="#b14c34" stroke-width="1.6"/>
+    <path d="M27 10V33L42 29Z" fill="#f9bf8d"/>
+    <path d="M38 20 51 35H74L89 20 64 27Z" fill="#fffdf4" stroke="#126665" stroke-width="1.6"/>
+    <path d="M48 22 64 2 80 22 64 27Z" fill="#fffdf5" stroke="#126665" stroke-width="1.6"/>
+    <path d="M64 3V26L78 22Z" fill="#a9cfc4"/>
+    <path d="M9 49H47M55 41H81" stroke="#799492" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  <div><div class="meta">动画审片　/　新旧同屏</div><h1>第二艘船</h1></div>
+ </div>
+ <div class="row"><span class="muted">30 秒　·　24 帧/秒　·　720 帧</span><span id="status" class="status" aria-live="polite">读取两版影片…</span></div>
+</header>
+<p id="err" hidden role="alert"></p>
+<div class="films">
+ <figure>
+  <figcaption><div class="slot"><i></i><b>原版 V3.7</b></div><output id="time0" class="frame"></output></figcaption>
+  <video preload="auto" playsinline muted aria-label="原版 V3.7" src="../../t-20261218-014737-504da841/exports/v001/film.mp4"></video>
+  <div class="row local"><label for="frame0">原版停帧</label><button id="less0" aria-label="原版前一帧">−</button><input id="frame0" type="number" min="0" max="719" value="0"><button id="more0" aria-label="原版后一帧">＋</button><span class="muted">双人镜从 F588 开始</span></div>
+ </figure>
+ <figure>
+  <figcaption><div class="slot"><i></i><b>重制 V3.8</b></div><output id="time1" class="frame"></output></figcaption>
+  <video preload="auto" playsinline muted aria-label="重制 V3.8" src="v001/film.mp4"></video>
+  <div class="row local"><label for="frame1">重制停帧</label><button id="less1" aria-label="重制前一帧">−</button><input id="frame1" type="number" min="0" max="719" value="0"><button id="more1" aria-label="重制后一帧">＋</button><span class="muted">双人镜从 F564 开始</span></div>
+ </figure>
+</div>
+<div class="panel">
+ <div class="bar">
+  <div class="group"><button id="play" class="primary">▶　播放</button><button id="prev">前一帧</button><button id="next">后一帧</button><button id="same" title="重制版跳到原版当前时码">对齐时码</button></div>
+  <div class="group"><label for="rate">速度</label><select id="rate"><option value="0.25">¼ 倍</option><option value="0.5">½ 倍</option><option value="0.75">¾ 倍</option><option value="1" selected>原速</option></select><label for="audio">声音</label><select id="audio"><option value="0">原版</option><option value="1" selected>重制</option><option value="-1">静音</option></select></div>
+ </div>
+ <div class="timeline">
+  <input type="range" aria-label="按原版时码定位" id="seek" min="0" max="719" value="0" step="1">
+  <div class="ruler" id="ruler"></div>
+ </div>
+ <div class="bar actions">
+  <div class="group"><button id="markA">设起点 A</button><button id="markB">设终点 B</button><output id="span"></output><button id="loop" aria-pressed="false">循环</button><button id="replay">从 A 播放</button></div>
+  <button id="all">返回全片</button>
+ </div>
+</div>
+<section>
+ <div class="bar"><h2>按问题查看</h2><span class="muted">选片段后按播放，或直接点下方的帧号</span></div>
+ <div id="topics"></div>
+ <div id="hint"><p id="description"></p><div id="marks" class="row"></div></div>
+</section>
+<footer><kbd>Space</kbd> 播放 / 暂停　<kbd>←</kbd> <kbd>→</kbd> 两片逐帧　·　帧号从 0 起，B 为最后一帧。单独调整一侧停帧会保留两版帧差，并重设为双方都能播放的范围。进度条和 A、B 使用原版时码。<br>精确对照时请暂停并等待两侧定位完成。播放时跟随有声一侧，静音时以原版为准。页面直接读取两个项目下的本地 MP4，请保留文件相对位置。</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const films=[...document.querySelectorAll('video')], fps=24, last=719;
+const controls=[...document.querySelectorAll('button,select,input')];
+const presets=[
+ ['人体结构 · 第一次放手',72,155,
+  '先看 4.71 秒的掌部轮廓和指根，再看受力、松指、回腕有没有先后。', [104,113,120,126,131]],
+ ['运镜 · 第二次入画',396,479,
+  '17–19 秒，先盯窗框和远处灯塔，再追踪进入画面的船。比较 19.04 秒的手型和松指前后的接触。',[396,408,426,441,457,462,469]],
+ ['接镜 · 近景到同框',504,647,
+  '原版 21–24.5 秒闭眼低头，切到双人镜时姿势复位。重制版在 23.5 秒切入。比较两版切点前后，也可以将各自的同一动作阶段并排。',[504,563,564,587,588,[587,563,'各自切前'],[588,564,'各自切后']]],
+ ['流畅性 · 俯身',564,647,
+  '原版 F621–624 有连续跳步。新版外婆先俯身，女孩随后跟上。用最后两个按钮按动作对齐。新版 F587、591 看外婆的鬓角，F616 看女孩的刘海，快动时还有拖影。',[587,591,605,616,621,622,623,624,[622,587,'外婆俯身'],[624,616,'女孩俯身']]],
+ ['物理 · 进入海面',636,719,
+  '检查桌面和海面的接点，追踪两船的相对间距、大小、遮挡和水面反馈。',[640,647,648,667,683,702]],
+ ['残留 · 近景停顿',156,395,
+  '重制版仍有四处轻微停顿候选。点帧号，用左右键看相邻姿势，然后原速复看。留意眼镜框和下巴，区分有意停留和突然一跳。',[204,216,342,390]]
+];
+let ready=false,playing=false,repeating=false,focus=-1,lastSync=-Infinity;
+let A=0,B=last,pos=0,delta=0,token=0,raf=0;
+const bound=(x,lo,hi)=>Math.max(lo,Math.min(hi,x));
+const lo=()=>Math.max(0,-delta), hi=()=>Math.min(last,last-delta);
+const pair=()=>[pos,pos+delta];
+const label=f=>'F'+String(f).padStart(3,'0')+'　'+(f/fps).toFixed(3)+' 秒';
+const frame=v=>bound(Math.floor(v.currentTime*fps+1e-6),0,last);
+const center=f=>(f+.5)/fps;
+const setStatus=()=>{
+ if(!ready)return;
+ const busy=films.some(v=>v.seeking);
+ const offset=delta===0?'同一时码':'重制帧号 '+(delta>0?'+':'')+delta+' 帧';
+ const msg=(busy?'定位中 · ':playing?'播放中 · ':'暂停 · ')+offset;
+ if($('status').textContent!==msg)$('status').textContent=msg;
+ $('status').classList.toggle('warn',delta!==0);
+};
+function btn(txt,run){
+ const b=document.createElement('button');
+ b.textContent=txt;b.onclick=run;return b;
+}
+function paint(){
+ pair().forEach((f,i)=>{
+  $('time'+i).textContent=label(f);
+  if(document.activeElement!==$('frame'+i))$('frame'+i).value=f;
+  $('less'+i).disabled=!ready||f===0;
+  $('more'+i).disabled=!ready||f===last;
+ });
+ $('play').textContent=playing?'Ⅱ　暂停':'▶　播放';
+ $('prev').disabled=!ready||pos<=lo();
+ $('next').disabled=!ready||pos>=hi();
+ $('same').disabled=!ready||delta===0;
+ $('seek').value=pos;
+ $('seek').setAttribute('aria-valuetext',label(pos));
+ setStatus();
+}
+function range(){
+ const seek=$('seek');
+ seek.min=lo();seek.max=hi();
+ const pct=f=>100*(f-lo())/Math.max(hi()-lo(),1)+'%';
+ seek.style.setProperty('--fill','linear-gradient(90deg,#60767a '+pct(A)+',var(--gold) '+pct(A)+',var(--gold) '+pct(B)+',#60767a '+pct(B)+')');
+ $('ruler').replaceChildren();
+ const n=hi()-lo()<48?1:6;
+ for(let j=0;j<=n;j++){
+  const tag=document.createElement('span');
+  tag.textContent=((lo()+(hi()-lo()+1)*j/n)/fps).toFixed(delta?2:0)+'s';
+  $('ruler').append(tag);
+ }
+ $('span').textContent='F'+A+' – F'+B+' · '+((B-A+1)/fps).toFixed(2)+'s';
+ $('loop').setAttribute('aria-pressed',String(repeating));
+ [...$('topics').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===focus)));
+}
+function stop(){
+ token++;playing=false;
+ cancelAnimationFrame(raf);
+ films.forEach(v=>v.pause());
+}
+function locate(at){
+ stop();
+ pos=bound(Math.round(at),lo(),hi());
+ if(ready)pair().forEach((f,i)=>{ films[i].currentTime=center(f) });
+ paint();
+}
+function align(a,b){
+ delta=b-a;A=lo();B=hi();repeating=false;
+ range();locate(a);
+}
+function single(i,value){
+ const frames=pair();
+ frames[i]=bound(Math.round(value),0,last);
+ $('frame'+i).value=frames[i];
+ align(...frames);
+}
+function toggleAudio(){
+ films.forEach(v=>v.muted=true);
+ if(+$('audio').value>=0)films[+$('audio').value].muted=false;
+}
+function done(){
+ if(!playing)return;
+ if(repeating&&A<B){locate(A);play();}
+ else locate(B);
+}
+function tick(){
+ if(!playing)return;
+ const [a,b]=films;
+ if(a.ended||b.ended||a.currentTime>=(B+1)/fps){done();return}
+ if(!a.seeking&&!b.seeking&&a.readyState>=2&&b.readyState>=2){
+  // Keep the audible clip running steadily. Seeking at every small clock
+  // mismatch causes repeated keyframe decoding, especially from local disk.
+  const useNew=+$('audio').value===1;
+  const [master,other,offset]=useNew?[b,a,-delta/fps]:[a,b,delta/fps];
+  const drift=other.currentTime-master.currentTime-offset;
+  const speed=+$('rate').value;
+  if(master.playbackRate!==speed)master.playbackRate=speed;
+  const now=performance.now();
+  if(Math.abs(drift)>3/fps && now-lastSync>1200){
+   lastSync=now;
+   other.currentTime=bound(master.currentTime+offset,0,center(last));
+  }
+  const rate=speed*(Math.abs(drift)<.018?1:bound(1-drift*1.3,.94,1.06));
+  if(Math.abs(rate-other.playbackRate)>.004)other.playbackRate=rate;
+  const f=bound(frame(a),lo(),hi());
+  if(f!==pos){pos=f;paint()}
+ }
+ raf=requestAnimationFrame(tick);
+}
+function play(){
+ if(!ready||playing)return;
+ if(pos<A||pos>=B)locate(A);
+ if(A===B)return;
+ $('err').hidden=true;
+ const id=++token;
+ playing=true;toggleAudio();
+ films.forEach(v=>v.playbackRate=+$('rate').value);
+ paint();
+ Promise.all(films.map(v=>v.play())).then(()=>{
+  if(playing&&id===token)tick();
+ }).catch(()=>{
+  if(id!==token)return;
+  locate(pos);$('err').hidden=false;
+  $('err').textContent='未能启动双片播放。请确认两个影片都已加载，或切至静音再试。';
+ });
+}
+function pause(){
+ if(playing)locate(bound(frame(films[0]),A,B));
+}
+function choose(i){
+ focus=i;
+ delta=0; repeating=false;
+ const item=presets[i]||['',0,last,'两版总长均为 30 秒。先看全片，或选择上面的片段，按同一时码与同一动作分别对照。',[]];
+ A=item[1];B=item[2];
+ $('description').textContent=item[3];
+ const marks=$('marks');marks.replaceChildren();
+ for(const m of item[4]){
+  const dual=Array.isArray(m);
+  const b=btn(dual?m[2]+' · F'+m[0]+' / F'+m[1]:'F'+m,()=>{
+   if(dual){
+    align(m[0],m[1]);
+    A=Math.max(lo(),m[0]-22);B=Math.min(hi(),m[0]+44);range();
+   }else{
+    if(delta!==0){delta=0;A=item[1];B=item[2];range()}
+    locate(m);
+   }
+  });
+  if(dual)b.className='pair';
+  marks.append(b);
+ }
+ range();locate(A);
+}
+presets.forEach(([name,a,b],i)=>{
+ const btt=btn(name,()=>choose(i));
+ const small=document.createElement('small');
+ small.textContent=(a/24).toFixed(2)+' – '+((b+1)/24).toFixed(2)+' 秒';
+ btt.append(small);$('topics').append(btt);
+});
+$('play').onclick=()=>playing?pause():play();
+$('prev').onclick=()=>locate(pos-1);
+$('next').onclick=()=>locate(pos+1);
+$('seek').oninput=()=>locate(+$('seek').value);
+$('markA').onclick=()=>{pause();A=pos;B=B<=A?hi():B;range()};
+$('markB').onclick=()=>{pause();B=pos;A=A>=B?lo():A;range()};
+$('same').onclick=()=>align(pos,pos);
+$('all').onclick=()=>choose(-1);
+$('loop').onclick=()=>{repeating=!repeating;range()};
+$('replay').onclick=()=>{locate(A);play()};
+$('rate').onchange=()=>films.forEach(v=>v.playbackRate=+$('rate').value);
+$('audio').onchange=toggleAudio;
+document.addEventListener('keydown',e=>{
+ if(!ready||e.ctrlKey||e.metaKey||e.altKey||/INPUT|SELECT/.test(e.target.tagName))return;
+ if(e.code==='Space'){
+  e.preventDefault();if(!e.repeat)$('play').click();
+ }else if(e.code==='ArrowLeft'||e.code==='ArrowRight'){
+  e.preventDefault();locate(pos+(e.code==='ArrowLeft'?-1:1));
+ }
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+function init(){
+ if(films.some(v=>v.error)){
+  stop();ready=false;controls.forEach(b=>b.disabled=true);
+  $('err').hidden=false;
+  $('status').textContent='影片加载失败';
+  $('err').textContent='无法读取'+films.map((v,i)=>v.error?(i?'重制版':'原版'):'').filter(Boolean).join('、')+'。请确认本地文件已就绪，使用支持 H.264 的浏览器重新打开本页。';
+  return;
+ }
+ if(ready||films.some(v=>v.readyState<1))return;
+ if(films.some(v=>Math.abs(v.duration-30)>1/fps)){
+  $('status').textContent='时长不匹配';
+  $('err').hidden=false;$('err').textContent='请使用本任务原版和重制版的两份 30 秒影片。';return;
+ }
+ ready=true;controls.forEach(b=>b.disabled=false);
+ choose(-1);
+}
+films.forEach((v,i)=>{
+ v.onloadedmetadata=init;v.onerror=init;
+ v.onseeked=setStatus;v.onended=done;
+ const input=$('frame'+i);
+ input.onfocus=()=>{pause();input.value=pair()[i]};
+ input.onchange=()=>{
+  if(input.value.trim()!==''&&Number.isFinite(input.valueAsNumber))single(i,input.valueAsNumber);
+  input.value=pair()[i];
+ };
+ input.onkeydown=e=>{if(e.key==='Enter')input.blur()};
+ $('less'+i).onclick=()=>single(i,pair()[i]-1);
+ $('more'+i).onclick=()=>single(i,pair()[i]+1);
+});
+controls.push(...$('topics').children);
+controls.forEach(b=>b.disabled=true);
+range();paint();init();
+</script>
+</html>

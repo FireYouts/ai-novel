@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-042223-5442179a",
+  "title": "《第二艘船》· V3.8 运动与摄影重制",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T04:22:23+00:00",
+  "updated_at": "2026-12-18T04:47:32+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T04:34:57+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "updated_at": "2026-12-18T04:34:57+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "updated_at": "2026-12-18T04:34:58+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "drafts/acting.json",
+      "updated_at": "2026-12-18T04:34:58+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v001/review.md",
+      "updated_at": "2026-12-18T04:34:58+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "inputs/lead.png",
+      "updated_at": "2026-12-18T04:34:58+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/S08/selected.json",
+      "updated_at": "2026-12-18T04:47:31+00:00"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "results/摄影与复核.md",
+      "updated_at": "2026-12-18T04:47:32+00:00"
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "updated_at": "2026-12-18T04:47:32+00:00"
+    },
+    "finish": {
+      "status": "completed",
+      "output": "exports/v001/delivery.json",
+      "updated_at": "2026-12-18T04:47:32+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/交付.md",
+      "updated_at": "2026-12-18T04:47:32+00:00"
+    }
+  }
+}
