@@ -259,8 +259,11 @@ def main():
     board = build(supplied)
     if not args.check:
         # 原画和混音由后续阶段登记。禁止用初始转录无声覆盖后续人工工作。
-        tv.require(not (old.get("mix") or any(s.get("keys_ok") or s.get("guides") or s.get("last")
-                                            for s in old.get("shots", []))), "工作板已有后续制作数据，须在原板上校时")
+        existing = old.get("mix") or old.get("animatic_audio") or any(
+            s.get("keys_ok") or s.get("guides") or s.get("last") or s.get("animatic")
+            for s in old.get("shots", [])
+        )
+        tv.require(not existing, "工作板已有后续制作数据，须在原板上校时")
         tv.WRITE(BOARD, board)
     print(f"{'内存' if args.check else BOARD.name} · {len(board['shots'])} 镜 · {board['edit_frames']} 格 · "
           f"{len(board['dub'])} 句 · {board['dub_timing']}")

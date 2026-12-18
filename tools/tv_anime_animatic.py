@@ -179,7 +179,8 @@ def slate(width, timeline, row, part):
         ink = ImageDraw.Draw(strip)
         ink.text((width-18, 26), f"SRC {src:03}     F {edit:05}     {timecode(edit)}",
                  "#edf1fa", font=font, anchor="rm")
-        pos = round((edit+1)*width/total)
+        # On long cuts the first frame can round to zero, an inverted rectangle in Pillow.
+        pos = max(1, round((edit+1)*width/total))
         ink.rectangle((0, STRIP-4, pos-1, STRIP-1), fill="#64d5c6")
         for shot in timeline["shots"][1:]:
             x = round(shot["edit"][0]*width/total)

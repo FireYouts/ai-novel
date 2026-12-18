@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-18T14:20:20+00:00",
+  "updated_at": "2026-12-18T14:50:14+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -31,7 +31,10 @@
       "output": "results/acting.json"
     },
     "animatic": {
-      "status": "pending"
+      "status": "completed",
+      "note": "选用 v003。82镜、3840格、160秒，沿用27句、3段笑声和临时环境动作声。逐镜抽看与全片复听，引导审片见 results/动态分镜.html，取舍见 results/预演复核.md。停在预演，下一步 keys 先核 S50。",
+      "updated_at": "2026-12-18T14:50:14+00:00",
+      "output": "revisions/animatic/v003/animatic.mp4"
     },
     "keys": {
       "status": "pending"

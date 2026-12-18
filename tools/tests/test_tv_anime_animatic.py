@@ -12,6 +12,13 @@ from tools.tests.test_tv_anime import ffmpeg, render_fixture
 
 
 class PlanTests(unittest.TestCase):
+    def test_first_progress_pixel_on_long_timeline(self):
+        row = dict(id="S01", method="blocking", edit=[0, 46])
+        timeline = dict(frames=3840, shots=[row])
+        part = dict(kind="video", source=[0, 1], edit=[0, 1])
+        strip = next(ani.slate(1280, timeline, row, part))
+        self.assertEqual(strip[-1280*3:][:6], bytes.fromhex("64d5c6 101e30"))
+
     def test_hold_boundaries_and_explicit_guide_override(self):
         s = dict(id="S01", first="a.png", last="c.png", frames=17, use=[2, 15],
                  guides=[dict(frame=6, file="b.png")])

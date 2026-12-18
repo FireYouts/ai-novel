@@ -3,7 +3,7 @@
   "board": "drafts/board.json",
   "fps": 24,
   "frames": 3840,
-  "board_hash": "6f66bef58998f90a90900cf91cf34da7aff80661933dcddcb095ad38d2e4624f",
+  "board_hash": "e19e35b3624d57d74ad3622b980ecb9e4a61a59f3c36374036e0a3ee03bac62e",
   "acting_hash": "19193def81c851bde612342bdc2d85d9ccae87453fb5a824fbadefd4ffd6f2b0",
   "method": "range 和 edit 为成片帧，source 为对应镜头选片前的帧。所有区间左闭右开。峰值取各声道最大值，RMS 按全部声道和区间内所有样本计算。",
   "speech": [
