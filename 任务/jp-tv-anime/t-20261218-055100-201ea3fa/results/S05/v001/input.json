@@ -1,0 +1,73 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S05",
+    "beat_id": "B03",
+    "purpose": "埋下表没走的证据",
+    "layout": "俯视特写，手从上沿入",
+    "camera": "俯视特写，手从上沿入，定机位",
+    "start": "达妮卡答应配合",
+    "action": "黑手套离表冠还差一道缝",
+    "end": "小小的磕碰声",
+    "description": "俯视特写，手从上沿入。黑手套离表冠还差一道缝",
+    "soundscape": "只听皮革",
+    "assets": [
+      "clock"
+    ],
+    "refs": {
+      "action": {
+        "use": "黑手套离表冠还差一道缝"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S05.mp4",
+    "frames": 38,
+    "use": [
+      0,
+      38
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "留缝"
+      },
+      {
+        "frame": 37,
+        "pose": "表针不走"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S05.mp4"
+    },
+    "key_review": "表冠和指腹全段悬空，秒针朝上不动。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/poses/S05-00.jpg": "707cabc58b46a773474ed48c1d3ecf2cccba2a008586f0d709490decb7371ccc",
+    "inputs/poses/S05-37.jpg": "f4405d56664a62b641b28c2afc5bef58238a910029bf1c2d0a1f185e0e04c405",
+    "revisions/watch/contact.png": "bf175f09c21a3f6d3a42ee1928df5eb9633e34758936ca3aecf1d1b476bf1c16",
+    "revisions/watch/hover.png": "f982d22afca1deb7e6e83bfa8f7123bf528262bd7141a28e21e4c65bed68cb03",
+    "revisions/watch/running.png": "8185de64ad9e912d52db89201dc989fd505895cd5c5fe7f24b99cb9444a55276",
+    "inputs/S05.mp4": "6f2c8913edcee12fc6af1d996ad9d3bad50dcf087de0576e7d2eae29f77812c8"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

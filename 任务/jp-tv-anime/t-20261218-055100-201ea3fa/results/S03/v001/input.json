@@ -1,0 +1,83 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S03",
+    "beat_id": "B02",
+    "purpose": "让拆字露出前科",
+    "layout": "右侧反打看左",
+    "camera": "右侧反打看左，定机位",
+    "start": "已经拆过一次钟",
+    "action": "达妮卡眯眼反问",
+    "end": "被猜中来意",
+    "description": "右侧反打看左。达妮卡眯眼反问",
+    "soundscape": "等停顿再追问",
+    "assets": [
+      "D",
+      "hall"
+    ],
+    "refs": {
+      "action": {
+        "use": "达妮卡眯眼反问"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S03.mp4",
+    "frames": 66,
+    "use": [
+      0,
+      66
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "审视"
+      },
+      {
+        "frame": 29,
+        "pose": "回字后的停顿"
+      },
+      {
+        "frame": 65,
+        "pose": "收声"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S03.mp4"
+    },
+    "key_review": "冰蓝眼半垂，问完才闭嘴，发梢没有挡住下半脸。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/A1.png": "7323e37e4cdc057f565f6f13c95a7e54b9d9e5556bc22d73fe5bc0d7bcfc95f4",
+    "inputs/art/A3.png": "74cca39389fea7c9937d26a0a9191e0b4714a2fa8cc7ac5bef4e7876dbef9162",
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B1.png": "0ad445d3c675428de6f9a5ee13794a9db925f203a4d08e65de9d2f6aebd7bfbe",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C2.png": "2a52abd985eb4b193ed7688c746022214cf2f4363b662ee4c43aecaa00d214bf",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S03-00.jpg": "161b72523c26aa48127244932ecf2903013188d68e0fe00fa0ae4abb688e136a",
+    "inputs/poses/S03-29.jpg": "8bbe56b1e3d0b561e84d0e0b65b7d0c142d425697ca5258ceb7ab4ab115f6eb6",
+    "inputs/poses/S03-65.jpg": "6ae661c0f98812ea3b6ed14d0fd11103ef52bda032e4b6c7112988aee1c159cc",
+    "inputs/S03.mp4": "3044fa36e49d9bfa452a10f052b0a83588d7622de3a63d4f3bd394862ff6dcac"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

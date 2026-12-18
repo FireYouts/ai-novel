@@ -1,0 +1,38 @@
+{
+  "sha256": "b4172f9e7dbe1fa81beedc626d0823e70c4bd0bfbdba18eba9692e403eb661fa",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "金发闭眼笑，黑发看向她",
+    "line_shadow": "金蓝回到平衡，末尾暗收",
+    "acting": "机械蝶再飞起来",
+    "contact": "不触碰两人",
+    "space": "从下方空隙进画",
+    "speech": "没有对白",
+    "sound": "后配动机再现"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "同框，薇斯纳笑",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 16,
+      "seen": "蝶在两人之间升起",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 35,
+      "seen": "画面变暗",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    36
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

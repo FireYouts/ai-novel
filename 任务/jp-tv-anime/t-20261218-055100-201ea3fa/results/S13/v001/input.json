@@ -1,0 +1,83 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S13",
+    "beat_id": "B06",
+    "purpose": "先听解释再给证据",
+    "layout": "右侧近景",
+    "camera": "右侧近景，定机位",
+    "start": "薇斯纳没明白",
+    "action": "达妮卡笑着补上一句",
+    "end": "她终于决定开始计时",
+    "description": "右侧近景。达妮卡笑着补上一句",
+    "soundscape": "保住轻声呢",
+    "assets": [
+      "D",
+      "hall"
+    ],
+    "refs": {
+      "action": {
+        "use": "达妮卡笑着补上一句"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S13.mp4",
+    "frames": 46,
+    "use": [
+      0,
+      46
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "含笑"
+      },
+      {
+        "frame": 22,
+        "pose": "揭晓"
+      },
+      {
+        "frame": 45,
+        "pose": "说完"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S13.mp4"
+    },
+    "key_review": "低头笑，近景读出解释，最后收口。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/A1.png": "7323e37e4cdc057f565f6f13c95a7e54b9d9e5556bc22d73fe5bc0d7bcfc95f4",
+    "inputs/art/A3.png": "74cca39389fea7c9937d26a0a9191e0b4714a2fa8cc7ac5bef4e7876dbef9162",
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B1.png": "0ad445d3c675428de6f9a5ee13794a9db925f203a4d08e65de9d2f6aebd7bfbe",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C2.png": "2a52abd985eb4b193ed7688c746022214cf2f4363b662ee4c43aecaa00d214bf",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S13-00.jpg": "aeacf8744c416f6de996434b52003272a78e49c497dd6fd7930f6e151d9e4ac7",
+    "inputs/poses/S13-22.jpg": "c3dd0bbdaba35ad55331f7ed61a5cd7d9de147fd5511772feee679a5b7d62170",
+    "inputs/poses/S13-45.jpg": "3386b79c1ea5dab1fc0b3e2b8fc3892ccfafc5984d8d4afb9056b52c1f9298d2",
+    "inputs/S13.mp4": "079133da69552dac552b53b50ec4920bc6704f5a9cb6bea193220e7370b8a362"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S07",
+    "beat_id": "B04",
+    "purpose": "先让观众担心掉落",
+    "layout": "窗景全景，可见上升高度",
+    "camera": "沿着蝶往上走，失速时机位滞后，再等它回稳",
+    "start": "蝴蝶越过台沿",
+    "action": "它在蓝窗前短促失速又找回平衡",
+    "end": "听到熟悉的齿音",
+    "description": "窗景全景，可见上升高度。它在蓝窗前短促失速又找回平衡",
+    "soundscape": "抖翅和一声轻磕",
+    "assets": [
+      "moth",
+      "hall"
+    ],
+    "refs": {
+      "action": {
+        "use": "它在蓝窗前短促失速又找回平衡"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S07.mp4",
+    "frames": 48,
+    "use": [
+      0,
+      48
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "抬升"
+      },
+      {
+        "frame": 28,
+        "pose": "失速向下"
+      },
+      {
+        "frame": 47,
+        "pose": "回正"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S07.mp4"
+    },
+    "key_review": "金蝶在蓝窗远景里可辨，翻身最低点仍在桌面以上的画幅内。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S07-00.jpg": "390e1d2cd2d7e5615c1d24528ae191778d62b4bed58320a23e7604a0d791a398",
+    "inputs/poses/S07-28.jpg": "34328301947bc28a45a645e963d598e72a85bf041bc7e20a8289f55c5f034189",
+    "inputs/poses/S07-47.jpg": "1c08476822850c66868a18e6682894618652d1ee94b1ad05079d78b0cdf2fc2e",
+    "revisions/firefly/mechanism.png": "3a12177e803f60be38db90ceb81cd05bf1c9e466425193efb1d61109ada7bc44",
+    "revisions/firefly/wingbeat.png": "21603be16a2cdf66dfeced8ce1136c426c86b38cbb3f70eba1c0c26cbacff69b",
+    "inputs/S07.mp4": "89926d1e94a0f73f3779c4c591cc928f10336ca0a2732c2801e1d5b81431d31d"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

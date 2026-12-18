@@ -1,0 +1,33 @@
+{
+  "sha256": "545e56441e380f43c8f9c011d484e8b77655304cbeba8c889ef970b6f1f09728",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "黑手套握金表",
+    "line_shadow": "铜黄亮边，暗底衬手",
+    "acting": "悬停未按下",
+    "contact": "可见指尖与按钮的缝",
+    "space": "表冠在上方",
+    "speech": "没有对白",
+    "sound": "后配衣料声，表未启动"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "指腹上悬",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 37,
+      "seen": "空隙仍在，针停上方",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    38
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

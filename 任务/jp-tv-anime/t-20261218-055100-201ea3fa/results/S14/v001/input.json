@@ -1,0 +1,92 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S14",
+    "beat_id": "B06",
+    "purpose": "让观众亲见起点",
+    "layout": "表冠同角度特写",
+    "camera": "表冠同角度特写，定机位",
+    "start": "她终于决定开始计时",
+    "action": "拇指压到底松开，表针开始走",
+    "end": "多出来的十秒",
+    "description": "表冠同角度特写。拇指压到底松开，表针开始走",
+    "soundscape": "先压后响再回弹",
+    "assets": [
+      "clock"
+    ],
+    "refs": {
+      "action": {
+        "use": "拇指压到底松开，表针开始走"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S14.mp4",
+    "frames": 43,
+    "use": [
+      0,
+      43
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "未接触"
+      },
+      {
+        "frame": 15,
+        "phase": "contact",
+        "pose": "指腹触到表冠",
+        "contact": "另几指抵住外壳，大拇指压住表冠顶面，金边停在手套下"
+      },
+      {
+        "frame": 19,
+        "pose": "表冠触底，秒针起步",
+        "phase": "press"
+      },
+      {
+        "frame": 28,
+        "pose": "按钮复位，针继续转",
+        "phase": "release"
+      },
+      {
+        "frame": 42,
+        "pose": "开始计时"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S14.mp4"
+    },
+    "key_review": "悬、触、压、弹、走五个姿势逐个核过，指尖始终在表冠上方。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/poses/S14-00.jpg": "1900773eb66c15d0ab03b54993d88c498684ef62511ca7e29a63d07796339995",
+    "inputs/poses/S14-15.jpg": "36b7992c88ffe1e5e1c2d3c92aea6e16d939bdd23bc432b7f212332e7d31f94d",
+    "inputs/poses/S14-19.jpg": "a0bbea4057aa11862bcaff333d06bbe6aa6b42654bd36815a6f54005fe04358b",
+    "inputs/poses/S14-28.jpg": "8cbc1c9d3ca79e1b67f0121cc9997060693bfdbc570d8059ec482fb52d485244",
+    "inputs/poses/S14-42.jpg": "b0c99ac395110e2ba45cba9dbd45a8ab89c5a77f0a48c60a34c7c59d8afccbee",
+    "revisions/watch/contact.png": "bf175f09c21a3f6d3a42ee1928df5eb9633e34758936ca3aecf1d1b476bf1c16",
+    "revisions/watch/hover.png": "f982d22afca1deb7e6e83bfa8f7123bf528262bd7141a28e21e4c65bed68cb03",
+    "revisions/watch/running.png": "8185de64ad9e912d52db89201dc989fd505895cd5c5fe7f24b99cb9444a55276",
+    "inputs/S14.mp4": "e2a41ea3759f8b3f7a674d0d4ed4c46ac5c0f475b1384c2bd37c04ffe21de0ed"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

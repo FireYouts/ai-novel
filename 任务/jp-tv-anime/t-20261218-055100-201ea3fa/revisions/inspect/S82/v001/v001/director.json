@@ -1,0 +1,110 @@
+{
+  "source": "results/S82/v001/take.mp4",
+  "media": {
+    "frames": 73,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "4ac62284e5c3d25da08ff970f1bf6602df2265ba1647542e1879bda270a71a9b"
+  },
+  "use": [
+    0,
+    73
+  ],
+  "review": "results/S82/v001/review.json",
+  "basis": "results/S82/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S82",
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "frames": 73,
+    "use": [
+      0,
+      73
+    ],
+    "keys_ok": true,
+    "lines": [
+      {
+        "speaker": "薇斯纳",
+        "text": "达妮卡，借我十秒。",
+        "frames": [
+          6,
+          60
+        ]
+      }
+    ],
+    "purpose": "测试有停顿的第一句对白，检查衣领和肩头",
+    "layout": "薇斯纳朝右看，耳尖不出画",
+    "start": "抬眼，有点没把握",
+    "action": "先喊名字，等对面听见，微微探身带笑提出请求。",
+    "end": "高马尾稍迟停住，笑眯起眼",
+    "description": "A single locked medium close up. Japanese high-end 2D cel-shaded TV anime. Same blonde adult fairy woman with her emerald ribbon and fine translucent wings turns her chin toward her friend off screen RIGHT. She actually speaks in Mandarin Chinese, looking to the right with hopeful emerald eyes. She starts right away. <d>[Woman]达妮卡，借我十秒。</d> She calls her friend by name, a little pause, then a small playful tilt of the head while asking for ten seconds, leaning forward with a warm mischievous smile; her long ponytail and ribbons follow with a delayed swish. Her lips come back to rest. Her eyes close with a sweet coaxing smile as she finishes the line. Maintain precise design, restrained believable fluid body movement. Steady composition, window and lights absolutely fixed behind her. Hands below the frame throughout.",
+    "soundscape": "A young woman speaks Mandarin with a light lilting, teasing voice. A soft room tone. No music.",
+    "refs": {
+      "action": {
+        "use": "称呼之后略等，抬颌闭眸收声"
+      }
+    },
+    "first": "inputs/art/beg.png",
+    "seed": 105536,
+    "key_review": "C1、C0 连看过，两张都是露肩、长耳、薄翅。起幅睁眼，收幅闭眼。检查真实开口与选中续读干声的间隔。",
+    "last": "inputs/art/end.png"
+  },
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "diagnostic": {
+    "mean_delta": 5.985,
+    "peaks": [
+      {
+        "frame": 42,
+        "delta": 32.375
+      },
+      {
+        "frame": 40,
+        "delta": 28.43
+      },
+      {
+        "frame": 46,
+        "delta": 24.684
+      },
+      {
+        "frame": 44,
+        "delta": 24.022
+      },
+      {
+        "frame": 38,
+        "delta": 22.693
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S06",
+    "beat_id": "B03",
+    "purpose": "交代发条仍有一点卡",
+    "layout": "低角度看桌面，发条座压着椭圆阴影。",
+    "camera": "桌面低角度，接触影缩淡，定机位",
+    "start": "小小的磕碰声",
+    "action": "腹尾支在金色座架上，展开翅，升空后露出空叉。",
+    "end": "蝴蝶越过台沿",
+    "description": "桌面低角度，接触影缩淡。黄铜蝶从桌上展开双翼起飞",
+    "soundscape": "细齿轮错一拍",
+    "assets": [
+      "moth",
+      "desk"
+    ],
+    "refs": {
+      "action": {
+        "use": "黄铜蝶从桌上展开双翼起飞"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S06.mp4",
+    "frames": 67,
+    "use": [
+      0,
+      67
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "翅收拢",
+        "contact": "腹尾卡在小发条座分叉处，展翼后才脱开。"
+      },
+      {
+        "frame": 35,
+        "pose": "翼展开，尚未离桌"
+      },
+      {
+        "frame": 66,
+        "pose": "离桌"
+      }
+    ],
+    "animatic": {
+      "method": "核对机身和发条座的接触",
+      "file": "drafts/S06b.mp4"
+    },
+    "key_review": "已将机芯支在发条座上，展翅后升空，空座可见。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/B2.png": "2e94f215492a7bfa5af5a796c30bd3b84d5c0f25735494a3b02dc07f6d59b945",
+    "inputs/poses/S06-00.jpg": "c273d85fa477f384ebc9685ef803df8ce26cc3e765504be8feffc4653d3571b4",
+    "inputs/poses/S06-35.jpg": "7ebacb7b6fd86a1049c6a9df474d7bbab3627d03bea7ed4ad3c1278c9b1f1079",
+    "inputs/poses/S06-66.jpg": "8afcf827f4b1810e3aa1440fe6a0391e49250b6d2ad96e09734ec2c8b54e4266",
+    "revisions/firefly/mechanism.png": "3a12177e803f60be38db90ceb81cd05bf1c9e466425193efb1d61109ada7bc44",
+    "revisions/firefly/wingbeat.png": "21603be16a2cdf66dfeced8ce1136c426c86b38cbb3f70eba1c0c26cbacff69b",
+    "inputs/S06.mp4": "6d0fbff085a1f7864a78b1d30fe6ffe57eaf4f60bc8917b0a228c0b4d0e3e59a"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

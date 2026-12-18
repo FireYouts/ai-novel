@@ -1,0 +1,38 @@
+{
+  "sha256": "cd598e89128c3d73079b72b2e32a40efe27bbf7c8a49b74673254fd0ef79e2f8",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "二人站位与开头一致",
+    "line_shadow": "余晖渐退，有亮度差",
+    "acting": "蝶由高到低，两人重新相向",
+    "contact": "没有撞脸",
+    "space": "中间能过一只蝶",
+    "speech": "无口播",
+    "sound": "沿用后配弦乐"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "光照窗棂",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 24,
+      "seen": "悬在二人之间",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 38,
+      "seen": "回升",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    40
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

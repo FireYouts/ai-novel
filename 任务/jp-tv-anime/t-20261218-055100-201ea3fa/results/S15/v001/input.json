@@ -1,0 +1,91 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S15",
+    "beat_id": "B06",
+    "purpose": "给出第二趟",
+    "layout": "双人胸像，窗在后，蝶从两人之间飞过",
+    "camera": "回到开场轴线，比起幅略宽，两人共同收住笑。",
+    "start": "多出来的十秒",
+    "action": "蝴蝶重新飞入窗前",
+    "end": "她们一起多看了一趟",
+    "description": "薇斯纳闭眼笑，达妮卡看着她。蝶从两人中间重新振翅。",
+    "soundscape": "动机回归",
+    "assets": [
+      "V",
+      "D",
+      "hall",
+      "moth"
+    ],
+    "refs": {
+      "action": {
+        "use": "蝴蝶重新飞入窗前"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S15.mp4",
+    "frames": 36,
+    "use": [
+      0,
+      36
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "再飞"
+      },
+      {
+        "frame": 13,
+        "pose": "飞回"
+      },
+      {
+        "frame": 35,
+        "pose": "余光"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S15b.mp4"
+    },
+    "key_review": "两人在同一窗前，第二趟飞行不挡脸，落点压暗。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/A0.png": "9acddf216421cd636d9b4e5cfb6401fe4fb6f47499e78c4f1ffd863587f142f6",
+    "inputs/art/A1.png": "7323e37e4cdc057f565f6f13c95a7e54b9d9e5556bc22d73fe5bc0d7bcfc95f4",
+    "inputs/art/A2.png": "c40ffd42f812c7c2f585cb9b2be41577aa736502ed3cee61654c2ebab24898cf",
+    "inputs/art/A3.png": "74cca39389fea7c9937d26a0a9191e0b4714a2fa8cc7ac5bef4e7876dbef9162",
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B1.png": "0ad445d3c675428de6f9a5ee13794a9db925f203a4d08e65de9d2f6aebd7bfbe",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C0.png": "b8cb6332efd764f883a6ba17236c2f345349508206f2bef421bbc09c98c256a4",
+    "inputs/art/C1.png": "1df03a36b55432ded19a921a315377e0d36424ad62cd405f50e27bb7296f5826",
+    "inputs/art/C2.png": "2a52abd985eb4b193ed7688c746022214cf2f4363b662ee4c43aecaa00d214bf",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S15-00.jpg": "3f2e81501c9b66eba0683d6a9e3612eab3b595d759e34c69ac077d32f3ee681f",
+    "inputs/poses/S15-13.jpg": "7e940d73651aa55a55f7da6290b3d185436d4349753d7cfd5d4d40b4c0660bbd",
+    "inputs/poses/S15-35.jpg": "9062b402853ea76a729f7c5857e85841cf6f03a8d935e06c9f119a8233ca2201",
+    "revisions/firefly/mechanism.png": "3a12177e803f60be38db90ceb81cd05bf1c9e466425193efb1d61109ada7bc44",
+    "revisions/firefly/wingbeat.png": "21603be16a2cdf66dfeced8ce1136c426c86b38cbb3f70eba1c0c26cbacff69b",
+    "inputs/S15.mp4": "5d8d35e13117b55cb1b527daf26eb463378cb57e52c6474188fdd5268b89c193"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

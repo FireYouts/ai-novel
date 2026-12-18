@@ -1,0 +1,53 @@
+{
+  "raw": {
+    "engine": "VoxCPM2",
+    "mode": "continuation",
+    "prompt": {
+      "rate": 48000,
+      "samples": 114360,
+      "seconds": 2.3825,
+      "sha256": "c2e1c80bbdda660eae78e7d1fe7b49b6a424fb1af573fe4d5d8f531442763e8a",
+      "start": 0.0,
+      "end": 2.3825
+    },
+    "options": {
+      "cfg_value": 2.0,
+      "inference_timesteps": 12,
+      "max_len": 96,
+      "normalize": false,
+      "denoise": false,
+      "retry_badcase": true
+    },
+    "transcript_sha256": "c80fa25180d7d1cd94ac8486c6c2752d58e22464e900b323ef0b7d36de80e1d3",
+    "source": "用户提供的《锚刃旋游》预告角色声样 · 达妮卡",
+    "request": {
+      "text": "还没有。",
+      "seed": 122
+    },
+    "output": {
+      "rate": 48000,
+      "samples": 76800,
+      "seconds": 1.6,
+      "sha256": "21525b933c30d94dec5e3da9730e80a5a62448e04390f0aaa040f256e4c53235"
+    }
+  },
+  "edit": {
+    "engine": "VoxCPM2",
+    "mode": "continuation",
+    "seed": 122,
+    "prompt_key": "d",
+    "read": "还没有。",
+    "crop": [
+      0.955,
+      1.53
+    ],
+    "stretch": 1.0,
+    "take_sha256": "21525b933c30d94dec5e3da9730e80a5a62448e04390f0aaa040f256e4c53235"
+  },
+  "output": {
+    "rate": 48000,
+    "samples": 27600,
+    "seconds": 0.575,
+    "sha256": "0f2eae56e6bec7443ac6a99662ababd11ea1dbae2e84259ba821e9a6b4bb7b5a"
+  }
+}

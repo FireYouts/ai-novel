@@ -1,0 +1,49 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "canvas": [
+    1344,
+    768
+  ],
+  "edit_frames": 73,
+  "pilot": "S81",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "shots": [
+    {
+      "id": "S81",
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "frames": 73,
+      "use": [
+        0,
+        73
+      ],
+      "keys_ok": true,
+      "lines": [],
+      "purpose": "验证闭眼听到机芯后睁眼追看",
+      "layout": "达妮卡位于右侧，窗在左",
+      "start": "低头闭眼",
+      "action": "先睁眼再微微抬头偏左，视线追随，神情变柔",
+      "end": "看向左边，眼睛睁开",
+      "description": "A single continuous scene, Japanese hand-drawn 2D cel-shaded animation. Still frame composition with exquisite restrained character acting. The woman hears a small noise. She slowly OPENS her eyes revealing pale icy blue irises with dark pupils. She raises her chin, turns her head slightly to her left toward the left edge of the screen and follows something rising with her gaze, then she gives a barely perceptible warm, closed-mouth smile. Hair tips with delicate follow through. Closed lips, awake alert eyes at the end. Keep the snowy castle through the window in soft focus, perfectly fixed camera. Steady warm side light. Nobody else appears. No dialogue.",
+      "soundscape": "Wind far outside the windows, subtle rustle of fabric. No voices or music.",
+      "refs": {
+        "action": {
+          "use": "睁眼、抬颌、看向左边"
+        }
+      },
+      "first": "inputs/art/open.png",
+      "seed": 734261,
+      "key_review": "单独核过闭眼起幅，黑白头饰和墨青刘海完整，面部在右，左侧可走蝶。追视方向待试拍核对。"
+    }
+  ]
+}

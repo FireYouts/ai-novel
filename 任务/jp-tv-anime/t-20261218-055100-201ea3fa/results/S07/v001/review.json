@@ -1,0 +1,38 @@
+{
+  "sha256": "233d249482dd588455a5297646208a4b71dfa7ab907e98cf641aa080fcda12f1",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "金绿轮廓，缩小后细节难辨",
+    "line_shadow": "花窗亮点会抢注意",
+    "acting": "翻身后才升高",
+    "contact": "空中无支撑",
+    "space": "摄影向上稍跟，局部动势快",
+    "speech": "无台词",
+    "sound": "机芯错拍后配"
+  },
+  "evidence": [
+    {
+      "frame": 4,
+      "seen": "从窗下入",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 28,
+      "seen": "翻转下落",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 46,
+      "seen": "已经飞回右上",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    48
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

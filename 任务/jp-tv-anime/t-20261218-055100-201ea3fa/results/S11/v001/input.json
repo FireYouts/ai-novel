@@ -1,0 +1,83 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S11",
+    "beat_id": "B05",
+    "purpose": "第一重意外",
+    "layout": "右侧近景",
+    "camera": "右侧近景，定机位",
+    "start": "听到提醒",
+    "action": "达妮卡很快说还没有",
+    "end": "被她纠正",
+    "description": "右侧近景。达妮卡很快说还没有",
+    "soundscape": "留空",
+    "assets": [
+      "D",
+      "hall"
+    ],
+    "refs": {
+      "action": {
+        "use": "达妮卡很快说还没有"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S11.mp4",
+    "frames": 35,
+    "use": [
+      0,
+      35
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "侧看"
+      },
+      {
+        "frame": 20,
+        "pose": "压低嗓子回答"
+      },
+      {
+        "frame": 34,
+        "pose": "否认"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S11.mp4"
+    },
+    "key_review": "略带笑，答句短，站位仍居右。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/A1.png": "7323e37e4cdc057f565f6f13c95a7e54b9d9e5556bc22d73fe5bc0d7bcfc95f4",
+    "inputs/art/A3.png": "74cca39389fea7c9937d26a0a9191e0b4714a2fa8cc7ac5bef4e7876dbef9162",
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B1.png": "0ad445d3c675428de6f9a5ee13794a9db925f203a4d08e65de9d2f6aebd7bfbe",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C2.png": "2a52abd985eb4b193ed7688c746022214cf2f4363b662ee4c43aecaa00d214bf",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S11-00.jpg": "d0f0a949e0b288349ab0cdf82c7263d5b483f4de0c0cd0e5b20546e722ab0d7a",
+    "inputs/poses/S11-20.jpg": "89e5f6cf53ead285ec54436532b353257d566c3d685568a7cb903d325ac7728a",
+    "inputs/poses/S11-34.jpg": "9c82f62708ddb3884a09a1fdf3670cb95a667f7e993f3706472951748f15207d",
+    "inputs/S11.mp4": "587eb55726944f2d1d11cf18c8fb1aa95aa58f148eb6ec7e542409d38524e9c0"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

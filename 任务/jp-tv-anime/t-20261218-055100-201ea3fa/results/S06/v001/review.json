@@ -1,0 +1,38 @@
+{
+  "sha256": "0b0b4a316bb8dca54f080bfe4acc64272308da5b5151e8cbb02bcc1ad5c69f7b",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "蓝心四瓣金翅",
+    "line_shadow": "同桌灯暖边",
+    "acting": "展翅再脱离托座",
+    "contact": "可见起飞后空叉",
+    "space": "先中心再向右上",
+    "speech": "无台词",
+    "sound": "后配机芯与乐句"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "收翅立在发条座上",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 35,
+      "seen": "翅展，尚在座上",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 54,
+      "seen": "机芯离叉",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    67
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

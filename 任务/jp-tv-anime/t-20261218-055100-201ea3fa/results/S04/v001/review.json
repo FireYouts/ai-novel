@@ -1,0 +1,38 @@
+{
+  "sha256": "45fc31223c1188cf1c7c12d0d7703ffe4ca177e15568bf9801d9ab9496491af2",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "金色高马尾和蓝坠",
+    "line_shadow": "头顶透光，脸在亮面",
+    "acting": "用自己闭眼示范",
+    "contact": "手不入画",
+    "space": "仍居左朝右",
+    "speech": "尾音后收口",
+    "sound": "后配闭眼嘛"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "脸微仰，双眼闭合",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 20,
+      "seen": "笑着开口",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 42,
+      "seen": "闭嘴停留",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    44
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

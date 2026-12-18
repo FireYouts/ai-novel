@@ -61,7 +61,8 @@ def _read(root, name, images):
     if name not in images:
         try:
             with Image.open(file) as im:
-                tv.require(im.n_frames == 1, f"{name} 需要单张选用图")
+                # Pillow omits n_frames on single-frame formats such as JPEG.
+                tv.require(getattr(im, "n_frames", 1) == 1, f"{name} 需要单张选用图")
                 im.load()
                 images[name] = (im.width, im.height, im.format, im.mode)
         except (OSError, Image.DecompressionBombError) as exc:

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "t-20261218-055100-201ea3fa",
+  "title": "《借我十秒》· 达妮卡与薇斯纳 · V3.9 全流程试制",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-18T05:51:00+00:00",
+  "updated_at": "2026-12-18T06:24:42+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-18T06:24:40+00:00"
+    },
+    "story": {
+      "status": "completed",
+      "output": "revisions/plan/v001/正文.md",
+      "updated_at": "2026-12-18T06:24:40+00:00"
+    },
+    "script": {
+      "status": "completed",
+      "output": "revisions/plan/v001/动画剧本.md",
+      "updated_at": "2026-12-18T06:24:40+00:00"
+    },
+    "direction": {
+      "status": "completed",
+      "output": "results/direction.md",
+      "updated_at": "2026-12-18T06:24:40+00:00"
+    },
+    "board": {
+      "status": "completed",
+      "output": "drafts/board.json",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/acting.json",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v003/animatic.mp4",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "revisions/plan/v001/drawing.json",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "keys": {
+      "status": "completed",
+      "output": "revisions/plan/v001/index.html",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/S08/selected.json",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "results/S14/selected.json",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v001/edit.json",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "finish": {
+      "status": "completed",
+      "output": "exports/v001/film.mp4",
+      "updated_at": "2026-12-18T06:24:41+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/实拍复盘.md",
+      "updated_at": "2026-12-18T06:24:42+00:00"
+    }
+  }
+}

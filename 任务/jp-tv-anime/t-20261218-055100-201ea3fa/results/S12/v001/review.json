@@ -1,0 +1,38 @@
+{
+  "sha256": "8081eaad82879ef7c8820d82d6ba816f6cc4876721e3ec3572fb963e990cfeaa",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "金发和尖耳持续可辨，肩饰比侧面多",
+    "line_shadow": "额坠高光闪过",
+    "acting": "瞪大眼睛短促惊问",
+    "contact": "不涉及持物",
+    "space": "眼睛仍向右上",
+    "speech": "疑问处开口",
+    "sound": "后配诶"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "已瞪大眼",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 14,
+      "seen": "小幅圆口",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 32,
+      "seen": "停在困惑",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    34
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

@@ -10,6 +10,17 @@ from tools import tv_anime_art as art
 
 
 class ArtTests(unittest.TestCase):
+    def test_jpeg_render_evidence_and_animated_asset(self):
+        still = Image.new("RGB", (96, 54), "navy")
+        still.save(self.root / "sample.jpg")
+        self.boat["file"] = "sample.jpg"
+        self.assertIn("sample.jpg", art.check_assets(self.root, self.data)["files"])
+        still.save(self.root / "moving.gif", save_all=True,
+                   append_images=[Image.new("RGB", still.size, "gold")])
+        self.boat["file"] = "moving.gif"
+        with self.assertRaisesRegex(ValueError, "需要单张选用图"):
+            art.check_assets(self.root, self.data)
+
     def setUp(self):
         folder = TemporaryDirectory()
         self.addCleanup(folder.cleanup)

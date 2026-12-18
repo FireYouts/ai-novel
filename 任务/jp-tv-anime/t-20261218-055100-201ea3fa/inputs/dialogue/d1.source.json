@@ -1,0 +1,53 @@
+{
+  "raw": {
+    "engine": "VoxCPM2",
+    "mode": "continuation",
+    "prompt": {
+      "rate": 48000,
+      "samples": 114360,
+      "seconds": 2.3825,
+      "sha256": "c2e1c80bbdda660eae78e7d1fe7b49b6a424fb1af573fe4d5d8f531442763e8a",
+      "start": 0.0,
+      "end": 2.3825
+    },
+    "options": {
+      "cfg_value": 2.0,
+      "inference_timesteps": 12,
+      "max_len": 96,
+      "normalize": false,
+      "denoise": false,
+      "retry_badcase": true
+    },
+    "transcript_sha256": "c80fa25180d7d1cd94ac8486c6c2752d58e22464e900b323ef0b7d36de80e1d3",
+    "source": "用户提供的《锚刃旋游》预告角色声样 · 达妮卡",
+    "request": {
+      "text": "这回，又要拆什么？",
+      "seed": 1071
+    },
+    "output": {
+      "rate": 48000,
+      "samples": 138240,
+      "seconds": 2.88,
+      "sha256": "166738266dff5adf9fc520608ea9350d5e2b0c9717cfea26000440e20a2c0723"
+    }
+  },
+  "edit": {
+    "engine": "VoxCPM2",
+    "mode": "continuation",
+    "seed": 1071,
+    "prompt_key": "d",
+    "read": "这回，又要拆什么？",
+    "crop": [
+      0.905,
+      2.88
+    ],
+    "stretch": 1.0,
+    "take_sha256": "166738266dff5adf9fc520608ea9350d5e2b0c9717cfea26000440e20a2c0723"
+  },
+  "output": {
+    "rate": 48000,
+    "samples": 94800,
+    "seconds": 1.975,
+    "sha256": "2666cf77b064355de54e7490ccbaadb7e699eca669f88c61409df433f46ee584"
+  }
+}

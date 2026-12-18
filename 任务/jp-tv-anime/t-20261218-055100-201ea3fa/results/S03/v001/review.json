@@ -1,0 +1,38 @@
+{
+  "sha256": "3d897830d42b8b396fe1ad2477fba4e602c5e0425bb0e97c5a13a6799651df55",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "墨青刘海，窄蓝瞳",
+    "line_shadow": "眼线在闭合中间格稍硬",
+    "acting": "两次开口，中间有一眨",
+    "contact": "无手部动作",
+    "space": "脸向左下",
+    "speech": "按提问分两段动嘴",
+    "sound": "后配达妮卡反问"
+  },
+  "evidence": [
+    {
+      "frame": 14,
+      "seen": "前半句开口",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 28,
+      "seen": "闭眼换气",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 47,
+      "seen": "开口追问",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    66
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

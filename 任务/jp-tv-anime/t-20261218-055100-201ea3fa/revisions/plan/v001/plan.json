@@ -1,0 +1,1471 @@
+{
+  "entry": "idea",
+  "through": "keys",
+  "fps": 24,
+  "story": {
+    "mode": "novel",
+    "chars": 304,
+    "emotion": "怕朋友只肯匀出十秒，到发现她舍不得开始计时。",
+    "cast": [
+      "薇斯纳",
+      "达妮卡"
+    ],
+    "keep": [
+      "表冠和指尖之间的缝隙在开头可见，揭晓后再合。",
+      "蝶出现时只听发条的磕碰，报时之后才有秒表的咔哒。",
+      "薇斯纳主动报时，达妮卡主动给她第二趟。"
+    ],
+    "sections": 0
+  },
+  "script": {
+    "fps": 24,
+    "frames": 720,
+    "seconds": 30.0,
+    "beats": [
+      {
+        "id": "B01",
+        "cause": "工作结束，薇斯纳却还有事相求",
+        "action": "先叫住达妮卡，再开口借十秒。",
+        "result": "达妮卡认出她这副讨好的神情。",
+        "sound": "风和轻轻的音乐盒",
+        "frames": 98,
+        "hold": 6,
+        "lines": [
+          {
+            "speaker": "薇斯纳",
+            "text": "达妮卡，借我十秒。",
+            "reading": "先唤名字，换气才说请求",
+            "at": 37,
+            "frames": 53
+          }
+        ],
+        "range": [
+          0,
+          98
+        ],
+        "speech_frames": 53,
+        "free_frames": 39
+      },
+      {
+        "id": "B02",
+        "cause": "上回她借了五分钟，报时鸟就遭了殃。",
+        "action": "追问这次拆了什么。薇斯纳避而不答，反倒要她闭眼。",
+        "result": "达妮卡让她试一回。",
+        "sound": "反问中间空半拍，接撒娇",
+        "frames": 110,
+        "hold": 6,
+        "lines": [
+          {
+            "speaker": "达妮卡",
+            "text": "这回，又要拆什么？",
+            "reading": "停一下，轻咬拆字",
+            "at": 9,
+            "frames": 48
+          },
+          {
+            "speaker": "薇斯纳",
+            "text": "闭眼嘛。",
+            "reading": "把撒娇留在嘛上",
+            "at": 78,
+            "frames": 25
+          }
+        ],
+        "range": [
+          98,
+          208
+        ],
+        "speech_frames": 73,
+        "free_frames": 31
+      },
+      {
+        "id": "B03",
+        "cause": "达妮卡要替她计时。",
+        "action": "指尖停在表冠上方。咯噔，桌上的金翅渐渐张开。",
+        "result": "小机关勉强飞离桌面。",
+        "sound": "先有发条的磕碰，秒表无声",
+        "frames": 105,
+        "hold": 0,
+        "lines": [],
+        "range": [
+          208,
+          313
+        ],
+        "speech_frames": 0,
+        "free_frames": 105
+      },
+      {
+        "id": "B04",
+        "cause": "飞到半途小发条打了个磕绊。",
+        "action": "蝴蝶斜坠又飞稳。达妮卡听见熟悉的声音，睁眼看向它。",
+        "result": "两个人都在看它飞。",
+        "sound": "抖翅绕过左侧，小齿轮磕一下",
+        "frames": 161,
+        "hold": 12,
+        "lines": [],
+        "range": [
+          313,
+          474
+        ],
+        "speech_frames": 0,
+        "free_frames": 149
+      },
+      {
+        "id": "B05",
+        "cause": "薇斯纳已经自己数完了。",
+        "action": "她主动报时，达妮卡却否认。薇斯纳一怔。",
+        "result": "她等着达妮卡给个解释。",
+        "sound": "收掉配乐，让三句短对白连起来",
+        "frames": 121,
+        "hold": 10,
+        "lines": [
+          {
+            "speaker": "薇斯纳",
+            "text": "十秒到了！",
+            "reading": "赶着自己报时",
+            "at": 8,
+            "frames": 21
+          },
+          {
+            "speaker": "达妮卡",
+            "text": "还没有。",
+            "reading": "干脆截住她",
+            "at": 63,
+            "frames": 15
+          },
+          {
+            "speaker": "薇斯纳",
+            "text": "诶？",
+            "reading": "短而上扬",
+            "at": 97,
+            "frames": 11
+          }
+        ],
+        "range": [
+          474,
+          595
+        ],
+        "speech_frames": 47,
+        "free_frames": 64
+      },
+      {
+        "id": "B06",
+        "cause": "她还在等。",
+        "action": "达妮卡笑着揭晓，拇指按下去，表针这才开始走。",
+        "result": "她们还有整整十秒可以再看一次。",
+        "sound": "尾音留清楚，咔哒后音乐再次响起",
+        "frames": 125,
+        "hold": 30,
+        "lines": [
+          {
+            "speaker": "达妮卡",
+            "text": "我还没按呢。",
+            "reading": "笑音轻轻落下",
+            "at": 13,
+            "frames": 21
+          }
+        ],
+        "range": [
+          595,
+          720
+        ],
+        "speech_frames": 21,
+        "free_frames": 74
+      }
+    ]
+  },
+  "frames": 720,
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 32,
+      "assets": [
+        "V",
+        "D",
+        "hall"
+      ],
+      "beat_id": "B01",
+      "purpose": "借时间",
+      "layout": "双人平视，薇左达右，窗在后",
+      "camera": "双人平视，薇左达右，窗在后，定机位",
+      "entry": "雪夜橱窗",
+      "action": "两人隔桌相望",
+      "exit": "达妮卡正打算收工",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "先看清两人位置",
+          "source_frame": 0,
+          "edit_frame": 0
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 32,
+      "end": 98,
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "beat_id": "B01",
+      "purpose": "把十秒说得很短",
+      "layout": "左侧近景向右",
+      "camera": "喊名字后顺着话音小幅推近，十秒说完即停",
+      "entry": "达妮卡正打算收工",
+      "action": "先唤名字，稍等，倾身笑着借时间",
+      "exit": "已经拆过一次钟",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "有点迟疑地抬眼",
+          "source_frame": 0,
+          "edit_frame": 32
+        },
+        {
+          "frame": 25,
+          "pose": "喊完名字换气",
+          "source_frame": 25,
+          "edit_frame": 57
+        },
+        {
+          "frame": 43,
+          "pose": "抬颌带笑说出请求",
+          "source_frame": 43,
+          "edit_frame": 75
+        },
+        {
+          "frame": 65,
+          "pose": "笑着闭上眼",
+          "source_frame": 65,
+          "edit_frame": 97
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 98,
+      "end": 164,
+      "assets": [
+        "D",
+        "hall"
+      ],
+      "beat_id": "B02",
+      "purpose": "让拆字露出前科",
+      "layout": "右侧反打看左",
+      "camera": "右侧反打看左，定机位",
+      "entry": "已经拆过一次钟",
+      "action": "达妮卡眯眼反问",
+      "exit": "被猜中来意",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "审视",
+          "source_frame": 0,
+          "edit_frame": 98
+        },
+        {
+          "frame": 29,
+          "pose": "回字后的停顿",
+          "source_frame": 29,
+          "edit_frame": 127
+        },
+        {
+          "frame": 65,
+          "pose": "收声",
+          "source_frame": 65,
+          "edit_frame": 163
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 164,
+      "end": 208,
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "beat_id": "B02",
+      "purpose": "故作神秘",
+      "layout": "薇斯纳闭眼仰起脸，示意照做",
+      "camera": "回到左侧略退开，留出长耳和抬颌的轮廓",
+      "entry": "被猜中来意",
+      "action": "薇斯纳催她闭眼",
+      "exit": "达妮卡答应配合",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "先闭上眼示意",
+          "source_frame": 0,
+          "edit_frame": 164
+        },
+        {
+          "frame": 20,
+          "pose": "撒娇尾音",
+          "source_frame": 20,
+          "edit_frame": 184
+        },
+        {
+          "frame": 43,
+          "pose": "请求",
+          "source_frame": 43,
+          "edit_frame": 207
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 208,
+      "end": 246,
+      "assets": [
+        "clock"
+      ],
+      "beat_id": "B03",
+      "purpose": "埋下表没走的证据",
+      "layout": "俯视特写，手从上沿入",
+      "camera": "俯视特写，手从上沿入，定机位",
+      "entry": "达妮卡答应配合",
+      "action": "黑手套离表冠还差一道缝",
+      "exit": "小小的磕碰声",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "留缝",
+          "source_frame": 0,
+          "edit_frame": 208
+        },
+        {
+          "frame": 37,
+          "pose": "表针不走",
+          "source_frame": 37,
+          "edit_frame": 245
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "start": 246,
+      "end": 313,
+      "assets": [
+        "moth",
+        "desk"
+      ],
+      "beat_id": "B03",
+      "purpose": "交代发条仍有一点卡",
+      "layout": "低角度看桌面，发条座压着椭圆阴影。",
+      "camera": "桌面低角度，接触影缩淡，定机位",
+      "entry": "小小的磕碰声",
+      "action": "腹尾支在金色座架上，展开翅，升空后露出空叉。",
+      "exit": "蝴蝶越过台沿",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "翅收拢",
+          "contact": "腹尾卡在小发条座分叉处，展翼后才脱开。",
+          "source_frame": 0,
+          "edit_frame": 246
+        },
+        {
+          "frame": 35,
+          "pose": "翼展开，尚未离桌",
+          "source_frame": 35,
+          "edit_frame": 281
+        },
+        {
+          "frame": 66,
+          "pose": "离桌",
+          "source_frame": 66,
+          "edit_frame": 312
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "start": 313,
+      "end": 361,
+      "assets": [
+        "moth",
+        "hall"
+      ],
+      "beat_id": "B04",
+      "purpose": "先让观众担心掉落",
+      "layout": "窗景全景，可见上升高度",
+      "camera": "沿着蝶往上走，失速时机位滞后，再等它回稳",
+      "entry": "蝴蝶越过台沿",
+      "action": "它在蓝窗前短促失速又找回平衡",
+      "exit": "听到熟悉的齿音",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "抬升",
+          "source_frame": 0,
+          "edit_frame": 313
+        },
+        {
+          "frame": 28,
+          "pose": "失速向下",
+          "source_frame": 28,
+          "edit_frame": 341
+        },
+        {
+          "frame": 47,
+          "pose": "回正",
+          "source_frame": 47,
+          "edit_frame": 360
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "start": 361,
+      "end": 434,
+      "assets": [
+        "D",
+        "moth",
+        "hall"
+      ],
+      "beat_id": "B04",
+      "purpose": "验证她的视线真能接住蝶",
+      "layout": "右脸近景，左半留给蝶",
+      "camera": "右脸近景，左半留给蝶，定机位",
+      "entry": "听到熟悉的齿音",
+      "action": "达妮卡睁眼追看，嘴角放松",
+      "exit": "她愿意继续看",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "眼闭",
+          "source_frame": 0,
+          "edit_frame": 361
+        },
+        {
+          "frame": 19,
+          "pose": "已经开眼，视线向左上",
+          "source_frame": 19,
+          "edit_frame": 380
+        },
+        {
+          "frame": 47,
+          "pose": "眨眼后抬头，蝶进入窗光",
+          "source_frame": 47,
+          "edit_frame": 408
+        },
+        {
+          "frame": 72,
+          "pose": "循光",
+          "source_frame": 72,
+          "edit_frame": 433
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "start": 434,
+      "end": 474,
+      "assets": [
+        "V",
+        "D",
+        "moth",
+        "hall"
+      ],
+      "beat_id": "B04",
+      "purpose": "把十秒还给两个人",
+      "layout": "双人胸像，留中间负形",
+      "camera": "双人胸像，留中间负形，定机位",
+      "entry": "她愿意继续看",
+      "action": "蝶从两人之间掠过",
+      "exit": "薇斯纳自己数到十",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "相向",
+          "source_frame": 0,
+          "edit_frame": 434
+        },
+        {
+          "frame": 21,
+          "pose": "蝶从两人之间飞过",
+          "source_frame": 21,
+          "edit_frame": 455
+        },
+        {
+          "frame": 39,
+          "pose": "看着蝶",
+          "source_frame": 39,
+          "edit_frame": 473
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "start": 474,
+      "end": 526,
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "beat_id": "B05",
+      "purpose": "话说完还在等",
+      "layout": "左侧近景",
+      "camera": "左侧近景，定机位",
+      "entry": "薇斯纳自己数到十",
+      "action": "她抢先提醒时间到",
+      "exit": "听到提醒",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "报时",
+          "source_frame": 0,
+          "edit_frame": 474
+        },
+        {
+          "frame": 17,
+          "pose": "十秒到了",
+          "source_frame": 17,
+          "edit_frame": 491
+        },
+        {
+          "frame": 51,
+          "pose": "等候",
+          "source_frame": 51,
+          "edit_frame": 525
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "start": 526,
+      "end": 561,
+      "assets": [
+        "D",
+        "hall"
+      ],
+      "beat_id": "B05",
+      "purpose": "第一重意外",
+      "layout": "右侧近景",
+      "camera": "右侧近景，定机位",
+      "entry": "听到提醒",
+      "action": "达妮卡很快说还没有",
+      "exit": "被她纠正",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "侧看",
+          "source_frame": 0,
+          "edit_frame": 526
+        },
+        {
+          "frame": 20,
+          "pose": "压低嗓子回答",
+          "source_frame": 20,
+          "edit_frame": 546
+        },
+        {
+          "frame": 34,
+          "pose": "否认",
+          "source_frame": 34,
+          "edit_frame": 560
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "start": 561,
+      "end": 595,
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "beat_id": "B05",
+      "purpose": "给观众一拍想为什么",
+      "layout": "左侧紧反应",
+      "camera": "反问处切近一档，收在眼睛",
+      "entry": "被她纠正",
+      "action": "薇斯纳瞪大眼",
+      "exit": "薇斯纳没明白",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "惊讶",
+          "source_frame": 0,
+          "edit_frame": 561
+        },
+        {
+          "frame": 14,
+          "pose": "诶",
+          "source_frame": 14,
+          "edit_frame": 575
+        },
+        {
+          "frame": 33,
+          "pose": "等下句",
+          "source_frame": 33,
+          "edit_frame": 594
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "start": 595,
+      "end": 641,
+      "assets": [
+        "D",
+        "hall"
+      ],
+      "beat_id": "B06",
+      "purpose": "先听解释再给证据",
+      "layout": "右侧近景",
+      "camera": "右侧近景，定机位",
+      "entry": "薇斯纳没明白",
+      "action": "达妮卡笑着补上一句",
+      "exit": "她终于决定开始计时",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "含笑",
+          "source_frame": 0,
+          "edit_frame": 595
+        },
+        {
+          "frame": 22,
+          "pose": "揭晓",
+          "source_frame": 22,
+          "edit_frame": 617
+        },
+        {
+          "frame": 45,
+          "pose": "说完",
+          "source_frame": 45,
+          "edit_frame": 640
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "start": 641,
+      "end": 684,
+      "assets": [
+        "clock"
+      ],
+      "beat_id": "B06",
+      "purpose": "让观众亲见起点",
+      "layout": "表冠同角度特写",
+      "camera": "表冠同角度特写，定机位",
+      "entry": "她终于决定开始计时",
+      "action": "拇指压到底松开，表针开始走",
+      "exit": "多出来的十秒",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "未接触",
+          "source_frame": 0,
+          "edit_frame": 641
+        },
+        {
+          "frame": 15,
+          "phase": "contact",
+          "pose": "指腹触到表冠",
+          "contact": "另几指抵住外壳，大拇指压住表冠顶面，金边停在手套下",
+          "source_frame": 15,
+          "edit_frame": 656
+        },
+        {
+          "frame": 19,
+          "pose": "表冠触底，秒针起步",
+          "phase": "press",
+          "source_frame": 19,
+          "edit_frame": 660
+        },
+        {
+          "frame": 28,
+          "pose": "按钮复位，针继续转",
+          "phase": "release",
+          "source_frame": 28,
+          "edit_frame": 669
+        },
+        {
+          "frame": 42,
+          "pose": "开始计时",
+          "source_frame": 42,
+          "edit_frame": 683
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "start": 684,
+      "end": 720,
+      "assets": [
+        "V",
+        "D",
+        "hall",
+        "moth"
+      ],
+      "beat_id": "B06",
+      "purpose": "给出第二趟",
+      "layout": "双人胸像，窗在后，蝶从两人之间飞过",
+      "camera": "回到开场轴线，比起幅略宽，两人共同收住笑。",
+      "entry": "多出来的十秒",
+      "action": "蝴蝶重新飞入窗前",
+      "exit": "她们一起多看了一趟",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "再飞",
+          "source_frame": 0,
+          "edit_frame": 684
+        },
+        {
+          "frame": 13,
+          "pose": "飞回",
+          "source_frame": 13,
+          "edit_frame": 697
+        },
+        {
+          "frame": 35,
+          "pose": "余光",
+          "source_frame": 35,
+          "edit_frame": 719
+        }
+      ]
+    }
+  ],
+  "speech": [
+    {
+      "speaker": "薇斯纳",
+      "text": "达妮卡，借我十秒。",
+      "start": 37,
+      "end": 90,
+      "origin": "dub",
+      "beat_id": "B01",
+      "planned_frames": 53,
+      "reading": "先唤名字，换气才说请求"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "这回，又要拆什么？",
+      "start": 107,
+      "end": 155,
+      "origin": "dub",
+      "beat_id": "B02",
+      "planned_frames": 48,
+      "reading": "停一下，轻咬拆字"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "闭眼嘛。",
+      "start": 176,
+      "end": 201,
+      "origin": "dub",
+      "beat_id": "B02",
+      "planned_frames": 25,
+      "reading": "把撒娇留在嘛上"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "十秒到了！",
+      "start": 482,
+      "end": 503,
+      "origin": "dub",
+      "beat_id": "B05",
+      "planned_frames": 21,
+      "reading": "赶着自己报时"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "还没有。",
+      "start": 537,
+      "end": 552,
+      "origin": "dub",
+      "beat_id": "B05",
+      "planned_frames": 15,
+      "reading": "干脆截住她"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "诶？",
+      "start": 571,
+      "end": 582,
+      "origin": "dub",
+      "beat_id": "B05",
+      "planned_frames": 11,
+      "reading": "短而上扬"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "我还没按呢。",
+      "start": 608,
+      "end": 629,
+      "origin": "dub",
+      "beat_id": "B06",
+      "planned_frames": 21,
+      "reading": "笑音轻轻落下"
+    }
+  ],
+  "outside_cut": [],
+  "cut_review": [],
+  "art": {
+    "files": [
+      "inputs/art/A0.png",
+      "inputs/art/A1.png",
+      "inputs/art/A2.png",
+      "inputs/art/A3.png",
+      "inputs/art/B0.png",
+      "inputs/art/B1.png",
+      "inputs/art/B2.png",
+      "inputs/art/B3.png",
+      "inputs/art/C0.png",
+      "inputs/art/C1.png",
+      "inputs/art/C2.png",
+      "inputs/art/C3.png",
+      "inputs/poses/S01-00.jpg",
+      "inputs/poses/S02-00.jpg",
+      "inputs/poses/S02-25.jpg",
+      "inputs/poses/S02-43.jpg",
+      "inputs/poses/S02-65.jpg",
+      "inputs/poses/S03-00.jpg",
+      "inputs/poses/S03-29.jpg",
+      "inputs/poses/S03-65.jpg",
+      "inputs/poses/S04-00.jpg",
+      "inputs/poses/S04-20.jpg",
+      "inputs/poses/S04-43.jpg",
+      "inputs/poses/S05-00.jpg",
+      "inputs/poses/S05-37.jpg",
+      "inputs/poses/S06-00.jpg",
+      "inputs/poses/S06-35.jpg",
+      "inputs/poses/S06-66.jpg",
+      "inputs/poses/S07-00.jpg",
+      "inputs/poses/S07-28.jpg",
+      "inputs/poses/S07-47.jpg",
+      "inputs/poses/S08-00.jpg",
+      "inputs/poses/S08-19.jpg",
+      "inputs/poses/S08-47.jpg",
+      "inputs/poses/S08-72.jpg",
+      "inputs/poses/S09-00.jpg",
+      "inputs/poses/S09-21.jpg",
+      "inputs/poses/S09-39.jpg",
+      "inputs/poses/S10-00.jpg",
+      "inputs/poses/S10-17.jpg",
+      "inputs/poses/S10-51.jpg",
+      "inputs/poses/S11-00.jpg",
+      "inputs/poses/S11-20.jpg",
+      "inputs/poses/S11-34.jpg",
+      "inputs/poses/S12-00.jpg",
+      "inputs/poses/S12-14.jpg",
+      "inputs/poses/S12-33.jpg",
+      "inputs/poses/S13-00.jpg",
+      "inputs/poses/S13-22.jpg",
+      "inputs/poses/S13-45.jpg",
+      "inputs/poses/S14-00.jpg",
+      "inputs/poses/S14-15.jpg",
+      "inputs/poses/S14-19.jpg",
+      "inputs/poses/S14-28.jpg",
+      "inputs/poses/S14-42.jpg",
+      "inputs/poses/S15-00.jpg",
+      "inputs/poses/S15-13.jpg",
+      "inputs/poses/S15-35.jpg",
+      "revisions/firefly/mechanism.png",
+      "revisions/firefly/wingbeat.png",
+      "revisions/watch/contact.png",
+      "revisions/watch/hover.png",
+      "revisions/watch/running.png"
+    ],
+    "files_by_shot": {
+      "S01": [
+        "inputs/art/A0.png",
+        "inputs/art/A1.png",
+        "inputs/art/A2.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/B3.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png",
+        "inputs/art/C2.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S01-00.jpg"
+      ],
+      "S02": [
+        "inputs/art/A0.png",
+        "inputs/art/A2.png",
+        "inputs/art/B0.png",
+        "inputs/art/B3.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S02-00.jpg",
+        "inputs/poses/S02-25.jpg",
+        "inputs/poses/S02-43.jpg",
+        "inputs/poses/S02-65.jpg"
+      ],
+      "S03": [
+        "inputs/art/A1.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/B3.png",
+        "inputs/art/C2.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S03-00.jpg",
+        "inputs/poses/S03-29.jpg",
+        "inputs/poses/S03-65.jpg"
+      ],
+      "S04": [
+        "inputs/art/A0.png",
+        "inputs/art/A2.png",
+        "inputs/art/B0.png",
+        "inputs/art/B3.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S04-00.jpg",
+        "inputs/poses/S04-20.jpg",
+        "inputs/poses/S04-43.jpg"
+      ],
+      "S05": [
+        "inputs/poses/S05-00.jpg",
+        "inputs/poses/S05-37.jpg",
+        "revisions/watch/contact.png",
+        "revisions/watch/hover.png",
+        "revisions/watch/running.png"
+      ],
+      "S06": [
+        "inputs/art/B2.png",
+        "inputs/poses/S06-00.jpg",
+        "inputs/poses/S06-35.jpg",
+        "inputs/poses/S06-66.jpg",
+        "revisions/firefly/mechanism.png",
+        "revisions/firefly/wingbeat.png"
+      ],
+      "S07": [
+        "inputs/art/B0.png",
+        "inputs/art/B3.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S07-00.jpg",
+        "inputs/poses/S07-28.jpg",
+        "inputs/poses/S07-47.jpg",
+        "revisions/firefly/mechanism.png",
+        "revisions/firefly/wingbeat.png"
+      ],
+      "S08": [
+        "inputs/art/A1.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/B3.png",
+        "inputs/art/C2.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S08-00.jpg",
+        "inputs/poses/S08-19.jpg",
+        "inputs/poses/S08-47.jpg",
+        "inputs/poses/S08-72.jpg",
+        "revisions/firefly/mechanism.png",
+        "revisions/firefly/wingbeat.png"
+      ],
+      "S09": [
+        "inputs/art/A0.png",
+        "inputs/art/A1.png",
+        "inputs/art/A2.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/B3.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png",
+        "inputs/art/C2.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S09-00.jpg",
+        "inputs/poses/S09-21.jpg",
+        "inputs/poses/S09-39.jpg",
+        "revisions/firefly/mechanism.png",
+        "revisions/firefly/wingbeat.png"
+      ],
+      "S10": [
+        "inputs/art/A0.png",
+        "inputs/art/A2.png",
+        "inputs/art/B0.png",
+        "inputs/art/B3.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S10-00.jpg",
+        "inputs/poses/S10-17.jpg",
+        "inputs/poses/S10-51.jpg"
+      ],
+      "S11": [
+        "inputs/art/A1.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/B3.png",
+        "inputs/art/C2.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S11-00.jpg",
+        "inputs/poses/S11-20.jpg",
+        "inputs/poses/S11-34.jpg"
+      ],
+      "S12": [
+        "inputs/art/A0.png",
+        "inputs/art/A2.png",
+        "inputs/art/B0.png",
+        "inputs/art/B3.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S12-00.jpg",
+        "inputs/poses/S12-14.jpg",
+        "inputs/poses/S12-33.jpg"
+      ],
+      "S13": [
+        "inputs/art/A1.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/B3.png",
+        "inputs/art/C2.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S13-00.jpg",
+        "inputs/poses/S13-22.jpg",
+        "inputs/poses/S13-45.jpg"
+      ],
+      "S14": [
+        "inputs/poses/S14-00.jpg",
+        "inputs/poses/S14-15.jpg",
+        "inputs/poses/S14-19.jpg",
+        "inputs/poses/S14-28.jpg",
+        "inputs/poses/S14-42.jpg",
+        "revisions/watch/contact.png",
+        "revisions/watch/hover.png",
+        "revisions/watch/running.png"
+      ],
+      "S15": [
+        "inputs/art/A0.png",
+        "inputs/art/A1.png",
+        "inputs/art/A2.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/B3.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png",
+        "inputs/art/C2.png",
+        "inputs/art/C3.png",
+        "inputs/poses/S15-00.jpg",
+        "inputs/poses/S15-13.jpg",
+        "inputs/poses/S15-35.jpg",
+        "revisions/firefly/mechanism.png",
+        "revisions/firefly/wingbeat.png"
+      ]
+    },
+    "files_by_asset": {
+      "V": [
+        "inputs/art/A0.png",
+        "inputs/art/A2.png",
+        "inputs/art/B0.png",
+        "inputs/art/C0.png",
+        "inputs/art/C1.png"
+      ],
+      "D": [
+        "inputs/art/A1.png",
+        "inputs/art/A3.png",
+        "inputs/art/B0.png",
+        "inputs/art/B1.png",
+        "inputs/art/C2.png"
+      ],
+      "hall": [
+        "inputs/art/B0.png",
+        "inputs/art/B3.png",
+        "inputs/art/C3.png"
+      ],
+      "desk": [
+        "inputs/art/B2.png"
+      ],
+      "moth": [
+        "revisions/firefly/mechanism.png",
+        "revisions/firefly/wingbeat.png"
+      ],
+      "clock": [
+        "revisions/watch/contact.png",
+        "revisions/watch/hover.png",
+        "revisions/watch/running.png"
+      ]
+    },
+    "shots": {
+      "S01": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S01-00.jpg",
+          "slot": "render"
+        }
+      ],
+      "S02": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S02-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 25,
+          "source_frame": 25,
+          "file": "inputs/poses/S02-25.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 43,
+          "source_frame": 43,
+          "file": "inputs/poses/S02-43.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 65,
+          "source_frame": 65,
+          "file": "inputs/poses/S02-65.jpg",
+          "slot": "render"
+        }
+      ],
+      "S03": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S03-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 29,
+          "source_frame": 29,
+          "file": "inputs/poses/S03-29.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 65,
+          "source_frame": 65,
+          "file": "inputs/poses/S03-65.jpg",
+          "slot": "render"
+        }
+      ],
+      "S04": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S04-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 20,
+          "source_frame": 20,
+          "file": "inputs/poses/S04-20.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 43,
+          "source_frame": 43,
+          "file": "inputs/poses/S04-43.jpg",
+          "slot": "render"
+        }
+      ],
+      "S05": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S05-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 37,
+          "source_frame": 37,
+          "file": "inputs/poses/S05-37.jpg",
+          "slot": "render"
+        }
+      ],
+      "S06": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S06-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 35,
+          "source_frame": 35,
+          "file": "inputs/poses/S06-35.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 66,
+          "source_frame": 66,
+          "file": "inputs/poses/S06-66.jpg",
+          "slot": "render"
+        }
+      ],
+      "S07": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S07-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 28,
+          "source_frame": 28,
+          "file": "inputs/poses/S07-28.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 47,
+          "source_frame": 47,
+          "file": "inputs/poses/S07-47.jpg",
+          "slot": "render"
+        }
+      ],
+      "S08": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S08-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 19,
+          "source_frame": 19,
+          "file": "inputs/poses/S08-19.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 47,
+          "source_frame": 47,
+          "file": "inputs/poses/S08-47.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 72,
+          "source_frame": 72,
+          "file": "inputs/poses/S08-72.jpg",
+          "slot": "render"
+        }
+      ],
+      "S09": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S09-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 21,
+          "source_frame": 21,
+          "file": "inputs/poses/S09-21.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 39,
+          "source_frame": 39,
+          "file": "inputs/poses/S09-39.jpg",
+          "slot": "render"
+        }
+      ],
+      "S10": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S10-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 17,
+          "source_frame": 17,
+          "file": "inputs/poses/S10-17.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 51,
+          "source_frame": 51,
+          "file": "inputs/poses/S10-51.jpg",
+          "slot": "render"
+        }
+      ],
+      "S11": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S11-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 20,
+          "source_frame": 20,
+          "file": "inputs/poses/S11-20.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 34,
+          "source_frame": 34,
+          "file": "inputs/poses/S11-34.jpg",
+          "slot": "render"
+        }
+      ],
+      "S12": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S12-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 14,
+          "source_frame": 14,
+          "file": "inputs/poses/S12-14.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 33,
+          "source_frame": 33,
+          "file": "inputs/poses/S12-33.jpg",
+          "slot": "render"
+        }
+      ],
+      "S13": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S13-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 22,
+          "source_frame": 22,
+          "file": "inputs/poses/S13-22.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 45,
+          "source_frame": 45,
+          "file": "inputs/poses/S13-45.jpg",
+          "slot": "render"
+        }
+      ],
+      "S14": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S14-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 15,
+          "source_frame": 15,
+          "file": "inputs/poses/S14-15.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 19,
+          "source_frame": 19,
+          "file": "inputs/poses/S14-19.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 28,
+          "source_frame": 28,
+          "file": "inputs/poses/S14-28.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 42,
+          "source_frame": 42,
+          "file": "inputs/poses/S14-42.jpg",
+          "slot": "render"
+        }
+      ],
+      "S15": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/poses/S15-00.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 13,
+          "source_frame": 13,
+          "file": "inputs/poses/S15-13.jpg",
+          "slot": "render"
+        },
+        {
+          "frame": 35,
+          "source_frame": 35,
+          "file": "inputs/poses/S15-35.jpg",
+          "slot": "render"
+        }
+      ]
+    },
+    "pilot": "S08"
+  },
+  "production_hash": "10fc2e14199aead3583bc0e9f12b8c4fb299387ce633ce48b6d87a063a2c4631",
+  "board_hash": "734bfe6928cb79b1330bbfe4916a86e4249dc9afea08765826724a591faf2d5f",
+  "files": {
+    "inputs/art/A0.png": "9acddf216421cd636d9b4e5cfb6401fe4fb6f47499e78c4f1ffd863587f142f6",
+    "inputs/art/A1.png": "7323e37e4cdc057f565f6f13c95a7e54b9d9e5556bc22d73fe5bc0d7bcfc95f4",
+    "inputs/art/A2.png": "c40ffd42f812c7c2f585cb9b2be41577aa736502ed3cee61654c2ebab24898cf",
+    "inputs/art/A3.png": "74cca39389fea7c9937d26a0a9191e0b4714a2fa8cc7ac5bef4e7876dbef9162",
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B1.png": "0ad445d3c675428de6f9a5ee13794a9db925f203a4d08e65de9d2f6aebd7bfbe",
+    "inputs/art/B2.png": "2e94f215492a7bfa5af5a796c30bd3b84d5c0f25735494a3b02dc07f6d59b945",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C0.png": "b8cb6332efd764f883a6ba17236c2f345349508206f2bef421bbc09c98c256a4",
+    "inputs/art/C1.png": "1df03a36b55432ded19a921a315377e0d36424ad62cd405f50e27bb7296f5826",
+    "inputs/art/C2.png": "2a52abd985eb4b193ed7688c746022214cf2f4363b662ee4c43aecaa00d214bf",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S01-00.jpg": "342afa24bb5ee5068f796ebce1fad8ae01efbb683c6673c2ed26957d8c7964e4",
+    "inputs/poses/S02-00.jpg": "da48e599211896e0fa6953bfc0a9f7462c562ebbc217c41e306d24fec24a2be1",
+    "inputs/poses/S02-25.jpg": "19df02bad8bcf25fb09e29a8fc816aabb5ec997418619f6f537c277c00b04aa7",
+    "inputs/poses/S02-43.jpg": "e09aeae862eaef09773fa66b43e47189091b1591bc54eb6819b40e5ca89c36ae",
+    "inputs/poses/S02-65.jpg": "71ad3f3952b42b0d1cd6f1ac96ac2a5446e67bb3932a783d23d13256fb0cd8d0",
+    "inputs/poses/S03-00.jpg": "161b72523c26aa48127244932ecf2903013188d68e0fe00fa0ae4abb688e136a",
+    "inputs/poses/S03-29.jpg": "8bbe56b1e3d0b561e84d0e0b65b7d0c142d425697ca5258ceb7ab4ab115f6eb6",
+    "inputs/poses/S03-65.jpg": "6ae661c0f98812ea3b6ed14d0fd11103ef52bda032e4b6c7112988aee1c159cc",
+    "inputs/poses/S04-00.jpg": "994921898f751f7bdd2f4b5500105d527a13cc54ac9cad43a1f2e3e247451b03",
+    "inputs/poses/S04-20.jpg": "0db937e230dad5ec4ee8d0db7cf7f4f2639a599548776f17bbea5fdaab5051f8",
+    "inputs/poses/S04-43.jpg": "c8e3163b378895f4b82e5e3eae5ef8d757869dd537eaffc3d493865b45e6936a",
+    "inputs/poses/S05-00.jpg": "707cabc58b46a773474ed48c1d3ecf2cccba2a008586f0d709490decb7371ccc",
+    "inputs/poses/S05-37.jpg": "f4405d56664a62b641b28c2afc5bef58238a910029bf1c2d0a1f185e0e04c405",
+    "inputs/poses/S06-00.jpg": "c273d85fa477f384ebc9685ef803df8ce26cc3e765504be8feffc4653d3571b4",
+    "inputs/poses/S06-35.jpg": "7ebacb7b6fd86a1049c6a9df474d7bbab3627d03bea7ed4ad3c1278c9b1f1079",
+    "inputs/poses/S06-66.jpg": "8afcf827f4b1810e3aa1440fe6a0391e49250b6d2ad96e09734ec2c8b54e4266",
+    "inputs/poses/S07-00.jpg": "390e1d2cd2d7e5615c1d24528ae191778d62b4bed58320a23e7604a0d791a398",
+    "inputs/poses/S07-28.jpg": "34328301947bc28a45a645e963d598e72a85bf041bc7e20a8289f55c5f034189",
+    "inputs/poses/S07-47.jpg": "1c08476822850c66868a18e6682894618652d1ee94b1ad05079d78b0cdf2fc2e",
+    "inputs/poses/S08-00.jpg": "1a8ad696e7b6379ae984842b953fa1935e4ffd694e3fa95e55dcccd54b328700",
+    "inputs/poses/S08-19.jpg": "26cc15f5a0397bfda85956c24b73ebdad3f254e68d47b37cccd3084622f56718",
+    "inputs/poses/S08-47.jpg": "9725aecdf1c50dc31ab8ce5ebbc19b2d4200d5a1e3622bbc1a5cc4667a747c27",
+    "inputs/poses/S08-72.jpg": "9fce6c7ab1681046214a3b4cf65f5a164bc4b3621232d6b24dda5ecaaccbb158",
+    "inputs/poses/S09-00.jpg": "40bd1c5e1d90e2482df58420421b2f86e4abb2293e59ff1c8299b4ad24825a86",
+    "inputs/poses/S09-21.jpg": "b4db9f8bb558c036345dd4d5b7b0a780d05804652413cad3e46cf0b7c65b3a14",
+    "inputs/poses/S09-39.jpg": "9909af2facede332e978e9d98ce514fc194773ed1ec2cc4219e93f252ebdc926",
+    "inputs/poses/S10-00.jpg": "e115cec9552efa1b866e1c0883a443013346f1981be806b04a787addb77dd20e",
+    "inputs/poses/S10-17.jpg": "465b873dfdf648c61c05dfcf748a5633cd99534c9170d920f8c8448f15cd8c74",
+    "inputs/poses/S10-51.jpg": "eee12da606b37d91a44930d8d9e80f7cbd0a2baf99ce4251c061c859440769c5",
+    "inputs/poses/S11-00.jpg": "d0f0a949e0b288349ab0cdf82c7263d5b483f4de0c0cd0e5b20546e722ab0d7a",
+    "inputs/poses/S11-20.jpg": "89e5f6cf53ead285ec54436532b353257d566c3d685568a7cb903d325ac7728a",
+    "inputs/poses/S11-34.jpg": "9c82f62708ddb3884a09a1fdf3670cb95a667f7e993f3706472951748f15207d",
+    "inputs/poses/S12-00.jpg": "715cc812c35e396e38d5e5cbb6368bf711d0e38a56a501484b67e44d6c7965dd",
+    "inputs/poses/S12-14.jpg": "e04d0062e0d250fff2e1a160e6418c6a79e9b6554efa186399c1e322f23bc8d6",
+    "inputs/poses/S12-33.jpg": "11fffc79fd480da673cf41fae75a4fb704ee64194815d6d513bdf4e6f1a453a3",
+    "inputs/poses/S13-00.jpg": "aeacf8744c416f6de996434b52003272a78e49c497dd6fd7930f6e151d9e4ac7",
+    "inputs/poses/S13-22.jpg": "c3dd0bbdaba35ad55331f7ed61a5cd7d9de147fd5511772feee679a5b7d62170",
+    "inputs/poses/S13-45.jpg": "3386b79c1ea5dab1fc0b3e2b8fc3892ccfafc5984d8d4afb9056b52c1f9298d2",
+    "inputs/poses/S14-00.jpg": "1900773eb66c15d0ab03b54993d88c498684ef62511ca7e29a63d07796339995",
+    "inputs/poses/S14-15.jpg": "36b7992c88ffe1e5e1c2d3c92aea6e16d939bdd23bc432b7f212332e7d31f94d",
+    "inputs/poses/S14-19.jpg": "a0bbea4057aa11862bcaff333d06bbe6aa6b42654bd36815a6f54005fe04358b",
+    "inputs/poses/S14-28.jpg": "8cbc1c9d3ca79e1b67f0121cc9997060693bfdbc570d8059ec482fb52d485244",
+    "inputs/poses/S14-42.jpg": "b0c99ac395110e2ba45cba9dbd45a8ab89c5a77f0a48c60a34c7c59d8afccbee",
+    "inputs/poses/S15-00.jpg": "3f2e81501c9b66eba0683d6a9e3612eab3b595d759e34c69ac077d32f3ee681f",
+    "inputs/poses/S15-13.jpg": "7e940d73651aa55a55f7da6290b3d185436d4349753d7cfd5d4d40b4c0660bbd",
+    "inputs/poses/S15-35.jpg": "9062b402853ea76a729f7c5857e85841cf6f03a8d935e06c9f119a8233ca2201",
+    "revisions/firefly/mechanism.png": "3a12177e803f60be38db90ceb81cd05bf1c9e466425193efb1d61109ada7bc44",
+    "revisions/firefly/wingbeat.png": "21603be16a2cdf66dfeced8ce1136c426c86b38cbb3f70eba1c0c26cbacff69b",
+    "revisions/watch/contact.png": "bf175f09c21a3f6d3a42ee1928df5eb9633e34758936ca3aecf1d1b476bf1c16",
+    "revisions/watch/hover.png": "f982d22afca1deb7e6e83bfa8f7123bf528262bd7141a28e21e4c65bed68cb03",
+    "revisions/watch/running.png": "8185de64ad9e912d52db89201dc989fd505895cd5c5fe7f24b99cb9444a55276"
+  }
+}

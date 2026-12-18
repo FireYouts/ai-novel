@@ -1,0 +1,91 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S08",
+    "beat_id": "B04",
+    "purpose": "验证她的视线真能接住蝶",
+    "layout": "右脸近景，左半留给蝶",
+    "camera": "右脸近景，左半留给蝶，定机位",
+    "start": "听到熟悉的齿音",
+    "action": "达妮卡睁眼追看，嘴角放松",
+    "end": "她愿意继续看",
+    "description": "右脸近景，左半留给蝶。达妮卡睁眼追看，嘴角放松",
+    "soundscape": "近处翅音偏左",
+    "assets": [
+      "D",
+      "moth",
+      "hall"
+    ],
+    "refs": {
+      "action": {
+        "use": "达妮卡睁眼追看，嘴角放松"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S08.mp4",
+    "frames": 73,
+    "use": [
+      0,
+      73
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "眼闭"
+      },
+      {
+        "frame": 19,
+        "pose": "已经开眼，视线向左上"
+      },
+      {
+        "frame": 47,
+        "pose": "眨眼后抬头，蝶进入窗光"
+      },
+      {
+        "frame": 72,
+        "pose": "循光"
+      }
+    ],
+    "animatic": {
+      "method": "用试拍底片对眼神，检查高光和蝶的位置",
+      "file": "drafts/S08b.mp4"
+    },
+    "key_review": "对照第0、19、47、72格的渲染。闭眼起，蓝瞳先睁，第二次抬眼时左上窗光和金翅会合，亮处仍能见翼边。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/A1.png": "7323e37e4cdc057f565f6f13c95a7e54b9d9e5556bc22d73fe5bc0d7bcfc95f4",
+    "inputs/art/A3.png": "74cca39389fea7c9937d26a0a9191e0b4714a2fa8cc7ac5bef4e7876dbef9162",
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B1.png": "0ad445d3c675428de6f9a5ee13794a9db925f203a4d08e65de9d2f6aebd7bfbe",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C2.png": "2a52abd985eb4b193ed7688c746022214cf2f4363b662ee4c43aecaa00d214bf",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S08-00.jpg": "1a8ad696e7b6379ae984842b953fa1935e4ffd694e3fa95e55dcccd54b328700",
+    "inputs/poses/S08-19.jpg": "26cc15f5a0397bfda85956c24b73ebdad3f254e68d47b37cccd3084622f56718",
+    "inputs/poses/S08-47.jpg": "9725aecdf1c50dc31ab8ce5ebbc19b2d4200d5a1e3622bbc1a5cc4667a747c27",
+    "inputs/poses/S08-72.jpg": "9fce6c7ab1681046214a3b4cf65f5a164bc4b3621232d6b24dda5ecaaccbb158",
+    "revisions/firefly/mechanism.png": "3a12177e803f60be38db90ceb81cd05bf1c9e466425193efb1d61109ada7bc44",
+    "revisions/firefly/wingbeat.png": "21603be16a2cdf66dfeced8ce1136c426c86b38cbb3f70eba1c0c26cbacff69b",
+    "inputs/S08.mp4": "4db7dbc9935a79850b5962c7fe0438e76e73a16ef16f15e882d5d11b2dfa13ea"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

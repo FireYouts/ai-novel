@@ -1,0 +1,38 @@
+{
+  "sha256": "18eeee07b13319228587c3bd3904874866a74a6fb29bbb61232570543ea6ab25",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "尖耳与额坠清楚",
+    "line_shadow": "软背景，颊色浅",
+    "acting": "提问后尚在等候，身体活动偏少",
+    "contact": "不持物",
+    "space": "朝右上",
+    "speech": "小口报时后闭合",
+    "sound": "后配十秒到了"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "眉头收紧",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 17,
+      "seen": "开口报时",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 46,
+      "seen": "等对方回话",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    52
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

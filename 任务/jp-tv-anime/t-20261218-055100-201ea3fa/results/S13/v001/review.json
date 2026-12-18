@@ -1,0 +1,38 @@
+{
+  "sha256": "c31c3b6e170ad14b70d34848a857ae2cd2e3d3fa706969b592ba87788a340d3d",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "冰蓝眼，眉眼比前一镜柔",
+    "line_shadow": "睫毛闭合时线条变简",
+    "acting": "嘴角上扬，尾声眨眼",
+    "contact": "没有伸手",
+    "space": "向左看朋友",
+    "speech": "音节末收口",
+    "sound": "后配我还没按呢"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "微笑",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 22,
+      "seen": "回答时开口",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 38,
+      "seen": "眨眼",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    46
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

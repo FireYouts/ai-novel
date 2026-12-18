@@ -1,0 +1,59 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S82",
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "frames": 73,
+    "use": [
+      0,
+      73
+    ],
+    "keys_ok": true,
+    "lines": [
+      {
+        "speaker": "薇斯纳",
+        "text": "达妮卡，借我十秒。",
+        "frames": [
+          6,
+          60
+        ]
+      }
+    ],
+    "purpose": "测试有停顿的第一句对白，检查衣领和肩头",
+    "layout": "薇斯纳朝右看，耳尖不出画",
+    "start": "抬眼，有点没把握",
+    "action": "先喊名字，等对面听见，微微探身带笑提出请求。",
+    "end": "高马尾稍迟停住，笑眯起眼",
+    "description": "A single locked medium close up. Japanese high-end 2D cel-shaded TV anime. Same blonde adult fairy woman with her emerald ribbon and fine translucent wings turns her chin toward her friend off screen RIGHT. She actually speaks in Mandarin Chinese, looking to the right with hopeful emerald eyes. She starts right away. <d>[Woman]达妮卡，借我十秒。</d> She calls her friend by name, a little pause, then a small playful tilt of the head while asking for ten seconds, leaning forward with a warm mischievous smile; her long ponytail and ribbons follow with a delayed swish. Her lips come back to rest. Her eyes close with a sweet coaxing smile as she finishes the line. Maintain precise design, restrained believable fluid body movement. Steady composition, window and lights absolutely fixed behind her. Hands below the frame throughout.",
+    "soundscape": "A young woman speaks Mandarin with a light lilting, teasing voice. A soft room tone. No music.",
+    "refs": {
+      "action": {
+        "use": "称呼之后略等，抬颌闭眸收声"
+      }
+    },
+    "first": "inputs/art/beg.png",
+    "seed": 105536,
+    "key_review": "C1、C0 连看过，两张都是露肩、长耳、薄翅。起幅睁眼，收幅闭眼。检查真实开口与选中续读干声的间隔。",
+    "last": "inputs/art/end.png"
+  },
+  "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 3.04-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] A single locked medium close up. Japanese high-end 2D cel-shaded TV anime. Same blonde adult fairy woman with her emerald ribbon and fine translucent wings turns her chin toward her friend off screen RIGHT. She actually speaks in Mandarin Chinese, looking to the right with hopeful emerald eyes. She starts right away. <d>[Woman]达妮卡，借我十秒。</d> She calls her friend by name, a little pause, then a small playful tilt of the head while asking for ten seconds, leaning forward with a warm mischievous smile; her long ponytail and ribbons follow with a delayed swish. Her lips come back to rest. Her eyes close with a sweet coaxing smile as she finishes the line. Maintain precise design, restrained believable fluid body movement. Steady composition, window and lights absolutely fixed behind her. Hands below the frame throughout.\noverall_soundscape: A young woman speaks Mandarin with a light lilting, teasing voice. A soft room tone. No music.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/beg.png": "a157992a017c0cfd2fdbc2ae1bcdfdaa12a159ff621b3d18dc8b5442a120da5e",
+    "inputs/art/end.png": "61afb2fcee6aaf79012781d8e1787a2a18f6fbebb48fc596d5ee62b0de58b721"
+  }
+}

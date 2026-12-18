@@ -1,0 +1,194 @@
+{
+  "film": "exports/v001/film.mp4",
+  "media": {
+    "frames": 720,
+    "fps": 24,
+    "canvas": [
+      2048,
+      1152
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "a7e50a342c58a987d2588c62cc0c9d25a6e8cc9a6792868fe0c986ab04894223"
+  },
+  "review_hash": "07db2b76f5c38a283a41598475f7c75054cd160e277008177b2531b21ea7f8b8",
+  "edit": {
+    "shots": [
+      {
+        "id": "S01",
+        "version": "v001",
+        "use": [
+          0,
+          32
+        ],
+        "input_hash": "a09c4a6b7061c778c479b479861ffd559769190c37a8cd45fce6bd8450a4f446",
+        "sha256": "9fd217d83db8a0bb9c6b91339afb2a8a2b8d8c6e4fb60258155bd595eb64707b",
+        "review_hash": "6969557eee6b6315bfa2fbb1cc63590e0719866e172e15ebaa2fae43e14229f3"
+      },
+      {
+        "id": "S02",
+        "version": "v001",
+        "use": [
+          0,
+          66
+        ],
+        "input_hash": "e9848bd42916a96dbdfae88de87ae0973def9ebbd436f21841e47dbc1609f040",
+        "sha256": "0d531ba479e6f2488d1047ce59ea3127d3e9d1d305c9138c92105b2e0b983648",
+        "review_hash": "2f199aff8ba70b5c12cb9da6a0f2e9bbc05dc9b2961ac41326eeb0093edf4a48"
+      },
+      {
+        "id": "S03",
+        "version": "v001",
+        "use": [
+          0,
+          66
+        ],
+        "input_hash": "a9f47f6d729d9b8c9cf18dd144893b9a50f3aa2cefa46f10cf427ae960fab80a",
+        "sha256": "3d897830d42b8b396fe1ad2477fba4e602c5e0425bb0e97c5a13a6799651df55",
+        "review_hash": "dd677db63b7832411901df04c8adab3dbb7e057b1f9a7a4a032d2d142c5ef31a"
+      },
+      {
+        "id": "S04",
+        "version": "v001",
+        "use": [
+          0,
+          44
+        ],
+        "input_hash": "4bac223decf10475007a28dfc66d4df3ef3cb8766dd29c546650b3888e42f6a4",
+        "sha256": "45fc31223c1188cf1c7c12d0d7703ffe4ca177e15568bf9801d9ab9496491af2",
+        "review_hash": "3197b54c5442a89e09a8f35735e945ec278c401c697765ad0d52af3645428f13"
+      },
+      {
+        "id": "S05",
+        "version": "v001",
+        "use": [
+          0,
+          38
+        ],
+        "input_hash": "cd072daac12b97a98d46e28c4782794c10425f24d18b9571d0d3d3d39c274e28",
+        "sha256": "545e56441e380f43c8f9c011d484e8b77655304cbeba8c889ef970b6f1f09728",
+        "review_hash": "99f676179c7f3ed0f7e1de55f87ad471f8a3e7316030365305613ed6fd8fba57"
+      },
+      {
+        "id": "S06",
+        "version": "v001",
+        "use": [
+          0,
+          67
+        ],
+        "input_hash": "57ef1c0268bbf3ff0d2788ed0afb1ec46588458264ed4372e32708eb9d9c59b8",
+        "sha256": "0b0b4a316bb8dca54f080bfe4acc64272308da5b5151e8cbb02bcc1ad5c69f7b",
+        "review_hash": "f2ed6f138c6667615f5562a99438b1f3e3254fcaef711258348f547d7ef24b60"
+      },
+      {
+        "id": "S07",
+        "version": "v001",
+        "use": [
+          0,
+          48
+        ],
+        "input_hash": "7f6716c33c60c8063435eda0395208b904fc03bd1cdaf98a31a04c65c52f829b",
+        "sha256": "233d249482dd588455a5297646208a4b71dfa7ab907e98cf641aa080fcda12f1",
+        "review_hash": "f0f072c4ce480bad4984e58dd74396bba68fae00f27a98934c09f00b02bb80f0"
+      },
+      {
+        "id": "S08",
+        "version": "v001",
+        "use": [
+          0,
+          73
+        ],
+        "input_hash": "43fced3065a4f012b723f9fbd61877aca7285bb489e23a9218540ff7b9a13457",
+        "sha256": "d36fbc982f5b6e82c697a68bb36908ce9c45493ec516ab504bba37efcfb94474",
+        "review_hash": "9c4faecfbc280d39300f60dae3d4d64668df8e8b4342703ec7a28aa5a99e576f"
+      },
+      {
+        "id": "S09",
+        "version": "v001",
+        "use": [
+          0,
+          40
+        ],
+        "input_hash": "8387ca86dd9d048f247bbe3ab16878b6728970aa713aacab03e3c58a4bd4b72f",
+        "sha256": "cd598e89128c3d73079b72b2e32a40efe27bbf7c8a49b74673254fd0ef79e2f8",
+        "review_hash": "2518defc39280fd558c79a6080c0be267b5997298bac68a284133f6ac7bcd149"
+      },
+      {
+        "id": "S10",
+        "version": "v001",
+        "use": [
+          0,
+          52
+        ],
+        "input_hash": "da60d634b0b4966e08d52f1b308a5bceb203c6ec47b318fc22cafb4aac97e484",
+        "sha256": "18eeee07b13319228587c3bd3904874866a74a6fb29bbb61232570543ea6ab25",
+        "review_hash": "e43a5123194760c40b164f20db351ead89c7a40ad0f18709f14f8b7a46888fc1"
+      },
+      {
+        "id": "S11",
+        "version": "v001",
+        "use": [
+          0,
+          35
+        ],
+        "input_hash": "414ec7db86708ada2a87b6e3ae982c52aafe5844745b179dbb7b163929c1d323",
+        "sha256": "f8daf8ab07473101d646f6e086e4640af5bbdf50a9da2941bc2a37500a9f1e49",
+        "review_hash": "a30e8b41c8a88bfca3b2679641465b6285697bcf38eba586ab5b63c317b9e72b"
+      },
+      {
+        "id": "S12",
+        "version": "v001",
+        "use": [
+          0,
+          34
+        ],
+        "input_hash": "c8dd8e599142a8112a1a6e7dc4a8fb758f6a28e82764988eb9bc7bba45fae2b2",
+        "sha256": "8081eaad82879ef7c8820d82d6ba816f6cc4876721e3ec3572fb963e990cfeaa",
+        "review_hash": "f767c5d31c00bffa557d6b64cafaf107d4845bf64a35b0efe42a2ebf8348322f"
+      },
+      {
+        "id": "S13",
+        "version": "v001",
+        "use": [
+          0,
+          46
+        ],
+        "input_hash": "8f35d39ea088df22aa8999f2a270d76f922c6070fdea9cf4a21eee2648444a7b",
+        "sha256": "c31c3b6e170ad14b70d34848a857ae2cd2e3d3fa706969b592ba87788a340d3d",
+        "review_hash": "ce873559c5b974515014516440109bacfd441e6cfa6b39c3c6de786fac3728df"
+      },
+      {
+        "id": "S14",
+        "version": "v001",
+        "use": [
+          0,
+          43
+        ],
+        "input_hash": "30227b215d5e4cb1d0ce0952f4f4230c6e9893539908e8e387732c153a768de1",
+        "sha256": "6731f0ba9757c455c46a49cc80841e6ba55177ba4d5a81d937009d1c6a552862",
+        "review_hash": "a93c82c561bc7469773b7ef93f5339ec209cebde95d8074b3e048c04d0dd4760"
+      },
+      {
+        "id": "S15",
+        "version": "v001",
+        "use": [
+          0,
+          36
+        ],
+        "input_hash": "780f5c8a06b3a30b1528a952877dd1dce7768d6972c95692c926c9c7f3cda11c",
+        "sha256": "b4172f9e7dbe1fa81beedc626d0823e70c4bd0bfbdba18eba9692e403eb661fa",
+        "review_hash": "8d5723edde60eb173c150f2dc9c6172e57fa83e52a72d0fb4e90c3d8cc1dd599"
+      }
+    ],
+    "board_hash": "734bfe6928cb79b1330bbfe4916a86e4249dc9afea08765826724a591faf2d5f",
+    "mix": {
+      "mode": "replace",
+      "file": "inputs/mix.wav",
+      "source": "本片独立配音、拟音、原创室内乐",
+      "gain_db": 0,
+      "sha256": "14aae0d01c26eb2e0adfcb5c5a2672c8c5e15f83a167ede9ede9a162372b5248"
+    },
+    "frames": 720,
+    "production_hash": "e082bd4fbb1469df40049339fc590a33e72df90f622dbca230472c80dbc32122"
+  }
+}

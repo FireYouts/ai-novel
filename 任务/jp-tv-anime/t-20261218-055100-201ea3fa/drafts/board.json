@@ -1,0 +1,871 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "canvas": [
+    2048,
+    1152
+  ],
+  "edit_frames": 720,
+  "pilot": "S08",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "beat_id": "B01",
+      "purpose": "借时间",
+      "layout": "双人平视，薇左达右，窗在后",
+      "camera": "双人平视，薇左达右，窗在后，定机位",
+      "start": "雪夜橱窗",
+      "action": "两人隔桌相望",
+      "end": "达妮卡正打算收工",
+      "description": "双人平视，薇左达右，窗在后。两人隔桌相望",
+      "soundscape": "厅外的风",
+      "assets": [
+        "V",
+        "D",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "两人隔桌相望"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S01.mp4",
+      "frames": 32,
+      "use": [
+        0,
+        32
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "先看清两人位置"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S01.mp4"
+      },
+      "key_review": "开场减光后可读轮廓。两人正对同一侧窗，金发精灵左，女仆右。"
+    },
+    {
+      "id": "S02",
+      "beat_id": "B01",
+      "purpose": "把十秒说得很短",
+      "layout": "左侧近景向右",
+      "camera": "喊名字后顺着话音小幅推近，十秒说完即停",
+      "start": "达妮卡正打算收工",
+      "action": "先唤名字，稍等，倾身笑着借时间",
+      "end": "已经拆过一次钟",
+      "description": "朝右上看，唤过名字，眨眼、探头，扬起马尾和笑容。",
+      "soundscape": "轻轻吸气",
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "薇斯纳探问十秒"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S02.mp4",
+      "frames": 66,
+      "use": [
+        0,
+        66
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "有点迟疑地抬眼"
+        },
+        {
+          "frame": 25,
+          "pose": "喊完名字换气"
+        },
+        {
+          "frame": 43,
+          "pose": "抬颌带笑说出请求"
+        },
+        {
+          "frame": 65,
+          "pose": "笑着闭上眼"
+        }
+      ],
+      "animatic": {
+        "method": "按额坠和嘴位跟踪试拍，称呼之后合口，再接点头",
+        "file": "drafts/S02b.mp4"
+      },
+      "key_review": "眼睛与发夹连贯。按实际语音重新开口和闭口，点头中间几帧脸线有发虚，后半让马尾追上。"
+    },
+    {
+      "id": "S03",
+      "beat_id": "B02",
+      "purpose": "让拆字露出前科",
+      "layout": "右侧反打看左",
+      "camera": "右侧反打看左，定机位",
+      "start": "已经拆过一次钟",
+      "action": "达妮卡眯眼反问",
+      "end": "被猜中来意",
+      "description": "右侧反打看左。达妮卡眯眼反问",
+      "soundscape": "等停顿再追问",
+      "assets": [
+        "D",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "达妮卡眯眼反问"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S03.mp4",
+      "frames": 66,
+      "use": [
+        0,
+        66
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "审视"
+        },
+        {
+          "frame": 29,
+          "pose": "回字后的停顿"
+        },
+        {
+          "frame": 65,
+          "pose": "收声"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S03.mp4"
+      },
+      "key_review": "冰蓝眼半垂，问完才闭嘴，发梢没有挡住下半脸。"
+    },
+    {
+      "id": "S04",
+      "beat_id": "B02",
+      "purpose": "故作神秘",
+      "layout": "薇斯纳闭眼仰起脸，示意照做",
+      "camera": "回到左侧略退开，留出长耳和抬颌的轮廓",
+      "start": "被猜中来意",
+      "action": "薇斯纳催她闭眼",
+      "end": "达妮卡答应配合",
+      "description": "薇斯纳闭眼仰起脸，示意照做",
+      "soundscape": "尾音拖短",
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "薇斯纳催她闭眼"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S04.mp4",
+      "frames": 44,
+      "use": [
+        0,
+        44
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "先闭上眼示意"
+        },
+        {
+          "frame": 20,
+          "pose": "撒娇尾音"
+        },
+        {
+          "frame": 43,
+          "pose": "请求"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S04.mp4"
+      },
+      "key_review": "仰头闭眼的示范姿势，长耳、头饰朝向承接左侧位置。"
+    },
+    {
+      "id": "S05",
+      "beat_id": "B03",
+      "purpose": "埋下表没走的证据",
+      "layout": "俯视特写，手从上沿入",
+      "camera": "俯视特写，手从上沿入，定机位",
+      "start": "达妮卡答应配合",
+      "action": "黑手套离表冠还差一道缝",
+      "end": "小小的磕碰声",
+      "description": "俯视特写，手从上沿入。黑手套离表冠还差一道缝",
+      "soundscape": "只听皮革",
+      "assets": [
+        "clock"
+      ],
+      "refs": {
+        "action": {
+          "use": "黑手套离表冠还差一道缝"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S05.mp4",
+      "frames": 38,
+      "use": [
+        0,
+        38
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "留缝"
+        },
+        {
+          "frame": 37,
+          "pose": "表针不走"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S05.mp4"
+      },
+      "key_review": "表冠和指腹全段悬空，秒针朝上不动。"
+    },
+    {
+      "id": "S06",
+      "beat_id": "B03",
+      "purpose": "交代发条仍有一点卡",
+      "layout": "低角度看桌面，发条座压着椭圆阴影。",
+      "camera": "桌面低角度，接触影缩淡，定机位",
+      "start": "小小的磕碰声",
+      "action": "腹尾支在金色座架上，展开翅，升空后露出空叉。",
+      "end": "蝴蝶越过台沿",
+      "description": "桌面低角度，接触影缩淡。黄铜蝶从桌上展开双翼起飞",
+      "soundscape": "细齿轮错一拍",
+      "assets": [
+        "moth",
+        "desk"
+      ],
+      "refs": {
+        "action": {
+          "use": "黄铜蝶从桌上展开双翼起飞"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S06.mp4",
+      "frames": 67,
+      "use": [
+        0,
+        67
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "翅收拢",
+          "contact": "腹尾卡在小发条座分叉处，展翼后才脱开。"
+        },
+        {
+          "frame": 35,
+          "pose": "翼展开，尚未离桌"
+        },
+        {
+          "frame": 66,
+          "pose": "离桌"
+        }
+      ],
+      "animatic": {
+        "method": "核对机身和发条座的接触",
+        "file": "drafts/S06b.mp4"
+      },
+      "key_review": "已将机芯支在发条座上，展翅后升空，空座可见。"
+    },
+    {
+      "id": "S07",
+      "beat_id": "B04",
+      "purpose": "先让观众担心掉落",
+      "layout": "窗景全景，可见上升高度",
+      "camera": "沿着蝶往上走，失速时机位滞后，再等它回稳",
+      "start": "蝴蝶越过台沿",
+      "action": "它在蓝窗前短促失速又找回平衡",
+      "end": "听到熟悉的齿音",
+      "description": "窗景全景，可见上升高度。它在蓝窗前短促失速又找回平衡",
+      "soundscape": "抖翅和一声轻磕",
+      "assets": [
+        "moth",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "它在蓝窗前短促失速又找回平衡"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S07.mp4",
+      "frames": 48,
+      "use": [
+        0,
+        48
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "抬升"
+        },
+        {
+          "frame": 28,
+          "pose": "失速向下"
+        },
+        {
+          "frame": 47,
+          "pose": "回正"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S07.mp4"
+      },
+      "key_review": "金蝶在蓝窗远景里可辨，翻身最低点仍在桌面以上的画幅内。"
+    },
+    {
+      "id": "S08",
+      "beat_id": "B04",
+      "purpose": "验证她的视线真能接住蝶",
+      "layout": "右脸近景，左半留给蝶",
+      "camera": "右脸近景，左半留给蝶，定机位",
+      "start": "听到熟悉的齿音",
+      "action": "达妮卡睁眼追看，嘴角放松",
+      "end": "她愿意继续看",
+      "description": "右脸近景，左半留给蝶。达妮卡睁眼追看，嘴角放松",
+      "soundscape": "近处翅音偏左",
+      "assets": [
+        "D",
+        "moth",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "达妮卡睁眼追看，嘴角放松"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S08.mp4",
+      "frames": 73,
+      "use": [
+        0,
+        73
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "眼闭"
+        },
+        {
+          "frame": 19,
+          "pose": "已经开眼，视线向左上"
+        },
+        {
+          "frame": 47,
+          "pose": "眨眼后抬头，蝶进入窗光"
+        },
+        {
+          "frame": 72,
+          "pose": "循光"
+        }
+      ],
+      "animatic": {
+        "method": "用试拍底片对眼神，检查高光和蝶的位置",
+        "file": "drafts/S08b.mp4"
+      },
+      "key_review": "对照第0、19、47、72格的渲染。闭眼起，蓝瞳先睁，第二次抬眼时左上窗光和金翅会合，亮处仍能见翼边。"
+    },
+    {
+      "id": "S09",
+      "beat_id": "B04",
+      "purpose": "把十秒还给两个人",
+      "layout": "双人胸像，留中间负形",
+      "camera": "双人胸像，留中间负形，定机位",
+      "start": "她愿意继续看",
+      "action": "蝶从两人之间掠过",
+      "end": "薇斯纳自己数到十",
+      "description": "双人胸像，留中间负形。蝶从两人之间掠过",
+      "soundscape": "两次高音回落",
+      "assets": [
+        "V",
+        "D",
+        "moth",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "蝶从两人之间掠过"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S09.mp4",
+      "frames": 40,
+      "use": [
+        0,
+        40
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "相向"
+        },
+        {
+          "frame": 21,
+          "pose": "蝶从两人之间飞过"
+        },
+        {
+          "frame": 39,
+          "pose": "看着蝶"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S09b.mp4"
+      },
+      "key_review": "延续亮斑后退至双人，蝶先降再起，位置居中。"
+    },
+    {
+      "id": "S10",
+      "beat_id": "B05",
+      "purpose": "话说完还在等",
+      "layout": "左侧近景",
+      "camera": "左侧近景，定机位",
+      "start": "薇斯纳自己数到十",
+      "action": "她抢先提醒时间到",
+      "end": "听到提醒",
+      "description": "左侧近景。她抢先提醒时间到",
+      "soundscape": "乐声收走",
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "她抢先提醒时间到"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S10.mp4",
+      "frames": 52,
+      "use": [
+        0,
+        52
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "报时"
+        },
+        {
+          "frame": 17,
+          "pose": "十秒到了"
+        },
+        {
+          "frame": 51,
+          "pose": "等候"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S10.mp4"
+      },
+      "key_review": "蓝菱额坠保留，嘴角收住，目光仍向上。"
+    },
+    {
+      "id": "S11",
+      "beat_id": "B05",
+      "purpose": "第一重意外",
+      "layout": "右侧近景",
+      "camera": "右侧近景，定机位",
+      "start": "听到提醒",
+      "action": "达妮卡很快说还没有",
+      "end": "被她纠正",
+      "description": "右侧近景。达妮卡很快说还没有",
+      "soundscape": "留空",
+      "assets": [
+        "D",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "达妮卡很快说还没有"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S11.mp4",
+      "frames": 35,
+      "use": [
+        0,
+        35
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "侧看"
+        },
+        {
+          "frame": 20,
+          "pose": "压低嗓子回答"
+        },
+        {
+          "frame": 34,
+          "pose": "否认"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S11.mp4"
+      },
+      "key_review": "略带笑，答句短，站位仍居右。"
+    },
+    {
+      "id": "S12",
+      "beat_id": "B05",
+      "purpose": "给观众一拍想为什么",
+      "layout": "左侧紧反应",
+      "camera": "反问处切近一档，收在眼睛",
+      "start": "被她纠正",
+      "action": "薇斯纳瞪大眼",
+      "end": "薇斯纳没明白",
+      "description": "左侧紧反应。薇斯纳瞪大眼",
+      "soundscape": "短促疑问",
+      "assets": [
+        "V",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "薇斯纳瞪大眼"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S12.mp4",
+      "frames": 34,
+      "use": [
+        0,
+        34
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "惊讶"
+        },
+        {
+          "frame": 14,
+          "pose": "诶"
+        },
+        {
+          "frame": 33,
+          "pose": "等下句"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S12.mp4"
+      },
+      "key_review": "尖耳和蓝菱坠均可见，瞳孔向右，短疑问只需一拍。"
+    },
+    {
+      "id": "S13",
+      "beat_id": "B06",
+      "purpose": "先听解释再给证据",
+      "layout": "右侧近景",
+      "camera": "右侧近景，定机位",
+      "start": "薇斯纳没明白",
+      "action": "达妮卡笑着补上一句",
+      "end": "她终于决定开始计时",
+      "description": "右侧近景。达妮卡笑着补上一句",
+      "soundscape": "保住轻声呢",
+      "assets": [
+        "D",
+        "hall"
+      ],
+      "refs": {
+        "action": {
+          "use": "达妮卡笑着补上一句"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S13.mp4",
+      "frames": 46,
+      "use": [
+        0,
+        46
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "含笑"
+        },
+        {
+          "frame": 22,
+          "pose": "揭晓"
+        },
+        {
+          "frame": 45,
+          "pose": "说完"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S13.mp4"
+      },
+      "key_review": "低头笑，近景读出解释，最后收口。"
+    },
+    {
+      "id": "S14",
+      "beat_id": "B06",
+      "purpose": "让观众亲见起点",
+      "layout": "表冠同角度特写",
+      "camera": "表冠同角度特写，定机位",
+      "start": "她终于决定开始计时",
+      "action": "拇指压到底松开，表针开始走",
+      "end": "多出来的十秒",
+      "description": "表冠同角度特写。拇指压到底松开，表针开始走",
+      "soundscape": "先压后响再回弹",
+      "assets": [
+        "clock"
+      ],
+      "refs": {
+        "action": {
+          "use": "拇指压到底松开，表针开始走"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S14.mp4",
+      "frames": 43,
+      "use": [
+        0,
+        43
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "未接触"
+        },
+        {
+          "frame": 15,
+          "phase": "contact",
+          "pose": "指腹触到表冠",
+          "contact": "另几指抵住外壳，大拇指压住表冠顶面，金边停在手套下"
+        },
+        {
+          "frame": 19,
+          "pose": "表冠触底，秒针起步",
+          "phase": "press"
+        },
+        {
+          "frame": 28,
+          "pose": "按钮复位，针继续转",
+          "phase": "release"
+        },
+        {
+          "frame": 42,
+          "pose": "开始计时"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S14.mp4"
+      },
+      "key_review": "悬、触、压、弹、走五个姿势逐个核过，指尖始终在表冠上方。"
+    },
+    {
+      "id": "S15",
+      "beat_id": "B06",
+      "purpose": "给出第二趟",
+      "layout": "双人胸像，窗在后，蝶从两人之间飞过",
+      "camera": "回到开场轴线，比起幅略宽，两人共同收住笑。",
+      "start": "多出来的十秒",
+      "action": "蝴蝶重新飞入窗前",
+      "end": "她们一起多看了一趟",
+      "description": "薇斯纳闭眼笑，达妮卡看着她。蝶从两人中间重新振翅。",
+      "soundscape": "动机回归",
+      "assets": [
+        "V",
+        "D",
+        "hall",
+        "moth"
+      ],
+      "refs": {
+        "action": {
+          "use": "蝴蝶重新飞入窗前"
+        }
+      },
+      "engine": {
+        "mode": "External"
+      },
+      "source": "inputs/S15.mp4",
+      "frames": 36,
+      "use": [
+        0,
+        36
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "再飞"
+        },
+        {
+          "frame": 13,
+          "pose": "飞回"
+        },
+        {
+          "frame": 35,
+          "pose": "余光"
+        }
+      ],
+      "animatic": {
+        "method": "带声分镜，按对白和路径预排",
+        "file": "drafts/S15b.mp4"
+      },
+      "key_review": "两人在同一窗前，第二趟飞行不挡脸，落点压暗。"
+    }
+  ],
+  "dub": [
+    {
+      "speaker": "薇斯纳",
+      "text": "达妮卡，借我十秒。",
+      "frames": [
+        37,
+        90
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "这回，又要拆什么？",
+      "frames": [
+        107,
+        155
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "闭眼嘛。",
+      "frames": [
+        176,
+        201
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "十秒到了！",
+      "frames": [
+        482,
+        503
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "还没有。",
+      "frames": [
+        537,
+        552
+      ]
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "诶？",
+      "frames": [
+        571,
+        582
+      ]
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "我还没按呢。",
+      "frames": [
+        608,
+        629
+      ]
+    }
+  ],
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/mix.wav",
+    "source": "本片独立配音、拟音、原创室内乐",
+    "gain_db": 0
+  },
+  "animatic_audio": [
+    {
+      "file": "inputs/mix.wav",
+      "frames": [
+        0,
+        720
+      ],
+      "gain_db": 0
+    }
+  ]
+}

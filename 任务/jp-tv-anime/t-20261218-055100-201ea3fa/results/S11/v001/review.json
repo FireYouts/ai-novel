@@ -1,0 +1,38 @@
+{
+  "sha256": "f8daf8ab07473101d646f6e086e4640af5bbdf50a9da2941bc2a37500a9f1e49",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "颈饰在，女仆头箍未变",
+    "line_shadow": "窗冷发边暖",
+    "acting": "微笑着短答",
+    "contact": "未露手",
+    "space": "坐标居右",
+    "speech": "短答后有余量",
+    "sound": "后配还没有"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "微垂目",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 20,
+      "seen": "短答开口",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 33,
+      "seen": "收口",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    35
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}

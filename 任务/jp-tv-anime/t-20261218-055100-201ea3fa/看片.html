@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>借我十秒 · 放映室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e8eefb;background:radial-gradient(ellipse at top,#182c49,#08111f 70%);font:16px/1.75 system-ui,'Microsoft YaHei',sans-serif;min-height:100vh}main{max-width:1260px;padding:4vh 4vw;margin:auto}
+header,nav,footer,.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:20px}
+h1{font:600 clamp(36px,4vw,58px)/1.4 'Songti SC',SimSun,serif;color:#ffe1ab;letter-spacing:.1em;margin:0}small,.num,time{font:13px/1.5 ui-monospace,Consolas,monospace;color:#91d8d0;letter-spacing:.04em}section{display:grid;grid-template-columns:2.45fr 1fr;gap:24px}video{width:100%;aspect-ratio:16/9;background:#000;display:block;object-fit:contain;border-radius:6px}
+button,a{color:#d7e0f1;border:1px solid #354766;font:inherit;font-size:14px;border-radius:5px;padding:7px 12px;background:transparent;cursor:pointer;text-decoration:none}
+button:hover,a:hover,button[aria-pressed=true]{background:#fae0b0;color:#142035;border-color:#ffdfa4}
+nav{margin:8px 0 16px}.bar{margin:12px 0}.bar time{margin-left:auto}
+aside{display:flex;gap:6px;flex-direction:column}aside button{display:flex;gap:14px;text-align:left;align-items:center}
+button:hover .num,button[aria-pressed=true] .num{color:#22496c}
+label{font-size:14px}article{padding:16px 0;color:#c7d5eb;min-height:108px;border-top:1px solid #334667}article b,aside strong{color:#f7d59c}footer{padding:15px 0;border-top:1px solid #334667;color:#9aaabe;font-size:13px}footer span{margin-left:auto}
+@media(max-width:850px){section{grid-template-columns:1fr;gap:4px}main{padding:18px 4vw}aside{display:grid;grid-template-columns:1fr 1fr}aside strong{grid-column:1/-1}aside button{padding:6px;gap:6px;font-size:13px}.num{font-size:11px}.bar time{margin:0}footer span{margin:0}}
+</style>
+<main>
+<header><div><small>达妮卡 × 薇斯纳　/　同人动画</small><h1>借我十秒</h1></div><small>00:30　·　24 FPS　·　2048 × 1152</small></header>
+<section><div>
+<video id="screen" controls playsinline preload="metadata" poster="inputs/poses/S15-13.jpg" src="exports/v001/film.mp4"></video>
+<div class="bar"><button id="prev">−1 帧</button><button id="next">+1 帧</button><button id="slow">半速</button><label><input type="checkbox" id="cc"> 中文字幕</label><time></time></div>
+<nav id="switch"></nav>
+<article id="note">先从头看完，再选右侧段落。切换到初版预演时保留时间位置，可以直接比较同一拍的动作。</article>
+</div>
+<aside id="chapters"><strong>按动作回看</strong></aside>
+</section>
+<footer><a href="revisions/plan/v001/index.html">故事、剧本与原画</a><a href="exports/v001/film.mp4">打开成片</a><a href="exports/v001/film.zh-CN.srt" download>下载字幕</a><a href="results/实拍复盘.md">实拍复盘</a><span>本机合成配音 · 原创配乐 · 离线审阅</span></footer>
+</main>
+<script>
+const v=document.querySelector('video'), note=document.querySelector('#note'), cc=document.querySelector('#cc')
+const modes=[['正片','exports/v001/film.mp4',0],['初版预演','revisions/animatic/v001/animatic.mp4',0],['试拍 · 薇斯纳','results/S82/v001/take.mp4',32],['试拍 · 达妮卡','results/S81/v001/take.mp4',361]]
+const scenes=[
+[0,'隔桌相望','先确定两人方位和视线。后面的正反打始终沿用这条轴。'],
+[32,'借我十秒','和初版预演对照。第一句改成先眨眼叫名字，再低头和抬头。原试拍里没有完整中文，正片重画了停顿处的口型。'],
+[98,'反问与闭眼','达妮卡停一下才追问。相比上一镜，这一段只有眨眼与嘴形在动，肩颈和重心都比较静。'],
+[208,'第一次看表','指腹和按钮之间留着一道亮缝。留意此刻还没有规律的滴答声。'],
+[246,'离开发条座','换到初版预演看托座缺失时的悬浮感。成片让机身先靠在叉口，飞起后露出空座。'],
+[313,'失速与回正','蝶在窗前翻了个身，暖灯和城市的点光也在抢视线。'],
+[361,'睁眼与追视','对照达妮卡试拍。她看得比原计划高，合成时把飞行路径升到左上方。'],
+[426,'切回双人','留意高光消退、眼神和笑意的变化。近景的笑没有完全带进下一镜。'],
+[474,'报时后的停顿','音乐停下。这里的口型在动，但人物躯干几乎静止。'],
+[641,'第二次看表','第 656 帧接触，第 660 帧触底，开表声响起。暂停后可逐帧复看。'],
+[684,'第二趟','蝴蝶重新进入两人之间，开头的乐句回来。']]
+const cues=[[1.55,3.77,"达妮卡，借我十秒。"],[4.45,6.5,"这回，又要拆什么？"],[7.35,8.45,"闭眼嘛。"],[20.1,21.18,"十秒到了！"],[22.4,23.23,"还没有。"],[23.8,24.49,"诶？"],[25.35,26.58,"我还没按呢。"]]
+let mode=0,half=false
+const track=v.addTextTrack('subtitles','简体中文','zh-CN')
+for(const q of cues)track.addCue(new VTTCue(...q))
+function caption(){track.mode=cc.checked && mode<2?'showing':'disabled'}
+cc.onchange=caption
+const buttons=(el,rows,fn)=>rows.map((x,i)=>{let b=document.createElement('button');b.innerHTML=fn(x,i);el.appendChild(b);return b})
+const mBtns=buttons(document.querySelector('nav'),modes,x=>x[0])
+const secs=f=>'00:'+String(Math.floor(f/24)).padStart(2,'0')+'.'+String(Math.floor(f%24/24*100)).padStart(2,'0')
+const cBtns=buttons(document.querySelector('aside'),scenes,x=>'<span class="num">'+secs(x[0])+'</span>'+x[1])
+function active(){mBtns.forEach((b,i)=>b.setAttribute('aria-pressed',mode===i));caption()}
+function show(m,f,play){
+ const seek=()=>{v.currentTime=Math.min(Math.max(f,0)/24,v.duration-.02);v.playbackRate=half?.5:1;active();if(play)v.play().catch(()=>{})}
+ if(mode===m){seek();return}
+ v.pause();mode=m;v.onloadedmetadata=seek;v.src=modes[mode][1];v.load()
+}
+mBtns.forEach((b,i)=>b.onclick=()=>{const f=i>1?0:mode>1?modes[mode][2]:Math.round(v.currentTime*24)
+ note.textContent=i>1?'保留了模型原声的独立试拍。切回正片会从对应镜头开头播放。':i?'初版动态分镜。达妮卡的睁眼表演尚未加入，发条座也还没画。':'成片使用重录的七句对白与独立设计的声轨。'
+ show(i,f,true)})
+cBtns.forEach((b,i)=>b.onclick=()=>{note.innerHTML='<b>'+scenes[i][1]+'</b>　'+scenes[i][2];show(mode>1?0:mode,scenes[i][0],true)})
+function update(){
+ const f=Math.max(0,Math.min(mode<2?719:72,Math.floor(v.currentTime*24+.001)))
+ document.querySelector('time').textContent=secs(f)+'　F'+String(f).padStart(3,'0')
+ cBtns.forEach((b,i)=>b.setAttribute('aria-pressed',mode<2 && f>=scenes[i][0] && (!scenes[i+1]||f<scenes[i+1][0])))
+}
+function step(d){v.pause();show(mode,Math.floor(v.currentTime*24+.001)+d+.01,false)}
+document.querySelector('#prev').onclick=()=>step(-1)
+document.querySelector('#next').onclick=()=>step(1)
+document.querySelector('#slow').onclick=e=>{half=!half;v.playbackRate=half?.5:1;e.target.setAttribute('aria-pressed',half)}
+v.addEventListener('timeupdate',update);v.addEventListener('seeked',update);active();update()
+</script></html>

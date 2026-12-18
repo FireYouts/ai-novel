@@ -1,0 +1,83 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "达妮卡墨青发冰蓝瞳白头饰，薇斯纳长金马尾、绿眼尖耳、蓝菱坠。",
+    "line": "暖色细线和深色睫毛，发尾尖收",
+    "palette": "午夜蓝与香槟金",
+    "shadow": "下颌一层硬影，金属双层切面",
+    "light": "廊灯琥珀勾边，窗外冷蓝光"
+  },
+  "canvas": [
+    2048,
+    1152
+  ],
+  "shot": {
+    "id": "S10",
+    "beat_id": "B05",
+    "purpose": "话说完还在等",
+    "layout": "左侧近景",
+    "camera": "左侧近景，定机位",
+    "start": "薇斯纳自己数到十",
+    "action": "她抢先提醒时间到",
+    "end": "听到提醒",
+    "description": "左侧近景。她抢先提醒时间到",
+    "soundscape": "乐声收走",
+    "assets": [
+      "V",
+      "hall"
+    ],
+    "refs": {
+      "action": {
+        "use": "她抢先提醒时间到"
+      }
+    },
+    "engine": {
+      "mode": "External"
+    },
+    "source": "inputs/S10.mp4",
+    "frames": 52,
+    "use": [
+      0,
+      52
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "报时"
+      },
+      {
+        "frame": 17,
+        "pose": "十秒到了"
+      },
+      {
+        "frame": 51,
+        "pose": "等候"
+      }
+    ],
+    "animatic": {
+      "method": "带声分镜，按对白和路径预排",
+      "file": "drafts/S10.mp4"
+    },
+    "key_review": "蓝菱额坠保留，嘴角收住，目光仍向上。"
+  },
+  "prompt": "",
+  "sha256": {
+    "inputs/art/A0.png": "9acddf216421cd636d9b4e5cfb6401fe4fb6f47499e78c4f1ffd863587f142f6",
+    "inputs/art/A2.png": "c40ffd42f812c7c2f585cb9b2be41577aa736502ed3cee61654c2ebab24898cf",
+    "inputs/art/B0.png": "eedb27fb213b04f4200414efaaaa0a289071fac7e0a93ba4fd875a4609d1c4e6",
+    "inputs/art/B3.png": "16bcd413e7d6a6fa8292ecd9dbe01904d762f564ba24b7a3a8d9aebc7833176c",
+    "inputs/art/C0.png": "b8cb6332efd764f883a6ba17236c2f345349508206f2bef421bbc09c98c256a4",
+    "inputs/art/C1.png": "1df03a36b55432ded19a921a315377e0d36424ad62cd405f50e27bb7296f5826",
+    "inputs/art/C3.png": "f74e3875f834bd82bc4a998e4cbf818f4cbfa5b3e8d67dc95a6f0901089a6a74",
+    "inputs/poses/S10-00.jpg": "e115cec9552efa1b866e1c0883a443013346f1981be806b04a787addb77dd20e",
+    "inputs/poses/S10-17.jpg": "465b873dfdf648c61c05dfcf748a5633cd99534c9170d920f8c8448f15cd8c74",
+    "inputs/poses/S10-51.jpg": "eee12da606b37d91a44930d8d9e80f7cbd0a2baf99ce4251c061c859440769c5",
+    "inputs/S10.mp4": "8f090ed62a4c8f9759857de3319bf03305cb3309f596273890dd5f025695b4fa"
+  },
+  "source_media": {
+    "codec": "h264",
+    "audio": "silence"
+  }
+}

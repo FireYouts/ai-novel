@@ -1,0 +1,174 @@
+{
+  "sample_rate": 48000,
+  "duration": 30.0,
+  "lines": [
+    {
+      "id": "v1",
+      "speaker": "薇斯纳",
+      "text": "达妮卡，借我十秒。",
+      "path": "inputs/dialogue/v1.wav",
+      "start": 1.55,
+      "end": 3.74,
+      "duration": 2.19,
+      "samples": 105120,
+      "sha256": "ee4ad1baadbb98c056ca8f5d0c337c9794b9a1a1b0b7dd17682e0ef55e52412a",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1536,
+        "prompt_key": "vl",
+        "read": "达妮卡，借我十秒。",
+        "crop": [
+          0.15,
+          2.34
+        ],
+        "stretch": 1.0,
+        "take_sha256": "d5ec1570df36c663628f5a3634025470008f924082171dbfd0e3348d934967a5"
+      }
+    },
+    {
+      "id": "d1",
+      "speaker": "达妮卡",
+      "text": "这回，又要拆什么？",
+      "path": "inputs/dialogue/d1.wav",
+      "start": 4.45,
+      "end": 6.425,
+      "duration": 1.975,
+      "samples": 94800,
+      "sha256": "2666cf77b064355de54e7490ccbaadb7e699eca669f88c61409df433f46ee584",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "d",
+        "read": "这回，又要拆什么？",
+        "crop": [
+          0.905,
+          2.88
+        ],
+        "stretch": 1.0,
+        "take_sha256": "166738266dff5adf9fc520608ea9350d5e2b0c9717cfea26000440e20a2c0723"
+      }
+    },
+    {
+      "id": "v2",
+      "speaker": "薇斯纳",
+      "text": "闭眼嘛。",
+      "path": "inputs/dialogue/v2.wav",
+      "start": 7.35,
+      "end": 8.34,
+      "duration": 0.99,
+      "samples": 47520,
+      "sha256": "e06e3a1017ef9452d8af232ee77bbc6cb816459c9d129c20507db0c5a59184af",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "vl",
+        "read": "闭眼嘛。",
+        "crop": [
+          0.025,
+          1.015
+        ],
+        "stretch": 1.0,
+        "take_sha256": "fc5c554a014eaf5fbee4f045eca643ec47e85e96baac0fa1ecbc4df84c3593a7"
+      }
+    },
+    {
+      "id": "v3",
+      "speaker": "薇斯纳",
+      "text": "十秒到了。",
+      "path": "inputs/dialogue/v3.wav",
+      "start": 20.1,
+      "end": 20.92,
+      "duration": 0.82,
+      "samples": 39360,
+      "sha256": "8fb8c7cf7042c295756f6bcc53d68f4bff4851a612534739925e0e73cdf7aebc",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 122,
+        "prompt_key": "vl",
+        "read": "十秒到了！",
+        "crop": [
+          0.17,
+          0.99
+        ],
+        "stretch": 1.0,
+        "take_sha256": "f8685e3f55c691098b2b887e31680435a5e17ae5589f75f92956090068fa3dcd"
+      }
+    },
+    {
+      "id": "d2",
+      "speaker": "达妮卡",
+      "text": "还没有。",
+      "path": "inputs/dialogue/d2.wav",
+      "start": 22.4,
+      "end": 22.975,
+      "duration": 0.575,
+      "samples": 27600,
+      "sha256": "0f2eae56e6bec7443ac6a99662ababd11ea1dbae2e84259ba821e9a6b4bb7b5a",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 122,
+        "prompt_key": "d",
+        "read": "还没有。",
+        "crop": [
+          0.955,
+          1.53
+        ],
+        "stretch": 1.0,
+        "take_sha256": "21525b933c30d94dec5e3da9730e80a5a62448e04390f0aaa040f256e4c53235"
+      }
+    },
+    {
+      "id": "v4",
+      "speaker": "薇斯纳",
+      "text": "诶？",
+      "path": "inputs/dialogue/v4.wav",
+      "start": 23.8,
+      "end": 24.24,
+      "duration": 0.44,
+      "samples": 21120,
+      "sha256": "af928f260fda7d284026d1367db55056f44fb023ca2f7450e6ecdd99a8e57005",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "vl",
+        "read": "诶？",
+        "crop": [
+          0.145,
+          0.585
+        ],
+        "stretch": 1.0,
+        "take_sha256": "6f4bde6027560af4d01837d3a96d119d9a522aa254e3dcbae140252d3dc51ffb"
+      }
+    },
+    {
+      "id": "d3",
+      "speaker": "达妮卡",
+      "text": "我还没按呢。",
+      "path": "inputs/dialogue/d3.wav",
+      "start": 25.35,
+      "end": 26.2,
+      "duration": 0.85,
+      "samples": 40800,
+      "sha256": "dc94c25082e28ecb199f012031309059537fd524ef6c2e2bad29725957f6756c",
+      "voice": {
+        "engine": "VoxCPM2",
+        "mode": "continuation",
+        "seed": 1071,
+        "prompt_key": "d",
+        "read": "我还没按呢。",
+        "crop": [
+          1.08,
+          1.93
+        ],
+        "stretch": 1.0,
+        "take_sha256": "e98300ad5aa713b571617a05da58a5ce80d499b91b648852788ef5d3a01aacf1"
+      }
+    }
+  ]
+}

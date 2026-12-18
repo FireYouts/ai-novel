@@ -1,0 +1,33 @@
+{
+  "sha256": "9fd217d83db8a0bb9c6b91339afb2a8a2b8d8c6e4fb60258155bd595eb64707b",
+  "watched": true,
+  "listened": true,
+  "verdict": "pass",
+  "checks": {
+    "identity": "两人角色服饰以同框为基准",
+    "line_shadow": "暗入，边光明确",
+    "acting": "先看见相互对视",
+    "contact": "隔开无接触",
+    "space": "左金右青，空隙保留",
+    "speech": "开头静听",
+    "sound": "后配音乐盒"
+  },
+  "evidence": [
+    {
+      "frame": 0,
+      "seen": "冷窗暗入",
+      "heard": "独立声轨后配，原拍无声。"
+    },
+    {
+      "frame": 18,
+      "seen": "两人对视，留出中线",
+      "heard": "独立声轨后配，原拍无声。"
+    }
+  ],
+  "repair": "",
+  "use": [
+    0,
+    32
+  ],
+  "coverage": "AI 复核渲染原拍全段逐帧缩览和原轨，另看关键姿势图。实配同步在时间线复核。"
+}
