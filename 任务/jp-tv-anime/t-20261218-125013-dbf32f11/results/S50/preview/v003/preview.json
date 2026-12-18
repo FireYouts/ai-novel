@@ -1,0 +1,32 @@
+{
+  "id": "S50",
+  "version": "v003",
+  "fps": 24,
+  "frames": 51,
+  "use": [
+    0,
+    51
+  ],
+  "timeline": [
+    2126,
+    2177
+  ],
+  "source_crop": [
+    0,
+    100,
+    1344,
+    567
+  ],
+  "preview_audio_samples": [
+    4252000,
+    4354000
+  ],
+  "note": "两段试映均用 v001 试演混音的原时点。对照上为预演，下为本拍次。H3 原声留在 take.mp4。",
+  "sha256": {
+    "results/S50/v003/take.mp4": "bb3b109954530a8c878f8f0b8c494b38a505b0c30221f75fb1a67e653fe11ba9",
+    "inputs/previz/v003/S50.mp4": "59fdaec7effebb1b15409e0aee465fc9b50b96e3bb16f716f85ae0a2b278d625",
+    "inputs/audio/v001/preview.wav": "8252b5fa80bfccf14c06daa9413b1398e80184ce0e0931df4210d3d5b62e1ef9",
+    "results/S50/preview/v003/S50.mp4": "5f16394044b75372fe288de5396a5405c30e2803f115d7255efe7c32971c7044",
+    "results/S50/preview/v003/compare.mp4": "7a9e8fd490795d958c1e360f029a09c61db017830176d6acea51d5ebf4fdc56c"
+  }
+}

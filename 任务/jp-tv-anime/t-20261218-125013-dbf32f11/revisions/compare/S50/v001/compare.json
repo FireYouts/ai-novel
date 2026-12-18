@@ -1,0 +1,125 @@
+{
+  "left": {
+    "source": "results/S50/v001/take.mp4",
+    "sha256": "f77f33bd7a81a527963a2bc9e9fc3d76e8d2d3797ce2f4b441e9bdc76367698d",
+    "use": [
+      0,
+      51
+    ],
+    "anchor": 21,
+    "shown": [
+      0,
+      51
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "金、蓝结各在一只左手，右下右拳紧握绳索。",
+        "heard": "响起一段有音高起伏的音乐。"
+      },
+      {
+        "frame": 10,
+        "seen": "金柄接近，线轮与摇柄同时拉出数道轮廓。",
+        "heard": "旋律上叠了一下短促脆响。"
+      },
+      {
+        "frame": 21,
+        "seen": "黑手包住双柄，白手拇指仍压在金柄，右拳未离索。",
+        "heard": "音乐未停，随后有亮的金属响。"
+      },
+      {
+        "frame": 27,
+        "seen": "白手离开竿尾的部分近乎透明。",
+        "heard": "听到前一声亮音的尾巴。"
+      },
+      {
+        "frame": 39,
+        "seen": "白指收紧在网柄上，达妮卡独持双竿。",
+        "heard": "另一记短响后音乐还在。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.622,
+      "peaks": [
+        {
+          "frame": 12,
+          "delta": 7.777
+        },
+        {
+          "frame": 10,
+          "delta": 6.233
+        },
+        {
+          "frame": 34,
+          "delta": 5.458
+        },
+        {
+          "frame": 8,
+          "delta": 4.227
+        },
+        {
+          "frame": 17,
+          "delta": 3.98
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S50/v003/take.mp4",
+    "sha256": "bb3b109954530a8c878f8f0b8c494b38a505b0c30221f75fb1a67e653fe11ba9",
+    "use": [
+      0,
+      51
+    ],
+    "anchor": 21,
+    "shown": [
+      0,
+      51
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.262,
+      "peaks": [
+        {
+          "frame": 12,
+          "delta": 12.769
+        },
+        {
+          "frame": 9,
+          "delta": 7.99
+        },
+        {
+          "frame": 34,
+          "delta": 5.368
+        },
+        {
+          "frame": 31,
+          "delta": 4.423
+        },
+        {
+          "frame": 27,
+          "delta": 4.186
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 51,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "d9bec87c0606c6ef48a22d2d859069814112fd1c5614e5fc15328e095775d21f"
+  },
+  "anchor_in_preview": 21,
+  "alignment": "指定动作帧",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

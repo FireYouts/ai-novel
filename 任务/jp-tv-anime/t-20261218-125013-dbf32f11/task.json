@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-18T16:18:47+00:00",
+  "updated_at": "2026-12-18T16:45:45+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -43,7 +43,10 @@
       "output": "results/原画审阅.html"
     },
     "pilot": {
-      "status": "pending"
+      "status": "completed",
+      "note": "仅试拍 S50。H3 FL2VA 20 步，v001 首拍，v002 补帧弃用，v003 摄影表局部修正后选用。51 格，2.125 秒。右手持续握索，左掌握稳后白手抽回。试映混音无配乐。并竿和撤手两处节奏偏快，见 results/S50/试拍复核.md。其余镜未拍。",
+      "updated_at": "2026-12-18T16:45:45+00:00",
+      "output": "results/S50/preview/v003/S50.mp4"
     },
     "takes": {
       "status": "pending"
