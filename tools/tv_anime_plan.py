@@ -21,9 +21,9 @@ BOARD = "drafts/board.json"
 ENTRIES = ("idea", "novel", "script", "board", "keys")
 STAGES = ("story", "script", "board", "assets", "keys")
 HINTS = {
-    "story": "定观众感受、角色选择和情绪落点，需要小说时再写正文。",
-    "script": "把本片要拍的变化写成有动作、声音和留白的节拍。",
-    "board": "沿用 tv-cel/2，安排景别、机位、参考和选段内姿势。试听与预演后调整节拍。",
+    "story": "第一步写完整短篇小说，回读精修，导出并登记正文.md。",
+    "script": "第二步对照小说改编动画短剧本，核对动作、对白与时长，导出并登记动画剧本.md。已有剧本保留原词。",
+    "board": "第三步按短剧本设计分镜，以 beat_id 关联节拍，安排表演、机位与切口。",
     "assets": "根据预演可见范围核对造型、场景、关键道具与共同比例。",
     "keys": "先看高风险样镜，再选画并核对实际源帧。补齐适用的姿势与接触关系。",
 }
@@ -32,6 +32,47 @@ HINTS = {
 def read_plan(root):
     path = tv.asset(root, DOC)
     return tv.READ(path) if path.exists() else None
+
+
+def novel_first(root):
+    """Read the bound workflow, keeping older productions on their original rules."""
+    path = root / "task.json"
+    if not path.is_file():
+        return False
+    task = tv.READ(path)
+    if task.get("scene_id") != tv.SCENE or not task.get("workflow_manifest"):
+        return False
+    flow = tv.READ(tv.asset(root, task["workflow_manifest"]))
+    return flow.get("production", {}).get("idea_story_mode") == "novel"
+
+
+def check_text_output(root, step, record, data, report):
+    if __package__:
+        from . import tv_anime_drawing as drawing
+    else:
+        import tv_anime_drawing as drawing
+    name = "正文.md" if step == "story" else "动画剧本.md"
+    tv.require(record.get("status") == "completed" and record.get("output"), f"请先导出并登记{name}")
+    output = tv.asset(root, record["output"])
+    expected = data["story"]["text"] if step == "story" else drawing.screenplay(report)
+    tv.require(output.name == name and output.is_file() and
+               output.read_text(encoding="utf-8-sig").strip() == expected.strip(),
+               f"请核对本版{name}与制作资料，修订后重新导出并登记")
+
+
+def check_registration(root, task, step):
+    """Only original V3.10 productions need these three successive deliverables."""
+    if not novel_first(root):
+        return
+    data = read_plan(root)
+    if data is None and step == "board" and (root / BOARD).is_file():
+        return  # Existing camera-only projects have no production file.
+    tv.require(data and data.get("entry") in ENTRIES, "请先用 tv_anime_plan.py init 声明创作或已有稿件入口")
+    if data["entry"] != "idea":
+        return
+    report = inspect(root, step, data=data)
+    if step in ("story", "script"):
+        check_text_output(root, step, task["steps"][step], data, report)
 
 
 def start(root, entry, frames=None, source=None):
@@ -120,12 +161,18 @@ def inspect(root, through, *, data=None, board=None, shot=None):
     tv.require(isinstance(data, dict) and data.get("entry") in ENTRIES,
                "请先初始化 drafts/production.json，或使用普通动画板")
     entry = data["entry"]
+    original = entry == "idea" and novel_first(root)
     out = dict(entry=entry, through=through, fps=tv.FPS)
     _source(root, data, out)
     if entry == "idea" or "story" in data or through == "story":
         out["story"] = story.check_story(data.get("story"))
+        if original:
+            tv.require(out["story"]["mode"] == "novel", "第一步需要完整小说正文（story.mode=novel），不可只交梗概")
     if through == "story":
         return out
+    if original:
+        steps = tv.READ(root / "task.json")["steps"]
+        check_text_output(root, "story", steps["story"], data, out)
     if entry in ("idea", "novel", "script") or "script" in data or through == "script":
         script = data.get("script")
         if entry == "script" and "source" in data and isinstance(script, dict):
@@ -137,6 +184,8 @@ def inspect(root, through, *, data=None, board=None, shot=None):
         _duration(data, out["frames"])
     if through == "script":
         return out
+    if original:
+        check_text_output(root, "script", steps["script"], data, out)
     if board is None:
         board = tv.READ(tv.asset(root, BOARD))
     tv.check(board)
@@ -203,12 +252,20 @@ def summary(report):
 def status(root, board=None):
     data = read_plan(root)
     if data is None:
+        if board is None and not (root / BOARD).exists() and novel_first(root):
+            return dict(next="story", action="新作先用 init --entry idea 建立制作资料。" + HINTS["story"])
         return None
     tv.require(data.get("entry") in ENTRIES, "未知制片起点")
     first = next_stage(data)
+    original = data["entry"] == "idea" and novel_first(root)
     for stage in STAGES[STAGES.index(first):]:
+        if original and ((stage in ("story", "script") and stage not in data) or
+                         (stage == "board" and board is None and not (root / BOARD).is_file())):
+            return dict(next=stage, action=HINTS[stage])
         try:
             current = inspect(root, stage, data=data, board=board)
+            if original and stage in ("story", "script"):
+                check_text_output(root, stage, tv.READ(root / "task.json")["steps"][stage], data, current)
         except (TypeError, ValueError, OSError, LookupError, AttributeError) as exc:
             return dict(next=stage, reason=str(exc), action=HINTS[stage])
     return dict(next="pilot", action="检查动态分镜与原画审看证据，按实际试拍情况续制。", **summary(current))

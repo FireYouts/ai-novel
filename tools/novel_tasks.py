@@ -189,6 +189,15 @@ def validate_work_binding(path, task):
     return mode, None, None
 
 
+def validate_animation_step(path, task, step):
+    if task.get("scene_id") == "jp-tv-anime" and step in ("story", "script", "board"):
+        if __package__:
+            from . import tv_anime_plan
+        else:
+            import tv_anime_plan
+        tv_anime_plan.check_registration(path, task, step)
+
+
 def validate_outputs(path, task):
     missing = []
     for step_id, entry in task.get("steps", {}).items():
@@ -205,6 +214,8 @@ def validate_outputs(path, task):
         target = local_path(path, path / reference)
         if not target.is_file() or target.stat().st_size == 0:
             missing.append(f"{step_id}（成果不存在：{output}）")
+        else:
+            validate_animation_step(path, task, step_id)
     if missing:
         raise ValueError("已完成步骤的成果无效：" + "、".join(missing))
 
@@ -371,6 +382,8 @@ def update_step(args):
         entry["updated_at"] = timestamp()
         task["steps"][args.id] = entry
         task["updated_at"] = entry["updated_at"]
+        if args.status == "completed":
+            validate_animation_step(path, task, args.id)
         if all(item.get("status") == "completed" for item in task["steps"].values()):
             validate_work_binding(path, task)
             validate_outputs(path, task)

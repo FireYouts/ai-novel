@@ -59,6 +59,45 @@ class ProductionTest(unittest.TestCase):
         self.assertFalse((where/"动画剧本.md").exists())
         self.assertEqual("board", p.status(self.root)["next"])
 
+    def test_original_film_delivers_novel_then_script_then_board(self):
+        flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
+        task = dict(scene_id=tv.SCENE, workflow_manifest="workflow.snapshot.json",
+                    steps={s["id"]: dict(status="pending") for s in flow["steps"]})
+        tv.WRITE(self.root / task["workflow_manifest"], flow)
+        tv.WRITE(self.root / "task.json", task)
+        self.assertEqual(director.dispatch(self.root, SimpleNamespace(action="next"))["production"]["next"], "story")
+        self.info["story"]["mode"] = "story"
+        self.save()
+        with self.assertRaisesRegex(ValueError, "小说正文"):
+            p.inspect(self.root, "story")
+        self.info["story"]["mode"] = "novel"
+        self.save()
+        (self.root / "brief.md").write_text("仅登记人物", encoding="utf8")
+        task["steps"]["story"] = dict(status="completed", output="brief.md")
+        with self.assertRaisesRegex(ValueError, "正文.md"):
+            tv.tasks.validate_animation_step(self.root, task, "story")
+        for step, after, name in (("story", "script", "正文.md"), ("script", "board", "动画剧本.md")):
+            where = Path(p.sheet(self.root, step)["page"]).parent
+            self.assertEqual(step, p.status(self.root)["next"])
+            with self.assertRaisesRegex(ValueError, name):
+                p.inspect(self.root, after)
+            task["steps"][step] = dict(status="completed", output=(where / name).as_posix())
+            tv.tasks.validate_animation_step(self.root, task, step)
+            tv.WRITE(self.root / "task.json", task)
+        self.assertEqual(p.inspect(self.root, "board")["frames"], 168)
+        self.info["story"]["text"] += "后记"
+        self.save()
+        with self.assertRaisesRegex(ValueError, "正文.md"):
+            tv.tasks.validate_outputs(self.root, task)
+        self.assertEqual("story", p.status(self.root)["next"])
+
+    def test_old_snapshot_allows_story_mode(self):
+        tv.WRITE(self.root / "task.json", dict(scene_id=tv.SCENE, workflow_manifest="workflow.snapshot.json"))
+        tv.WRITE(self.root / "workflow.snapshot.json", dict(production={}))
+        self.info["story"]["mode"] = "story"
+        self.save()
+        self.assertEqual(p.inspect(self.root, "board")["frames"], 168)
+
     def test_existing_script_does_not_need_story_or_allow_changed_dialogue(self):
         (self.root/"inputs/定稿.md").write_text("她说，快回来。", encoding="utf8")
         script = self.info["script"]
@@ -126,7 +165,7 @@ class ProductionTest(unittest.TestCase):
         self.assertEqual(jobs["assets"][0]["shots"], ["S01","S02","S03"])
         self.assertIn("袖缘", jobs["shots"][0]["stills"][1]["prompt"])
         self.assertIn("蓝船", (where/"动画剧本.md").read_text("utf8"))
-        self.assertFalse((where/"正文.md").exists())
+        self.assertEqual((where/"正文.md").read_text("utf8"), self.info["story"]["text"])
         self.info["poses"]["shots"][0]["keys"][0]["file"] = "inputs/revised.png"
         self.save()
         new = tv.READ(root/p.assemble(root)["candidate"])

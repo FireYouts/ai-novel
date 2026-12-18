@@ -12,8 +12,10 @@ else:
 def templates() -> dict:
     """Small, editable original scene. Keep all dialogue optional."""
     story = dict(
-        mode="story",
-        text="小雨听见脚步，慌忙用袖子盖住红纸船，偏偏露出一角。外婆推来一艘蓝船。小雨掀开袖口，抬眼和外婆一起笑了。",
+        mode="novel",
+        text=("外婆的布鞋走到我背后就没声了。我赶紧拿袖子盖住纸船。糟糕，靠她那头还翘着个红尖。\n\n"
+              "桌上沙的一响。我等着那只手来抽我的船，等了半天，袖边倒添了一艘蓝的。\n\n"
+              "我把胳膊抬起来。两只船刚好挨在一起。一抬头，外婆也在抿着嘴笑。"),
         emotion="从担心挨说到发现有人陪她玩。",
         characters=[dict(name="小雨", want="再玩一会儿", limit="以为外婆会收走纸船"),
                     dict(name="外婆", want="陪小雨玩", limit="不想揭穿她")],
