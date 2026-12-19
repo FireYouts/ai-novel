@@ -1,4 +1,4 @@
-"""Photograph independent PNG exposures at native size, for a silent External shot."""
+"""Photograph independent PNG layers or move a crop across one still for a silent External shot."""
 from __future__ import annotations
 
 import argparse
@@ -96,10 +96,35 @@ def movie(path, images, canvas, frames):
         raise
 
 
+def framing(keys, n, canvas):
+    """One rigid plate, one uniform crop. Coordinates are in original plate pixels."""
+    w, h = canvas
+    tv.require(isinstance(keys, list) and keys, "framing 缺少取景窗")
+    boxes = []
+    previous = -1
+    for key in keys:
+        tv.require(isinstance(key, list) and len(key) == 4 and type(key[0]) is int
+                   and previous < key[0] < n and (previous >= 0 or key[0] == 0),
+                   "framing 从 0 起按 [格,左,上,取景宽] 严格递增")
+        f, x, y, width = key
+        tv.require(all(type(v) in (int, float) and math.isfinite(v) for v in key[1:]) and
+                   min(x, y) >= 0 and width >= w, "取景窗不得越界或放大低分辨率画面")
+        box = [x, y, x + width, y + width * h / w]
+        if previous >= 0:
+            start = boxes[-1]
+            for i in range(previous + 1, f):
+                t = (i - previous) / (f - previous)
+                u = t * t * (3 - 2 * t)
+                boxes.append([a + (b - a) * u for a, b in zip(start, box)])
+        boxes.append(box)
+        previous = f
+    return boxes + [boxes[-1]] * (n - len(boxes))
+
+
 def plan(root, sheet, spec):
     n, canvas = header(spec, "tv-layers/1")
-    tv.require(spec.keys() <= {"schema", "canvas", "frames", "camera", "layers"},
-               "摄影表只支持逐层曝光与平移")
+    tv.require(spec.keys() <= {"schema", "canvas", "frames", "camera", "layers", "framing"},
+               "摄影表只支持逐层曝光、平移和单底取景")
     camera = track(spec.get("camera", [[0, 0, 0]]), n, "camera")
     tv.require(isinstance(spec["layers"], list) and spec["layers"], "请从底到顶列出画层")
     assets, layers = {}, {}
@@ -125,9 +150,19 @@ def plan(root, sheet, spec):
             exposures.extend([file] * hold)
         tv.require(len(exposures) == n and any(exposures), f"{name} 至少一张实图，曝光须填满 {n} 帧")
         layers[name] = dict(role=layer["role"], exposures=exposures, screen=screen)
-    return dict(schema="tv-layers-record/1", sheet=sheet, sheet_signature=tv.signature(spec),
-                canvas=canvas, frames=n, fps=tv.FPS, assets=assets, camera=camera,
-                order=list(layers), layers=layers)
+    record = dict(schema="tv-layers-record/1", sheet=sheet, sheet_signature=tv.signature(spec),
+                  canvas=canvas, frames=n, fps=tv.FPS, assets=assets, camera=camera,
+                  order=list(layers), layers=layers)
+    if "framing" in spec:
+        plate = spec["layers"][0]
+        tv.require(len(layers) == 1 and plate["role"] == "background" and len(plate["cells"]) == 1
+                   and "track" not in plate and "camera" not in spec,
+                   "单底取景只能用一张完整底图，不叠加画层平移或第二条机位轨迹")
+        record["framing"] = framing(spec["framing"], n, canvas)
+        with Image.open(tv.asset(root, plate["cells"][0][0])) as image:
+            tv.require(all(x <= image.width and y <= image.height for _, _, x, y in record["framing"]),
+                       "取景窗越出底图，请补边或缩短运动")
+    return record
 
 
 def composite(root, record):
@@ -152,6 +187,8 @@ def composite(root, record):
             if file is None:
                 continue
             cel = load(file, layer["role"] != "background")
+            if "framing" in record:
+                cel = cel.resize((w, h), Image.Resampling.LANCZOS, box=record["framing"][f])
             x, y = layer["screen"][f]
             if x < w and y < h and x + cel.width > 0 and y + cel.height > 0:
                 image.alpha_composite(cel, dest=(x, y))

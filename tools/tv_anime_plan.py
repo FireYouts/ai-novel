@@ -296,6 +296,12 @@ def inspect(root, through, *, data=None, board=None, shot=None, _checked=None):
     out.update(timing.check_board(board, None if received else data.get("script")))
     if design:
         storyboard.check_board(board, out, design)
+    directing = storyboard.directing
+    if directing.enabled(root):
+        decisions = design["directing"] if design else directing.read(root, board["shots"])
+        directing.transfer(decisions, board["shots"])
+        if not design:
+            out["sources"]["directing"] = dict(file=directing.FILE, signature=tv.signature(decisions))
     out["outside_cut"] = []
     out["cut_review"] = []
     previous = None
@@ -328,7 +334,11 @@ def shot_files(root, board, shot):
     if main.is_file() and shot["id"] not in {s["id"] for s in tv.READ(main)["shots"]}:
         return []
     result = inspect(root, "keys", data=data, board=board, shot=shot)
-    return result["art"]["files_by_shot"][shot["id"]]
+    selected = result["art"]["files_by_shot"][shot["id"]]
+    if storyboard.directing.enabled(root):
+        tv.described(shot.get("blocking"), "style_match", shot["id"] + " 在实际画幅复核线影、主次和场景色")
+        return [*selected, storyboard.directing.FILE]
+    return selected
 
 
 def edit_signature(root, board):

@@ -73,7 +73,7 @@ py -3 tools/tv_anime_pose.py TASK drafts/previz/S01/v001/pose.json --fixed --rep
 
 - `layers` 从底到顶绘制。背景 `background` 可用 RGB 或 RGBA，人物 `character`、道具 `prop` 和特效 `effect` 需要带透明区域的 RGBA。所有图均为单张 PNG。画层 ID 不重复。
 - `cells` 每项为 `[PNG,连续帧数]`，每层独立填满全镜。某段完全不出现可写 `[null,帧数]`。水花、衣摆或道具要逐帧改变轮廓时，按一帧一张排入实画序列。
-- `track` 是图像左上角在场地中的平移轨迹。省略时固定在原点。`camera` 与预演格式相同。每帧分别计算各层位置，减去摄影机位置后取整，按原尺寸合成。工具不缩放、扭曲或补画人物关节，画面漏底会标明帧号。
+- `track` 是图像左上角在场地中的平移轨迹。省略时固定在原点。`camera` 与预演格式相同。每帧分别计算各层位置，减去摄影机位置后取整，按原尺寸合成。多层模式不缩放、扭曲或补画人物关节，画面漏底会标明帧号。
 - 例中 F3 和 F7 更换人物原画。平台和人物同步平移，背景继续移动。原画数量和曝光长度仅演示格式。原速看落脚、压低与回弹，若缺少受力过程，应补姿势或改拍。
 
 ```powershell
@@ -86,6 +86,22 @@ py -3 tools/tv_anime_layers.py TASK drafts/layers/S01/v001/sheet.json inputs/ren
 接入 [tv-cel/2 工作板](../.agents/skills/jp-tv-anime/references/production-board.md) 时，保留本镜导演信息与参考资料，将 `engine` 设为 `{"mode":"External"}`，`source` 指向 `inputs/render/S01/v001.mp4`，核对镜头画幅与 `frames`，按实际选段设置 `use`。示例全用是 `[0,12]`。移除 H3 的 `seed`、`first`、`last`、`guides` 和模型参考组。
 
 V3.15 新任务对应 `direction.route` 选 `External`。核对实片后，`blocking.events` 的 `file` 写入实际 MP4，`frame` 采用实片源格。本例可查看 F0、F5、F11，按实际所见记录。准备拍次时会复核同名分层记录和素材。另审对白和拟音，片源校验不会代替[运动复核](日式TV动画运动复核.md)。
+
+## 一幅画内重新取景
+
+[试验一](../任务/jp-tv-anime/t-20261219-075754-dfa658f1/results/谁在等她开口.mp4)与[试验二](../任务/jp-tv-anime/t-20261219-075754-dfa658f1/results/她在等谁.mp4)只改变起幅，后者先让观众看到等答案的人。两条片都是 72 格、24 fps 的无声构图试验，取自同一张已选工程的原画，未覆盖原镜。下例为试验一。
+
+```json
+{
+  "schema":"tv-layers/1", "frames":72, "canvas":[896,512],
+  "framing":[[0,763,254,896],[15,763,254,896],[47,0,0,1659]],
+  "layers":[{"id":"layout","role":"background","cells":[["inputs/S16-24.png",72]]}]
+}
+```
+
+- 在制片任务内用 `py -3 tools/tv_anime_layers.py TASK inputs/视线摄影表.json results/取景.mp4` 输出，追加 `--verify` 核对。任务里需有对应底图和摄影表。无声源片按 External 接到工作板，实际选图登记 `poses` 的 `slot=render`，同期声从原时码独立接回。
+- `framing` 用 [镜内源格, 左, 上, 取景宽]，从 0 起按原图像素取景。高按成片比例推导，两点间平滑起停，相同框留画，末框保持到底。本例 F0–15 留住特写，F47 看见双人后留到 F71。底图需覆盖每个取景框，最小框不能小于输出。只支持单张完整底图，不同时使用 track 或 camera。多层表沿用原曝光与平移。
+- 等比例取景不创造侧脸、视差或新的遮挡关系。人物转身、躯干受力或镜头绕到身后时，按剧情另做角度和作画。若推拉没有带来信息且抢走表演，改回固定镜。
 
 ## 用临时数据复验
 

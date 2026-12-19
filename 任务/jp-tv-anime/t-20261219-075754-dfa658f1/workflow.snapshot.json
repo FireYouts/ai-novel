@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.16 · 双片演出研究、分镜选型与画风约束",
+  "description": "工作流维护与验证，非影片",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "研究范围",
+      "dependencies": [],
+      "completion": "限定来片及在制片的研究范围，不改原片"
+    },
+    {
+      "id": "pilot",
+      "title": "两片拆镜与对照",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "逐段拆解两个样片并核对关键动作、构图、光色与专业资料"
+    },
+    {
+      "id": "build",
+      "title": "更新分镜与画风工作流",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "从叙事功能决定镜头和动静，限定画风并接入原有制片路径"
+    },
+    {
+      "id": "verify",
+      "title": "案例和回归",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "以在制片分镜验证选法、程序检查和快照兼容"
+    }
+  ]
+}

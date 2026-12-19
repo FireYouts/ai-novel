@@ -25,7 +25,10 @@ class StoryboardTest(unittest.TestCase):
         home = Path(temp.name)
         scene = home / "scenarios" / tv.SCENE
         scene.mkdir(parents=True)
-        shutil.copyfile(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json", scene / "workflow.json")
+        # Preserve the pre-directing V3.15 script fixtures, including exact historical plan equality.
+        flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
+        flow["natural_direction"].pop("directing")
+        tv.WRITE(scene / "workflow.json", flow)
         swap = patch.multiple(tv.tasks, ROOT=home, TASK_ROOT=home / "任务", SCENE_ROOT=scene.parent)
         swap.start()
         self.addCleanup(swap.stop)

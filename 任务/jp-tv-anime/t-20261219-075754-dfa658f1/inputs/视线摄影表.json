@@ -1,0 +1,40 @@
+{
+  "schema": "tv-layers/1",
+  "frames": 72,
+  "canvas": [
+    896,
+    512
+  ],
+  "layers": [
+    {
+      "id": "layout",
+      "role": "background",
+      "cells": [
+        [
+          "inputs/S16-24.png",
+          72
+        ]
+      ]
+    }
+  ],
+  "framing": [
+    [
+      0,
+      763,
+      254,
+      896
+    ],
+    [
+      15,
+      763,
+      254,
+      896
+    ],
+    [
+      47,
+      0,
+      0,
+      1659
+    ]
+  ]
+}

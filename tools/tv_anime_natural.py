@@ -300,6 +300,10 @@ def register(root, task, step):
     board = tv.READ(tv.asset(root, "drafts/board.json"))
     staging.validate(board)
     shots = tv.check(board)
+    if step in ("acting", "animatic") and "directing" in manifest["natural_direction"]:
+        directing = tv.planning().storyboard.directing
+        decisions = directing.read(root, board["shots"])
+        directing.transfer(decisions, board["shots"])
     selected = tv.cut_shots(board)
     if step == "acting":
         if __package__:

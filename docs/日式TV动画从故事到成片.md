@@ -1,6 +1,6 @@
-# 日式 TV 动画 V3.15　从剧本到成片
+# 日式 TV 动画 V3.16　从剧本到成片
 
-V3.15 新任务先读[自然演出与动作连续性](日式TV动画自然演出.md)，执行逐镜选型、分类试拍、姿势与实投时点绑定、原速复审和试剪隔离。预演与摄影可用[定长骨架和分层工具](日式TV动画预演与分层.md)。旧任务按绑定快照执行。
+V3.16 新任务从[导演分镜与场景定色](日式TV动画导演分镜.md)入手。剧本入口先排场次和省略，再逐镜定观众看点、声音、动静与切点，随文字分镜导出导演分镜表。已有分镜直接登记原件，技术转录时补表。接着读[自然演出与动作连续性](日式TV动画自然演出.md)，执行逐镜选型、分类试拍、姿势与实投时点绑定、原速复审和试剪隔离。预演与摄影可用[定长骨架和分层工具](日式TV动画预演与分层.md)。旧任务按绑定快照执行。
 
 [制片入口](../.agents/skills/jp-tv-anime/SKILL.md) · [摄影与交付](日式TV动画制作.md) · [旧版站台失物演练](../任务/jp-tv-anime/t-20261218-051048-4ed3f9b9/revisions/plan/v002/index.html) · [演练记录](../任务/jp-tv-anime/t-20261218-051048-4ed3f9b9/results/演练.md)
 
@@ -63,11 +63,14 @@ py -3 tools/novel_tasks.py step $id --id intake --status completed --output brie
 
 **按来稿选择以下一个入口。** 已知目标时长可以在 `init` 加 `--frames`，例如 30 秒对应 720 格。
 
-**A　接收小说与漫剧剧本，由 Codex 设计分镜。** `init` 只建档。按[AI 分镜与审稿](../.agents/skills/jp-tv-anime/references/ai-storyboard.md)写完三份 Markdown 并自查，导出后执行四维评审和连戏复核。
+**A　接收小说与漫剧剧本，由 Codex 设计分镜。** `init` 只建档。按[AI 分镜与审稿](../.agents/skills/jp-tv-anime/references/ai-storyboard.md)写完三份 Markdown、导演分镜表并自查，导出后执行四维评审和连戏复核。
 
 ```powershell
 py -3 tools/tv_anime_plan.py init $id --entry script --novel inputs/小说.md --script inputs/漫剧剧本.md
 # 在 drafts/剧集/EP001/ 完成剧本整理、视觉设定、分镜与审稿。
+py -3 tools/tv_anime_directing.py $id --outline
+# V3.16 由 Codex 据场次设计写 drafts/directing.json，读回并比较最简构图。
+py -3 tools/tv_anime_directing.py $id
 py -3 tools/tv_anime_plan.py check $id --through storyboard
 $story = py -3 tools/tv_anime_plan.py sheet $id --through storyboard | ConvertFrom-Json
 $story.page
@@ -83,7 +86,7 @@ py -3 tools/tv_anime_plan.py init $id --entry board --source inputs/分镜.md
 py -3 tools/novel_tasks.py step $id --id storyboard --status completed --output inputs/分镜.md
 ```
 
-已有 `drafts/board.json` 可省略 `--source`，将 `storyboard` 的 `--output` 换为 `drafts/board.json`。已有原画和工作板、直接从原画核验续做时用 `--entry keys`，同样登记已有分镜，再按 `next` 返回的阶段继续。
+已有 `drafts/board.json` 可省略 `--source`，将 `storyboard` 的 `--output` 换为 `drafts/board.json`。已有原画和工作板、直接从原画核验续做时用 `--entry keys`，同样登记已有分镜，再按 `next` 返回的阶段继续。V3.16 继续制片时按作者镜序和选段转录，工作板有 `use` 后用 `py -3 tools/tv_anime_directing.py $id --outline` 列表，Codex 补齐 `drafts/directing.json`。拍摄和预演前先核对动静、光色和切点。
 
 **素材制作与登记。** 按本次素材页的实际目录取 `plan.json`，不要沿用分镜页版号。
 

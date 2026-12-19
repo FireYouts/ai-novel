@@ -12,10 +12,12 @@ import re
 if __package__:
     from . import tv_anime as tv
     from . import tv_anime_staging as staging
+    from . import tv_anime_directing as directing
     from .vendor.tv_storyboard.drama_skills import creator_markdown_check as drama
 else:
     import tv_anime as tv
     import tv_anime_staging as staging
+    import tv_anime_directing as directing
     from vendor.tv_storyboard.drama_skills import creator_markdown_check as drama
 
 EPISODE = "drafts/剧集/EP001"
@@ -164,8 +166,12 @@ def inspect(root, data, originals):
     for name, content in texts.items():
         key = "board" if name == "分镜.md" else name
         sources[key] = dict(file=f"{EPISODE}/{name}", signature=tv.signature(content))
-    return dict(through="storyboard", entry="script", fps=tv.FPS, frames=frames, shots=shots,
-                assets=assets, speech=speech, sources=sources, warnings=result.warnings)
+    report = dict(through="storyboard", entry="script", fps=tv.FPS, frames=frames, shots=shots,
+                  assets=assets, speech=speech, sources=sources, warnings=result.warnings)
+    if directing.enabled(root):
+        report["directing"] = directing.read(root, shots)
+        sources["directing"] = dict(file=directing.FILE, signature=tv.signature(report["directing"]))
+    return report
 
 
 def _critic(texts, report):
@@ -173,6 +179,8 @@ def _critic(texts, report):
     for _, (kind, content) in _settings(texts["视觉设定.md"]):
         (profiles if kind in ("character", "style") else scenes).append(content)
     staging.append(drama._storyboard_head(texts["分镜.md"]))
+    if "directing" in report:
+        staging.append(directing.notes(report["directing"]))
     for s in report["shots"]:
         dialogue.append(f"[{s['start']/tv.FPS:g}s-{s['end']/tv.FPS:g}s] {s['storyboard_id']} "
                         f"{s['source']} {s['layout']} {s['camera']} {s['action']} {s['sound']} {s['overlay']}".rstrip())
@@ -212,6 +220,8 @@ def export(root, report):
     folder = tv.version(root, "revisions/plan")
     for name, text in texts.items():
         (folder / name).write_text(text, encoding="utf-8")
+    if "directing" in report:
+        (folder / "导演分镜.md").write_text(directing.notes(report["directing"]), encoding="utf-8")
     (folder / "评审提示.txt").write_text(prompt, encoding="utf-8")
     tv.WRITE(folder / "board.draft.json", draft(report, natural=tv.natural(root)))
     tv.WRITE(folder / "plan.json", report)
@@ -227,6 +237,9 @@ def registered(root, step, report):
     path = tv.asset(root, name)
     tv.require(tv.READ(path) == report, "原稿、设定或分镜已变，请重新导出、复核并登记")
     folder = Path(name).parent
+    if "directing" in report:
+        tv.require(_read(root, folder/"导演分镜.md") == directing.notes(report["directing"]),
+                   "本版导演分镜与演出表不符，请重新导出")
     copies = {doc: _read(root, folder/doc) for doc in DOCS}
     for doc, text in copies.items():
         key = "board" if doc == "分镜.md" else doc

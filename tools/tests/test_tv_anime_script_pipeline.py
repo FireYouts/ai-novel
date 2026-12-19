@@ -1,4 +1,4 @@
-"""Rehearse all V3.15 stages in a disposable task, from the 蓝票夹 script.
+"""Rehearse all V3.16 stages in a disposable task, from the 蓝票夹 script.
 
 The script, storyboard and text critique are real fixtures. Colour plates,
 test tones and review records only exercise the contract. No inference,
@@ -71,10 +71,22 @@ class ScriptPipelineTest(unittest.TestCase):
         plan.start(root, "script", script="inputs/漫剧剧本.md", novel="inputs/小说.md")
         self.register("intake", "inputs/漫剧剧本.md")
         shutil.copytree(FIXTURE / EPISODE, root / EPISODE)
+        with self.assertRaisesRegex(ValueError, "directing.json"):
+            plan.sheet(root, "storyboard")
+        example = Path(__file__).resolve().parents[2] / ".agents/skills/jp-tv-anime/references/directing-example.json"
+        shutil.copyfile(example, root / "drafts/directing.json")
         exported = plan.sheet(root, "storyboard")["plan"]
         folder = (root / exported).parent
+        self.assertIn("米白袖", (folder / "导演分镜.md").read_text(encoding="utf8"))
+        self.assertIn("空手停九格", (folder / "评审提示.txt").read_text(encoding="utf8"))
         for name in ("critic.json", "审查.md"):
             shutil.copyfile(FIXTURE / "results/站台交接" / name, folder / name)
+        human = folder / "导演分镜.md"
+        original = human.read_bytes()
+        human.write_text("stale", encoding="utf8")
+        with self.assertRaisesRegex(ValueError, "导演分镜"):
+            self.register("storyboard", exported)
+        human.write_bytes(original)
         self.register("storyboard", exported)
         data = plan.read_plan(root)
         data["assets"] = tv.READ(root / exported)["assets"]
@@ -108,6 +120,8 @@ class ScriptPipelineTest(unittest.TestCase):
                      camera_reason="固定看手指的握点" if hands else "留出视线转向的空间",
                      route="External" if hands else "FL2VA", route_reason="票夹与双手同步" if hands else "小幅转面",
                      risk="interaction" if hands else "simple", pilot="S03" if hands else "S01")
+            if not hands:
+                d["lock_test"] = "fixture: compare the platform and hands to locked plate"
             shot = staging.choose_route(draft, d)
             sid = shot["id"]
             (root / "inputs" / sid).mkdir()
@@ -119,7 +133,7 @@ class ScriptPipelineTest(unittest.TestCase):
             ffmpeg("-i", str(root / clip), "-frames:v", "1", str(root / png))
             key = dict(frame=0, file=png, slot="render" if hands else "first")
             data["poses"]["shots"].append(dict(id=sid, keys=[key]))
-            proof = dict(silhouette="fixture", camera_match="fixture", approved=False)
+            proof = dict(silhouette="fixture", camera_match="fixture", style_match="fixture", approved=False)
             if hands:
                 proof.update(joints="fixture", support="fixture", recovery="fixture",
                              previz_match="fixture", art_prompt="fixture",
@@ -171,6 +185,19 @@ class ScriptPipelineTest(unittest.TestCase):
         self.rehearsal(board)
         shots = tv.check(board)
         ready = tv.prepare(root, board, shots["S03"])
+        self.assertIn("drafts/directing.json", ready["sha256"])
+        del shots["S03"]["blocking"]["style_match"]
+        with self.assertRaisesRegex(ValueError, "style_match"):
+            tv.prepare(root, board, shots["S03"])
+        shots["S03"]["blocking"]["style_match"] = "fixture"
+        choices = tv.READ(root / "drafts/directing.json")
+        original = choices["shots"][0]["cut"]
+        choices["shots"][0]["cut"] = "未审过的新切点"
+        tv.WRITE(root / "drafts/directing.json", choices)
+        with self.assertRaisesRegex(ValueError, "重新导出"):
+            tv.prepare(root, board, shots["S03"])
+        choices["shots"][0]["cut"] = original
+        tv.WRITE(root / "drafts/directing.json", choices)
         self.assertEqual(len(ready["blocking"]["events"]), 3)
         for sid in ("S03", "S01", "S04", "S02"):
             shot = shots[sid]
