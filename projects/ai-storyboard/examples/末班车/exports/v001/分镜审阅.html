@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>分镜审阅</title>
+<style>
+:root {--ink:#19343a; --quiet:#52686b; --paper:#fffefa; --stroke:#d9dfdc; --bg:#f2f3ee; --mint:#ddefe9; --green:#14695c; --accent:#ad4229; --warm:#fcf0e8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit;min-width:0;max-width:100%}
+button{border:0;border-radius:7px;background:none;cursor:pointer;padding:6px 12px}
+button:disabled{cursor:default;opacity:.35}
+button:enabled:hover{background:#e4eae8}
+a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e28e59;outline-offset:2px}
+small,.hint{color:var(--quiet);font-size:13px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,"Songti SC","Songti TC","STSong","SimSun",serif;line-height:1.37}
+h1{font-size:clamp(30px,4vw,48px);margin:5px 0 9px}
+h2{font-size:clamp(21px,2vw,29px)}
+h3{font-size:17px;margin:0 0 9px}
+b{font-weight:650}
+.mono{font:600 14px/1.5 Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.wrap{width:min(1280px,95%);margin:auto;padding:28px 0 32px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.row>*{min-width:0}
+.spread{justify-content:space-between}
+.brand{font-size:13px;letter-spacing:.2em;color:var(--green);font-weight:700}
+.brand svg{display:block}
+.top{align-items:flex-end;margin-bottom:22px}
+#links{display:flex;gap:8px 20px;font-size:14px;flex-wrap:wrap}
+.transport{background:#19383e;border-radius:14px;padding:16px 22px 18px;color:#fcfffa}
+.transport .hint{color:#cbdbd9}
+.transport button:enabled:hover{background:#3f6367}
+#play{background:#e5f5ed;color:#164d46;font-weight:650}
+#play:hover{background:#f9fffb}
+#clock{font-size:21px;color:#fff}
+#cue{font-size:15px;color:#fff5e6;border-left:3px solid #ffa676;padding-left:12px;flex:1 1 240px}
+#rail{display:flex;background:#395960;position:relative;overflow:hidden;height:30px;border-radius:5px;margin-top:13px}
+#rail button{padding:0;border-radius:0;font:600 12px Consolas,monospace;white-space:nowrap;overflow:hidden;box-shadow:1px 0 0 inset #19383e}
+#rail button:nth-child(even){background:#477276}
+#rail button[aria-current=true]{color:#402618;background:#ffaf81}
+#seek{display:block;width:100%;margin:1px 0 2px;height:22px;accent-color:#ffa676;cursor:pointer}
+.grid{display:grid;grid-template-columns:minmax(230px,26%) minmax(0,1fr);gap:22px;margin-top:24px;align-items:start}
+aside{min-width:0;position:sticky;top:16px}
+#search{border:1px solid #c5d0cb;padding:8px 12px;width:100%;border-radius:7px;background:var(--paper);margin:9px 0}
+#list{max-height:65vh;overflow-y:auto;padding:3px}
+#list button{width:100%;text-align:left;margin-bottom:7px;padding:12px 14px;border:1px solid transparent;background:#e6ebe6;color:var(--ink)}
+#list button[aria-current=true]{border:1px solid var(--green);background:var(--paper);box-shadow:inset 4px 0 var(--green)}
+#list button:hover{background:var(--mint)}
+#list .summary{font-size:14px;margin:5px 0;display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+#list .mono{color:var(--green)}
+#list small{display:block}
+article{min-width:0;background:var(--paper);border:1px solid var(--stroke);border-radius:12px;padding:24px 28px}
+.tag{background:var(--mint);color:var(--green);padding:2px 8px;border-radius:5px;font-size:13px}
+.id{font-size:24px;color:var(--green)}
+#focus{margin:14px 0 7px}
+nav{margin:17px 0 20px;border-bottom:1px solid var(--stroke);display:flex;gap:12px}
+nav button{border-radius:0;font-size:15px;padding:8px 6px;border-bottom:3px solid transparent;color:var(--quiet)}
+nav button[aria-pressed=true]{color:var(--green);font-weight:700;border-color:var(--green)}
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px}
+.fields>div{display:grid;grid-template-columns:66px 1fr;gap:8px;align-items:baseline;margin:0 0 11px}
+.fields>div>b{font-size:14px;color:var(--quiet)}
+.fields p{white-space:pre-wrap}
+#beats{border-left:1px solid var(--stroke);padding-left:20px}
+#beats button{display:grid;width:100%;grid-template-columns:50px 1fr;text-align:left;gap:6px;align-items:baseline;padding:9px 8px;font-size:14px}
+#beats .mono{color:var(--green);font-size:13px}
+#beats button[aria-current=true]{background:var(--warm);color:var(--accent)}
+#beats button[aria-current=true] .mono{color:inherit}
+.box{background:#eef5f1;border-radius:9px;padding:13px 17px;margin:13px 0}
+.box .fields>div:last-child{margin-bottom:0}
+details{border-top:1px solid var(--stroke);margin-top:15px;padding-top:12px}
+summary{cursor:pointer;font-weight:650;color:var(--green);font-size:15px;margin-bottom:8px}
+section+section{margin-top:21px}
+.reason{font-size:15px;padding:9px 0 12px}
+.reject summary{color:var(--accent)}
+#files{gap:8px 17px;line-height:2}
+footer{margin:24px 0}
+@media(max-width:990px){.split{grid-template-columns:1fr;gap:12px}#beats{border:0;padding:0}article{padding:20px}.grid{gap:16px}}
+@media(max-width:740px){
+  .wrap{width:94%;padding:18px 0}.top{gap:10px;margin-bottom:15px}.transport{padding:13px}
+  #cue{flex-basis:100%;font-size:14px}.grid{display:block;margin-top:16px}aside{position:static}
+  #list{display:flex;max-height:none;gap:8px;overflow-x:auto;margin-bottom:8px}
+  #list button{flex:0 0 192px;padding:7px 11px}#list .summary{-webkit-line-clamp:1}
+  #list small{font-size:12px}.navhint{display:none}#clock{font-size:17px}
+  .row{gap:6px 10px}.fields>div{grid-template-columns:58px 1fr}article{padding:16px}
+  nav{gap:5px}nav button{font-size:14px;padding:8px 4px}.id{font-size:21px}
+}
+</style>
+</head>
+<body>
+<noscript>请在浏览器中打开并启用脚本，或直接阅读同目录的分镜脚本。</noscript>
+<div class="wrap">
+<header class="row spread top">
+ <div>
+  <div class="brand row"><svg width="27" height="20" viewBox="0 0 27 20" aria-hidden="true"><rect x="1" y="1" width="25" height="18" rx="3" stroke="currentColor" fill="none" stroke-width="2"/><path stroke="currentColor" stroke-width="1.5" d="M8 2v16M18 2v16M2 7h6M2 13h6M18 7h7M18 13h7"/></svg>导演分镜　/　文字审阅</div>
+  <h1 id="title"></h1><div class="hint" id="metrics"></div>
+ </div>
+ <div id="links"><a href="分镜脚本.md">分镜脚本</a><a href="导演分镜.md">导演分镜</a><a href="分镜表.csv" download>下载 CSV ↓</a></div>
+</header>
+<div class="transport">
+ <div class="row">
+  <button id="play" title="按剧本帧率计时，只有文字，没有音视频">▶ 计时预读</button>
+  <span class="mono" id="clock"></span><span id="frame" class="hint"></span>
+  <div id="cue"></div>
+ </div>
+ <div id="rail" aria-label="按时长分布的镜序"></div>
+ <input id="seek" aria-label="定位到全片帧" type="range" min="0" value="0" step="1">
+ <div class="row spread hint"><span id="timehint"></span><span class="navhint">← → 切镜　·　Shift + 方向键逐格</span><span id="total" class="mono"></span></div>
+</div>
+<div class="grid">
+ <aside>
+  <div class="row spread"><b>镜序</b><small id="count"></small></div>
+  <input id="search" type="search" placeholder="搜索镜号、台词或动作" aria-label="搜索镜序">
+  <div id="list"></div>
+ </aside>
+ <article>
+  <div class="row spread"><div class="row"><span class="mono id" id="sid"></span><span id="method" class="tag"></span><span class="hint" id="scene"></span></div>
+  <div class="row"><button id="prev">← 上一镜</button><button id="next">下一镜 →</button></div></div>
+  <h2 id="focus"></h2><div id="interval" class="hint"></div>
+  <nav aria-label="审阅内容"><button>声画与节拍</button><button>导演取舍</button><button>审查与资料</button></nav>
+  <div id="content"></div>
+ </article>
+</div>
+<footer class="row spread"><small id="revision"></small><small>仅按文字计时，实际节奏需结合配音与预演复核。</small></footer>
+</div>
+<script type="application/json" id="story">{"title":"末班车","version":"d5e45c59d550a738","fps":24,"frames":480,"shots":[{"id":"S01","storyboard_id":"SHOT-EP001-001","source":"EP001-SC001「后视镜里只剩一排排空座」","start":0,"end":96,"purpose":"末班已经到了终点，偏有人上车。让观众和小满一起把来人当成走错站的乘客。","layout":"中景，驾驶员右后侧向前，机位与坐姿眼睛齐高，画面上沿留出后视镜，右边停在关门键外。","camera":"固定。","entry":"小满坐在驾驶席，左手搭方向盘，看后视镜里的空座，右手刚离开腿面。","action":"右手向黄键伸去。门边传来吱呀声，食指停在键上方一指宽。她往右下瞥向踏板，开口提醒。","exit":"小满右手悬着，目光在画右下方，父亲在画外站稳，车门仍开。","sound":"怠速声很轻。画右踏板吱呀一响，手停。小满：师傅，到终点了。","overlay":"新线首夜　末班车（后期叠在左下空位，镜内第 0 至 47 格）","assets":["人物·小满","地点·公交车前门"],"references":"无（待补参考图：小满右侧坐姿、驾驶席与后视镜）","first_prompt":"横屏 16:9 日系 TV 赛璐璐，45mm 驾驶席右后侧平视中景。车厢前部，前窗外蓝黑，画面上沿的后视镜映着两排空蓝椅。小满坐在左半边，黑色短马尾、右鬓一绺碎发、湖蓝短袖，右侧脸微抬看镜子。左手搭方向盘，右手刚离开腿面，黄色方键在右下方。暖白顶光，鼻下薄影，车门冷光勾出发梢。细彩线与平涂硬影，左下留白，底画无字。","last_prompt":null},{"id":"S02","storyboard_id":"SHOT-EP001-002","source":"EP001-SC001「灰布袖套从右边伸来，袖口缝着三针红线」","start":96,"end":144,"purpose":"来人听完照样投钱，袖口露出小满认得的针脚。箱里还有多少钱先不让人看见。","layout":"手部特写，从车尾侧微俯箱口，只到银边以下一指，不见下层验币窗。","camera":"固定。","entry":"画右的父亲右手食指和拇指竖捏一枚硬币上缘，灰袖套的红线刚入画。投币缝在左下。","action":"手沿右上至左下靠近缝口。下半枚入缝，拇指和食指才分开，硬币落尽。空指在上方一顿。","exit":"钱已入箱，右手空指尚在缝口上方。袖口三针红线正对镜头。","sound":"币沿擦过银边，脱手后当啷一声，尾响拖到下一镜。","overlay":"","assets":["人物·父亲","道具·投币箱","道具·硬币"],"references":"无（待补参考图：父亲右手与袖套、投币箱上盖、硬币边缘）","first_prompt":"横屏 16:9 日系 TV 赛璐璐，85mm 近摄微俯。画左下深青色方箱上端窄银边横缝，箱体下部裁在画外。画右伸入父亲右手，右前臂戴浅灰布袖套，袖口缝着三针红线。拇指、食指捏一枚竖立的银白圆币上缘，币的下沿与横缝隔两指宽。细齿只有一小段亮起来，指下铺一层硬影，细彩线，无字。","last_prompt":null},{"id":"S03","storyboard_id":"SHOT-EP001-003","source":"EP001-SC001「父亲站在门内，右手空着，冲女儿扬了扬眉毛」","start":144,"end":252,"purpose":"一起看见女儿抬头认出人、父亲等着领功。让观众知道这一块钱是特地来投给她的。","layout":"双人中景，从车厢向前，机位在两人眼高之间。下切线经过箱口，挡住验币窗。","camera":"固定。","entry":"画左小满眼睛落在右下方的红线。画右父亲左手扶黄杆，右手空指仍在箱口上方。","action":"父亲收回右手，小满顺着袖子抬眼看他的脸，叫出声。父亲眉毛一扬，笑着接话。","exit":"父亲右臂垂在身侧，左手还扶黄杆，低眼看女儿。小满仰头看着他，嘴角快翘起来。","sound":"上镜金属尾音。小满：爸？ 父亲：头一趟，爸给你开个张。","overlay":"","assets":["人物·小满","人物·父亲","地点·公交车前门","道具·投币箱"],"references":"无（待补参考图：车前双人站位、小满侧脸、父亲工装、投币箱上盖）","first_prompt":"横屏 16:9 日系 TV 赛璐璐，40mm 双人中景，镜头从车厢朝前。小满在画左驾驶席，黑色短马尾，湖蓝短袖，右侧脸朝右下，眼睛看着袖口。父亲站在右侧黄杆前，左手扶杆，深绿工装，方下巴和花白鬓角，嘴角略扬，右臂伸向画面下缘的深青箱口，空指分开，右前臂戴浅灰布袖套，袖口缝着三针红线。只见投币口，验币窗在画外。顶灯暖白，画右门边冷蓝，低反差车窗，细线平涂硬影。","last_prompt":null},{"id":"S04","storyboard_id":"SHOT-EP001-004","source":"EP001-SC001「小满抿着嘴角，冲投币箱努了努嘴」","start":252,"end":312,"purpose":"给观众一点时间猜小满在笑什么，再跟她的目光去看证据。","layout":"从父亲一侧靠车尾的位置拍小满右侧近景，保留画右边一窄条父亲的深绿上臂外缘。","camera":"固定。","entry":"小满仍仰脸看画右上方的父亲，嘴角刚有一点弧度。","action":"她抿住嘴角，酒窝露出来，眼睛先往右下落，再朝箱子努嘴，轻声答话。","exit":"小满目光落向右下方验币窗，嘴角松开。父亲还在原地。","sound":"小满：晚啦。尾音挑起，等一小拍才切。","overlay":"","assets":["人物·小满","人物·父亲"],"references":"无（待补参考图：小满右脸与笑纹、父亲上臂外缘）","first_prompt":"横屏 16:9 日系 TV 赛璐璐，75mm 坐姿眼高近景。小满圆脸在左，头微仰，深褐眼望向画右上方，右颊还没显出酒窝，唇角略弯。右鬓一绺黑发贴着脸，湖蓝制服领口露一粒白扣。右缘留一窄条虚化的深绿工装上臂。顶灯暖光下有一层浅颌影，窗外蓝灰，细线、平涂，无字。","last_prompt":null},{"id":"S05","storyboard_id":"SHOT-EP001-005","source":"EP001-SC001「透明小窗里，两枚硬币挨在一起」","start":312,"end":384,"purpose":"观众先数出两枚，晚半拍听见另一位乘客是谁。让不出场的母亲也在画里有个位子。","layout":"物件特写，自车尾一侧俯看验币窗，画面只留浅槽及窗框一圈。","camera":"固定。","entry":"浅槽左边一枚旧币，右边一枚亮币，边缘相挨，均已停稳。","action":"整幅留画，声音进来时不另切人脸。窗面反光始终避开两枚钱接壤的那一点。","exit":"两枚钱各自在原处，能看清两个完整的圆。","sound":"先留十八格怠速。[OS] 小满：我妈刚下车。等父亲听明白，才切回他。","overlay":"","assets":["道具·投币箱","道具·硬币"],"references":"无（待补参考图：验币窗、两枚相邻硬币）","first_prompt":"横屏 16:9 日系 TV 赛璐璐，90mm 俯视物件特写。深青箱壳中一块倾斜透明小窗，槽里并排平放两枚银白色圆币，左哑右亮，彼此只在边缘接触，轮廓完整。画面下方一条浅槽挡边，右上角一小块冷蓝反光，避开币面。细彩线、平涂硬影，币面刻纹弱化，无手无人无可辨文字。","last_prompt":null},{"id":"S06","storyboard_id":"SHOT-EP001-006","source":"EP001-SC001「父亲低头，目光从一枚挪到另一枚，乐了」","start":384,"end":480,"purpose":"父亲算明白自己被谁抢了先，笑完才拆穿家里那句叮嘱。","layout":"中近景，从女儿一侧靠车尾的位置对父亲轻微仰拍，画左下保留她湖蓝色肩头。","camera":"固定。","entry":"父亲左手扶黄杆，脸还朝画左的小满，眉毛抬着，笑意收在嘴角。","action":"父亲低头，眼珠在箱里两点间挪了一下。鼻子里笑出一声，抬眼看女儿，把话说完。","exit":"父亲眉毛落平，笑纹挤到眼尾，视线回到女儿脸上。手没离杆。","sound":"父亲：嘿，她还叫我别来。句尾留十二格怠速，切黑。","overlay":"","assets":["人物·父亲","人物·小满","地点·公交车前门"],"references":"无（待补参考图：父亲正侧脸、前门黄杆、小满制服肩头）","first_prompt":"横屏 16:9 日系 TV 赛璐璐，65mm 轻微仰拍中近景。父亲站在画右，深绿工装，鬓角花白，脸朝画左，浓眉抬着，视线停在女儿脸上，嘴角带一点笑。左手握黄杆，画面左下角是虚化的湖蓝色制服肩头。暖白顶光落在眉骨和颧骨，外侧有一条蓝色冷光，鼻下薄影，细彩线和平涂。","last_prompt":null}],"directing":{"schema":"tv-directing/1","look":{"line":"眼睑、硬币和针脚用窄色线，驾驶席与车窗压低线色，手指轮廓比袖口略实。","light":"前门顶灯暖白，右侧一点蓝色夜光。验币窗只在边角留反光。","simplify":"镜内空座只画蓝色椅背与窄缝，币面花纹压低，三针红线是唯一高饱和暖色细节。"},"scenes":[{"through":"S06","change":"先以为有人坐错车，再知道当爸的想给头一天出车的女儿捧场。看清两枚钱，才知道家里还有位更早来的。","omit":"不上车外拍进站，不切母亲的回忆。由投币人、币数和女儿的画外回答，把三个人放进同一件事。","color":"夜色和车内旧蓝漆垫底，暖色肤光抬起父女表情。银边和红线分两拍亮出来。"}],"shots":[{"id":"S01","frames":96,"focus":"手已经够到黄键，右侧却有脚步声。","method":"local","fixed":["后视镜里的空座","方向盘和左手","关门键"],"moving":["右前臂和食指","眼睛和嘴"],"beats":[[0,"后视镜中的空座，左下叠首夜时间字"],[22,"右手伸向黄键"],[36,"踏板响，食指停住"],[41,"斜眼看右下"],[48,"撤时间字，提醒来人"],[89,"句尾落定，右手未按"]],"sound":"怠速上方只露一次踏板吱呀，小满先瞥一眼才开口。","cut":"提醒说完切向她看的手，不抢先给来人的脸。"},{"id":"S02","frames":48,"focus":"一块钱真投了，露出缝过的袖口。","method":"action","fixed":["箱口银边","下缘裁窗位置"],"moving":["灰袖口","右手拇指和食指","硬币"],"beats":[[0,"右手捏币入画"],[15,"币的下缘碰到缝口"],[21,"入缝一半后松指"],[26,"硬币消失在缝下，响一声"],[31,"空指停，红线留在明处"]],"why":"捏持、入缝、放开必须连续看清，硬币不能在手指仍合拢时穿过皮肤。","sound":"先一点金属轻擦，再当啷一声，尾音留给下一镜。","cut":"手空了、红线看清，回到小满认人的视线，第一次放进父亲的脸。"},{"id":"S03","frames":108,"focus":"小满叫出爸，父亲扬眉等她夸。","method":"local","fixed":["驾驶席和竖杆","父亲左手","投币口位置"],"moving":["父亲右前臂与眉口","小满目光、下颌和嘴角"],"beats":[[0,"空指仍在银边上方，小满看红线"],[7,"父亲收回右臂，小满顺袖子抬眼"],[22,"女儿认出人，喊爸"],[34,"父亲扬眉接话"],[95,"话尾落下，女儿嘴角要翘"]],"sound":"听见一小截金属余响。女儿只叫一声，父亲接住这句。","cut":"等父亲把开张说完才切女儿。先交代他的用意再看她忍笑。"},{"id":"S04","frames":60,"focus":"酒窝泄露笑意，视线给出证据方向。","method":"local","fixed":["领口白扣","右缘深绿上臂"],"moving":["右颊与嘴角","眼睑","下颌"],"beats":[[0,"仰看父亲"],[9,"抿嘴露酒窝"],[18,"视线落向右下"],[23,"朝箱子努嘴"],[31,"说晚啦"],[49,"嘴角松开，继续看窗"]],"sound":"尾音轻抬，停十一格。","cut":"顺右下目线切透明小窗，不把下一句提前盖过观众数钱的机会。"},{"id":"S05","frames":72,"focus":"两枚硬币并排，先读数量，后听身份。","method":"hold","fixed":["窗框与浅槽","两枚硬币","玻璃反光"],"moving":[],"beats":[[0,"两枚硬币都静止"],[18,"女儿画外说母亲刚下车"],[53,"留足一拍等父亲想明白"]],"sound":"低怠速不断。小满在车内左方说话，没加旁白或第二次落币声。","cut":"听完话才看父亲，观众比他先把两枚钱认全。"},{"id":"S06","frames":96,"focus":"父亲真去数了数，忍不住笑出声。","method":"local","fixed":["扶杆手与黄杆","左下女儿肩线"],"moving":["眼睛","下颌和颈部","眉尾与嘴角"],"beats":[[0,"看女儿，眉梢还抬着"],[7,"低头看箱"],[20,"视线从一枚移到另一枚"],[31,"鼻子里笑一声"],[42,"抬眼回到女儿，说后半句"],[84,"眼尾挤出笑纹"]],"sound":"嘿从鼻子里漏出来。末字后留十二格怠速。","cut":"停在他的笑上切黑，省去再次交代母亲的一刀。"}]},"choices":{"script_sha256":"1596784ee7b415d14fee2e59e98293df37aff52d910250917b2542e521f3cfa6","groups":[{"lines":[1,16],"shots":["S01"],"event":"新线首夜，车已到终点。踏板在关门前响起来，小满按对陌生乘客的口气提醒。","staging":"空座交给后视镜，右侧车门留在画外。先听一声，黄键上的手停住，再瞥一眼。","check":"车门未关，踏板只响一次，小满看向踏板而非来人的脸。","reject":{"BW014_B10":"这时同框会先露父亲的脸，观众就没法跟着小满从红线认人。"}},{"lines":[17,28],"shots":["S02","S03"],"event":"硬币照投。她认出灰袖口的红线，抬头叫爸。父亲解释来意。","staging":"特写只看到箱口和右手，松指后稍停，让三针红线留在画内。回双人看女儿抬眼，父亲扬眉接话。","check":"先触缝再松指。下一镜从空指接起，父亲右手只撤一次。两枚钱仍在下切线外。","use":{"BW014_B10":"S03 已经到了认人的时点，双人机位可同时看出她认出了谁和他在等夸。"}},{"lines":[29,32],"shots":["S04"],"event":"女儿憋笑，说父亲来晚了。","staging":"一镜看清嘴角和眼神从父亲到箱子的变化，留在她脸上把两个字说完。","check":"若删去这个近景，双人景的酒窝太小，父亲又会挡住她下落的目线。","use":{"HT020_H05":"只借近景读判断。酒窝和努嘴能在一镜读完，不再给眼睛单独切一刀。"}},{"lines":[33,36],"shots":["S05"],"event":"两枚钱挨在一起，女儿的画外声告诉父亲另一枚是谁投的。","staging":"先静看两枚硬币十八格，女儿同场画外说出我妈。全镜不动。","check":"硬币总数二。币面不重叠。母亲不上镜、不另有台词。不能把这句改作事后旁白。"},{"lines":[37,39],"shots":["S06"],"event":"父亲看过两枚钱，笑着说母亲还叫他别来。","staging":"女儿肩头留在左下。父亲先下看，再往小满脸上看，视线回来才说后半句。","check":"父亲仍站着扶杆，肩头应低于他的下巴。最后留笑纹，不再回到钱上。","use":{"HT020_H07":"和 S04 前方的工装上臂对应，用肩缘和实际站坐高差让父亲的笑有明确接收者。"}}]},"review":{"decision":"APPROVE_WITH_NOTES","critic":{"Format Compliance":4.7,"Shot Division Rationality":4.2,"Content Completeness":4.3,"Narrative Coherence":4.3,"Reasoning":{"Format Compliance":"六镜配有场次和原文短引，设定、布局、起止、动作与声音对应，时长合计 480 格。首帧只有文字设计，未冒用图像引用。","Shot Division Rationality":"S02 用手部特写遮住验币窗，S03 一镜完成父女问答，S05 留画给观众自己数钱。S04 的独立近景可在预演时与保留双人镜比较。","Content Completeness":"六句对白含 S05 同场画外一句均有落点，踏板与投币分开计时。红线可提示识别，并不单凭画面解释缝补发生在昨夜。","Narrative Coherence":"手停、落币、认人、看钱、父亲回望的先后成立。S05 的发现依赖浅槽保留先前硬币，须与实物设定核对。"}}},"warnings":[],"speech":[{"speaker":"小满","text":"师傅，到终点了。","tag":"","shot":"S01"},{"speaker":"小满","text":"爸？","tag":"","shot":"S03"},{"speaker":"父亲","text":"头一趟，爸给你开个张。","tag":"","shot":"S03"},{"speaker":"小满","text":"晚啦。","tag":"","shot":"S04"},{"speaker":"小满","text":"我妈刚下车。","tag":"OS","shot":"S05"},{"speaker":"父亲","text":"嘿，她还叫我别来。","tag":"","shot":"S06"}],"rules":{"BW014_B10":{"id":"BW014_B10","dimension":5,"dimension_name":"运镜","condition":"一人确认，另一人观察","practice":"先试定机前后景同框以声音交棒，再比较分开取景。若需要观众更晚看清判断，可推到唯一变化处或切出反应","example":"不适用边界　不同地点或同框提前暴露情绪就分开","exclude":"不同地点或同框提前暴露情绪就分开","episode":"BW014","script":"23-32,33-41,42-53,66-78","director":"4–9、14–16","evidence":"喊话与反应多为固定，报告时推至特写再切观察者。剧本给两人同场，试拆以定机前后景替代分拍。","cycles":10},"HT020_H05":{"id":"HT020_H05","dimension":3,"dimension_name":"景别","condition":"细小反应改变对话","practice":"以特写读动作断处，近景读判断，中近景还原如何面对对方","example":"不适用边界　动作在双人构图已足够醒目可合","exclude":"动作在双人构图已足够醒目可合","episode":"HT020","script":"31-34","director":"5–7","evidence":"特写手、近脸、中近带肩显示反应由私密转向对人。","cycles":10},"HT020_H07":{"id":"HT020_H07","dimension":4,"dimension_name":"拍摄角度","condition":"双方关系是焦点","practice":"正反打保留对方肩缘，姿势变化时用同轴侧面交代两人的相对位置","example":"不适用边界　独处或远程交流不借假前景","exclude":"独处或远程交流不借假前景","episode":"HT020","script":"21-30,31-34,35-38,39-42,43-44","director":"3–4、7–11","evidence":"肩后反打交代对话，侧面呈现距离和两人同时在场。","cycles":10}}}</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('story').textContent);
+const {shots,directing,frames,fps}=data;
+const methods={local:'局部表演',hold:'留画',camera:'单图摄影',action:'连续作画'};
+const $=id=>document.getElementById(id);
+function node(kind,text,cls) {
+  const el=document.createElement(kind);
+  if(text!==undefined)el.textContent=text;
+  if(cls)el.className=cls;
+  return el;
+}
+function put(id,text){$(id).textContent=text}
+function fields(rows) {
+  const box=node('div',undefined,'fields');
+  for(const [name,value] of rows)if(value) {
+    const row=node('div');
+    row.append(node('b',name),node('p',value));box.append(row);
+  }
+  return box;
+}
+function panel(title,contents,cls) {
+  const el=node('details',undefined,cls);
+  el.append(node('summary',title),contents);return el;
+}
+function button(text,callback,cls){
+  const el=node('button',text,cls);el.onclick=callback;return el;
+}
+function tc(frame) {
+  const s=Math.floor(frame/fps);
+  const values=[Math.floor(s/60),s%60,frame%fps];
+  return values.map(n=>String(n).padStart(2,'0')).join(':');
+}
+function duration(n){return (n/fps).toFixed(2)+' 秒'}
+const scenes=[];
+let cursor=0;
+directing.scenes.forEach((sc,num)=>{
+  const stop=shots.findIndex(s=>s.id===sc.through);
+  for(let i=cursor;i<=stop;i++) scenes.push({...sc,from:shots[cursor].id,num:num+1});
+  cursor=stop+1;
+});
+const choices=shots.map(s=>data.choices.groups.filter(g=>g.shots.includes(s.id)));
+let index=-1,tab=0,current=0,playing=false,beat=-1,animation=0;
+const tabs=Array.from(document.querySelectorAll('nav button'));
+function shotPage(box,s,d) {
+  const intro=node('div',undefined,'split');
+  const left=node('section');
+  left.append(node('h3','画面与表演'),fields([
+    ['景别机位',s.layout],['运镜',s.camera],['起点',s.entry],['动作',s.action],
+    ['终点',s.exit],['画面文字',s.overlay]
+  ]));
+  const right=node('div');right.id='beats';
+  right.append(node('h3','镜内节拍'),node('small','从第 0 格起算，点按可定位。'));
+  for(const [f,what] of d.beats) {
+    const el=button('',()=>go(s.start+f));
+    el.title='全片 '+tc(s.start+f)+' · F'+(s.start+f);
+    el.append(node('span','F'+f,'mono'),node('span',what));right.append(el);
+  }
+  intro.append(left,right);
+  const sound=node('div',undefined,'box');
+  sound.append(fields([['声音',s.sound],['切点',d.cut]]));
+  box.append(intro,sound,fields([['保持',d.fixed.join('、')],['画内变化',d.moving.join('、')||'无'],['作画依据',d.why],['运镜收益',d.reveal]]));
+  box.append(panel('原稿、素材与首尾帧',fields([
+    ['原文',s.source],['入画',s.assets.join('、')],['参考图',s.references],['首帧',s.first_prompt],['尾帧',s.last_prompt]
+  ])));
+}
+function directionPage(box,s,d) {
+  const sc=scenes[index],look=directing.look;
+  const part=node('section');
+  part.append(node('h3','本场　'+sc.from+' – '+sc.through),fields([
+    ['认知变化',sc.change],['省略',sc.omit],['色调',sc.color],
+    ['本镜目的',s.purpose],['声画配合',d.sound],['切点',d.cut]
+  ]));
+  part.append(panel('全片线条与光色',fields([['线条',look.line],['光影',look.light],['简化',look.simplify]])));
+  box.append(part);
+  for(const g of choices[index]) {
+    const group=node('section');
+    group.append(node('h3','剧本第 '+g.lines.join('–')+' 行　·　'+g.shots.join('、')));
+    group.append(fields([['原事',g.event],['演出',g.staging],['复核',g.check]]));
+    let n=0;
+    for(const key of ['use','reject'])for(const [id,reason] of Object.entries(g[key]||{})){
+      const rule=data.rules[id],adopt=key==='use';
+      const details=fields([['取舍理由',reason],['做法',rule.practice],['边界',rule.exclude],
+        ['来源',rule.episode+'　原剧本 '+rule.script+' 行　导演镜 '+rule.director],
+        ['证据',rule.evidence],['阶段',rule.cycles?'三集十轮试拆':'初提复核，待试拆']]);
+      const item=panel((adopt?'借用':'舍弃')+'　'+id+'　'+rule.condition,details,adopt?'':'reject');
+      item.open=adopt;group.append(item);n++;
+    }
+    if(!n)group.append(node('small','按原剧本安排，未引用导演规则。'));
+    box.append(group);
+  }
+}
+function reviewPage(box) {
+  const {decision,critic}=data.review;
+  const title=decision==='APPROVE_WITH_NOTES'?'通过，附复核建议':decision==='APPROVE'?'通过':decision;
+  box.append(node('h3','整版文字审查　·　'+title));
+  box.append(node('p','四项均为文字评审意见，满分 5 分。分数不用于自动批准制作。','hint'));
+  for(const [k,name] of Object.entries({'Format Compliance':'格式','Shot Division Rationality':'拆镜','Content Completeness':'完整性','Narrative Coherence':'连贯性'})){
+    const p=node('div',undefined,'reason');p.append(node('b',name+'　'+critic[k]),node('p',critic.Reasoning[k]));box.append(p);
+  }
+  if(data.warnings.length) {
+    const warn=node('div',undefined,'box');warn.append(node('b','检查器提示'));
+    for(const message of data.warnings)warn.append(node('p',message));box.append(warn);
+  }
+  const files=node('div',undefined,'row');files.id='files';
+  for(const file of ['剧本.md','视觉设定.md','分镜脚本.md','导演分镜.md','导演取舍.md','审查.md','分镜表.csv','分镜.json']) {
+    const a=node('a',file);a.setAttribute('href',file);files.append(a);
+  }
+  box.append(node('h3','同目录交付文件'),files);
+}
+function renderPage() {
+  const s=shots[index],d=directing.shots[index];
+  put('sid',s.id);put('method',methods[d.method]);put('focus',d.focus);
+  put('scene','第 '+scenes[index].num+' 场');
+  put('interval',tc(s.start)+' → '+tc(s.end)+'　·　'+duration(d.frames)+'　·　'+d.frames+' 格　·　全片 F'+s.start+'–'+(s.end-1));
+  $('prev').disabled=index===0;$('next').disabled=index===shots.length-1;
+  tabs.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===tab)));
+  const box=$('content');box.replaceChildren();
+  [shotPage,directionPage,reviewPage][tab](box,s,d);
+  beat=-1;
+}
+const findText=shots.map((s,i)=>JSON.stringify([s,directing.shots[i],choices[i],methods[directing.shots[i].method]]).toLowerCase());
+function select(i) {
+  const old=index;
+  index=i;
+  for(const menu of [items,segments]){
+    if(old>=0)menu[old].removeAttribute('aria-current');
+    menu[index].setAttribute('aria-current','true');
+  }
+  renderPage();
+  const list=$('list'), el=items[index];
+  if(el.hidden)return;
+  const a=el.getBoundingClientRect(),b=list.getBoundingClientRect();
+  if(a.right>b.right||a.left<b.left)list.scrollLeft+=a.left-b.left-3;
+  if(a.top<b.top||a.bottom>b.bottom)list.scrollTop+=a.top-b.top-3;
+}
+function draw(f) {
+  current=Math.min(frames-1,Math.max(0,f));
+  let j=Math.max(index,0);
+  while(shots[j].start>current)j--;
+  while(shots[j].end<=current)j++;
+  if(j!==index)select(j);
+  const s=shots[j],beats=directing.shots[j].beats,local=current-s.start;
+  let b=0;
+  while(b+1<beats.length&&beats[b+1][0]<=local)b++;
+  if(b!==beat) {
+    beat=b;put('cue',s.id+'　'+beats[b][1]);
+    document.querySelectorAll('#beats button').forEach((el,n)=>el.setAttribute('aria-current',String(n===b)));
+  }
+  $('seek').value=current;
+  put('clock',tc(current));put('frame','F'+current+' · 镜内 F'+local);
+}
+function stop() {
+  playing=false;cancelAnimationFrame(animation);put('play','▶ 计时预读');
+}
+function go(frame){stop();draw(frame)}
+function move(delta){const target=shots[index+delta];if(target)go(target.start)}
+function play() {
+  if(playing)return stop();
+  if(current===frames-1)draw(0);
+  playing=true;put('play','Ⅱ 暂停');
+  const origin=performance.now(),start=current;
+  function tick(now){
+    const target=start+Math.floor((now-origin)*fps/1000);
+    if(target!==current)draw(target);
+    if(target>=frames)return stop();
+    animation=requestAnimationFrame(tick);
+  }
+  animation=requestAnimationFrame(tick);
+}
+const segments=[],items=[];
+shots.forEach((s,i)=>{
+  const d=directing.shots[i],segment=button('',()=>go(s.start)),item=button('',()=>go(s.start));
+  segment.style.flex=String(d.frames)+' 1 0';
+  segment.title=s.id+' · '+duration(d.frames)+' · '+d.focus;
+  segment.setAttribute('aria-label',segment.title);
+  const header=node('div',undefined,'row spread');
+  header.append(node('span',s.id,'mono'),node('small',duration(d.frames)));
+  item.append(header,node('div',d.focus,'summary'),node('small','第 '+scenes[i].num+' 场 · '+methods[d.method]+' · '+tc(s.start)));
+  segments.push(segment);items.push(item);
+  $('rail').append(segment);$('list').append(item);
+});
+function resize(){
+  const widths=segments.map(el=>el.getBoundingClientRect().width);
+  segments.forEach((el,i)=>el.textContent=widths[i]>=45?shots[i].id:'');
+}
+function search() {
+  const q=$('search').value.toLowerCase().trim().split(/\s+/);
+  let n=0;
+  items.forEach((el,i)=>{
+    el.hidden=!q.every(key=>findText[i].includes(key));if(!el.hidden)n++;
+  });
+  put('count',n?n+' / '+shots.length+' 镜':'没有匹配');
+}
+$('play').onclick=play;
+$('seek').max=frames-1;
+$('seek').oninput=e=>go(Number(e.target.value));
+$('search').oninput=search;
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+tabs.forEach((el,i)=>el.onclick=()=>{stop();tab=i;renderPage();draw(current)});
+window.addEventListener('keydown',e=>{
+  if(e.target.tagName==='INPUT'||e.altKey||e.metaKey||e.ctrlKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight') {
+    e.preventDefault();const dir=e.key==='ArrowLeft'?-1:1;
+    if(e.shiftKey)go(current+dir);else move(dir);
+  }
+});
+window.addEventListener('resize',resize);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+document.title=data.title+' · 分镜审阅';put('title',data.title);
+put('metrics',directing.scenes.length+' 场　/　'+shots.length+' 镜　/　'+duration(frames)+'　/　'+frames+' 帧　/　'+data.speech.length+' 句台词');
+put('timehint','分 : 秒 : 帧　·　'+fps+' fps　·　时码终点为出点');
+put('total',tc(frames));put('revision','审稿版本 '+data.version);
+search();resize();draw(0);
+</script>
+</body>
+</html>

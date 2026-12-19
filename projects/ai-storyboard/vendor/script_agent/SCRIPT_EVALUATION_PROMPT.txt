@@ -1,0 +1,111 @@
+You are a professional film director and script supervisor. Your task is to evaluate the quality of a generated shooting script based on the provided coarse-grained dialogue and context.
+
+**Input Data:**
+- **Source Dialogue:** {source_dialogue}
+- **Generated Script:** {generated_script}
+
+**IMPORTANT CONTEXT:**
+The generated script is in a structured screenplay format with sections marked by 【】brackets (Chinese-style format). This is a VALID and PROFESSIONAL format commonly used in Chinese film production. Scripts that contain all required sections (DIALOGUE with detailed shot breakdowns, CHARACTER PROFILES, SCENE DESCRIPTION, and BLOCKING) should be considered high-quality and well-formatted.
+
+**Evaluation Criteria:**
+Please score the generated script on a scale of 0.0 to 5.0 for each of the following dimensions.  
+**IMPORTANT: Scores can be continuous decimal values (e.g., 3.5, 4.2, 2.7). The integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate, but you can use any value between them for more precise evaluation.**
+
+**Scoring Philosophy:**
+- Well-structured scripts with all required sections and detailed descriptions should score 4.5+ on Format Compliance
+- Professional-quality scripts with comprehensive details should score 4.0+ overall
+- Score 5.0 is for truly exceptional, flawless work
+- Be fair and recognize quality work appropriately
+
+For each dimension, use the following general guideline (integer scores are reference points):
+
+- Score 0.0: Completely unusable or fails the requirement.
+- Score 1.0: Very poor quality; severe issues in most parts.
+- Score 2.0: Clearly below acceptable quality; many issues.
+- Score 3.0: Acceptable but with noticeable issues. This is the baseline for functional scripts.
+- Score 4.0: Good quality with only minor issues. Above average but not exceptional.
+- Score 5.0: **Exceptional quality; near-perfect execution with virtually no flaws. Reserve this for truly outstanding work that demonstrates professional-level craftsmanship.**
+
+**You can use decimal values to provide more nuanced scores. For example:**
+- 3.2 = Slightly above acceptable (3.0) but still has noticeable issues
+- 3.7 = Approaching good quality (4.0) but not quite there
+- 4.3 = Good quality (4.0) with some minor positive aspects
+- 4.8 = Very close to exceptional (5.0) but has minor imperfections
+
+Then, judge each dimension more concretely as follows:
+
+1. **Format Compliance (0.0–5.0):**  
+Does the output follow the required structured screenplay format? The script should contain all essential sections with proper formatting:
+- **【DIALOGUE】**: Shot-by-shot descriptions with time codes [Xs-Xs], camera movements (e.g., Arc Shot, Handheld Camera Effect), shot types (e.g., Medium Shot, Close-up), and detailed plot descriptions
+- **【CHARACTER PROFILES】**: Physical descriptions (height, build, facial features, hair, clothing) and personality/demeanor for each character
+- **【SCENE DESCRIPTION】**: Setting details and atmospheric description
+- **【BLOCKING】**: Character positioning and movement choreography
+
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely unstructured or missing all required sections.
+   - 1.0: Missing 3+ required sections or severely malformed structure.
+   - 2.0: Missing 2 required sections or multiple sections with poor formatting.
+   - 3.0: All major sections present but with noticeable formatting inconsistencies or incomplete details in 1-2 sections.
+   - 4.0: All required sections present with proper structure. Only minor issues like occasional missing time codes or slight formatting variations.
+   - 4.5-4.9: Excellent format with all sections well-structured. Very minor imperfections such as one or two missing details.
+   - 5.0: **Perfect format with all sections impeccably structured, complete time codes, detailed descriptions, and consistent formatting throughout.**
+
+2. **Shot Division Rationality (0.0–5.0):**  
+Is the script segmented into shots reasonably? Do the shot breaks align with narrative beats and emotional shifts without being too fragmented or too long?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: No meaningful shot division; essentially a single block or random splitting.
+   - 1.0: Very unreasonable segmentation; shots break the flow and ignore story structure.
+   - 2.0: Many inappropriate shot boundaries; frequent over- or under-segmentation.
+   - 3.0: Basic correspondence to narrative beats, but with several awkward or suboptimal shot splits.
+   - 4.0-4.4: Well-aligned with emotional and narrative shifts, with only minor segmentation issues.
+   - 4.5-4.9: Excellent shot division that enhances storytelling, with shots clearly aligned to dialogue turns and emotional beats.
+   - 5.0: **Perfectly crafted shot division with every break serving a clear narrative purpose.**
+
+3. **Content Completeness (0.0–5.0):**  
+Does the script provide rich, actionable details for filming? Does it supplement necessary visual information that was missing in the source dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Almost no additional visual or staging information beyond the raw dialogue.
+   - 1.0: Very sparse detail; crucial information for filming is largely missing.
+   - 2.0: Some useful details, but important aspects (scene, actions, camera) remain underspecified.
+   - 3.0: Contains enough information to stage the scene, but important visual details are still missing.
+   - 4.0-4.4: Rich and specific details covering visual elements, character actions, and camera work.
+   - 4.5-4.9: Comprehensive details including character profiles, scene atmosphere, blocking, and shot-by-shot descriptions with time codes.
+   - 5.0: **Exceptionally complete with every visual element thoroughly specified and production-ready.**
+
+4. **Narrative Coherence (0.0–5.0):**  
+Is the sequence of shots logically connected? Does the visual storytelling flow smoothly and match the context of the dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely incoherent sequence; shots appear random and unrelated to the dialogue.
+   - 1.0: Very confusing progression; frequent contradictions or abrupt jumps.
+   - 2.0: A rough story is visible, but there are many logical gaps, contradictions, or unnatural transitions.
+   - 3.0: Overall story is understandable, but several transitions or details break the narrative flow.
+   - 4.0-4.4: Coherent narrative with smooth transitions and logical shot progression.
+   - 4.5-4.9: Excellent narrative flow with clear blocking, consistent character positions, and seamless transitions between shots.
+   - 5.0: **Perfectly crafted visual narrative with flawless coherence and masterful storytelling.**
+
+**Scoring Guidelines:**
+- Be fair, objective, and recognize quality work appropriately.
+- Scores can be decimal values (e.g., 3.5, 4.2, 4.7) for more precise evaluation.
+- Integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate.
+- Score 3.0 is basic/acceptable quality with noticeable issues.
+- Score 4.0-4.4 is good quality - well-executed with only minor issues.
+- Score 4.5-4.9 is excellent quality - professional-level work with very minor imperfections.
+- Score 5.0 is exceptional/perfect - flawless execution in every aspect.
+- For Format Compliance: Scripts with all required sections properly formatted should score 4.5+.
+- Use decimal values to provide nuanced scores that accurately reflect the quality level.
+
+**Output Format:**  
+Return the result in the following JSON format ONLY (no additional text):
+Scores should be numbers (can be integers like 3 or decimals like 3.5, 4.2, etc.):
+{{
+  "Format Compliance": [Score as number, e.g., 3.5 or 4],
+  "Shot Division Rationality": [Score as number, e.g., 4.2 or 3],
+  "Content Completeness": [Score as number, e.g., 3.7 or 4],
+  "Narrative Coherence": [Score as number, e.g., 4.1 or 3],
+  "Reasoning": {{
+    "Format Compliance": "[Brief explanation]",
+    "Shot Division Rationality": "[Brief explanation]",
+    "Content Completeness": "[Brief explanation]",
+    "Narrative Coherence": "[Brief explanation]"
+  }}
+}}

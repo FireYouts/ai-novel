@@ -1,0 +1,4 @@
+** text eol=lf
+# Retain Markdown hard breaks and license text exactly as published.
+script_agent/LICENSE.txt whitespace=-blank-at-eol
+script_agent/SCRIPT_EVALUATION_PROMPT.txt whitespace=-blank-at-eol
