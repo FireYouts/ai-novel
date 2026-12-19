@@ -1,0 +1,130 @@
+[
+  {
+    "scenario_id": 1,
+    "label": "主场景拍摄法",
+    "rule": "D006",
+    "name": "cinematography-master-scene",
+    "path": "output/books/cinematography-brown/cinematography-master-scene/SKILL.md",
+    "sha256": "56fe5371ca90f9119764ff2f198ed567282d77a82616a877aee5a45fd9161ed6"
+  },
+  {
+    "scenario_id": 2,
+    "label": "活动 vs. 动作区分判断",
+    "rule": "D020",
+    "name": "directing-activity-vs-action",
+    "path": "output/books/directing-masterclass/directing-activity-vs-action/SKILL.md",
+    "sha256": "7842700be80af3b96c1d3e54f1cd9efd13d982a74e50663a33856996710e7338"
+  },
+  {
+    "scenario_id": 3,
+    "label": "通过对比强调（排版师思维）",
+    "rule": "D023",
+    "name": "directing-contrast-emphasis",
+    "path": "output/books/directing-masterclass/directing-contrast-emphasis/SKILL.md",
+    "sha256": "b5284b2afc8c3d2f1d72d3634300bf8ee2161704890559b1de18d69de1f1b97e"
+  },
+  {
+    "scenario_id": 4,
+    "label": "反应重于动作的剪辑原则",
+    "rule": "D031",
+    "name": "directing-reaction-over-action",
+    "path": "output/books/directing-masterclass/directing-reaction-over-action/SKILL.md",
+    "sha256": "b5a8984904ac03315700d73264c3ddb72250bdfbcfb7b2d9c4f6ddad456d67a2"
+  },
+  {
+    "scenario_id": 5,
+    "label": "静止vs运动决定时刻",
+    "rule": "D039",
+    "name": "shot-still-vs-motion-decision",
+    "path": "output/books/master-shots-v1/shot-still-vs-motion-decision/SKILL.md",
+    "sha256": "11051f2f2316d75955112e7f2b6d88c808c7c8b109d92c26fb7f241b7091b975"
+  },
+  {
+    "scenario_id": 6,
+    "label": "特写时机选择框架",
+    "rule": "D045",
+    "name": "dialogue-closeup-timing",
+    "path": "output/books/master-shots-v2/dialogue-closeup-timing/SKILL.md",
+    "sha256": "2bae9bac85e75779f1efdcb1932fa4d732a7a79cff282c6fa3914d89d9316460"
+  },
+  {
+    "scenario_id": 7,
+    "label": "dialogue-delayed-reveal",
+    "rule": "D047",
+    "name": "dialogue-delayed-reveal",
+    "path": "output/books/master-shots-v2/dialogue-delayed-reveal/SKILL.md",
+    "sha256": "a71e1c7c3f30ea467fcd5fa5e1bc2007c34de6dc394983ac5bae8085b57a88a6"
+  },
+  {
+    "scenario_id": 8,
+    "label": "目光方向空间映射框架",
+    "rule": "D051",
+    "name": "dialogue-gaze-mapping",
+    "path": "output/books/master-shots-v2/dialogue-gaze-mapping/SKILL.md",
+    "sha256": "ff073d100dd3c87b279afd1d68c9084458c04577852efc658461bd1fcdfc55d1"
+  },
+  {
+    "scenario_id": 9,
+    "label": "肢体表演优先原则",
+    "rule": "D055",
+    "name": "msv3-body-performance",
+    "path": "output/books/master-shots-v3/msv3-body-performance/SKILL.md",
+    "sha256": "10429b920e2e8dfda24de74a4a613212800c84c68ca5b15a85829aafad430e40"
+  },
+  {
+    "scenario_id": 10,
+    "label": "摄影角度上下文依赖原则",
+    "rule": "D070",
+    "name": "shot-design-angle-context",
+    "path": "output/books/shot-design/shot-design-angle-context/SKILL.md",
+    "sha256": "3d5fef3c0def7b9375b65d7eba6bfe72d3af13f8aaee2bdd2ed4895c0b7a638a"
+  },
+  {
+    "scenario_id": 11,
+    "label": "动作轴线与三角机位系统",
+    "rule": "D071",
+    "name": "shot-design-axis-of-action",
+    "path": "output/books/shot-design/shot-design-axis-of-action/SKILL.md",
+    "sha256": "3bc869cd2b215fb8e3622c07ecd5453fb8fda107596543e46870a0115dbe5deb"
+  },
+  {
+    "scenario_id": 12,
+    "label": "连续性构图原则",
+    "rule": "D072",
+    "name": "shot-design-continuity-composition",
+    "path": "output/books/shot-design/shot-design-continuity-composition/SKILL.md",
+    "sha256": "da4be2dd329771ced6e0de10ce468249ba98680d55b066f95dd055999cd27fe2"
+  },
+  {
+    "scenario_id": 13,
+    "label": "I/L/A形态对话调度系统",
+    "rule": "D073",
+    "name": "shot-design-dialogue-staging",
+    "path": "output/books/shot-design/shot-design-dialogue-staging/SKILL.md",
+    "sha256": "49f9e580c9da565b0fe3ccab4b290a4d07cfe5ee3c2c0cec8a21e7aca2d8a112"
+  },
+  {
+    "scenario_id": 14,
+    "label": "视线剪切原则",
+    "rule": "D076",
+    "name": "shot-design-sightline-cut",
+    "path": "output/books/shot-design/shot-design-sightline-cut/SKILL.md",
+    "sha256": "0f44d026a08210b3f6b604e283a8d6046c9eda781e2a49213680f38974ffe638"
+  },
+  {
+    "scenario_id": 15,
+    "label": "RIA++ Skill: 少即是多原则 (Less Is More)",
+    "rule": "D085",
+    "name": "sound-design-less-is-more",
+    "path": "output/books/sound-design/sound-design-less-is-more/SKILL.md",
+    "sha256": "8bb63fe5dc06990e13f3c8ed9e10703a92e5c02feb49242a8164350a034b6c1a"
+  },
+  {
+    "scenario_id": 16,
+    "label": "RIA++ Skill: 声画同步幻觉原则 (Sound-Image Sync Illusion)",
+    "rule": "D090",
+    "name": "sound-design-sync-illusion",
+    "path": "output/books/sound-design/sound-design-sync-illusion/SKILL.md",
+    "sha256": "4682c811e385cc4664c5ac5c5f9c0cff5c6787751ae83288e225df8c8592e0ee"
+  }
+]

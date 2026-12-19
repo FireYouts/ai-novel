@@ -1,0 +1,21 @@
+{
+  "model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "scenario_count": 16,
+  "top_k": 3,
+  "group_count": 1,
+  "shot_count": 6,
+  "inputs": {
+    "screenplay": {
+      "name": "剧本.md",
+      "sha256": "bb4c4cf542dfed4484e281e786cb4933ee80169237516ac8ba03dd3978536bb2"
+    },
+    "vocabulary": {
+      "name": "vocabulary.md",
+      "sha256": "a80bec15e5f4ff7746ecc51e5fb6c27b69489c2ee51e94b4939f4c7a2c9ca930"
+    },
+    "scenario_set": {
+      "name": "scenarios.json",
+      "sha256": "b8aa5f3ef0d024d921daceba9dfafe81937ca268155fa11c684ade9c104420a8"
+    }
+  }
+}

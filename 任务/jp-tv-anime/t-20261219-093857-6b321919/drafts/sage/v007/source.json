@@ -1,0 +1,18 @@
+{
+  "mode": "infer",
+  "inputs": {
+    "drafts/剧集/EP001/剧本.md": "7831a0430d926d1dea6b23b42dab00f9a864d6b5da62ceaadaf82acc771b8f3b",
+    "drafts/sage/v002/native/scenarios/scenarios.json": "ffc11468837472c9b3b80a78b722951836a34f9f445805df6b12e08d23c6be71"
+  },
+  "pins": {
+    "creDreams/SAGE": "103588720b7e44752abafb72c62358c0594b3a2e",
+    "geegl/directorskills": "57d2ef52de61b926bdcac13fe27d07c17bc36516",
+    "creDreams/PROSE": "0b33135d4731876c2619b898ac51557bb2f69225"
+  },
+  "model": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "script_sha256": "7831a0430d926d1dea6b23b42dab00f9a864d6b5da62ceaadaf82acc771b8f3b",
+  "library": "SAGE",
+  "sha256": "b7ef471ee4b8fb4741547f4c198b412e6dee18f147a9ae9da06b4805fa0d891c",
+  "problems": [],
+  "complete": true
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "站务员站立，蓝票夹捏在腰前，目光望向铁轨拐弯处。风声轻拂，背景为站台空旷。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "画右，旅客急喊，米白袖口从右侧伸入画面，布料窸窣。站务员视线转向画右，短发微甩。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "旅客",
+        "dialogue": "等一下！",
+        "dialogue_zh": "等一下！",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "站务员嘴角弯起，下巴微收，目光从旅客落向腰前蓝票夹。风声与发梢轻响。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "旅客伸手可及，站务员捏着票夹左下角平递过去。米白袖口轻触票夹斜带，发出轻微声响。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员 & 旅客",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "旅客握稳右上角，站务员松指。皮面擦过指尖，米白袖口带票夹退出画面。站务员空手站立，画面留白。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "D076",
+        "reason": "站务员视线从铁轨拐弯处转向旅客，镜头切至旅客时展示其位置，符合视线剪切原则。"
+      },
+      {
+        "rule_id": "D039",
+        "reason": "站务员从观望到递票夹是决定性动作，静止蓄力后突然递出，符合静止vs运动决定时刻。"
+      },
+      {
+        "rule_id": "D072",
+        "reason": "各镜头构图保持角色重心与接触关系，镜头间连续性明确，符合连续性构图原则。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  }
+]

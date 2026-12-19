@@ -1,0 +1,108 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "站务员站立，蓝票夹捏于腰前，目光望向铁轨拐弯处。风声低鸣，远处车轮声隐约。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "画右，旅客急喊，米白袖口从画右伸来，布料窸窣，拇指落在浅色斜带上，轻轻一响。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢右移（rack focus）",
+        "character": "旅客",
+        "dialogue": "等一下！",
+        "dialogue_zh": "等一下！",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "站务员视线转，脸随后转向画右，短发稍迟甩开，看清来人，票夹仍握在腰前。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "站务员嘴角弯起，下巴微收，目光从旅客落向腰前的蓝票夹，只剩风声和一丝发梢轻响。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "旅客伸手可及，站务员捏着票夹左下角平递过去，米白袖口从画右伸来，布料窸窣，拇指落在浅色斜带上，轻轻一响。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢下摇（跟随递出动作）",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "两人同时握着票夹的对角，等旅客握稳右上角，站务员才松指，皮面擦过指尖，米白袖口带着整只票夹从画右退出。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "站台底声重新清晰，画面里留下站务员微张的空手。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "站务员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BTW11_1.3",
+        "reason": "通过具象环境（风声、车轮声、发梢轻响）与角色情绪细节（嘴角弯起、下巴微收）强化沉浸感与情绪共鸣。"
+      },
+      {
+        "rule_id": "BTW11_1.6",
+        "reason": "运镜配合动作与情绪设计，如缓慢下摇跟随递出动作，强化动作与心理张力。"
+      },
+      {
+        "rule_id": "BTW11_1.2",
+        "reason": "镜头节奏配合角色行为与情绪变化，从静止环境切入紧张动作，制造心理张力。"
+      },
+      {
+        "rule_id": "BTW11_1.4",
+        "reason": "景别动态转换，从中景→中景（保持互动）→中景（动作聚焦），体现互动与情绪聚焦。"
+      },
+      {
+        "rule_id": "BTW11_1.5",
+        "reason": "角度动态变化，如缓慢下摇强化递出动作的冲击力，平视保持客观视角。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 7
+  }
+]

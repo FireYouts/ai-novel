@@ -1,0 +1,20 @@
+{
+  "mode": "infer",
+  "inputs": {
+    "drafts/剧集/EP001/剧本.md": "7831a0430d926d1dea6b23b42dab00f9a864d6b5da62ceaadaf82acc771b8f3b"
+  },
+  "pins": {
+    "creDreams/SAGE": "103588720b7e44752abafb72c62358c0594b3a2e",
+    "geegl/directorskills": "57d2ef52de61b926bdcac13fe27d07c17bc36516",
+    "creDreams/PROSE": "0b33135d4731876c2619b898ac51557bb2f69225"
+  },
+  "model": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "script_sha256": "7831a0430d926d1dea6b23b42dab00f9a864d6b5da62ceaadaf82acc771b8f3b",
+  "library": "geegl/directorskills",
+  "sha256": "641d40dc49bf7c06f1800227485fbee4eab03f7f7b0f3f2f653bd0062d47f9f8",
+  "problems": [
+    "第 1 组镜头为空或错位",
+    "可识别的台词原词、顺序或次数不一致"
+  ],
+  "complete": true
+}

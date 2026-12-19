@@ -1,0 +1,40 @@
+[
+  {
+    "group_id": 1,
+    "shots": [],
+    "adopted_rules": [],
+    "shot_start": 1,
+    "shot_end": 0
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外 · 站台 · 日",
+        "visual": "画右，成年旅客急喊，站务员视线先转，脸随后转向画右，短发稍迟甩开，看清来人后目光移回腰前蓝票夹，嘴角弯起，下巴微收。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "站务员",
+        "dialogue": "等一下！",
+        "dialogue_zh": "等一下！",
+        "shot_id": 1
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "D076",
+        "reason": "站务员视线先转，再转向旅客，随后移回票夹，符合视线剪切原则：先建立视线方向（看向旅客），再切到所看之物（旅客），最后切回角色并保持视线方向（票夹），符合空间一致性。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 1
+  },
+  {
+    "group_id": 3,
+    "shots": [],
+    "adopted_rules": [],
+    "shot_start": 2,
+    "shot_end": 1
+  }
+]

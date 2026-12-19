@@ -1,0 +1,786 @@
+[
+  {
+    "scenario_id": 1,
+    "label": "专业影视摄影机镜头锚定库 (Camera-Lens Anchoring)",
+    "rule": "D001",
+    "name": "camera-lens-anchoring",
+    "path": "output/books/camera-reference/camera-lens-anchoring/SKILL.md",
+    "sha256": "8e68cc6023feaf32f4f8123500e81333356c6be2c939dd5cae183d7b4bc30188"
+  },
+  {
+    "scenario_id": 2,
+    "label": "180度法则（分割线原则）",
+    "rule": "D002",
+    "name": "cinematography-180-degree-rule",
+    "path": "output/books/cinematography-brown/cinematography-180-degree-rule/SKILL.md",
+    "sha256": "ea4016438a48c6ef8f7ff5c851bb146e61b59e4d5e60649477c61cf41f904367"
+  },
+  {
+    "scenario_id": 3,
+    "label": "从后场打光与叠光技术",
+    "rule": "D003",
+    "name": "cinematography-back-lighting",
+    "path": "output/books/cinematography-brown/cinematography-back-lighting/SKILL.md",
+    "sha256": "0d132ab7ec4255d07d3c08d1d9cbc151b1ffb698a5a87a814b67c54cf3a7bc76"
+  },
+  {
+    "scenario_id": 4,
+    "label": "硬光/软光二元框架",
+    "rule": "D004",
+    "name": "cinematography-hard-soft-light",
+    "path": "output/books/cinematography-brown/cinematography-hard-soft-light/SKILL.md",
+    "sha256": "ffb30a2b39b24b0fe7c8e218b82fd01614ba4d8139cc270d95fac65f95d0c6c7"
+  },
+  {
+    "scenario_id": 5,
+    "label": "灯光方向与情绪映射",
+    "rule": "D005",
+    "name": "cinematography-light-direction-mood",
+    "path": "output/books/cinematography-brown/cinematography-light-direction-mood/SKILL.md",
+    "sha256": "1a3d99a5d19fb730b1ef856e3c88d572f8320eb583a7a11dac62f097e497bd42"
+  },
+  {
+    "scenario_id": 6,
+    "label": "主场景拍摄法",
+    "rule": "D006",
+    "name": "cinematography-master-scene",
+    "path": "output/books/cinematography-brown/cinematography-master-scene/SKILL.md",
+    "sha256": "56fe5371ca90f9119764ff2f198ed567282d77a82616a877aee5a45fd9161ed6"
+  },
+  {
+    "scenario_id": 7,
+    "label": "三点布光系统",
+    "rule": "D007",
+    "name": "cinematography-three-point-lighting",
+    "path": "output/books/cinematography-brown/cinematography-three-point-lighting/SKILL.md",
+    "sha256": "bc46bd8ff73ca03ccb99907340f1100ce762dcbded4ac883070df9c14ec2ea48"
+  },
+  {
+    "scenario_id": 8,
+    "label": "分区曝光系统",
+    "rule": "D008",
+    "name": "cinematography-zone-system",
+    "path": "output/books/cinematography-brown/cinematography-zone-system/SKILL.md",
+    "sha256": "dcded02be470fa6b283d4441baa47a33d65d2d452e6853bd8dab6945f162e609"
+  },
+  {
+    "scenario_id": 9,
+    "label": "色温决定场景感知色彩",
+    "rule": "D009",
+    "name": "color-grading-color-temperature",
+    "path": "output/books/color-grading/color-grading-color-temperature/SKILL.md",
+    "sha256": "35d0ebd342f9490f944af8e4c141571a1da270fedeba45f3e9ea940be47a24bc"
+  },
+  {
+    "scenario_id": 10,
+    "label": "先对比度后色彩的调整顺序原则",
+    "rule": "D010",
+    "name": "color-grading-contrast-before-color",
+    "path": "output/books/color-grading/color-grading-contrast-before-color/SKILL.md",
+    "sha256": "63314f7eec36a35375bedb3503f3bc1b0713719a56486501e6f905ce5ffa44c6"
+  },
+  {
+    "scenario_id": 11,
+    "label": "对比度与饱和度联动效应",
+    "rule": "D011",
+    "name": "color-grading-contrast-saturation",
+    "path": "output/books/color-grading/color-grading-contrast-saturation/SKILL.md",
+    "sha256": "6f7a4267d2f70f88d9bd0125103c2b6619291eaf9db16761876dc8aad0db1760"
+  },
+  {
+    "scenario_id": 12,
+    "label": "光学滤镜非线性着色特性",
+    "rule": "D012",
+    "name": "color-grading-filter-nonlinear",
+    "path": "output/books/color-grading/color-grading-filter-nonlinear/SKILL.md",
+    "sha256": "1e9f7742d9c3a74bb2443406e299e6f9d19d53fa2a385466b28174272b8cda64"
+  },
+  {
+    "scenario_id": 13,
+    "label": "Log编码素材调色流程",
+    "rule": "D013",
+    "name": "color-grading-log-workflow",
+    "path": "output/books/color-grading/color-grading-log-workflow/SKILL.md",
+    "sha256": "e07fcfc12463d27599057d5f358a354c31eb4987ccdc10ec5f822b1da9b7cbde"
+  },
+  {
+    "scenario_id": 14,
+    "label": "创意色彩风格开发流程",
+    "rule": "D014",
+    "name": "color-grading-look-development",
+    "path": "output/books/color-grading/color-grading-look-development/SKILL.md",
+    "sha256": "b740bef60ec7a9fe04e2e87202f79aa8f20311112dd207105192fac3cc52c146"
+  },
+  {
+    "scenario_id": 15,
+    "label": "记忆色彩三大要素校准法",
+    "rule": "D015",
+    "name": "color-grading-memory-colors",
+    "path": "output/books/color-grading/color-grading-memory-colors/SKILL.md",
+    "sha256": "45331547963fa0b672b791346f5b36029b6fa9bbc6816cbf9b979c4e820357b3"
+  },
+  {
+    "scenario_id": 16,
+    "label": "过度曝光素材修复流程",
+    "rule": "D016",
+    "name": "color-grading-overexposure-recovery",
+    "path": "output/books/color-grading/color-grading-overexposure-recovery/SKILL.md",
+    "sha256": "16d77cf8714f6ab889c3f894a4d5591140b76192154b4faf34b0b004409034ff"
+  },
+  {
+    "scenario_id": 17,
+    "label": "一级校色三步工作流",
+    "rule": "D017",
+    "name": "color-grading-primary-workflow",
+    "path": "output/books/color-grading/color-grading-primary-workflow/SKILL.md",
+    "sha256": "c27f16561ff6accdd07c11d62083c808600795fc9263f4939e6d3fc73e54de74"
+  },
+  {
+    "scenario_id": 18,
+    "label": "镜头匹配与场景色彩平衡",
+    "rule": "D018",
+    "name": "color-grading-shot-matching",
+    "path": "output/books/color-grading/color-grading-shot-matching/SKILL.md",
+    "sha256": "770d4cad36a40d5473a92f80de2ce1d04674ed8a6d6e02b91ce27440f5225f58"
+  },
+  {
+    "scenario_id": 19,
+    "label": "肤色在矢量示波器上的楔形范围原则",
+    "rule": "D019",
+    "name": "color-grading-skin-tone-vectorscope",
+    "path": "output/books/color-grading/color-grading-skin-tone-vectorscope/SKILL.md",
+    "sha256": "5c91d597dd6e254df9e2748dde73a76ecfc93a0b09084406e2027aa02808a243"
+  },
+  {
+    "scenario_id": 20,
+    "label": "活动 vs. 动作区分判断",
+    "rule": "D020",
+    "name": "directing-activity-vs-action",
+    "path": "output/books/directing-masterclass/directing-activity-vs-action/SKILL.md",
+    "sha256": "7842700be80af3b96c1d3e54f1cd9efd13d982a74e50663a33856996710e7338"
+  },
+  {
+    "scenario_id": 21,
+    "label": "模棱两可的精确区分",
+    "rule": "D021",
+    "name": "directing-ambiguity-diagnosis",
+    "path": "output/books/directing-masterclass/directing-ambiguity-diagnosis/SKILL.md",
+    "sha256": "9d4e2ffb1cba8c25d3bee1e710aa2e6dde379c9431560324b87e646941cb4772"
+  },
+  {
+    "scenario_id": 22,
+    "label": "巧合制造麻烦而非解决困难",
+    "rule": "D022",
+    "name": "directing-coincidence-trouble",
+    "path": "output/books/directing-masterclass/directing-coincidence-trouble/SKILL.md",
+    "sha256": "139eac307e2ca786c631a166cd3796f609ae76ca1d60bcd9508b07bfcfecffd0"
+  },
+  {
+    "scenario_id": 23,
+    "label": "通过对比强调（排版师思维）",
+    "rule": "D023",
+    "name": "directing-contrast-emphasis",
+    "path": "output/books/directing-masterclass/directing-contrast-emphasis/SKILL.md",
+    "sha256": "b5284b2afc8c3d2f1d72d3634300bf8ee2161704890559b1de18d69de1f1b97e"
+  },
+  {
+    "scenario_id": 24,
+    "label": "可信的不可能优于不可信的可能",
+    "rule": "D024",
+    "name": "directing-credible-impossible",
+    "path": "output/books/directing-masterclass/directing-credible-impossible/SKILL.md",
+    "sha256": "655495ba00881372e713ff61538babd283026b95aae75d62aed9260e7214971d"
+  },
+  {
+    "scenario_id": 25,
+    "label": "戏剧反讽操控法",
+    "rule": "D025",
+    "name": "directing-dramatic-irony",
+    "path": "output/books/directing-masterclass/directing-dramatic-irony/SKILL.md",
+    "sha256": "87c402bc83168e8db1aefffa4781053d7bafd1533a8a9c64113cdb0ffac0b108"
+  },
+  {
+    "scenario_id": 26,
+    "label": "想好结尾再写开头",
+    "rule": "D026",
+    "name": "directing-end-before-begin",
+    "path": "output/books/directing-masterclass/directing-end-before-begin/SKILL.md",
+    "sha256": "445afbe4c8077b4a261f50271d0c98d142abd89607e5931444f950899b9ef5a0"
+  },
+  {
+    "scenario_id": 27,
+    "label": "获得创意的四步法",
+    "rule": "D027",
+    "name": "directing-idea-generation",
+    "path": "output/books/directing-masterclass/directing-idea-generation/SKILL.md",
+    "sha256": "2d02e969b79c3258d338213cc3b1e90a84e0553ae9ce3083a5341730453470d4"
+  },
+  {
+    "scenario_id": 28,
+    "label": "隐身见证人视点操控",
+    "rule": "D028",
+    "name": "directing-invisible-witness",
+    "path": "output/books/directing-masterclass/directing-invisible-witness/SKILL.md",
+    "sha256": "85d462c329b8fb8603e205841a79966dce1726505287fef57419984ce48c23a9"
+  },
+  {
+    "scenario_id": 29,
+    "label": "编剧修改的奥德兹法则",
+    "rule": "D029",
+    "name": "directing-odets-rewrite",
+    "path": "output/books/directing-masterclass/directing-odets-rewrite/SKILL.md",
+    "sha256": "33b8061ef9f77e30aafb1345e2e4faca17230322a6de8d8b8c2adef777214003"
+  },
+  {
+    "scenario_id": 30,
+    "label": "主角濒危判断法",
+    "rule": "D030",
+    "name": "directing-protagonist-endangered",
+    "path": "output/books/directing-masterclass/directing-protagonist-endangered/SKILL.md",
+    "sha256": "9085553927a464d8227852d108969d18c6f7a7943ae0426be118ef85d238ea3f"
+  },
+  {
+    "scenario_id": 31,
+    "label": "反应重于动作的剪辑原则",
+    "rule": "D031",
+    "name": "directing-reaction-over-action",
+    "path": "output/books/directing-masterclass/directing-reaction-over-action/SKILL.md",
+    "sha256": "b5a8984904ac03315700d73264c3ddb72250bdfbcfb7b2d9c4f6ddad456d67a2"
+  },
+  {
+    "scenario_id": 32,
+    "label": "场景必要性检验法",
+    "rule": "D032",
+    "name": "directing-scene-necessity",
+    "path": "output/books/directing-masterclass/directing-scene-necessity/SKILL.md",
+    "sha256": "1f5e73b8d78c861fa8313129b103496f820fff4b205568a108aba4ad86bc951e"
+  },
+  {
+    "scenario_id": 33,
+    "label": "\"很久很久以前\"故事构建框架",
+    "rule": "D033",
+    "name": "directing-story-framework",
+    "path": "output/books/directing-masterclass/directing-story-framework/SKILL.md",
+    "sha256": "662826962e8285ad404cff55ac399be4448209b69ee7ec7945709d5e10f95ffd"
+  },
+  {
+    "scenario_id": 34,
+    "label": "期待与不确定的张力公式",
+    "rule": "D034",
+    "name": "directing-tension-formula",
+    "path": "output/books/directing-masterclass/directing-tension-formula/SKILL.md",
+    "sha256": "e0d7dde3cdaf04405b0adaa585f433652c2c7848d17f0d6bcfb4c802d8739f3e"
+  },
+  {
+    "scenario_id": 35,
+    "label": "编舞式镜头设计",
+    "rule": "D035",
+    "name": "shot-camera-choreography",
+    "path": "output/books/master-shots-v1/shot-camera-choreography/SKILL.md",
+    "sha256": "6069efb0c7a5a5707ef1a0617e61bd51cb013bfff7659308828a6bd1f927369a"
+  },
+  {
+    "scenario_id": 36,
+    "label": "分散注意力-打破预期",
+    "rule": "D036",
+    "name": "shot-distract-and-scare",
+    "path": "output/books/master-shots-v1/shot-distract-and-scare/SKILL.md",
+    "sha256": "a5b5b014f5f41c74cc9d83abeaa1a826e575ad7036f868b0c211b6cdc3481b7e"
+  },
+  {
+    "scenario_id": 37,
+    "label": "双机位对比张力",
+    "rule": "D037",
+    "name": "shot-dual-camera-tension",
+    "path": "output/books/master-shots-v1/shot-dual-camera-tension/SKILL.md",
+    "sha256": "f61b352c81dc43ab357691eebbb6d6c7dcce1cd2526b7e24d51620d46df999a2"
+  },
+  {
+    "scenario_id": 38,
+    "label": "等长镜头节奏控制",
+    "rule": "D038",
+    "name": "shot-equal-length-rhythm",
+    "path": "output/books/master-shots-v1/shot-equal-length-rhythm/SKILL.md",
+    "sha256": "5148a102d1b380e013e0f4b7d212e5a0e5df24bdf99a6fdd74cba823280656e0"
+  },
+  {
+    "scenario_id": 39,
+    "label": "静止vs运动决定时刻",
+    "rule": "D039",
+    "name": "shot-still-vs-motion-decision",
+    "path": "output/books/master-shots-v1/shot-still-vs-motion-decision/SKILL.md",
+    "sha256": "11051f2f2316d75955112e7f2b6d88c808c7c8b109d92c26fb7f241b7091b975"
+  },
+  {
+    "scenario_id": 40,
+    "label": "长焦特效压缩空间",
+    "rule": "D040",
+    "name": "shot-telephoto-compression",
+    "path": "output/books/master-shots-v1/shot-telephoto-compression/SKILL.md",
+    "sha256": "27349c35fd006443ab1c9eadd4d329cb65aae9a6943f5223f9cbc0fa3d2b427e"
+  },
+  {
+    "scenario_id": 41,
+    "label": "dialogue-barrier-narrative",
+    "rule": "D041",
+    "name": "dialogue-barrier-narrative",
+    "path": "output/books/master-shots-v2/dialogue-barrier-narrative/SKILL.md",
+    "sha256": "0726d180169b92a58959b21fda08e96c6f214ee1bbdf59e82871d9f4023ddfbe"
+  },
+  {
+    "scenario_id": 42,
+    "label": "给演员找事干 + 避免对视",
+    "rule": "D042",
+    "name": "dialogue-busy-hands-no-eye-contact",
+    "path": "output/books/master-shots-v2/dialogue-busy-hands-no-eye-contact/SKILL.md",
+    "sha256": "dfd4d0f219e811d5d6814e435ac4b6d262b2bb2a0dadbf0e3c8658dd2ff1e643"
+  },
+  {
+    "scenario_id": 43,
+    "label": "摄影机跟随即认同框架",
+    "rule": "D043",
+    "name": "dialogue-camera-follow-identity",
+    "path": "output/books/master-shots-v2/dialogue-camera-follow-identity/SKILL.md",
+    "sha256": "e23d1a4912b0967d98be8e603ba1cdf03c1534b7d784e48ad3efa11976910aee"
+  },
+  {
+    "scenario_id": 44,
+    "label": "dialogue-camera-height-stance",
+    "rule": "D044",
+    "name": "dialogue-camera-height-stance",
+    "path": "output/books/master-shots-v2/dialogue-camera-height-stance/SKILL.md",
+    "sha256": "68800484c0b60691fe199e156bbff9e9953b0e26293275ee796ce2c939ab7bdc"
+  },
+  {
+    "scenario_id": 45,
+    "label": "特写时机选择框架",
+    "rule": "D045",
+    "name": "dialogue-closeup-timing",
+    "path": "output/books/master-shots-v2/dialogue-closeup-timing/SKILL.md",
+    "sha256": "2bae9bac85e75779f1efdcb1932fa4d732a7a79cff282c6fa3914d89d9316460"
+  },
+  {
+    "scenario_id": 46,
+    "label": "dialogue-deep-staging",
+    "rule": "D046",
+    "name": "dialogue-deep-staging",
+    "path": "output/books/master-shots-v2/dialogue-deep-staging/SKILL.md",
+    "sha256": "4cc0925e6b1079646bbed893c6593efd0cbb845007bb35218f52e7b792780b28"
+  },
+  {
+    "scenario_id": 47,
+    "label": "dialogue-delayed-reveal",
+    "rule": "D047",
+    "name": "dialogue-delayed-reveal",
+    "path": "output/books/master-shots-v2/dialogue-delayed-reveal/SKILL.md",
+    "sha256": "a71e1c7c3f30ea467fcd5fa5e1bc2007c34de6dc394983ac5bae8085b57a88a6"
+  },
+  {
+    "scenario_id": 48,
+    "label": "距离坍缩与退出叙事弧",
+    "rule": "D048",
+    "name": "dialogue-distance-collapse-arc",
+    "path": "output/books/master-shots-v2/dialogue-distance-collapse-arc/SKILL.md",
+    "sha256": "88c24bf5f87d34dfc1abd770ce47136fa09b29b532a01c35c890905404ea73ca"
+  },
+  {
+    "scenario_id": 49,
+    "label": "焦距决定角色气质",
+    "rule": "D049",
+    "name": "dialogue-focal-character-temperament",
+    "path": "output/books/master-shots-v2/dialogue-focal-character-temperament/SKILL.md",
+    "sha256": "c181662078269bd66417011afbc0e3b62c385f80d875268a694ce4f101df0759"
+  },
+  {
+    "scenario_id": 50,
+    "label": "dialogue-focal-progression",
+    "rule": "D050",
+    "name": "dialogue-focal-progression",
+    "path": "output/books/master-shots-v2/dialogue-focal-progression/SKILL.md",
+    "sha256": "2c78ef478195c6f874252ce534385fa399154dcfed8060011dc87d9bddb84f34"
+  },
+  {
+    "scenario_id": 51,
+    "label": "目光方向空间映射框架",
+    "rule": "D051",
+    "name": "dialogue-gaze-mapping",
+    "path": "output/books/master-shots-v2/dialogue-gaze-mapping/SKILL.md",
+    "sha256": "ff073d100dd3c87b279afd1d68c9084458c04577852efc658461bd1fcdfc55d1"
+  },
+  {
+    "scenario_id": 52,
+    "label": "dialogue-position-swap",
+    "rule": "D052",
+    "name": "dialogue-position-swap",
+    "path": "output/books/master-shots-v2/dialogue-position-swap/SKILL.md",
+    "sha256": "f52739a28f4b55f873af70171bc323aaccadfe05942d75684a1cf4b17caf281a"
+  },
+  {
+    "scenario_id": 53,
+    "label": "dialogue-task-overload",
+    "rule": "D053",
+    "name": "dialogue-task-overload",
+    "path": "output/books/master-shots-v2/dialogue-task-overload/SKILL.md",
+    "sha256": "213a75adff3e411558d0c718f01b0dd93aefbcb08c15c534f962146c0d661581"
+  },
+  {
+    "scenario_id": 54,
+    "label": "幽闭空间长焦压迫",
+    "rule": "D054",
+    "name": "dialogue-telephoto-claustrophobia",
+    "path": "output/books/master-shots-v2/dialogue-telephoto-claustrophobia/SKILL.md",
+    "sha256": "cbbb3d1cfdf3a04a0f5d9b4921c19f1ac7c0dc39e9ff22d56421326c49d24a10"
+  },
+  {
+    "scenario_id": 55,
+    "label": "肢体表演优先原则",
+    "rule": "D055",
+    "name": "msv3-body-performance",
+    "path": "output/books/master-shots-v3/msv3-body-performance/SKILL.md",
+    "sha256": "10429b920e2e8dfda24de74a4a613212800c84c68ca5b15a85829aafad430e40"
+  },
+  {
+    "scenario_id": 56,
+    "label": "镜头-情绪映射框架",
+    "rule": "D056",
+    "name": "msv3-lens-emotion-mapping",
+    "path": "output/books/master-shots-v3/msv3-lens-emotion-mapping/SKILL.md",
+    "sha256": "7fac80ce7035c6d79a7c9e9f2f18c13b2e9f27376a38ea589af812a9e4728ccc"
+  },
+  {
+    "scenario_id": 57,
+    "label": "权力-距离框架",
+    "rule": "D057",
+    "name": "msv3-power-distance",
+    "path": "output/books/master-shots-v3/msv3-power-distance/SKILL.md",
+    "sha256": "b2638b07c06a36809dcdd47dd0150f8520ad816de5e12e54dc02a0bed9848502"
+  },
+  {
+    "scenario_id": 58,
+    "label": "速度传达框架",
+    "rule": "D058",
+    "name": "msv3-speed-conveyance",
+    "path": "output/books/master-shots-v3/msv3-speed-conveyance/SKILL.md",
+    "sha256": "6500438fa5bf84c8fb67b745d55c991290ff64112f52477b138c514e412d1f09"
+  },
+  {
+    "scenario_id": 59,
+    "label": "象征性场景调度框架",
+    "rule": "D059",
+    "name": "msv3-symbolic-staging",
+    "path": "output/books/master-shots-v3/msv3-symbolic-staging/SKILL.md",
+    "sha256": "1ccdf21608dad307fa04f9ac9106576c04c43a2b2c891c3131f7ecbb3294dcbb"
+  },
+  {
+    "scenario_id": 60,
+    "label": "意外揭示原则",
+    "rule": "D060",
+    "name": "msv3-unexpected-reveal",
+    "path": "output/books/master-shots-v3/msv3-unexpected-reveal/SKILL.md",
+    "sha256": "d2f1049b0f07cf0e0f8ceaaf218e00536a1dfd374467beee37845df6ceab1fa8"
+  },
+  {
+    "scenario_id": 61,
+    "label": "二元对立场景并置工具",
+    "rule": "D061",
+    "name": "scene-transition-binary-opposition",
+    "path": "output/books/scene-transitions/scene-transition-binary-opposition/SKILL.md",
+    "sha256": "efe55d75d33f4edf6468b0bcd6005af37315e822fcf49bcfdabe855ebb977add"
+  },
+  {
+    "scenario_id": 62,
+    "label": "末节场景诊断法",
+    "rule": "D062",
+    "name": "scene-transition-caboose-diagnosis",
+    "path": "output/books/scene-transitions/scene-transition-caboose-diagnosis/SKILL.md",
+    "sha256": "a0d2c9616ea538294c68c91f46405ceb5957aedb5b84bb2c014671bbc6fbf296"
+  },
+  {
+    "scenario_id": 63,
+    "label": "场景转换四功能诊断法",
+    "rule": "D063",
+    "name": "scene-transition-four-function-diagnosis",
+    "path": "output/books/scene-transitions/scene-transition-four-function-diagnosis/SKILL.md",
+    "sha256": "a87b0f4092b1381873a9a78a5e4f639a2691b469c1ee5445f22f4bf8bc20d107"
+  },
+  {
+    "scenario_id": 64,
+    "label": "低潮时不再透露情节",
+    "rule": "D064",
+    "name": "scene-transition-low-point-no-plot",
+    "path": "output/books/scene-transitions/scene-transition-low-point-no-plot/SKILL.md",
+    "sha256": "0ca9b412d10cc972e31f7326f07307b246e59d02fc6d04e7488fe8e6d27ca5bb"
+  },
+  {
+    "scenario_id": 65,
+    "label": "忠诚转移",
+    "rule": "D065",
+    "name": "scene-transition-loyalty-transfer",
+    "path": "output/books/scene-transitions/scene-transition-loyalty-transfer/SKILL.md",
+    "sha256": "76d21faceb702790b9f6c2ea8728bc105aad6b7047285a9295b8d1a5ae6294bc"
+  },
+  {
+    "scenario_id": 66,
+    "label": "转化策略四象限（音乐/静默组合）",
+    "rule": "D066",
+    "name": "scene-transition-music-quadrant",
+    "path": "output/books/scene-transitions/scene-transition-music-quadrant/SKILL.md",
+    "sha256": "c8305d686bddcbfd8aa2302183effd3b2d84ebbf60a2e87b274849b7d6711fe8"
+  },
+  {
+    "scenario_id": 67,
+    "label": "电影的\"无间歇欺骗\"",
+    "rule": "D067",
+    "name": "scene-transition-seamless-pause",
+    "path": "output/books/scene-transitions/scene-transition-seamless-pause/SKILL.md",
+    "sha256": "2766ee88578b97d56b326708898b14adc3650812ffc9e192dfa549bbb4370300"
+  },
+  {
+    "scenario_id": 68,
+    "label": "同步节点",
+    "rule": "D068",
+    "name": "scene-transition-synch-node",
+    "path": "output/books/scene-transitions/scene-transition-synch-node/SKILL.md",
+    "sha256": "9db63382ff6ad860bf5973141bfbf2f0a300081a39ad84cadaf0d787d47fd681"
+  },
+  {
+    "scenario_id": 69,
+    "label": "天气不必配合情绪",
+    "rule": "D069",
+    "name": "scene-transition-weather-contrast",
+    "path": "output/books/scene-transitions/scene-transition-weather-contrast/SKILL.md",
+    "sha256": "d446f11914101ca97759471d106cb78cf2cbd251455be42324a5725773705334"
+  },
+  {
+    "scenario_id": 70,
+    "label": "摄影角度上下文依赖原则",
+    "rule": "D070",
+    "name": "shot-design-angle-context",
+    "path": "output/books/shot-design/shot-design-angle-context/SKILL.md",
+    "sha256": "3d5fef3c0def7b9375b65d7eba6bfe72d3af13f8aaee2bdd2ed4895c0b7a638a"
+  },
+  {
+    "scenario_id": 71,
+    "label": "动作轴线与三角机位系统",
+    "rule": "D071",
+    "name": "shot-design-axis-of-action",
+    "path": "output/books/shot-design/shot-design-axis-of-action/SKILL.md",
+    "sha256": "3bc869cd2b215fb8e3622c07ecd5453fb8fda107596543e46870a0115dbe5deb"
+  },
+  {
+    "scenario_id": 72,
+    "label": "连续性构图原则",
+    "rule": "D072",
+    "name": "shot-design-continuity-composition",
+    "path": "output/books/shot-design/shot-design-continuity-composition/SKILL.md",
+    "sha256": "da4be2dd329771ced6e0de10ce468249ba98680d55b066f95dd055999cd27fe2"
+  },
+  {
+    "scenario_id": 73,
+    "label": "I/L/A形态对话调度系统",
+    "rule": "D073",
+    "name": "shot-design-dialogue-staging",
+    "path": "output/books/shot-design/shot-design-dialogue-staging/SKILL.md",
+    "sha256": "49f9e580c9da565b0fe3ccab4b290a4d07cfe5ee3c2c0cec8a21e7aca2d8a112"
+  },
+  {
+    "scenario_id": 74,
+    "label": "戏剧动作范围三区间法",
+    "rule": "D074",
+    "name": "shot-design-dramatic-range",
+    "path": "output/books/shot-design/shot-design-dramatic-range/SKILL.md",
+    "sha256": "3206c23cb8169af8c8c1ebbf4cb7c386cf15d747835bb6a288d1ddc825ca87f3"
+  },
+  {
+    "scenario_id": 75,
+    "label": "视点认同度谱系",
+    "rule": "D075",
+    "name": "shot-design-pov-spectrum",
+    "path": "output/books/shot-design/shot-design-pov-spectrum/SKILL.md",
+    "sha256": "b17e7cf346c04cdc7ce987090192c4ecf8ce2f8ac641378809ad655a28c0b4ec"
+  },
+  {
+    "scenario_id": 76,
+    "label": "视线剪切原则",
+    "rule": "D076",
+    "name": "shot-design-sightline-cut",
+    "path": "output/books/shot-design/shot-design-sightline-cut/SKILL.md",
+    "sha256": "0f44d026a08210b3f6b604e283a8d6046c9eda781e2a49213680f38974ffe638"
+  },
+  {
+    "scenario_id": 77,
+    "label": "故事板快速影像化系统",
+    "rule": "D077",
+    "name": "shot-design-storyboard-rapid",
+    "path": "output/books/shot-design/shot-design-storyboard-rapid/SKILL.md",
+    "sha256": "f6c6046ae613260410e7a2998219e88705ad61574412aaf63cac4c0306432744"
+  },
+  {
+    "scenario_id": 78,
+    "label": "RIA++ Skill: 听觉层级体系 (Auditory Hierarchy)",
+    "rule": "D078",
+    "name": "sound-design-auditory-hierarchy",
+    "path": "output/books/sound-design/sound-design-auditory-hierarchy/SKILL.md",
+    "sha256": "ee93dea4984d3bb76ae3dc42efb6454249495e97bdc137f311db23be7e5336f9"
+  },
+  {
+    "scenario_id": 79,
+    "label": "RIA++ Skill: 声音一致性原则 (Sound Consistency Principle)",
+    "rule": "D079",
+    "name": "sound-design-consistency",
+    "path": "output/books/sound-design/sound-design-consistency/SKILL.md",
+    "sha256": "02ab4a7e26e779526734b208cc892ee0048648a6befcb6e5f8d2bec7eecd7b4f"
+  },
+  {
+    "scenario_id": 80,
+    "label": "RIA++ Skill: 对比产生戏剧效果 (Contrast Creates Drama)",
+    "rule": "D080",
+    "name": "sound-design-contrast-drama",
+    "path": "output/books/sound-design/sound-design-contrast-drama/SKILL.md",
+    "sha256": "409fbd0488b845330088d80f0cd9bd58c7f4896ae6bb967f99d96a7844fd2dfc"
+  },
+  {
+    "scenario_id": 81,
+    "label": "RIA++ Skill: 声画关系分类体系 (Diegetic Taxonomy)",
+    "rule": "D081",
+    "name": "sound-design-diegetic-taxonomy",
+    "path": "output/books/sound-design/sound-design-diegetic-taxonomy/SKILL.md",
+    "sha256": "13a8ab081d7bc87e665cf0167fca89dd26d3228042de3dadd9a0aef234be7ec4"
+  },
+  {
+    "scenario_id": 82,
+    "label": "RIA++ Skill: 四层声能转化模型 (Sound Energy Transformation Model)",
+    "rule": "D082",
+    "name": "sound-design-energy-model",
+    "path": "output/books/sound-design/sound-design-energy-model/SKILL.md",
+    "sha256": "67b798554839deba0492f9f2bd413622e979157efc7aecbe440af2800f290a4e"
+  },
+  {
+    "scenario_id": 83,
+    "label": "RIA++ Skill: 互引效应原则 (Entrainment Principle)",
+    "rule": "D083",
+    "name": "sound-design-entrainment",
+    "path": "output/books/sound-design/sound-design-entrainment/SKILL.md",
+    "sha256": "ae653697f98763cef731418030a5713ffcfefc693c459a3d18bcf160e7a60309"
+  },
+  {
+    "scenario_id": 84,
+    "label": "RIA++ Skill: 预期违背原则 (Expectation Violation)",
+    "rule": "D084",
+    "name": "sound-design-expectation",
+    "path": "output/books/sound-design/sound-design-expectation/SKILL.md",
+    "sha256": "e4bc677c453a3d9539981badd3e35f59ce80e4958e8fea8312021ca62ec70922"
+  },
+  {
+    "scenario_id": 85,
+    "label": "RIA++ Skill: 少即是多原则 (Less Is More)",
+    "rule": "D085",
+    "name": "sound-design-less-is-more",
+    "path": "output/books/sound-design/sound-design-less-is-more/SKILL.md",
+    "sha256": "8bb63fe5dc06990e13f3c8ed9e10703a92e5c02feb49242a8164350a034b6c1a"
+  },
+  {
+    "scenario_id": 86,
+    "label": "RIA++ Skill: 四种听音模式 (Four Listening Modes)",
+    "rule": "D086",
+    "name": "sound-design-listening-modes",
+    "path": "output/books/sound-design/sound-design-listening-modes/SKILL.md",
+    "sha256": "9470d8376c8c19b10432ddb80b7af20228b917635fc06d17b8b12e9b2dd3e287"
+  },
+  {
+    "scenario_id": 87,
+    "label": "RIA++ Skill: 音乐-故事平行结构 (Music-Story Parallel)",
+    "rule": "D087",
+    "name": "sound-design-music-story-parallel",
+    "path": "output/books/sound-design/sound-design-music-story-parallel/SKILL.md",
+    "sha256": "504262b9a145dfdab69a59896fb21dda0df59da991862804f933500895aa1368"
+  },
+  {
+    "scenario_id": 88,
+    "label": "RIA++ Skill: 声音大小控制原则 (Sound Size Control)",
+    "rule": "D088",
+    "name": "sound-design-size-control",
+    "path": "output/books/sound-design/sound-design-size-control/SKILL.md",
+    "sha256": "a416ad45a19f3d0b120eb68b04a46963d6e674de6117fc70220653f274823d97"
+  },
+  {
+    "scenario_id": 89,
+    "label": "RIA++ Skill: 奏鸣曲式与戏剧结构映射 (Sonata Form = Drama)",
+    "rule": "D089",
+    "name": "sound-design-sonata-drama",
+    "path": "output/books/sound-design/sound-design-sonata-drama/SKILL.md",
+    "sha256": "523128ab27d946d4cc7f951ae0916a5e5e2ab6c2931046f0beddb5714414e28a"
+  },
+  {
+    "scenario_id": 90,
+    "label": "RIA++ Skill: 声画同步幻觉原则 (Sound-Image Sync Illusion)",
+    "rule": "D090",
+    "name": "sound-design-sync-illusion",
+    "path": "output/books/sound-design/sound-design-sync-illusion/SKILL.md",
+    "sha256": "4682c811e385cc4664c5ac5c5f9c0cff5c6787751ae83288e225df8c8592e0ee"
+  },
+  {
+    "scenario_id": 91,
+    "label": "story-design-beat-sheet",
+    "rule": "D091",
+    "name": "story-design-beat-sheet",
+    "path": "output/books/story-design/story-design-beat-sheet/SKILL.md",
+    "sha256": "fc550895b979683bd401f58058850ad1820a4120fc8d5a832a664216ccb2ca6b"
+  },
+  {
+    "scenario_id": 92,
+    "label": "story-design-five-step-finale",
+    "rule": "D092",
+    "name": "story-design-five-step-finale",
+    "path": "output/books/story-design/story-design-five-step-finale/SKILL.md",
+    "sha256": "5a982d2a7aaeba8afa4c06b9e49e79ab821a5575686ecf8a52b6ec00e9175914"
+  },
+  {
+    "scenario_id": 93,
+    "label": "story-design-genres",
+    "rule": "D093",
+    "name": "story-design-genres",
+    "path": "output/books/story-design/story-design-genres/SKILL.md",
+    "sha256": "928796dcd8ff34088ebae3db148e217cf633dc8325583a72d3dd7e3bf80c366f"
+  },
+  {
+    "scenario_id": 94,
+    "label": "story-design-logline",
+    "rule": "D094",
+    "name": "story-design-logline",
+    "path": "output/books/story-design/story-design-logline/SKILL.md",
+    "sha256": "09f4bfd3c65fc753f0b985d639e90d2c8a14da0760aca85863f236a962304f10"
+  },
+  {
+    "scenario_id": 95,
+    "label": "story-design-midpoint",
+    "rule": "D095",
+    "name": "story-design-midpoint",
+    "path": "output/books/story-design/story-design-midpoint/SKILL.md",
+    "sha256": "0812d9fac63eb0154b2c34c22c8a857bc0e67f5dc2d0bfca6f848679d6f4cfa3"
+  },
+  {
+    "scenario_id": 96,
+    "label": "story-design-save-the-cat",
+    "rule": "D096",
+    "name": "story-design-save-the-cat",
+    "path": "output/books/story-design/story-design-save-the-cat/SKILL.md",
+    "sha256": "702bc66f90e54d6b1ad1456b805956ee0034311c766fa0a1f8a695796049929b"
+  },
+  {
+    "scenario_id": 97,
+    "label": "story-design-shard-of-glass",
+    "rule": "D097",
+    "name": "story-design-shard-of-glass",
+    "path": "output/books/story-design/story-design-shard-of-glass/SKILL.md",
+    "sha256": "630809f3570358902c6ebcc7f600c5c686ffaa38b0bbab6beb9668060d87647e"
+  },
+  {
+    "scenario_id": 98,
+    "label": "story-design-theme-b-story",
+    "rule": "D098",
+    "name": "story-design-theme-b-story",
+    "path": "output/books/story-design/story-design-theme-b-story/SKILL.md",
+    "sha256": "f95bc5b6e3855362da7c32e505e1fc1f05380a432ad8309f4d2d9bed386d0021"
+  }
+]

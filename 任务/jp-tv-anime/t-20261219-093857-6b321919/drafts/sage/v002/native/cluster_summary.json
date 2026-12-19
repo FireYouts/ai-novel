@@ -1,0 +1,20 @@
+{
+  "rule_count": 5,
+  "cluster_count": 2,
+  "params": {
+    "components": 2,
+    "neighbors": 3,
+    "k": 2
+  },
+  "search": {
+    "mode": "grid-search",
+    "score": 0.7876007229089736,
+    "metrics": {
+      "score": 0.7876007229089736,
+      "silhouette": 0.3504028916358948,
+      "in_range_ratio": 1.0,
+      "size_cv": 0.2,
+      "dimension_coverage": 1.0
+    }
+  }
+}

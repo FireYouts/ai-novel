@@ -1,0 +1,15 @@
+{
+  "mode": "evolve",
+  "inputs": {
+    "inputs/prose-11.md": "4195589000d7701566c4ce304510f80880dba6e447a80d416f2a877c98c7528b",
+    "inputs/prose-11.csv": "caff7f9355f1799df85dd6312101e1fec4a244db1607c975a443b06b9665ee59"
+  },
+  "pins": {
+    "creDreams/SAGE": "103588720b7e44752abafb72c62358c0594b3a2e",
+    "geegl/directorskills": "57d2ef52de61b926bdcac13fe27d07c17bc36516",
+    "creDreams/PROSE": "0b33135d4731876c2619b898ac51557bb2f69225"
+  },
+  "model": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "script_sha256": "4195589000d7701566c4ce304510f80880dba6e447a80d416f2a877c98c7528b",
+  "complete": true
+}

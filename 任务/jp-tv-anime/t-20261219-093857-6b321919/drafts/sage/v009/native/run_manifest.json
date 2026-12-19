@@ -1,0 +1,21 @@
+{
+  "model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "scenario_count": 16,
+  "top_k": 3,
+  "group_count": 3,
+  "shot_count": 1,
+  "inputs": {
+    "screenplay": {
+      "name": "蓝票夹分段.md",
+      "sha256": "d699b404904c4852604f6fdb3a2a657393057e2c799f58c1d3461b97dd83be1e"
+    },
+    "vocabulary": {
+      "name": "vocabulary.md",
+      "sha256": "395a0855b7dca9a6c9542b8488b32497c2fdd2e43d80dea9823093b90deff3d8"
+    },
+    "scenario_set": {
+      "name": "scenarios.json",
+      "sha256": "b8aa5f3ef0d024d921daceba9dfafe81937ca268155fa11c684ade9c104420a8"
+    }
+  }
+}

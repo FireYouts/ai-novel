@@ -6,6 +6,7 @@ their decisions. No LLM/network calls, fabricated art, or automatic approvals.
 from __future__ import annotations
 
 from decimal import Decimal, ROUND_HALF_UP
+from hashlib import sha256
 from pathlib import Path
 import re
 
@@ -22,6 +23,8 @@ else:
 
 EPISODE = "drafts/剧集/EP001"
 DOCS = ("剧本.md", "视觉设定.md", "分镜.md")
+SAGE_SELECTION = "drafts/sage/selected.json"
+SAGE_ADVICE = "导演建议.md"
 FIELDS = "来源 时长 目的 景别/机位 运镜 起点 动作 终点 声音 出场设定 输入参考图"
 KINDS = {"人物": "character", "地点": "scene", "道具": "prop", "造型": "style"}
 RUBRIC = ("Format Compliance", "Shot Division Rationality", "Content Completeness", "Narrative Coherence")
@@ -36,6 +39,32 @@ def _read(root, name):
     text = path.read_text(encoding="utf-8-sig")
     tv.require(text.strip(), f"{name} 为空")
     return text
+
+
+def _sage(root, script, report):
+    """Attach only an explicitly selected recommendation. Keep it separate from the approved cuts."""
+    config = tv.READ(tv.asset(root, "workflow.snapshot.json"))["natural_direction"]["directing"]
+    if not config.get("sage"):
+        return
+    path = tv.asset(root, SAGE_SELECTION)
+    if not path.exists():
+        return
+    tv.require(path.is_file(), f"{SAGE_SELECTION} 需要文件")
+    selected = tv.READ(path)
+    tv.require(selected.get("schema") == "sage-selection/1", "不支持的 SAGE 选用版本")
+    tv.described(selected, "folder script_sha256 sha256", SAGE_SELECTION)
+    folder = selected["folder"]
+    tv.require(re.fullmatch(r'drafts/sage/[^/\\:*?"<>|\x00-\x1f]+', folder) and not folder.endswith((".", " ")),
+               "SAGE 建议只能选用 drafts/sage 下的单一版本目录")
+    tv.require(selected["script_sha256"] == sha256(script.encode("utf-8")).hexdigest(),
+               "SAGE 建议与本版工作剧本不符，请核对后重新选用")
+    name = f"{folder}/{SAGE_ADVICE}"
+    advice = _read(root, name)
+    tv.require(selected["sha256"] == sha256(advice.encode("utf-8")).hexdigest(),
+               "SAGE 导演建议已变，请核对后重新选用")
+    report["sage"] = dict(selected, advice=advice)
+    report["sources"]["sage_selection"] = dict(file=SAGE_SELECTION, signature=tv.signature(selected))
+    report["sources"]["sage"] = dict(file=name, signature=tv.signature(advice))
 
 
 def _dialogue(script):
@@ -171,6 +200,7 @@ def inspect(root, data, originals):
     if directing.enabled(root):
         report["directing"] = directing.read(root, shots)
         sources["directing"] = dict(file=directing.FILE, signature=tv.signature(report["directing"]))
+        _sage(root, script, report)
     return report
 
 
@@ -222,6 +252,8 @@ def export(root, report):
         (folder / name).write_text(text, encoding="utf-8")
     if "directing" in report:
         (folder / "导演分镜.md").write_text(directing.notes(report["directing"]), encoding="utf-8")
+    if "sage" in report:
+        (folder / SAGE_ADVICE).write_text(report["sage"]["advice"], encoding="utf-8")
     (folder / "评审提示.txt").write_text(prompt, encoding="utf-8")
     tv.WRITE(folder / "board.draft.json", draft(report, natural=tv.natural(root)))
     tv.WRITE(folder / "plan.json", report)
@@ -240,6 +272,9 @@ def registered(root, step, report):
     if "directing" in report:
         tv.require(_read(root, folder/"导演分镜.md") == directing.notes(report["directing"]),
                    "本版导演分镜与演出表不符，请重新导出")
+    if "sage" in report:
+        tv.require(_read(root, folder/SAGE_ADVICE) == report["sage"]["advice"],
+                   "本版 SAGE 导演建议与选用版本不符，请重新导出")
     copies = {doc: _read(root, folder/doc) for doc in DOCS}
     for doc, text in copies.items():
         key = "board" if doc == "分镜.md" else doc

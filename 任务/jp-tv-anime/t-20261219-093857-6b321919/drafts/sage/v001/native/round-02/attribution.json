@@ -1,0 +1,82 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "冷蓝色灯光，无尽的垂直数据柱，背景静止，镜头固定。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "瑞安与莉娜推着伊莱亚斯前行",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "特写：伊莱亚斯，平静地看着他们，眼神无波，面部无表情，背景数据柱虚化。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "莉娜伸手触发解锁，镜头轻微下摇至界面，伊莱亚斯仍静止，瑞安伸手按压界面。",
+        "shot_size": "中景",
+        "camera_angle": "略俯",
+        "camera_movement": "缓慢下摇",
+        "character": "莉娜触发解锁，瑞安按压界面",
+        "dialogue": "解锁。",
+        "dialogue_zh": "解锁。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "系统界面亮起，文字“身份确认”浮现，背景数据柱轻微闪烁，镜头保持静止。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "系统",
+        "dialogue": "身份确认。",
+        "dialogue_zh": "身份确认。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "档案库启动，数据柱开始流动，镜头缓慢推近至界面，背景数据柱动态模糊。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "系统界面启动",
+        "dialogue": "文件访问：索娅·奥卡弗",
+        "dialogue_zh": "文件访问：索娅·奥卡弗",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BTW11_1.2",
+        "reason": "镜头节奏配合角色行为与情绪变化，从平静环境切入紧张动作，制造心理张力。"
+      },
+      {
+        "rule_id": "BTW11_1.3",
+        "reason": "景别动态转换强化角色关系与情绪焦点，中景→特写→近景体现互动与情绪递进。"
+      },
+      {
+        "rule_id": "BTW11_1.5",
+        "reason": "角度动态变化引导心理与叙事走向，如镜头下摇暗示系统监控。"
+      },
+      {
+        "rule_id": "BTW11_1.6",
+        "reason": "运镜配合动作与情绪设计，如缓推强化系统启动的冲击力。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  }
+]

@@ -3,11 +3,17 @@ name: jp-tv-anime
 description: 在 ai-novel 制作日式 TV 赛璐璐动画。作者给小说和漫剧剧本即可由 Codex 设计并复核 AI 文字分镜。已有分镜、原画或选片按断点接续。负责人物三视图、场景道具、表演配音、预演、关键帧原画、H3 或程序渲染及成片复核。独立写作、改编、通用分镜或游戏剪辑走各自入口。
 ---
 
-# 日式 TV 动画 V3.16
+# 日式 TV 动画 V3.17
 
 先读[独立工作流](../../../scenarios/jp-tv-anime/workflow.json)，按当前阶段读[本机操作指南](../../../docs/日式TV动画制作.md)对应小节。有任务 ID 先读该任务的快照、brief.md、task.json 和选片。按 ID 或片名查有 intake 的任务，排除维护记录。平行任务有多个匹配才询问。V1、V2 续制保留原分镜和断点，升级另开 V3 任务，列出承接的镜头和来源。只讨论方案、风格或查看设备可直接回答。
 
-## V3.16 先做导演分镜
+## V3.17 对照剧本审读导演建议
+
+仅当快照启用 `natural_direction.directing.sage`、剧本已定且需要 Codex 设计分镜时，先读[导演系统](../../../docs/日式TV动画导演系统.md)。按[AI 文字分镜与审查](references/ai-storyboard.md)转录核对剧本，优先运行 `py -3 tools/tv_anime_sage.py infer 任务ID`。逐组对照原稿、前后场与本片的演出要求，判断哪些建议能让观众更容易看懂、哪些动作可以省。仅在采用时用 `py -3 tools/tv_anime_sage.py select 任务ID --run vNNN` 引用对应版本。选择建议不改写分镜，也不批准分镜。
+
+缺依赖、推理失败或建议不合用时，查[有限动画与镜头设计](../../../tools/vendor/tv_storyboard/anime/SKILL.md)第 1.2、5 节和[按情绪与场景选择机位](../../../tools/vendor/tv_storyboard/camera/cheat-sheets.md)，继续设计、审查与交接。已有作者分镜、工作板或原画时不自动运行 SAGE。旧任务沿用绑定快照。
+
+## V3.16 场次演出与分镜
 
 绑定快照含 `natural_direction.directing` 时，先读[导演分镜与场景定色](../../../docs/日式TV动画导演分镜.md)及[色指定](references/look.md)。先说清本场观众怎么改变看法、哪里留白、靠什么接上。先按场次画最少构图，配临时声试停顿和切点，再为每镜决定留画、单图摄影、局部表演或连续作画。剧情需要受力和接触时保留过程。技术和生成提示都服从这次判断。实际画幅复核线影、主次和场景光色。
 

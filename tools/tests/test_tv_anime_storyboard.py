@@ -1,5 +1,6 @@
 """Replay the independently drafted 蓝票夹 scene, without generating any media."""
 from contextlib import redirect_stdout
+from hashlib import sha256
 import io
 import json
 from pathlib import Path
@@ -11,7 +12,7 @@ from unittest.mock import patch
 
 from PIL import Image
 from tools import tv_anime as tv, tv_anime_plan as plan, tv_anime_director as director
-from tools import tv_anime_staging as staging
+from tools import tv_anime_directing as directing, tv_anime_staging as staging
 
 
 FIXTURE = tv.tasks.TASK_ROOT / tv.SCENE / "t-20261218-120956-7204097c"
@@ -79,6 +80,101 @@ class StoryboardTest(unittest.TestCase):
 
     def next(self):
         return director.dispatch(self.root, SimpleNamespace(action="next"))["production"]["next"]
+
+    def configure_directing(self, **options):
+        path = self.root / "workflow.snapshot.json"
+        flow = tv.READ(path)
+        flow["natural_direction"]["directing"] = dict(schema=directing.SCHEMA, **options)
+        tv.WRITE(path, flow)
+
+    def sage_fixture(self):
+        self.begin()
+        table = directing.outline(plan.inspect(self.root, "storyboard")["shots"])
+        table["look"].update(line="细线", light="侧光", simplify="略去远景文字")
+        table["scenes"][0].update(change="失物归还", omit="省略脚步", color="蓝灰")
+        for row in table["shots"]:
+            row.update(fixed=["站台"], method="hold", focus="蓝票夹", sound="站台声",
+                       cut="视线落定", beats=[[0, "停留"]])
+        tv.WRITE(self.root / directing.FILE, table)
+        self.configure_directing(sage=True)
+        folder = "drafts/sage/试读-v001"
+        (self.root / folder).mkdir(parents=True)
+        self.selection = self.root / "drafts/sage/selected.json"
+        self.advice = self.root / folder / "导演建议.md"
+        self.text = "# 供比较\n将四镜合为一镜，删去对白。\n"
+        self.advice.write_bytes(self.text.replace("\n", "\r\n").encode("utf-8-sig"))
+        script = self.episode / "剧本.md"
+        normalized = script.read_text(encoding="utf-8-sig")
+        script.write_bytes(normalized.replace("\n", "\r\n").encode("utf-8-sig"))
+        self.choice = dict(schema="sage-selection/1", folder=folder,
+                           script_sha256=sha256(normalized.encode()).hexdigest(),
+                           sha256=sha256(self.text.encode()).hexdigest())
+
+    def test_sage_advice_is_optional_and_does_not_edit_or_approve(self):
+        self.sage_fixture()
+        original = plan.inspect(self.root, "storyboard")
+        self.assertNotIn("sage", original)
+        self.configure_directing()
+        tv.WRITE(self.selection, {"schema": "ignored-in-older-snapshot"})
+        self.assertEqual(plan.inspect(self.root, "storyboard"), original)
+        self.configure_directing(sage=True)
+        tv.WRITE(self.selection, self.choice)
+        exported = plan.sheet(self.root, "storyboard")["plan"]
+        folder = (self.root / exported).parent
+        report = tv.READ(self.root / exported)
+        self.assertEqual(report["sage"], dict(self.choice, advice=self.text))
+        self.assertEqual(report["sources"]["sage"]["file"], self.choice["folder"] + "/导演建议.md")
+        self.assertEqual(report["sources"]["sage_selection"]["signature"], tv.signature(self.choice))
+        for key in ("shots", "frames", "speech", "directing"):
+            self.assertEqual(report[key], original[key])
+        self.assertEqual(tv.READ(folder / "board.draft.json"), plan.storyboard.draft(original, natural=True))
+        self.assertNotIn("将四镜合为一镜", (folder / "评审提示.txt").read_text(encoding="utf-8"))
+        advice = folder / "导演建议.md"
+        self.assertEqual(advice.read_text(encoding="utf-8"), self.text)
+        with self.assertRaisesRegex(ValueError, "审查.md"):
+            self.register("storyboard", exported)
+        for name in ("critic.json", "审查.md"):
+            shutil.copyfile(FIXTURE / "results/站台交接" / name, folder / name)
+        advice.write_text("改写副本", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "导演建议"):
+            self.register("storyboard", exported)
+        advice.write_text(self.text, encoding="utf-8")
+        self.register("storyboard", exported)
+        self.assertEqual(self.next(), "assets")
+        self.selection.unlink()
+        self.assertEqual(self.next(), "storyboard")
+
+    def test_sage_rejects_unbound_or_changed_sources(self):
+        self.sage_fixture()
+        for folder in ("drafts/sage/..", "drafts/sage/.", "drafts/sage/x/y", "drafts/sage/x\\y",
+                       "drafts/sage/v001:stream", "inputs/v001", "/drafts/sage/v001"):
+            tv.WRITE(self.selection, dict(self.choice, folder=folder))
+            with self.subTest(folder=folder), self.assertRaisesRegex(ValueError, "单一版本"):
+                plan.inspect(self.root, "storyboard")
+        tv.WRITE(self.selection, dict(self.choice, schema="unknown"))
+        with self.assertRaisesRegex(ValueError, "选用版本"):
+            plan.inspect(self.root, "storyboard")
+        tv.WRITE(self.selection, self.choice)
+        self.advice.write_text("修改后", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "导演建议已变"):
+            plan.inspect(self.root, "storyboard")
+        self.advice.write_text(self.text, encoding="utf-8")
+        with (self.episode / "剧本.md").open("a", encoding="utf-8") as script:
+            script.write("\n")
+        with self.assertRaisesRegex(ValueError, "工作剧本不符"):
+            plan.inspect(self.root, "storyboard")
+
+    def test_sage_ignores_selection_for_supplied_board(self):
+        self.configure_directing(sage=True)
+        (self.root / "drafts/sage").mkdir(parents=True)
+        tv.WRITE(self.root / "drafts/sage/selected.json", {"schema": "ignored-for-author-board"})
+        original = "inputs/镜头表.csv"
+        (self.root / original).write_text("镜号,机位\nS01,固定", encoding="utf-8")
+        plan.start(self.root, source=original, **self.packet)
+        self.register("intake", "brief.md")
+        self.register("storyboard", original)
+        self.assertEqual(self.next(), "assets")
+        self.assertFalse(self.episode.exists())
 
     def test_supplied_board_wins_and_does_not_generate(self):
         original = "inputs/镜头表.csv"

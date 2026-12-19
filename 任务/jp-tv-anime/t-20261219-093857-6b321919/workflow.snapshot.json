@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 · 接入现成导演规则和 SAGE 本地推理",
+  "description": "工作流维护与验证，非影片",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "选用上游",
+      "dependencies": [],
+      "completion": "核对公开许可、版本、现有任务边界"
+    },
+    {
+      "id": "pilot",
+      "title": "本地接入验证",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "用现成导演材料跑本机真实分镜，不改原片"
+    },
+    {
+      "id": "build",
+      "title": "新任务分镜接入",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "将导演建议交接到已有三稿、审查和制片流程"
+    },
+    {
+      "id": "verify",
+      "title": "复验交付",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "验证可重放、兼容及本地交付"
+    }
+  ]
+}

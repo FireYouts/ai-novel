@@ -1,0 +1,24 @@
+{
+  "episode_id": "BTW11",
+  "rounds": 2,
+  "generation_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "scorer_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "inputs": {
+    "screenplay": {
+      "name": "prose-11.md",
+      "sha256": "23694d764f28909515a0338877933f7a6fad6508beb4406c67273d5847c053ef"
+    },
+    "director_storyboard": {
+      "name": "prose-11.csv",
+      "sha256": "c0e6dbb8714893ded5acaae9162616da2c7675004a70d5cc4b052dc1d211a28b"
+    },
+    "vocabulary": {
+      "name": "vocabulary.md",
+      "sha256": "3a6fd7e44a27c3327f72650b3b8f6bf6510879234c00460ef36e592609f6e94b"
+    },
+    "scoring_rubric": {
+      "name": "rubric.md",
+      "sha256": "aafe5575f7a9d9aee087f55fceebe9a724e8ad6ec59b8351d0c852a239c5ec35"
+    }
+  }
+}

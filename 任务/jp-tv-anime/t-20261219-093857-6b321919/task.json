@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "t-20261219-093857-6b321919",
+  "title": "日式 TV 动画 · 接入现成导演规则和 SAGE 本地推理",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-19T09:38:57+00:00",
+  "updated_at": "2026-12-19T10:01:22+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "固定 SAGE、DirectorSkills、PROSE，核对本地模型及两份动画摄影原件。",
+      "updated_at": "2026-12-19T09:59:43+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/试跑与取舍.md",
+      "note": "原版两轮演化、向量聚类、九份推理记录。高张力试验包另存，未作为默认。",
+      "updated_at": "2026-12-19T09:59:43+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "output": "results/导演分镜表.md",
+      "note": "V3.17 剧本入口可选导演建议，三镜 218 格交接验证。未制片或改旧任务。",
+      "updated_at": "2026-12-19T09:59:43+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "drafts/verify.py",
+      "note": "安装与环境自检、九份推理记录、真实快照交接重放及 285 项测试通过，含 ComfyUI 无采样验证。",
+      "updated_at": "2026-12-19T10:01:22+00:00"
+    }
+  }
+}

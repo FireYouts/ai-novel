@@ -1,0 +1,70 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "冷蓝色灯光，无尽的垂直数据柱。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "瑞安和莉娜推着伊莱亚斯往前走。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "瑞安、莉娜、伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "特写：伊莱亚斯，平静地看着他们。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "莉娜触发解锁，伊莱亚斯一动不动，瑞安抓住他强迫按压界面。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "莉娜、瑞安、伊莱亚斯",
+        "dialogue": "解锁。",
+        "dialogue_zh": "解锁。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "系统响应：身份确认，文件访问：索娅·奥卡弗。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "系统",
+        "dialogue": "身份确认。\n文件访问：索娅·奥卡弗",
+        "dialogue_zh": "身份确认。\n文件访问：索娅·奥卡弗",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BTW11_1.1",
+        "reason": "场景中角色动作从推进到互动逐步展开，镜头从远景过渡到中景，体现空间与人物动态的递进。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  }
+]
