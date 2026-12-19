@@ -1,0 +1,192 @@
+{
+  "source": "results/S52/v002/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "655c6aca72760ed672dc91b986c77343e9ba9a459c6feebb8b53812569e0de4e"
+  },
+  "use": [
+    0,
+    40
+  ],
+  "review": "results/S52/v002/review.json",
+  "basis": "results/S52/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S52",
+    "storyboard_id": "SHOT-EP001-052",
+    "purpose": "用网口给巨鱼量一次大小。",
+    "layout": "近景，越薇斯纳左肩仰拍，网圈与鱼眼重叠。",
+    "camera": "慢放，贴网柄抬起到眼睛正中。",
+    "action": "左手拔网举高，网口朝向掠过头顶的黑鱼。鳞片过后，一只圆眼恰好塞满网圈。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·巨型黑鱼",
+      "道具·小抄网",
+      "地点·餐馆栈台",
+      "道具·潜水镜"
+    ],
+    "start": "两只线轮齐朝外，左手已松开，右手的索仍牵向湖边。 → 切至 薇斯纳左手已扣上腰间网柄，黑鱼身侧的鳞片遮住上半幅。",
+    "end": "眼珠与网沿套在一起，网兜空着，留十格看清。 → 切至 网圈正好框住一只鱼眼。",
+    "use": [
+      0,
+      40
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A thin metallic ring from the hoop. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "近景，越薇斯纳左肩仰拍，网圈与鱼眼重叠。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、潜水镜（镜框位置与反光）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、巨型黑鱼（眼与鳞片比例）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "左腰取网。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180052,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow low close shot over the blonde's left shoulder. Rise with the tiny net as her left hand draws it overhead. Dark scales pass, then a single fish eye fills the empty hoop exactly. Hold the alignment for ten frames.",
+    "sound_note": "金属网圈轻鸣，音乐拖住一个长音。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 左肩后方仰看，近处金发和额上潜镜压在画左，左手握住仍在腰扣里的小网，头顶是几片巨大的黑鳞，右边一角木檐。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2212,
+      2252
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S52.mp4",
+      "method": "分层动作预演 · 近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左手握住左腰扣里的小网，鱼腹从头顶掠过。"
+      },
+      {
+        "frame": 13,
+        "pose": "左手从腰扣拔出小抄网，肘向左侧抬高，金圈掠过鱼鳞。"
+      },
+      {
+        "frame": 22,
+        "pose": "随网柄靠到鱼头，左白手套从左下入画，空网右沿开始覆盖鱼眼。"
+      },
+      {
+        "frame": 30,
+        "pose": "金色圆眼恰好占满空网圈，短柄从左下接入。"
+      },
+      {
+        "frame": 39,
+        "pose": "保持眼、网口重合，等下一镜向红结移动。"
+      }
+    ],
+    "first": "inputs/keys/v003/S52-00c.png",
+    "guides": [
+      {
+        "frame": 13,
+        "file": "inputs/keys/v004/S52-13.png"
+      },
+      {
+        "frame": 22,
+        "file": "inputs/keys/v004/S52-22.png"
+      },
+      {
+        "frame": 30,
+        "file": "inputs/keys/v004/S52-30.png"
+      },
+      {
+        "frame": 39,
+        "file": "inputs/keys/v004/S52-30.png"
+      }
+    ],
+    "key_review": "F13 背向镜头，左肩、肘、白手套连贯，腰扣已空，左手将唯一一只铜网举过肩。F22 同手从左下方入画，以手背朝镜握住短柄，圈右沿刚擦到金眼左沿。F30 和 F39 以 S53-00 同图锁住空网套眼。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 4.241,
+    "peaks": [
+      {
+        "frame": 14,
+        "delta": 70.839
+      },
+      {
+        "frame": 30,
+        "delta": 43.756
+      },
+      {
+        "frame": 13,
+        "delta": 5.424
+      },
+      {
+        "frame": 34,
+        "delta": 3.96
+      },
+      {
+        "frame": 17,
+        "delta": 3.445
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

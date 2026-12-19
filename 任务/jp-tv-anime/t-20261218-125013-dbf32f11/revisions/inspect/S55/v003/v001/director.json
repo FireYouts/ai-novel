@@ -1,0 +1,212 @@
+{
+  "source": "results/S55/v003/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "0991d691008e123c98c3780437b26ad9bf966aacbaa12b2dd415b1b6c1bb4200"
+  },
+  "use": [
+    0,
+    42
+  ],
+  "review": "results/S55/v003/review.json",
+  "basis": "results/S55/v003/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S55",
+    "storyboard_id": "SHOT-EP001-055",
+    "purpose": "让观众看清哪一处松开，哪一阵风托住了篷布。",
+    "layout": "近景转中景，篷下左端斜侧低机位。",
+    "camera": "从右手跟摇到掀起的篷角，停在一排露出的铜环。",
+    "action": "她合指顺飞势一扯，活结沿边散开。右手松绳改抓布角，薄翼向下一扇，风兜住布底往上翻。",
+    "assets": [
+      "人物·薇斯纳",
+      "地点·餐馆栈台",
+      "道具·格篷与红绳",
+      "道具·潜水镜",
+      "道具·小抄网"
+    ],
+    "start": "身子贴平桌面，右食指伸到红绳活头后方。 → 切至 薇斯纳右食指在红绳活头后，绳结仍紧，脸几乎贴到桌面。",
+    "end": "左角在薇斯纳右手里升起，铜环从画左到画右排开。 → 切至 达妮卡立在贴近栏杆的锚刃上，右手握索，索头松垂在外，铜环已经排直。",
+    "use": [
+      0,
+      42
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Soft cord friction followed by a series of bright brass clinks. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "近景转中景，篷下左端斜侧低机位。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对格篷与红绳（格纹与左角绳位）、潜水镜（镜框位置与反光）、小抄网（网圈尺度与腰扣）。",
+        "files_by_asset": {
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "网扣回本人左腰。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180055,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low oblique view under the left corner. Her right fingers close and pull in flight. The slipknot releases along the hem. She lets go, catches the cloth corner and beats her wings down to scoop wind under it. Pan up from her hand to a row of exposed brass rings.",
+    "sound_note": "活结轻擦，乐声收细，只剩铜环一串脆响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 桌边低机位，近处白手套右食指钩在红色绳头后，结扣完整，金发侧脸压低，额上镜片闪亮。左腰网柄已扣住，斜上方一排铜环还紧贴格布。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2329,
+      2371
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S55.mp4",
+      "method": "分层动作预演 · 近景转中景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "右手勾绳，原结还留在铜环下，左腰网已扣好。"
+      },
+      {
+        "frame": 34,
+        "pose": "红绳散下，白手套合拢抓住篷角。",
+        "phase": "contact",
+        "contact": "手掌转握铜环下的折布，拇指压在其余指节上方。"
+      },
+      {
+        "frame": 41,
+        "pose": "右手提起原来抓住的格布角，翼向下扇，绳尾飞开，风兜起篷面，布沿五枚空铜环从左到右排开。"
+      }
+    ],
+    "first": "inputs/keys/v003/S55-00.png",
+    "guides": [
+      {
+        "frame": 34,
+        "file": "inputs/keys/v003/S55-34.png"
+      },
+      {
+        "frame": 41,
+        "file": "inputs/keys/v004/S55-41.png"
+      }
+    ],
+    "key_review": "从右肩沿绿袖和白护臂到画左上方右手，四指横扣，拇指从画右压在食指上。白手套抓住布褶，绳尾向外松落，翼向下，翻起边沿有一排五枚空铜环，可接下镜穿锚索。",
+    "correction": {
+      "parent": "v002",
+      "reason": "右手扯开活结再握布角，抬高手臂、压翼展篷。五个姿势依次对准铜环声，保留五个空环，蓝索到下一镜再穿过。",
+      "windows": [
+        {
+          "range": [
+            11,
+            42
+          ],
+          "cells": [
+            [
+              "inputs/keys/v005/S55-14.png",
+              5
+            ],
+            [
+              "inputs/keys/v005/S55-19.png",
+              5
+            ],
+            [
+              "inputs/keys/v005/S55-24.png",
+              6
+            ],
+            [
+              "inputs/keys/v005/S55-30.png",
+              5
+            ],
+            [
+              "inputs/keys/v004/S55-41.png",
+              10
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 2.853,
+    "peaks": [
+      {
+        "frame": 16,
+        "delta": 31.515
+      },
+      {
+        "frame": 21,
+        "delta": 25.88
+      },
+      {
+        "frame": 11,
+        "delta": 23.755
+      },
+      {
+        "frame": 32,
+        "delta": 16.568
+      },
+      {
+        "frame": 27,
+        "delta": 11.288
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

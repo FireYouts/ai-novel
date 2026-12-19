@@ -1,0 +1,116 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S57",
+    "storyboard_id": "SHOT-EP001-057",
+    "purpose": "把黑鱼全部的分量压到一个客人的鼻尖上。",
+    "layout": "从桌侧看客人侧脸的中近景，鼻尖高度平拍。",
+    "camera": "固定，让篷布自己冲进画面。",
+    "action": "鱼落进布兜，边缘先一紧，布肚带着重量砸低。客人闭眼，格纹被拉长，兜底在鼻尖上方一寸猛停。",
+    "assets": [
+      "人物·餐馆客人",
+      "道具·格篷与红绳",
+      "人物·巨型黑鱼",
+      "地点·餐馆栈台"
+    ],
+    "start": "铜环沿索聚拢，布肚敞在黑鱼下方。 → 切至 前排客人仰头，鼻尖正上方格布鼓起，篷外能看见黑鱼下落的尾端。",
+    "end": "鼻尖和红格之间留一道透亮的窄缝，停八格。 → 切至 达妮卡一脚在锚上，右手握紧受力的索，布兜压在客人鼻尖上方。薇斯纳提住另一角。",
+    "use": [
+      0,
+      46
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A muffled canvas impact, rope snaps taut, then silence. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "从桌侧看客人侧脸的中近景，鼻尖高度平拍。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对格篷与红绳（格纹与左角绳位）。",
+        "files_by_asset": {
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/bit-diners.png",
+        "use": "核对餐馆客人（鼻尖高度和表情）、巨型黑鱼（布边尾端）。",
+        "files_by_asset": {
+          "人物·餐馆客人": "inputs/art/v002/bit-diners.png",
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180057,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked profile of a diner at nose height. The fish lands in the sling. The rim tightens before the checked cloth stretches down under the weight. Eyes squeeze shut. The lowest fold stops a finger's width above the nose. Hold the bright gap for eight frames.",
+    "sound_note": "布面一声闷扑，收住时绳索绷响，留白。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 鼻尖高度正侧，临湖一名客人抬着脸，鼻尖位于画面中央，头顶敞开的格布兜还高悬着，黑尾露在布边之上。左侧夕阳从栏外照进来。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2411,
+      2457
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S57.mp4",
+      "method": "分层动作预演 · 从桌侧看客人侧脸的中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "顾客抬起头，红格布兜下方仍有一段空隙。"
+      },
+      {
+        "frame": 38,
+        "pose": "眼睛闭紧，兜底下沉，悬在鼻尖上方。"
+      }
+    ],
+    "first": "inputs/keys/v003/S57-00b.png",
+    "guides": [
+      {
+        "frame": 38,
+        "file": "inputs/keys/v003/S57-38d.png"
+      }
+    ],
+    "key_review": "同一位棕发食客先睁眼后闭眼。按鼻尖、流苏和中间的亮缝判断急停位置。留出空隙，避免把笑点画成被布兜撞脸。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked profile of a diner at nose height. The fish lands in the sling. The rim tightens before the checked cloth stretches down under the weight. Eyes squeeze shut. The lowest fold stops a finger's width above the nose. Hold the bright gap for eight frames.\noverall_soundscape: A muffled canvas impact, rope snaps taut, then silence. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bit-diners.png": "50c691765a324450df8b5f8caf921c5f2c0f5dff632be64bccf229552bea1a8b",
+    "inputs/art/v002/prop-creatures.png": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/keys/v003/S57-00b.png": "6f61b89589e7bdeed48938699f7b3ebc5785b745d9a09c1fffbb39cfec5b326c",
+    "inputs/keys/v003/S57-38d.png": "45e0bdda185f45aad9d0df2be19a49d4fc76cb0676bcf99b3818eaaae85a29c8"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "S57",
+  "storyboard_id": "SHOT-EP001-057",
+  "purpose": "把黑鱼全部的分量压到一个客人的鼻尖上。",
+  "layout": "从桌侧看客人侧脸的中近景，鼻尖高度平拍。",
+  "camera": "固定，让篷布自己冲进画面。",
+  "action": "鱼落进布兜，边缘先一紧，布肚带着重量砸低。客人闭眼，格纹被拉长，兜底在鼻尖上方一寸猛停。",
+  "assets": [
+    "人物·餐馆客人",
+    "道具·格篷与红绳",
+    "人物·巨型黑鱼",
+    "地点·餐馆栈台"
+  ],
+  "start": "铜环沿索聚拢，布肚敞在黑鱼下方。 → 切至 前排客人仰头，鼻尖正上方格布鼓起，篷外能看见黑鱼下落的尾端。",
+  "end": "鼻尖和红格之间留一道透亮的窄缝，停八格。 → 切至 达妮卡一脚在锚上，右手握紧受力的索，布兜压在客人鼻尖上方。薇斯纳提住另一角。",
+  "use": [
+    0,
+    46
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "A muffled canvas impact, rope snaps taut, then silence. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "从桌侧看客人侧脸的中近景，鼻尖高度平拍。",
+      "file": "inputs/art/v002/bg-restaurant-clear.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "核对格篷与红绳（格纹与左角绳位）。",
+      "files_by_asset": {
+        "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/bit-diners.png",
+      "use": "核对餐馆客人（鼻尖高度和表情）、巨型黑鱼（布边尾端）。",
+      "files_by_asset": {
+        "人物·餐馆客人": "inputs/art/v002/bit-diners.png",
+        "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "use": "核对餐馆栈台（临水木构与空间朝向）。",
+      "files_by_asset": {
+        "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+      }
+    },
+    "continuity": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180057,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked profile of a diner at nose height. The fish lands in the sling. The rim tightens before the checked cloth stretches down under the weight. Eyes squeeze shut. The lowest fold stops a finger's width above the nose. Hold the bright gap for eight frames.",
+  "sound_note": "布面一声闷扑，收住时绳索绷响，留白。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 鼻尖高度正侧，临湖一名客人抬着脸，鼻尖位于画面中央，头顶敞开的格布兜还高悬着，黑尾露在布边之上。左侧夕阳从栏外照进来。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    2411,
+    2457
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S57.mp4",
+    "method": "分层动作预演 · 从桌侧看客人侧脸的中近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "顾客抬起头，红格布兜下方仍有一段空隙。"
+    },
+    {
+      "frame": 38,
+      "pose": "眼睛闭紧，兜底下沉，悬在鼻尖上方。"
+    }
+  ],
+  "first": "inputs/keys/v003/S57-00b.png",
+  "guides": [
+    {
+      "frame": 38,
+      "file": "inputs/keys/v003/S57-38d.png"
+    }
+  ],
+  "key_review": "同一位棕发食客先睁眼后闭眼。按鼻尖、流苏和中间的亮缝判断急停位置。留出空隙，避免把笑点画成被布兜撞脸。"
+}

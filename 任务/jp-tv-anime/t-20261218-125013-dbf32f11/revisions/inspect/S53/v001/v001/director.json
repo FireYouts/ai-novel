@@ -1,0 +1,178 @@
+{
+  "source": "results/S53/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "1ece3158296426827014830d2d07c78bb5a5e341266ae05cf0c2a575c299eb39"
+  },
+  "use": [
+    0,
+    37
+  ],
+  "review": "results/S53/v001/review.json",
+  "basis": "results/S53/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S53",
+    "storyboard_id": "SHOT-EP001-053",
+    "purpose": "把午间的恶作剧换成救人的办法。",
+    "layout": "主观近景，顺薇斯纳视线由高向低。",
+    "camera": "开镜就跟网圈向右下摇，焦点从黑鱼切到篷角。",
+    "action": "前十二格网圈滑离鱼眼，框住最左一绺白流苏。第十三至十八格看清上方的红绳活结。第十九格鱼腹影压住结，恢复原速，画右达妮卡侧脸露出，张嘴喊。",
+    "assets": [
+      "人物·巨型黑鱼",
+      "道具·小抄网",
+      "地点·餐馆栈台",
+      "道具·格篷与红绳",
+      "人物·达妮卡",
+      "道具·潜水镜"
+    ],
+    "start": "眼珠与网沿套在一起，网兜空着，留十格看清。 → 切至 网圈正好框住一只鱼眼。",
+    "end": "白流苏在左三分线，网圈往下撤，红绳露出来。右缘木栏旁露出达妮卡戴着额镜的侧脸。 → 切至 薇斯纳从篷角外俯冲，左手的小网降到腰边，右手空着。",
+    "use": [
+      0,
+      37
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Short rush of displaced air. Leave clean space for the separate call. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "主观近景，顺薇斯纳视线由高向低。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、格篷与红绳（左端白流苏与红绳）、潜水镜（镜框位置与反光）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-creatures.png",
+        "use": "核对巨型黑鱼（眼球与腹影）、达妮卡（画右侧脸）。",
+        "files_by_asset": {
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180053,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Blonde's viewpoint. Tilt down right with the hoop from the eye to the leftmost white tassel over twelve frames. Rack focus to the red slipknot for six frames. On frame nineteen the fish shadow crosses the knot and normal speed resumes. A teal-haired profile at the right edge calls out.",
+    "sound_note": "第十九格起音，达妮卡：扯红的！第三十六格收音，留一格再切。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。70mm 仰视，小网圈贴在巨大的圆眼外一圈，细网线映在亮黑眼球上，右下角红白格边缘虚焦，网柄斜出左下。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2252,
+      2289
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S53.mp4",
+      "method": "分层动作预演 · 主观近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "网圈恰好套着一只鱼眼，斜网线横在眼球前。"
+      },
+      {
+        "frame": 15,
+        "pose": "网圈对准白流苏，红绳的活扣清楚露在铜环下。"
+      },
+      {
+        "frame": 29,
+        "pose": "鳞影掠过，达妮卡从右侧朝红结喊。"
+      }
+    ],
+    "first": "inputs/keys/v003/S53-00.png",
+    "guides": [
+      {
+        "frame": 15,
+        "file": "inputs/keys/v003/S53-15.png"
+      },
+      {
+        "frame": 29,
+        "file": "inputs/keys/v003/S53-29.png"
+      }
+    ],
+    "key_review": "黄铜网圈从鱼眼移到红结，始终由左下接入，F15 能看清活结，F29 侧脸在右朝结喊。前后两镜都由薇斯纳左手操网。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 5.291,
+    "peaks": [
+      {
+        "frame": 13,
+        "delta": 68.517
+      },
+      {
+        "frame": 29,
+        "delta": 66.323
+      },
+      {
+        "frame": 30,
+        "delta": 9.859
+      },
+      {
+        "frame": 26,
+        "delta": 4.957
+      },
+      {
+        "frame": 34,
+        "delta": 4.247
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

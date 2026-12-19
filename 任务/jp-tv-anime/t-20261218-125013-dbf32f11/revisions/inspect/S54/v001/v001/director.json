@@ -1,0 +1,160 @@
+{
+  "source": "results/S54/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "e3c86394983abda9e1c84e48f9c09575c762b7ab4e9579a86aa4a089e12a5a5f"
+  },
+  "use": [
+    0,
+    40
+  ],
+  "review": "results/S54/v001/review.json",
+  "basis": "results/S54/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S54",
+    "storyboard_id": "SHOT-EP001-054",
+    "purpose": "让薇斯纳一面顶嘴一面清出扯绳的手。",
+    "layout": "中景，桌沿高度迎着她斜拍。",
+    "camera": "沿桌面后退，退到红绳垂下的位置。",
+    "action": "她左手把网柄按回左腰扣，收窄双翼掠进篷下，右肩前送，白手套对准红绳。",
+    "assets": [
+      "人物·薇斯纳",
+      "地点·餐馆栈台",
+      "人物·餐馆客人",
+      "道具·小抄网",
+      "道具·潜水镜",
+      "道具·格篷与红绳"
+    ],
+    "start": "白流苏在左三分线，网圈往下撤，红绳露出来。右缘木栏旁露出达妮卡戴着额镜的侧脸。 → 切至 薇斯纳从篷角外俯冲，左手的小网降到腰边，右手空着。",
+    "end": "身子贴平桌面，右食指伸到红绳活头后方。 → 切至 薇斯纳右食指在红绳活头后，绳结仍紧，脸几乎贴到桌面。",
+    "use": [
+      0,
+      40
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Fast air under the awning and a small clip closing. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "中景，桌沿高度迎着她斜拍。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、潜水镜（镜框位置与反光）、格篷与红绳（格纹与左角绳位）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、餐馆客人（头肩位置与反应）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·餐馆客人": "inputs/art/v002/bit-diners.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "网扣回本人左腰。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180054,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Retreat diagonally at table height toward the red cord. The blonde calls back in one breath while her left hand snaps the net back onto her left hip. Wings tucked, right shoulder leading, she skims under the awning and reaches a white right index finger behind the loose end.",
+    "sound_note": "第三格起音，薇斯纳：我能不认识吗！俯冲中一口喊完，第三十八格末字落在伸手那拍。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 贴桌斜仰，画左上金发薇斯纳俯冲，潜镜在额，左手网柄对着左腰扣，右手敞开。左前虚焦一根下垂红绳，红白篷下客人坐在桌面两侧，中间留出空道。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2289,
+      2329
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S54.mp4",
+      "method": "分层动作预演 · 中景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左手把网按回腰侧，张开的右掌向前抢红绳。"
+      }
+    ],
+    "first": "inputs/keys/v003/S54-00b.png",
+    "key_review": "前伸的白手套是薇斯纳本人右手，掌心向镜，拇指在画右，小指在画左，指缝分明。另一侧左手仍在腰扣位置，网和红绳未串手。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.42,
+    "peaks": [
+      {
+        "frame": 34,
+        "delta": 5.969
+      },
+      {
+        "frame": 38,
+        "delta": 5.456
+      },
+      {
+        "frame": 17,
+        "delta": 4.493
+      },
+      {
+        "frame": 36,
+        "delta": 4.303
+      },
+      {
+        "frame": 39,
+        "delta": 3.875
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

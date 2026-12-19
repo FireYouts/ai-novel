@@ -1,0 +1,108 @@
+{
+  "id": "S55",
+  "storyboard_id": "SHOT-EP001-055",
+  "purpose": "让观众看清哪一处松开，哪一阵风托住了篷布。",
+  "layout": "近景转中景，篷下左端斜侧低机位。",
+  "camera": "从右手跟摇到掀起的篷角，停在一排露出的铜环。",
+  "action": "她合指顺飞势一扯，活结沿边散开。右手松绳改抓布角，薄翼向下一扇，风兜住布底往上翻。",
+  "assets": [
+    "人物·薇斯纳",
+    "地点·餐馆栈台",
+    "道具·格篷与红绳",
+    "道具·潜水镜",
+    "道具·小抄网"
+  ],
+  "start": "身子贴平桌面，右食指伸到红绳活头后方。 → 切至 薇斯纳右食指在红绳活头后，绳结仍紧，脸几乎贴到桌面。",
+  "end": "左角在薇斯纳右手里升起，铜环从画左到画右排开。 → 切至 达妮卡立在贴近栏杆的锚刃上，右手握索，索头松垂在外，铜环已经排直。",
+  "use": [
+    0,
+    42
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Soft cord friction followed by a series of bright brass clinks. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "近景转中景，篷下左端斜侧低机位。",
+      "file": "inputs/art/v002/bg-restaurant-clear.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-rigging.png",
+      "use": "核对格篷与红绳（格纹与左角绳位）、潜水镜（镜框位置与反光）、小抄网（网圈尺度与腰扣）。",
+      "files_by_asset": {
+        "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+        "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+        "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-restaurant-clear.png",
+      "use": "核对餐馆栈台（临水木构与空间朝向）。",
+      "files_by_asset": {
+        "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-dive3.png",
+      "use": "潜镜留在额头，发色透过镜片。"
+    },
+    "continuity": {
+      "file": "inputs/art/v002/lead-net.png",
+      "use": "网扣回本人左腰。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180055,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low oblique view under the left corner. Her right fingers close and pull in flight. The slipknot releases along the hem. She lets go, catches the cloth corner and beats her wings down to scoop wind under it. Pan up from her hand to a row of exposed brass rings.",
+  "sound_note": "活结轻擦，乐声收细，只剩铜环一串脆响。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 桌边低机位，近处白手套右食指钩在红色绳头后，结扣完整，金发侧脸压低，额上镜片闪亮。左腰网柄已扣住，斜上方一排铜环还紧贴格布。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    2329,
+    2371
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S55.mp4",
+    "method": "分层动作预演 · 近景转中景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "右手勾绳，原结还留在铜环下，左腰网已扣好。"
+    },
+    {
+      "frame": 34,
+      "pose": "红绳散下，白手套合拢抓住篷角。",
+      "phase": "contact",
+      "contact": "手掌转握铜环下的折布，拇指压在其余指节上方。"
+    },
+    {
+      "frame": 41,
+      "pose": "右手提起原来抓住的格布角，翼向下扇，绳尾飞开，风兜起篷面，布沿五枚空铜环从左到右排开。"
+    }
+  ],
+  "first": "inputs/keys/v003/S55-00.png",
+  "guides": [
+    {
+      "frame": 34,
+      "file": "inputs/keys/v003/S55-34.png"
+    },
+    {
+      "frame": 41,
+      "file": "inputs/keys/v004/S55-41.png"
+    }
+  ],
+  "key_review": "从右肩沿绿袖和白护臂到画左上方右手，四指横扣，拇指从画右压在食指上。白手套抓住布褶，绳尾向外松落，翼向下，翻起边沿有一排五枚空铜环，可接下镜穿锚索。"
+}

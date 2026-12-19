@@ -1,0 +1,115 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S52",
+    "storyboard_id": "SHOT-EP001-052",
+    "purpose": "用网口给巨鱼量一次大小。",
+    "layout": "近景，越薇斯纳左肩仰拍，网圈与鱼眼重叠。",
+    "camera": "慢放，贴网柄抬起到眼睛正中。",
+    "action": "左手拔网举高，网口朝向掠过头顶的黑鱼。鳞片过后，一只圆眼恰好塞满网圈。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·巨型黑鱼",
+      "道具·小抄网",
+      "地点·餐馆栈台",
+      "道具·潜水镜"
+    ],
+    "start": "两只线轮齐朝外，左手已松开，右手的索仍牵向湖边。 → 切至 薇斯纳左手已扣上腰间网柄，黑鱼身侧的鳞片遮住上半幅。",
+    "end": "眼珠与网沿套在一起，网兜空着，留十格看清。 → 切至 网圈正好框住一只鱼眼。",
+    "use": [
+      0,
+      40
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A thin metallic ring from the hoop. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "近景，越薇斯纳左肩仰拍，网圈与鱼眼重叠。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对小抄网（网圈尺度与腰扣）、潜水镜（镜框位置与反光）。",
+        "files_by_asset": {
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、巨型黑鱼（眼与鳞片比例）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      },
+      "continuity": {
+        "file": "inputs/art/v002/lead-net.png",
+        "use": "左腰取网。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180052,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow low close shot over the blonde's left shoulder. Rise with the tiny net as her left hand draws it overhead. Dark scales pass, then a single fish eye fills the empty hoop exactly. Hold the alignment for ten frames.",
+    "sound_note": "金属网圈轻鸣，音乐拖住一个长音。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 左肩后方仰看，近处金发和额上潜镜压在画左，左手握住仍在腰扣里的小网，头顶是几片巨大的黑鳞，右边一角木檐。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2212,
+      2252
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S52.mp4",
+      "method": "分层动作预演 · 近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左手握住左腰扣里的小网，鱼腹从头顶掠过。"
+      }
+    ],
+    "first": "inputs/keys/v003/S52-00c.png",
+    "key_review": "从背面能沿薇斯纳左肩、肘、白手套一直看到网柄和腰扣。返修后起幅仍扣在腰间，红腰饰在另一边。鱼鳞贴头顶，网圈在裁幅内。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow low close shot over the blonde's left shoulder. Rise with the tiny net as her left hand draws it overhead. Dark scales pass, then a single fish eye fills the empty hoop exactly. Hold the alignment for ten frames.\noverall_soundscape: A thin metallic ring from the hoop. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-creatures.png": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S52-00c.png": "8717c0eeb23137665e94a45ea1062f38868ec38dcd8b0eafd799c60ceaae69c1"
+  }
+}

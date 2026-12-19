@@ -1,0 +1,46 @@
+{
+  "sid": "S52",
+  "parent": "v001",
+  "change": "补上首拍没有的左手拔网，随抬网靠近鱼头。最后十格用相邻 S53 起姿固定鱼眼与网圈的大小关系。",
+  "keep": "保留原 F0 腰扣、绿袖白手套、金发与背向关系，网始终在左手，格篷在画面右下。",
+  "shots": [
+    {
+      "id": "S52",
+      "keys_ok": true,
+      "key_review": "F13 背向镜头，左肩、肘、白手套连贯，腰扣已空，左手将唯一一只铜网举过肩。F22 同手从左下方入画，以手背朝镜握住短柄，圈右沿刚擦到金眼左沿。F30 和 F39 以 S53-00 同图锁住空网套眼。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "左手握住左腰扣里的小网，鱼腹从头顶掠过。",
+          "file": "inputs/keys/v003/S52-00c.png",
+          "sha256": "8717c0eeb23137665e94a45ea1062f38868ec38dcd8b0eafd799c60ceaae69c1"
+        },
+        {
+          "frame": 13,
+          "pose": "左手从腰扣拔出小抄网，肘向左侧抬高，金圈掠过鱼鳞。",
+          "file": "inputs/keys/v004/S52-13.png",
+          "sha256": "d2af65950964c73009525ac621479b2f30e0a0b358ead5db5231972ab334239f"
+        },
+        {
+          "frame": 22,
+          "pose": "随网柄靠到鱼头，左白手套从左下入画，空网右沿开始覆盖鱼眼。",
+          "file": "inputs/keys/v004/S52-22.png",
+          "sha256": "501de6f338d1b9f8d3a4b458b6a1a6cf01e2a0e1aaeda22f81969a00446c042c"
+        },
+        {
+          "frame": 30,
+          "pose": "金色圆眼恰好占满空网圈，短柄从左下接入。",
+          "file": "inputs/keys/v004/S52-30.png",
+          "sha256": "d94ad53819e00f35af419d3aab3ea0672e5ae96cfb4d05ecb9a0c64d2ca48f55"
+        },
+        {
+          "frame": 39,
+          "pose": "保持眼、网口重合，等下一镜向红结移动。",
+          "file": "inputs/keys/v004/S52-30.png",
+          "sha256": "d94ad53819e00f35af419d3aab3ea0672e5ae96cfb4d05ecb9a0c64d2ca48f55"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "39cb67bb5410c00e5c1a4ad05c7208dfe4ae0580bd1417c339baf712c3bc744d"
+}
