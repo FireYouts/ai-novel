@@ -2,8 +2,8 @@
   "schema_version": 1,
   "version": 3,
   "id": "jp-tv-anime",
-  "title": "日式 AI 动画 V3.17 · SAGE 导演建议与有限动画分镜",
-  "description": "从定稿剧本出发，参考 SAGE 导演建议，按场次设计并审查文字分镜。已有分镜直接沿用。接续三视图、场景道具、配音试演、预演、原画、试拍、逐镜制作和成片交付。",
+  "title": "日式 AI 动画 V3.18 · Codex 导演选用与有限动画分镜",
+  "description": "从定稿剧本出发，由 Codex 对照有出处的 SAGE 规则，按场次设计并审查文字分镜。已有分镜直接沿用。接续三视图、场景道具、配音试演、预演、原画、试拍、逐镜制作和成片交付。",
   "work_binding": "optional",
   "finish_geometry": true,
   "review_output": "compact",
@@ -14,7 +14,7 @@
       "schema":"tv-directing/1","guide":"docs/日式TV动画导演分镜.md","file":"drafts/directing.json","tool":"tools/tv_anime_directing.py",
       "sage":{
         "schema":"sage-selection/1","guide":"docs/日式TV动画导演系统.md","tool":"tools/tv_anime_sage.py",
-        "entry":"script","file":"drafts/sage/selected.json","optional":true
+        "entry":"script","director":"codex","file":"drafts/sage/selected.json","optional":true
       }
     }
   },
@@ -39,7 +39,7 @@
   },
   "steps": [
     {"id":"intake","title":"第 0 步 · 接收原稿","dependencies":[],"completion":"原样保留小说、漫剧剧本及可用的分镜和参考，登记版本、规格、范围。已有分镜或原画优先接续。"},
-    {"id":"storyboard","title":"场次演出、文字分镜与切点复核 · 已有分镜直接沿用","dependencies":["intake"],"completion":"已有分镜直接登记原件，转录时补演出依据。剧本入口由 Codex 对照原稿逐组审读可用的 SAGE 建议，自主取舍。排出观众认知变化、省略和场景光色，按原版 Drama Skills 设计分镜。逐镜决定注意点、稳定部分、必要变化、声音和切点，比较留画、单图摄影、局部表演与连续作画。导演分镜表随三稿、时码、入画素材和四维及连戏审查登记。"},
+    {"id":"storyboard","title":"场次演出、文字分镜与切点复核 · 已有分镜直接沿用","dependencies":["intake"],"completion":"已有分镜直接登记原件，转录时补演出依据。剧本入口由 Codex 逐组核实原文和规则边界，自行排镜与复核，自主取舍。排出观众认知变化、省略和场景光色，按原版 Drama Skills 设计分镜。逐镜决定注意点、稳定部分、必要变化、声音和切点，比较留画、单图摄影、局部表演与连续作画。导演分镜表随三稿、时码、入画素材和四维及连戏审查登记。"},
     {"id":"assets","title":"第 1 步 · 人物三视图、关键场景与关键素材制作","dependencies":["storyboard"],"completion":"按选定分镜实际制作或沿用选定的人物正侧背三视图、关键场景、关键道具和必要的服装、状态、特效图。核对比例、方向、颜色和镜号用途，登记选用图并导出素材审阅页。无需先做动态预演或技术工作板。"},
     {"id":"acting","title":"配音试演、视线与转面计划","dependencies":["assets"],"completion":"按原分镜转录制作所需的镜号、时码与素材引用，保留原有对白、镜序与构图。角色对白默认本机 VoxCPM2 原声续读。有人物表演时，按实听声音标情绪与停顿，记录视线目标、眼睑遮挡和转面中间姿势。仅登记适用项目，无相关表演时写明不适用。"},
     {"id":"animatic","title":"按选定分镜进行动态预演","dependencies":["acting"],"completion":"复看带时码的整段动态分镜，检查节奏、停顿、动作与临时声音。在同一空间预排支点、受力、遮挡和机位，按需用三维预演。记录取舍。 高风险镜检查受力起止和回稳，必要时用定长骨架和固定机位对照。"},
@@ -51,7 +51,7 @@
     {"id":"delivery","title":"整片审看、验片和复盘","dependencies":["finish"],"completion":"静音、只听、合看复审通过，完整解码并核验版本。按适用范围对照流畅性、物理可信度、运镜与人体结构，保存交付记录、未决限制和后续修订入口。 仅限经原速连续复审的正式版，校对交付记录。"}
   ],
   "run_notes": [
-    "V3.17 仅对需要设计分镜的剧本入口，按 docs/日式TV动画导演系统.md 在转录后优先运行 SAGE infer。审读后有采用才用 select 引用该版建议。缺依赖或结果不可用时查随附的 anime 第 1.2、5 节与 camera/cheat-sheets.md，继续设计和审稿。建议不改写或批准正式分镜。作者供稿分镜和旧任务保持原流程。",
+    "V3.18 在剧本入口按 docs/日式TV动画导演系统.md 由 Codex 查 library 规则，独立设计和核对分镜，按实际取舍 record 和 select。旧本地 infer 仅供显式比较。缺依赖或结果不可用时查随附的 anime 第 1.2、5 节与 camera/cheat-sheets.md，继续设计和审稿。建议不改写或批准正式分镜。作者供稿分镜和旧任务保持原流程。",
     "V3.16 先按 docs/日式TV动画导演分镜.md 排信息、情绪、声音和省略。先试最少画面，动作过程承担剧情时才展开。锁定场景色调、线影、主次和固定区，按实际构图比样。由 Codex 编写和校验导演分镜表，旧任务沿用各自快照。",
     "V3.15 依据 docs/日式TV动画自然演出.md，先让人体、动作、运镜和接点成立，后做精修。工作板按镜选择演出幅度、制作方法与代表试拍。逐格诊断保留，原速连续声画复看不足时仅可待审或试剪。旧片沿用原快照。",
     "V3.15 第 0 步接稿。已有分镜不重排。只有小说与漫剧剧本就由 Codex 按 ai-storyboard.md 调用随附原技能设计分镜并复核。只委托分镜交付文字稿。第 1 步交付实际选用图和素材审阅页。整片委托在同一任务继续，作者无需写 JSON。旧任务沿用原快照。",

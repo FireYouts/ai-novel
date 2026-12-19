@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导演工作台 · 规则与镜头证据</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:24px;color:#172832;background:#f5f5ef;font:16px/1.72 'Microsoft Yahei',sans-serif;overflow-wrap:anywhere}
+header{background:#123737;color:#f9f5e9;padding:26px 30px;border-radius:16px}h1{margin:.2em 0;font:600 clamp(22px,4vw,34px)/1.3 serif}header small{color:#fed59a;letter-spacing:2px}a{color:#08645d;text-underline-offset:3px}header a{color:white}
+nav,section,.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}nav{margin:18px 0}section{margin:10px auto}
+input,select,button{font:inherit;max-width:100%;padding:7px 12px;background:white;border:1px solid #b9c8c1;border-radius:7px;color:#234143;cursor:pointer}input{flex:1;min-width:min(200px,100%)}button[aria-pressed=true],button:hover{background:#175b54;color:white}
+article{background:#fff;border:1px solid #dbe2dd;padding:19px 23px;border-radius:12px;margin:12px 0}
+h2,h3,p{margin:4px 0 10px}h2{font-size:21px}h3{font-size:18px}small,.hint,summary{color:#516865;font-size:14px}
+mark{background:#deefe6;color:#115953;padding:2px 9px;border-radius:6px;font-size:14px}em{color:#944620;font-style:normal}
+summary{cursor:pointer}summary:hover{text-decoration:underline}b{color:#175b54}aside{border-left:3px solid #e7ad62;padding:4px 14px;background:#fbf5eb;margin:8px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair article{margin:0}.shot{padding:10px 0;border-top:1px solid #d9e4df}.shot small{display:block}.changed{background:#fff5e6;padding:7px}
+footer{margin-top:25px;color:#596c66;font-size:14px}video{width:100%;background:#101c26;border-radius:9px} @media(max-width:720px){.pair{grid-template-columns:1fr}body{padding:12px}header,article{padding:15px}}
+</style>
+<header><small>日式 TV 动画　 /　导演试验 01</small><h1>从剧本到镜头，依据在哪？</h1><div id="stats"></div></header>
+<nav id="tabs"><button>查规则</button><button>看十轮变化</button><button>《钓一条就走》</button></nav>
+<section id="tools"></section><div id="help" class="hint"></div><main id="list"></main>
+<footer>PROSE Authors · <a href="https://github.com/creDreams/PROSE">PROSE</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　原始剧本与分镜经整理。本站为项目内归纳和重排。<a href="导演试验.md">试验说明</a>　<a href="../drafts/rounds/rubric.md">评判依据和 4B 对照</a>　<a href="library/scenarios/scenario_index.md">情景包</a></footer>
+<script>
+const [R,E,J,D,G,L]=/*CONTENT*/[];
+const $=k=>document.getElementById(k),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const base='../../t-20261219-100407-e1bdabae/inputs/prose/', link=(f,s)=>'<a href="'+esc(f)+'">'+esc(s)+'</a>';
+const sel=(id,title,opts)=>'<select id="'+id+'" aria-label="'+title+'">'+[title,...opts].map((s,i)=>'<option value="'+(i?esc(s):'')+'">'+esc(s)+'</option>').join('')+'</select>';
+const apps=R.filter(r=>r.cycles).length;
+$('stats').innerText=E.episodes.length+' 集　·　'+R.length+' 条　·　其中 '+apps+' 条来自三集十轮试拆　·　其余只作候选';
+function card(r){
+ let b=base+r.episode+'/';
+ return '<article id="'+r.id+'"><div class="row"><mark>'+r.id+'</mark><small>'+r.dimension_name+'　/　'+esc(r.pack)+'　/　'+(r.cycles?'三集迭代':'初提复核，待试拆')+'</small></div><h2>'+esc(r.condition)+'</h2><p>'+esc(r.practice)+'</p><p><em>适用边界　</em>'+esc(r.exclude)+'</p><aside>'+esc(r.evidence)+'</aside><small>'+link(b+'script.md','剧本 '+r.script+' 行')+' · '+link(b+'reference.csv','导演镜 '+r.director)+'　'+(r.cycles?link('../drafts/rounds/sources.md','十轮改动依据'):link('../drafts/evidence/'+r.episode+'.tsv','逐条底稿'))+'</small></article>'
+}
+function index(){
+ $('tools').innerHTML='<input id="q" aria-label="检索原证据或做法" placeholder="搜索手、接触、迟疑、镜号或规则 ID">'+sel('ep','全部剧集',E.episodes.map(e=>e.episode))+sel('dim','五个维度',D)+sel('pack','全部情景',L.concat(R.some(r=>r.pack==='去重前原条目')?['去重前原条目']:[]))+sel('status','全部阶段',['三集迭代','初提复核'])+'<button onclick="index()">清除</button>';
+ $('tools').oninput=filter;filter()
+}
+function filter(){
+ let k=$('q').value.trim().toLowerCase().split(/\s+/),z=$('status').selectedIndex,ep=$('ep').value;
+ const rows=R.filter(r=>(!ep||r.episode===ep)&&(!$('dim').value||r.dimension_name===$('dim').value)&&(!$('pack').value||r.pack===$('pack').value)&&(!z||Boolean(r.cycles)===(z===1))&&k.every(t=>Object.values(r).join(' ').toLowerCase().includes(t)));
+ let v=E.episodes.find(o=>o.episode===ep);
+ $('help').innerText='找到 '+rows.length+' 条。'+(v?'全集 '+v.rows+' 个导演镜号中，引用 '+v.referenced+' 个。':'情景包按语义分组，具体是否适用要看原文。')+' 点击原行或镜号可打开底本。';
+ $('list').innerHTML=E.exceptions.filter(r=>!ep||ep===r.episode).map(r=>'<aside><b>排除项 '+r.episode+'</b>　'+esc(r.evidence)+'</aside>').join('')+(rows.map(card).join('')||'<article>没有匹配的规则，请减少检索条件。</article>')
+}
+function rounds(){
+ $('tools').innerHTML=sel('episode','选择试拆集',['BW014','HT020','MC016'])+sel('cycle','选择轮次',Array.from({length:10},(_,i)=>'第 '+(i+1)+' 轮'));
+ for(let id of ['episode','cycle'])$(id).options[0].disabled=true;
+ $('episode').selectedIndex=1;$('cycle').selectedIndex=10;$('tools').oninput=compare;compare()
+}
+function compare(){
+ let all=J.filter(r=>r.episode===$('episode').value),i=$('cycle').selectedIndex-1,a=all[i],prev=all[i-1],base=all[0];
+ $('help').innerText='左为第一轮，右为所选轮。底色标出相对上一轮新写或修改的分镜。A 成立，B 局部成立，C 有阻断。分档不可加总。';
+ function row(j,last){
+ let f='../drafts/rounds/r'+String(j.cycle).padStart(2,'0')+'/';
+ return '<article><h2>第 '+j.cycle+' 轮 · '+j.count+' 镜</h2>'+link(f+'board.md','分镜')+'　'+link(f+'review.md','评审')+'　'+link(f+'rules.md','规则记录')+'<p>'+(j.cycle===1?'首次提取':'本轮改写　'+(j.changes.join('、')||'无'))+'</p>'+j.review.map((s,n)=>'<div class="shot"><b>'+D[n]+'</b>　'+esc(s)+'</div>').join('')+'<details><summary>本轮规则与实际引用位置</summary>'+Object.entries(j.rules).map(([k,v])=>'<p><b>'+k+'</b> '+esc(v.join(' · '))+'<br><small>'+esc((j.uses[k]||['未使用']).join('、'))+'</small></p>').join('')+'</details><h3>逐镜阅读</h3>'+j.shots.map(x=>'<div class="shot '+(last&&!last.shots.some(y=>JSON.stringify(x)===JSON.stringify(y))?'changed':'')+'"><b>'+esc(x[0])+'</b>　'+esc(x[3])+'<small>行 '+esc(x[2])+' · '+esc(x[5])+'</small>'+esc(x[4])+'</div>').join('')+'</article>'
+ }
+ $('list').innerHTML='<div class="pair">'+row(base)+row(a,prev)+'</div>'
+}
+function fishing(){
+ $('tools').oninput=null;$('tools').innerHTML=link('../inputs/剧本.md','工作剧本')+'　'+link('../inputs/旧分镜.md','原三镜')+'　'+link('../exports/试片.mp4','新版单看')+'　'+link('试片复核.md','逐镜检查');
+ $('help').innerText='同一条声音。上方为旧片，下方为试剪。只有局部重新生成，其余取自原有素材。五场取舍是文字设计。';
+ $('list').innerHTML='<article><video controls preload="metadata" src="../exports/新旧对照.mp4"></video></article>'+G.map((g,i)=>'<article><small>第 '+(i+1)+' 组　/　原文 '+g.lines.join('–')+' 行</small><h3>'+esc(g.event)+'</h3><p>'+esc(g.staging)+'</p><aside>'+esc(g.check)+'</aside>'+['use','reject'].map(k=>Object.entries(g[k]||{}).map(([id,why])=>'<details><summary>'+(k==='use'?'借用':'放弃')+'　'+id+'　'+esc(why)+'</summary>'+card(R.find(r=>r.id===id))+'</details>').join('')).join('')+'</article>').join('')
+}
+Array.from($('tabs').children).forEach((btn,i)=>btn.onclick=()=>{Array.from($('tabs').children).forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));[index,rounds,fishing][i]()});
+$('tabs').children[0].click();
+</script></html>

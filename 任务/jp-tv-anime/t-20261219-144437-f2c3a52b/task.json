@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "t-20261219-144437-f2c3a52b",
+  "title": "导演试验 · Codex 三剧十轮与《钓一条就走》S38–40 对照试片",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-19T14:44:37+00:00",
+  "updated_at": "2026-12-19T15:20:27+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "sources": {
+      "status": "completed",
+      "output": "inputs/corpus.json",
+      "note": "锁定旧稿、试验版本与PROSE 68集。三集先验证，再分别记录推广边界。",
+      "updated_at": "2026-12-19T14:50:31+00:00"
+    },
+    "blind": {
+      "status": "completed",
+      "output": "results/rounds.json",
+      "note": "三剧各一集，十轮共30稿，末轮54镜。BW014 B011构图待验。",
+      "updated_at": "2026-12-19T15:11:02+00:00"
+    },
+    "library": {
+      "status": "completed",
+      "output": "results/library/scenarios/scenario_index.md",
+      "note": "68 集 381 条有据，三集迭代 30，另 351 初提复核。11 个情景包，仅供参考。",
+      "updated_at": "2026-12-19T15:20:12+00:00"
+    },
+    "transfer": {
+      "status": "completed",
+      "output": "drafts/迁移复核.md",
+      "note": "五场19组，27句原话，已选v002导演取舍，保留v004主板。",
+      "updated_at": "2026-12-19T15:20:12+00:00"
+    },
+    "testfilm": {
+      "status": "completed",
+      "output": "exports/新旧对照.mp4",
+      "note": "六秒局部试剪。39帧新拍，离板、落刃及后续衔接待修。未写回正式选片。",
+      "updated_at": "2026-12-19T15:20:12+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/导演试验.md",
+      "note": "语料、分组、对照、原生建议读入、检索、视频与音轨检查通过。三剧十轮与其余候选分别报告。",
+      "updated_at": "2026-12-19T15:20:27+00:00"
+    }
+  }
+}

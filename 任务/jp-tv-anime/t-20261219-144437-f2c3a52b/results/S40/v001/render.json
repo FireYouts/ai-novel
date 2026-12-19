@@ -1,0 +1,199 @@
+{
+  "first": "inputs/keys/S40-flight.png",
+  "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the first frame and defines the exact side view, silhouettes, hand contacts, props and colors throughout.\n\nintegrated_multimodal_description: [Shot 1] One uninterrupted level side tracking shot in 2D Japanese TV cel animation. A pair of adult anglers skim across the lake toward screen right at constant speed. Keep both of their full bodies and the silver anchor blade completely within a stable full shot. The golden-haired winged woman behind is already flying horizontally, trailing feet steadily in the air, one gold fishing rod and a free hand guiding the wind. The dark teal-haired woman in front keeps her two planted feet apart on the flat metal anchor, slight flex of knees, straight back. Her near hand keeps tension on the blue rope to the ring below, her far hand holds a single fishing rod pointing forward. Maintain their exact facial features, closed mouths, grips and poses. Small motion in fluttering hair tips and wing feathers. The thin wave rolls under the anchor from right to left, the blade slices a short white spray backward. Gentle forward travel with background drifting very slowly left, constant framing, level horizon and restrained timing. No camera shake, zoom, transition, new objects or captions.\noverall_soundscape: Continuous water wake.\nnon_diegetic_music: N/A",
+  "job": {
+    "width": 1344,
+    "height": 768,
+    "frames": 39,
+    "seed": 381940,
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "result": {
+    "output": "take.mp4",
+    "fps": 24,
+    "frames": 39,
+    "seed": 381940,
+    "reserve_gib": 8.5,
+    "ref_mmap": false,
+    "fl_mmap": true,
+    "elapsed_seconds": 414.53,
+    "graph": {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_pruned-w4a8_convrot_pruned.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "3": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "4": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+        }
+      },
+      "10": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "conditioning": [
+            "7",
+            0
+          ]
+        }
+      },
+      "11": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "scheduler": "simple",
+          "steps": 20,
+          "denoise": 1.0,
+          "model": [
+            "1",
+            0
+          ]
+        }
+      },
+      "12": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 381940
+        }
+      },
+      "13": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "res_multistep"
+        }
+      },
+      "14": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "12",
+            0
+          ],
+          "guider": [
+            "10",
+            0
+          ],
+          "sampler": [
+            "13",
+            0
+          ],
+          "sigmas": [
+            "11",
+            0
+          ],
+          "latent_image": [
+            "7",
+            1
+          ]
+        }
+      },
+      "15": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "14",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ]
+        }
+      },
+      "16": {
+        "class_type": "VAEDecodeAudio",
+        "inputs": {
+          "samples": [
+            "14",
+            0
+          ],
+          "vae": [
+            "4",
+            0
+          ]
+        }
+      },
+      "17": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "images": [
+            "15",
+            0
+          ],
+          "audio": [
+            "16",
+            0
+          ],
+          "fps": 24.0
+        }
+      },
+      "18": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "video": [
+            "17",
+            0
+          ],
+          "filename_prefix": "take",
+          "format": "mp4",
+          "format.codec": "h264"
+        }
+      },
+      "2": {
+        "class_type": "ClipProjLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int4_convrot.safetensors",
+          "type": "auto",
+          "projection": "mmh3-4b-ClipProj-v3.1-mlp.safetensors",
+          "device": "cuda:0",
+          "mode": "streaming"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "first.png"
+        }
+      },
+      "7": {
+        "class_type": "MiniMaxH3ImageToVideo",
+        "inputs": {
+          "clip": [
+            "2",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ],
+          "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the first frame and defines the exact side view, silhouettes, hand contacts, props and colors throughout.\n\nintegrated_multimodal_description: [Shot 1] One uninterrupted level side tracking shot in 2D Japanese TV cel animation. A pair of adult anglers skim across the lake toward screen right at constant speed. Keep both of their full bodies and the silver anchor blade completely within a stable full shot. The golden-haired winged woman behind is already flying horizontally, trailing feet steadily in the air, one gold fishing rod and a free hand guiding the wind. The dark teal-haired woman in front keeps her two planted feet apart on the flat metal anchor, slight flex of knees, straight back. Her near hand keeps tension on the blue rope to the ring below, her far hand holds a single fishing rod pointing forward. Maintain their exact facial features, closed mouths, grips and poses. Small motion in fluttering hair tips and wing feathers. The thin wave rolls under the anchor from right to left, the blade slices a short white spray backward. Gentle forward travel with background drifting very slowly left, constant framing, level horizon and restrained timing. No camera shake, zoom, transition, new objects or captions.\noverall_soundscape: Continuous water wake.\nnon_diegetic_music: N/A",
+          "width": 1344,
+          "height": 768,
+          "length": 39,
+          "first_frame": [
+            "5",
+            0
+          ]
+        }
+      }
+    },
+    "reference_media": {},
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  }
+}

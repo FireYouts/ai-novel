@@ -1,0 +1,18 @@
+{
+  "input_sources": [
+    {
+      "name": "rules.json",
+      "sha256": "e278eae00478e8f7700056d564b6fa3cc22f6c6f536b61b2bbde182b37b77ab8"
+    }
+  ],
+  "embedding_model": "Qwen3-Embedding-8B-Q8_0",
+  "label_model": "Codex (manual cluster review)",
+  "random_seed": 42,
+  "dedup_condition_threshold": 0.9,
+  "dedup_practice_threshold": 0.9,
+  "cluster_params": {
+    "components": 10,
+    "neighbors": 30,
+    "k": 11
+  }
+}

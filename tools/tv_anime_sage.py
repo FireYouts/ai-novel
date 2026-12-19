@@ -1,4 +1,4 @@
-"""Run the upstream SAGE reference implementation on a local TV anime task."""
+"""Read Codex director rules, register decisions, or explicitly run legacy local SAGE."""
 from __future__ import annotations
 
 import argparse
@@ -249,6 +249,12 @@ def select_run(root, name):
     if (digest(read(local(root, WORKING))) != meta["script_sha256"]
             or digest(read(local(root, folder + "/导演建议.md"))) != meta["sha256"]):
         raise ValueError("剧本或建议已变化，需重新推理")
+    if meta.get("author") == "Codex":
+        saved = local(root, folder + "/decisions.json")
+        if digest(read(saved)) != meta.get("decisions_sha256") or digest(read(CATALOG)) != meta.get("catalog_sha256"):
+            raise ValueError("规则库或取舍记录已变，请重新核对并登记")
+        if codex_advice(read(local(root, WORKING)), load(saved), catalog()) != read(local(root, folder + "/导演建议.md")):
+            raise ValueError("导演建议与取舍记录不一致")
     selected = dict(schema="sage-selection/1", folder=folder,
                     script_sha256=meta["script_sha256"], sha256=meta["sha256"])
     selection(root, selected)
@@ -302,11 +308,104 @@ def run(root, args):
         raise
 
 
+# The reference records are immutable inputs. No language model is started by
+# the Codex path. An episode without independent rehearsal remains a candidate.
+CATALOG = rt.ROOT / "任务/jp-tv-anime/t-20261219-144437-f2c3a52b/results/library/rules.json"
+
+
+def catalog(query=None, path=None, *, iterated=False):
+    entries = load(path or CATALOG)
+    index = {r["id"]: r for r in entries}
+    if not entries or len(index) != len(entries):
+        raise ValueError("规则目录为空或有重复 ID")
+    if query is not None:
+        for rule in entries:
+            if iterated and not rule["cycles"]:
+                continue
+            fields = ("id", "condition", "practice", "dimension_name", "exclude", "evidence")
+            searchable = " ".join(rule[k] for k in fields).casefold()
+            if not query or any(token.casefold() in searchable for token in query):
+                stage = "三集试拆" if rule["cycles"] else "初提复核，待试拆"
+                print(f"{rule['id']}　{stage}　{rule['condition']}　{rule['practice']}　边界　{rule['exclude']}")
+                print(f"  剧本 {rule['script']}　导演镜 {rule['director']}　{rule['evidence']}")
+    return index
+
+
+def codex_advice(text, decision, rules):
+    """Verify ordered coverage and display the director's own choices with evidence."""
+    script = text.splitlines()
+    if not text.strip() or not isinstance(decision, dict) or decision.get("script_sha256") != digest(text):
+        raise ValueError("工作剧本为空或与复核记录不符")
+    groups = decision.get("groups")
+    if not isinstance(groups, list) or not groups:
+        raise ValueError("需要逐组复核")
+    out = ["# Codex 导演取舍", "", "只作分镜参考。原文位置按工作剧本行号，首尾都计入。", ""]
+    cursor = 1
+    for pos, group in enumerate(groups, 1):
+        if not isinstance(group, dict):
+            raise ValueError("每组须提供原文范围与取舍")
+        span = group.get("lines")
+        if (not isinstance(span, list) or len(span) != 2 or any(type(x) is not int for x in span)
+                or span[0] != cursor or span[1] < cursor or span[1] > len(script)
+                or not any(line.strip() for line in script[cursor-1:span[1]])):
+            raise ValueError(f"第 {pos} 组行号缺漏、重复或为空")
+        cursor = span[1] + 1
+        out.extend([f"## {pos} · 原稿第 {span[0]}–{span[1]} 行", ""])
+        for key, name in (("event", "原事"), ("staging", "演出"), ("check", "复查")):
+            value = group.get(key)
+            if not isinstance(value, str) or not value.strip():
+                raise ValueError(f"第 {pos} 组缺少{name}")
+            out.extend([f"**{name}**　{value.strip()}", ""])
+        seen = set()
+        for key, name in (("use", "借用"), ("reject", "舍弃")):
+            choices = group.get(key, {})
+            if not isinstance(choices, dict):
+                raise ValueError(f"第 {pos} 组 {key} 需用规则 ID 对应理由")
+            for rid, reason in choices.items():
+                if rid not in rules or rid in seen or not isinstance(reason, str) or not reason.strip():
+                    raise ValueError(f"第 {pos} 组的 {rid} 不存在、互相矛盾或未解释理由")
+                seen.add(rid)
+                r = rules[rid]
+                stage = "首提待验" if not r["cycles"] else "三集迭代库"
+                out.extend([f"- {name} {rid}（{stage}）　{reason.strip()}",
+                            f"  - 适用　{r['condition']}。{r['practice']}",
+                            f"  - 边界　{r['exclude']}",
+                            f"  - 依据　{r['episode']} 原行 {r['script']}，导演镜 {r['director']}。{r['evidence']}"])
+        if not seen:
+            out.append("本组直接依剧本排镜，未引用规则。")
+        out.append("")
+    if cursor != len(script) + 1:
+        raise ValueError("原文末尾没有复核")
+    return "\n".join(out).rstrip() + "\n"
+
+
+def record_codex(root, name):
+    source = local(root, name)
+    script = read(local(root, WORKING))
+    decision = load(source)
+    text = codex_advice(script, decision, catalog())
+    dest = next_run(root)
+    save(dest / "decisions.json", decision)
+    write(dest / "导演建议.md", text)
+    save(dest / "source.json", dict(mode="infer", author="Codex", complete=True, problems=[],
+                                    script_sha256=digest(script), sha256=digest(text),
+                                    decisions_sha256=digest(read(dest / "decisions.json")),
+                                    catalog_sha256=digest(read(CATALOG))))
+    print(dest.relative_to(root), "已保存，采用前仍需对照工作剧本。")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_subparsers(dest="mode", required=True)
     modes.add_parser("setup").add_argument("--embedding", action="store_true")
     modes.add_parser("doctor")
+    library = modes.add_parser("library", help="列出 Codex 规则与出处，不启动模型")
+    library.add_argument("terms", nargs="*")
+    library.add_argument("--iterated", action="store_true", help="只查参加三集十轮试拆的规则")
+    modes.add_parser("lines", help="列出工作剧本物理行和摘要").add_argument("task")
+    codex = modes.add_parser("record", help="登记 Codex 逐组导演取舍，不启动模型")
+    codex.add_argument("task")
+    codex.add_argument("--file", default="drafts/sage/decisions.json")
     modes.add_parser("consult").add_argument("codes", nargs="+", help="直接读本地教学条目，如 D031")
     for mode in ("infer", "evolve", "cluster", "select", "withdraw"):
         sub = modes.add_parser(mode)
@@ -329,6 +428,9 @@ def main():
         if mode == "select":
             sub.add_argument("--run", required=True)
     args = parser.parse_args()
+    if args.mode == "library":
+        catalog(args.terms, iterated=args.iterated)
+        return
     if args.mode == "setup":
         return rt.setup(args.embedding)
     if args.mode == "doctor":
@@ -341,6 +443,14 @@ def main():
     task = load(local(root, "task.json"))
     if task.get("id") != args.task or task.get("scene_id") != "jp-tv-anime":
         raise ValueError("任务 ID 不一致")
+    if args.mode == "lines":
+        script = read(local(root, WORKING))
+        print("script_sha256", digest(script))
+        for i, line in enumerate(script.splitlines(), 1):
+            print(i, line)
+        return
+    if args.mode == "record":
+        return record_codex(root, args.file)
     if args.mode == "withdraw":
         return selection(root)
     if args.mode == "select":

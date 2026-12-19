@@ -17,17 +17,17 @@ py -3 tools/tv_anime_plan.py next $id
 
 `剧本.md` 按[实测样例](../../../../任务/jp-tv-anime/t-20261218-120956-7204097c/drafts/剧集/EP001/剧本.md)转录。已有规范稿直接使用。场头写 `## EP001-SC001 外 · 站台 · 日`。拆开动作与每句台词，段间空行，必要时在场头加 `人物：甲、乙`。对白用 `旅客：等一下！`，画外或旁白用行首 `[OS]` 或 `[VO]`，音效与画面字保留 `[SFX]`、`[画面文字]`。对照原件逐段确认说话人、原词、动作因果、次序与停顿。文档、表格和图片由 Codex 读原件、转录并目核，不能要求作者转格式。
 
-## V3.17 逐组审读 SAGE 导演建议
+## V3.18　按原稿选用规则
 
-仅当快照启用 `natural_direction.directing.sage`，在工作剧本核对后读[导演系统](../../../../docs/日式TV动画导演系统.md)，优先运行以下命令。默认输入是本任务的 `drafts/剧集/EP001/剧本.md`。
+工作剧本核对后读[导演系统](../../../../docs/日式TV动画导演系统.md)。新任务由 Codex 直接设计，按节拍比较一个简单机位与确有必要的另一种做法。保存剧本行号，核对动作对象、画外声和切点。查询规则或查原剧本行号不会启动语言模型。
 
 ```powershell
-py -3 tools/tv_anime_sage.py infer $id
+py -3 tools/tv_anime_sage.py lines $id
+py -3 tools/tv_anime_sage.py library --iterated 接触 支撑
+py -3 tools/tv_anime_sage.py library 反应 视线
 ```
 
-读本次生成的 `drafts/sage/vNNN/导演建议.md`。按原剧本的场次和动作逐组看前后文。观众先知道什么，哪句台词或哪个反应改变理解，是否能让声音先到、画面留在听者身上？比较最省的做法和建议镜头，检查会不会丢失说话人、动作因果、视线或必要的接触过程。建议中的镜数、时长和运镜由 Codex 逐项取舍，原词和剧情以定稿为准。
-
-有采用才运行 `py -3 tools/tv_anime_sage.py select $id --run vNNN`，把 `vNNN` 换成本次选用的实际目录名。它只在 `drafts/sage/selected.json` 记录建议来源及对应剧本，不改写工作稿，不代替分镜设计或批准。缺依赖、推理失败或建议不适用时，直接查[动画原文](../../../../tools/vendor/tv_storyboard/anime/SKILL.md)第 1.2、5 节的留画、局部变化和反应镜，以及[运镜速查](../../../../tools/vendor/tv_storyboard/camera/cheat-sheets.md)的情绪和场景任务，继续排镜。取用符合本片的手法，保留 24 fps 工程和原定声画时点。
+采用时由 Codex 记录逐组选择与理由，运行 `record` 后读回，执行 `select`。如果只需一幅画或一声画外音，别为了套规则加镜头。每次复核说明原文要求、从哪条规则借到了什么、实际镜号和哪个细节验证了它。SAGE 建议不适用时直接查[有限动画](../../../../tools/vendor/tv_storyboard/anime/SKILL.md)和[摄影速查](../../../../tools/vendor/tv_storyboard/camera/cheat-sheets.md)。旧 V3.17 快照才沿用本地推理入口。
 
 ## 场次演出、视觉设定与正式分镜
 
