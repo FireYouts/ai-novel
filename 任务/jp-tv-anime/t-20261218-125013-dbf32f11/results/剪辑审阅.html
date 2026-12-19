@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>钓一条就走 · 剪辑审阅</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1e25;color:#f4f4ea;font:15px/1.5 'Microsoft YaHei',sans-serif}
+main{max-width:1560px;margin:0 auto;padding:20px 3vw}header,.bar,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{margin-bottom:16px}h1{font-size:23px;margin:0}small,footer{color:#a6c1c2;font-size:13px}
+a{color:#9fe4d4;text-decoration:none}a:hover{text-decoration:underline}.right{margin-left:auto}
+section{display:grid;grid-template-columns:minmax(0,1fr) 266px;gap:18px}
+article{align-self:start}video{width:100%;display:block;background:#000;aspect-ratio:64/27;border-radius:6px}
+video::cue{background:#102432bd;color:white;font:19px 'Microsoft YaHei'}aside{overflow:auto;max-height:min(74vh,780px);scrollbar-color:#38545d transparent}
+.bar{margin-top:16px}button,select{border:1px solid #35505a;background:#172e37;color:#e1efed;border-radius:5px;cursor:pointer;padding:7px 11px;font:inherit}
+button:hover,select:hover{background:#24505b}button[aria-pressed=true],.current{background:#bdece0!important;color:#10282e}
+aside button{display:flex;align-items:center;gap:12px;width:100%;border:none;border-radius:0;border-bottom:1px solid #29444d;font-size:14px}
+aside b{width:32px}aside span{margin-left:auto;font:13px monospace;opacity:.77}
+h2{font-size:14px;position:sticky;top:0;z-index:1;background:#0d1e25;padding:10px 8px;color:#edcd8a;margin:0;letter-spacing:2px}
+#status{font-variant-numeric:tabular-nums;color:#bdece0}footer{margin-top:21px;border-top:1px solid #34515a;padding-top:15px}
+#note{padding:15px 0;color:#bdcfce}#line{font-size:18px;margin:16px 0 0;min-height:30px}
+@media(max-width:880px){section{grid-template-columns:1fr}aside{max-height:38vh}main{padding:15px}.bar{gap:6px}button{font-size:13px}}
+</style><main><header><h1>钓一条就走</h1><small>剪辑版 v002　/　74 镜　/　24 fps</small><a class=right href="../exports/v002/film.mp4">打开影片 ↗</a></header>
+<section><article>
+<video id="film" controls playsinline preload="metadata" poster="剪辑首帧.jpg" src="../exports/v002/film.mp4"></video>
+<div class=bar><button id=back>上一镜</button><button id=replay>重看本镜</button><button id=next>下一镜</button>
+<button id=repeat aria-pressed=false>单镜循环</button><button id=cc aria-pressed=true>字幕</button>
+<select aria-label="速度" id=speed><option>0.25</option><option>0.5</option><option value=1 selected>原速</option><option>1.25</option></select></div>
+<div class=bar><button id=left>退一帧</button><button id=right>进一帧</button><span id=status></span></div>
+<div id=line></div><div id=note></div>
+<footer><a href="../drafts/cut/speech.srt" download>对白字幕</a><a href="../inputs/audio/v003/mix.wav">独立混音</a>
+<a href="逐镜审阅.html">逐镜拍次</a><a href="剪辑复核.md">复核记录</a><small class=right>在第 74 镜结束</small></footer>
+</article><aside id=list aria-label="镜头索引"></aside></section></main>
+<script>
+const data={"shots": [{"n": "S01", "a": 0, "z": 46, "label": "挂鱼", "v": "v002", "scene": "湖底"}, {"n": "S02", "a": 46, "z": 80, "label": "撕签", "v": "v003", "scene": ""}, {"n": "S03", "a": 80, "z": 113, "label": "倒游", "v": "v004", "scene": ""}, {"n": "S04", "a": 113, "z": 156, "label": "相望", "v": "v002", "scene": ""}, {"n": "S05", "a": 156, "z": 195, "label": "黑手", "v": "v002", "scene": ""}, {"n": "S06", "a": 195, "z": 220, "label": "双鱼", "v": "v002", "scene": ""}, {"n": "S07", "a": 220, "z": 240, "label": "线轮", "v": "v002", "scene": ""}, {"n": "S08", "a": 240, "z": 308, "label": "甩竿", "v": "v003", "scene": "湖畔钓台"}, {"n": "S09", "a": 308, "z": 332, "label": "双钩", "v": "v001", "scene": ""}, {"n": "S10", "a": 332, "z": 380, "label": "约定", "v": "v003", "scene": ""}, {"n": "S11", "a": 380, "z": 415, "label": "茶碟", "v": "v001", "scene": ""}, {"n": "S12", "a": 415, "z": 437, "label": "抽椅", "v": "v002", "scene": ""}, {"n": "S13", "a": 437, "z": 485, "label": "落座", "v": "v001", "scene": ""}, {"n": "S14", "a": 485, "z": 549, "label": "抄网", "v": "v001", "scene": ""}, {"n": "S15", "a": 549, "z": 605, "label": "挪扣", "v": "v003", "scene": ""}, {"n": "S16", "a": 605, "z": 658, "label": "哎呀", "v": "v002", "scene": ""}, {"n": "S17", "a": 658, "z": 684, "label": "晚了", "v": "v003", "scene": ""}, {"n": "S18", "a": 684, "z": 724, "label": "起身", "v": "v004", "scene": ""}, {"n": "S19", "a": 724, "z": 759, "label": "飞掠", "v": "v003", "scene": ""}, {"n": "S20", "a": 759, "z": 855, "label": "流苏", "v": "v003", "scene": ""}, {"n": "S21", "a": 855, "z": 890, "label": "馅饼", "v": "v003", "scene": ""}, {"n": "S22", "a": 890, "z": 930, "label": "靠近", "v": "v003", "scene": ""}, {"n": "S23", "a": 930, "z": 984, "label": "拉绳", "v": "v003", "scene": ""}, {"n": "S24", "a": 984, "z": 1054, "label": "倒悬", "v": "v003", "scene": ""}, {"n": "S25", "a": 1054, "z": 1116, "label": "回答", "v": "v002", "scene": ""}, {"n": "S26", "a": 1116, "z": 1160, "label": "鱼漂", "v": "v002", "scene": ""}, {"n": "S27", "a": 1160, "z": 1234, "label": "肩痛", "v": "v003", "scene": ""}, {"n": "S28", "a": 1234, "z": 1294, "label": "等待", "v": "v003", "scene": ""}, {"n": "S29", "a": 1294, "z": 1330, "label": "半句", "v": "v001", "scene": ""}, {"n": "S30", "a": 1330, "z": 1378, "label": "分头", "v": "v002", "scene": ""}, {"n": "S31", "a": 1378, "z": 1416, "label": "抬鱼", "v": "v002", "scene": ""}, {"n": "S32", "a": 1416, "z": 1459, "label": "第二尾", "v": "v003", "scene": "湖面与栈台"}, {"n": "S33", "a": 1459, "z": 1490, "label": "两张纸", "v": "v003", "scene": ""}, {"n": "S34", "a": 1490, "z": 1532, "label": "松手", "v": "v003", "scene": ""}, {"n": "S35", "a": 1532, "z": 1566, "label": "对视", "v": "v002", "scene": ""}, {"n": "S36", "a": 1566, "z": 1592, "label": "睁眼", "v": "v001", "scene": ""}, {"n": "S37", "a": 1592, "z": 1622, "label": "吞鱼", "v": "v002", "scene": ""}, {"n": "S38", "a": 1622, "z": 1672, "label": "出水", "v": "v003", "scene": ""}, {"n": "S39", "a": 1672, "z": 1714, "label": "抢竿", "v": "v003", "scene": ""}, {"n": "S40", "a": 1714, "z": 1766, "label": "落锚", "v": "v002", "scene": ""}, {"n": "S41", "a": 1766, "z": 1816, "label": "破浪", "v": "v003", "scene": ""}, {"n": "S42", "a": 1816, "z": 1854, "label": "再来一回", "v": "v001", "scene": ""}, {"n": "S43", "a": 1854, "z": 1889, "label": "回应", "v": "v003", "scene": ""}, {"n": "S44", "a": 1889, "z": 1910, "label": "抽锚", "v": "v002", "scene": ""}, {"n": "S45", "a": 1910, "z": 1952, "label": "鱼尾", "v": "v001", "scene": ""}, {"n": "S46", "a": 1952, "z": 1996, "label": "哎呀", "v": "v001", "scene": ""}, {"n": "S47", "a": 1996, "z": 2034, "label": "变脸", "v": "v001", "scene": ""}, {"n": "S48", "a": 2034, "z": 2078, "label": "站稳", "v": "v003", "scene": ""}, {"n": "S49", "a": 2078, "z": 2126, "label": "浪墙", "v": "v003", "scene": ""}, {"n": "S50", "a": 2126, "z": 2177, "label": "交竿", "v": "v003", "scene": ""}, {"n": "S51", "a": 2177, "z": 2212, "label": "入孔", "v": "v002", "scene": ""}, {"n": "S52", "a": 2212, "z": 2252, "label": "网圈", "v": "v002", "scene": ""}, {"n": "S53", "a": 2252, "z": 2289, "label": "红绳", "v": "v001", "scene": ""}, {"n": "S54", "a": 2289, "z": 2329, "label": "回话", "v": "v001", "scene": ""}, {"n": "S55", "a": 2329, "z": 2371, "label": "扯绳", "v": "v003", "scene": ""}, {"n": "S56", "a": 2371, "z": 2411, "label": "铜环", "v": "v001", "scene": ""}, {"n": "S57", "a": 2411, "z": 2457, "label": "布兜", "v": "v002", "scene": ""}, {"n": "S58", "a": 2457, "z": 2513, "label": "回掷", "v": "v004", "scene": ""}, {"n": "S59", "a": 2513, "z": 2561, "label": "落水", "v": "v001", "scene": ""}, {"n": "S60", "a": 2561, "z": 2633, "label": "雨点", "v": "v002", "scene": ""}, {"n": "S61", "a": 2633, "z": 2691, "label": "点名", "v": "v001", "scene": ""}, {"n": "S62", "a": 2691, "z": 2736, "label": "流苏", "v": "v002", "scene": ""}, {"n": "S63", "a": 2736, "z": 2778, "label": "收线", "v": "v003", "scene": "灯下"}, {"n": "S64", "a": 2778, "z": 2826, "label": "半条", "v": "v002", "scene": ""}, {"n": "S65", "a": 2826, "z": 2886, "label": "借饵", "v": "v003", "scene": ""}, {"n": "S66", "a": 2886, "z": 2940, "label": "转盒", "v": "v002", "scene": ""}, {"n": "S67", "a": 2940, "z": 2980, "label": "摊掌", "v": "v003", "scene": ""}, {"n": "S68", "a": 2980, "z": 3044, "label": "双封条", "v": "v002", "scene": ""}, {"n": "S69", "a": 3044, "z": 3092, "label": "忍笑", "v": "v003", "scene": ""}, {"n": "S70", "a": 3092, "z": 3168, "label": "换肩", "v": "v001", "scene": ""}, {"n": "S71", "a": 3168, "z": 3244, "label": "喷泉", "v": "v002", "scene": "后花园"}, {"n": "S72", "a": 3244, "z": 3294, "label": "钓竿", "v": "v002", "scene": ""}, {"n": "S73", "a": 3294, "z": 3341, "label": "木桶", "v": "v001", "scene": ""}, {"n": "S74", "a": 3341, "z": 3375, "label": "反抽椅", "v": "v001", "scene": ""}], "dialog": [{"id": "D01", "shot": "S10", "text": "钓一条就走。", "original": [341, 370], "frames": [341, 370], "gain_db": 0}, {"id": "D02", "shot": "S14", "text": "抄网挪挪，硌着我了。", "original": [490, 532], "frames": [502, 544], "gain_db": 0}, {"id": "D03", "shot": "S15", "text": "好歹叫声哎呀嘛！", "original": [562, 597], "frames": [562, 597], "gain_db": 0}, {"id": "D04", "shot": "S16", "text": "哎呀。", "original": [637, 649], "frames": [637, 649], "gain_db": 1}, {"id": "D05", "shot": "S17", "text": "晚了！", "original": [660, 676], "frames": [660, 676], "gain_db": -0.7}, {"id": "D06", "shot": "S24", "text": "还等我吃完？怕我噎着呀？", "original": [994, 1041], "frames": [994, 1041], "gain_db": 0}, {"id": "D07", "shot": "S25", "text": "怕你把油蹭上去。", "original": [1061, 1092], "frames": [1061, 1092], "gain_db": 0}, {"id": "D08", "shot": "S27", "text": "又疼啦？收竿吧。", "original": [1166, 1229], "frames": [1166, 1229], "gain_db": 0}, {"id": "D09", "shot": "S28", "text": "可你都等了一天了。", "original": [1251, 1281], "frames": [1251, 1281], "gain_db": 0}, {"id": "D10", "shot": "S29", "text": "你不也……", "original": [1296, 1318], "frames": [1296, 1318], "gain_db": 0}, {"id": "D11", "shot": "S42", "text": "再来一回！", "original": [1825, 1843], "frames": [1833, 1851], "gain_db": 0}, {"id": "D12", "shot": "S43", "text": "它同意了。", "original": [1861, 1879], "frames": [1861, 1879], "gain_db": 0.6}, {"id": "D13", "shot": "S46", "text": "哎呀。", "original": [1969, 1981], "frames": [1969, 1981], "gain_db": 1}, {"id": "D14", "shot": "S47", "text": "偏挑这时候？！", "original": [2000, 2029], "frames": [2000, 2029], "gain_db": 0}, {"id": "D15", "shot": "S48", "text": "这回晚了吗？", "original": [2052, 2073], "frames": [2052, 2073], "gain_db": 0}, {"id": "D16", "shot": "S53", "text": "扯红的！", "original": [2270, 2288], "frames": [2270, 2288], "gain_db": 0}, {"id": "D17", "shot": "S54", "text": "我能不认识吗！", "original": [2291, 2327], "frames": [2291, 2327], "gain_db": -1.25}, {"id": "D18", "shot": "S61", "text": "薇斯纳。", "original": [2671, 2685], "frames": [2671, 2685], "gain_db": 0}, {"id": "D19", "shot": "S64", "text": "那条，算一人半条。", "original": [2782, 2822], "frames": [2782, 2822], "gain_db": 0}, {"id": "D20", "shot": "S65", "text": "还差半条。借我点饵？", "original": [2828, 2884], "frames": [2828, 2884], "gain_db": 0}, {"id": "D21", "shot": "S67", "text": "你的呢？", "original": [2947, 2963], "frames": [2947, 2963], "gain_db": 1}, {"id": "D22", "shot": "S71", "text": "特意挑的，一条鱼都没有！", "original": [3176, 3231], "frames": [3176, 3231], "gain_db": 0}]}, shots=data.shots, $=id=>document.getElementById(id), v=$('film'), nav=$('list')
+let now=-1, loop=false, target=0, buttons=[]
+const notes={S07:"气泡在镜内第 9 格切到线轮。",S14:"先听两次挪，中间停一下，再说后半句。",S42:"全片第 1830 帧转面略糊，1831 帧已经抬头张口。",S47:"第 7 格切到夸张反应。",S50:"看下方黑手控索、上方黑手合握，随后白手退出。",S51:"两个竿柄分孔，第 2183 帧穗尾快移时有轻微拖影。",S59:"落水重音在全片第 2536 帧。",S61:"点名后留了六帧安静。",S74:"按停拍范围在抽椅处结束。"}
+function clock(f){return Math.floor(f/1440)+':'+String(Math.floor(f/24)%60).padStart(2,'0')+'.'+String(f%24).padStart(2,'0')}
+function seek(f){v.currentTime=(Math.max(0,Math.min(3374,f))+.01)/24}
+function jump(i,play){target=Math.max(0,Math.min(73,i));seek(shots[target].a);if(play)v.play()}
+shots.forEach((s,i)=>{
+ if(s.scene){let h=document.createElement('h2');h.textContent=s.scene;nav.append(h)}
+ let btn=document.createElement('button');btn.innerHTML='<b>'+s.n+'</b>'+s.label+'<span>'+clock(s.a)+'</span>'
+ btn.onclick=()=>jump(i,true);buttons.push(btn);nav.append(btn)
+})
+function frame(){return Math.max(0,Math.min(3374,Math.floor(v.currentTime*24+.0001)))}
+function update(){
+ let f=frame()
+ if(loop&&!v.paused&&!v.seeking&&(f>=shots[target].z||f<shots[target].a)){seek(shots[target].a);f=shots[target].a}
+ let i=shots.findIndex(s=>s.z>f),s=shots[i]
+ if(now!==i){
+   if(now>=0)buttons[now].className=''
+   buttons[i].className='current';now=i
+   if(!loop)target=i
+   let r=buttons[i].getBoundingClientRect(),a=nav.getBoundingClientRect()
+   if(r.bottom>a.bottom||r.top<a.top+45)nav.scrollTop+=r.top-a.top-90
+   $('note').textContent=(notes[s.n]||'')+'　选片 '+s.v+' · '+(s.z-s.a)+' 帧'
+ }
+ $('status').textContent=s.n+'　'+s.label+'　镜内 '+(f-s.a)+'　全片 '+f+' / 3374'
+ let l=data.dialog.find(x=>f>=x.frames[0]&&f<x.frames[1])
+ $('line').textContent=ccOn&&l?l.text:''
+ requestAnimationFrame(update)
+}
+let ccOn=true,track=v.addTextTrack('subtitles','中文对白','zh')
+for(let l of data.dialog)track.addCue(new VTTCue(l.frames[0]/24,l.frames[1]/24,l.text))
+function sync(){for(let t of v.textTracks)t.mode=ccOn&&t===track?'showing':'disabled'}
+v.addEventListener('loadedmetadata',sync);sync()
+$('cc').onclick=()=>{ccOn=!ccOn;sync();$('cc').setAttribute('aria-pressed',ccOn)}
+$('repeat').onclick=()=>{target=now;loop=!loop;$('repeat').setAttribute('aria-pressed',loop)}
+v.onended=()=>{if(loop)jump(target,true)}
+$('back').onclick=()=>jump(now-1,!v.paused);$('next').onclick=()=>jump(now+1,!v.paused)
+$('left').onclick=()=>{v.pause();seek(frame()-1)};$('right').onclick=()=>{v.pause();seek(frame()+1)}
+$('replay').onclick=()=>jump(now,true);$('speed').onchange=()=>v.playbackRate=Number($('speed').value)
+update()
+</script></html>

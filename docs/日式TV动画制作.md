@@ -133,6 +133,12 @@ py -3 tools/tv_anime.py verify $id v001
 
 剪辑输出新版本 `exports/vNNN/`。verify 检查剪辑依据、复验音视频流并完整解码，通过后写 delivery.json。最终交付带声 MP4、审片和复盘记录。分镜页与素材页按[各次导出版号](日式TV动画从故事到成片.md#制作命令和原生资料)分别登记。最后运行 `py -3 tools/novel_tasks.py validate $id`。技术通过不能替代导演判断。只试拍时到 pilot 为止，明确告知未做阶段。
 
+### 作者指定提前收尾时
+
+保留原始工作板、总时长、选片和所有审片记录。在工作板顶层另写 `cut_plan`，`through` 指定最后一个纳入剪辑的镜号，`reason` 记录作者要求。仍用原来的 `cut`、`pack`、`tv_anime_batch.py` 与 `verify`。导演查询只列出剪入的镜头。未指定时沿用全板。
+
+分段版直接解码已选母片，以独立的 `mix.mode=replace` 对时。按需填写 `crop_xywh` 和等比例的 `canvas`，与另一种 `master` 摄影方式分开使用。可选的 `exposures` 按镜号列出每格使用的源帧号，从 0 起算，须在选片区间内按时间顺序排列并保持镜长。可用 `titles` 指向 ASS 画面字、`subtitles` 指向 SRT 对白，均为任务内路径。实际示例见[《钓一条就走》剪辑表](../任务/jp-tv-anime/t-20261218-125013-dbf32f11/exports/v002/edit.json)。
+
 ## 剪辑后的高清底片与局部补画
 
 V3.2 在 `cut` 与 `delivery` 之间增加 `finish`。先回看剪辑版。原画时序成立就锁定帧数、切点、摄影表停留、口型和原声。动作缺失或视线走错时，先回到对应镜修订。无需高清时，在 `finish` 记录留用的剪辑版和理由，直接复核该版。

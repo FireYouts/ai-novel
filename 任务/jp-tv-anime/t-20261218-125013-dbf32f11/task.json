@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-19T06:23:00+00:00",
+  "updated_at": "2026-12-19T06:51:59+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -55,9 +55,10 @@
       "output": "results/逐镜审阅.html"
     },
     "cut": {
-      "status": "running",
-      "note": "按作者限定范围剪辑 S01–74，保留 82 镜原板与停拍状态。核色、调整声画、复核接镜。",
-      "updated_at": "2026-12-19T06:23:00+00:00"
+      "status": "completed",
+      "note": "限 S01–74。v002 从选片母片剪入，1920 × 810、24 fps、3375 格，六处画面字、22 句可关字幕、48 kHz 双声道及五路独立分轨。已按时间戳查看全帧、完整听音、检查 73 个镜间接点和 F228，运动及拍次复核记录见 results/剪辑复核.md。F1830 转面一格偏糊、F2183 穗尾轻微重影。未实时连续合看。停在 cut，S75–82 不启动。",
+      "updated_at": "2026-12-19T06:51:59+00:00",
+      "output": "exports/v002/film.mp4"
     },
     "finish": {
       "status": "pending"

@@ -1,5 +1,5 @@
 """Offline chapter review of the post cut. Embedded cues, no server or external fonts."""
-import json,html
+import json
 from pathlib import Path
 W=Path(__file__).resolve().parents[2]
 R=W/"results"
@@ -40,7 +40,7 @@ h2{font-size:14px;position:sticky;top:0;z-index:1;background:#0d1e25;padding:10p
 @media(max-width:880px){section{grid-template-columns:1fr}aside{max-height:38vh}main{padding:15px}.bar{gap:6px}button{font-size:13px}}
 </style><main><header><h1>钓一条就走</h1><small>剪辑版 v002　/　74 镜　/　24 fps</small><a class=right href="../exports/v002/film.mp4">打开影片 ↗</a></header>
 <section><article>
-<video id="film" controls playsinline preload="metadata" src="../exports/v002/film.mp4"></video>
+<video id="film" controls playsinline preload="metadata" poster="剪辑首帧.jpg" src="../exports/v002/film.mp4"></video>
 <div class=bar><button id=back>上一镜</button><button id=replay>重看本镜</button><button id=next>下一镜</button>
 <button id=repeat aria-pressed=false>单镜循环</button><button id=cc aria-pressed=true>字幕</button>
 <select aria-label="速度" id=speed><option>0.25</option><option>0.5</option><option value=1 selected>原速</option><option>1.25</option></select></div>
@@ -52,7 +52,7 @@ h2{font-size:14px;position:sticky;top:0;z-index:1;background:#0d1e25;padding:10p
 <script>
 const data=DATASET, shots=data.shots, $=id=>document.getElementById(id), v=$('film'), nav=$('list')
 let now=-1, loop=false, target=0, buttons=[]
-const notes={S07:"气泡在镜内第 9 格切到线轮。",S14:"先听两次挪，中间停一下，再说后半句。",S42:"喊声随抬头，保留转面和展开双翼。",S47:"第 7 格切到夸张反应。",S50:"看下方黑手控索、上方黑手合握，随后白手退出。",S51:"两个竿柄分孔，穗尾仍有一瞬拖影。",S59:"落水重音在全片第 2536 帧。",S61:"点名后留了六帧安静。",S74:"按停拍范围在抽椅处结束。"}
+const notes={S07:"气泡在镜内第 9 格切到线轮。",S14:"先听两次挪，中间停一下，再说后半句。",S42:"全片第 1830 帧转面略糊，1831 帧已经抬头张口。",S47:"第 7 格切到夸张反应。",S50:"看下方黑手控索、上方黑手合握，随后白手退出。",S51:"两个竿柄分孔，第 2183 帧穗尾快移时有轻微拖影。",S59:"落水重音在全片第 2536 帧。",S61:"点名后留了六帧安静。",S74:"按停拍范围在抽椅处结束。"}
 function clock(f){return Math.floor(f/1440)+':'+String(Math.floor(f/24)%60).padStart(2,'0')+'.'+String(f%24).padStart(2,'0')}
 function seek(f){v.currentTime=(Math.max(0,Math.min(3374,f))+.01)/24}
 function jump(i,play){target=Math.max(0,Math.min(73,i));seek(shots[target].a);if(play)v.play()}
@@ -64,7 +64,7 @@ shots.forEach((s,i)=>{
 function frame(){return Math.max(0,Math.min(3374,Math.floor(v.currentTime*24+.0001)))}
 function update(){
  let f=frame()
- if(loop&&!v.paused&&!v.seeking&&f>=shots[target].z){seek(shots[target].a);f=shots[target].a}
+ if(loop&&!v.paused&&!v.seeking&&(f>=shots[target].z||f<shots[target].a)){seek(shots[target].a);f=shots[target].a}
  let i=shots.findIndex(s=>s.z>f),s=shots[i]
  if(now!==i){
    if(now>=0)buttons[now].className=''
