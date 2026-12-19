@@ -1,0 +1,239 @@
+You are a professional film director and script supervisor. Your task is to evaluate the quality of a generated shooting script based on the provided coarse-grained dialogue and context.
+
+**Input Data:**
+- **Source Dialogue:** # 蓝票夹
+
+## EP001-SC001 外 · 站台 · 日
+
+站务员在找失主。她把蓝票夹捏在腰前，望向铁轨拐弯的地方。风里传来远处的车轮声。
+
+画右，隔着几步，成年旅客急喊。“等”字短促，“下”字抬高后收住。
+
+[OS] 旅客：等一下！
+
+站务员的视线先转，脸随后转向画右，短发稍迟甩开。她看清了来人，票夹仍握在腰前。
+
+她嘴角弯起，下巴微收，目光从旅客落向腰前的蓝票夹。只剩风声和一丝发梢轻响。
+
+旅客到了伸手可及的地方。站务员捏着票夹左下角平递过去。米白袖口从画右伸来，布料窸窣，拇指落在浅色斜带上，轻轻一响。两人同时握着票夹的对角。
+
+等旅客握稳右上角，站务员才松指。皮面擦过指尖，米白袖口带着整只票夹从画右退出。站台底声重新清晰，画面里留下站务员微张的空手。
+
+- **Generated Script:** 【DIALOGUE】
+[0s-3.04167s] SHOT-EP001-001 EP001-SC001「站务员的视线先转，脸随后转向画右」 中景，胸高平拍，正面略偏站务员右肩一侧，取至胯部，画面右边留出望向来人的空间。 固定。 右侧声音响起，双眼先往右扫，头跟着转，短发末端稍迟甩开又落下。持夹的手留在原处。 风声里有远处的车轮声。画右隔几步传来急喊，[OS] 旅客：等一下！“等”短促，“下”抬高后收住。站务员看清来人后留十格。
+[3.04167s-4.91667s] SHOT-EP001-002 EP001-SC001「她嘴角弯起，下巴微收」 面部近景，眼高平视，朝画右的四分之三侧脸，取至肩线。 固定。 嘴角轻轻弯起，随即下巴微收，视线从来人脸上移到自己腰前。肩膀不抬。 只留风声和一丝发梢轻响，视线停稳六格后切手部。
+[4.91667s-9.08333s] SHOT-EP001-003 EP001-SC001「两人同时握着票夹的对角」 手部近景，腰部略高机位微俯，正对票夹。画左留出递物的前臂，画右留接物空间。 固定。 藏青袖向画右伸平，票夹滑到画面中央停住。米白袖从画右伸入，旅客左手食指托住夹背，拇指按在正面斜带的上端。夹面朝向不变。两人共持对角，稳住后站务员的拇指先抬、食指再松。米白袖将整只票夹向画右带出。 棉布摩擦，拇指落下时皮面轻响，双手共持四格。皮面擦过指尖，站台风声与远处车轮声恢复清晰，空手停九格。
+【CHARACTER PROFILES】
+## 人物 · 站务员
+
+- 外观特征：成年女性，身高约 163 厘米，窄肩，腰线略高，椭圆脸，下颌收窄。平眉，深褐眼，上睫线略长于眼尾。深栗短直发齐下颌，左侧鬓发贴耳，后颈发梢分成两小束。手指细长，指甲短。
+- 本集状态：EP001-SC001 全程穿藏青短制服，浅蓝翻领衬衫，藏青直筒裤和深色平底鞋。制服袖口一圈窄浅蓝滚边。起初保管失物，场末交还。
+## 人物 · 旅客
+
+- 外观特征：成年人，只需可见的前臂与手部。手掌比站务员略宽，拇指指甲圆钝，掌指关节轮廓明显。
+- 本集状态：EP001-SC001 穿米白棉布外套，袖口两道平行本色车线。先闻其声，交接时只露袖口与手，场末取回失物。
+- 角色声线：成年中音，声音明亮，字头清楚，尾音收得快。
+- 声音参考：待选型
+【SCENE DESCRIPTION】
+## 地点 · 站台
+
+- 外观特征：露天直站台，灰白水泥地面，窄黄线与站台边平行。铁轨在站台尽头向外弯，弯道后是一坡低矮绿树。黄线内侧留出两人面对面伸手的空间。
+- 本集状态：EP001-SC001 白天，日光从弯道一端斜照，远树偏青，地面有淡淡的暖色反光。
+## 道具 · 蓝票夹
+
+- 外观特征：合拢时约 12 × 8 厘米，横式圆角，边缘有同色细缝线。蓝色哑光皮面，正面一条浅色斜带从下缘中部斜向右上角，背面纯蓝，表面无字。
+- 本集状态：EP001-SC001 始终合拢，开场由站务员保管，交还后由旅客带走。
+- 连戏锁：LOCK-BLUE《蓝票夹》（镜头：入画）· 锁定词：蓝色哑光皮面，正面一条浅色斜带从下缘中部斜向右上角
+【BLOCKING】
+# EP001 蓝票夹 · 分镜
+
+## 场景站位 · EP001-SC001 · 站台
+
+- 人物与轴线：站务员在画左，旅客从画右走近。两人连线与站台边平行，摄影机始终在站台内侧朝铁轨方向拍，弯道在画左远处。
+- 光线：日光从画左上方照来，制服和手背的右下缘留硬边薄影。
+- 持物：站务员用右手，旅客用左手。票夹正面朝镜头，长边始终水平。
+
+
+# 导演分镜表
+
+每镜从 0 计格，按剪辑段 24 fps。
+
+深栗色细线，衣缘保留一处转折
+
+左上日光，手背右下留一层硬影
+
+收去站牌字样和无关人群，让蓝票夹成为唯一高纯度色块
+
+## S01 至 S03　等候变成认出，最后让空手说明失物已归还。
+
+省去旅客一路跑近、开口和道谢的正脸，以台词距离、移动到近处的袖口和底声变化交代。
+
+浅灰站台、青绿树坡、藏蓝制服。浅色斜带突出接触点。
+
+### S01　局部表演 · 73 格
+
+画右先来声音，目光从画左弯道移向失主。
+
+保持　站台和弯道、胯部与持夹手、腰前蓝票夹
+
+画内变化　眼睛、头颈、短发发尾
+
+- F0　等候，画右留空
+- F22　旅客从画外喊，站务员先听见
+- F30　眼睛先移向右侧
+- F34　脸开始跟转
+- F55　脸停，发尾跟过来
+- F63　看清来人，嘴角还平着
+
+风里远处车轮声，画右 [OS] 旅客：等一下！
+
+看清后停十格，切近看她是否认得。
+
+### S02　局部表演 · 45 格
+
+一丝笑意确认找对了人，视线再引向手中的票夹。
+
+保持　肩线、制服领口、虚化站台
+
+画内变化　嘴角、下颌、眼睛
+
+- F0　望向画右
+- F9　嘴角轻弯
+- F24　下巴微收，视线向下
+- F39　目光停在腰前
+
+风声和一丝发梢轻响。
+
+下视线停六格，切到目光落点。
+
+### S03　连续作画 · 100 格
+
+米白袖拇指压稳斜带，藏青袖才松。
+
+保持　站台灰面、机位
+
+画内变化　藏青袖右手、米白袖左手、票夹
+
+- F0　画左单手持夹，画右空
+- F7　水平递向画中
+- F26　夹面停稳，米白袖从右入
+- F43　托住夹背，拇指压在右上角，双方共持
+- F47　站务员抬拇指，食指后松
+- F61　米白袖带票夹向右移
+- F91　票夹全部退出，留下微张的空手
+
+衣袖轻摩，拇指着力一响。皮面擦过后站台声回来。
+
+空手留九格，接下一场。
+
+交接瞬间必须同时看见两人的手和夹面，不能由剪切代替拿稳的过程。
+
+SHOT-EP001-001 站务员胸口略朝画右，侧脸看向画左远处的弯道。她右手捏住蓝票夹左下角，停在腰前。 → 站务员看清了画右的来人，脸朝画右，嘴角还平着，右手仍捏着腰前的票夹。
+SHOT-EP001-002 站务员看清了画右的来人，脸朝画右，嘴角还平着，右手仍捏着腰前的票夹。 → 站务员低头含笑，目光落到腰前，右手捏着蓝票夹左下角，尚未递出。
+SHOT-EP001-003 站务员低头含笑，目光落到腰前，右手捏着蓝票夹左下角，尚未递出。 → 票夹和米白袖口都已离画，只剩画左藏青袖口和站务员微张的右手。
+
+**IMPORTANT CONTEXT:**
+The generated script is in a structured screenplay format with sections marked by 【】brackets (Chinese-style format). This is a VALID and PROFESSIONAL format commonly used in Chinese film production. Scripts that contain all required sections (DIALOGUE with detailed shot breakdowns, CHARACTER PROFILES, SCENE DESCRIPTION, and BLOCKING) should be considered high-quality and well-formatted.
+
+**Evaluation Criteria:**
+Please score the generated script on a scale of 0.0 to 5.0 for each of the following dimensions.
+**IMPORTANT: Scores can be continuous decimal values (e.g., 3.5, 4.2, 2.7). The integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate, but you can use any value between them for more precise evaluation.**
+
+**Scoring Philosophy:**
+- Well-structured scripts with all required sections and detailed descriptions should score 4.5+ on Format Compliance
+- Professional-quality scripts with comprehensive details should score 4.0+ overall
+- Score 5.0 is for truly exceptional, flawless work
+- Be fair and recognize quality work appropriately
+
+For each dimension, use the following general guideline (integer scores are reference points):
+
+- Score 0.0: Completely unusable or fails the requirement.
+- Score 1.0: Very poor quality; severe issues in most parts.
+- Score 2.0: Clearly below acceptable quality; many issues.
+- Score 3.0: Acceptable but with noticeable issues. This is the baseline for functional scripts.
+- Score 4.0: Good quality with only minor issues. Above average but not exceptional.
+- Score 5.0: **Exceptional quality; near-perfect execution with virtually no flaws. Reserve this for truly outstanding work that demonstrates professional-level craftsmanship.**
+
+**You can use decimal values to provide more nuanced scores. For example:**
+- 3.2 = Slightly above acceptable (3.0) but still has noticeable issues
+- 3.7 = Approaching good quality (4.0) but not quite there
+- 4.3 = Good quality (4.0) with some minor positive aspects
+- 4.8 = Very close to exceptional (5.0) but has minor imperfections
+
+Then, judge each dimension more concretely as follows:
+
+1. **Format Compliance (0.0–5.0):**
+Does the output follow the required structured screenplay format? The script should contain all essential sections with proper formatting:
+- **【DIALOGUE】**: Shot-by-shot descriptions with time codes [Xs-Xs], camera movements (e.g., Arc Shot, Handheld Camera Effect), shot types (e.g., Medium Shot, Close-up), and detailed plot descriptions
+- **【CHARACTER PROFILES】**: Physical descriptions (height, build, facial features, hair, clothing) and personality/demeanor for each character
+- **【SCENE DESCRIPTION】**: Setting details and atmospheric description
+- **【BLOCKING】**: Character positioning and movement choreography
+
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely unstructured or missing all required sections.
+   - 1.0: Missing 3+ required sections or severely malformed structure.
+   - 2.0: Missing 2 required sections or multiple sections with poor formatting.
+   - 3.0: All major sections present but with noticeable formatting inconsistencies or incomplete details in 1-2 sections.
+   - 4.0: All required sections present with proper structure. Only minor issues like occasional missing time codes or slight formatting variations.
+   - 4.5-4.9: Excellent format with all sections well-structured. Very minor imperfections such as one or two missing details.
+   - 5.0: **Perfect format with all sections impeccably structured, complete time codes, detailed descriptions, and consistent formatting throughout.**
+
+2. **Shot Division Rationality (0.0–5.0):**
+Is the script segmented into shots reasonably? Do the shot breaks align with narrative beats and emotional shifts without being too fragmented or too long?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: No meaningful shot division; essentially a single block or random splitting.
+   - 1.0: Very unreasonable segmentation; shots break the flow and ignore story structure.
+   - 2.0: Many inappropriate shot boundaries; frequent over- or under-segmentation.
+   - 3.0: Basic correspondence to narrative beats, but with several awkward or suboptimal shot splits.
+   - 4.0-4.4: Well-aligned with emotional and narrative shifts, with only minor segmentation issues.
+   - 4.5-4.9: Excellent shot division that enhances storytelling, with shots clearly aligned to dialogue turns and emotional beats.
+   - 5.0: **Perfectly crafted shot division with every break serving a clear narrative purpose.**
+
+3. **Content Completeness (0.0–5.0):**
+Does the script provide rich, actionable details for filming? Does it supplement necessary visual information that was missing in the source dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Almost no additional visual or staging information beyond the raw dialogue.
+   - 1.0: Very sparse detail; crucial information for filming is largely missing.
+   - 2.0: Some useful details, but important aspects (scene, actions, camera) remain underspecified.
+   - 3.0: Contains enough information to stage the scene, but important visual details are still missing.
+   - 4.0-4.4: Rich and specific details covering visual elements, character actions, and camera work.
+   - 4.5-4.9: Comprehensive details including character profiles, scene atmosphere, blocking, and shot-by-shot descriptions with time codes.
+   - 5.0: **Exceptionally complete with every visual element thoroughly specified and production-ready.**
+
+4. **Narrative Coherence (0.0–5.0):**
+Is the sequence of shots logically connected? Does the visual storytelling flow smoothly and match the context of the dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely incoherent sequence; shots appear random and unrelated to the dialogue.
+   - 1.0: Very confusing progression; frequent contradictions or abrupt jumps.
+   - 2.0: A rough story is visible, but there are many logical gaps, contradictions, or unnatural transitions.
+   - 3.0: Overall story is understandable, but several transitions or details break the narrative flow.
+   - 4.0-4.4: Coherent narrative with smooth transitions and logical shot progression.
+   - 4.5-4.9: Excellent narrative flow with clear blocking, consistent character positions, and seamless transitions between shots.
+   - 5.0: **Perfectly crafted visual narrative with flawless coherence and masterful storytelling.**
+
+**Scoring Guidelines:**
+- Be fair, objective, and recognize quality work appropriately.
+- Scores can be decimal values (e.g., 3.5, 4.2, 4.7) for more precise evaluation.
+- Integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate.
+- Score 3.0 is basic/acceptable quality with noticeable issues.
+- Score 4.0-4.4 is good quality - well-executed with only minor issues.
+- Score 4.5-4.9 is excellent quality - professional-level work with very minor imperfections.
+- Score 5.0 is exceptional/perfect - flawless execution in every aspect.
+- For Format Compliance: Scripts with all required sections properly formatted should score 4.5+.
+- Use decimal values to provide nuanced scores that accurately reflect the quality level.
+
+**Output Format:**
+Return the result in the following JSON format ONLY (no additional text):
+Scores should be numbers (can be integers like 3 or decimals like 3.5, 4.2, etc.):
+{
+  "Format Compliance": [Score as number, e.g., 3.5 or 4],
+  "Shot Division Rationality": [Score as number, e.g., 4.2 or 3],
+  "Content Completeness": [Score as number, e.g., 3.7 or 4],
+  "Narrative Coherence": [Score as number, e.g., 4.1 or 3],
+  "Reasoning": {
+    "Format Compliance": "[Brief explanation]",
+    "Shot Division Rationality": "[Brief explanation]",
+    "Content Completeness": "[Brief explanation]",
+    "Narrative Coherence": "[Brief explanation]"
+  }
+}

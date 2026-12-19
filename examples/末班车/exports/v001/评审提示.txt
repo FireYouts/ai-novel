@@ -1,0 +1,325 @@
+You are a professional film director and script supervisor. Your task is to evaluate the quality of a generated shooting script based on the provided coarse-grained dialogue and context.
+
+**Input Data:**
+- **Source Dialogue:** # EP001 末班车
+
+人物：小满、父亲
+
+## EP001-SC001 内 · 公交车前门 · 夜
+
+[画面文字] 新线首夜　末班车
+
+小满独自值乘。车停在终点，后视镜里只剩一排排空座。她的右手伸向关门键。
+
+[SFX] 右侧踏板吱呀一响。
+
+小满停住手，只往右瞥了一眼。
+
+小满：师傅，到终点了。
+
+灰布袖套从右边伸来，袖口缝着三针红线。父亲用右手把一枚硬币送进投币口。
+
+[SFX] 当啷。
+
+小满认出自己昨晚缝的针脚，抬起眼。
+
+小满：爸？
+
+父亲站在门内，右手空着，冲女儿扬了扬眉毛。
+
+父亲：头一趟，爸给你开个张。
+
+小满抿着嘴角，冲投币箱努了努嘴。
+
+小满：晚啦。
+
+透明小窗里，两枚硬币挨在一起。
+
+[OS] 小满：我妈刚下车。
+
+父亲低头，目光从一枚挪到另一枚，乐了。
+
+父亲：嘿，她还叫我别来。
+
+- **Generated Script:** 【DIALOGUE】
+[0s-4s] SHOT-EP001-001 EP001-SC001「后视镜里只剩一排排空座」 中景，驾驶员右后侧向前，机位与坐姿眼睛齐高，画面上沿留出后视镜，右边停在关门键外。 固定。 右手向黄键伸去。门边传来吱呀声，食指停在键上方一指宽。她往右下瞥向踏板，开口提醒。 怠速声很轻。画右踏板吱呀一响，手停。小满：师傅，到终点了。 新线首夜　末班车（后期叠在左下空位，镜内第 0 至 47 格）
+[4s-6s] SHOT-EP001-002 EP001-SC001「灰布袖套从右边伸来，袖口缝着三针红线」 手部特写，从车尾侧微俯箱口，只到银边以下一指，不见下层验币窗。 固定。 手沿右上至左下靠近缝口。下半枚入缝，拇指和食指才分开，硬币落尽。空指在上方一顿。 币沿擦过银边，脱手后当啷一声，尾响拖到下一镜。
+[6s-10.5s] SHOT-EP001-003 EP001-SC001「父亲站在门内，右手空着，冲女儿扬了扬眉毛」 双人中景，从车厢向前，机位在两人眼高之间。下切线经过箱口，挡住验币窗。 固定。 父亲收回右手，小满顺着袖子抬眼看他的脸，叫出声。父亲眉毛一扬，笑着接话。 上镜金属尾音。小满：爸？ 父亲：头一趟，爸给你开个张。
+[10.5s-13s] SHOT-EP001-004 EP001-SC001「小满抿着嘴角，冲投币箱努了努嘴」 从父亲一侧靠车尾的位置拍小满右侧近景，保留画右边一窄条父亲的深绿上臂外缘。 固定。 她抿住嘴角，酒窝露出来，眼睛先往右下落，再朝箱子努嘴，轻声答话。 小满：晚啦。尾音挑起，等一小拍才切。
+[13s-16s] SHOT-EP001-005 EP001-SC001「透明小窗里，两枚硬币挨在一起」 物件特写，自车尾一侧俯看验币窗，画面只留浅槽及窗框一圈。 固定。 整幅留画，声音进来时不另切人脸。窗面反光始终避开两枚钱接壤的那一点。 先留十八格怠速。[OS] 小满：我妈刚下车。等父亲听明白，才切回他。
+[16s-20s] SHOT-EP001-006 EP001-SC001「父亲低头，目光从一枚挪到另一枚，乐了」 中近景，从女儿一侧靠车尾的位置对父亲轻微仰拍，画左下保留她湖蓝色肩头。 固定。 父亲低头，眼珠在箱里两点间挪了一下。鼻子里笑出一声，抬眼看女儿，把话说完。 父亲：嘿，她还叫我别来。句尾留十二格怠速，切黑。
+【CHARACTER PROFILES】
+## 人物 · 小满
+
+- 外观特征：二十四岁，脸圆，黑发在后颈扎短马尾，右鬓留一缕碎发。下眼睑有浅浅卧蚕，笑时右颊有个酒窝。穿湖蓝短袖制服，领口一粒白扣。
+- 本集状态：EP001-SC001 全程坐驾驶席，左手搭方向盘，右手伸向关门键后停在上方。先按惯例提醒乘客，认出父亲后藏不住笑。
+- 角色声线：年轻明亮，中高音，提醒乘客时尾音平，跟家里人说话时尾音略往上翘。
+- 声音参考：待选型
+## 人物 · 父亲
+
+- 外观特征：五十来岁，短寸头，两鬓花白，方下巴，浓眉，笑起来眼尾有两条细纹。穿褪色的深绿工装，右前臂戴浅灰布袖套，袖口缝着三针红线。食指和拇指有薄茧。
+- 本集状态：EP001-SC001 从右侧前门上车，站在门内。右手送入一枚硬币后空手收回身侧，左手一直扶门侧黄竖杆。
+- 角色声线：成年中低音，发声靠前，带一点沙，得意时把字咬得很清楚，笑声从鼻腔漏出。
+- 声音参考：待选型
+【SCENE DESCRIPTION】
+## 地点 · 公交车前门
+
+- 外观特征：从车厢往前看，驾驶席在左，前门在右。左上宽后视镜斜对车尾，镜中能看到两排蓝椅。方向盘右方是黄色关门键，离驾驶员一前臂。空出驾驶席和门侧黄竖杆之间的一段距离，投币箱靠门，低于站者腰带。
+- 本集状态：EP001-SC001 末班停稳，车门始终开着，顶灯暖白，门外蓝灰夜色。踏板在进入门内前的一级台阶上。人一旦站上车内地板便能伸手触及箱口。
+## 道具 · 投币箱
+
+- 外观特征：深青色方箱，上端窄银边横缝，缝下有一块向车厢倾斜的透明验币窗，背后是浅槽。浅槽朝镜头一侧有挡边，最多能并排放三枚硬币，侧光下可从上方和后方看清。
+- 本集状态：EP001-SC001 母亲先前投的一枚仍在槽里，父亲投下第二枚后相邻停稳。仅在第五镜看清窗内。
+## 道具 · 硬币
+
+- 外观特征：圆形银白色一元硬币，边缘一圈细齿。由边缘读数量，表面雕纹做低反差色块，不出可辨文字。
+- 本集状态：EP001-SC001 旧的一枚偏哑光，留在槽左。父亲带来的一枚边缘较亮，落在槽右。两枚钱互不遮挡。
+【BLOCKING】
+# EP001 末班车 · 分镜
+
+## 场景站位 · EP001-SC001 · 公交车前门
+
+- 人物与轴线：摄影机在二人连线靠车尾的一侧，朝挡风玻璃拍。小满坐画左，父亲站画右，投币箱夹在中间偏右。对话时小满看右上，父亲看左下。两人看钱时目光落向中间下方。
+- 光线：车顶暖白光。门口从画右漏进一条蓝色冷光，把灰袖套从车身里分出来。
+- 持物：父亲左手扶杆，右手投一枚钱。小满左手搭方向盘，右手伸向关门键，全程没按下去。投币箱浅槽里已有一枚钱，前四镜不露数量。
+
+
+# 导演分镜表
+
+每镜从 0 计格，按剪辑段 24 fps。
+
+眼睑、硬币和针脚用窄色线，驾驶席与车窗压低线色，手指轮廓比袖口略实。
+
+前门顶灯暖白，右侧一点蓝色夜光。验币窗只在边角留反光。
+
+镜内空座只画蓝色椅背与窄缝，币面花纹压低，三针红线是唯一高饱和暖色细节。
+
+## S01 至 S06　先以为有人坐错车，再知道当爸的想给头一天出车的女儿捧场。看清两枚钱，才知道家里还有位更早来的。
+
+不上车外拍进站，不切母亲的回忆。由投币人、币数和女儿的画外回答，把三个人放进同一件事。
+
+夜色和车内旧蓝漆垫底，暖色肤光抬起父女表情。银边和红线分两拍亮出来。
+
+### S01　局部表演 · 96 格
+
+手已经够到黄键，右侧却有脚步声。
+
+保持　后视镜里的空座、方向盘和左手、关门键
+
+画内变化　右前臂和食指、眼睛和嘴
+
+- F0　后视镜中的空座，左下叠首夜时间字
+- F22　右手伸向黄键
+- F36　踏板响，食指停住
+- F41　斜眼看右下
+- F48　撤时间字，提醒来人
+- F89　句尾落定，右手未按
+
+怠速上方只露一次踏板吱呀，小满先瞥一眼才开口。
+
+提醒说完切向她看的手，不抢先给来人的脸。
+
+### S02　连续作画 · 48 格
+
+一块钱真投了，露出缝过的袖口。
+
+保持　箱口银边、下缘裁窗位置
+
+画内变化　灰袖口、右手拇指和食指、硬币
+
+- F0　右手捏币入画
+- F15　币的下缘碰到缝口
+- F21　入缝一半后松指
+- F26　硬币消失在缝下，响一声
+- F31　空指停，红线留在明处
+
+先一点金属轻擦，再当啷一声，尾音留给下一镜。
+
+手空了、红线看清，回到小满认人的视线，第一次放进父亲的脸。
+
+捏持、入缝、放开必须连续看清，硬币不能在手指仍合拢时穿过皮肤。
+
+### S03　局部表演 · 108 格
+
+小满叫出爸，父亲扬眉等她夸。
+
+保持　驾驶席和竖杆、父亲左手、投币口位置
+
+画内变化　父亲右前臂与眉口、小满目光、下颌和嘴角
+
+- F0　空指仍在银边上方，小满看红线
+- F7　父亲收回右臂，小满顺袖子抬眼
+- F22　女儿认出人，喊爸
+- F34　父亲扬眉接话
+- F95　话尾落下，女儿嘴角要翘
+
+听见一小截金属余响。女儿只叫一声，父亲接住这句。
+
+等父亲把开张说完才切女儿。先交代他的用意再看她忍笑。
+
+### S04　局部表演 · 60 格
+
+酒窝泄露笑意，视线给出证据方向。
+
+保持　领口白扣、右缘深绿上臂
+
+画内变化　右颊与嘴角、眼睑、下颌
+
+- F0　仰看父亲
+- F9　抿嘴露酒窝
+- F18　视线落向右下
+- F23　朝箱子努嘴
+- F31　说晚啦
+- F49　嘴角松开，继续看窗
+
+尾音轻抬，停十一格。
+
+顺右下目线切透明小窗，不把下一句提前盖过观众数钱的机会。
+
+### S05　留画 · 72 格
+
+两枚硬币并排，先读数量，后听身份。
+
+保持　窗框与浅槽、两枚硬币、玻璃反光
+
+画内变化　无
+
+- F0　两枚硬币都静止
+- F18　女儿画外说母亲刚下车
+- F53　留足一拍等父亲想明白
+
+低怠速不断。小满在车内左方说话，没加旁白或第二次落币声。
+
+听完话才看父亲，观众比他先把两枚钱认全。
+
+### S06　局部表演 · 96 格
+
+父亲真去数了数，忍不住笑出声。
+
+保持　扶杆手与黄杆、左下女儿肩线
+
+画内变化　眼睛、下颌和颈部、眉尾与嘴角
+
+- F0　看女儿，眉梢还抬着
+- F7　低头看箱
+- F20　视线从一枚移到另一枚
+- F31　鼻子里笑一声
+- F42　抬眼回到女儿，说后半句
+- F84　眼尾挤出笑纹
+
+嘿从鼻子里漏出来。末字后留十二格怠速。
+
+停在他的笑上切黑，省去再次交代母亲的一刀。
+
+SHOT-EP001-001 小满坐在驾驶席，左手搭方向盘，看后视镜里的空座，右手刚离开腿面。 → 小满右手悬着，目光在画右下方，父亲在画外站稳，车门仍开。
+SHOT-EP001-002 画右的父亲右手食指和拇指竖捏一枚硬币上缘，灰袖套的红线刚入画。投币缝在左下。 → 钱已入箱，右手空指尚在缝口上方。袖口三针红线正对镜头。
+SHOT-EP001-003 画左小满眼睛落在右下方的红线。画右父亲左手扶黄杆，右手空指仍在箱口上方。 → 父亲右臂垂在身侧，左手还扶黄杆，低眼看女儿。小满仰头看着他，嘴角快翘起来。
+SHOT-EP001-004 小满仍仰脸看画右上方的父亲，嘴角刚有一点弧度。 → 小满目光落向右下方验币窗，嘴角松开。父亲还在原地。
+SHOT-EP001-005 浅槽左边一枚旧币，右边一枚亮币，边缘相挨，均已停稳。 → 两枚钱各自在原处，能看清两个完整的圆。
+SHOT-EP001-006 父亲左手扶黄杆，脸还朝画左的小满，眉毛抬着，笑意收在嘴角。 → 父亲眉毛落平，笑纹挤到眼尾，视线回到女儿脸上。手没离杆。
+
+**IMPORTANT CONTEXT:**
+The generated script is in a structured screenplay format with sections marked by 【】brackets (Chinese-style format). This is a VALID and PROFESSIONAL format commonly used in Chinese film production. Scripts that contain all required sections (DIALOGUE with detailed shot breakdowns, CHARACTER PROFILES, SCENE DESCRIPTION, and BLOCKING) should be considered high-quality and well-formatted.
+
+**Evaluation Criteria:**
+Please score the generated script on a scale of 0.0 to 5.0 for each of the following dimensions.
+**IMPORTANT: Scores can be continuous decimal values (e.g., 3.5, 4.2, 2.7). The integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate, but you can use any value between them for more precise evaluation.**
+
+**Scoring Philosophy:**
+- Well-structured scripts with all required sections and detailed descriptions should score 4.5+ on Format Compliance
+- Professional-quality scripts with comprehensive details should score 4.0+ overall
+- Score 5.0 is for truly exceptional, flawless work
+- Be fair and recognize quality work appropriately
+
+For each dimension, use the following general guideline (integer scores are reference points):
+
+- Score 0.0: Completely unusable or fails the requirement.
+- Score 1.0: Very poor quality; severe issues in most parts.
+- Score 2.0: Clearly below acceptable quality; many issues.
+- Score 3.0: Acceptable but with noticeable issues. This is the baseline for functional scripts.
+- Score 4.0: Good quality with only minor issues. Above average but not exceptional.
+- Score 5.0: **Exceptional quality; near-perfect execution with virtually no flaws. Reserve this for truly outstanding work that demonstrates professional-level craftsmanship.**
+
+**You can use decimal values to provide more nuanced scores. For example:**
+- 3.2 = Slightly above acceptable (3.0) but still has noticeable issues
+- 3.7 = Approaching good quality (4.0) but not quite there
+- 4.3 = Good quality (4.0) with some minor positive aspects
+- 4.8 = Very close to exceptional (5.0) but has minor imperfections
+
+Then, judge each dimension more concretely as follows:
+
+1. **Format Compliance (0.0–5.0):**
+Does the output follow the required structured screenplay format? The script should contain all essential sections with proper formatting:
+- **【DIALOGUE】**: Shot-by-shot descriptions with time codes [Xs-Xs], camera movements (e.g., Arc Shot, Handheld Camera Effect), shot types (e.g., Medium Shot, Close-up), and detailed plot descriptions
+- **【CHARACTER PROFILES】**: Physical descriptions (height, build, facial features, hair, clothing) and personality/demeanor for each character
+- **【SCENE DESCRIPTION】**: Setting details and atmospheric description
+- **【BLOCKING】**: Character positioning and movement choreography
+
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely unstructured or missing all required sections.
+   - 1.0: Missing 3+ required sections or severely malformed structure.
+   - 2.0: Missing 2 required sections or multiple sections with poor formatting.
+   - 3.0: All major sections present but with noticeable formatting inconsistencies or incomplete details in 1-2 sections.
+   - 4.0: All required sections present with proper structure. Only minor issues like occasional missing time codes or slight formatting variations.
+   - 4.5-4.9: Excellent format with all sections well-structured. Very minor imperfections such as one or two missing details.
+   - 5.0: **Perfect format with all sections impeccably structured, complete time codes, detailed descriptions, and consistent formatting throughout.**
+
+2. **Shot Division Rationality (0.0–5.0):**
+Is the script segmented into shots reasonably? Do the shot breaks align with narrative beats and emotional shifts without being too fragmented or too long?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: No meaningful shot division; essentially a single block or random splitting.
+   - 1.0: Very unreasonable segmentation; shots break the flow and ignore story structure.
+   - 2.0: Many inappropriate shot boundaries; frequent over- or under-segmentation.
+   - 3.0: Basic correspondence to narrative beats, but with several awkward or suboptimal shot splits.
+   - 4.0-4.4: Well-aligned with emotional and narrative shifts, with only minor segmentation issues.
+   - 4.5-4.9: Excellent shot division that enhances storytelling, with shots clearly aligned to dialogue turns and emotional beats.
+   - 5.0: **Perfectly crafted shot division with every break serving a clear narrative purpose.**
+
+3. **Content Completeness (0.0–5.0):**
+Does the script provide rich, actionable details for filming? Does it supplement necessary visual information that was missing in the source dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Almost no additional visual or staging information beyond the raw dialogue.
+   - 1.0: Very sparse detail; crucial information for filming is largely missing.
+   - 2.0: Some useful details, but important aspects (scene, actions, camera) remain underspecified.
+   - 3.0: Contains enough information to stage the scene, but important visual details are still missing.
+   - 4.0-4.4: Rich and specific details covering visual elements, character actions, and camera work.
+   - 4.5-4.9: Comprehensive details including character profiles, scene atmosphere, blocking, and shot-by-shot descriptions with time codes.
+   - 5.0: **Exceptionally complete with every visual element thoroughly specified and production-ready.**
+
+4. **Narrative Coherence (0.0–5.0):**
+Is the sequence of shots logically connected? Does the visual storytelling flow smoothly and match the context of the dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely incoherent sequence; shots appear random and unrelated to the dialogue.
+   - 1.0: Very confusing progression; frequent contradictions or abrupt jumps.
+   - 2.0: A rough story is visible, but there are many logical gaps, contradictions, or unnatural transitions.
+   - 3.0: Overall story is understandable, but several transitions or details break the narrative flow.
+   - 4.0-4.4: Coherent narrative with smooth transitions and logical shot progression.
+   - 4.5-4.9: Excellent narrative flow with clear blocking, consistent character positions, and seamless transitions between shots.
+   - 5.0: **Perfectly crafted visual narrative with flawless coherence and masterful storytelling.**
+
+**Scoring Guidelines:**
+- Be fair, objective, and recognize quality work appropriately.
+- Scores can be decimal values (e.g., 3.5, 4.2, 4.7) for more precise evaluation.
+- Integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate.
+- Score 3.0 is basic/acceptable quality with noticeable issues.
+- Score 4.0-4.4 is good quality - well-executed with only minor issues.
+- Score 4.5-4.9 is excellent quality - professional-level work with very minor imperfections.
+- Score 5.0 is exceptional/perfect - flawless execution in every aspect.
+- For Format Compliance: Scripts with all required sections properly formatted should score 4.5+.
+- Use decimal values to provide nuanced scores that accurately reflect the quality level.
+
+**Output Format:**
+Return the result in the following JSON format ONLY (no additional text):
+Scores should be numbers (can be integers like 3 or decimals like 3.5, 4.2, etc.):
+{
+  "Format Compliance": [Score as number, e.g., 3.5 or 4],
+  "Shot Division Rationality": [Score as number, e.g., 4.2 or 3],
+  "Content Completeness": [Score as number, e.g., 3.7 or 4],
+  "Narrative Coherence": [Score as number, e.g., 4.1 or 3],
+  "Reasoning": {
+    "Format Compliance": "[Brief explanation]",
+    "Shot Division Rationality": "[Brief explanation]",
+    "Content Completeness": "[Brief explanation]",
+    "Narrative Coherence": "[Brief explanation]"
+  }
+}

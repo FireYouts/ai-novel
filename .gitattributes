@@ -1,0 +1,5 @@
+* text=auto eol=lf
+jobs/**/inputs/** -text
+examples/*/inputs/** -text
+# Preserve the original PROSE excerpts, including line endings and Markdown breaks.
+library/prose/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

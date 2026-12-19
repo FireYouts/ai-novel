@@ -1,0 +1,19 @@
+{
+  "schema": "ai-storyboard/1",
+  "title": "灯",
+  "fps": 24,
+  "brief": "动画短片，2到4镜。按剧本演，手电只作背景设定。最简单的镜头讲清楚。",
+  "frames": 288,
+  "inputs": {
+    "novel": {
+      "file": "inputs/小说.txt",
+      "original": "灯.txt",
+      "sha256": "5e81989706541cdede9fe480b4395eb2483cae779880e0dc9f0d674aa45a1880"
+    },
+    "script": {
+      "file": "inputs/剧本.md",
+      "original": "灯.md",
+      "sha256": "e66d67199b4d5f9cdc094c189b6c3f5323b03b992e59e9c65f0fe583e4ddfe15"
+    }
+  }
+}
