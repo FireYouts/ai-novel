@@ -1,0 +1,100 @@
+{
+  "id": "S69",
+  "storyboard_id": "SHOT-EP001-069",
+  "purpose": "达妮卡先管两盒有没有对齐，薇斯纳才笑出声。",
+  "layout": "高于桌面半臂的双人近景，50mm，盒子在下沿。",
+  "camera": "由盒沿缓抬到肩线。",
+  "action": "黑手套只往前推了半指。两盖齐平，薇斯纳肩头抖了两下，一头埋进达妮卡右肩。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "道具·饵盒",
+    "道具·折椅与小桌",
+    "道具·毛毯",
+    "道具·小灯"
+  ],
+  "start": "两道封条都完好，左盒稍稍歪出一个角。 → 切至 左盒歪着，达妮卡的食指悬在盒角，薇斯纳低着头。",
+  "end": "薇斯纳额头抵在画面靠左的那侧肩头，达妮卡右肩微沉。 → 切至 薇斯纳正靠在达妮卡右肩，位置在画左，毯角跟着笑轻颤。",
+  "use": [
+    0,
+    48
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Tin corners tick, restrained laughter leaks through the nose. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "高于桌面半臂的双人近景，50mm，盒子在下沿。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-dusk.png",
+      "use": "核对饵盒（盒角和封条状态）、折椅与小桌（椅面与木框位置）、毛毯（绒边与湿痕）、小灯（光位与暖色范围）。",
+      "files_by_asset": {
+        "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+        "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+        "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+        "道具·小灯": "inputs/art/v002/prop-dusk.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-warm3.png",
+      "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180069,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Close two-shot, both tins at the bottom. A black fingertip nudges the crooked one half a finger width into alignment. Tilt up to the blonde's shoulders shaking twice as she buries her forehead against her companion's right shoulder. It dips slightly.",
+  "sound_note": "盒角微微一嗒，压着的笑从鼻子里漏出来。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。高于桌面半臂的双人近景，50mm，盒子在下沿。两只带封条的同款铁盒在小灯前略错开，右边黑手套伸出一指，左侧金发下半张脸已经藏在毯子里。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    3044,
+    3092
+  ],
+  "animatic": {
+    "file": "inputs/previz/v002/S69.mp4",
+    "method": "分层动作预演 · 高于桌面半臂的双人近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "达妮卡右食指刚触到左盒一角，尚未推齐。",
+      "phase": "contact",
+      "contact": "食指落在盒盖右角，推动时保持指腹接触，不能穿进金属。"
+    },
+    {
+      "frame": 7,
+      "pose": "右手食指只推左盒右角一点，盒边齐平，薇斯纳闭眼忍笑。"
+    },
+    {
+      "frame": 36,
+      "pose": "右手收回毯里，薇斯纳笑着压到达妮卡右肩，达妮卡低头看向她。"
+    }
+  ],
+  "first": "inputs/keys/v003/S69-00b.png",
+  "guides": [
+    {
+      "frame": 7,
+      "file": "inputs/keys/v004/S69-07.png"
+    },
+    {
+      "frame": 36,
+      "file": "inputs/keys/v004/S69-36.png"
+    }
+  ],
+  "key_review": "F7 黑底红钉右腕向下，手背朝前，食指在三根蜷指的右侧刚好落左盒右角，两盒沿已平。F36 右手收进毯里，画左薇斯纳额侧靠在画右达妮卡自己的右肩，两人前额相贴，嘴角眼神与 S70 一致。"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "S67",
+  "storyboard_id": "SHOT-EP001-067",
+  "purpose": "用摊手把刚才的发现原样还给她。",
+  "layout": "达妮卡近景，隔薇斯纳肩平视，65mm。",
+  "camera": "固定，留左侧视线空间。",
+  "action": "达妮卡向左摊开黑手套。薇斯纳停了一下，低头缩回手。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "道具·毛毯"
+  ],
+  "start": "第一道纸条从盖到盒身连成一整片，停住二十四格以上。 → 切至 薇斯纳从画左慢慢抬头，达妮卡已抬眼等她。",
+  "end": "掌心空着，停在两人中间，毯下鼓起一点。 → 切至 第一盒在右，左边只有一截起伏的毯沿。",
+  "use": [
+    0,
+    40
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "A soft blanket rustle. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "达妮卡近景，隔薇斯纳肩平视，65mm。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-dusk.png",
+      "use": "核对毛毯（绒边与湿痕）。",
+      "files_by_asset": {
+        "道具·毛毯": "inputs/art/v002/prop-dusk.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-warm3.png",
+      "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180067,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level view over the blonde's shoulder. The teal-haired woman offers an empty black palm to the left as she asks a short question. The blonde waits, looks down and retracts her hand under the blanket.",
+  "sound_note": "达妮卡：你的呢？尾音平，不催。毯子窸窣。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。达妮卡近景，隔薇斯纳肩平视，65mm。左下角是一绺湿金发，右边达妮卡脸颊有一线暖光，眼神朝左，黑手套手背朝上，指尖尚拢。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    2940,
+    2980
+  ],
+  "animatic": {
+    "file": "inputs/previz/v002/S67.mp4",
+    "method": "分层动作预演 · 达妮卡近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "达妮卡虚搭右手，抬眼等薇斯纳回应。"
+    },
+    {
+      "frame": 10,
+      "pose": "达妮卡问起，腕带随右前臂转向左方，四指松卷，拇指在上。"
+    },
+    {
+      "frame": 18,
+      "pose": "朝画左摊空掌，指向左、掌纹露向镜头，达妮卡仍在说话。"
+    },
+    {
+      "frame": 34,
+      "pose": "收声等着，右掌向上不动。前景薇斯纳低下头，手缩回毯下。"
+    }
+  ],
+  "first": "inputs/keys/v003/S67-00c.png",
+  "guides": [
+    {
+      "frame": 10,
+      "file": "inputs/keys/v004/S67-10.png"
+    },
+    {
+      "frame": 18,
+      "file": "inputs/keys/v004/S67-18.png"
+    },
+    {
+      "frame": 34,
+      "file": "inputs/keys/v004/S67-34.png"
+    }
+  ],
+  "key_review": "三张补图已核原尺寸和宽幅。由掌背朝镜卷指换掌向，腕带随腕旋，F18 和 F34 掌面斜向上，四指左伸、拇指在上，小指在下，五指分明。F34 左前景金发下沉，收手藏在毯外画下，只读到肩、发和毯子反应。"
+}

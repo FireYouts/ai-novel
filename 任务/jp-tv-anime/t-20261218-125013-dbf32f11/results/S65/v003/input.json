@@ -1,0 +1,212 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S65",
+    "storyboard_id": "SHOT-EP001-065",
+    "purpose": "说要继续钓，两人却都坐得稳稳的。",
+    "layout": "桌高偏薇斯纳一侧的双人近景，50mm。",
+    "camera": "沿桌面向右平移一小段，跟到她摊开的掌心。",
+    "action": "她松开一指，等了半拍，索性把整只手从毯子下伸向达妮卡。达妮卡从自己一侧把铁盒推来。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·毛毯",
+      "道具·双竿钓组",
+      "道具·饵盒",
+      "道具·小灯",
+      "道具·折椅与小桌"
+    ],
+    "start": "两个圈垂在指间，薇斯纳还没有松开自己这一头。 → 切至 薇斯纳看着两个线环，自己的白手套还钩住线头。",
+    "end": "盒子碰到摊开的指尖，盖口还背光。 → 切至 铁盒短边碰着白手套，纸条的一小截藏在暗处。",
+    "use": [
+      0,
+      60
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Soft wool and a light tin slide. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "桌高偏薇斯纳一侧的双人近景，50mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对毛毯（绒边与湿痕）、双竿钓组（蓝金归属与线位）、饵盒（盒角和封条状态）、小灯（光位与暖色范围）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+          "道具·小灯": "inputs/art/v002/prop-dusk.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 73,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180065,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Close two-shot at table height. Track right as the blonde releases one finger, pauses briefly in her request and offers her open white palm from beneath the blanket. A tin slides over to touch her fingers, lid still in shadow.",
+    "sound_note": "薇斯纳：还差半条。借我点饵？第一句落下等半拍，再把后半句说得漫不经心。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。桌高偏薇斯纳一侧的双人近景，50mm。左近侧金发下的眼睛对着线环，黑手套两指勾线，右侧桌角的小铁盒只见暗面，前景有柔软毯边。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2826,
+      2886
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S65.mp4",
+      "method": "分层动作预演 · 桌高偏薇斯纳一侧的双人近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "白手尚未松线，黑色右手的食指、中指各挑一圈，准备开口讨盒。"
+      },
+      {
+        "frame": 29,
+        "pose": "薇斯纳刚松开线头，停半拍，两人都闭口，达妮卡双指放松。"
+      },
+      {
+        "frame": 43,
+        "pose": "薇斯纳向右摊开白手，开口借饵，达妮卡闭口垂眼，黑手搭上盒盖。"
+      },
+      {
+        "frame": 58,
+        "pose": "达妮卡将闭着的盒子推到白手边，薇斯纳收声，两人向下看。",
+        "phase": "contact",
+        "contact": "白手指尖抵住盒左侧短边，黑手仍在盖上，盒子不打开。"
+      }
+    ],
+    "first": "inputs/keys/v003/S65-00b.png",
+    "guides": [
+      {
+        "frame": 29,
+        "file": "inputs/keys/v004/S65-29.png"
+      },
+      {
+        "frame": 43,
+        "file": "inputs/keys/v004/S65-43.png"
+      },
+      {
+        "frame": 58,
+        "file": "inputs/keys/v004/S65-58.png"
+      }
+    ],
+    "key_review": "三张按原图和宽幅复核。F29 左侧白手拇食松开。F43 与 F58 白掌向上，拇指在近侧下缘，四指朝右，黑手手背朝上，画右拇指贴盒沿，红钉腕带随手过来。F43 到 F58 盒子滑向左，白手指尖接住盒角，宽幅内留住接点。",
+    "correction": {
+      "parent": "v002",
+      "reason": "补‘半条’开口到圆唇和伸到盒前的中间手势，停半拍再问借饵。白手套掌心朝上、拇指在近侧，黑手背朝镜先悬停再推盒。",
+      "windows": [
+        {
+          "range": [
+            12,
+            25
+          ],
+          "cells": [
+            [
+              "inputs/keys/v005/S65-19.png",
+              6
+            ],
+            [
+              "inputs/keys/v005/S65-23.png",
+              7
+            ]
+          ]
+        },
+        {
+          "range": [
+            30,
+            55
+          ],
+          "cells": [
+            [
+              "inputs/keys/v005/S65-31.png",
+              3
+            ],
+            [
+              "inputs/keys/v005/S65-34.png",
+              4
+            ],
+            [
+              35,
+              3
+            ],
+            [
+              39,
+              2
+            ],
+            [
+              42,
+              1
+            ],
+            [
+              44,
+              3
+            ],
+            [
+              47,
+              4
+            ],
+            [
+              48,
+              4
+            ],
+            [
+              52,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Close two-shot at table height. Track right as the blonde releases one finger, pauses briefly in her request and offers her open white palm from beneath the blanket. A tin slides over to touch her fingers, lid still in shadow.\noverall_soundscape: Soft wool and a light tin slide. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-dusk.png": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S65-00b.png": "cccd642227ad064c871a2c2c74990fd47e071a1899d7a457c78bad39e2457581",
+    "inputs/keys/v004/S65-29.png": "ea26f655740c7382a36e0081e64111a42cfaf153018a3c4fe2738966ea09a208",
+    "inputs/keys/v004/S65-43.png": "21e1ce87b2681a0716298a353c14c9a1a1cff3cfca4a0066e04d3df851395117",
+    "inputs/keys/v004/S65-58.png": "eda4f46de02d806d50f25fd91ca45467ec360293c2a5a8b93d4770bda6ae7e25",
+    "results/S65/v002/take.mp4": "ce6bdca7f0ec1ed76d4c2757641e5847b82321895f40a9e9d5540ef7c934d00f",
+    "results/S65/v002/review.json": "301e4cf3d3a8ddcfffaf29d7002cad2becb53d75867d4af269c5f94d59655980",
+    "inputs/keys/v005/S65-19.png": "810a4766daa43f69b9f61c7deb082283d36be11f9ab4b704d3ba4dbfc62d625f",
+    "inputs/keys/v005/S65-23.png": "dcb8b338598a76512202667b3018ee2990394c19a3670cb7dc09bec366728071",
+    "inputs/keys/v005/S65-31.png": "26332f621160ce83e4d2eeb7fb5cc1e70978d8877dc2ccd01276a8fef87d117b",
+    "inputs/keys/v005/S65-34.png": "dd9f8c148038d8aeeb4852b19173872ae8942d101cc179184e2e38b3d72c5276"
+  }
+}

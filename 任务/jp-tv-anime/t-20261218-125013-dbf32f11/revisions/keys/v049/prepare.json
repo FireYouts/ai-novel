@@ -1,0 +1,132 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "board_hash": "f235b0b8a6e2793cbfc6df1fde95d1771ea743a24a0e4bf6d25ba54adc6cb7b2",
+  "production_hash": "8661bb2794f00b52b9e998261ec2213657d3882b2cdee9f80540b18b0b084485",
+  "pilot": "S50",
+  "changed": [
+    "S69"
+  ],
+  "bound": 82,
+  "total": 82,
+  "through": "keys",
+  "prepared": [
+    {
+      "id": "S50",
+      "use": [
+        0,
+        51
+      ],
+      "source_frames": 56,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "canvas": [
+        1344,
+        768
+      ],
+      "keys": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/keys/v002/S50-00d.png",
+          "slot": "first",
+          "edit_frame": 2126,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "2679cab50085ce0ef5617faadb9db078a4b667155ca8b5aa14b1a8d7ab3ca970"
+        },
+        {
+          "frame": 21,
+          "source_frame": 21,
+          "file": "inputs/keys/v002/S50-21e.png",
+          "slot": "guide",
+          "edit_frame": 2147,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "29dc64d75f8a45e7240e454152306c1d59176933a6b5c18809528452044eb852"
+        },
+        {
+          "frame": 50,
+          "source_frame": 50,
+          "file": "inputs/keys/v002/S50-50e.png",
+          "slot": "guide",
+          "edit_frame": 2176,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "64904a2c90c49833648fa6af7f738d29ae631104ff328685acb1292283930bb3"
+        }
+      ],
+      "input_hash": "605cf93748fcb98f292db7ba606b9de38add400728073cadcd5ba9c5a46ff796"
+    },
+    {
+      "id": "S69",
+      "use": [
+        0,
+        48
+      ],
+      "source_frames": 56,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "canvas": [
+        1344,
+        768
+      ],
+      "keys": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/keys/v003/S69-00b.png",
+          "slot": "first",
+          "edit_frame": 3044,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "e6f5286f7f3dba7968661bad87b0d0afeb1b34e2799f025609a772e627740a30"
+        },
+        {
+          "frame": 7,
+          "source_frame": 7,
+          "file": "inputs/keys/v004/S69-07.png",
+          "slot": "guide",
+          "edit_frame": 3051,
+          "size": [
+            1659,
+            948
+          ],
+          "sha256": "61a4426238de41174531ab0a112e8fef89d39f4198e02c360cf2121bfcd8918f"
+        },
+        {
+          "frame": 36,
+          "source_frame": 36,
+          "file": "inputs/keys/v004/S69-36.png",
+          "slot": "guide",
+          "edit_frame": 3080,
+          "size": [
+            1659,
+            948
+          ],
+          "sha256": "6d5a0eb487f13be7ea833fc103377391d68919a5f0179537b10ac1f56ad2762e"
+        }
+      ],
+      "input_hash": "33cabcb1462cf172725ae2d4aa094cbc486a25fa5d690c9039b44875fab9b140"
+    }
+  ],
+  "sampled": false,
+  "review_hash": "55a94ac22469c5b9f2fd3be466aef0660418fe849e1790fc667d5c273f721ca6",
+  "previous_board_hash": "322981dff1901c01ee17114723a70cec9a92abdeed5711d150e309eea09b5c53",
+  "previous_production_hash": "6761f18391f43aae145f8393d0b0bd512e9fa44dce12b86dec8155f96f9ae3fc",
+  "applied": true,
+  "file": "revisions/keys/v049/prepare.json"
+}

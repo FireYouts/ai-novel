@@ -1,0 +1,125 @@
+{
+  "left": {
+    "source": "results/S68/v001/take.mp4",
+    "sha256": "afff3acb73a5d4e197f7a1c045c4b72c6e3590ce3a7cf742baae20999cb0ba37",
+    "use": [
+      0,
+      64
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      64
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 6,
+        "seen": "毯边退，左侧露出盒角。",
+        "heard": "试映只有水声。"
+      },
+      {
+        "frame": 10,
+        "seen": "左盒仍有一段在画外，纸封已经露面。",
+        "heard": "原片有擦声，试映无动作点。"
+      },
+      {
+        "frame": 22,
+        "seen": "左盒抵近右盒并减速。",
+        "heard": "原片有人声，试映留底。"
+      },
+      {
+        "frame": 28,
+        "seen": "两盒已稳定。",
+        "heard": "试映才有布擦声。"
+      },
+      {
+        "frame": 48,
+        "seen": "左歪右正，两封条完好。",
+        "heard": "试映一声轻碰。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.687,
+      "peaks": [
+        {
+          "frame": 10,
+          "delta": 9.17
+        },
+        {
+          "frame": 8,
+          "delta": 8.969
+        },
+        {
+          "frame": 12,
+          "delta": 7.66
+        },
+        {
+          "frame": 16,
+          "delta": 6.72
+        },
+        {
+          "frame": 14,
+          "delta": 6.417
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S68/v002/take.mp4",
+    "sha256": "f412de716aeb60438db3b620a8b4b3be21df31df0a448da0148339d9b8cc78e1",
+    "use": [
+      0,
+      64
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      64
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.294,
+      "peaks": [
+        {
+          "frame": 26,
+          "delta": 12.715
+        },
+        {
+          "frame": 16,
+          "delta": 10.489
+        },
+        {
+          "frame": 32,
+          "delta": 9.133
+        },
+        {
+          "frame": 15,
+          "delta": 8.904
+        },
+        {
+          "frame": 38,
+          "delta": 7.109
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 64,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "b7e0dcdda50f5e90be9a96aa3660b2d858577d5cff9cc197ac70dcdebe2f6c53"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

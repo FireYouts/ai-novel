@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S65/v002/take.mp4",
+    "sha256": "ce6bdca7f0ec1ed76d4c2757641e5847b82321895f40a9e9d5540ef7c934d00f",
+    "use": [
+      0,
+      60
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      60
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 5,
+        "seen": "薇斯纳唇微张。",
+        "heard": "还。"
+      },
+      {
+        "frame": 20,
+        "seen": "薇斯纳闭唇，黑手收指。",
+        "heard": "条。"
+      },
+      {
+        "frame": 35,
+        "seen": "摊掌已大张嘴。",
+        "heard": "静间。"
+      },
+      {
+        "frame": 56,
+        "seen": "盒角贴白指尖。",
+        "heard": "底声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.593,
+      "peaks": [
+        {
+          "frame": 30,
+          "delta": 20.129
+        },
+        {
+          "frame": 54,
+          "delta": 20.063
+        },
+        {
+          "frame": 34,
+          "delta": 4.079
+        },
+        {
+          "frame": 51,
+          "delta": 4.028
+        },
+        {
+          "frame": 17,
+          "delta": 3.928
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S65/v003/take.mp4",
+    "sha256": "cf12aa544d166b65f635ceeb83ea4978352e813dba6890097a70e8c4851e9783",
+    "use": [
+      0,
+      60
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      60
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.616,
+      "peaks": [
+        {
+          "frame": 55,
+          "delta": 21.017
+        },
+        {
+          "frame": 30,
+          "delta": 19.76
+        },
+        {
+          "frame": 37,
+          "delta": 9.898
+        },
+        {
+          "frame": 33,
+          "delta": 8.366
+        },
+        {
+          "frame": 12,
+          "delta": 7.504
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 60,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "03e89c5b0df91d6808a3cb6fb714833370658a2ad14d37d71568a6d8a9e09c3e"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "S68",
+  "storyboard_id": "SHOT-EP001-068",
+  "purpose": "重复同一个尺寸和光位，让她的秘密也无处可藏。",
+  "layout": "复用第一盒的俯角与镜高，稍宽的桌面特写，75mm。",
+  "camera": "不动，先留空半个盒宽，等它自己挤进来。",
+  "action": "另一只同款铁盒从毯下分两次顶出来。白手套退开，第二条封纸露全。最后二十六格留给两盒同框。",
+  "assets": [
+    "人物·薇斯纳",
+    "道具·毛毯",
+    "道具·饵盒",
+    "道具·折椅与小桌"
+  ],
+  "start": "掌心空着，停在两人中间，毯下鼓起一点。 → 切至 第一盒在右，左边只有一截起伏的毯沿。",
+  "end": "两道封条都完好，左盒稍稍歪出一个角。 → 切至 左盒歪着，达妮卡的食指悬在盒角，薇斯纳低着头。",
+  "use": [
+    0,
+    64
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Tin brushes wool then touches wood more softly. Quiet afterwards. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "复用第一盒的俯角与镜高，稍宽的桌面特写，75mm。",
+      "file": "inputs/art/v002/lead-v.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-dusk.png",
+      "use": "核对毛毯（绒边与湿痕）、饵盒（盒角和封条状态）、折椅与小桌（椅面与木框位置）。",
+      "files_by_asset": {
+        "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+        "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+        "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（白手套指尖）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-warm3.png",
+      "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+    }
+  },
+  "frames": 73,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180068,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked, slightly wider overhead insert. First tin on the right. A matching second tin inches out from the left blanket edge in two pushes. The white glove withdraws to reveal the second unbroken seal. Hold both tins together for the final twenty-six frames.",
+  "sound_note": "铁皮先蹭布，后碰桌。第二下比第一下轻。两人都不出声。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。复用第一盒的俯角与镜高，稍宽的桌面特写，75mm。灯下右边第一只铁盒的封条正对观众，左侧毯子边稍稍鼓起，毯底没有露出第二只盒，桌面左半空着。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    2980,
+    3044
+  ],
+  "animatic": {
+    "file": "inputs/previz/v002/S68.mp4",
+    "method": "分层动作预演 · 复用第一盒的俯角与镜高 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "右边一盒封条朝前，左边留空。"
+    },
+    {
+      "frame": 38,
+      "pose": "毯边退开，第二盒歪斜着停在第一盒左侧。"
+    }
+  ],
+  "first": "inputs/keys/v003/S68-00.png",
+  "guides": [
+    {
+      "frame": 38,
+      "file": "inputs/keys/v003/S68-38.png"
+    }
+  ],
+  "key_review": "起始右侧单盒朝光，左侧只有鼓起的毯边。第38格两盒都能读到完整封条，左盒有轻微偏角，留出26格对照。试拍固定右盒，防止第二盒挤入时带着它缩放。"
+}

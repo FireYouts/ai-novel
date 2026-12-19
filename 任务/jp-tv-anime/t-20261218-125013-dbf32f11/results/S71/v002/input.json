@@ -1,0 +1,186 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S71",
+    "storyboard_id": "SHOT-EP001-071",
+    "purpose": "两个熟面孔又坐回原来的左右，休假终于不用赶了。",
+    "layout": "喷泉水面反打岸边的全景，略低，32mm。",
+    "camera": "从空水底缓抬到池沿，椅子、树篱与两个人同框。",
+    "action": "画左的薇斯纳伸手指着清澈见底的池子，回头等达妮卡看。达妮卡手握蓝竿站在自己的折椅前，目光沿池底走一圈。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·王宫后花园",
+      "道具·折椅与小桌",
+      "道具·双竿钓组"
+    ],
+    "start": "金发落在画右，毯角重新颤起来。两只盒子仍并排。 → 切至 一枚亮斑在空池底晃，倒影里一左一右两把折椅。",
+    "end": "水里只有她们的倒影。达妮卡点一下头。 → 切至 达妮卡在右，黑手套握蓝结竿。薇斯纳还站在左椅前。",
+    "use": [
+      0,
+      76
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Fountain streams falling into the pool. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "喷泉水面反打岸边的全景，略低，32mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对折椅与小桌（椅面与木框位置）、双竿钓组（蓝金归属与线位）。",
+        "files_by_asset": {
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-garden.png",
+        "use": "核对王宫后花园（石池与树篱光色）。",
+        "files_by_asset": {
+          "地点·王宫后花园": "inputs/art/v002/bg-garden.png"
+        }
+      }
+    },
+    "frames": 90,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180071,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low wide view from inside the fountain pool. Tilt up from clear empty stone bottom to the two chairs, hedge and anglers. The blonde at left points at the empty pool and turns to speak. Standing before her chair with the blue rod, the teal-haired woman scans the bottom and nods.",
+    "sound_note": "喷泉落水。薇斯纳：特意挑的，一条鱼都没有！“都”字扬起来。",
+    "overlay": "十七号　又是同一天休假",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。喷泉水面反打岸边的全景，略低，32mm。清澈见底的浅石池，池底浅色石缝贯穿金色波斑；倒影里两把折椅并排，树篱投影贴着画幅上沿，水中空无一物。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      3168,
+      3244
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S71.mp4",
+      "method": "分层动作预演 · 喷泉水面反打岸边的全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "清澈水面只见两张折椅的倒影，浅色石缝透在下方。"
+      },
+      {
+        "frame": 53,
+        "pose": "薇斯纳回望，达妮卡看向下方，树篱和两把折椅都在身后。"
+      }
+    ],
+    "first": "inputs/keys/v003/S71-00.png",
+    "guides": [
+      {
+        "frame": 53,
+        "file": "inputs/keys/v003/S71-53c.png"
+      }
+    ],
+    "key_review": "水面只有椅背倒影和池底亮纹，镜内不添鱼和日期字。第53格上摇后两人的头与鞋都在裁幅中，薇斯纳从左指向池底。达妮卡白袜黑浅口高跟，红腕左手抓蓝结竿，黑腕右手垂在裙边。抬镜中别把椅子倒影当成第三把椅子。",
+    "correction": {
+      "parent": "v001",
+      "reason": "保留池水倒影和转场。回头前略放慢，停在白手套朝池面、指向和手腕都清楚的姿势，不接随后抬手时的尖叉残影。",
+      "windows": [
+        {
+          "range": [
+            41,
+            76
+          ],
+          "cells": [
+            [
+              41,
+              2
+            ],
+            [
+              42,
+              2
+            ],
+            [
+              43,
+              2
+            ],
+            [
+              44,
+              2
+            ],
+            [
+              45,
+              2
+            ],
+            [
+              46,
+              2
+            ],
+            [
+              47,
+              2
+            ],
+            [
+              48,
+              2
+            ],
+            [
+              49,
+              2
+            ],
+            [
+              50,
+              2
+            ],
+            [
+              51,
+              2
+            ],
+            [
+              52,
+              3
+            ],
+            [
+              53,
+              10
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low wide view from inside the fountain pool. Tilt up from clear empty stone bottom to the two chairs, hedge and anglers. The blonde at left points at the empty pool and turns to speak. Standing before her chair with the blue rod, the teal-haired woman scans the bottom and nods.\noverall_soundscape: Fountain streams falling into the pool. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-garden.png": "7e4bc2fb5bfaed505e3662b9bd1d6f54af725e47f466b60cd6aa209debb24dd2",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S71-00.png": "d72fb874a3b591dea6204253f40e20f52f5859713e447ef4841e47fc82bc4069",
+    "inputs/keys/v003/S71-53c.png": "e9c3cf279b8fcc61c5ac9fa129388a04a634f7960f101b2300646073027219a4",
+    "results/S71/v001/take.mp4": "c13180a5030c225d3690aac453d6f4123eddbed6abf2196661335425a465e0cf",
+    "results/S71/v001/review.json": "41ebda71d0896c6b332c1b4a109f59b0cbd7ebff9295716c75a66ae011625999"
+  }
+}

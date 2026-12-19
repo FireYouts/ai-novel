@@ -1,0 +1,156 @@
+{
+  "source": "results/S68/v001/take.mp4",
+  "media": {
+    "frames": 73,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "afff3acb73a5d4e197f7a1c045c4b72c6e3590ce3a7cf742baae20999cb0ba37"
+  },
+  "use": [
+    0,
+    64
+  ],
+  "review": "results/S68/v001/review.json",
+  "basis": "results/S68/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S68",
+    "storyboard_id": "SHOT-EP001-068",
+    "purpose": "重复同一个尺寸和光位，让她的秘密也无处可藏。",
+    "layout": "复用第一盒的俯角与镜高，稍宽的桌面特写，75mm。",
+    "camera": "不动，先留空半个盒宽，等它自己挤进来。",
+    "action": "另一只同款铁盒从毯下分两次顶出来。白手套退开，第二条封纸露全。最后二十六格留给两盒同框。",
+    "assets": [
+      "人物·薇斯纳",
+      "道具·毛毯",
+      "道具·饵盒",
+      "道具·折椅与小桌"
+    ],
+    "start": "掌心空着，停在两人中间，毯下鼓起一点。 → 切至 第一盒在右，左边只有一截起伏的毯沿。",
+    "end": "两道封条都完好，左盒稍稍歪出一个角。 → 切至 左盒歪着，达妮卡的食指悬在盒角，薇斯纳低着头。",
+    "use": [
+      0,
+      64
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Tin brushes wool then touches wood more softly. Quiet afterwards. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "复用第一盒的俯角与镜高，稍宽的桌面特写，75mm。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对毛毯（绒边与湿痕）、饵盒（盒角和封条状态）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+          "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（白手套指尖）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 73,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180068,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked, slightly wider overhead insert. First tin on the right. A matching second tin inches out from the left blanket edge in two pushes. The white glove withdraws to reveal the second unbroken seal. Hold both tins together for the final twenty-six frames.",
+    "sound_note": "铁皮先蹭布，后碰桌。第二下比第一下轻。两人都不出声。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。复用第一盒的俯角与镜高，稍宽的桌面特写，75mm。灯下右边第一只铁盒的封条正对观众，左侧毯子边稍稍鼓起，毯底没有露出第二只盒，桌面左半空着。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2980,
+      3044
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S68.mp4",
+      "method": "分层动作预演 · 复用第一盒的俯角与镜高 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "右边一盒封条朝前，左边留空。"
+      },
+      {
+        "frame": 38,
+        "pose": "毯边退开，第二盒歪斜着停在第一盒左侧。"
+      }
+    ],
+    "first": "inputs/keys/v003/S68-00.png",
+    "guides": [
+      {
+        "frame": 38,
+        "file": "inputs/keys/v003/S68-38.png"
+      }
+    ],
+    "key_review": "起始右侧单盒朝光，左侧只有鼓起的毯边。第38格两盒都能读到完整封条，左盒有轻微偏角，留出26格对照。试拍固定右盒，防止第二盒挤入时带着它缩放。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.687,
+    "peaks": [
+      {
+        "frame": 10,
+        "delta": 9.17
+      },
+      {
+        "frame": 8,
+        "delta": 8.969
+      },
+      {
+        "frame": 12,
+        "delta": 7.66
+      },
+      {
+        "frame": 16,
+        "delta": 6.72
+      },
+      {
+        "frame": 14,
+        "delta": 6.417
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

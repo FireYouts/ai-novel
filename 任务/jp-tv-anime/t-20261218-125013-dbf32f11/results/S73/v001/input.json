@@ -1,0 +1,120 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S73",
+    "storyboard_id": "SHOT-EP001-073",
+    "purpose": "只把池里即将有鱼的事告诉观众。",
+    "layout": "树篱背面近景，正俯，55mm，裁在肘下。",
+    "camera": "定机，不随手向上摇。",
+    "action": "卫兵把桶口倾向池子，女仆两手从另一头按住边沿。鱼身滑回桶里，两张小纸签粘在尾鳍上。",
+    "assets": [
+      "地点·王宫后花园",
+      "人物·卫兵",
+      "人物·小女仆",
+      "道具·木提桶",
+      "人物·鲈鱼",
+      "道具·鱼尾价签"
+    ],
+    "start": "一小簇月桂叶逆着风往里缩。 → 切至 叶隙下是一只桶，卫兵袖口压着桶沿，桶里两条鲈鱼的尾巴朝上。",
+    "end": "桶停在叶墙里，手指还按着，不露任何脸。 → 切至 薇斯纳背对左椅弯膝，达妮卡在右侧落座，右手搭着左椅靠框。",
+    "use": [
+      0,
+      47
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Water sloshes in wood, a palm muffles a metal fitting. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "树篱背面近景，正俯，55mm，裁在肘下。",
+        "file": "inputs/art/v002/bg-garden.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-catch.png",
+        "use": "核对木提桶（桶沿与倾角）、鱼尾价签（浅黄纸边与粘合状态）。",
+        "files_by_asset": {
+          "道具·木提桶": "inputs/art/v002/prop-catch.png",
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/bit-hands-final.png",
+        "use": "核对卫兵（深袖和握桶手势）、小女仆（白袖与裸指）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·卫兵": "inputs/art/v002/bit-hands-final.png",
+          "人物·小女仆": "inputs/art/v002/bit-hands-final.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-garden.png",
+        "use": "核对王宫后花园（石池与树篱光色）。",
+        "files_by_asset": {
+          "地点·王宫后花园": "inputs/art/v002/bg-garden.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/bit-hands-final.png",
+        "use": "只取袖口和按桶手位，小女仆双手按住桶沿。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180073,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed overhead close shot behind the hedge, cropped below elbows. A guard tips the bucket toward the pool. A maid presses both hands on the opposite rim. Both bass slip back inside with a small paper tag still on each tail. Keep every face out of view.",
+    "sound_note": "桶水咣当一声，金属扣被手按哑。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。树篱背面近景，正俯，55mm，裁在肘下。月桂叶围出的狭缝，深色制服袖口夹着木提桶，桶里两条尾鳍各贴一张小纸签，画面边缘只到前臂，绝不见头脸。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      3294,
+      3341
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S73.mp4",
+      "method": "分层动作预演 · 树篱背面近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "卫兵用两手稳住木桶，两道银尾朝上。"
+      },
+      {
+        "frame": 19,
+        "pose": "女仆双手从画右按住桶沿。",
+        "phase": "contact",
+        "contact": "两只裸手分别压住右侧前后两处桶沿，两只深袖手从左侧反向支撑。"
+      }
+    ],
+    "first": "inputs/keys/v003/S73-00.png",
+    "guides": [
+      {
+        "frame": 19,
+        "file": "inputs/keys/v003/S73-19.png"
+      }
+    ],
+    "key_review": "两张均裁在前臂，左侧深袖从远近两处托稳桶，右侧留出拦截动作。第19格两只白窄袖裸手分开压边，拇指各依握向，手腕没交叉。两枚黄纸签仍各贴一尾，桶沿不挡签。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed overhead close shot behind the hedge, cropped below elbows. A guard tips the bucket toward the pool. A maid presses both hands on the opposite rim. Both bass slip back inside with a small paper tag still on each tail. Keep every face out of view.\noverall_soundscape: Water sloshes in wood, a palm muffles a metal fitting. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-garden.png": "7e4bc2fb5bfaed505e3662b9bd1d6f54af725e47f466b60cd6aa209debb24dd2",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/keys/v003/S73-00.png": "a91a5585fa71113190024c4d34598bd467019e1f72d1033b65fe40b29a0cb566",
+    "inputs/keys/v003/S73-19.png": "7b094fcdc78e2dc62ac3085e75c746475825a1087725d8e74549083bd68fb6dd"
+  }
+}

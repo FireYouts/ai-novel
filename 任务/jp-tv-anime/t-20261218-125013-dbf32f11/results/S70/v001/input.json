@@ -1,0 +1,139 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S70",
+    "storyboard_id": "SHOT-EP001-070",
+    "purpose": "不说破她记得哪边疼。让笑声和这个动作自己说明。",
+    "layout": "正面双人中景，椅背上沿低于肩，40mm。",
+    "camera": "守住达妮卡中轴，轻轻拉开半人宽，整次换边不切。",
+    "action": "她瞥见被压低的肩，嘴角仍弯着，先抬下巴卸力。裹毯起身绕过相邻的椅背，越过达妮卡身后从画右探回，轻靠左肩。达妮卡的头向她偏了一点。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·毛毯",
+      "道具·折椅与小桌",
+      "道具·饵盒",
+      "道具·小灯",
+      "地点·湖畔钓台"
+    ],
+    "start": "薇斯纳额头抵在画面靠左的那侧肩头，达妮卡右肩微沉。 → 切至 薇斯纳正靠在达妮卡右肩，位置在画左，毯角跟着笑轻颤。",
+    "end": "金发落在画右，毯角重新颤起来。两只盒子仍并排。 → 切至 一枚亮斑在空池底晃，倒影里一左一右两把折椅。",
+    "use": [
+      0,
+      76
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Laughter breaks for one breath, a chair creaks, the laugh resumes on the other side. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "正面双人中景，椅背上沿低于肩，40mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对毛毯（绒边与湿痕）、折椅与小桌（椅面与木框位置）、饵盒（盒角和封条状态）、小灯（光位与暖色范围）。",
+        "files_by_asset": {
+          "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png",
+          "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+          "道具·小灯": "inputs/art/v002/prop-dusk.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 90,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180070,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Continuous frontal two-shot. Keep the teal-haired woman central, easing back half a body width. The blonde notices the lowered right shoulder, lifts her chin to release it and rises wrapped in the blanket. Follow the full route behind the chair backs to screen right. She settles lightly on the left shoulder. Her companion tips her head toward her.",
+    "sound_note": "笑声中间只断一口气，重心移开时椅子轻响，到左肩上把那口笑接完。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。正面双人中景，椅背上沿低于肩，40mm。正面横幅，达妮卡在靠中间的位置，薇斯纳裹毯从画左埋在她的右肩，画右空出肩宽，椅背后留通道。灯下两个盒口齐平。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      3092,
+      3168
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S70.mp4",
+      "method": "分层动作预演 · 正面双人中景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "薇斯纳在画左笑着靠住达妮卡右肩。",
+        "phase": "contact",
+        "contact": "脸颊压住右肩毯褶。"
+      },
+      {
+        "frame": 35,
+        "pose": "薇斯纳背向镜头从达妮卡身后绕过，左椅露出来。"
+      },
+      {
+        "frame": 71,
+        "pose": "薇斯纳从画右轻靠达妮卡左肩，达妮卡转眼。",
+        "phase": "contact",
+        "contact": "靠点换到画右左肩，两条毯子的包边仍然分开。"
+      }
+    ],
+    "first": "inputs/keys/v003/S70-00.png",
+    "guides": [
+      {
+        "frame": 35,
+        "file": "inputs/keys/v003/S70-35b.png"
+      },
+      {
+        "frame": 71,
+        "file": "inputs/keys/v003/S70-71b.png"
+      }
+    ],
+    "key_review": "起势金发靠画左，达妮卡右肩略低。第35格金发和薄荷绿结被前面的深青发挡住，左椅空出。第71格金发靠向画右，达妮卡偏头接住。已按同机位校正后两张空椅的布靠背、灯和封盒落点，双手均在毯下。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Continuous frontal two-shot. Keep the teal-haired woman central, easing back half a body width. The blonde notices the lowered right shoulder, lifts her chin to release it and rises wrapped in the blanket. Follow the full route behind the chair backs to screen right. She settles lightly on the left shoulder. Her companion tips her head toward her.\noverall_soundscape: Laughter breaks for one breath, a chair creaks, the laugh resumes on the other side. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-dusk.png": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+    "inputs/keys/v003/S70-00.png": "a1007dcfb967175ec662c957f578f4200422f67ddf527e602500a02609583fb5",
+    "inputs/keys/v003/S70-35b.png": "ab91b162dde2706b27df1318d62fc7714d431d7992511b33ceae9c64e4d3002d",
+    "inputs/keys/v003/S70-71b.png": "39ec13a33d88139826036ecd63ee7c1743cef133855c327f241cfa129b150fc4"
+  }
+}

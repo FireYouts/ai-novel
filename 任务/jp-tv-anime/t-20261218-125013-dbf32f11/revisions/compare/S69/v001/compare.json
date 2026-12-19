@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S69/v001/take.mp4",
+    "sha256": "02c0218adb6d144b4dd63eaf723aab235d1cec257266afda47e0e1d992d60eb1",
+    "use": [
+      0,
+      48
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      48
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "食指刚触左盒右角，薇斯纳在自己毯子里。",
+        "heard": "试映轻底声。"
+      },
+      {
+        "frame": 5,
+        "seen": "盒子仍斜着，黑手套不动。",
+        "heard": "轻嗒。"
+      },
+      {
+        "frame": 25,
+        "seen": "食指移到白带另一边，薇斯纳没有抬头。",
+        "heard": "短笑。"
+      },
+      {
+        "frame": 46,
+        "seen": "食指回到盒盖，二人依然未靠肩。",
+        "heard": "第二次笑声起。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 0.986,
+      "peaks": [
+        {
+          "frame": 17,
+          "delta": 3.988
+        },
+        {
+          "frame": 34,
+          "delta": 3.782
+        },
+        {
+          "frame": 18,
+          "delta": 3.449
+        },
+        {
+          "frame": 1,
+          "delta": 2.988
+        },
+        {
+          "frame": 22,
+          "delta": 2.915
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S69/v002/take.mp4",
+    "sha256": "74b24168484341bf4274622d111c7e7419e55cb1f0126af5b991a4a07ef0197d",
+    "use": [
+      0,
+      48
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      48
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.786,
+      "peaks": [
+        {
+          "frame": 22,
+          "delta": 12.071
+        },
+        {
+          "frame": 20,
+          "delta": 9.138
+        },
+        {
+          "frame": 24,
+          "delta": 7.997
+        },
+        {
+          "frame": 26,
+          "delta": 7.235
+        },
+        {
+          "frame": 18,
+          "delta": 6.533
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 48,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "78b1719d0a16adc6632187a1f7cccdf3d0be1a894777730f163f0d7c476ac6a6"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

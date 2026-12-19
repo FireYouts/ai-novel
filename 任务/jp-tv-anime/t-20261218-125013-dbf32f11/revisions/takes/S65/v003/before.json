@@ -1,0 +1,110 @@
+{
+  "id": "S65",
+  "storyboard_id": "SHOT-EP001-065",
+  "purpose": "说要继续钓，两人却都坐得稳稳的。",
+  "layout": "桌高偏薇斯纳一侧的双人近景，50mm。",
+  "camera": "沿桌面向右平移一小段，跟到她摊开的掌心。",
+  "action": "她松开一指，等了半拍，索性把整只手从毯子下伸向达妮卡。达妮卡从自己一侧把铁盒推来。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "道具·毛毯",
+    "道具·双竿钓组",
+    "道具·饵盒",
+    "道具·小灯",
+    "道具·折椅与小桌"
+  ],
+  "start": "两个圈垂在指间，薇斯纳还没有松开自己这一头。 → 切至 薇斯纳看着两个线环，自己的白手套还钩住线头。",
+  "end": "盒子碰到摊开的指尖，盖口还背光。 → 切至 铁盒短边碰着白手套，纸条的一小截藏在暗处。",
+  "use": [
+    0,
+    60
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Soft wool and a light tin slide. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "桌高偏薇斯纳一侧的双人近景，50mm。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-dusk.png",
+      "use": "核对毛毯（绒边与湿痕）、双竿钓组（蓝金归属与线位）、饵盒（盒角和封条状态）、小灯（光位与暖色范围）、折椅与小桌（椅面与木框位置）。",
+      "files_by_asset": {
+        "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+        "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+        "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+        "道具·小灯": "inputs/art/v002/prop-dusk.png",
+        "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-warm3.png",
+      "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+    }
+  },
+  "frames": 73,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180065,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Close two-shot at table height. Track right as the blonde releases one finger, pauses briefly in her request and offers her open white palm from beneath the blanket. A tin slides over to touch her fingers, lid still in shadow.",
+  "sound_note": "薇斯纳：还差半条。借我点饵？第一句落下等半拍，再把后半句说得漫不经心。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。桌高偏薇斯纳一侧的双人近景，50mm。左近侧金发下的眼睛对着线环，黑手套两指勾线，右侧桌角的小铁盒只见暗面，前景有柔软毯边。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    2826,
+    2886
+  ],
+  "animatic": {
+    "file": "inputs/previz/v002/S65.mp4",
+    "method": "分层动作预演 · 桌高偏薇斯纳一侧的双人近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "白手尚未松线，黑色右手的食指、中指各挑一圈，准备开口讨盒。"
+    },
+    {
+      "frame": 29,
+      "pose": "薇斯纳刚松开线头，停半拍，两人都闭口，达妮卡双指放松。"
+    },
+    {
+      "frame": 43,
+      "pose": "薇斯纳向右摊开白手，开口借饵，达妮卡闭口垂眼，黑手搭上盒盖。"
+    },
+    {
+      "frame": 58,
+      "pose": "达妮卡将闭着的盒子推到白手边，薇斯纳收声，两人向下看。",
+      "phase": "contact",
+      "contact": "白手指尖抵住盒左侧短边，黑手仍在盖上，盒子不打开。"
+    }
+  ],
+  "first": "inputs/keys/v003/S65-00b.png",
+  "guides": [
+    {
+      "frame": 29,
+      "file": "inputs/keys/v004/S65-29.png"
+    },
+    {
+      "frame": 43,
+      "file": "inputs/keys/v004/S65-43.png"
+    },
+    {
+      "frame": 58,
+      "file": "inputs/keys/v004/S65-58.png"
+    }
+  ],
+  "key_review": "三张按原图和宽幅复核。F29 左侧白手拇食松开。F43 与 F58 白掌向上，拇指在近侧下缘，四指朝右，黑手手背朝上，画右拇指贴盒沿，红钉腕带随手过来。F43 到 F58 盒子滑向左，白手指尖接住盒角，宽幅内留住接点。"
+}

@@ -1,0 +1,139 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S66",
+    "storyboard_id": "SHOT-EP001-066",
+    "purpose": "等观众自己发现她一整天没开过盒。",
+    "layout": "桌面大特写，斜俯至能看清盒盖侧边，90mm。",
+    "camera": "跟住盒子转过小半圈，封条正对光时停足一秒。",
+    "action": "薇斯纳转盒。斜光照到横跨盖缝的纸条，拇指沿纸边走到一半便停住，没有掀盖。",
+    "assets": [
+      "人物·薇斯纳",
+      "道具·饵盒",
+      "道具·折椅与小桌"
+    ],
+    "start": "盒子碰到摊开的指尖，盖口还背光。 → 切至 铁盒短边碰着白手套，纸条的一小截藏在暗处。",
+    "end": "第一道纸条从盖到盒身连成一整片，停住二十四格以上。 → 切至 薇斯纳从画左慢慢抬头，达妮卡已抬眼等她。",
+    "use": [
+      0,
+      54
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Tin scrapes on wood, then plain lapping water. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "桌面大特写，斜俯至能看清盒盖侧边，90mm。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对饵盒（盒角和封条状态）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·饵盒": "inputs/art/v002/prop-dusk.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（拇指与盒角接触）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180066,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. High table insert, 90 mm. Follow the white glove turning the tin partway into side light. A paper seal spans the lid seam intact. The thumb stops halfway along it. Hold the uninterrupted strip for at least one second without lifting the lid.",
+    "sound_note": "铁皮擦桌后留一拍清楚的湖水声，不给提示音。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。桌面大特写，斜俯至能看清盒盖侧边，90mm。一只扁铁盒占画面中间，指尖刚好抵住盒角，盖口在暗面，右边一道灯光斜过木纹，另一盒不入画。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2886,
+      2940
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S66.mp4",
+      "method": "分层动作预演 · 桌面大特写 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "一只铁盒侧对灯光，白手套刚抵住左角。"
+      },
+      {
+        "frame": 8,
+        "pose": "指尖向远处推左短边，整只闭盒斜向右下，封条还在远侧。"
+      },
+      {
+        "frame": 16,
+        "pose": "短边转到正面，白手从左托住，纸条位于画右长边，盖子合好。"
+      },
+      {
+        "frame": 23,
+        "pose": "长边斜向右上，即将转正，整条纸露在近侧，拇指滑近纸边。"
+      },
+      {
+        "frame": 28,
+        "pose": "铁盒转正，白手套拇指摸到横跨盖缝的封条。",
+        "phase": "contact",
+        "contact": "拇指压纸边，四指承托盒底，不抬盖。"
+      }
+    ],
+    "first": "inputs/keys/v003/S66-00.png",
+    "guides": [
+      {
+        "frame": 8,
+        "file": "inputs/keys/v004/S66-08.png"
+      },
+      {
+        "frame": 16,
+        "file": "inputs/keys/v004/S66-16.png"
+      },
+      {
+        "frame": 23,
+        "file": "inputs/keys/v004/S66-23.png"
+      },
+      {
+        "frame": 28,
+        "file": "inputs/keys/v003/S66-28.png"
+      }
+    ],
+    "key_review": "实际核过三姿及宽幅：F8 远侧小纸边随盒向右转，F16 短端正对镜头，白手拇指抵住左角、四指托底。F23 纸条绕至近侧跨过盖缝，拇指尚未触纸，接 F28 贴住纸边。宽幅可读全程封纸与支点。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. High table insert, 90 mm. Follow the white glove turning the tin partway into side light. A paper seal spans the lid seam intact. The thumb stops halfway along it. Hold the uninterrupted strip for at least one second without lifting the lid.\noverall_soundscape: Tin scrapes on wood, then plain lapping water. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-dusk.png": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+    "inputs/keys/v003/S66-00.png": "dd916a0557beb96d3b464a9e9c8a32fb14e119b4538e33434f00f18d3a129b95",
+    "inputs/keys/v003/S66-28.png": "61504a6e05da03e81d43324323579bd41f15417420a1f8a61cb994592484a141",
+    "inputs/keys/v004/S66-08.png": "128451911731f84782ef7943c5b5575f2e18faec55f9c70d2bb6177aab6f31a9",
+    "inputs/keys/v004/S66-16.png": "3b41550bf4715206f056206f7b37a6e7ece2f41cffa0a5097d71572032538a0e",
+    "inputs/keys/v004/S66-23.png": "2fdfed886b60d8671fcd9e09d2bd896e30b28c056a7ff96f323cd6f4e1b2589c"
+  }
+}

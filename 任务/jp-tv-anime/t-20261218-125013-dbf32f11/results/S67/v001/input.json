@@ -1,0 +1,99 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S67",
+    "storyboard_id": "SHOT-EP001-067",
+    "purpose": "用摊手把刚才的发现原样还给她。",
+    "layout": "达妮卡近景，隔薇斯纳肩平视，65mm。",
+    "camera": "固定，留左侧视线空间。",
+    "action": "达妮卡向左摊开黑手套。薇斯纳停了一下，低头缩回手。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·毛毯"
+    ],
+    "start": "第一道纸条从盖到盒身连成一整片，停住二十四格以上。 → 切至 薇斯纳从画左慢慢抬头，达妮卡已抬眼等她。",
+    "end": "掌心空着，停在两人中间，毯下鼓起一点。 → 切至 第一盒在右，左边只有一截起伏的毯沿。",
+    "use": [
+      0,
+      40
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A soft blanket rustle. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "达妮卡近景，隔薇斯纳肩平视，65mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对毛毯（绒边与湿痕）。",
+        "files_by_asset": {
+          "道具·毛毯": "inputs/art/v002/prop-dusk.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180067,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level view over the blonde's shoulder. The teal-haired woman offers an empty black palm to the left as she asks a short question. The blonde waits, looks down and retracts her hand under the blanket.",
+    "sound_note": "达妮卡：你的呢？尾音平，不催。毯子窸窣。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。达妮卡近景，隔薇斯纳肩平视，65mm。左下角是一绺湿金发，右边达妮卡脸颊有一线暖光，眼神朝左，黑手套手背朝上，指尖尚拢。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2940,
+      2980
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S67.mp4",
+      "method": "分层动作预演 · 达妮卡近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "达妮卡虚搭右手，抬眼等薇斯纳回应。"
+      }
+    ],
+    "first": "inputs/keys/v003/S67-00c.png",
+    "key_review": "瞳孔朝画左湿金发。回看宽幅，达妮卡黑手套四指朝下并拢，手背对镜，小指在画左，拇指分在画右，腕口黑底红钉，指尖在画内。下个动作需旋前臂翻掌，避免只把拇指换边。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked eye-level view over the blonde's shoulder. The teal-haired woman offers an empty black palm to the left as she asks a short question. The blonde waits, looks down and retracts her hand under the blanket.\noverall_soundscape: A soft blanket rustle. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-dusk.png": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+    "inputs/keys/v003/S67-00c.png": "415f1285d92f2b7064a04a7b451a8fc16bee9abde0aa320c03fba43e293b07f9"
+  }
+}
