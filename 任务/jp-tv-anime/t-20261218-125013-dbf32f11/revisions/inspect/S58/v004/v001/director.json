@@ -1,0 +1,268 @@
+{
+  "source": "results/S58/v004/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "1982be5654a1f150198d81c1714ffa361a936b08301a9a155ecd9bc0d86b4912"
+  },
+  "use": [
+    0,
+    56
+  ],
+  "review": "results/S58/v004/review.json",
+  "basis": "results/S58/v004/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S58",
+    "storyboard_id": "SHOT-EP001-058",
+    "purpose": "把向下的冲力改成越栏向湖心的一摆。",
+    "layout": "侧面大全景，临湖栏杆竖在画左三分处，桌席在右。",
+    "camera": "从脚踏栏处向左跟摇，留出整条抛物线。",
+    "action": "达妮卡左脚踏实栏顶，屈膝卸力，拧髋带肩，右腕翻向湖面。薇斯纳顺摆托高布角，格布擦过众人头顶，越过栏杆才松手撤风。",
+    "assets": [
+      "人物·达妮卡",
+      "人物·薇斯纳",
+      "道具·巨锚与锚索",
+      "道具·格篷与红绳",
+      "地点·餐馆栈台",
+      "人物·餐馆客人",
+      "地点·湖面",
+      "道具·小抄网",
+      "道具·潜水镜"
+    ],
+    "start": "鼻尖和红格之间留一道透亮的窄缝，停八格。 → 切至 达妮卡一脚在锚上，右手握紧受力的索，布兜压在客人鼻尖上方。薇斯纳提住另一角。",
+    "end": "整兜鱼荡到画左栏外，达妮卡送直右臂，索沿铜环向回抽，袋口朝湖展开。 → 切至 篷口越过栏杆向湖敞开，索头刚退出最末一枚铜环，黑鱼露出前半身。",
+    "use": [
+      0,
+      56
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "The strain of the cable rises to a short sliding hiss. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "侧面大全景，临湖栏杆竖在画左三分处，桌席在右。 以薇斯纳三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对巨锚与锚索（刃面方位与索弧）、格篷与红绳（格纹与左角绳位）、小抄网（网圈尺度与腰扣）、潜水镜（镜框位置与反光）。",
+        "files_by_asset": {
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png",
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（深青发与黑手套）、薇斯纳（金发分束与白手套）、餐馆客人（头肩位置与反应）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·餐馆客人": "inputs/art/v002/bit-diners.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）、湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png",
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180058,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Wide side view with railing on the left third. The teal-haired woman plants her left foot on the rail, bends her knee, drives hips then shoulders and turns her right wrist lakeward. Follow the full swing left. The blonde raises the other corner, releasing cloth and wind only beyond the rail.",
+    "sound_note": "绳索绷响由低转高，翻腕处一声急促滑索。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 正侧广角，左边开阔湖面，中间是木栏和紧贴木栏的锚刃，达妮卡穿白袜的左脚悬在栏顶，黑鞋前掌对准木栏，双手压着绷直的索。右侧格布沉甸甸压到客人面前，金发薇斯纳提着远角，左腰挂网。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2457,
+      2513
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S58.mp4",
+      "method": "分层动作预演 · 侧面大全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "达妮卡左鞋对着栏顶，右脚在锚上，薇斯纳从远侧提住篷角。"
+      },
+      {
+        "frame": 16,
+        "pose": "左脚踩住栏柱，右膝下压，索绷紧，远角抬高。"
+      },
+      {
+        "frame": 35,
+        "pose": "达妮卡向湖面压低重心，薇斯纳提起远端铜环，格布向栏顶倾斜。",
+        "phase": "contact",
+        "contact": "达妮卡左前掌落在木柱上，右脚压刃，两拳分握同一根索。"
+      },
+      {
+        "frame": 44,
+        "pose": "达妮卡扭身朝湖送直右臂，兜底越过栏杆，薇斯纳右手仍提远角。"
+      },
+      {
+        "frame": 53,
+        "pose": "格布和黑鱼都荡向湖面，金发这才放手。蓝索向青发右拳回抽，鱼头从画左布口露出。"
+      }
+    ],
+    "first": "inputs/keys/v003/S58-00b.png",
+    "guides": [
+      {
+        "frame": 16,
+        "file": "inputs/keys/v004/S58-16.png"
+      },
+      {
+        "frame": 35,
+        "file": "inputs/keys/v003/S58-35d.png"
+      },
+      {
+        "frame": 44,
+        "file": "inputs/keys/v004/S58-44.png"
+      },
+      {
+        "frame": 53,
+        "file": "inputs/keys/v004/S58-53.png"
+      }
+    ],
+    "key_review": "新增三姿和宽幅均已核。F16 屈膝，达妮卡右手低、红腕左手高，薇斯纳抓稳铜环。F44 跟摇到栏柱居中，达妮卡黑腕右手向湖送出，红腕左手收向腰，布兜在头顶往左摆，白手套仍托着远角。F53 整兜离栏，薇斯纳两手空出、双靴分开，青发右拳与铜环间尚留一段蓝索，鱼头朝画左，接下一镜。",
+    "correction": {
+      "parent": "v002",
+      "reason": "补齐压膝、上提、收近双拳转肩、翻右腕、送直和白手打开的中间姿态。13 张清晰画面保持双脚支点与两人五官，F38 对准滑索声，出栏后撤手。",
+      "windows": [
+        {
+          "range": [
+            0,
+            56
+          ],
+          "cells": [
+            [
+              "inputs/keys/v003/S58-00b.png",
+              5
+            ],
+            [
+              "inputs/keys/v005/S58-06.png",
+              4
+            ],
+            [
+              "inputs/keys/v004/S58-16.png",
+              7
+            ],
+            [
+              "inputs/keys/v005/S58-17.png",
+              5
+            ],
+            [
+              "inputs/keys/v003/S58-35d.png",
+              4
+            ],
+            [
+              "inputs/keys/v005/S58-25.png",
+              3
+            ],
+            [
+              "inputs/keys/v005/S58-28.png",
+              4
+            ],
+            [
+              "inputs/keys/v005/S58-35.png",
+              3
+            ],
+            [
+              "inputs/keys/v005/S58-36.png",
+              3
+            ],
+            [
+              "inputs/keys/v004/S58-44.png",
+              4
+            ],
+            [
+              "inputs/keys/v005/S58-43.png",
+              3
+            ],
+            [
+              "inputs/keys/v005/S58-47.png",
+              5
+            ],
+            [
+              "inputs/keys/v004/S58-53.png",
+              6
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 3.304,
+    "peaks": [
+      {
+        "frame": 38,
+        "delta": 23.648
+      },
+      {
+        "frame": 25,
+        "delta": 22.52
+      },
+      {
+        "frame": 45,
+        "delta": 22.493
+      },
+      {
+        "frame": 42,
+        "delta": 21.166
+      },
+      {
+        "frame": 35,
+        "delta": 15.605
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

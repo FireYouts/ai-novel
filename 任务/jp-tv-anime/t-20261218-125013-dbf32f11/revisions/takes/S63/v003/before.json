@@ -1,0 +1,114 @@
+{
+  "id": "S63",
+  "storyboard_id": "SHOT-EP001-063",
+  "purpose": "把大水收成挂在毯角的一滴，换掉上一场的速度。",
+  "layout": "毯角特写向桌面近景，略俯，55mm。",
+  "camera": "前八格不动，随后移焦到灯下的乱线。",
+  "action": "水珠坠出底边。灯下两双手各扯一头，线结越拉越小，又一起放松。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "地点·湖畔钓台",
+    "道具·毛毯",
+    "道具·小灯",
+    "道具·双竿钓组",
+    "道具·折椅与小桌"
+  ],
+  "start": "水滴悬在左三分线丝尖下，按这个位置接下场毯角滴水。 → 切至 左三分线垂着一只湿毯角，水珠挂在绒毛上。",
+  "end": "同一个死结横在两人手心之间，取回的两支竿搭在桌后。 → 切至 薇斯纳在左，达妮卡在右，毯子下两颗脑袋靠拢。黑手套挑起一只线圈。",
+  "use": [
+    0,
+    42
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "One drop hits timber, followed by line brushing wool. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "毯角特写向桌面近景，略俯，55mm。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-dusk.png",
+      "use": "核对毛毯（绒边与湿痕）、小灯（光位与暖色范围）、双竿钓组（蓝金归属与线位）、折椅与小桌（椅面与木框位置）。",
+      "files_by_asset": {
+        "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+        "道具·小灯": "inputs/art/v002/prop-dusk.png",
+        "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+        "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（白手套）、达妮卡（黑手套）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-pier.png",
+      "use": "核对湖畔钓台（板缝与台沿）。",
+      "files_by_asset": {
+        "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-warm3.png",
+      "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180063,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slightly high close-up, 55 mm. Hold the dripping blanket corner for eight frames. Rack to the tangle under the lamp. The two pairs of hands tighten the knot from opposite ends, then relax together. Both recovered rods lie behind the table.",
+  "sound_note": "最后一滴落在木板，雨声已停，只剩线擦过毯面。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。毯角特写向桌面近景，略俯，55mm。左三分线的浅褐毯角下悬一颗透亮水珠，后景小灯泛暖，桌沿有两只失焦的手和一团细线。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    2736,
+    2778
+  ],
+  "animatic": {
+    "file": "inputs/previz/v002/S63.mp4",
+    "method": "分层动作预演 · 毯角特写向桌面近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "浅褐毯角悬着水珠，右侧小灯亮着，双手还没拉紧线。"
+    },
+    {
+      "frame": 11,
+      "pose": "毯角只剩湿痕，焦点移到两手，拇食指各夹起一端，线圈仍趴在桌面。"
+    },
+    {
+      "frame": 27,
+      "pose": "两只手分开，线横向绷紧，中央的死结收成两只小线圈。"
+    },
+    {
+      "frame": 40,
+      "pose": "两只手一起回到中央，线重新松垂回桌，黑手掌心朝镜，拇指与食指仍握着线。"
+    }
+  ],
+  "first": "inputs/keys/v003/S63-00b.png",
+  "guides": [
+    {
+      "frame": 11,
+      "file": "inputs/keys/v004/S63-11.png"
+    },
+    {
+      "frame": 27,
+      "file": "inputs/keys/v004/S63-27.png"
+    },
+    {
+      "frame": 40,
+      "file": "inputs/keys/v004/S63-40.png"
+    }
+  ],
+  "key_review": "实看三姿，黑手右掌露向镜头，拇指居上与食指捏线，其余三指弯收，白手露指背。线结先在桌面下沿，拉起至中央收小，回手再垂下。宽幅内能见两指及收紧的线结，松线外缘贴底，后景沿首格不增道具。"
+}

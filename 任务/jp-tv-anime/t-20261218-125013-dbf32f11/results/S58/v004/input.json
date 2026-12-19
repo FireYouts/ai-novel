@@ -1,0 +1,242 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S58",
+    "storyboard_id": "SHOT-EP001-058",
+    "purpose": "把向下的冲力改成越栏向湖心的一摆。",
+    "layout": "侧面大全景，临湖栏杆竖在画左三分处，桌席在右。",
+    "camera": "从脚踏栏处向左跟摇，留出整条抛物线。",
+    "action": "达妮卡左脚踏实栏顶，屈膝卸力，拧髋带肩，右腕翻向湖面。薇斯纳顺摆托高布角，格布擦过众人头顶，越过栏杆才松手撤风。",
+    "assets": [
+      "人物·达妮卡",
+      "人物·薇斯纳",
+      "道具·巨锚与锚索",
+      "道具·格篷与红绳",
+      "地点·餐馆栈台",
+      "人物·餐馆客人",
+      "地点·湖面",
+      "道具·小抄网",
+      "道具·潜水镜"
+    ],
+    "start": "鼻尖和红格之间留一道透亮的窄缝，停八格。 → 切至 达妮卡一脚在锚上，右手握紧受力的索，布兜压在客人鼻尖上方。薇斯纳提住另一角。",
+    "end": "整兜鱼荡到画左栏外，达妮卡送直右臂，索沿铜环向回抽，袋口朝湖展开。 → 切至 篷口越过栏杆向湖敞开，索头刚退出最末一枚铜环，黑鱼露出前半身。",
+    "use": [
+      0,
+      56
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "The strain of the cable rises to a short sliding hiss. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "侧面大全景，临湖栏杆竖在画左三分处，桌席在右。 以薇斯纳三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-v.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对巨锚与锚索（刃面方位与索弧）、格篷与红绳（格纹与左角绳位）、小抄网（网圈尺度与腰扣）、潜水镜（镜框位置与反光）。",
+        "files_by_asset": {
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png",
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（深青发与黑手套）、薇斯纳（金发分束与白手套）、餐馆客人（头肩位置与反应）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·餐馆客人": "inputs/art/v002/bit-diners.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）、湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png",
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180058,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Wide side view with railing on the left third. The teal-haired woman plants her left foot on the rail, bends her knee, drives hips then shoulders and turns her right wrist lakeward. Follow the full swing left. The blonde raises the other corner, releasing cloth and wind only beyond the rail.",
+    "sound_note": "绳索绷响由低转高，翻腕处一声急促滑索。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 正侧广角，左边开阔湖面，中间是木栏和紧贴木栏的锚刃，达妮卡穿白袜的左脚悬在栏顶，黑鞋前掌对准木栏，双手压着绷直的索。右侧格布沉甸甸压到客人面前，金发薇斯纳提着远角，左腰挂网。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2457,
+      2513
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S58.mp4",
+      "method": "分层动作预演 · 侧面大全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "达妮卡左鞋对着栏顶，右脚在锚上，薇斯纳从远侧提住篷角。"
+      },
+      {
+        "frame": 16,
+        "pose": "左脚踩住栏柱，右膝下压，索绷紧，远角抬高。"
+      },
+      {
+        "frame": 35,
+        "pose": "达妮卡向湖面压低重心，薇斯纳提起远端铜环，格布向栏顶倾斜。",
+        "phase": "contact",
+        "contact": "达妮卡左前掌落在木柱上，右脚压刃，两拳分握同一根索。"
+      },
+      {
+        "frame": 44,
+        "pose": "达妮卡扭身朝湖送直右臂，兜底越过栏杆，薇斯纳右手仍提远角。"
+      },
+      {
+        "frame": 53,
+        "pose": "格布和黑鱼都荡向湖面，金发这才放手。蓝索向青发右拳回抽，鱼头从画左布口露出。"
+      }
+    ],
+    "first": "inputs/keys/v003/S58-00b.png",
+    "guides": [
+      {
+        "frame": 16,
+        "file": "inputs/keys/v004/S58-16.png"
+      },
+      {
+        "frame": 35,
+        "file": "inputs/keys/v003/S58-35d.png"
+      },
+      {
+        "frame": 44,
+        "file": "inputs/keys/v004/S58-44.png"
+      },
+      {
+        "frame": 53,
+        "file": "inputs/keys/v004/S58-53.png"
+      }
+    ],
+    "key_review": "新增三姿和宽幅均已核。F16 屈膝，达妮卡右手低、红腕左手高，薇斯纳抓稳铜环。F44 跟摇到栏柱居中，达妮卡黑腕右手向湖送出，红腕左手收向腰，布兜在头顶往左摆，白手套仍托着远角。F53 整兜离栏，薇斯纳两手空出、双靴分开，青发右拳与铜环间尚留一段蓝索，鱼头朝画左，接下一镜。",
+    "correction": {
+      "parent": "v002",
+      "reason": "补齐压膝、上提、收近双拳转肩、翻右腕、送直和白手打开的中间姿态。13 张清晰画面保持双脚支点与两人五官，F38 对准滑索声，出栏后撤手。",
+      "windows": [
+        {
+          "range": [
+            0,
+            56
+          ],
+          "cells": [
+            [
+              "inputs/keys/v003/S58-00b.png",
+              5
+            ],
+            [
+              "inputs/keys/v005/S58-06.png",
+              4
+            ],
+            [
+              "inputs/keys/v004/S58-16.png",
+              7
+            ],
+            [
+              "inputs/keys/v005/S58-17.png",
+              5
+            ],
+            [
+              "inputs/keys/v003/S58-35d.png",
+              4
+            ],
+            [
+              "inputs/keys/v005/S58-25.png",
+              3
+            ],
+            [
+              "inputs/keys/v005/S58-28.png",
+              4
+            ],
+            [
+              "inputs/keys/v005/S58-35.png",
+              3
+            ],
+            [
+              "inputs/keys/v005/S58-36.png",
+              3
+            ],
+            [
+              "inputs/keys/v004/S58-44.png",
+              4
+            ],
+            [
+              "inputs/keys/v005/S58-43.png",
+              3
+            ],
+            [
+              "inputs/keys/v005/S58-47.png",
+              5
+            ],
+            [
+              "inputs/keys/v004/S58-53.png",
+              6
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Wide side view with railing on the left third. The teal-haired woman plants her left foot on the rail, bends her knee, drives hips then shoulders and turns her right wrist lakeward. Follow the full swing left. The blonde raises the other corner, releasing cloth and wind only beyond the rail.\noverall_soundscape: The strain of the cable rises to a short sliding hiss. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bit-diners.png": "50c691765a324450df8b5f8caf921c5f2c0f5dff632be64bccf229552bea1a8b",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S58-00b.png": "f2878479900bedd4e3cae01484172f25bf68f7318ebe0484b7ef2f7b7dafadc6",
+    "inputs/keys/v003/S58-35d.png": "92c2ad6a5cfe303dac8fe72c75991496036cd42aff9c5043dfc1ed5b5d4857c2",
+    "inputs/keys/v004/S58-16.png": "42901d021a7ad75843b62eccfed6d158522005d0941c43c93bcae8f8fdf3d72c",
+    "inputs/keys/v004/S58-44.png": "55306ca5a2a294ff730427882486d7772932edd903d6943e7bbbb7c0dd83f4f7",
+    "inputs/keys/v004/S58-53.png": "6e6bf9512dfdb0ac25884b8f61128b2efa8bd3cb954fa9f0149d917a472f6af6",
+    "results/S58/v002/take.mp4": "fe42cad50cc0be1e3931785a0100b4b8a21112c39a9357f6cb0ce003ff20aabf",
+    "results/S58/v002/review.json": "10b2c6cdf9965e153bff804557433c5df7e094d7fe1a4f4017e20da2f6e83c1e",
+    "inputs/keys/v005/S58-06.png": "7cee01d5b1a27a43ce6d2b15da64614086aebb4b571d189186557d81c52d1b21",
+    "inputs/keys/v005/S58-17.png": "1d3a4a036e08cdcbfbaf95b23427d0df5786f7a13b8a45df07e90c3f2192ae2b",
+    "inputs/keys/v005/S58-25.png": "d44f6e46f8efc44bdc71a3749695ba40ac629e856d965d1127d19d34ac2c11a5",
+    "inputs/keys/v005/S58-28.png": "22de62063299617998d2247040f0286de461d3d094910fedf34685bfef240750",
+    "inputs/keys/v005/S58-35.png": "df2838160c64da3c7ab5ad11d1317662b6d0863134f042db8a6600f829d410c2",
+    "inputs/keys/v005/S58-36.png": "e0a3163d9f14d60da6f78bea61bced5eb18e24cd216ecf3dae207af05b582f59",
+    "inputs/keys/v005/S58-43.png": "207fc658ea9bd884448c138b27fce43a8cb1c650ea133de8ed7f4f93e956740c",
+    "inputs/keys/v005/S58-47.png": "4d323ed297f3abe46c0d5f5f0f1c86f6ebc76ce1fcfb92941486487efe885506"
+  }
+}

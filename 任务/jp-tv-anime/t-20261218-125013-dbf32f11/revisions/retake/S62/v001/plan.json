@@ -1,0 +1,76 @@
+{
+  "id": "S62",
+  "parent": "v001",
+  "parent_sha256": "24b2225ceb807eee39c5049a539b60b5bea3219757381b9589ad05721d871549",
+  "parent_input": "1daff11c9bddf64cf7fc2fbea91762b94a29b8c2247b808787d4320f41c45a0f",
+  "parent_review": {
+    "sha256": "24b2225ceb807eee39c5049a539b60b5bea3219757381b9589ad05721d871549",
+    "watched": true,
+    "listened": true,
+    "verdict": "repair",
+    "checks": {
+      "identity": "夕阳、湖水和红白篷布成立，近处第一绺白流苏为主体。",
+      "line_shadow": "金色透光水滴在转向时隐去，流苏丝端过度散开。",
+      "acting": "F9 水珠跳回结根上方，F22–34 整滴消失，F36 后才在丝端重现，缺从结根沿丝滑落。",
+      "contact": "无人物手部。F40 后水珠连着丝端整绺往下走，到余格流苏脱篷，缺单滴脱离。",
+      "space": "左三分线对准下场毯角，F44 水滴已过宽幅底边，先看不见滴后看见丝束拉长。",
+      "speech": "无人声，符合过场。",
+      "sound": "原声带旋律，试映湖水轻响，未抢下镜滴声。"
+    },
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "翘丝下悬水珠，结根仍在篷角下。",
+        "heard": "试映水声轻。"
+      },
+      {
+        "frame": 28,
+        "seen": "丝端散开，水滴在丝束表面找不到。",
+        "heard": "无滴响。"
+      },
+      {
+        "frame": 42,
+        "seen": "整束伸长，滴与丝尖还连着。",
+        "heard": "湖水声仍在。"
+      }
+    ],
+    "repair": "补结下、束中、脱离三姿，近侧绳结固定，只有水滴脱离。",
+    "use": [
+      0,
+      45
+    ],
+    "coverage": "看听完整原片及宽幅试映声轨，逐格检查全部56格，原尺寸看 F0–26 的结根、F30–44 的丝尖及 F35–48 的挂点，宽幅抽核切口。"
+  },
+  "purpose": "repair",
+  "change": "补单滴沿丝下滑及离丝，第一绺流苏一直挂在篷下。",
+  "keep": "保留F0与F39、左方夕阳、左三分线水滴及原湖水声。",
+  "changed": {
+    "guides": {
+      "before": [
+        [
+          39,
+          "3c6039a1135e95edfd7ea482f644ec5aeea1da27ea4e4745c9498c1a12ef9e14"
+        ]
+      ],
+      "after": [
+        [
+          14,
+          "1feae41a9bc65a43faaa59a45a796b7dc4a96f9d6b9be47babc78d8af4b193b8"
+        ],
+        [
+          28,
+          "ff57727f8c79b811331b081c4dc69a2bbaac70c18714874475b5a868d2ffd5f4"
+        ],
+        [
+          39,
+          "3c6039a1135e95edfd7ea482f644ec5aeea1da27ea4e4745c9498c1a12ef9e14"
+        ],
+        [
+          43,
+          "0658d700fa31da046773129d9d11fd35cf1486b55a15aedc362f3cdfa368743d"
+        ]
+      ]
+    }
+  },
+  "input_hash": "c645ae3e9d88b7fa3ddc63454979442e937bf4f4286377a004fe70e1b45fa2ae"
+}

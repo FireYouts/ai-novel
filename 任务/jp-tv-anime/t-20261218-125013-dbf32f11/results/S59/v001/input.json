@@ -1,0 +1,118 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S59",
+    "storyboard_id": "SHOT-EP001-059",
+    "purpose": "让鱼与空布分离，落水的位置远离栈台。",
+    "layout": "远景，栏外略高俯看，湖在画左，餐馆在画右。",
+    "camera": "跟黑鱼向左压下，切在水柱翻顶处。",
+    "action": "黑鱼借余势翻离篷布，越过空水面砸回湖心。空布回飘向餐馆，溅起的水墙追着它翻过栏杆。",
+    "assets": [
+      "人物·巨型黑鱼",
+      "道具·格篷与红绳",
+      "道具·巨锚与锚索",
+      "地点·餐馆栈台",
+      "地点·湖面"
+    ],
+    "start": "整兜鱼荡到画左栏外，达妮卡送直右臂，索沿铜环向回抽，袋口朝湖展开。 → 切至 篷口越过栏杆向湖敞开，索头刚退出最末一枚铜环，黑鱼露出前半身。",
+    "end": "湖心一道白圈，密密水珠铺向格篷。 → 切至 红白格布已展到席上，第一滴水把布面砸出一个小凹点，底下的人还闭着眼。",
+    "use": [
+      0,
+      48
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Heavy splash, tail of the impact fading just before the first drop hits fabric. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "远景，栏外略高俯看，湖在画左，餐馆在画右。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对格篷与红绳（格纹与左角绳位）、巨锚与锚索（刃面方位与索弧）。",
+        "files_by_asset": {
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-creatures.png",
+        "use": "核对巨型黑鱼（暗鳞与轮廓）。",
+        "files_by_asset": {
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）、湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png",
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180059,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. High wide view beyond the railing, lake left. Follow the fish down left as it rolls free of the awning into open water. The empty cloth drifts back right. A wall of spray follows it over the rail. Cut at the crest.",
+    "sound_note": "落水一记重音，余响收在第一滴敲上篷布前。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 高侧俯视，左侧大半幅留给空湖，右上方红白格布朝左敞着，半截黑鱼身探出布口。铜环外刚露出索头，木栏在画面最右。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2513,
+      2561
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S59.mp4",
+      "method": "分层动作预演 · 远景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "半截黑鱼顺着布口探出，索头在铜环外。"
+      },
+      {
+        "frame": 36,
+        "pose": "尾尖没入水花，空布在右上回飘，水墙压向栏杆。"
+      }
+    ],
+    "first": "inputs/keys/v003/S59-00b.png",
+    "guides": [
+      {
+        "frame": 36,
+        "file": "inputs/keys/v003/S59-36.png"
+      }
+    ],
+    "key_review": "空湖在左，布口朝左，漂回的空布与水墙分开。手已退到画外，落水前后都保留临湖栏杆的方向。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. High wide view beyond the railing, lake left. Follow the fish down left as it rolls free of the awning into open water. The empty cloth drifts back right. A wall of spray follows it over the rail. Cut at the crest.\noverall_soundscape: Heavy splash, tail of the impact fading just before the first drop hits fabric. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/prop-creatures.png": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/keys/v003/S59-00b.png": "4016048230925c2538f266720d595ca4a798accd5fef84716094d92ccb060073",
+    "inputs/keys/v003/S59-36.png": "fadb03a7de5f0c1e140c6ab7c0e358103fd02dc3af1c6d19e1f51fb37af3a1b3"
+  }
+}

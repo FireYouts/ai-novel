@@ -1,0 +1,134 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S62",
+    "storyboard_id": "SHOT-EP001-062",
+    "purpose": "用一滴水从篷角接到下一场的毛毯。",
+    "layout": "大特写，平视左端流苏，背景压成湖面暖光。",
+    "camera": "固定，水珠离丝一刻切毯角。",
+    "action": "丝尖慢慢伏下，与身边几绺齐平。水珠沿丝线滑到最末端，拉长，脱离。",
+    "assets": [
+      "道具·格篷与红绳",
+      "地点·餐馆栈台",
+      "地点·湖面"
+    ],
+    "start": "黑手套各捏一截等长红绳，白流苏还翘着。 → 切至 左三分线那一绺白丝翘着，根部贴着一滴水。",
+    "end": "水滴悬在左三分线丝尖下，按这个位置接下场毯角滴水。 → 切至 左三分线垂着一只湿毯角，水珠挂在绒毛上。",
+    "use": [
+      0,
+      45
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Very gentle lapping only. Save the drop impact for the next shot. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "大特写，平视左端流苏，背景压成湖面暖光。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对格篷与红绳（左端一绺白丝）。",
+        "files_by_asset": {
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）、湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png",
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180062,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed extreme close-up on the left third against warm lake light. The curled white lock subsides level with the others. A bead travels down the silk, stretches and parts. Match its position to the wet blanket corner.",
+    "sound_note": "只留轻轻的湖水声，滴声留给下一镜。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。100mm 平视，红白格篷左端，一绺湿白流苏在画面左三分线向上翘起，根部沁着一粒水珠，其余白丝笔直下垂，远处湖光完全虚开。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2691,
+      2736
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S62.mp4",
+      "method": "分层动作预演 · 大特写 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "流苏翘起一缕，根部悬着水珠。"
+      },
+      {
+        "frame": 14,
+        "pose": "翘丝伏下，唯一的水滴贴在第一绺下部绕线结前。"
+      },
+      {
+        "frame": 28,
+        "pose": "水滴沿中央白丝向下滑至丝束中段，篷角和挂结不动。"
+      },
+      {
+        "frame": 39,
+        "pose": "丝缕垂平，水珠拉长到最下端。"
+      },
+      {
+        "frame": 43,
+        "pose": "水滴和丝尖间露出一小截湖光，水滴变圆下坠，流苏齐平。"
+      }
+    ],
+    "first": "inputs/keys/v003/S62-00.png",
+    "guides": [
+      {
+        "frame": 14,
+        "file": "inputs/keys/v004/S62-14.png"
+      },
+      {
+        "frame": 28,
+        "file": "inputs/keys/v004/S62-28.png"
+      },
+      {
+        "frame": 39,
+        "file": "inputs/keys/v003/S62-39.png"
+      },
+      {
+        "frame": 43,
+        "file": "inputs/keys/v004/S62-43.png"
+      }
+    ],
+    "key_review": "补图逐张核过，收垂后五绺齐平，F14 结下、F28 丝束中央、F39 丝尖至 F43 离丝，水滴始终对在近端白束前，下落时宽幅内留有空隙。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed extreme close-up on the left third against warm lake light. The curled white lock subsides level with the others. A bead travels down the silk, stretches and parts. Match its position to the wet blanket corner.\noverall_soundscape: Very gentle lapping only. Save the drop impact for the next shot. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/keys/v003/S62-00.png": "de34696208acd34fa737c455739122bff0ee6b4abb989536b5993e45fecd29d1",
+    "inputs/keys/v003/S62-39.png": "3c6039a1135e95edfd7ea482f644ec5aeea1da27ea4e4745c9498c1a12ef9e14",
+    "inputs/keys/v004/S62-14.png": "1feae41a9bc65a43faaa59a45a796b7dc4a96f9d6b9be47babc78d8af4b193b8",
+    "inputs/keys/v004/S62-28.png": "ff57727f8c79b811331b081c4dc69a2bbaac70c18714874475b5a868d2ffd5f4",
+    "inputs/keys/v004/S62-43.png": "0658d700fa31da046773129d9d11fd35cf1486b55a15aedc362f3cdfa368743d"
+  }
+}

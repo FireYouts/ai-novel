@@ -1,0 +1,115 @@
+{
+  "left": {
+    "source": "results/S64/v001/take.mp4",
+    "sha256": "55b17004080377e21d0adb69fd0c737a531f4e8ba8dac6cda37534ce27ebf1ec",
+    "use": [
+      0,
+      48
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      48
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 9,
+        "seen": "黑手拇食捏线，达妮卡闭口。",
+        "heard": "试映在说“那条”。"
+      },
+      {
+        "frame": 33,
+        "seen": "黑手抬到脸旁，仍捏单线，达妮卡仍闭口。",
+        "heard": "试映有后半句。"
+      },
+      {
+        "frame": 46,
+        "seen": "两人抬头，黑手缩成拳未分圈。",
+        "heard": "试映对白已收住。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.047,
+      "peaks": [
+        {
+          "frame": 39,
+          "delta": 4.499
+        },
+        {
+          "frame": 17,
+          "delta": 3.395
+        },
+        {
+          "frame": 34,
+          "delta": 3.372
+        },
+        {
+          "frame": 42,
+          "delta": 3.122
+        },
+        {
+          "frame": 1,
+          "delta": 2.926
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S64/v002/take.mp4",
+    "sha256": "faefa5028ced3122d7ef005c0f6ab2e4e9c1028a3b7f5dfee6591654e2656f41",
+    "use": [
+      0,
+      48
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      48
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 0.761,
+      "peaks": [
+        {
+          "frame": 17,
+          "delta": 3.351
+        },
+        {
+          "frame": 34,
+          "delta": 3.289
+        },
+        {
+          "frame": 1,
+          "delta": 2.924
+        },
+        {
+          "frame": 18,
+          "delta": 2.661
+        },
+        {
+          "frame": 35,
+          "delta": 2.44
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 48,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "b51fd884edd68d8e83ea7ac30a9f3cac1fb4a57bb20785de1c321a27506757d5"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

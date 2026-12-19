@@ -1,0 +1,164 @@
+{
+  "source": "results/S59/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "9f59d6069661610972fcde1366a7d249e4b2a409807566ebfcdcce55886351de"
+  },
+  "use": [
+    0,
+    48
+  ],
+  "review": "results/S59/v001/review.json",
+  "basis": "results/S59/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S59",
+    "storyboard_id": "SHOT-EP001-059",
+    "purpose": "让鱼与空布分离，落水的位置远离栈台。",
+    "layout": "远景，栏外略高俯看，湖在画左，餐馆在画右。",
+    "camera": "跟黑鱼向左压下，切在水柱翻顶处。",
+    "action": "黑鱼借余势翻离篷布，越过空水面砸回湖心。空布回飘向餐馆，溅起的水墙追着它翻过栏杆。",
+    "assets": [
+      "人物·巨型黑鱼",
+      "道具·格篷与红绳",
+      "道具·巨锚与锚索",
+      "地点·餐馆栈台",
+      "地点·湖面"
+    ],
+    "start": "整兜鱼荡到画左栏外，达妮卡送直右臂，索沿铜环向回抽，袋口朝湖展开。 → 切至 篷口越过栏杆向湖敞开，索头刚退出最末一枚铜环，黑鱼露出前半身。",
+    "end": "湖心一道白圈，密密水珠铺向格篷。 → 切至 红白格布已展到席上，第一滴水把布面砸出一个小凹点，底下的人还闭着眼。",
+    "use": [
+      0,
+      48
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Heavy splash, tail of the impact fading just before the first drop hits fabric. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "远景，栏外略高俯看，湖在画左，餐馆在画右。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对格篷与红绳（格纹与左角绳位）、巨锚与锚索（刃面方位与索弧）。",
+        "files_by_asset": {
+          "道具·格篷与红绳": "inputs/art/v002/prop-rigging.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-creatures.png",
+        "use": "核对巨型黑鱼（暗鳞与轮廓）。",
+        "files_by_asset": {
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）、湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png",
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "左篷角红绳与独立白流苏分开，穿索看铜环位置。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180059,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. High wide view beyond the railing, lake left. Follow the fish down left as it rolls free of the awning into open water. The empty cloth drifts back right. A wall of spray follows it over the rail. Cut at the crest.",
+    "sound_note": "落水一记重音，余响收在第一滴敲上篷布前。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 高侧俯视，左侧大半幅留给空湖，右上方红白格布朝左敞着，半截黑鱼身探出布口。铜环外刚露出索头，木栏在画面最右。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2513,
+      2561
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S59.mp4",
+      "method": "分层动作预演 · 远景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "半截黑鱼顺着布口探出，索头在铜环外。"
+      },
+      {
+        "frame": 36,
+        "pose": "尾尖没入水花，空布在右上回飘，水墙压向栏杆。"
+      }
+    ],
+    "first": "inputs/keys/v003/S59-00b.png",
+    "guides": [
+      {
+        "frame": 36,
+        "file": "inputs/keys/v003/S59-36.png"
+      }
+    ],
+    "key_review": "空湖在左，布口朝左，漂回的空布与水墙分开。手已退到画外，落水前后都保留临湖栏杆的方向。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 7.651,
+    "peaks": [
+      {
+        "frame": 30,
+        "delta": 18.47
+      },
+      {
+        "frame": 34,
+        "delta": 17.808
+      },
+      {
+        "frame": 42,
+        "delta": 17.268
+      },
+      {
+        "frame": 26,
+        "delta": 17.266
+      },
+      {
+        "frame": 46,
+        "delta": 16.554
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

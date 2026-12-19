@@ -1,0 +1,40 @@
+{
+  "sid": "S64",
+  "parent": "v001",
+  "change": "达妮卡开口报账，黑手食中二指各挑近等大的一环，薇斯纳抬眼看她。",
+  "keep": "留首格、固定双人平视机位、白手拿着一端和达妮卡原声。",
+  "shots": [
+    {
+      "id": "S64",
+      "keys_ok": true,
+      "key_review": "核过原尺寸与宽幅，F9 达妮卡捏线开口，F33 到 F46 黑色右掌朝镜，拇指从画右向左压住折起的无名指和小指，两环分别搭在食中二指。白手持线到尾，薇斯纳看向她，末姿接下镜。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "两人各裹一条毯子低头靠拢，达妮卡右手从线团挑起一环。",
+          "file": "inputs/keys/v003/S64-00c.png",
+          "sha256": "3c94d5be71fca8e5fe24af8326eb3ef9d47c20b651416a29653f42d9ae8cfb8d"
+        },
+        {
+          "frame": 9,
+          "pose": "达妮卡低头捏线说第一句，薇斯纳不说话。",
+          "file": "inputs/keys/v004/S64-09.png",
+          "sha256": "7f4bbc28eff26a1e98cdf79ca32d43874e09059303a540825bd473451d4836af"
+        },
+        {
+          "frame": 33,
+          "pose": "达妮卡说到分鱼时食中二指张开各托一圈，薇斯纳抬眼。",
+          "file": "inputs/keys/v004/S64-33.png",
+          "sha256": "269f0102cc4cfadd0fe493b45197d64f450ad14cf2406b5fdffe0000af4bb49f"
+        },
+        {
+          "frame": 46,
+          "pose": "达妮卡收声，双环留在食中二指，双方对视。",
+          "file": "inputs/keys/v004/S64-46.png",
+          "sha256": "3ec41a98f6bcf59fe2497491fcfeb14debe10abb6af02a0680f2d1f5f16ea018"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "55b17004080377e21d0adb69fd0c737a531f4e8ba8dac6cda37534ce27ebf1ec"
+}

@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S63/v001/take.mp4",
+    "sha256": "79e5728d9bbc5dc7aaaf8df8b12f5450212296ee27502f528843b0df7c697c34",
+    "use": [
+      0,
+      42
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      42
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 4,
+        "seen": "水珠刚拉长，还连着毯角。",
+        "heard": "试映一滴水声已落。"
+      },
+      {
+        "frame": 17,
+        "seen": "毯角垂下整道水柱，两手未动。",
+        "heard": "原片有流水声。"
+      },
+      {
+        "frame": 25,
+        "seen": "线结与开头同宽，手指没有捏线。",
+        "heard": "试映擦响清楚。"
+      },
+      {
+        "frame": 40,
+        "seen": "水柱才开始断开，线团未变。",
+        "heard": "试映只留底声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 0.894,
+      "peaks": [
+        {
+          "frame": 34,
+          "delta": 3.122
+        },
+        {
+          "frame": 17,
+          "delta": 2.654
+        },
+        {
+          "frame": 22,
+          "delta": 2.301
+        },
+        {
+          "frame": 18,
+          "delta": 2.243
+        },
+        {
+          "frame": 35,
+          "delta": 2.0
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S63/v002/take.mp4",
+    "sha256": "42016bf48f8eb3a225b03b18d04f06dbb60266f6bdc5e5d73cc25e9af012c77c",
+    "use": [
+      0,
+      42
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      42
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 1.944,
+      "peaks": [
+        {
+          "frame": 30,
+          "delta": 18.978
+        },
+        {
+          "frame": 8,
+          "delta": 11.394
+        },
+        {
+          "frame": 16,
+          "delta": 5.694
+        },
+        {
+          "frame": 14,
+          "delta": 3.389
+        },
+        {
+          "frame": 18,
+          "delta": 3.24
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 42,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "e51a556744032a1f5561bf2c242238a1ba6441169db9468ce7a29953a5264ce5"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

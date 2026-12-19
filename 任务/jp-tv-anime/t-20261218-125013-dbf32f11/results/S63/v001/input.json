@@ -1,0 +1,116 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S63",
+    "storyboard_id": "SHOT-EP001-063",
+    "purpose": "把大水收成挂在毯角的一滴，换掉上一场的速度。",
+    "layout": "毯角特写向桌面近景，略俯，55mm。",
+    "camera": "前八格不动，随后移焦到灯下的乱线。",
+    "action": "水珠坠出底边。灯下两双手各扯一头，线结越拉越小，又一起放松。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖畔钓台",
+      "道具·毛毯",
+      "道具·小灯",
+      "道具·双竿钓组",
+      "道具·折椅与小桌"
+    ],
+    "start": "水滴悬在左三分线丝尖下，按这个位置接下场毯角滴水。 → 切至 左三分线垂着一只湿毯角，水珠挂在绒毛上。",
+    "end": "同一个死结横在两人手心之间，取回的两支竿搭在桌后。 → 切至 薇斯纳在左，达妮卡在右，毯子下两颗脑袋靠拢。黑手套挑起一只线圈。",
+    "use": [
+      0,
+      42
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "One drop hits timber, followed by line brushing wool. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "毯角特写向桌面近景，略俯，55mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对毛毯（绒边与湿痕）、小灯（光位与暖色范围）、双竿钓组（蓝金归属与线位）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+          "道具·小灯": "inputs/art/v002/prop-dusk.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（白手套）、达妮卡（黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180063,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slightly high close-up, 55 mm. Hold the dripping blanket corner for eight frames. Rack to the tangle under the lamp. The two pairs of hands tighten the knot from opposite ends, then relax together. Both recovered rods lie behind the table.",
+    "sound_note": "最后一滴落在木板，雨声已停，只剩线擦过毯面。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。毯角特写向桌面近景，略俯，55mm。左三分线的浅褐毯角下悬一颗透亮水珠，后景小灯泛暖，桌沿有两只失焦的手和一团细线。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2736,
+      2778
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S63.mp4",
+      "method": "分层动作预演 · 毯角特写向桌面近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "浅褐毯角悬着水珠，右侧小灯亮着，双手还没拉紧线。"
+      }
+    ],
+    "first": "inputs/keys/v003/S63-00b.png",
+    "key_review": "水滴在画宽约三分之一处，接流苏丝尖。湿痕与水珠清楚，后景白手从左、黑手从右伸向乱线，两侧指尖都留在宽幅内。此处有意虚焦，黑手按下镜承接为右手，指序需在移焦时再核。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slightly high close-up, 55 mm. Hold the dripping blanket corner for eight frames. Rack to the tangle under the lamp. The two pairs of hands tighten the knot from opposite ends, then relax together. Both recovered rods lie behind the table.\noverall_soundscape: One drop hits timber, followed by line brushing wool. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-dusk.png": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S63-00b.png": "ac9faa31c8bab15968ecc41a09a6c4ade071e66a9d72546004e8609a98017cd1"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S64",
+    "storyboard_id": "SHOT-EP001-064",
+    "purpose": "看她郑重其事地把一条鱼分给两个人。",
+    "layout": "双人中近景，隔桌平视，50mm。",
+    "camera": "固定，让手和侧脸同时可读。",
+    "action": "达妮卡一面解线，一面用两指把线环摊成差不多大的两个圈。薇斯纳抬眼看她。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·毛毯",
+      "道具·小灯",
+      "道具·双竿钓组",
+      "地点·湖畔钓台",
+      "道具·折椅与小桌"
+    ],
+    "start": "同一个死结横在两人手心之间，取回的两支竿搭在桌后。 → 切至 薇斯纳在左，达妮卡在右，毯子下两颗脑袋靠拢。黑手套挑起一只线圈。",
+    "end": "两个圈垂在指间，薇斯纳还没有松开自己这一头。 → 切至 薇斯纳看着两个线环，自己的白手套还钩住线头。",
+    "use": [
+      0,
+      48
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Lake water taps gently against the piles. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人中近景，隔桌平视，50mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对毛毯（绒边与湿痕）、小灯（光位与暖色范围）、双竿钓组（蓝金归属与线位）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+          "道具·小灯": "inputs/art/v002/prop-dusk.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180064,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked level two-shot across the table. Their heads draw close. The teal-haired woman works the knot while speaking, spreading two roughly equal loops over two black fingers. The blonde looks up without releasing her end.",
+    "sound_note": "达妮卡：那条，算一人半条。把“半”说得跟报账一样，湖水轻拍木桩。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。双人中近景，隔桌平视，50mm。平视桌边，薇斯纳金发在左，达妮卡深青发在右，二人各裹一条毯子坐在相邻的椅上，袖口下的指尖围着灯旁的结，发尾尚湿。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2778,
+      2826
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S64.mp4",
+      "method": "分层动作预演 · 双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两人各裹一条毯子低头靠拢，达妮卡右手从线团挑起一环。"
+      }
+    ],
+    "first": "inputs/keys/v003/S64-00c.png",
+    "key_review": "已经拉开构图，桌面线团和两只手均在宽幅内。达妮卡的黑腕带在她身前靠画面中央，右掌朝镜，画右拇指与食指合圈，另三指在画左侧弯收。白手捏线，没抢走分线动作。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked level two-shot across the table. Their heads draw close. The teal-haired woman works the knot while speaking, spreading two roughly equal loops over two black fingers. The blonde looks up without releasing her end.\noverall_soundscape: Lake water taps gently against the piles. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/art/v002/prop-dusk.png": "258ece3cd5928b40e0e7a56053065b878c4c0a2200e2dcd9f0c93372222f4bb2",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S64-00c.png": "3c94d5be71fca8e5fe24af8326eb3ef9d47c20b651416a29653f42d9ae8cfb8d"
+  }
+}

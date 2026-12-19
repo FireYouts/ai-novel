@@ -1,0 +1,46 @@
+{
+  "sid": "S62",
+  "parent": "v001",
+  "change": "补单滴沿丝下滑及离丝，第一绺流苏一直挂在篷下。",
+  "keep": "保留F0与F39、左方夕阳、左三分线水滴及原湖水声。",
+  "shots": [
+    {
+      "id": "S62",
+      "keys_ok": true,
+      "key_review": "补图逐张核过，收垂后五绺齐平，F14 结下、F28 丝束中央、F39 丝尖至 F43 离丝，水滴始终对在近端白束前，下落时宽幅内留有空隙。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "流苏翘起一缕，根部悬着水珠。",
+          "file": "inputs/keys/v003/S62-00.png",
+          "sha256": "de34696208acd34fa737c455739122bff0ee6b4abb989536b5993e45fecd29d1"
+        },
+        {
+          "frame": 14,
+          "pose": "翘丝伏下，唯一的水滴贴在第一绺下部绕线结前。",
+          "file": "inputs/keys/v004/S62-14.png",
+          "sha256": "1feae41a9bc65a43faaa59a45a796b7dc4a96f9d6b9be47babc78d8af4b193b8"
+        },
+        {
+          "frame": 28,
+          "pose": "水滴沿中央白丝向下滑至丝束中段，篷角和挂结不动。",
+          "file": "inputs/keys/v004/S62-28.png",
+          "sha256": "ff57727f8c79b811331b081c4dc69a2bbaac70c18714874475b5a868d2ffd5f4"
+        },
+        {
+          "frame": 39,
+          "pose": "丝缕垂平，水珠拉长到最下端。",
+          "file": "inputs/keys/v003/S62-39.png",
+          "sha256": "3c6039a1135e95edfd7ea482f644ec5aeea1da27ea4e4745c9498c1a12ef9e14"
+        },
+        {
+          "frame": 43,
+          "pose": "水滴和丝尖间露出一小截湖光，水滴变圆下坠，流苏齐平。",
+          "file": "inputs/keys/v004/S62-43.png",
+          "sha256": "0658d700fa31da046773129d9d11fd35cf1486b55a15aedc362f3cdfa368743d"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "24b2225ceb807eee39c5049a539b60b5bea3219757381b9589ad05721d871549"
+}

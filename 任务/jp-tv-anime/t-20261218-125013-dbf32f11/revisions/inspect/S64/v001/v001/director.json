@@ -1,0 +1,158 @@
+{
+  "source": "results/S64/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "55b17004080377e21d0adb69fd0c737a531f4e8ba8dac6cda37534ce27ebf1ec"
+  },
+  "use": [
+    0,
+    48
+  ],
+  "review": "results/S64/v001/review.json",
+  "basis": "results/S64/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S64",
+    "storyboard_id": "SHOT-EP001-064",
+    "purpose": "看她郑重其事地把一条鱼分给两个人。",
+    "layout": "双人中近景，隔桌平视，50mm。",
+    "camera": "固定，让手和侧脸同时可读。",
+    "action": "达妮卡一面解线，一面用两指把线环摊成差不多大的两个圈。薇斯纳抬眼看她。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·毛毯",
+      "道具·小灯",
+      "道具·双竿钓组",
+      "地点·湖畔钓台",
+      "道具·折椅与小桌"
+    ],
+    "start": "同一个死结横在两人手心之间，取回的两支竿搭在桌后。 → 切至 薇斯纳在左，达妮卡在右，毯子下两颗脑袋靠拢。黑手套挑起一只线圈。",
+    "end": "两个圈垂在指间，薇斯纳还没有松开自己这一头。 → 切至 薇斯纳看着两个线环，自己的白手套还钩住线头。",
+    "use": [
+      0,
+      48
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Lake water taps gently against the piles. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人中近景，隔桌平视，50mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-dusk.png",
+        "use": "核对毛毯（绒边与湿痕）、小灯（光位与暖色范围）、双竿钓组（蓝金归属与线位）、折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·毛毯": "inputs/art/v002/prop-dusk.png",
+          "道具·小灯": "inputs/art/v002/prop-dusk.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-pier.png",
+        "use": "核对湖畔钓台（板缝与台沿）。",
+        "files_by_asset": {
+          "地点·湖畔钓台": "inputs/art/v002/bg-pier.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-warm3.png",
+        "use": "湿发摘镜，核对毛毯、翼根和肩线。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180064,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked level two-shot across the table. Their heads draw close. The teal-haired woman works the knot while speaking, spreading two roughly equal loops over two black fingers. The blonde looks up without releasing her end.",
+    "sound_note": "达妮卡：那条，算一人半条。把“半”说得跟报账一样，湖水轻拍木桩。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。双人中近景，隔桌平视，50mm。平视桌边，薇斯纳金发在左，达妮卡深青发在右，二人各裹一条毯子坐在相邻的椅上，袖口下的指尖围着灯旁的结，发尾尚湿。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2778,
+      2826
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S64.mp4",
+      "method": "分层动作预演 · 双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两人各裹一条毯子低头靠拢，达妮卡右手从线团挑起一环。"
+      }
+    ],
+    "first": "inputs/keys/v003/S64-00c.png",
+    "key_review": "已经拉开构图，桌面线团和两只手均在宽幅内。达妮卡的黑腕带在她身前靠画面中央，右掌朝镜，画右拇指与食指合圈，另三指在画左侧弯收。白手捏线，没抢走分线动作。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.047,
+    "peaks": [
+      {
+        "frame": 39,
+        "delta": 4.499
+      },
+      {
+        "frame": 17,
+        "delta": 3.395
+      },
+      {
+        "frame": 34,
+        "delta": 3.372
+      },
+      {
+        "frame": 42,
+        "delta": 3.122
+      },
+      {
+        "frame": 1,
+        "delta": 2.926
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}
