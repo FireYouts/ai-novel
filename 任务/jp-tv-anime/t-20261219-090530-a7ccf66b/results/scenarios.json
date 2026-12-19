@@ -1,0 +1,250 @@
+[
+  {
+    "scenario_id": 1,
+    "label": "权力与拒绝",
+    "description": "有人发出命令，另一人拒绝或反击。先判断观众此时该意识到权势，还是该看清边界。",
+    "rules": [
+      {
+        "id": "P1.1",
+        "dimension": 4,
+        "dimension_name": "拍摄角度",
+        "condition": "出手者的威胁来自真实的高低关系",
+        "practice": "沿承受者视线略仰拍发力者，先留足二人相对位置。",
+        "veto": "同坐谈判或读细小表情时不自动压低机位。"
+      },
+      {
+        "id": "P1.2",
+        "dimension": 2,
+        "dimension_name": "画面描述",
+        "condition": "空间本身在压迫弱势一方",
+        "practice": "让近处轮廓占去一侧，后景给承压者留下可读的眼睛和退路。",
+        "veto": "近处轮廓挡住有因果意义的手，先让出手。"
+      },
+      {
+        "id": "P1.3",
+        "dimension": 1,
+        "dimension_name": "镜头节奏",
+        "condition": "命令落下后对方的拒绝或沉默改变局面",
+        "practice": "把回应单独留在承受者身上，让对方的声音跨进来。",
+        "veto": "两人关系由距离改变才看得懂，保持同框。"
+      }
+    ]
+  },
+  {
+    "scenario_id": 2,
+    "label": "声音打断静场",
+    "description": "声音改变某人的注意方向，观众有理由稍后才看见声源。",
+    "rules": [
+      {
+        "id": "P2.1",
+        "dimension": 1,
+        "dimension_name": "镜头节奏",
+        "condition": "突发声音使人物放下眼前的事",
+        "practice": "声音先到，在原构图里看见眼睛或手停顿，再顺视线决定是否切。",
+        "veto": "观众必须先于人物发现危险时反过来。"
+      },
+      {
+        "id": "P2.2",
+        "dimension": 2,
+        "dimension_name": "画面描述",
+        "condition": "画外事件的后果比来源重要",
+        "practice": "保留听者和原物，把眨眼、手停或呼吸选一处作为回应。",
+        "veto": "剧情要辨清来源身份时接 P4。"
+      },
+      {
+        "id": "P2.3",
+        "dimension": 3,
+        "dimension_name": "景别",
+        "condition": "反应后还需要回答来者从哪来",
+        "practice": "只扩大到同时容下入口、人物和退路的范围。",
+        "veto": "屋外身份已经明确就直接留在反应。"
+      }
+    ]
+  },
+  {
+    "scenario_id": 3,
+    "label": "抓握与受力",
+    "description": "两个对象接触，接触先后会改变观众对因果和重量的判断。",
+    "rules": [
+      {
+        "id": "P3.1",
+        "dimension": 3,
+        "dimension_name": "景别",
+        "condition": "接触触发后果，观众要能辨施力者",
+        "practice": "把主动手、受力物或被动手、目标支点放在可辨认的同一关系里。",
+        "veto": "一个机位太小就切接触细节，持物侧和方向必须接上。"
+      },
+      {
+        "id": "P3.2",
+        "dimension": 1,
+        "dimension_name": "镜头节奏",
+        "condition": "物体受力后才改变运动",
+        "practice": "让接触成立早于响应，移动到新支点后给回稳的时间。",
+        "veto": "不能拿闪白、甩镜或声音替掉唯一接触。"
+      },
+      {
+        "id": "P3.3",
+        "dimension": 5,
+        "dimension_name": "运镜",
+        "condition": "跟随可能弄丢支点",
+        "practice": "先用稳定构图读清起力，主体确实将出框才跟。",
+        "veto": "主体本已在框内就让镜头停下。"
+      }
+    ]
+  },
+  {
+    "scenario_id": 4,
+    "label": "物件给出答案",
+    "description": "某物的身份、文字或细节改变角色判断。",
+    "rules": [
+      {
+        "id": "P4.1",
+        "dimension": 3,
+        "dimension_name": "景别",
+        "condition": "同框不足以认出线索或剧本指定插入",
+        "practice": "给一次能读清物件的近景，手的进入方向接前镜。",
+        "veto": "原稿未指定且主镜可读，删掉重复插入。"
+      },
+      {
+        "id": "P4.2",
+        "dimension": 1,
+        "dimension_name": "镜头节奏",
+        "condition": "线索造成角色判断变化",
+        "practice": "看清线索才给持有者或发现者的反应。",
+        "veto": "观众必须先猜原因时可倒置。"
+      },
+      {
+        "id": "P4.3",
+        "dimension": 5,
+        "dimension_name": "运镜",
+        "condition": "信息已经能读清",
+        "practice": "保持字面或纹样大小，给观众阅读时间。",
+        "veto": "过小应改构图或另拍，不能只拉时长。"
+      }
+    ]
+  },
+  {
+    "scenario_id": 5,
+    "label": "拉开才懂的处境",
+    "description": "起点有一个清楚的焦点，画框外存在能改变理解的第二层信息。",
+    "rules": [
+      {
+        "id": "P5.1",
+        "dimension": 5,
+        "dimension_name": "运镜",
+        "condition": "框外处境改变已经看清的局部含义",
+        "practice": "指定起框与终框新增的信息，按发现顺序匀比拉开，有必要才分段停。",
+        "veto": "两个框只差一点大小，保留稳定构图。"
+      },
+      {
+        "id": "P5.2",
+        "dimension": 3,
+        "dimension_name": "景别",
+        "condition": "人物很小才显出规模或处境",
+        "practice": "先辨清人物处境再退到足以读出对比的范围。",
+        "veto": "远景抹掉关键手势时先完成手势。"
+      },
+      {
+        "id": "P5.3",
+        "dimension": 2,
+        "dimension_name": "画面描述",
+        "condition": "拉开期间没有姿势或透视变化",
+        "practice": "以同一底图保留轮廓，背景的明暗只为新增信息服务。",
+        "veto": "会绕到人物背后、改变遮挡或站姿时，分层或补原画。"
+      }
+    ]
+  },
+  {
+    "scenario_id": 6,
+    "label": "喜剧中的等待",
+    "description": "观众在等一个答复、失态或误会被揭穿，停顿本身有戏。",
+    "rules": [
+      {
+        "id": "P6.1",
+        "dimension": 3,
+        "dimension_name": "景别",
+        "condition": "双方的不同态度同时可见，观众应自己发现反差",
+        "practice": "先试固定双人镜，一方等待，一方继续手里的小事。",
+        "veto": "另一人会提前泄底时藏到包袱落下。"
+      },
+      {
+        "id": "P6.2",
+        "dimension": 1,
+        "dimension_name": "镜头节奏",
+        "condition": "意外反应本身就是笑点",
+        "practice": "保持主表演到破绽出现，才切目击者，比较早切和晚切。",
+        "veto": "对答靠打断时别一律留白。"
+      },
+      {
+        "id": "P6.3",
+        "dimension": 2,
+        "dimension_name": "画面描述",
+        "condition": "观众正在等态度改变",
+        "practice": "用一个能听见的间隔和一次有意义的小动作代替全员晃动。",
+        "veto": "提示音次数由录音和节奏决定，不复制参考片的三声。"
+      }
+    ]
+  },
+  {
+    "scenario_id": 7,
+    "label": "同一物件跨时间",
+    "description": "有可辨的物件承接两段时间或场地，途中没有关键因果。",
+    "rules": [
+      {
+        "id": "P7.1",
+        "dimension": 2,
+        "dimension_name": "画面描述",
+        "condition": "地点变化但物件归属不变",
+        "practice": "用同一纹样、握法、朝向维持识别，再让环境揭示时间差。",
+        "veto": "换手或交付本身是剧情，先拍完交付。"
+      },
+      {
+        "id": "P7.2",
+        "dimension": 5,
+        "dimension_name": "运镜",
+        "condition": "前后尺度和轴线接近",
+        "practice": "试固定取景换背景，比较直切和短叠化。",
+        "veto": "透视不合或新地点不明显就补建立镜。"
+      },
+      {
+        "id": "P7.3",
+        "dimension": 1,
+        "dimension_name": "镜头节奏",
+        "condition": "可省旅程只有位移",
+        "practice": "把节奏留给到达后的第一次发现，连接声延续到新空间。",
+        "veto": "经过多久影响误会时标明时间线索。"
+      }
+    ]
+  },
+  {
+    "scenario_id": 8,
+    "label": "前景稳定，后景交代结果",
+    "description": "主要动作已交代，接下来需要读出结果的范围和先后。",
+    "rules": [
+      {
+        "id": "P8.1",
+        "dimension": 2,
+        "dimension_name": "画面描述",
+        "condition": "前景已是观众认得的参照物",
+        "practice": "前景稳住，影响范围在第二层依次显现。",
+        "veto": "前景仍须表演关键接触时转 P3。"
+      },
+      {
+        "id": "P8.2",
+        "dimension": 4,
+        "dimension_name": "拍摄角度",
+        "condition": "强弱关系由远近和位置说明",
+        "practice": "让前景留出后景轮廓的空隙，选能同时读到两层的视点。",
+        "veto": "两层重叠就更换布局，不先加镜头晃动。"
+      },
+      {
+        "id": "P8.3",
+        "dimension": 1,
+        "dimension_name": "镜头节奏",
+        "condition": "多个结果属于同一原因",
+        "practice": "在一个稳定构图中错开结果，再决定是否要见证者反应。",
+        "veto": "原因还不清楚时先补原因。"
+      }
+    ]
+  }
+]

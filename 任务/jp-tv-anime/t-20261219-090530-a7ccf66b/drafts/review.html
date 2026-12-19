@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一场戏，哪里值得动？ · 日本 TV 动画导演研究</title>
+<style>
+:root{color-scheme:light;--ink:#182b32;--red:#ac402f;--pale:#f5f3ed;--line:#d9d9d0;--green:#00655d}
+*{box-sizing:border-box}body{margin:0;background:var(--pale);font:16px/1.7 "Microsoft YaHei UI",sans-serif;color:var(--ink)}
+header{border-bottom:1px solid var(--line);background:#fffefa}
+main,header>div,footer{max-width:1320px;margin:auto;padding:20px 36px}
+.top,.bar,.group{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.top{justify-content:space-between}.eyebrow{font-size:12px;font-weight:bold;letter-spacing:.14em;color:var(--red)}
+h1,h2{font-family:Georgia,"Songti SC",SimSun,serif;line-height:1.3;margin:7px 0}h1{font-size:clamp(25px,3vw,38px)}h2{font-size:clamp(23px,2.3vw,31px)}h3{font-size:17px;margin:17px 0 5px}
+p{margin:5px 0 12px}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--red)}small,.muted,footer{font-size:13px;color:#506267}button,select,input,.file{font:inherit;font-size:14px;padding:7px 13px;background:white;color:var(--ink);border:1px solid var(--line);border-radius:5px;cursor:pointer}
+button:hover,button:focus-visible,.file:hover{border-color:var(--green)}button.active,.play{background:var(--ink);color:white;border-color:var(--ink)}[hidden]{display:none!important}
+#nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:22px}#nav button{text-align:left;padding:8px 10px}button span{font:12px Consolas,monospace;color:var(--red);margin-right:9px}button.active span{color:#f1c093}
+.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:28px}.grid>div{min-width:0}.surface{padding:18px 22px;background:#fffefa;border:1px solid var(--line);border-radius:8px}
+.hint{background:#e4efeb;border-left:4px solid var(--green);padding:10px 15px;margin:14px 0}
+video{width:100%;aspect-ratio:16/9;background:#10191e;border-radius:6px;display:block;margin:12px 0}
+.rule,.evidence{padding:13px 0;border-top:1px solid var(--line)}.rule:last-child{padding-bottom:0}
+.tag{display:inline-block;font-size:12px;font-weight:bold;letter-spacing:.04em;color:var(--green);margin-right:10px}
+.veto{color:#973a2b;font-size:14px}.rule p,.evidence p{margin:4px 0}
+table{width:100%;border-collapse:collapse;background:white;font-size:14px;font-variant-numeric:tabular-nums}thead{position:sticky;top:0;background:var(--ink);color:white}td,th{padding:10px;border-bottom:1px solid var(--line);white-space:nowrap;text-align:right}td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}.scroll{overflow:auto;max-height:65vh}td a{margin-right:10px}td i{display:inline-block;vertical-align:middle;background:#1b8076;height:6px;margin-left:4px}
+footer{border-top:1px solid var(--line)}@media(max-width:820px){.grid{display:block}.grid>div{margin-bottom:14px}#nav{grid-template-columns:1fr 1fr}main,header>div,footer{padding:16px}button span{display:block}button{line-height:1.5}.surface{padding:12px}.bar{gap:6px}#nav button{font-size:13px;padding:5px 9px}h3{margin-top:10px}}
+</style></head><body>
+<header><div class="top"><div><div class="eyebrow">演出研究　／　SAGE × 日本 TV 动画</div><h1>同一场戏，哪里值得动？</h1></div><div class="bar"><button id="showCases" class="active">8 组情景</button><button id="showData">68 集原始索引</button></div></div></header>
+<main><section id="cases">
+<div id="nav"></div><div class="grid">
+<div><div class="eyebrow" id="title"></div><h2 id="label"></h2><p id="desc"></p>
+<video preload="metadata" id="v" controls playsinline></video>
+<div class="bar"><button class="play" id="play">播放选段</button><button id="repeat">循环关</button><label class="file">定位本机 MP4<input type="file" accept="video/mp4" id="upload" hidden></label></div>
+<p class="muted" id="tc"></p><div id="missing" class="muted" hidden>原片未找到。可在上方选择本机对应的 MP4。视频只在当前页面播放。</div>
+<p id="comment"></p><div id="apply" class="hint"></div></div>
+<div class="surface"><div class="eyebrow" id="topic"></div><h3>先找剧本里已有的，再看导演多做了哪一步</h3><div id="evidence"></div><h3>哪些条件成立才采用</h3><div id="rules"></div></div>
+</div></section>
+<section id="data" hidden><h2>68 集是 68 对文本，不是 68 部动画</h2><p>每行链接到固定版本的原剧本与导演表。表内一条记录可能含多个镜头。固定一栏仅计运镜字段恰为“固定”，不能据此估算静止画比例。</p>
+<div class="bar"><select id="series" aria-label="选择剧集"><option value="">全部剧集</option><option value="beyond-the-wall">Beyond the Wall</option><option value="his-toyboy">His Toyboy</option><option value="my-cure">My Cure</option></select><input id="query" placeholder="集号，如 013" aria-label="集号" size="13"><button id="flag">仅看需复核</button></div>
+<p id="total" class="hint"></p><div class="scroll"><table><thead><tr><th>剧名 / 集号</th><th>非空记录</th><th>固定</th><th>固定中有动作词</th><th>台词锚点 / 候选</th><th>原始材料与复核</th></tr></thead><tbody id="list"></tbody></table></div>
+<p class="muted">锚点为同一行内连续 8 个汉字或 18 个英文字母的规范化交集。无命中也可能是改写、短句或译名差异。复核项还包括空记录、占位、同剧正文片段重叠和沿用前镜的备注。</p></section></main>
+<footer>本项目试提取的 24 条建议，未经过 SAGE 全量迭代。两部来片只在本机读取。A《你到底教了女皇些什么啊!》 · B《女皇最忠诚的战士》。<br>
+<a href="https://github.com/creDreams/PROSE">PROSE Authors, 2026</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 统计、情景归纳和评议为本项目所加。　
+<a href="https://arxiv.org/html/2608.17468v1">SAGE 论文</a>　<a href="../../t-20261219-075754-dfa658f1/results/导演拉片室.html">完整双片拉片室</a></footer>
+<script>
+const packs=/*PACKS*/,rows=/*ROWS*/, $=x=>document.getElementById(x);
+const src={A:'你到底教了女皇些什么啊!【原神】.mp4',B:'《原神》动画短片——「女皇最忠诚的战士」.mp4'},override={};
+let current,loop=false,clipMode=false,only=false;
+const v=$('v'),seconds=t=>String(Math.floor(t/60)).padStart(2,'0')+'∶'+(t%60).toFixed(2).padStart(5,'0');
+function seek(){v.currentTime=current.span[0]/current.fps}
+function start(){seek();clipMode=true;v.play().catch(()=>{$('missing').hidden=false})}
+function loadMovie(){
+ v.pause();clipMode=false;$('missing').hidden=true;
+ v.onloadedmetadata=seek;v.onerror=()=>{$('missing').hidden=false};
+ v.src=override[current.clip]||'file:///C:/Users/admin/Downloads/'+encodeURIComponent(src[current.clip]);v.load();
+}
+v.addEventListener('timeupdate',()=>{if(clipMode && v.currentTime>=current.span[1]/current.fps){if(loop){seek()}else{v.pause();clipMode=false}}});
+$('play').onclick=start;
+$('repeat').onclick=()=>{loop=!loop;$('repeat').textContent=loop?'循环开':'循环关';$('repeat').classList.toggle('active',loop);if(loop)start()};
+$('upload').onchange=e=>{const f=e.target.files[0];if(!f)return;if(override[current.clip])URL.revokeObjectURL(override[current.clip]);override[current.clip]=URL.createObjectURL(f);loadMovie();e.target.value=''};
+function pick(j){
+ current=packs[j];let t=current;[...$('nav').children].forEach((b,i)=>b.classList.toggle('active',i===j));
+ $('title').textContent='情景 0'+(j+1)+'　/　'+t.ref;
+ for(let [id,s] of Object.entries({label:t.label,desc:t.description,topic:t.topic,comment:t.method,tc:'片 '+t.clip+'　'+t.span.map(x=>seconds(x/t.fps)).join(' – ')+'　·　源帧 '+t.span[0]+' 至 '+(t.span[1]-1)}))$(id).textContent=s;
+ $('apply').innerHTML='<b>移到我们的片子里</b><p>'+t.practice+'</p>'+t.route;
+ $('evidence').innerHTML=t.evidence.map(x=>'<div class="evidence"><b>'+x.show+'</b><p>剧本　'+x.text+'</p><p>分镜　'+x.choice+'</p><small><a href="'+x.script+'" target="_blank" rel="noopener">原剧本 '+x.location+'</a>　<a href="'+x.board+'" target="_blank" rel="noopener">导演表 '+x.rows+'</a></small></div>').join('');
+ $('rules').innerHTML=t.rules.map(x=>'<div class="rule"><span class="tag">'+x.id+' · '+x.dimension_name+'</span><b>'+x.condition+'</b><p>'+x.practice+'</p><div class="veto">例外　'+x.veto+'</div></div>').join('');
+ loadMovie();
+}
+packs.forEach((t,i)=>{let b=document.createElement('button');b.innerHTML='<span>0'+(i+1)+'</span>'+t.label;b.onclick=()=>pick(i);$('nav').append(b)});
+function flags(r){
+ let a=[];if(!r.hits.length)a.push('台词待查');if(r.flags.length)a.push('空行或占位');
+ if((r.name==='beyond-the-wall'&&[13,14].includes(r.ep))||(r.name==='my-cure'&&[1,5,21,25].includes(r.ep)))a.push('正文重叠');
+ if(r.name==='my-cure'&&r.ep===23)a.push('沿用');return a.join(' · ')
+}
+function table(){
+ let filtered=rows.filter(r=>(!$('series').value||r.name===$('series').value)&&String(r.ep).padStart(3,'0').includes($('query').value.trim())&&(!only||flags(r)));
+ let sum=k=>filtered.reduce((n,r)=>n+r[k],0);
+ $('total').textContent=filtered.length+' 集　·　'+sum('rows')+' 条记录　·　'+sum('fixed')+' 条固定机位　·　其中 '+sum('fixed_action')+' 条含指定动作词';
+ $('list').innerHTML=filtered.map(r=>'<tr><td>'+r.name+' / '+String(r.ep).padStart(3,'0')+'</td><td>'+r.rows+'</td><td>'+r.fixed+' <i style="width:'+Math.round(55*r.fixed/r.rows)+'px"></i></td><td>'+r.fixed_action+'</td><td>'+r.hits.length+' / '+r.dialogue+'</td><td><a href="'+r.script+'" target="_blank" rel="noopener">剧本</a><a href="'+r.board+'" target="_blank" rel="noopener">导演表</a><small>'+flags(r)+'</small></td></tr>').join('')
+}
+function show(w){v.pause();$('data').hidden=!w;$('cases').hidden=w;$('showData').classList.toggle('active',w);$('showCases').classList.toggle('active',!w);if(w)table()}
+$('series').onchange=table;$('query').oninput=table;$('flag').onclick=()=>{only=!only;$('flag').classList.toggle('active',only);table()};$('showData').onclick=()=>show(true);$('showCases').onclick=()=>show(false);pick(5);
+</script></body></html>

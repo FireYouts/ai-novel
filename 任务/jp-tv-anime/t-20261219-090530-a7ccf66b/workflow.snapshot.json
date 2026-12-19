@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日本 TV 动画 · SAGE 与 68 集导演分镜实证及改造设计",
+  "description": "工作流维护与验证，非影片",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "研究范围与出处",
+      "dependencies": [],
+      "completion": "登记研究范围，保留现行制片工作流"
+    },
+    {
+      "id": "pilot",
+      "title": "论文、全库审计与双片校准",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "核对原始资料、公开产物和样片证据"
+    },
+    {
+      "id": "build",
+      "title": "改造提案及情景样例",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "提供可追溯的导演选择、失败分支和试验设计"
+    },
+    {
+      "id": "verify",
+      "title": "复验与边界",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "可重跑、可查出处、标明适用限制"
+    }
+  ]
+}
