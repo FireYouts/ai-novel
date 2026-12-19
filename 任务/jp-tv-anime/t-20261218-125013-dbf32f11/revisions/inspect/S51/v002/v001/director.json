@@ -1,0 +1,228 @@
+{
+  "source": "results/S51/v002/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "59184538d4efb457761a23dbae31acfa23ec4e186074d138261d19b65c3155b2"
+  },
+  "use": [
+    0,
+    35
+  ],
+  "review": "results/S51/v002/review.json",
+  "basis": "results/S51/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S51",
+    "storyboard_id": "SHOT-EP001-051",
+    "purpose": "紧急关头，达妮卡仍把线轮摆得一样齐。",
+    "layout": "中景，临湖门口一侧平视，伞架在画右。",
+    "camera": "慢放，随两个竿尾向右下短摇，落在架口。",
+    "action": "达妮卡左腕外翻对齐线轮，借锚掠过门前的速度顺势送出双竿。两柄滑入架中，松线在上方交叠。",
+    "assets": [
+      "人物·达妮卡",
+      "道具·双竿钓组",
+      "道具·伞架",
+      "地点·餐馆栈台",
+      "道具·巨锚与锚索"
+    ],
+    "start": "达妮卡左手并握双柄，薇斯纳左指扣进小抄网柄。 → 切至 两根竿并在达妮卡左手中，竿尾指向门旁的空伞架。",
+    "end": "两只线轮齐朝外，左手已松开，右手的索仍牵向湖边。 → 切至 薇斯纳左手已扣上腰间网柄，黑鱼身侧的鳞片遮住上半幅。",
+    "use": [
+      0,
+      35
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Two short knocks on wood, the second lighter. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "中景，临湖门口一侧平视，伞架在画右。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（蓝金归属与线位）、伞架（双孔间距）、巨锚与锚索（绷紧的索段）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·伞架": "inputs/art/v002/prop-tackle.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（握竿左手）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "门边双孔空架，竿尾各入一孔。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180051,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow medium shot at the doorway, empty two-hole stand on the right. The black left wrist turns both reels outward and sends both rods into the stand in passing. Tilt down right with the handles. The left grip opens as slack lines cross above. The right hand retains the cable.",
+    "sound_note": "两记短促的碰架声，第二记稍轻。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 水平侧拍，左缘达妮卡黑色左手攥着两柄竿，线轮靠在一起，下缘可见绷向栏杆的一截锚索。右侧门柱旁的伞架两孔空空。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2177,
+      2212
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S51.mp4",
+      "method": "分层动作预演 · 中景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左手扶两柄对准空架，右手握索，双结悬在架前。"
+      },
+      {
+        "frame": 19,
+        "pose": "两根软木柄已各进一孔，左手仍扶稳，两个线轮朝外。",
+        "phase": "contact",
+        "contact": "木架前缘遮住两柄底部，孔间能看见木面，左掌尚未抽回。"
+      },
+      {
+        "frame": 34,
+        "pose": "红腕左手出画，双竿落稳，右拳扣索向左移。"
+      }
+    ],
+    "first": "inputs/keys/v002/S51-00d.png",
+    "guides": [
+      {
+        "frame": 19,
+        "file": "inputs/keys/v002/S51-19b.png"
+      },
+      {
+        "frame": 34,
+        "file": "inputs/keys/v002/S51-34.png"
+      }
+    ],
+    "key_review": "转到餐馆侧面。低处黑腕的右拳扣索，拇指仍在画右。高处红腕左手转出掌侧，拇指压住双柄。中段木板隔开两个孔，左手离开后两竿仍有支撑。试拍时继续看两孔位置和离手瞬间。",
+    "correction": {
+      "parent": "v001",
+      "reason": "接交竿后左腕翻出，两柄各进一个孔，原画压实后左手才松开。右手始终握住索，去掉散指与两只黑手叠在一起的几格。",
+      "windows": [
+        {
+          "range": [
+            16,
+            35
+          ],
+          "cells": [
+            [
+              "inputs/keys/v002/S51-19b.png",
+              4
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              27,
+              1
+            ],
+            [
+              32,
+              2
+            ],
+            [
+              33,
+              2
+            ],
+            [
+              34,
+              3
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 4.607,
+    "peaks": [
+      {
+        "frame": 16,
+        "delta": 51.582
+      },
+      {
+        "frame": 20,
+        "delta": 15.821
+      },
+      {
+        "frame": 28,
+        "delta": 13.642
+      },
+      {
+        "frame": 22,
+        "delta": 12.331
+      },
+      {
+        "frame": 5,
+        "delta": 11.661
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

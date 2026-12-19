@@ -1,0 +1,132 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S51",
+    "storyboard_id": "SHOT-EP001-051",
+    "purpose": "紧急关头，达妮卡仍把线轮摆得一样齐。",
+    "layout": "中景，临湖门口一侧平视，伞架在画右。",
+    "camera": "慢放，随两个竿尾向右下短摇，落在架口。",
+    "action": "达妮卡左腕外翻对齐线轮，借锚掠过门前的速度顺势送出双竿。两柄滑入架中，松线在上方交叠。",
+    "assets": [
+      "人物·达妮卡",
+      "道具·双竿钓组",
+      "道具·伞架",
+      "地点·餐馆栈台",
+      "道具·巨锚与锚索"
+    ],
+    "start": "达妮卡左手并握双柄，薇斯纳左指扣进小抄网柄。 → 切至 两根竿并在达妮卡左手中，竿尾指向门旁的空伞架。",
+    "end": "两只线轮齐朝外，左手已松开，右手的索仍牵向湖边。 → 切至 薇斯纳左手已扣上腰间网柄，黑鱼身侧的鳞片遮住上半幅。",
+    "use": [
+      0,
+      35
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Two short knocks on wood, the second lighter. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "中景，临湖门口一侧平视，伞架在画右。",
+        "file": "inputs/art/v002/bg-restaurant-clear.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（蓝金归属与线位）、伞架（双孔间距）、巨锚与锚索（绷紧的索段）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·伞架": "inputs/art/v002/prop-tackle.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-d3.png",
+        "use": "核对达妮卡（握竿左手）。",
+        "files_by_asset": {
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-restaurant-clear.png",
+        "use": "核对餐馆栈台（临水木构与空间朝向）。",
+        "files_by_asset": {
+          "地点·餐馆栈台": "inputs/art/v002/bg-restaurant-clear.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "门边双孔空架，竿尾各入一孔。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180051,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow medium shot at the doorway, empty two-hole stand on the right. The black left wrist turns both reels outward and sends both rods into the stand in passing. Tilt down right with the handles. The left grip opens as slack lines cross above. The right hand retains the cable.",
+    "sound_note": "两记短促的碰架声，第二记稍轻。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 水平侧拍，左缘达妮卡黑色左手攥着两柄竿，线轮靠在一起，下缘可见绷向栏杆的一截锚索。右侧门柱旁的伞架两孔空空。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2177,
+      2212
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S51.mp4",
+      "method": "分层动作预演 · 中景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左手扶两柄对准空架，右手握索，双结悬在架前。"
+      },
+      {
+        "frame": 19,
+        "pose": "两根软木柄已各进一孔，左手仍扶稳，两个线轮朝外。",
+        "phase": "contact",
+        "contact": "木架前缘遮住两柄底部，孔间能看见木面，左掌尚未抽回。"
+      },
+      {
+        "frame": 34,
+        "pose": "红腕左手出画，双竿落稳，右拳扣索向左移。"
+      }
+    ],
+    "first": "inputs/keys/v002/S51-00d.png",
+    "guides": [
+      {
+        "frame": 19,
+        "file": "inputs/keys/v002/S51-19b.png"
+      },
+      {
+        "frame": 34,
+        "file": "inputs/keys/v002/S51-34.png"
+      }
+    ],
+    "key_review": "转到餐馆侧面。低处黑腕的右拳扣索，拇指仍在画右。高处红腕左手转出掌侧，拇指压住双柄。中段木板隔开两个孔，左手离开后两竿仍有支撑。试拍时继续看两孔位置和离手瞬间。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Slow medium shot at the doorway, empty two-hole stand on the right. The black left wrist turns both reels outward and sends both rods into the stand in passing. Tilt down right with the handles. The left grip opens as slack lines cross above. The right hand retains the cable.\noverall_soundscape: Two short knocks on wood, the second lighter. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bg-restaurant-clear.png": "a6de3c41eeb173544219bae88ed469559db76207feeb2052ae4a08c25822441c",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v002/S51-00d.png": "d9cd024f71fb1c302a1081bb5793d7962a8c159927b961e58e310c2cd84e12f1",
+    "inputs/keys/v002/S51-19b.png": "4fef15813fb7f70bbeafa4f1ad5ce007531f1317edf27b65f0ac2e7a7eee008e",
+    "inputs/keys/v002/S51-34.png": "6d4ee2b9e2ddd460ac398c4b67b8b5daef223edf6652dfbcad5a44610cd44f00"
+  }
+}

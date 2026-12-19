@@ -1,0 +1,166 @@
+{
+  "source": "results/S47/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "706efbfd5176edb15c35756d5f14fea25ae5fd9d959bed9bfceb7483bccff096"
+  },
+  "use": [
+    0,
+    38
+  ],
+  "review": "results/S47/v001/review.json",
+  "basis": "results/S47/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S47",
+    "storyboard_id": "SHOT-EP001-047",
+    "purpose": "让忍了一整天的薇斯纳一秒破功。",
+    "layout": "双人中近景，正面平视。",
+    "camera": "固定，断弦时切换Q版比例。",
+    "action": "琴弦一断，粉花散回水花。薇斯纳瞬间缩成Q版，金发炸开，右肘慌忙往上一托。达妮卡依然平躺，黑手套收短松索。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖面",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "道具·巨锚与锚索"
+    ],
+    "start": "达妮卡话音刚落，薇斯纳一脸呆滞，粉花还悬着。 → 切至 粉花围着两人的脸，达妮卡的后背还压在薇斯纳右臂上。",
+    "end": "两人肩背略抬，薄翼收拢，锚索向右下牵直。切点恢复原身比例。 → 切至 薇斯纳收翼托着达妮卡肩背，两人正下坠。右下方的锚刃循风兜回。",
+    "use": [
+      0,
+      38
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A plucked string snaps and the wave sound rushes back. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人中近景，正面平视。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、巨锚与锚索（刃面方位与索弧）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180047,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked frontal medium close shot. On a sharp snap the flowers scatter back into spray. For one comic beat only the blonde squashes into a tiny round-faced caricature. Hair bursts out, she yelps and braces her right elbow up. The reclining woman's black glove shortens the slack cable.",
+    "sound_note": "弦音“嘣”地断掉，浪声猛地拍回来。薇斯纳：偏挑这时候？！",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 正面胸像，粉花成环，金发薇斯纳呆看臂弯里的达妮卡，达妮卡平静仰脸。两人额上潜镜、分居画幅两端的竿身和右下黑手套里的松索。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1996,
+      2034
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S47.mp4",
+      "method": "分层动作预演 · 双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "花环未散，薇斯纳盯着臂弯，达妮卡平躺握着松索。"
+      },
+      {
+        "frame": 13,
+        "pose": "花瓣散回白沫，金发炸开，右肘抬高，黑手套把索弯收短。"
+      }
+    ],
+    "first": "inputs/keys/v003/S47-00b.png",
+    "guides": [
+      {
+        "frame": 13,
+        "file": "inputs/keys/v003/S47-13b.png"
+      }
+    ],
+    "key_review": "薇斯纳右肘从近侧伸向搭档身后，达妮卡右拳的四指压在索前，拇指扣在索背。花散后保留两根竿的边缘和同一侧的握点，只有薇斯纳变成夸张表情。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 3.476,
+    "peaks": [
+      {
+        "frame": 13,
+        "delta": 36.727
+      },
+      {
+        "frame": 34,
+        "delta": 7.757
+      },
+      {
+        "frame": 18,
+        "delta": 7.17
+      },
+      {
+        "frame": 22,
+        "delta": 6.389
+      },
+      {
+        "frame": 16,
+        "delta": 6.269
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

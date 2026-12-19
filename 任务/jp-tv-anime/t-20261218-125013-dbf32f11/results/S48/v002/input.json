@@ -1,0 +1,147 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S48",
+    "storyboard_id": "SHOT-EP001-048",
+    "purpose": "把达妮卡的追问和两个人重新站稳卡在一起。",
+    "layout": "双人全景，正侧略低，恢复常规比例。",
+    "camera": "下摇跟两人回落，落脚后停稳。",
+    "action": "达妮卡右手收索让刃面转平，薇斯纳右臂送她起身。两双脚落刃屈膝，达妮卡回头问，薇斯纳松手。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖面",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "道具·巨锚与锚索",
+      "道具·小抄网"
+    ],
+    "start": "两人肩背略抬，薄翼收拢，锚索向右下牵直。切点恢复原身比例。 → 切至 薇斯纳收翼托着达妮卡肩背，两人正下坠。右下方的锚刃循风兜回。",
+    "end": "两人各持一竿站稳，竿梢忽然一松。 → 切至 两人在左下乘锚，竿弓卸力，一道粗白的水线向右转弯。",
+    "use": [
+      0,
+      44
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Shoes hit metal. A spinning reel abruptly falls silent. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人全景，正侧略低，恢复常规比例。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、巨锚与锚索（刃面方位与索弧）、小抄网（网圈尺度与腰扣）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180048,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low side wide two-shot with normal proportions. Tilt down with the pair. The teal-haired woman levels the returning blade by pulling the cable with her right hand. The blonde lifts her upright. Both land with bent knees. The first looks back with a question as the supporting arm lets go.",
+    "sound_note": "踏铁声后达妮卡：这回晚了吗？尾音微扬，线轮突然停转。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。35mm 低视点，正常身形的二人悬在湖面上方，右下冰蓝锚刃向内侧倾斜，达妮卡黑手套握住斜绷的索。左边薇斯纳薄翼收拢，右臂仍托住深青发搭档的背，左腰挂小网。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      2034,
+      2078
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S48.mp4",
+      "method": "分层动作预演 · 双人全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "双脚还悬空，右手索线斜连右下锚环，两竿朝外。"
+      },
+      {
+        "frame": 5,
+        "pose": "横刃兜到两人脚下，四鞋一齐着刃屈膝，水花从银刃下方喷开，达妮卡低头收索，薇斯纳右臂托背。"
+      },
+      {
+        "frame": 17,
+        "pose": "横刃承重，两人从下蹲起身，达妮卡转到正面、两眼清楚，右拳控索，两人左手仍各握一竿。"
+      },
+      {
+        "frame": 33,
+        "pose": "两双鞋落稳，达妮卡屈膝回头，薇斯纳的右臂尚未完全离背。",
+        "phase": "contact",
+        "contact": "两人都踩在横刃上，右拳继续稳索，承背的手等脚下有支撑才撤。"
+      }
+    ],
+    "first": "inputs/keys/v003/S48-00b.png",
+    "guides": [
+      {
+        "frame": 5,
+        "file": "inputs/keys/v004/S48-05.png"
+      },
+      {
+        "frame": 17,
+        "file": "inputs/keys/v004/S48-17.png"
+      },
+      {
+        "frame": 33,
+        "file": "inputs/keys/v003/S48-33b.png"
+      }
+    ],
+    "key_review": "F5 四只鞋分别点在实体横刃上，弯膝压低。达妮卡左红腕持竿，右拳在腰前收蓝索，索一直连右端银环。薇斯纳背身左手执竿，右臂绿袖伸到搭档身后。F17 脚仍贴刃，达妮卡被风掀起刘海，两眼可见，回身前闭口。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low side wide two-shot with normal proportions. Tilt down with the pair. The teal-haired woman levels the returning blade by pulling the cable with her right hand. The blonde lifts her upright. Both land with bent knees. The first looks back with a question as the supporting arm lets go.\noverall_soundscape: Shoes hit metal. A spinning reel abruptly falls silent. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S48-00b.png": "b1f72c999c2235b212848ae758277a7cbf31f85ac3bf6007fb40220306ae9f86",
+    "inputs/keys/v003/S48-33b.png": "22046de0cd9f61c7fa844cfaa2d5c4ccc43522de725d3a6710411f2fc17c060b",
+    "inputs/keys/v004/S48-05.png": "b90cfb37b7ef381bbd56eb9a4aa485e182361add5156bfc2303bff22a766176b",
+    "inputs/keys/v004/S48-17.png": "98799b0d05cfd9f3da5000286c07d8b22e59a74f7af87f42f7b04f451a851202"
+  }
+}

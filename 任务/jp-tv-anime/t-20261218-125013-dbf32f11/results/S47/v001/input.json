@@ -1,0 +1,125 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S47",
+    "storyboard_id": "SHOT-EP001-047",
+    "purpose": "让忍了一整天的薇斯纳一秒破功。",
+    "layout": "双人中近景，正面平视。",
+    "camera": "固定，断弦时切换Q版比例。",
+    "action": "琴弦一断，粉花散回水花。薇斯纳瞬间缩成Q版，金发炸开，右肘慌忙往上一托。达妮卡依然平躺，黑手套收短松索。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖面",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "道具·巨锚与锚索"
+    ],
+    "start": "达妮卡话音刚落，薇斯纳一脸呆滞，粉花还悬着。 → 切至 粉花围着两人的脸，达妮卡的后背还压在薇斯纳右臂上。",
+    "end": "两人肩背略抬，薄翼收拢，锚索向右下牵直。切点恢复原身比例。 → 切至 薇斯纳收翼托着达妮卡肩背，两人正下坠。右下方的锚刃循风兜回。",
+    "use": [
+      0,
+      38
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A plucked string snaps and the wave sound rushes back. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人中近景，正面平视。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、巨锚与锚索（刃面方位与索弧）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180047,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked frontal medium close shot. On a sharp snap the flowers scatter back into spray. For one comic beat only the blonde squashes into a tiny round-faced caricature. Hair bursts out, she yelps and braces her right elbow up. The reclining woman's black glove shortens the slack cable.",
+    "sound_note": "弦音“嘣”地断掉，浪声猛地拍回来。薇斯纳：偏挑这时候？！",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 正面胸像，粉花成环，金发薇斯纳呆看臂弯里的达妮卡，达妮卡平静仰脸。两人额上潜镜、分居画幅两端的竿身和右下黑手套里的松索。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1996,
+      2034
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S47.mp4",
+      "method": "分层动作预演 · 双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "花环未散，薇斯纳盯着臂弯，达妮卡平躺握着松索。"
+      },
+      {
+        "frame": 13,
+        "pose": "花瓣散回白沫，金发炸开，右肘抬高，黑手套把索弯收短。"
+      }
+    ],
+    "first": "inputs/keys/v003/S47-00b.png",
+    "guides": [
+      {
+        "frame": 13,
+        "file": "inputs/keys/v003/S47-13b.png"
+      }
+    ],
+    "key_review": "薇斯纳右肘从近侧伸向搭档身后，达妮卡右拳的四指压在索前，拇指扣在索背。花散后保留两根竿的边缘和同一侧的握点，只有薇斯纳变成夸张表情。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked frontal medium close shot. On a sharp snap the flowers scatter back into spray. For one comic beat only the blonde squashes into a tiny round-faced caricature. Hair bursts out, she yelps and braces her right elbow up. The reclining woman's black glove shortens the slack cable.\noverall_soundscape: A plucked string snaps and the wave sound rushes back. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S47-00b.png": "137b068a5bd460ed6b7fc3bedd21cbd9919c07154a7e9f5cc6093d414d727cec",
+    "inputs/keys/v003/S47-13b.png": "12c9acb9a629dd107fd83b87ddd966d4b55cfd51e13c6b36f87a150a95bdbbaa"
+  }
+}
