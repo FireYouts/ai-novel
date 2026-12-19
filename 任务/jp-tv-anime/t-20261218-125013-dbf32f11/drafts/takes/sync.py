@@ -21,7 +21,7 @@ def read(file):
     return json.loads((ROOT / file).read_text(encoding="utf-8-sig"))
 
 
-def timed_field():
+def timed_field(*, stems=False):
     rng = np.random.default_rng(251360)
     changes = {
         (2189, "轻碰"): (2193, 0),    # S51 F16 双柄落孔
@@ -47,8 +47,7 @@ def timed_field():
             return frame, y * np.max(np.abs(x)) * .86
         return frame, x
 
-    sound, events = field(sync=place)
-    return sound, events
+    return field(sync=place, stems=stems)
 
 
 def build():

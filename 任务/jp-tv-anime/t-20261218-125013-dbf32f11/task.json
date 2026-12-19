@@ -4,7 +4,7 @@
   "title": "钓一条就走 · 薇斯纳与达妮卡",
   "scene_id": "jp-tv-anime",
   "created_at": "2026-12-18T12:50:13+00:00",
-  "updated_at": "2026-12-19T06:17:34+00:00",
+  "updated_at": "2026-12-19T06:23:00+00:00",
   "workflow_manifest": "workflow.snapshot.json",
   "steps": {
     "intake": {
@@ -55,7 +55,9 @@
       "output": "results/逐镜审阅.html"
     },
     "cut": {
-      "status": "pending"
+      "status": "running",
+      "note": "按作者限定范围剪辑 S01–74，保留 82 镜原板与停拍状态。核色、调整声画、复核接镜。",
+      "updated_at": "2026-12-19T06:23:00+00:00"
     },
     "finish": {
       "status": "pending"

@@ -4,7 +4,7 @@ from scipy.signal import butter,sosfilt
 
 SR=48000
 SPF=2000
-def field(*, sync=None):
+def field(*, sync=None, stems=False):
     rng=np.random.default_rng(10721)
     track=np.zeros((3840*SPF,2),np.float32)
     cues=[]
@@ -40,6 +40,9 @@ def field(*, sync=None):
       (2458,2559,'回掷',.003,170,2400),(2691,3168,'晚风',.0036,200,3150),
       (3168,3678,'喷泉',.005,420,6400),(3678,3836,'隔篱',.003,190,1400)]:
         bed(a,b,name,vol,lo,hi)
+    if stems:
+        ambience=track
+        track=np.zeros_like(ambience)
     def note(f,hz,amp,duration,pan=.0,kind='轻碰',bend=0,over=2.23):
         t=np.arange(int(duration*SR))/SR
         ph=2*np.pi*hz*t*(1+.5*bend*t/duration)
@@ -89,4 +92,4 @@ def field(*, sync=None):
         brush(f,.12,230,1600,.008,-.4,'薄翼')
     for f,h in [(1132,1690),(1137,1940)]:
         note(f,h,.012,.17,-.64,'暮鸟',.26)
-    return track,sorted(cues,key=lambda x:x[0])
+    return (ambience,track,sorted(cues,key=lambda x:x[0])) if stems else (track,sorted(cues,key=lambda x:x[0]))

@@ -1,0 +1,30 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 810
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,67,&H00F4FAFF,&H00FFFFFF,&H35342515,&H7627180F,-1,0,0,0,100,100,5,0,1,2.3,2,7,0,0,0,1
+Style: Note,Microsoft YaHei,43,&H00D3EDFF,&H00FFFFFF,&H18352416,&H7827180F,-1,0,0,0,100,100,3,0,1,2.2,1.6,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.91,Main,,0,0,0,,{\pos(1410,81)\fad(120,130)}薇斯纳
+Dialogue: 0,0:00:00.00,0:00:01.91,Note,,0,0,0,,{\pos(1410,158)\fad(120,130)\p1\bord0.65\shad0.6\1c&H84DEFF&}m 0 5 l 5 0 10 5 5 10 m 16 4 l 180 4 180 6 16 6
+Dialogue: 0,0:00:00.00,0:00:01.91,Note,,0,0,0,,{\pos(1410,175)\fad(120,130)}冬契军总司令
+Dialogue: 0,0:00:04.70,0:00:06.50,Main,,0,0,0,,{\pos(1470,582)\fad(120,130)}达妮卡
+Dialogue: 0,0:00:04.70,0:00:06.50,Note,,0,0,0,,{\pos(1470,659)\fad(120,130)\p1\bord0.65\shad0.6\1c&H84DEFF&}m 0 5 l 5 0 10 5 5 10 m 16 4 l 180 4 180 6 16 6
+Dialogue: 0,0:00:04.70,0:00:06.50,Note,,0,0,0,,{\pos(1470,676)\fad(120,130)}宫廷女仆长
+Dialogue: 0,0:00:10.00,0:00:12.83,Main,,0,0,0,,{\pos(103,610)\fad(120,130)}七点一刻
+Dialogue: 0,0:00:10.00,0:00:12.83,Note,,0,0,0,,{\pos(103,687)\fad(120,130)\p1\bord0.65\shad0.6\1c&H84DEFF&}m 0 5 l 5 0 10 5 5 10 m 16 4 l 240 4 240 6 16 6
+Dialogue: 0,0:00:10.00,0:00:12.83,Note,,0,0,0,,{\pos(103,704)\fad(120,130)}三个月来头回同休
+Dialogue: 0,0:00:31.62,0:00:35.62,Main,,0,0,0,,{\pos(98,58)\fad(120,130)}正午
+Dialogue: 0,0:00:31.62,0:00:35.62,Note,,0,0,0,,{\pos(98,135)\fad(120,130)\p1\bord0.65\shad0.6\1c&H84DEFF&}m 0 5 l 5 0 10 5 5 10 m 16 4 l 120 4 120 6 16 6
+Dialogue: 0,0:00:46.50,0:00:48.33,Main,,0,0,0,,{\pos(98,58)\fad(120,130)}下午五点
+Dialogue: 0,0:00:46.50,0:00:48.33,Note,,0,0,0,,{\pos(98,135)\fad(120,130)\p1\bord0.65\shad0.6\1c&H84DEFF&}m 0 5 l 5 0 10 5 5 10 m 16 4 l 240 4 240 6 16 6
+Dialogue: 0,0:02:12.00,0:02:15.16,Main,,0,0,0,,{\pos(101,65)\fad(120,130)}十七号
+Dialogue: 0,0:02:12.00,0:02:15.16,Note,,0,0,0,,{\pos(101,142)\fad(120,130)\p1\bord0.65\shad0.6\1c&H84DEFF&}m 0 5 l 5 0 10 5 5 10 m 16 4 l 180 4 180 6 16 6
+Dialogue: 0,0:02:12.00,0:02:15.16,Note,,0,0,0,,{\pos(101,159)\fad(120,130)}又是同一天休假

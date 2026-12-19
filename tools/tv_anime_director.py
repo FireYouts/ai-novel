@@ -217,6 +217,8 @@ def retake(root, board, sid, parent, change, keep, run=False):
 
 def next_steps(root, board):
     shots = tv.check(board)
+    if "cut_plan" in board:
+        shots = {s["id"]: s for s in tv.cut_shots(board)}
     rows = []
     for sid, shot in shots.items():
         history = versions(root, sid)
@@ -258,7 +260,7 @@ def next_steps(root, board):
             except (ValueError, OSError, KeyError) as exc:
                 row.update(next="recheck", reason=str(exc))
     pilot = board["pilot"]
-    if not next(r for r in rows if r["id"] == pilot).get("selected"):
+    if pilot in shots and not next(r for r in rows if r["id"] == pilot).get("selected"):
         for row in rows:
             if row["id"] != pilot and row["next"] in ("shoot", "retake"):
                 row.update(next="wait_pilot", pilot=pilot)

@@ -482,14 +482,38 @@ def selected(root, board, shot):
     return current
 
 
+def cut_shots(board):
+    """An explicit partial cut keeps the complete production board and its validations."""
+    shots = board["shots"]
+    if "cut_plan" not in board:
+        return shots
+    plan = board["cut_plan"]
+    described(plan, "through reason", "分段剪辑")
+    ids = [s["id"] for s in shots]
+    require(plan["through"] in ids, "剪辑结束镜号不存在")
+    return shots[:ids.index(plan["through"]) + 1]
+
+
+def conform():
+    if __package__:
+        from . import tv_anime_conform
+    else:
+        import tv_anime_conform
+    return tv_anime_conform
+
+
 def edl(root, board):
     rows = []
-    for s in board["shots"]:
+    shots = cut_shots(board)
+    frames = board["edit_frames"]
+    if "cut_plan" in board:
+        frames = sum(s["use"][1] - s["use"][0] for s in shots)
+    for s in shots:
         item = selected(root, board, s)
         rows.append(item)
     mix = board.get("mix")
     require(not board.get("dub") or mix is not None, "有后配对白，剪辑前须准备覆盖整片的 mix")
-    if any("correction" in s for s in board["shots"]):
+    if any("correction" in s for s in shots):
         require(mix and mix.get("mode") == "replace", "有修正摄影表，请按动作重新对齐独立整片混音")
     if mix is not None:
         described(mix, "mode file source", "整片外部声音")
@@ -499,21 +523,25 @@ def edl(root, board):
         file = asset(root, mix["file"])
         info = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "a:0",
                                                    "-show_streams", "-of", "json", str(file)]))
-        require(info["streams"] and float(info["streams"][0]["duration"]) + 0.01 >= board["edit_frames"]/FPS,
+        require(info["streams"] and float(info["streams"][0]["duration"]) + 0.01 >= frames/FPS,
                 "请准备从成片零点对齐、覆盖完整时长的混音轨")
         mix = dict(mix, sha256=digest(file))
-    edit = dict(shots=rows, board_hash=signature(board), mix=mix, frames=board["edit_frames"])
+    edit = dict(shots=rows, board_hash=signature(board), mix=mix, frames=frames)
     if asset(root, "drafts/production.json").is_file():
         edit["production_hash"] = planning().edit_signature(root, board)
     if "master" in board:
         check_master(board, {r["id"] for r in rows})
         edit["master"] = board["master"]
+    if "cut_plan" in board:
+        edit["master"] = conform().master(root, board, edit)
     return edit
 
 
 def cut(root, board):
     edit = edl(root, board)
     with tempfile.TemporaryDirectory(prefix="tv-master-") as tmp:
+        if "cut_plan" in board:
+            return conform().encode(root, board, edit, Path(tmp))
         return _encode(root, board, edit, Path(tmp))
 
 
