@@ -1,0 +1,48 @@
+{
+  "sid": "S34",
+  "parent": "v001",
+  "change": "先收左腕两签，再稳住金线，右掌撤去后两鱼保持分悬。",
+  "keep": "首姿与 F27 接触姿保持，蓝线左鱼、金线右鱼，黑底红钉右腕始终负责托鱼。",
+  "shots": [
+    {
+      "id": "S34",
+      "keys_ok": true,
+      "key_review": "F7 仅见左拳内一点签角，F14 左拳已出，托鱼右掌仍连白袖。F27 右掌与鱼腹留空，F39 两只手都已撤走，鱼嘴和两线间皆有蓝水。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "右鱼尚未挂钩，两张尾签摊在下方左掌。",
+          "file": "inputs/keys/v003/S34-00.png",
+          "sha256": "c371fc484e7239c744c3cee0d5d6184e9c8cb69caba09c9ea4b748db0489de83"
+        },
+        {
+          "frame": 7,
+          "pose": "下方红绳左腕握签，白手缩走，右掌稳托右鱼。",
+          "file": "inputs/keys/v004/S34-07.png",
+          "sha256": "689eb11e3c112dedfc272dd69eca8d4979a3b24ca3ccccaf11b7d8caaf1eb0b9"
+        },
+        {
+          "frame": 14,
+          "pose": "签已收起，画面只剩托鱼的右手，金钩仍空。",
+          "file": "inputs/keys/v004/S34-14.png",
+          "sha256": "2cce84c8cbe660175a2d9507189a555d518ac7f64eeed20f1daf48f07a6ae901"
+        },
+        {
+          "frame": 27,
+          "pose": "左手稳金线，金钩吃重，右手离开鱼腹。",
+          "phase": "contact",
+          "contact": "右鱼唇贴上金钩，右掌开始撤托。",
+          "file": "inputs/keys/v003/S34-27.png",
+          "sha256": "ab9c76579af064199b70a41494baad409590dbbe60fe8309224a0afe4f58838e"
+        },
+        {
+          "frame": 39,
+          "pose": "两手退出，鲈鱼各自悬在蓝线、金线上，嘴尖之间留空。",
+          "file": "inputs/keys/v004/S34-39.png",
+          "sha256": "147a2170c6b1047136fd3665e9da5dd5d74d782ac8312a38f857be71f9b59b53"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "ea805b8f5b12fa0ab2e28f86d6da9a75ad5c923ebac0a18b2787c65eb0b50d41"
+}

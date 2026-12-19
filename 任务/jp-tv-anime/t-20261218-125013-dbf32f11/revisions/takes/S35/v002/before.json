@@ -1,0 +1,108 @@
+{
+  "id": "S35",
+  "storyboard_id": "SHOT-EP001-035",
+  "purpose": "把得意的手势折成指向脚下的警告。",
+  "layout": "双人中近景，侧前方平视。",
+  "camera": "顺指尖下摇，停在两人脚下的石面。",
+  "action": "薇斯纳朝达妮卡亮起右拇指，达妮卡右食指把它轻轻按回拳里，手腕一翻指向脚下。两人视线随指尖下垂。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "地点·湖底",
+    "道具·潜水镜",
+    "道具·双竿钓组",
+    "人物·鲈鱼",
+    "人物·巨型黑鱼"
+  ],
+  "start": "金线绷直，两条鲈鱼各自悬住，黑手套离开。 → 切至 两条鱼在两人中间轻摆，薇斯纳的右手正握成拳。",
+  "end": "食指尖下方，石面有条窄缝。 → 切至 石缝闭合，两尾小鱼的影子落在缝上。",
+  "use": [
+    0,
+    34
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "Muted glove contact and an approaching low vibration. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "双人中近景，侧前方平视。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-tackle.png",
+      "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）。",
+      "files_by_asset": {
+        "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+        "道具·双竿钓组": "inputs/art/v002/prop-tackle.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）、鲈鱼（银灰鳞色与尾鳍）、巨型黑鱼（只见石缝）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+        "人物·鲈鱼": "inputs/art/v002/prop-catch.png",
+        "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-lake.png",
+      "use": "核对湖底（青绿水色与透光）。",
+      "files_by_asset": {
+        "地点·湖底": "inputs/art/v002/bg-lake.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-dive3.png",
+      "use": "潜镜罩眼，发束贴镜。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180035,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Oblique eye-level two-shot. The blonde raises her right thumb. A black right index finger gently presses it back into the fist, then points down as the wrist turns. Both pairs of eyes follow. Tilt to a narrow seam in the dark stone below.",
+  "sound_note": "手套相触一声闷擦，低音渐近。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 平视，左边金发薇斯纳隔着潜镜看向右边的达妮卡，白拳在胸前，黑手刚离开银鱼。两枚绳结下是并排鱼身，脚下压着一片暗灰石面。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    1532,
+    1566
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S35.mp4",
+    "method": "分层动作预演 · 双人中近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "白拳贴胸，达妮卡右手刚撤离鱼腹。"
+    },
+    {
+      "frame": 15,
+      "pose": "薇斯纳竖起右拇指，达妮卡右食指轻按。",
+      "phase": "contact",
+      "contact": "黑手套食指腹碰到白手套拇指尖。"
+    },
+    {
+      "frame": 28,
+      "pose": "达妮卡右食指转而向下，薇斯纳右拳收回胸前。"
+    }
+  ],
+  "first": "inputs/keys/v003/S35-00.png",
+  "guides": [
+    {
+      "frame": 15,
+      "file": "inputs/keys/v003/S35-15b.png"
+    },
+    {
+      "frame": 28,
+      "file": "inputs/keys/v003/S35-28b.png"
+    }
+  ],
+  "key_review": "两鱼挂牢，薇斯纳从画左举起右拳。接触时达妮卡黑底红钉右腕翻出掌心，食指向画左轻抵白拇指尖，黑拇指压在自己屈起的中指上，两只手的掌背朝向可辨。随后食指斜指下方，两人的目光落到暗鳞上。"
+}

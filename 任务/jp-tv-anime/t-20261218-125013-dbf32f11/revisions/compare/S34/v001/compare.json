@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S34/v001/take.mp4",
+    "sha256": "ea805b8f5b12fa0ab2e28f86d6da9a75ad5c923ebac0a18b2787c65eb0b50d41",
+    "use": [
+      0,
+      42
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      42
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "金钩与右鱼唇有空隙，右掌托鱼，红腕左掌摊开两签。",
+        "heard": "原片短促清亮高音，试映水下低鸣起。"
+      },
+      {
+        "frame": 15,
+        "seen": "原幅上方手指已捏金线，底部同样红腕左掌仍摊开两签。",
+        "heard": "原片音高落下，试映保持低鸣。"
+      },
+      {
+        "frame": 27,
+        "seen": "两鱼分挂，右掌与鱼腹已见蓝水。",
+        "heard": "原片细高音又起，试映低声连贯。"
+      },
+      {
+        "frame": 38,
+        "seen": "鱼唇上下贴合，中间出现连成一体的红舌，手并未撤走。",
+        "heard": "原片有细尖的哨音，试映只有水底声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 6.528,
+      "peaks": [
+        {
+          "frame": 14,
+          "delta": 22.162
+        },
+        {
+          "frame": 15,
+          "delta": 21.831
+        },
+        {
+          "frame": 13,
+          "delta": 21.631
+        },
+        {
+          "frame": 16,
+          "delta": 21.598
+        },
+        {
+          "frame": 17,
+          "delta": 20.081
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S34/v002/take.mp4",
+    "sha256": "540fa1a79b008a5b28b09b499b0b23ce2edcd33e1ce0ebf7fd716e6cfe02c7ac",
+    "use": [
+      0,
+      42
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      42
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 4.165,
+      "peaks": [
+        {
+          "frame": 15,
+          "delta": 43.428
+        },
+        {
+          "frame": 30,
+          "delta": 16.585
+        },
+        {
+          "frame": 4,
+          "delta": 13.798
+        },
+        {
+          "frame": 32,
+          "delta": 11.786
+        },
+        {
+          "frame": 6,
+          "delta": 9.786
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 42,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "336d94098ab91f19c623f6ab72eb8c35f30cf9291704f858ec8df343cdd07ff9"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

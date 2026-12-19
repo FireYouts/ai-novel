@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S32/v002/take.mp4",
+    "sha256": "e60ec28085199197bbf56a0d1e1169bc64962b089500d5fc9f09038c1c5c713b",
+    "use": [
+      0,
+      43
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      43
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 14,
+        "seen": "黑手套仍握在胸前",
+        "heard": "水中底声"
+      },
+      {
+        "frame": 16,
+        "seen": "黄签在胸前断腕处突然出现",
+        "heard": "泡声间隔"
+      },
+      {
+        "frame": 24,
+        "seen": "左掌已摊开，上方指尖和钩消失",
+        "heard": "水下底声"
+      },
+      {
+        "frame": 38,
+        "seen": "两签错开，托鱼手完整",
+        "heard": "泡声续起"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.247,
+      "peaks": [
+        {
+          "frame": 22,
+          "delta": 16.076
+        },
+        {
+          "frame": 18,
+          "delta": 13.686
+        },
+        {
+          "frame": 20,
+          "delta": 6.663
+        },
+        {
+          "frame": 26,
+          "delta": 6.249
+        },
+        {
+          "frame": 17,
+          "delta": 5.016
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S32/v003/take.mp4",
+    "sha256": "d428f64f0ba07f3dbc5c8e42152b3972ad4bab8ce336313ff77e45b17498290d",
+    "use": [
+      0,
+      43
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      43
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 2.961,
+      "peaks": [
+        {
+          "frame": 13,
+          "delta": 28.978
+        },
+        {
+          "frame": 16,
+          "delta": 24.091
+        },
+        {
+          "frame": 22,
+          "delta": 20.003
+        },
+        {
+          "frame": 28,
+          "delta": 15.806
+        },
+        {
+          "frame": 21,
+          "delta": 14.253
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 43,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "0d49f32e1b0fa094eaddfd5ab709b9ec1aa9aa2d40c7a70d0b6984083298c28e"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

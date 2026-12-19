@@ -1,0 +1,113 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S33",
+    "storyboard_id": "SHOT-EP001-033",
+    "purpose": "让薇斯纳和观众一起数出两张。",
+    "layout": "手掌特写，沿薇斯纳右肩向下看，左缘留侧脸。",
+    "camera": "从两道纸边移焦到左缘镜片下的眼睛。",
+    "action": "薇斯纳停手，笑眼睁圆。最后一颗气泡沿镜框上浮，唇边再没有第二颗。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖底",
+      "道具·鱼尾价签",
+      "人物·鲈鱼",
+      "道具·潜水镜"
+    ],
+    "start": "白手套刚挨到尾鳍，黑手套已经摊开。 → 切至 两张价签齐整叠在达妮卡摊开的左掌，厚度从斜侧看得分明。",
+    "end": "白指尖悬在鱼尾下方，左眼定住。 → 切至 达妮卡右手托鱼，金结钩在鱼嘴前。薇斯纳的手缩回画左。",
+    "use": [
+      0,
+      31
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "The stream of bubbles cuts out. Eight quiet frames. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "手掌特写，沿薇斯纳右肩向下看，左缘留侧脸。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-catch.png",
+        "use": "核对鱼尾价签（浅黄纸边与粘合状态）、潜水镜（镜框位置与反光）。",
+        "files_by_asset": {
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png",
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（眼角与白指尖）、达妮卡（左掌黑手套）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜罩眼，发束贴镜。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180033,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Palm insert over the blonde's right shoulder. Two stacked tags are visible in the black left palm. Rack focus to the eye at left behind the lens. The white fingertips stop under the fin, the eye widens and a last bubble rises.",
+    "sound_note": "笑出的气泡声戛然而止，空八格。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。85mm 斜俯，右下黑掌托齐两张价签，两层薄纸切边各有一道亮线。上缘一截银尾，左下白手套，左沿是虚焦的金发、镜框和笑眼。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1459,
+      1490
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S33.mp4",
+      "method": "分层动作预演 · 手掌特写 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "达妮卡左掌翻开两张价签，白指尖停在银尾下方。"
+      }
+    ],
+    "first": "inputs/keys/v003/S33-00.png",
+    "key_review": "摊开的是达妮卡红腕带左掌。手腕从画右进，四指朝左，拇指沿画面下缘，价签两张错开。白指尖和银尾有间隙，薇斯纳笑眼尚闭。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Palm insert over the blonde's right shoulder. Two stacked tags are visible in the black left palm. Rack focus to the eye at left behind the lens. The white fingertips stop under the fin, the eye widens and a last bubble rises.\noverall_soundscape: The stream of bubbles cuts out. Eight quiet frames. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S33-00.png": "4a72d6e4053c7e7eeed8ff51572db096ccd3f14d52de5d5332748c2810d76856"
+  }
+}

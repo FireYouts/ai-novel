@@ -1,0 +1,164 @@
+{
+  "source": "results/S34/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "ea805b8f5b12fa0ab2e28f86d6da9a75ad5c923ebac0a18b2787c65eb0b50d41"
+  },
+  "use": [
+    0,
+    42
+  ],
+  "review": "results/S34/v001/review.json",
+  "basis": "results/S34/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S34",
+    "storyboard_id": "SHOT-EP001-034",
+    "purpose": "达妮卡替搭档补上了她自己的空钩。",
+    "layout": "局部近景，侧面平视双钩。",
+    "camera": "固定。",
+    "action": "达妮卡左指合住价签收进袖口，空出的左手稳住金线，右手送上鱼嘴，等线吃重才从鱼腹下撤走。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖底",
+      "人物·鲈鱼",
+      "道具·双竿钓组",
+      "道具·鱼尾价签"
+    ],
+    "start": "白指尖悬在鱼尾下方，左眼定住。 → 切至 达妮卡右手托鱼，金结钩在鱼嘴前。薇斯纳的手缩回画左。",
+    "end": "金线绷直，两条鲈鱼各自悬住，黑手套离开。 → 切至 两条鱼在两人中间轻摆，薇斯纳的右手正握成拳。",
+    "use": [
+      0,
+      42
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A fine line tremor against the underwater hum. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "局部近景，侧面平视双钩。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对双竿钓组（蓝金归属与线位）、鱼尾价签（浅黄纸边与粘合状态）。",
+        "files_by_asset": {
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（白指尖）、达妮卡（双手手位）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180034,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked side close shot of both hooks. The black left glove slips the tags up a sleeve and steadies the gold line. The right hand brings the bass mouth to the hook, supporting its belly until the line takes its weight. Both fish hang independently.",
+    "sound_note": "细线轻颤一声，水下低鸣。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。65mm 平视，左侧蓝结下垂着一尾鲈鱼，空金钩和右鱼嘴之间有一道清晰的蓝水。右侧黑手套托鱼腹，下沿黑掌中两张浅色价签，白指尖在左边缘。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1490,
+      1532
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S34.mp4",
+      "method": "分层动作预演 · 局部近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "右鱼尚未挂钩，两张尾签摊在下方左掌。"
+      },
+      {
+        "frame": 27,
+        "pose": "左手稳金线，金钩吃重，右手离开鱼腹。",
+        "phase": "contact",
+        "contact": "右鱼唇贴上金钩，右掌开始撤托。"
+      }
+    ],
+    "first": "inputs/keys/v003/S34-00.png",
+    "guides": [
+      {
+        "frame": 27,
+        "file": "inputs/keys/v003/S34-27.png"
+      }
+    ],
+    "key_review": "上方黑底红钉右手托鱼腹，下方红腕左掌托签，手腕互不遮挡。金钩和鱼唇中间留蓝水，白指尖只在左边缘出现。第 27 格右鱼挂实，红腕左手拇、食指捏线，右掌与鱼腹间露出蓝水。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 6.528,
+    "peaks": [
+      {
+        "frame": 14,
+        "delta": 22.162
+      },
+      {
+        "frame": 15,
+        "delta": 21.831
+      },
+      {
+        "frame": 13,
+        "delta": 21.631
+      },
+      {
+        "frame": 16,
+        "delta": 21.598
+      },
+      {
+        "frame": 17,
+        "delta": 20.081
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

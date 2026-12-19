@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S32/v001/take.mp4",
+    "sha256": "cb2b6ab240e4b3c054e856ec5870ab946ec523ed97154c25c2f7c6fd65ba0e08",
+    "use": [
+      0,
+      43
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      43
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "薇斯纳闭眼笑，达妮卡右掌托鱼，左拳在胸前。",
+        "heard": "试映有低水声。"
+      },
+      {
+        "frame": 12,
+        "seen": "薇斯纳嘴已闭上，肩膀移动很小。",
+        "heard": "试映有短气泡声。"
+      },
+      {
+        "frame": 27,
+        "seen": "右手继续托鱼，胸前左拳未摊，空钩在两鱼之间。",
+        "heard": "试映泡泡声继续。"
+      },
+      {
+        "frame": 42,
+        "seen": "白手还未入镜，两只黑手套仍在起始姿势。",
+        "heard": "试映最后一组泡泡落下。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.182,
+      "peaks": [
+        {
+          "frame": 34,
+          "delta": 4.438
+        },
+        {
+          "frame": 17,
+          "delta": 4.389
+        },
+        {
+          "frame": 18,
+          "delta": 3.874
+        },
+        {
+          "frame": 35,
+          "delta": 3.299
+        },
+        {
+          "frame": 9,
+          "delta": 3.215
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S32/v002/take.mp4",
+    "sha256": "e60ec28085199197bbf56a0d1e1169bc64962b089500d5fc9f09038c1c5c713b",
+    "use": [
+      0,
+      43
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      43
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 2.247,
+      "peaks": [
+        {
+          "frame": 22,
+          "delta": 16.076
+        },
+        {
+          "frame": 18,
+          "delta": 13.686
+        },
+        {
+          "frame": 20,
+          "delta": 6.663
+        },
+        {
+          "frame": 26,
+          "delta": 6.249
+        },
+        {
+          "frame": 17,
+          "delta": 5.016
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 43,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "6fed4c63c04fbf0b0ac0726f41b4d94a24903e777dd4e56593ca96e765d7025e"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

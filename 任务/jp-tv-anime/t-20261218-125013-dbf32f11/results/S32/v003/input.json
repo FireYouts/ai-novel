@@ -1,0 +1,169 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S32",
+    "storyboard_id": "SHOT-EP001-032",
+    "purpose": "把分屏里的两笔买卖接回同一块石头上。",
+    "layout": "双人中近景，潜镜高度，正面稍俯。",
+    "camera": "固定。",
+    "action": "薇斯纳笑得肩膀直抖，右手越过空着的金结钩去摸第二条鱼的尾巴。达妮卡左手在鱼尾下翻掌。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "人物·鲈鱼",
+      "地点·湖底",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "道具·鱼尾价签"
+    ],
+    "start": "两条带签鲈鱼并排，左右间距和大小对准开场双鱼。 → 切至 薇斯纳在左，蓝结下挂着第一条鲈鱼。达妮卡在右，右手托着第二条，左拳扣在胸前。",
+    "end": "白手套刚挨到尾鳍，黑手套已经摊开。 → 切至 两张价签齐整叠在达妮卡摊开的左掌，厚度从斜侧看得分明。",
+    "use": [
+      0,
+      43
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Low underwater pressure and strings of laughing bubbles. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "双人中近景，潜镜高度，正面稍俯。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、鱼尾价签（浅黄纸边与粘合状态）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·鱼尾价签": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）、鲈鱼（银灰鳞色与尾鳍）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜罩眼，发束贴镜。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180032,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed, slightly high two-shot underwater at mask level. The blonde's shoulders shake with laughter as her right glove reaches past the empty gold hook for the second tail. The teal-haired diver opens her left palm beneath it.",
+    "sound_note": "水下闷响，笑气一串接一串。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。50mm 略俯，左右两条等大的鲈鱼并排压在画心，左鱼唇边蓝结，右鱼腹下托着黑手套，空金钩居中偏后。左边金发的薇斯纳眼角弯起，右边深青发的达妮卡左拳合在胸前，两副潜水镜浮着左上方水光。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1416,
+      1459
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S32.mp4",
+      "method": "分层动作预演 · 双人中近景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左鱼已挂蓝结，右鱼由达妮卡右掌托住，薇斯纳笑得闭眼。"
+      },
+      {
+        "frame": 18,
+        "pose": "薇斯纳右臂从左下方伸出，白手靠近蓝线下方。达妮卡红腕左手向下移。"
+      },
+      {
+        "frame": 38,
+        "pose": "三只手分开，白指尖越过金钩下方朝右鱼探去。达妮卡右掌托鱼，左掌托签。"
+      }
+    ],
+    "first": "inputs/keys/v003/S32-00b.png",
+    "guides": [
+      {
+        "frame": 18,
+        "file": "inputs/keys/v004/S32-18.png"
+      },
+      {
+        "frame": 38,
+        "file": "inputs/keys/v004/S32-38.png"
+      }
+    ],
+    "key_review": "薇斯纳近侧右手顺绿色袖口向右伸，手背对镜。上方黑底红钉的右手连着白色褶袖托住鱼。下方红腕带左手摊向镜头，四指向左、拇指沿下缘，掌上两张价签错开。白指尖过空钩后仍和鱼尾留一段水隙，可接下一镜。",
+    "correction": {
+      "parent": "v002",
+      "reason": "补白手探出与黑手翻掌姿势。左手先收拳再露签，右手托住鱼，避开胸前闪签和断腕的格。",
+      "windows": [
+        {
+          "range": [
+            13,
+            28
+          ],
+          "cells": [
+            [
+              "inputs/keys/v005/S32-14.png",
+              3
+            ],
+            [
+              "inputs/keys/v004/S32-18.png",
+              5
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              "inputs/keys/v005/S32-24.png",
+              6
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed, slightly high two-shot underwater at mask level. The blonde's shoulders shake with laughter as her right glove reaches past the empty gold hook for the second tail. The teal-haired diver opens her left palm beneath it.\noverall_soundscape: Low underwater pressure and strings of laughing bubbles. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S32-00b.png": "3a8770fa18147447053c814487acad92dfa708030ebbcb8c13728cb11bd21fbd",
+    "inputs/keys/v004/S32-18.png": "c4c4b61b6f992512c3c78a75344087d000b254d13f7f1973809243ed21cb1625",
+    "inputs/keys/v004/S32-38.png": "529157e8b7997983e615be77ac4d652f8d82d0c9117bbe0242fcd869cd968c49",
+    "results/S32/v002/take.mp4": "e60ec28085199197bbf56a0d1e1169bc64962b089500d5fc9f09038c1c5c713b",
+    "results/S32/v002/review.json": "cc228a1c6a2f698a7127030ad0101ca882fe4527313dbfd3d06ec98a0e66e3a8",
+    "inputs/keys/v005/S32-14.png": "72240aea98fc560d2126ed4e285382ad8dac13982dc31289234bd1bd49fea020",
+    "inputs/keys/v005/S32-24.png": "2dddd521b454a021607aae5a542f19d187e5e27d5ee1b97ea2f749664b0eb2d6"
+  }
+}

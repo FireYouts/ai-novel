@@ -1,0 +1,106 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S36",
+    "storyboard_id": "SHOT-EP001-036",
+    "purpose": "让观众认出刚才供她趴伏的石头是活的。",
+    "layout": "大特写，贴着石面斜俯。",
+    "camera": "固定。",
+    "action": "窄缝两边分开，湿亮的眼珠转向两条鱼。缝旁水草同时往一侧伏倒。",
+    "assets": [
+      "人物·巨型黑鱼",
+      "地点·湖底",
+      "人物·鲈鱼"
+    ],
+    "start": "食指尖下方，石面有条窄缝。 → 切至 石缝闭合，两尾小鱼的影子落在缝上。",
+    "end": "眼睛里映着一双银色小影，草尖已贴平。 → 切至 两条鲈鱼悬在黑鱼眼前，两根线平行向上。",
+    "use": [
+      0,
+      26
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A very low rolling sound, then suction. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "大特写，贴着石面斜俯。",
+        "file": "inputs/art/v002/bg-lake.png"
+      },
+      "action": {
+        "use": "窄缝两边分开，湿亮的眼珠转向两条鱼。缝旁水草同时往一侧伏倒。",
+        "file": "inputs/art/v002/prop-creatures.png"
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-creatures.png",
+        "use": "核对巨型黑鱼（鳞缝与眼球直径）、鲈鱼（两道剪影）。",
+        "files_by_asset": {
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180036,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked extreme close-up across the ridge. The seam opens into a wet eye that turns toward the two silver reflections. Nearby blades of grass flatten together in the current.",
+    "sound_note": "极低的滚动声，吸水声起。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。100mm 低掠粗糙暗鳞，细长闭缝斜贯中央，缝上两道银鱼剪影，边角水草尚直立。石纹上只有左上透下的碎光。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1566,
+      1592
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S36.mp4",
+      "method": "分层动作预演 · 大特写 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两条小鱼的影子投在暗鳞上，眼缝闭紧。"
+      },
+      {
+        "frame": 19,
+        "pose": "黑鱼睁眼，瞳孔转向上方两道鱼影。"
+      }
+    ],
+    "first": "inputs/keys/v003/S36-00.png",
+    "guides": [
+      {
+        "frame": 19,
+        "file": "inputs/keys/v003/S36-19.png"
+      }
+    ],
+    "key_review": "闭合的窄缝与开眼后的上睑走向一致，两道鲈鱼影仍在上方。琥珀色眼珠上转，画边水草弯倒，暗鳞轮廓可跟。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked extreme close-up across the ridge. The seam opens into a wet eye that turns toward the two silver reflections. Nearby blades of grass flatten together in the current.\noverall_soundscape: A very low rolling sound, then suction. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/prop-catch.png": "dce53eccfe46e2e6af31109ae698cc2bea6c448946b5eb4065e59adc86d4b094",
+    "inputs/art/v002/prop-creatures.png": "de87b2e11d101c7f224f91e1ed27ad611767766eb5bee39a52790b7e901fc411",
+    "inputs/keys/v003/S36-00.png": "55cb09d783d9c97025632c0d5e9c62be9743e0cacf6d327a7d09a8f5ae968f97",
+    "inputs/keys/v003/S36-19.png": "1963502e33706f095259f63fe29fa2963abec93558cc31510baeeea745af955d"
+  }
+}

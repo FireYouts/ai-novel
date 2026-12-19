@@ -1,0 +1,28 @@
+{
+  "sid": "S33",
+  "parent": "v001",
+  "change": "F20 睁圆绿眼看向右下两张价签，气泡出画，停住到切镜。",
+  "keep": "保留左掌、白指、两签与银尾位置，只变潜镜内眼神。",
+  "shots": [
+    {
+      "id": "S33",
+      "keys_ok": true,
+      "key_review": "首格镜旁一颗泡、左眼笑闭。补格绿眼张开、视线落在右下的两张签，镜框和红腕带位置一致，掌指方向与两张纸边都保留。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "达妮卡左掌翻开两张价签，白指尖停在银尾下方。",
+          "file": "inputs/keys/v003/S33-00.png",
+          "sha256": "4a72d6e4053c7e7eeed8ff51572db096ccd3f14d52de5d5332748c2810d76856"
+        },
+        {
+          "frame": 20,
+          "pose": "大泡已离开镜框，薇斯纳睁圆绿眼望向画右两张签。",
+          "file": "inputs/keys/v004/S33-20.png",
+          "sha256": "78c2bd08ec300a933ae6872ad1026f8296891a08d3b1c3cbea3813a139e3d99f"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "7a68dcec023bc92ee927fbcfad14bd93aa8ddf73bbfb1df1671e4e269589354b"
+}

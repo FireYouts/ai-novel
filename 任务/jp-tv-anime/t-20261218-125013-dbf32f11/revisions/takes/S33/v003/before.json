@@ -1,0 +1,96 @@
+{
+  "id": "S33",
+  "storyboard_id": "SHOT-EP001-033",
+  "purpose": "让薇斯纳和观众一起数出两张。",
+  "layout": "手掌特写，沿薇斯纳右肩向下看，左缘留侧脸。",
+  "camera": "从两道纸边移焦到左缘镜片下的眼睛。",
+  "action": "薇斯纳停手，笑眼睁圆。最后一颗气泡沿镜框上浮，唇边再没有第二颗。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "地点·湖底",
+    "道具·鱼尾价签",
+    "人物·鲈鱼",
+    "道具·潜水镜"
+  ],
+  "start": "白手套刚挨到尾鳍，黑手套已经摊开。 → 切至 两张价签齐整叠在达妮卡摊开的左掌，厚度从斜侧看得分明。",
+  "end": "白指尖悬在鱼尾下方，左眼定住。 → 切至 达妮卡右手托鱼，金结钩在鱼嘴前。薇斯纳的手缩回画左。",
+  "use": [
+    0,
+    31
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "The stream of bubbles cuts out. Eight quiet frames. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "手掌特写，沿薇斯纳右肩向下看，左缘留侧脸。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-catch.png",
+      "use": "核对鱼尾价签（浅黄纸边与粘合状态）、潜水镜（镜框位置与反光）。",
+      "files_by_asset": {
+        "道具·鱼尾价签": "inputs/art/v002/prop-catch.png",
+        "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（眼角与白指尖）、达妮卡（左掌黑手套）、鲈鱼（银灰鳞色与尾鳍）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+        "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-lake.png",
+      "use": "核对湖底（青绿水色与透光）。",
+      "files_by_asset": {
+        "地点·湖底": "inputs/art/v002/bg-lake.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-dive3.png",
+      "use": "潜镜罩眼，发束贴镜。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180033,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Palm insert over the blonde's right shoulder. Two stacked tags are visible in the black left palm. Rack focus to the eye at left behind the lens. The white fingertips stop under the fin, the eye widens and a last bubble rises.",
+  "sound_note": "笑出的气泡声戛然而止，空八格。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。85mm 斜俯，右下黑掌托齐两张价签，两层薄纸切边各有一道亮线。上缘一截银尾，左下白手套，左沿是虚焦的金发、镜框和笑眼。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    1459,
+    1490
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S33.mp4",
+    "method": "分层动作预演 · 手掌特写 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "达妮卡左掌翻开两张价签，白指尖停在银尾下方。"
+    },
+    {
+      "frame": 20,
+      "pose": "大泡已离开镜框，薇斯纳睁圆绿眼望向画右两张签。"
+    }
+  ],
+  "first": "inputs/keys/v003/S33-00.png",
+  "guides": [
+    {
+      "frame": 20,
+      "file": "inputs/keys/v004/S33-20.png"
+    }
+  ],
+  "key_review": "首格镜旁一颗泡、左眼笑闭。补格绿眼张开、视线落在右下的两张签，镜框和红腕带位置一致，掌指方向与两张纸边都保留。"
+}

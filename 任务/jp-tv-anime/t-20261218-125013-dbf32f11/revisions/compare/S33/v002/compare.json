@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S33/v002/take.mp4",
+    "sha256": "4f59377c935ad482291968edd751580331a352299e27a69fbf0201ba7cc910c4",
+    "use": [
+      0,
+      31
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      31
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "笑眼闭合，镜边有泡",
+        "heard": "冒泡声"
+      },
+      {
+        "frame": 13,
+        "seen": "睁眼盯向价签",
+        "heard": "短泡声"
+      },
+      {
+        "frame": 20,
+        "seen": "白手停住",
+        "heard": "声渐消"
+      },
+      {
+        "frame": 26,
+        "seen": "大泡从白指间冒出",
+        "heard": "已静音"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.089,
+      "peaks": [
+        {
+          "frame": 17,
+          "delta": 3.192
+        },
+        {
+          "frame": 5,
+          "delta": 2.805
+        },
+        {
+          "frame": 18,
+          "delta": 2.703
+        },
+        {
+          "frame": 1,
+          "delta": 2.671
+        },
+        {
+          "frame": 22,
+          "delta": 2.022
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S33/v003/take.mp4",
+    "sha256": "a95d7a137dfb2a1db597009c0247dacdecc5bf8bc1e99d7fcd436821662fd100",
+    "use": [
+      0,
+      31
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      31
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 0.713,
+      "peaks": [
+        {
+          "frame": 17,
+          "delta": 3.105
+        },
+        {
+          "frame": 5,
+          "delta": 2.766
+        },
+        {
+          "frame": 1,
+          "delta": 2.685
+        },
+        {
+          "frame": 18,
+          "delta": 2.68
+        },
+        {
+          "frame": 9,
+          "delta": 1.82
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 31,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "2cec34c999911352c45c77e7f88d5347a5e99fd5254cc2a979ccef9c2e5f6a6e"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

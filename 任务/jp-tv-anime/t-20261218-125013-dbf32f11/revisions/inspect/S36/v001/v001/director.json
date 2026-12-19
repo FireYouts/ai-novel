@@ -1,0 +1,154 @@
+{
+  "source": "results/S36/v001/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "1bab3ecf43cb439b0f8ad19cef43d653bec7cbda5990e1e49dc48837542038a4"
+  },
+  "use": [
+    0,
+    26
+  ],
+  "review": "results/S36/v001/review.json",
+  "basis": "results/S36/v001/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S36",
+    "storyboard_id": "SHOT-EP001-036",
+    "purpose": "让观众认出刚才供她趴伏的石头是活的。",
+    "layout": "大特写，贴着石面斜俯。",
+    "camera": "固定。",
+    "action": "窄缝两边分开，湿亮的眼珠转向两条鱼。缝旁水草同时往一侧伏倒。",
+    "assets": [
+      "人物·巨型黑鱼",
+      "地点·湖底",
+      "人物·鲈鱼"
+    ],
+    "start": "食指尖下方，石面有条窄缝。 → 切至 石缝闭合，两尾小鱼的影子落在缝上。",
+    "end": "眼睛里映着一双银色小影，草尖已贴平。 → 切至 两条鲈鱼悬在黑鱼眼前，两根线平行向上。",
+    "use": [
+      0,
+      26
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A very low rolling sound, then suction. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "大特写，贴着石面斜俯。",
+        "file": "inputs/art/v002/bg-lake.png"
+      },
+      "action": {
+        "use": "窄缝两边分开，湿亮的眼珠转向两条鱼。缝旁水草同时往一侧伏倒。",
+        "file": "inputs/art/v002/prop-creatures.png"
+      },
+      "identity": {
+        "file": "inputs/art/v002/prop-creatures.png",
+        "use": "核对巨型黑鱼（鳞缝与眼球直径）、鲈鱼（两道剪影）。",
+        "files_by_asset": {
+          "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png",
+          "人物·鲈鱼": "inputs/art/v002/prop-catch.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖底（青绿水色与透光）。",
+        "files_by_asset": {
+          "地点·湖底": "inputs/art/v002/bg-lake.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180036,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Locked extreme close-up across the ridge. The seam opens into a wet eye that turns toward the two silver reflections. Nearby blades of grass flatten together in the current.",
+    "sound_note": "极低的滚动声，吸水声起。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。100mm 低掠粗糙暗鳞，细长闭缝斜贯中央，缝上两道银鱼剪影，边角水草尚直立。石纹上只有左上透下的碎光。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1566,
+      1592
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S36.mp4",
+      "method": "分层动作预演 · 大特写 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两条小鱼的影子投在暗鳞上，眼缝闭紧。"
+      },
+      {
+        "frame": 19,
+        "pose": "黑鱼睁眼，瞳孔转向上方两道鱼影。"
+      }
+    ],
+    "first": "inputs/keys/v003/S36-00.png",
+    "guides": [
+      {
+        "frame": 19,
+        "file": "inputs/keys/v003/S36-19.png"
+      }
+    ],
+    "key_review": "闭合的窄缝与开眼后的上睑走向一致，两道鲈鱼影仍在上方。琥珀色眼珠上转，画边水草弯倒，暗鳞轮廓可跟。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 1.646,
+    "peaks": [
+      {
+        "frame": 12,
+        "delta": 7.508
+      },
+      {
+        "frame": 11,
+        "delta": 6.072
+      },
+      {
+        "frame": 18,
+        "delta": 3.46
+      },
+      {
+        "frame": 22,
+        "delta": 2.868
+      },
+      {
+        "frame": 10,
+        "delta": 2.656
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}
