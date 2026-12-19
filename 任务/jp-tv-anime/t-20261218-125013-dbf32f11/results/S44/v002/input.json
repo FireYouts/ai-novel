@@ -1,0 +1,138 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S44",
+    "storyboard_id": "SHOT-EP001-044",
+    "purpose": "复现抽椅动作，这次她连搭档的脸都不用看。",
+    "layout": "手部特写，贴薇斯纳右胯微俯，后景压住鞋底与锚刃。",
+    "camera": "固定。",
+    "action": "右小指一勾，风横掠鞋底，巨锚平抽向画右，索弯跟着放长。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·巨锚与锚索",
+      "地点·湖面"
+    ],
+    "start": "巨尾遮住天光，下缘正向左扫落。 → 切至 薇斯纳右手悬在身侧，两人鞋底还踩实冰蓝锚刃，达妮卡右手的索有余量。",
+    "end": "刃尾离开最后一只鞋，脚下全空。 → 切至 达妮卡脚下失去支撑，身子向画左后仰。薇斯纳在她后方，眼睛始终对着画右上方的鱼尾。",
+    "use": [
+      0,
+      21
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Repeat the short whistle from the chair slide. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "手部特写，贴薇斯纳右胯微俯，后景压住鞋底与锚刃。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-rigging.png",
+        "use": "核对巨锚与锚索（刃面方位与索弧）。",
+        "files_by_asset": {
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（右小指与靴底）、达妮卡（黑色高跟鞋底位置）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "continuity": {
+        "file": "inputs/art/v002/bit-hands-final.png",
+        "use": "右手小指轻勾，余指收住。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180044,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed high insert beside the blonde's right hip, soles and blade beyond. A white right little finger hooks inward. A gust sweeps under the shoes, pulling the anchor sideways to screen right. Slack cable lengthens until the last sole loses contact.",
+    "sound_note": "咻！复用抽走折椅的同一声，短促干净。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。85mm 侧俯，白手套右小指伸直，后方薇斯纳的白短靴与达妮卡的黑色高跟鞋鞋底贴着横置的冰蓝刃面，右端一弯松索，湖面亮斑在远下方。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1889,
+      1910
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S44.mp4",
+      "method": "分层动作预演 · 手部特写 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "右小指独自伸直，另外三指蜷住，白靴与黑鞋并立。"
+      },
+      {
+        "frame": 14,
+        "pose": "小指收成拳，松索还在刃面右端。"
+      },
+      {
+        "frame": 17,
+        "pose": "锚向画右平抽，索弯拉开退出，横风过鞋底。白靴失去支撑，刃尾还在黑鞋下。"
+      },
+      {
+        "frame": 20,
+        "pose": "刃尾离开最后一只黑鞋，握拳不松，四只鞋脚下都是空的。"
+      }
+    ],
+    "first": "inputs/keys/v003/S44-00b.png",
+    "guides": [
+      {
+        "frame": 14,
+        "file": "inputs/keys/v003/S44-14b.png"
+      },
+      {
+        "frame": 17,
+        "file": "inputs/keys/v004/S44-17.png"
+      },
+      {
+        "frame": 20,
+        "file": "inputs/keys/v004/S44-20.png"
+      }
+    ],
+    "key_review": "核过原起收姿及新增两格宽幅。手背始终朝镜头，画左小指收向掌内，拇指外缘在画右。F17 一段刃尾只承黑鞋，白靴下是湖面，索弯退到右边缘。F20 刃与索完全出画，四只鞋都留在原高度，无遮挡，能接下镜失重。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Fixed high insert beside the blonde's right hip, soles and blade beyond. A white right little finger hooks inward. A gust sweeps under the shoes, pulling the anchor sideways to screen right. Slack cable lengthens until the last sole loses contact.\noverall_soundscape: Repeat the short whistle from the chair slide. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/keys/v003/S44-00b.png": "5b9882d80aee64d4d6274bcc03be713bd5d3fa3d3d6a2a12c5fa92a55ce7bf6a",
+    "inputs/keys/v003/S44-14b.png": "e752b4540342838b312fbb2112f755160cfefedf3dcbcc25a101ad89174d0c89",
+    "inputs/keys/v004/S44-17.png": "5e75f4c890afcf433a399b1dfd7315ee81acaf6eba8abad52d9f2c811260a00f",
+    "inputs/keys/v004/S44-20.png": "b363cab176d81e3fb41a927b1c364114b2fabcfe35c6c0ab9ee6be5243bedd35"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S41/v001/take.mp4",
+    "sha256": "bdb26f0697fb9f52b0ef57a2abdf635f79d0a52f98ea6b5914266c82e3f0f951",
+    "use": [
+      0,
+      50
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      50
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "前后两人在水平锚上屈膝，薇斯纳右腕低垂。",
+        "heard": "原片和试映都从较轻的水风声起。"
+      },
+      {
+        "frame": 18,
+        "seen": "浪顶右侧出现蓝白碎形，两人的脚还在水平线上。",
+        "heard": "原片水声抬高，试映还较轻。"
+      },
+      {
+        "frame": 30,
+        "seen": "右侧红色异物带粉翅朝下栽，右手和锚刃仍未上抬。",
+        "heard": "试映破风声渐强到高点。"
+      },
+      {
+        "frame": 48,
+        "seen": "飞沫遮到达妮卡的腰部，锚还贴在最下方。",
+        "heard": "原片浪声持续，试映有第二下轻浪。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 4.86,
+      "peaks": [
+        {
+          "frame": 34,
+          "delta": 11.484
+        },
+        {
+          "frame": 30,
+          "delta": 11.436
+        },
+        {
+          "frame": 46,
+          "delta": 9.817
+        },
+        {
+          "frame": 32,
+          "delta": 9.073
+        },
+        {
+          "frame": 18,
+          "delta": 9.001
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S41/v002/take.mp4",
+    "sha256": "ca9c7a53dd6270474e8655f158927ede09e7994d516de78d8724270cb51c8578",
+    "use": [
+      0,
+      50
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      50
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 5.618,
+      "peaks": [
+        {
+          "frame": 29,
+          "delta": 35.512
+        },
+        {
+          "frame": 18,
+          "delta": 15.032
+        },
+        {
+          "frame": 22,
+          "delta": 13.832
+        },
+        {
+          "frame": 30,
+          "delta": 13.555
+        },
+        {
+          "frame": 26,
+          "delta": 13.118
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 50,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "047e9190e7124cc092737ae102f97dfd92782809f4b820d55db7ea4232034ef5"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

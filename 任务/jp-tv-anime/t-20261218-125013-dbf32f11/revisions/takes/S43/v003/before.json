@@ -1,0 +1,110 @@
+{
+  "id": "S43",
+  "storyboard_id": "SHOT-EP001-043",
+  "purpose": "用达妮卡的平静回答反衬鱼尾的尺寸。",
+  "layout": "双人近景，贴肩侧仰，达妮卡在右前。",
+  "camera": "从达妮卡的目光上摇到遮住夕阳的尾鳍。",
+  "action": "达妮卡看着高处答话。薇斯纳循她的视线抬眼，只盯住迎头压来的尾鳍。",
+  "assets": [
+    "人物·薇斯纳",
+    "人物·达妮卡",
+    "地点·湖面",
+    "道具·潜水镜",
+    "人物·巨型黑鱼"
+  ],
+  "start": "薇斯纳笑着展足双翼，一道阴影压上达妮卡的额头。 → 切至 阴影刚扫上达妮卡额头，薇斯纳的笑还在。",
+  "end": "巨尾遮住天光，下缘正向左扫落。 → 切至 薇斯纳右手悬在身侧，两人鞋底还踩实冰蓝锚刃，达妮卡右手的索有余量。",
+  "use": [
+    0,
+    35
+  ],
+  "lines": [],
+  "keys_ok": true,
+  "soundscape": "A low wind howl presses closer. No intelligible dialogue or score.",
+  "refs": {
+    "layout": {
+      "use": "双人近景，贴肩侧仰，达妮卡在右前。 以达妮卡三视图核对比例和朝向。",
+      "file": "inputs/art/v002/lead-d3.png"
+    },
+    "action": {
+      "file": "inputs/art/v002/prop-tackle.png",
+      "use": "核对潜水镜（镜框位置与反光）。",
+      "files_by_asset": {
+        "道具·潜水镜": "inputs/art/v002/prop-tackle.png"
+      }
+    },
+    "identity": {
+      "file": "inputs/art/v002/lead-v.png",
+      "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）、巨型黑鱼（尾鳍下缘与投影）。",
+      "files_by_asset": {
+        "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+        "人物·达妮卡": "inputs/art/v002/lead-d3.png",
+        "人物·巨型黑鱼": "inputs/art/v002/prop-creatures.png"
+      }
+    },
+    "space": {
+      "file": "inputs/art/v002/bg-lake.png",
+      "use": "核对湖面（水纹与天光）。",
+      "files_by_asset": {
+        "地点·湖面": "inputs/art/v002/bg-lake.png"
+      }
+    },
+    "state": {
+      "file": "inputs/art/v002/lead-dive3.png",
+      "use": "潜镜留在额头，发色透过镜片。"
+    }
+  },
+  "frames": 56,
+  "engine": {
+    "mode": "FL2VA",
+    "sampler": "standard",
+    "steps": 20
+  },
+  "seed": 12180043,
+  "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low shoulder-level two-shot, teal-haired rider nearer right. She replies while looking up. The blonde follows her gaze. Tilt up to the enormous tail eclipsing the setting sun, its lower edge already sweeping left.",
+  "sound_note": "达妮卡：它同意了。平声，句尾压进低沉的风啸。",
+  "overlay": "",
+  "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。65mm 侧仰，右前的达妮卡额上潜镜落在窄影里，下颌抬起，眼睛看向画右上方。左后薇斯纳唇角上挑，发丝被夕阳镶亮，二人之间一缝晴空。细彩线，硬边平涂，背景柔和，无叠字。",
+  "edit_span": [
+    1854,
+    1889
+  ],
+  "animatic": {
+    "file": "inputs/previz/v001/S43.mp4",
+    "method": "分层动作预演 · 双人近景 / FL2VA"
+  },
+  "poses": [
+    {
+      "frame": 0,
+      "pose": "达妮卡迎着高处的动静答话，薇斯纳还带着笑。"
+    },
+    {
+      "frame": 10,
+      "pose": "达妮卡抬下巴，平声答话，额头掠过阴影。薇斯纳闭嘴向上看。"
+    },
+    {
+      "frame": 22,
+      "pose": "达妮卡收口，两人同时抬高视线，阴影压过眉眼。上摇见右上方一段滴水的黑色尾缘。"
+    },
+    {
+      "frame": 32,
+      "pose": "镜头跟到两人头顶，巨尾朝画左扫下遮光，鳍缘水滴滞后甩出。"
+    }
+  ],
+  "first": "inputs/keys/v003/S43-00.png",
+  "guides": [
+    {
+      "frame": 10,
+      "file": "inputs/keys/v004/S43-10.png"
+    },
+    {
+      "frame": 22,
+      "file": "inputs/keys/v004/S43-22.png"
+    },
+    {
+      "frame": 32,
+      "file": "inputs/keys/v004/S43-32.png"
+    }
+  ],
+  "key_review": "三张新增姿势和裁宽后构图已核。F10 右边青发开口，左边金发仍抿嘴，青发额头先转暗。F22 两人都收口抬头，尾缘与头顶间留有天光。F32 镜头仰起，深蓝尾鳍压到夕阳边，水滴挂在下缘，潜镜仍在画面下沿，未增加手或钓竿。"
+}

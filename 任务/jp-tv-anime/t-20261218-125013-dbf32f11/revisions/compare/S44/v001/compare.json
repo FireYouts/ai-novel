@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S44/v001/take.mp4",
+    "sha256": "881fe1863a8b8ae5a554d5ea09bd8166ea8adb24932d9b20b8f7d9c4f96d2f46",
+    "use": [
+      0,
+      21
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      21
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "右小指朝下，后景四鞋都压在锚面。",
+        "heard": "原片很轻，试映有风底。"
+      },
+      {
+        "frame": 6,
+        "seen": "小指收进拳，手背和腕线完整，蓝索仍盘在右边。",
+        "heard": "试映短咻起。"
+      },
+      {
+        "frame": 14,
+        "seen": "仍为握拳，两双鞋稳稳落在原位。",
+        "heard": "短咻已止。"
+      },
+      {
+        "frame": 20,
+        "seen": "白靴后跟略离开锚面，黑鞋与蓝索都在原处。",
+        "heard": "试映已回到底声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 1.209,
+      "peaks": [
+        {
+          "frame": 17,
+          "delta": 2.936
+        },
+        {
+          "frame": 18,
+          "delta": 2.76
+        },
+        {
+          "frame": 1,
+          "delta": 2.6
+        },
+        {
+          "frame": 9,
+          "delta": 1.786
+        },
+        {
+          "frame": 5,
+          "delta": 1.589
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S44/v002/take.mp4",
+    "sha256": "295da9d693b5cc55b864339f6296639a74792a0ddee74f8de469744d522b46f5",
+    "use": [
+      0,
+      21
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      21
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 2.727,
+      "peaks": [
+        {
+          "frame": 16,
+          "delta": 18.663
+        },
+        {
+          "frame": 14,
+          "delta": 5.461
+        },
+        {
+          "frame": 17,
+          "delta": 4.937
+        },
+        {
+          "frame": 18,
+          "delta": 4.738
+        },
+        {
+          "frame": 20,
+          "delta": 3.079
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 21,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "653e9f7a86759658051b307a423282b26d2d06866aaf030d0b467af3ef560043"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

@@ -1,0 +1,184 @@
+{
+  "source": "results/S41/v002/take.mp4",
+  "media": {
+    "frames": 56,
+    "fps": 24,
+    "canvas": [
+      1344,
+      768
+    ],
+    "audio_hz": 32000,
+    "channels": 2,
+    "sha256": "ca9c7a53dd6270474e8655f158927ede09e7994d516de78d8724270cb51c8578"
+  },
+  "use": [
+    0,
+    50
+  ],
+  "review": "results/S41/v002/review.json",
+  "basis": "results/S41/v002/input.json",
+  "index": "index.json",
+  "images": "frames.jpg",
+  "audio": "sound.wav",
+  "departments": [
+    "作画 · 人物、服装和持物与原画相符吗？最大屈伸处的关节和轮廓成立吗？预演看不出的请标明。",
+    "动作 · 哪几帧起势、接触、受力、收势？支点与重心是否可信，接触双方各如何响应？",
+    "演出 · 静音看能否读出意图和反应？切入或切出时有没有打断动作？",
+    "摄影 · 要看清什么，机位为何动或停？相邻镜头的视线、轴线、构图及光向连续吗？",
+    "声音 · 单听后再合看，台词、停顿、环境声和动作音对齐吗？未配的部分请标明。"
+  ],
+  "questions": [
+    "先原速完整看听原片。按发生顺序复述动作与听清的台词，谁在说话？",
+    "对照选段与拍摄依据，静音看动作，单听对白与环境，找最早异常处与前后正确帧。",
+    "对照前镜末姿与后镜首姿。突然停顿或跳步发生在哪几格？结合原表演与摄影表判断。",
+    "逐帧查眼光、发束亮带、颌影、握点和背景。记录实看实听证据、保留项与下一次改动。"
+  ],
+  "range_note": "use 为源帧左闭右开区间。声音为完整音轨，截图不能代替回放。",
+  "shot": {
+    "id": "S41",
+    "storyboard_id": "SHOT-EP001-041",
+    "purpose": "让两人由被拖着跑变成主动驾锚冲浪。",
+    "layout": "侧面远景，水墙横占右半幅，湖面作水平参照。",
+    "camera": "从水墙根部沿斜坡摇升，到锚刃冲出浪尖时停。",
+    "action": "薇斯纳右掌由下往上挑，贴水的风把飞沫压成两道弧。锚头顺坡抬起，两人屈膝顶住上升的刃面，过浪尖后发梢和索弯才浮起。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖面",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "道具·小抄网",
+      "道具·巨锚与锚索"
+    ],
+    "start": "锚刃平托两人，达妮卡右手留一弯松索，前方浪头陡起。 → 切至 两人压低重心，薇斯纳在锚刃左后，达妮卡在右前。",
+    "end": "锚刃越过白沫，脚下整片湖摊开。 → 切至 两人刚冲上浪尖，膝盖还弯着，薇斯纳的薄翼贴向背后。",
+    "use": [
+      0,
+      50
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Wind rises sharply as the blade leaves the wave. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "侧面远景，水墙横占右半幅，湖面作水平参照。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、小抄网（网圈尺度与腰扣）、巨锚与锚索（刃面方位与索弧）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180041,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Wide side view, wall of water to the right. The blonde lifts her right palm, shaping spray into two arcs. Tilt up the slope with the anchor. Both riders flex their knees against the climb. Only after clearing the crest do hair tips and cable float free.",
+    "sound_note": "风由低到高，离水一瞬抽掉鼓底。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。24mm 正侧广角，大浪像陡坡封住画右。左下横着冰蓝巨锚，金发与深青发两人一后一前压低膝盖，竿梢和两道线斜指坡顶，锚下两道白色水痕。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1766,
+      1816
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S41.mp4",
+      "method": "分层动作预演 · 侧面远景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两人并蹲在横锚上，竿梢指向陡浪，锚尖还没上坡。"
+      },
+      {
+        "frame": 12,
+        "pose": "薇斯纳右腕上挑，身后飞沫拉出两条弧线，锚头刚压上水坡。"
+      },
+      {
+        "frame": 28,
+        "pose": "两人屈膝迎坡，右掌到肩高，锚头顺浪面抬至画右上方。"
+      },
+      {
+        "frame": 44,
+        "pose": "锚刃越过浪尖，发梢浮起，身后浪尖落到左下，脚下露出开阔的湖面。"
+      }
+    ],
+    "first": "inputs/keys/v003/S41-00c.png",
+    "guides": [
+      {
+        "frame": 12,
+        "file": "inputs/keys/v004/S41-12.png"
+      },
+      {
+        "frame": 28,
+        "file": "inputs/keys/v004/S41-28.png"
+      },
+      {
+        "frame": 44,
+        "file": "inputs/keys/v004/S41-44.png"
+      }
+    ],
+    "key_review": "三张新增姿势和宽幅已核。薇斯纳的右手从腰后挑到肩高再顺势落下，手背朝镜头，四长指往左，拇指在下。达妮卡右掌握索回到中间锚环。金结在后蓝结在前，两双鞋随锚刃由平至斜，过浪后刃下见空，水墙转到左下方。"
+  },
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "diagnostic": {
+    "mean_delta": 5.618,
+    "peaks": [
+      {
+        "frame": 29,
+        "delta": 35.512
+      },
+      {
+        "frame": 18,
+        "delta": 15.032
+      },
+      {
+        "frame": 22,
+        "delta": 13.832
+      },
+      {
+        "frame": 30,
+        "delta": 13.555
+      },
+      {
+        "frame": 26,
+        "delta": 13.118
+      }
+    ],
+    "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+  }
+}

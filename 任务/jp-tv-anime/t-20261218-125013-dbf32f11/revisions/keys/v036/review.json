@@ -1,0 +1,40 @@
+{
+  "sid": "S44",
+  "parent": "v001",
+  "change": "小指收起后巨锚向右平抽，刃尾先离白靴、再离黑鞋，两双鞋同时悬空。",
+  "keep": "保留原 F0 伸小指和 F14 收拳，机位、右腕与四只鞋的位置不动，白靴居中，黑鞋在右。",
+  "shots": [
+    {
+      "id": "S44",
+      "keys_ok": true,
+      "key_review": "核过原起收姿及新增两格宽幅。手背始终朝镜头，画左小指收向掌内，拇指外缘在画右。F17 一段刃尾只承黑鞋，白靴下是湖面，索弯退到右边缘。F20 刃与索完全出画，四只鞋都留在原高度，无遮挡，能接下镜失重。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "右小指独自伸直，另外三指蜷住，白靴与黑鞋并立。",
+          "file": "inputs/keys/v003/S44-00b.png",
+          "sha256": "5b9882d80aee64d4d6274bcc03be713bd5d3fa3d3d6a2a12c5fa92a55ce7bf6a"
+        },
+        {
+          "frame": 14,
+          "pose": "小指收成拳，松索还在刃面右端。",
+          "file": "inputs/keys/v003/S44-14b.png",
+          "sha256": "e752b4540342838b312fbb2112f755160cfefedf3dcbcc25a101ad89174d0c89"
+        },
+        {
+          "frame": 17,
+          "pose": "锚向画右平抽，索弯拉开退出，横风过鞋底。白靴失去支撑，刃尾还在黑鞋下。",
+          "file": "inputs/keys/v004/S44-17.png",
+          "sha256": "5e75f4c890afcf433a399b1dfd7315ee81acaf6eba8abad52d9f2c811260a00f"
+        },
+        {
+          "frame": 20,
+          "pose": "刃尾离开最后一只黑鞋，握拳不松，四只鞋脚下都是空的。",
+          "file": "inputs/keys/v004/S44-20.png",
+          "sha256": "b363cab176d81e3fb41a927b1c364114b2fabcfe35c6c0ab9ee6be5243bedd35"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "881fe1863a8b8ae5a554d5ea09bd8166ea8adb24932d9b20b8f7d9c4f96d2f46"
+}

@@ -1,0 +1,125 @@
+{
+  "left": {
+    "source": "results/S38/v001/take.mp4",
+    "sha256": "1e1cdf9a9a2c72f9936b243989b10adc2ba41cae5d8ae2ab43774eed1741497f",
+    "use": [
+      0,
+      50
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      50
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 1,
+        "seen": "双竿向湖心压低，中间只有少量水花。",
+        "heard": "试映第一声清脆铃响。"
+      },
+      {
+        "frame": 7,
+        "seen": "两铃仍悬在竿梢，湖面趋平。",
+        "heard": "试映第二声铃响，水声加重。"
+      },
+      {
+        "frame": 16,
+        "seen": "尚未看到人物或破水轮廓。",
+        "heard": "试映持续的强水声已近峰值。"
+      },
+      {
+        "frame": 34,
+        "seen": "两副潜镜已在额头，人物短暂俯身冲出。",
+        "heard": "原片迸出较响水声，试映已转低。"
+      },
+      {
+        "frame": 46,
+        "seen": "两人再次没入湖面，竿柄前方空着。",
+        "heard": "原片水声持续，试映偏弱。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 6.185,
+      "peaks": [
+        {
+          "frame": 38,
+          "delta": 18.549
+        },
+        {
+          "frame": 34,
+          "delta": 16.848
+        },
+        {
+          "frame": 30,
+          "delta": 16.345
+        },
+        {
+          "frame": 35,
+          "delta": 16.245
+        },
+        {
+          "frame": 39,
+          "delta": 15.095
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S38/v002/take.mp4",
+    "sha256": "648614d6ceeeda958aedd3cd6c16da946f21f637cc4748c3e3c001b204388d78",
+    "use": [
+      0,
+      50
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      50
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 5.037,
+      "peaks": [
+        {
+          "frame": 24,
+          "delta": 21.07
+        },
+        {
+          "frame": 49,
+          "delta": 20.203
+        },
+        {
+          "frame": 47,
+          "delta": 16.903
+        },
+        {
+          "frame": 45,
+          "delta": 16.101
+        },
+        {
+          "frame": 35,
+          "delta": 12.806
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 50,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "100eec8429c7dc5ebbbad26e671254931bf788431c0677f0a087a0e7e8fb3d97"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

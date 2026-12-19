@@ -1,0 +1,48 @@
+{
+  "sid": "S37",
+  "parent": "v001",
+  "change": "补初张、双鱼吸入和闭口绷线，两人向右上方脱出。",
+  "keep": "保留左下巨鱼、右上两人、红腕左手护腰、F21 两截鱼尾和水声抽空。",
+  "shots": [
+    {
+      "id": "S37",
+      "keys_ok": true,
+      "key_review": "F10 两鱼仍在吻上方，红腕靠在腰侧。F16 小鱼沿蓝金两线滑入口腔，F21 仅见两尾。F28 鱼口合拢后双线拉紧，人物向右上离开，只余鞋腿在宽幅上沿。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "巨眼与两尾鲈鱼隔水相对，达妮卡左臂已贴近薇斯纳腰侧。",
+          "file": "inputs/keys/v003/S37-00e.png",
+          "sha256": "aae47ba8acebc6c3f51f868858afcd41a2dcecdf09d9d691d2f8c15d1a725806"
+        },
+        {
+          "frame": 10,
+          "pose": "黑鱼抬头，嘴唇分开一道缝，水草往左伏。",
+          "file": "inputs/keys/v004/S37-10.png",
+          "sha256": "5b6f30f73a6f4f00a914960d31deab9909b96a884919eb778c921fb31c91227e"
+        },
+        {
+          "frame": 16,
+          "pose": "蓝金双线向左下弯，银鱼随水流进巨口，薄翼张开。",
+          "file": "inputs/keys/v004/S37-16.png",
+          "sha256": "1a63f6fb0434d1c3d81a412f2c99317156719e89395aac74c0036a4dfdf379cd"
+        },
+        {
+          "frame": 21,
+          "pose": "黑鱼吞入两尾鲈鱼，达妮卡左臂收紧，薇斯纳展翼脱出。",
+          "phase": "contact",
+          "contact": "两根鱼线都进入黑鱼口中，红腕黑手套贴住薇斯纳腰带。",
+          "file": "inputs/keys/v003/S37-21.png",
+          "sha256": "2950030a1e0e81b211a0b7ef78ae4be872159b22a3baaa8811ad6196463c8896"
+        },
+        {
+          "frame": 28,
+          "pose": "鱼口合住，双线拉紧，两人向右上离开，四只鞋后拖出气泡。",
+          "file": "inputs/keys/v004/S37-28.png",
+          "sha256": "f2425119db740cad0180b503c4d41f475d4cee19f0cd94bff66f1416bfb99b4b"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "15b7157057913db43c2aaa64c13cdc7f2133f6ec9bd02af5f0f37ff6336dbbba"
+}

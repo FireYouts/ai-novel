@@ -1,0 +1,120 @@
+{
+  "left": {
+    "source": "results/S37/v001/take.mp4",
+    "sha256": "15b7157057913db43c2aaa64c13cdc7f2133f6ec9bd02af5f0f37ff6336dbbba",
+    "use": [
+      0,
+      30
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      30
+    ],
+    "audio_track": 1,
+    "evidence": [
+      {
+        "frame": 0,
+        "seen": "巨鱼琥珀眼朝上，双钩各挂一尾鲈鱼。",
+        "heard": "试映水流已起。"
+      },
+      {
+        "frame": 18,
+        "seen": "大鱼嘴仍合拢，白手张开，红腕横过腰带。",
+        "heard": "试映水流迅速减弱。"
+      },
+      {
+        "frame": 20,
+        "seen": "画面一下变成张口和两截鱼尾，薄翼同时展开。",
+        "heard": "试映声已基本抽空。"
+      },
+      {
+        "frame": 28,
+        "seen": "两人仍在原位附近振翼，双线垂进张开的鱼口。",
+        "heard": "试映已静，原片仍有强水声。"
+      }
+    ],
+    "diagnostic": {
+      "mean_delta": 2.761,
+      "peaks": [
+        {
+          "frame": 20,
+          "delta": 35.594
+        },
+        {
+          "frame": 22,
+          "delta": 7.123
+        },
+        {
+          "frame": 26,
+          "delta": 4.844
+        },
+        {
+          "frame": 17,
+          "delta": 4.475
+        },
+        {
+          "frame": 1,
+          "delta": 3.686
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "right": {
+    "source": "results/S37/v002/take.mp4",
+    "sha256": "a383e910bc8ee15e84c1cb4038600d473bee3822dab3d8e00e4fa41582356b4a",
+    "use": [
+      0,
+      30
+    ],
+    "anchor": 0,
+    "shown": [
+      0,
+      30
+    ],
+    "audio_track": 2,
+    "evidence": [],
+    "diagnostic": {
+      "mean_delta": 4.457,
+      "peaks": [
+        {
+          "frame": 11,
+          "delta": 31.119
+        },
+        {
+          "frame": 28,
+          "delta": 26.88
+        },
+        {
+          "frame": 10,
+          "delta": 11.883
+        },
+        {
+          "frame": 17,
+          "delta": 7.882
+        },
+        {
+          "frame": 13,
+          "delta": 6.812
+        }
+      ],
+      "note": "选段内相邻帧缩图灰度差，峰值仅供定位。转场、闪烁和曝光也会引起变化。"
+    }
+  },
+  "media": {
+    "frames": 30,
+    "fps": 24,
+    "canvas": [
+      1280,
+      360
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "b42907f54c4d0519d088a79010d8ecc241a7d8a114c2c689ad7d489da323c11f"
+  },
+  "anchor_in_preview": 0,
+  "alignment": "各自选段开头",
+  "note": "仅展示对齐后的公共区间。原速看两遍，分别听音轨 1 和 2，回原片复核区间外与细线。",
+  "questions": "按同一动作对齐，哪一版更容易读懂？分别记录节拍、受力、机位和结构的前后证据、改善、退步与保留项。两版均可退修。"
+}

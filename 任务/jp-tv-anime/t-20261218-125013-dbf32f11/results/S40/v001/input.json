@@ -1,0 +1,129 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S40",
+    "storyboard_id": "SHOT-EP001-040",
+    "purpose": "让锚接住双脚，给冲上水墙一个受力面。",
+    "layout": "低机位中全景，从水面侧前方看，预留锚刃横展宽度。",
+    "camera": "贴浪平移，跟冰蓝刃口上抬到两人膝下。",
+    "action": "达妮卡右手攥索猛提，巨锚破水横起。薇斯纳右掌反压，风从刃底灌入，刃面托住两双鞋底，膝盖一同压低。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "地点·湖面",
+      "道具·潜水镜",
+      "道具·双竿钓组",
+      "道具·小抄网",
+      "道具·巨锚与锚索"
+    ],
+    "start": "两人左手各执一竿被拖向画右，薇斯纳在后，达妮卡空出的右腕翻向浪面。 → 切至 两人各用左手持竿。达妮卡贴水领先，右腕外翻，锚索自腕下没入白浪。",
+    "end": "锚刃平托两人，达妮卡右手留一弯松索，前方浪头陡起。 → 切至 两人压低重心，薇斯纳在锚刃左后，达妮卡在右前。",
+    "use": [
+      0,
+      52
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "A breaking wave and two blunt impacts of soles against iron. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "低机位中全景，从水面侧前方看，预留锚刃横展宽度。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-tackle.png",
+        "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、小抄网（网圈尺度与腰扣）、巨锚与锚索（刃面方位与索弧）。",
+        "files_by_asset": {
+          "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+          "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+          "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+          "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-lake.png",
+        "use": "核对湖面（水纹与天光）。",
+        "files_by_asset": {
+          "地点·湖面": "inputs/art/v002/bg-lake.png"
+        }
+      },
+      "state": {
+        "file": "inputs/art/v002/lead-dive3.png",
+        "use": "潜镜留在额头，发色透过镜片。"
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180040,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Track just above the waves. With rods held in left hands, the leading angler hauls a cable with her right hand. Tilt to the broad ice-blue anchor blade rising sideways under their feet. The blonde presses air beneath it with her right palm. Both pairs of knees compress on contact.",
+    "sound_note": "接一记破浪声，接着两声鞋底落铁的钝响。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。28mm 贴水仰看，达妮卡在画右，右黑手套下绷着一道沉入水中的索。左后薇斯纳薄翼展平，右掌朝下，两人各用左手持一竿，鱼线斜出画右，夕光照亮额上的潜镜。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      1714,
+      1766
+    ],
+    "animatic": {
+      "file": "inputs/previz/v001/S40.mp4",
+      "method": "分层动作预演 · 低机位中全景 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "两人左手持竿，达妮卡右手扣住水中绷紧的索。"
+      },
+      {
+        "frame": 40,
+        "pose": "横锚出水，双膝压低，薇斯纳右手朝下压风。",
+        "phase": "contact",
+        "contact": "四只鞋落在横刃上，右拳仍扣索，索弯回到锚环。"
+      }
+    ],
+    "first": "inputs/keys/v003/S40-00d.png",
+    "guides": [
+      {
+        "frame": 40,
+        "file": "inputs/keys/v003/S40-40c.png"
+      }
+    ],
+    "key_review": "右拳已重画，黑底红钉腕下四指并排扣索，拇指绕在画右后侧。绳从拳左缘斜落水中，未穿过指缝。提锚后绳弯回到锚环，四只鞋踩实刃面，薇斯纳空出的右掌与锚尖留有间隔。白手套朝下平压，四长指与拇指分开。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Track just above the waves. With rods held in left hands, the leading angler hauls a cable with her right hand. Tilt to the broad ice-blue anchor blade rising sideways under their feet. The blonde presses air beneath it with her right palm. Both pairs of knees compress on contact.\noverall_soundscape: A breaking wave and two blunt impacts of soles against iron. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/keys/v003/S40-00d.png": "cfb6d6823acfcc2560da452559a3b4a2c45cc86a2d91d62efe4c15516bde4242",
+    "inputs/keys/v003/S40-40c.png": "411a9b264cfface06c34af79f8b61bbc79b4dcc5704fe127df0b7e22d087dba5"
+  }
+}

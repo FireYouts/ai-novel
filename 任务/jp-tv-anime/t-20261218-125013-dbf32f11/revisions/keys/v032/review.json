@@ -1,0 +1,46 @@
+{
+  "sid": "S38",
+  "parent": "v001",
+  "change": "提前出水，先见潜镜盖眼再翻上额头，最后两人跃向栈台而非潜回湖中。",
+  "keep": "保留 F0 钓铃、F32 冲水姿、金左蓝右与低机位。",
+  "shots": [
+    {
+      "id": "S38",
+      "keys_ok": true,
+      "key_review": "F16 两副镜片罩在眼前，F24 闭眼冲破水面、镜片上翻。F46 两只左手指向各自竿轮，白手套从本人左肩斜跨到画左，达妮卡红结左腕扑蓝柄，右手隐在后方保持平衡。宽幅保留两手指尖。",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "两竿被压弯，竿梢银铃下垂，湖面先翻白。",
+          "file": "inputs/keys/v003/S38-00.png",
+          "sha256": "1accd5bcf5fd7d8054d4d409252c46a79f7c69e2edbe3f9d6cf9bab79ab6c4ac"
+        },
+        {
+          "frame": 16,
+          "pose": "两人刚露头，潜镜仍盖在双眼上。",
+          "file": "inputs/keys/v004/S38-16.png",
+          "sha256": "7df1f1bb0951d1645c5bc58d09c9ae4fce74a919fd673867182b6fe7c50b20a6"
+        },
+        {
+          "frame": 24,
+          "pose": "水花围住肩膀，双眼短暂闭上，两副潜镜已抬至额头。",
+          "file": "inputs/keys/v004/S38-24.png",
+          "sha256": "b553bc64691864079b2eb0fc2c1563530cfb1eb13f299f5ff24061616ed319ff"
+        },
+        {
+          "frame": 32,
+          "pose": "薇斯纳、达妮卡一左一右冲出水花，潜镜已到额头。",
+          "file": "inputs/keys/v003/S38-32.png",
+          "sha256": "621f76167df1d975882a2ce5e8738c1385bea5be98857b81505dab2490ad1127"
+        },
+        {
+          "frame": 46,
+          "pose": "两人跃出水面，各探左掌扑向金、蓝两竿，右臂后伸。",
+          "file": "inputs/keys/v004/S38-46.png",
+          "sha256": "469572ecba8088f74faef88245b18399db6d89eda2bc2bde04d76abb15fca3b5"
+        }
+      ]
+    }
+  ],
+  "parent_sha256": "1e1cdf9a9a2c72f9936b243989b10adc2ba41cae5d8ae2ab43774eed1741497f"
+}

@@ -1,0 +1,156 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "board_hash": "c0ba015ade43679cf6f7ea895888129b395ccd7c7029754cd9815c783700b481",
+  "production_hash": "5c4c02ee210f2b75fc4915fba45634e3a976b858ded6422f71df28c37875f21d",
+  "pilot": "S50",
+  "changed": [
+    "S39"
+  ],
+  "bound": 82,
+  "total": 82,
+  "through": "keys",
+  "prepared": [
+    {
+      "id": "S50",
+      "use": [
+        0,
+        51
+      ],
+      "source_frames": 56,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "canvas": [
+        1344,
+        768
+      ],
+      "keys": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/keys/v002/S50-00d.png",
+          "slot": "first",
+          "edit_frame": 2126,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "2679cab50085ce0ef5617faadb9db078a4b667155ca8b5aa14b1a8d7ab3ca970"
+        },
+        {
+          "frame": 21,
+          "source_frame": 21,
+          "file": "inputs/keys/v002/S50-21e.png",
+          "slot": "guide",
+          "edit_frame": 2147,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "29dc64d75f8a45e7240e454152306c1d59176933a6b5c18809528452044eb852"
+        },
+        {
+          "frame": 50,
+          "source_frame": 50,
+          "file": "inputs/keys/v002/S50-50e.png",
+          "slot": "guide",
+          "edit_frame": 2176,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "64904a2c90c49833648fa6af7f738d29ae631104ff328685acb1292283930bb3"
+        }
+      ],
+      "input_hash": "605cf93748fcb98f292db7ba606b9de38add400728073cadcd5ba9c5a46ff796"
+    },
+    {
+      "id": "S39",
+      "use": [
+        0,
+        42
+      ],
+      "source_frames": 56,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "canvas": [
+        1344,
+        768
+      ],
+      "keys": [
+        {
+          "frame": 0,
+          "source_frame": 0,
+          "file": "inputs/keys/v003/S39-00c.png",
+          "slot": "first",
+          "edit_frame": 1672,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "18c97bc9e00115c14e990c314c292b0f1d71b02bce5dac00087f174692343e03"
+        },
+        {
+          "frame": 9,
+          "source_frame": 9,
+          "file": "inputs/keys/v004/S39-09.png",
+          "slot": "guide",
+          "edit_frame": 1681,
+          "size": [
+            1659,
+            948
+          ],
+          "sha256": "f6b3f47b4fa8d4147efd5654f4faf6d5301f09a8e2ce2f97b9b440bfc2aca53c"
+        },
+        {
+          "frame": 20,
+          "source_frame": 20,
+          "file": "inputs/keys/v004/S39-20.png",
+          "slot": "guide",
+          "edit_frame": 1692,
+          "size": [
+            1659,
+            948
+          ],
+          "sha256": "911a272a339bbb8112b10de64324e110b406daab3b1b4bebd2f9e8620a595128"
+        },
+        {
+          "frame": 29,
+          "source_frame": 29,
+          "file": "inputs/keys/v003/S39-29b.png",
+          "slot": "guide",
+          "edit_frame": 1701,
+          "size": [
+            1344,
+            768
+          ],
+          "sha256": "93eda5fc91dd967462dbac714e33a84b9cf6bbdbbacd5784d52cc3dcacb39ed8"
+        },
+        {
+          "frame": 40,
+          "source_frame": 40,
+          "file": "inputs/keys/v004/S39-40.png",
+          "slot": "guide",
+          "edit_frame": 1712,
+          "size": [
+            1659,
+            948
+          ],
+          "sha256": "59ee732152fb478928382b17c062444c289845611446d988961fd30801ecd1f0"
+        }
+      ],
+      "input_hash": "130cbcc1a897cc903552e1e3a3e1bffc831f653d080c82e223faf5de963eff84"
+    }
+  ],
+  "sampled": false,
+  "review_hash": "34f4f0fabd2299b79280d0b5bdca20393b9b9fa41991a4816498cd724fdcc597",
+  "previous_board_hash": "77691da24fd8a2a78514078fade91cd049a60cc94506884f8de204f0b54fbb3f",
+  "previous_production_hash": "8bdb402fb54d7cbae0a944db9efc12b5872a7acfd7f866f9ede1c0bc4918c195",
+  "applied": true,
+  "file": "revisions/keys/v033/prepare.json"
+}
