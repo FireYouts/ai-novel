@@ -64,6 +64,23 @@ def planning():
     return tv_anime_plan
 
 
+def natural(root):
+    # Only an explicit feature in the bound snapshot upgrades a production.
+    snapshot = asset(root, "workflow.snapshot.json")
+    if not snapshot.is_file() or "natural_direction" not in (flow := READ(snapshot)):
+        return False
+    require(direction().staging.enabled(flow), "未识别的自然演出版本")
+    return True
+
+
+def direction():
+    if __package__:
+        from . import tv_anime_natural
+    else:
+        import tv_anime_natural
+    return tv_anime_natural
+
+
 def project(ident):
     root = tasks.task_directory(ident)
     task = READ(root / "task.json")
@@ -312,6 +329,8 @@ def check(board):
 
 def prepare(root, board, shot):
     from PIL import Image
+    if natural(root):
+        direction().staging.validate(board)
     described(shot, "key_review", shot["id"])
     require(shot.get("keys_ok") is True, "请先看原图并核准线色、角色、动作和接镜")
     files = {}
@@ -338,6 +357,7 @@ def prepare(root, board, shot):
         files[picture] = digest(path)
     if shot.get("last"):
         require(files[shot["first"]] != files[shot["last"]], "首尾图相同，请检查尾帧或改用首帧模式")
+    references = {}
     if shot.get("engine", {}).get("mode") == "Ref2VA":
         params = inputs(shot, root)
         for group in GROUPS:
@@ -347,7 +367,7 @@ def prepare(root, board, shot):
                     with Image.open(path) as im:
                         require(im.n_frames == 1 and im.mode == "RGB", f"{name} 需单张 RGB 参考图")
                         im.load()
-        h3.check_media(params["ref_videos"], params["ref_audios"], shot["frames"])
+        references = h3.check_media(params["ref_videos"], params["ref_audios"], shot["frames"])
     extra = {}
     if shot.get("engine", {}).get("mode") == "External":
         path = asset(root, shot["source"])
@@ -355,6 +375,8 @@ def prepare(root, board, shot):
         files[shot["source"]] = digest(path)
     if "correction" in shot:
         files.update(cels().basis(root, board, shot))
+    if natural(root):
+        extra["blocking"] = direction().blocking(root, shot, files, references)
     return dict(style=board["style"], look=board["look"], canvas=canvas,
                 shot=shot, prompt=prompt(shot), sha256=files, **extra)
 
@@ -390,12 +412,20 @@ def review_form(media, items):
                 checks=dict.fromkeys(items.split(), ""), evidence=[], repair="")
 
 
+def film_form(root, board, media, items, version):
+    form = review_form(media, items)
+    if natural(root):
+        form.update(direction().film_form(board))
+        form.update(motion_flags=direction().motion_flags(root, version), motion_review=[])
+    return form
+
+
 def review(path, media, items, *, use=None, verdict="pass"):
     data = READ(path)
     require(data["sha256"] == media["sha256"], "审片对象已更换")
-    require(verdict in ("pass", "repair") and data["watched"] is True and data["listened"] is True
+    require(verdict in ("pass", "repair", "rough") and data["watched"] is True and data["listened"] is True
             and data["verdict"] == verdict, "尚未实看实听或结论不符")
-    if verdict == "repair":
+    if verdict in ("repair", "rough"):
         described(data, "repair", "返修原因")
     described(data["checks"], items, "审片意见")
     require(data["evidence"], "需记录实看片段和具体所见所闻")
@@ -404,7 +434,7 @@ def review(path, media, items, *, use=None, verdict="pass"):
         require(type(entry["frame"]) is int and 0 <= entry["frame"] < media["frames"], "证据帧越界")
     if use is not None:
         require(data.get("use") == use, "审片选段与当前剪辑不同，请复核入出帧")
-        if verdict == "pass":
+        if verdict in ("pass", "rough"):
             require(any(use[0] <= e["frame"] < use[1] for e in data["evidence"]), "缺少选段内的审片证据")
     return data
 
@@ -427,7 +457,9 @@ def _produce(root, board, shot, *, correction):
     require(correction == ("correction" in shot), "已有修正表，请用 tv_anime_cels.py 曝光，重拍须先移除修正表")
     sid = shot["id"]
     ready = prepare(root, board, shot)
-    if sid != board["pilot"]:
+    if natural(root):
+        direction().require_pilots(root, board, sid)
+    elif sid != board["pilot"]:
         pilot = next(s for s in board["shots"] if s["id"] == board["pilot"])
         selected(root, board, pilot)
     path = version(root, f"results/{sid}")
@@ -452,11 +484,13 @@ def _produce(root, board, shot, *, correction):
     form = review_form(media, TAKE_CHECKS)
     if board.get("schema") == "tv-cel/2":
         form["use"] = shot["use"]
+    if natural(root):
+        form.update(direction().take_form(shot, run))
     WRITE(path / "review.json", form)
     return dict(take=str(path), media=media)
 
 
-def selection(root, board, shot, v):
+def selection(root, board, shot, v, *, rough=False):
     sid = shot["id"]
     require(re.fullmatch("v[0-9]{3,}", v), "需指定 v001 等实际版本")
     path = asset(root, f"results/{sid}/{v}")
@@ -467,8 +501,11 @@ def selection(root, board, shot, v):
     require(ready == recorded, f"{sid} 生成依据已变化，请复核版本")
     media = READ(path / "media.json")
     require(media["sha256"] == digest(path / "take.mp4"), f"{sid} 样片已变化")
-    data = review(path / "review.json", media, TAKE_CHECKS,
+    require(not rough or natural(root), "试剪候选仅适用于 V3.15 新任务")
+    data = review(path / "review.json", media, TAKE_CHECKS, verdict="rough" if rough else "pass",
                   use=shot["use"] if board.get("schema") == "tv-cel/2" else None)
+    if natural(root):
+        direction().take_check(shot, data, READ(path / "render.json"), rough=rough)
     return dict(id=sid, version=v, use=shot["use"], input_hash=signature(ready),
                 sha256=media["sha256"], review_hash=signature(data))
 
@@ -502,14 +539,25 @@ def conform():
     return tv_anime_conform
 
 
-def edl(root, board):
+def edl(root, board, *, rough=False):
     rows = []
     shots = cut_shots(board)
     frames = board["edit_frames"]
     if "cut_plan" in board:
         frames = sum(s["use"][1] - s["use"][0] for s in shots)
+    if natural(root):
+        direction().staging.validate(board)
+        direction().cut_timing(board, shots)
+        for sid in direction().outside_pilots(board, shots):
+            selected(root, board, next(s for s in board["shots"] if s["id"] == sid))
     for s in shots:
-        item = selected(root, board, s)
+        candidate = asset(root, f"results/{s['id']}/rough.json")
+        if rough and candidate.is_file():
+            item = READ(candidate)
+            require(item == selection(root, board, s, item["version"], rough=True), "试剪候选已变化")
+            item = dict(item, rough=True)
+        else:
+            item = selected(root, board, s)
         rows.append(item)
     mix = board.get("mix")
     require(not board.get("dub") or mix is not None, "有后配对白，剪辑前须准备覆盖整片的 mix")
@@ -527,6 +575,9 @@ def edl(root, board):
                 "请准备从成片零点对齐、覆盖完整时长的混音轨")
         mix = dict(mix, sha256=digest(file))
     edit = dict(shots=rows, board_hash=signature(board), mix=mix, frames=frames)
+    if rough:
+        require(natural(root) and any(x.get("rough") for x in rows), "未指定试剪候选")
+        edit["rough"] = True
     if asset(root, "drafts/production.json").is_file():
         edit["production_hash"] = planning().edit_signature(root, board)
     if "master" in board:
@@ -537,8 +588,8 @@ def edl(root, board):
     return edit
 
 
-def cut(root, board):
-    edit = edl(root, board)
+def cut(root, board, *, rough=False):
+    edit = edl(root, board, rough=rough)
     with tempfile.TemporaryDirectory(prefix="tv-master-") as tmp:
         if "cut_plan" in board:
             return conform().encode(root, board, edit, Path(tmp))
@@ -608,17 +659,18 @@ def _encode(root, board, edit, work):
                     "-c:v", "libx264", "-crf", "15", "-r", str(FPS), "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(movie)], check=True)
     media = probe(movie, canvas, edit["frames"])
-    require(edl(root, board) == edit, "合成过程中输入发生变化，请复核后重出")
+    require(edl(root, board, rough=edit.get("rough", False)) == edit, "合成过程中输入发生变化，请复核后重出")
     WRITE(path / "media.json", media)
-    WRITE(path / "review.json", review_form(media, FILM_CHECKS))
+    WRITE(path / "review.json", film_form(root, board, media, FILM_CHECKS, path.name))
     return dict(candidate=str(movie), media=media)
 
 
 def verify(root, board, v):
     require(re.fullmatch("v[0-9]{3,}", v), "无效成片版本")
     path = asset(root, f"exports/{v}")
-    edit = edl(root, board)
     stored = READ(path / "edit.json")
+    require(not stored.get("rough"), "试剪版不可交付，请解决待修项后正式选片并重新出片")
+    edit = edl(root, board)
     if "finish" in stored:
         if __package__:
             from . import tv_anime_finish
@@ -630,6 +682,8 @@ def verify(root, board, v):
         media = probe(path / "film.mp4", edit.get("master", {}).get("canvas", board["canvas"]), edit["frames"])
         data = review(path / "review.json", media, FILM_CHECKS)
     require(media == READ(path / "media.json"), "成片已经变化，请重新出片")
+    if natural(root):
+        direction().film_check(board, data, direction().motion_flags(root, v))
     receipt = dict(film=f"exports/{v}/film.mp4", media=media, review_hash=signature(data), edit=stored)
     target = path / "delivery.json"
     if target.exists():
@@ -657,6 +711,9 @@ def sample(root, *, v2=False):
     snapshot = asset(root, "workflow.snapshot.json")
     fl2va = READ(snapshot).get("fl2va") if v2 and snapshot.is_file() else None
     board = example_board(v2, fl2va)
+    if natural(root):
+        for shot in board["shots"]:
+            shot["direction"] = direction().staging.pending()
     dest = asset(root, "drafts/board.json")
     pairs = []
     files = set()
@@ -749,6 +806,8 @@ def main():
             p.add_argument("shot")
         if key in ("select", "verify"):
             p.add_argument("version")
+        if key in ("select", "cut"):
+            p.add_argument("--rough", action="store_true", help="试剪候选单独保存，不可用于交付")
     args = parser.parse_args()
     cmd = args.action
     if cmd == "doctor":
@@ -794,17 +853,21 @@ def main():
             tasks.emit(inspect(root, args.target, args.version, args.focus))
             return 0
         board = READ(asset(root, "drafts/board.json"))
+        if natural(root):
+            direction().staging.validate(board)
     shots = check(board)
     if cmd in ("example", "check"):
         result = dict(frames=board["edit_frames"], seconds=board["edit_frames"]/FPS,
                       prompts={sid: prompt(s) for sid, s in shots.items()})
+        if cmd == "check" and natural(root):
+            result["pilots"] = direction().staging.pilots(board)
         if cmd == "check" and asset(root, "drafts/production.json").is_file():
             plan = planning()
             result["production"] = plan.summary(plan.inspect(root, "board", board=board))
         if cmd == "example":
             result.update(canvas=board["canvas"], engines={sid: shot_profile(s) for sid, s in shots.items()})
     elif cmd == "cut":
-        result = cut(root, board)
+        result = cut(root, board, rough=args.rough)
     elif cmd == "verify":
         result = verify(root, board, args.version)
     else:
@@ -820,8 +883,11 @@ def main():
         elif cmd == "shoot":
             result = shoot(root, board, s)
         else:
-            result = selection(root, board, s, args.version)
-            WRITE(asset(root, f"results/{args.shot}/selected.json"), result)
+            if natural(root):
+                direction().require_pilots(root, board, s["id"])
+            result = selection(root, board, s, args.version, rough=args.rough)
+            name = "rough" if args.rough else "selected"
+            WRITE(asset(root, f"results/{args.shot}/{name}.json"), result)
     tasks.emit(result)
     return 0
 

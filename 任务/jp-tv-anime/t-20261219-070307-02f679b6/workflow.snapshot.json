@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "日式 TV 动画 V3.15 · 自然演出、分类试拍与逐步验收",
+  "description": "工作流维护与验证，非影片",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime"
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "title": "制作边界",
+      "dependencies": [],
+      "completion": "登记现有症状、目标和不动原片的回归范围"
+    },
+    {
+      "id": "pilot",
+      "title": "剧本对照",
+      "dependencies": [
+        "design"
+      ],
+      "completion": "复现旧版剧本到剪辑的关键失配"
+    },
+    {
+      "id": "build",
+      "title": "工作流升级",
+      "dependencies": [
+        "pilot"
+      ],
+      "completion": "新项目接入自然演出，旧项目保留快照"
+    },
+    {
+      "id": "verify",
+      "title": "逐步验证",
+      "dependencies": [
+        "build"
+      ],
+      "completion": "按剧本复查、程序正反例和兼容回归"
+    }
+  ]
+}

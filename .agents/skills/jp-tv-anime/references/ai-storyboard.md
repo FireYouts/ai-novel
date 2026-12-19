@@ -1,5 +1,7 @@
 # 用定稿剧本设计 TV 动画分镜
 
+V3.15 新片按[自然演出](../../../../docs/日式TV动画自然演出.md)给每镜一个明确变化。在审查稿记录动作幅度 A 至 E、机位动机、制作方式和风险类别。日常动作先试小幅演出，强动作先排支点和回稳。逐镜对照原句、原画提示和运动描述，警惕把屈膝写成深蹲、跟拍写成突然拉远。保留创作需要的有意停顿和喜剧夸张。
+
 仅用于任务快照含 `production.ai_storyboard`、且未提供分镜的动画片。创作由当前 Codex 会话完成。原版技能及校验器在[本地固定版本目录](../../../../tools/vendor/tv_storyboard/README.md)，按下文实际打开执行，无需联网、额外安装或调用视频模型。作者已有分镜时直接走[已有分镜入口](../../../../docs/日式TV动画从故事到成片.md)，不改写或重排。
 
 ## 接稿与转录
@@ -46,6 +48,6 @@ py -3 tools/tv_anime_plan.py next $id
 ## 交给美术、配音与原画
 
 - 从本版 `plan.json` 的 `assets` 取得入画条目，沿用 `id`、`kind`、`usage` 到 `drafts/production.json`，按需精炼 `design`。人物、地点、道具、造型分别映射到 character、scene、prop、style。已有图复用文件路径。依[素材规范](asset-poses.md)看实图，补齐三视图或局部依据、状态、比例和复核，再导出、登记 **assets 自己的新版**。只委托第一步即交图停下。
-- 继续制作时，从**已登记分镜版本**的 `board.draft.json` 补全 [tv-cel/2 工作板](production-board.md)，检查后写 `drafts/board.json`。草案保留镜号、镜序、动作、时长和设定引用。保留 `purpose/layout/camera/action` 原文。不同构图的接点要复核并写清共同状态。指定 `look`、`pilot`、各镜英文动态描述和声音环境、种子、计划图位置、制作方式与实际姿势。默认 FL2VA 只给能容纳的窗口，长镜按实际需要安排接续或 External。禁止把草案当已审工作板。
+- 继续制作时，从**已登记分镜版本**的 `board.draft.json` 补全 [tv-cel/2 工作板](production-board.md)，检查后写 `drafts/board.json`。草案保留镜号、镜序、动作、时长和设定引用。保留 `purpose/layout/camera/action` 原文。不同构图的接点要复核并写清共同状态。指定 `look`、`pilot`、各镜英文动态描述和声音环境、种子、计划图位置、制作方式与实际姿势。V3.15 草案不自动选引擎，按本镜 direction 明确选用 FL2VA、Ref2VA 或 External。旧版已有板保留原技术选择。禁止把草案当已审工作板。
 - 按 `speech` 的镜号、说话人、原词和画内外安排 `lines` 或全片 `dub`，起音须落在对应镜内。跨镜后配只占一个 cue。将对白从草案 `soundscape` 拆出，保留环境与拟音，避免重复发声。校验 `--through board`，按原流程配音试演、动态预演。依据本版 `first_prompt/last_prompt` 和实际预演画首、中、尾关键姿势，再查 `--through keys` 和 `prepare`。
 - 原件、工作稿或设定更新后重做受影响的审稿、素材登记与接点核对，沿用仍适用的原图。已有工作板只合并本次差异。修改时遵循任务修订约定，标记受影响阶段 `needs_review`，不得覆盖旧版本。

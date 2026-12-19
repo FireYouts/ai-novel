@@ -1,0 +1,610 @@
+{
+  "schema": "tv-exposure-regression/1",
+  "manual_review_required": true,
+  "task": "t-20261218-125013-dbf32f11",
+  "movie": "exports/v002/film.mp4",
+  "sha256": "b8cf71f9ac5e0b7591bc27e29f430a2aeded72a6b8970a734b305a3ec22285f3",
+  "fps": 24,
+  "frames": 3375,
+  "command": "py -3 -B tools/tv_anime_dynamics.py t-20261218-125013-dbf32f11 v002 --cuts drafts/cut/cuts.json",
+  "input_sha256": {
+    "exports/v002/edit.json": "724c3a501b7904100075242a7e32e8d535d6d1601662f9064a92ca900688619f",
+    "exports/v002/media.json": "74221d47e75de48759a59cc09b6cce17f867ca66002115f86c1c274c23968d51",
+    "drafts/cut/cuts.json": "699308830c1eebfd951db13b40d41f56c6e3e3e6172d92e487c006a0f6bcfb5c"
+  },
+  "timing_crosscheck": {
+    "file": "revisions/cut/v002/timing.json",
+    "sha256": "07900059ef6e6f25e0a223868d8b805a64c41843715114b13821c144dc5242c1",
+    "matches_automatic_mapping": true
+  },
+  "note": "本次读取归档剪辑和各拍次摄影表。exposure 统计剪辑使用的拍次帧号，source_exposure 统计实际底图或母片帧号。连续用同一格七次计六次重复。全片帧号从零起，区间不含末帧。take_frame 为镜内拍次帧，review_frames 来自旧版单镜记录。疑点类别可重叠，仅供定位。",
+  "metrics": {
+    "gray": [
+      224,
+      112
+    ],
+    "still_below": 0.1,
+    "adjacent_above": [
+      2.5,
+      5,
+      10
+    ],
+    "hold_frames": 4,
+    "hold_jump": 10,
+    "cut_step": 30,
+    "cut_factor": 3
+  },
+  "exposure_totals": {
+    "exposure": {
+      "shots": 74,
+      "repeated_shots": 5,
+      "frames": 3375,
+      "repeats": 49,
+      "longest_hold": 7
+    },
+    "source_exposure": {
+      "shots": 74,
+      "repeated_shots": 42,
+      "frames": 3375,
+      "repeats": 802,
+      "longest_hold": 17
+    }
+  },
+  "risk_counts": {
+    "source_skip": 181,
+    "source_switch": 103,
+    "hold_jump": 75,
+    "possible_cut": 55
+  },
+  "shots": {
+    "S07": {
+      "take": "v002",
+      "span": [
+        220,
+        240
+      ],
+      "exposure": {
+        "unique": 20,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 19,
+        "repeats": 1,
+        "longest_hold": 2
+      },
+      "review_frames": [
+        220,
+        227,
+        228,
+        239
+      ],
+      "planned_cuts": [
+        228
+      ],
+      "risks": {
+        "source_switch": [
+          221,
+          238
+        ]
+      },
+      "example": {
+        "frame": 228,
+        "take_frame": 8,
+        "change": 95.68296
+      }
+    },
+    "S08": {
+      "take": "v003",
+      "span": [
+        240,
+        308
+      ],
+      "exposure": {
+        "unique": 68,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 58,
+        "repeats": 10,
+        "longest_hold": 2
+      },
+      "review_frames": [
+        240,
+        264,
+        276,
+        306
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "source_switch": [
+          262,
+          266
+        ],
+        "possible_cut": [
+          262,
+          266
+        ],
+        "source_skip": [
+          264,
+          306
+        ]
+      },
+      "example": {
+        "frame": 266,
+        "take_frame": 26,
+        "kinds": [
+          "source_switch",
+          "possible_cut"
+        ],
+        "hold": 1,
+        "change": 45.32972,
+        "before": {
+          "source": "results/S08/v001/take.mp4",
+          "png": "inputs/takes/S08/v001/F29.png",
+          "frame": 29
+        },
+        "after": {
+          "source": "results/S08/v002/take.mp4",
+          "frame": 34
+        }
+      }
+    },
+    "S18": {
+      "take": "v004",
+      "span": [
+        684,
+        724
+      ],
+      "exposure": {
+        "unique": 40,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 11,
+        "repeats": 29,
+        "longest_hold": 10
+      },
+      "review_frames": [
+        688,
+        701,
+        709,
+        718
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "hold_jump": [
+          688,
+          692,
+          697,
+          704,
+          709,
+          714
+        ],
+        "source_switch": [
+          692,
+          693,
+          697,
+          699,
+          704,
+          705
+        ],
+        "source_skip": [
+          698
+        ]
+      },
+      "example": {
+        "frame": 709,
+        "take_frame": 25,
+        "kinds": [
+          "hold_jump"
+        ],
+        "hold": 4,
+        "change": 15.7543,
+        "before": {
+          "source": "drawing",
+          "png": "inputs/keys/v004/S18-24.png"
+        },
+        "after": {
+          "source": "drawing",
+          "png": "inputs/keys/v004/S18-28.png"
+        }
+      }
+    },
+    "S38": {
+      "take": "v003",
+      "span": [
+        1622,
+        1672
+      ],
+      "exposure": {
+        "unique": 50,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 20,
+        "repeats": 30,
+        "longest_hold": 7
+      },
+      "review_frames": [
+        1629,
+        1638,
+        1641,
+        1661,
+        1671
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "source_switch": [
+          1636
+        ],
+        "hold_jump": [
+          1641,
+          1645,
+          1651,
+          1658,
+          1665
+        ],
+        "possible_cut": [
+          1658
+        ]
+      },
+      "example": {
+        "frame": 1641,
+        "take_frame": 19,
+        "kinds": [
+          "hold_jump"
+        ],
+        "hold": 5,
+        "change": 27.36783,
+        "before": {
+          "source": "drawing",
+          "png": "inputs/keys/v004/S38-16.png"
+        },
+        "after": {
+          "source": "drawing",
+          "png": "inputs/keys/v005/S38-21.png"
+        }
+      }
+    },
+    "S39": {
+      "take": "v003",
+      "span": [
+        1672,
+        1714
+      ],
+      "exposure": {
+        "unique": 42,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 23,
+        "repeats": 19,
+        "longest_hold": 5
+      },
+      "review_frames": [
+        1680,
+        1682,
+        1691,
+        1696,
+        1713
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "source_switch": [
+          1680,
+          1704
+        ],
+        "hold_jump": [
+          1684,
+          1689,
+          1694,
+          1699,
+          1704
+        ],
+        "possible_cut": [
+          1684,
+          1694
+        ]
+      },
+      "example": {
+        "frame": 1684,
+        "take_frame": 12,
+        "kinds": [
+          "hold_jump",
+          "possible_cut"
+        ],
+        "hold": 4,
+        "change": 40.50052,
+        "before": {
+          "source": "drawing",
+          "png": "inputs/keys/v004/S39-09.png"
+        },
+        "after": {
+          "source": "drawing",
+          "png": "inputs/keys/v005/S39-14.png"
+        }
+      }
+    },
+    "S40": {
+      "take": "v002",
+      "span": [
+        1714,
+        1766
+      ],
+      "exposure": {
+        "unique": 52,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 22,
+        "repeats": 30,
+        "longest_hold": 6
+      },
+      "review_frames": [
+        1714,
+        1729,
+        1744,
+        1749,
+        1764
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "source_skip": [
+          1720,
+          1725,
+          1730,
+          1735,
+          1739,
+          1740,
+          1743,
+          1744,
+          1746,
+          1748,
+          1750,
+          1751,
+          1752,
+          1753,
+          1754,
+          1755,
+          1756,
+          1758,
+          1760,
+          1762,
+          1764
+        ],
+        "hold_jump": [
+          1720,
+          1725,
+          1730,
+          1735,
+          1739
+        ],
+        "possible_cut": [
+          1735
+        ]
+      },
+      "example": {
+        "frame": 1735,
+        "take_frame": 21,
+        "kinds": [
+          "source_skip",
+          "hold_jump",
+          "possible_cut"
+        ],
+        "hold": 5,
+        "change": 31.66861,
+        "before": {
+          "source": "results/S40/v001/take.mp4",
+          "frame": 6
+        },
+        "after": {
+          "source": "results/S40/v001/take.mp4",
+          "frame": 8
+        }
+      }
+    },
+    "S41": {
+      "take": "v003",
+      "span": [
+        1766,
+        1816
+      ],
+      "exposure": {
+        "unique": 50,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 37,
+        "repeats": 13,
+        "longest_hold": 4
+      },
+      "review_frames": [
+        1777,
+        1793,
+        1797,
+        1809
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "source_switch": [
+          1777,
+          1781,
+          1792,
+          1795
+        ],
+        "hold_jump": [
+          1781,
+          1785,
+          1789
+        ],
+        "possible_cut": [
+          1781,
+          1785,
+          1795
+        ],
+        "source_skip": [
+          1785,
+          1789
+        ]
+      },
+      "example": {
+        "frame": 1795,
+        "take_frame": 29,
+        "kinds": [
+          "source_switch",
+          "possible_cut"
+        ],
+        "hold": 3,
+        "change": 44.1808,
+        "before": {
+          "source": "drawing",
+          "png": "inputs/keys/v004/S41-28.png"
+        },
+        "after": {
+          "source": "results/S41/v002/take.mp4",
+          "frame": 29
+        }
+      }
+    },
+    "S50": {
+      "take": "v003",
+      "span": [
+        2126,
+        2177
+      ],
+      "exposure": {
+        "unique": 51,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 36,
+        "repeats": 15,
+        "longest_hold": 3
+      },
+      "review_frames": [
+        2126,
+        2138,
+        2144,
+        2147,
+        2153,
+        2162,
+        2176
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "source_skip": [
+          2135,
+          2138,
+          2145,
+          2146,
+          2153,
+          2157,
+          2164,
+          2166
+        ]
+      },
+      "example": {
+        "frame": 2147,
+        "take_frame": 21,
+        "change": 0.19436
+      }
+    },
+    "S58": {
+      "take": "v004",
+      "span": [
+        2457,
+        2513
+      ],
+      "exposure": {
+        "unique": 56,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 13,
+        "repeats": 43,
+        "longest_hold": 7
+      },
+      "review_frames": [
+        2468,
+        2482,
+        2495,
+        2510
+      ],
+      "planned_cuts": [],
+      "risks": {
+        "hold_jump": [
+          2462,
+          2466,
+          2473,
+          2478,
+          2482,
+          2489,
+          2499,
+          2507
+        ],
+        "possible_cut": [
+          2482,
+          2495,
+          2502
+        ]
+      },
+      "example": {
+        "frame": 2499,
+        "take_frame": 42,
+        "kinds": [
+          "hold_jump"
+        ],
+        "hold": 4,
+        "change": 29.93539,
+        "before": {
+          "source": "drawing",
+          "png": "inputs/keys/v004/S58-44.png"
+        },
+        "after": {
+          "source": "drawing",
+          "png": "inputs/keys/v005/S58-43.png"
+        }
+      }
+    },
+    "S70": {
+      "take": "v001",
+      "span": [
+        3092,
+        3168
+      ],
+      "exposure": {
+        "unique": 76,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "source_exposure": {
+        "unique": 76,
+        "repeats": 0,
+        "longest_hold": 1
+      },
+      "review_frames": [
+        3096,
+        3111,
+        3125,
+        3146,
+        3163
+      ],
+      "planned_cuts": [],
+      "risks": {},
+      "example": {
+        "frame": 3125,
+        "take_frame": 33,
+        "change": 0.80835
+      }
+    }
+  }
+}

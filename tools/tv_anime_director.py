@@ -182,7 +182,10 @@ def retake(root, board, sid, parent, change, keep, run=False):
                    f"已有后续版本 {v}，先审查最新成片，不能跳过待审样片")
     movie, media, record, review, use = source(root, sid, parent)
     verdict = review["verdict"]
-    tv.require(verdict in ("repair", "pass"), "先实看实听并填写父版审片表")
+    tv.require(verdict in ("repair", "pass") or (tv.natural(root) and verdict == "rough"),
+               "先实看实听并填写父版审片表")
+    if tv.natural(root) and verdict != "pass":
+        tv.direction().return_stage(review)
     tv.require(use in (record["shot"]["use"], shots[sid]["use"]), "父版审片区间与原输入或当前剪辑均不符")
     tv.review(movie.parent / "review.json", media, tv.TAKE_CHECKS, use=use, verdict=verdict)
     new = tv.prepare(root, board, shots[sid])
@@ -196,7 +199,7 @@ def retake(root, board, sid, parent, change, keep, run=False):
             tv.require(render_fields(tv.READ(path), root) != fields, f"与 {v} 生成输入相同，请先复看已有版本")
     plan = dict(id=sid, parent=parent, parent_sha256=media["sha256"],
                 parent_input=tv.signature(record), parent_review=review,
-                purpose="repair" if verdict == "repair" else "alternative",
+                purpose="alternative" if verdict == "pass" else "repair",
                 change=change, keep=keep, changed=changed, input_hash=tv.signature(new))
     if not run:
         return dict(preview=True, plan=plan)
@@ -216,6 +219,9 @@ def retake(root, board, sid, parent, change, keep, run=False):
 
 
 def next_steps(root, board):
+    natural = tv.natural(root)
+    if natural:
+        tv.direction().staging.validate(board)
     shots = tv.check(board)
     if "cut_plan" in board:
         shots = {s["id"]: s for s in tv.cut_shots(board)}
@@ -248,10 +254,13 @@ def next_steps(root, board):
         else:
             try:
                 media, review = tv.READ(d / "media.json"), tv.READ(d / "review.json")
-                if review["verdict"] == "repair":
+                if review["verdict"] == "repair" or (natural and review["verdict"] == "rough"):
                     tv.require(tv.digest(d / "take.mp4") == media["sha256"], "审片媒体变化")
-                    tv.review(d / "review.json", media, tv.TAKE_CHECKS, use=shot["use"], verdict="repair")
-                    row.update(next="retake", reason=review["repair"])
+                    tv.review(d / "review.json", media, tv.TAKE_CHECKS, use=shot["use"], verdict=review["verdict"])
+                    stage = tv.direction().return_stage(review) if natural else "retake"
+                    row.update(next=stage, reason=review["repair"])
+                    if review["verdict"] == "rough":
+                        row["rough_only"] = True
                 elif review["verdict"] == "pass":
                     tv.selection(root, board, shot, latest)
                     row.update(next="select")
@@ -260,11 +269,26 @@ def next_steps(root, board):
             except (ValueError, OSError, KeyError) as exc:
                 row.update(next="recheck", reason=str(exc))
     pilot = board["pilot"]
-    if pilot in shots and not next(r for r in rows if r["id"] == pilot).get("selected"):
+    if natural:
+        completed = {r["id"] for r in rows if r.get("selected")}
+        for sid in tv.direction().outside_pilots(board, list(shots.values())):
+            try:
+                tv.selected(root, board, next(s for s in board["shots"] if s["id"] == sid))
+                completed.add(sid)
+            except (ValueError, OSError, KeyError, subprocess.CalledProcessError):
+                pass  # Waiting rows below name the missing representative.
+        for row in rows:
+            for rep in tv.direction().staging.dependencies(board, row["id"]):
+                if rep not in completed and row["next"] in ("shoot", "select", "retake"):
+                    row.update(next="wait_pilot", pilot=rep)
+                    break
+    elif pilot in shots and not next(r for r in rows if r["id"] == pilot).get("selected"):
         for row in rows:
             if row["id"] != pilot and row["next"] in ("shoot", "retake"):
                 row.update(next="wait_pilot", pilot=pilot)
     result = dict(shots=rows, ready_to_cut=False)
+    if natural:
+        result["pilots"] = tv.direction().staging.pilots(board)
     if all("selected" in r for r in rows):
         try:
             tv.edl(root, board)

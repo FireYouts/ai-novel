@@ -24,6 +24,7 @@ class SuppliedTest(unittest.TestCase):
         # Exercise existing V3.13 snapshots independently of the new script option.
         flow = tv.READ(tv.tasks.SCENE_ROOT / tv.SCENE / "workflow.json")
         flow["production"].pop("ai_storyboard", None)
+        flow.pop("natural_direction", None)
         flow["production"]["entry"] = ["board", "keys"]
         flow["steps"] = [s for s in flow["steps"] if s["id"] != "storyboard"]
         flow["steps"][1]["dependencies"] = ["intake"]

@@ -38,6 +38,14 @@ class V3Tests(unittest.TestCase):
             tv.sample(root, v2=True)
             board = tv.READ(root / "drafts/board.json")
             self.assertEqual(board["canvas"], [1344, 768])
+            if tv.natural(root):
+                with self.assertRaisesRegex(ValueError, "direction"):
+                    tv.prepare(root, board, dict(board["shots"][0], keys_ok=True, key_review="fixture"))
+                for shot in board["shots"]:
+                    shot.update(direction=dict(intensity="B", focus="fixture", camera_reason="fixture",
+                                               route="FL2VA", route_reason="fixture", risk="simple",
+                                               pilot=board["pilot"]),
+                                blocking=dict(approved=True, silhouette="fixture", camera_match="fixture"))
             for shot in tv.check(board).values():
                 self.assertEqual(shot["engine"], tv.h3.profile())
                 self.assertFalse(shot["keys_ok"])

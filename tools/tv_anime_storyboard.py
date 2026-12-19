@@ -11,9 +11,11 @@ import re
 
 if __package__:
     from . import tv_anime as tv
+    from . import tv_anime_staging as staging
     from .vendor.tv_storyboard.drama_skills import creator_markdown_check as drama
 else:
     import tv_anime as tv
+    import tv_anime_staging as staging
     from vendor.tv_storyboard.drama_skills import creator_markdown_check as drama
 
 EPISODE = "drafts/剧集/EP001"
@@ -181,7 +183,7 @@ def _critic(texts, report):
     return "\n".join(line.rstrip() for line in prompt.splitlines()) + "\n"
 
 
-def draft(report):
+def draft(report, *, natural=False):
     """A partial camera board. The director supplies actual shot language, look and cue times."""
     rows = []
     for s in report["shots"]:
@@ -189,7 +191,10 @@ def draft(report):
         row = {k: s[k] for k in ("id", "storyboard_id", "purpose", "layout", "camera", "action", "assets")}
         row.update(start=s["entry"], end=s["exit"], use=[0, frames], lines=[], keys_ok=False,
                    soundscape=s["sound"], refs={"layout": {"use": s["layout"]}, "action": {"use": s["action"]}})
-        if frames <= 362:
+        if natural:
+            # Keep the cut. Source duration and input slots depend on the chosen route.
+            row["direction"] = staging.pending()
+        elif frames <= 362:
             row.update(frames=next(n for n in range(56, 363, 17) if n >= frames),
                        engine=dict(mode="FL2VA", sampler="standard", steps=20),
                        first=f"inputs/{s['id']}/00.png")
@@ -208,7 +213,7 @@ def export(root, report):
     for name, text in texts.items():
         (folder / name).write_text(text, encoding="utf-8")
     (folder / "评审提示.txt").write_text(prompt, encoding="utf-8")
-    tv.WRITE(folder / "board.draft.json", draft(report))
+    tv.WRITE(folder / "board.draft.json", draft(report, natural=tv.natural(root)))
     tv.WRITE(folder / "plan.json", report)
     return dict(plan=(folder / "plan.json").relative_to(root).as_posix(),
                 page=(folder / "分镜.md").relative_to(root).as_posix(), warnings=report["warnings"],
@@ -227,7 +232,7 @@ def registered(root, step, report):
         key = "board" if doc == "分镜.md" else doc
         tv.require(tv.signature(text) == report["sources"][key]["signature"], f"导出版本不一致：{doc}")
     tv.require(_read(root, folder/"评审提示.txt") == _critic(copies, report)
-               and tv.READ(tv.asset(root, folder/"board.draft.json")) == draft(report),
+               and tv.READ(tv.asset(root, folder/"board.draft.json")) == draft(report, natural=tv.natural(root)),
                "本版评审提示或工作板草案已变，请用新版本复核")
     review = _read(root, folder/"审查.md")
     decisions = re.findall(r"(?m)^- 结论：[ \t]*(.*)$", review)

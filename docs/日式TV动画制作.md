@@ -1,4 +1,6 @@
-# 日式 AI 动画制作 V3.14 · 现代日系 TV 动画赛璐璐
+# 日式 AI 动画制作 V3.15 · 现代日系 TV 动画赛璐璐
+
+V3.15 新任务先读[自然演出与动作连续性](日式TV动画自然演出.md)，执行逐镜选型、分类试拍、姿势与实投时点绑定、原速复审和试剪隔离。预演与摄影可用[定长骨架和分层工具](日式TV动画预演与分层.md)。旧任务按绑定快照执行。
 
 可以说「这是小说和漫剧剧本，用日式 TV 动画流程做分镜，一直做到成片」「按这份分镜和选好的素材继续做动画」「继续上次 jp-tv-anime，S02 票夹消失得太早，只重做这一镜」。明确调用用 `$jp-tv-anime`。本场景有自己的[清单](../scenarios/jp-tv-anime/workflow.json)、[制片技能](../.agents/skills/jp-tv-anime/SKILL.md)和工程。
 
@@ -94,7 +96,7 @@ V1 快照仍取[双镜历史板](../.agents/skills/jp-tv-anime/assets/station.js
 
 ## V3 按镜选择制作方法
 
-详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.14 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。新片按 `intake → storyboard → assets` 依次接稿、落实分镜和验收实图。将分镜转录到 `drafts/board.json` 后，依次完成 `acting`、`animatic` 和 `keys`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
+详见[动态分镜、三维预演和直接渲染](日式TV动画混合制片.md)。V3.15 保持任务主版本 3 和分镜格式 `tv-cel/2`，旧任务沿用原快照，无需补登记新增步骤。`sample` 仍是四镜练习。新片按 `intake → storyboard → assets` 依次接稿、落实分镜和验收实图。将分镜转录到 `drafts/board.json` 后，依次完成 `acting`、`animatic` 和 `keys`。人物戏先读[配音、视线与转面作画](日式TV动画人物表演.md)，只有角色声样时先选段并听写核对，用原声续读试配，按实听确定停顿和口型，用 `py -3 tools/tv_anime_acting.py $id` 核对适用的表演段落。无表演的镜头可注明不适用。之后在根目录执行 `py -3 tools/tv_anime_animatic.py $id`。复看动态分镜，再送试拍。
 
 下面关于正文英文、采样、步数和图像引导的要求仅适用于 H3。`External` 镜从源文件读取整段画面，直接执行 prepare、shoot、复核和 select，无需加载 H3。
 
@@ -113,7 +115,7 @@ py -3 tools/tv_anime.py inspect $id S01 v001 --focus 35 51
 
 - 每项 checks 写观察内容。单镜覆盖造型、线影、表演、接触、空间、对白与环境声音。没有接触或对白也要说清依据。整片复查接点、色彩、节奏、对白、混音、静音和单听。
 - evidence 是数组，每条记录 `frame`（从 0 起的实看帧号）、`seen` 和 `heard`，聚焦动作、声音与跨镜风险。实看实听并记录实际覆盖范围后才将 watched、listened 设为 true。verdict 取 pass 或 repair。修订写 repair 和 revisions 下的前后对照。保留原始 sha256。
-- `select` 核准这次取用的版本，其余镜只有在试拍通过后才可采样。只改剪辑范围可调整 use 与 edit_frames，复核后同步该版 review.json 的 use 再重选，无需重跑推理。选段变化时重看新边界。上游设定、源图、生成文字或种子变化将使相应选用失效。换图另存文件，改板前在 revisions 留副本。续做时读任务快照和这些版本文件。
+- `select` 核准这次取用的版本，其余镜只有在适用的试拍通过后才可采样。V3.15 逐类检查代表镜。只改剪辑范围可调整 use 与 edit_frames，复核后同步该版 review.json 的 use 再重选，无需重跑推理。选段变化时重看新边界。上游设定、源图、生成文字或种子变化将使相应选用失效。换图另存文件，改板前在 revisions 留副本。续做时读任务快照和这些版本文件。
 
 ```powershell
 py -3 tools/tv_anime.py select $id S01 v001

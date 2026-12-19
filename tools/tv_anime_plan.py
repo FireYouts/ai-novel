@@ -285,6 +285,8 @@ def inspect(root, through, *, data=None, board=None, shot=None, _checked=None):
         check_text_output(root, "script", steps["script"], data, out)
     if board is None:
         board = tv.READ(tv.asset(root, BOARD))
+    if tv.natural(root):
+        tv.direction().staging.validate(board)
     tv.check(board)
     if entry in ("board", "keys"):
         # An existing layout can already contain the camera instructions.

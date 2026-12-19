@@ -64,7 +64,13 @@ def audit(root, board, plan):
     frames = board["edit_frames"]
     tv.require(type(frames) is int and frames > 0, "成片帧数须为正整数")
     tv.require(isinstance(plan, dict), "表演计划需要 JSON 对象")
-    result = dict(fps=tv.FPS, frames=frames, board_hash=tv.signature(board),
+    basis = board
+    if tv.natural(root):
+        # Signing off paint or swapping the final mix does not move an acting cue.
+        fields = ("id", "use", "start", "action", "end", "camera", "layout", "direction", "lines")
+        basis = dict(shots=[{k: s.get(k) for k in fields} for s in shots],
+                     dub=board.get("dub", []), edit_frames=frames)
+    result = dict(fps=tv.FPS, frames=frames, board_hash=tv.signature(basis),
                   acting_hash=tv.signature(plan),
                   method="range 和 edit 为成片帧，source 为对应镜头选片前的帧。所有区间左闭右开。"
                          "峰值取各声道最大值，RMS 按全部声道和区间内所有样本计算。")

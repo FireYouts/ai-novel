@@ -190,12 +190,22 @@ def validate_work_binding(path, task):
 
 
 def validate_animation_step(path, task, step):
-    if task.get("scene_id") == "jp-tv-anime" and step in ("story", "script", "storyboard", "board", "assets"):
+    if task.get("scene_id") != "jp-tv-anime" or "intake" not in task.get("steps", {}):
+        return
+    if step in ("story", "script", "storyboard", "board", "assets"):
         if __package__:
             from . import tv_anime_plan
         else:
             import tv_anime_plan
         tv_anime_plan.check_registration(path, task, step)
+    # Legacy tasks may not name a manifest. Never upgrade them via the scene fallback.
+    snapshot = local_path(path, path / "workflow.snapshot.json")
+    if snapshot.is_file() and "natural_direction" in read_json(snapshot):
+        if __package__:
+            from . import tv_anime_natural
+        else:
+            import tv_anime_natural
+        tv_anime_natural.register(path, task, step)
 
 
 def validate_outputs(path, task):

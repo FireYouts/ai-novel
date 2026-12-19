@@ -1,0 +1,151 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "snapshot": "日式 AI 动画 V3.14 · 漫剧剧本或作者分镜 → 三视图与关键素材 → 动画制作",
+  "archive": "revisions/cut/source/board.json",
+  "cut": "drafts/board.json",
+  "board_differences": [
+    "cut_plan",
+    "mix"
+  ],
+  "scope": "只读核对原快照、登记、选片和剪辑媒体。审片结论取自旧记录，未重新评片或签发交付。",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "brief.md",
+      "entry": "script",
+      "sources": {
+        "novel": {
+          "file": "inputs/钓一条就走_小说优化版.md",
+          "signature": "dcc6a8dca198aa0b68cf0a844f6e2e3aceb610695866bf9bbe2d1082059e843b"
+        },
+        "script": {
+          "file": "inputs/钓一条就走_漫剧剧本.md",
+          "signature": "40bc4cd47fb07ebd97c4e436c7fc75b7c545e928dabff1d21acc173fbeb0d3f1"
+        }
+      }
+    },
+    "storyboard": {
+      "status": "completed",
+      "output": "revisions/plan/v004/plan.json",
+      "shots": 82,
+      "frames": 3840,
+      "speech": 27,
+      "warnings": [
+        "非原生场次格式，已查可识别的画外标记和台词原词，逐段复核转录完整性。"
+      ]
+    },
+    "assets": {
+      "status": "completed",
+      "output": "revisions/plan/v006/plan.json",
+      "selected": 28,
+      "files": 18
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/acting.json",
+      "archive": {
+        "status": "current",
+        "cues": {
+          "speech": 27,
+          "gaze": 123,
+          "turn": 38
+        },
+        "note": "仅核对数据，表演与口型另行看听。"
+      },
+      "cut": {
+        "status": "stale",
+        "changed": [
+          "board_hash"
+        ],
+        "note": "重新核对干声、停顿和动作后更新记录。"
+      }
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v003/animatic.mp4",
+      "archive": {
+        "state": "matched",
+        "version": "v003",
+        "review": "revisions/animatic/v003/review.md"
+      },
+      "cut": {
+        "state": "matched",
+        "version": "v003",
+        "review": "revisions/animatic/v003/review.md"
+      }
+    },
+    "keys": {
+      "status": "completed",
+      "output": "results/原画审阅.html",
+      "board": "revisions/cut/source/board.json",
+      "shots": 82,
+      "slots": 243,
+      "distinct": 235,
+      "outside_cut": []
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/S50/preview/v003/S50.mp4",
+      "board": "revisions/cut/source/board.json",
+      "shot": "S50",
+      "version": "v003"
+    },
+    "takes": {
+      "status": "completed",
+      "output": "results/逐镜审阅.html",
+      "board": "drafts/board.json",
+      "selected": 74,
+      "first": "S01",
+      "last": "S74",
+      "outside": [
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S82"
+      ],
+      "failed": [
+        "S75"
+      ],
+      "without_take": [
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S82"
+      ]
+    },
+    "cut": {
+      "status": "completed",
+      "output": "exports/v002/film.mp4",
+      "board": "drafts/board.json",
+      "edit_matches": true,
+      "media": {
+        "frames": 3375,
+        "fps": 24,
+        "canvas": [
+          1920,
+          810
+        ],
+        "audio_hz": 48000,
+        "channels": 2,
+        "sha256": "b8cf71f9ac5e0b7591bc27e29f430a2aeded72a6b8970a734b305a3ec22285f3"
+      },
+      "archived_verdict": "pass"
+    },
+    "finish": {
+      "status": "pending",
+      "in_edit": false
+    },
+    "delivery": {
+      "status": "pending",
+      "receipt": false
+    }
+  }
+}

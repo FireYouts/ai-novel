@@ -11,6 +11,7 @@ from unittest.mock import patch
 
 from PIL import Image
 from tools import tv_anime as tv, tv_anime_plan as plan, tv_anime_director as director
+from tools import tv_anime_staging as staging
 
 
 FIXTURE = tv.tasks.TASK_ROOT / tv.SCENE / "t-20261218-120956-7204097c"
@@ -101,6 +102,11 @@ class StoryboardTest(unittest.TestCase):
         self.assertEqual(tv.READ(self.root / plan.BOARD), board)
 
     def test_through_pilot_preparation(self):
+        # Replay the V3.14 snapshot and its original FL2VA draft unchanged.
+        snapshot = self.root / tv.READ(self.root / "task.json")["workflow_manifest"]
+        flow = tv.READ(snapshot)
+        flow.pop("natural_direction", None)
+        tv.WRITE(snapshot, flow)
         self.begin()
         self.assertEqual(self.next(), "storyboard")
         exported = plan.sheet(self.root, "storyboard")["plan"]
@@ -138,6 +144,7 @@ class StoryboardTest(unittest.TestCase):
         self.register("assets", art.as_posix())
         self.assertEqual(self.next(), "acting")
         board = tv.READ(folder / "board.draft.json")
+        self.assertEqual(board, tv.READ(reference / "board.draft.json"))
         self.assertTrue(all(not s["keys_ok"] for s in board["shots"]))
         board.update(pilot="S03", look=plan.example()["board"]["look"],
                      dub=[dict(speaker="旅客", text="等一下！", frames=[8, 24])])
@@ -173,6 +180,43 @@ class StoryboardTest(unittest.TestCase):
             tv.prepare(self.root, board, board["shots"][2])
         with self.assertRaises(ValueError):
             tv.tasks.validate_outputs(self.root, tv.READ(self.root / "task.json"))
+
+    def test_natural_transfer_preserves_script_and_requires_deliberate_routes(self):
+        self.begin()
+        exported = plan.sheet(self.root, "storyboard")["plan"]
+        folder = (self.root / exported).parent
+        reference = FIXTURE / "results/站台交接"
+        for name in ("critic.json", "审查.md"):
+            shutil.copyfile(reference / name, folder / name)
+        self.register("storyboard", exported)
+        report = tv.READ(self.root / exported)
+        self.assertEqual(report, tv.READ(reference / "plan.json"))
+        board = tv.READ(folder / "board.draft.json")
+        board.update(pilot="S03", look=plan.example()["board"]["look"],
+                     dub=[dict(speaker="旅客", text="等一下！", frames=[8, 24])])
+        with self.assertRaisesRegex(ValueError, "direction"):
+            staging.validate(board)
+        for i, shot in enumerate(board["shots"]):
+            self.assertEqual(shot["direction"], staging.pending())
+            self.assertFalse({"engine", "frames", "first", "source"} & shot.keys())
+            hands = i >= 2
+            direction = dict(intensity="A" if i == 1 else "B", focus=shot["action"],
+                             camera_reason="固定看清握点" if hands else "保持视线方向",
+                             route="External" if hands else "FL2VA",
+                             route_reason="手和票夹必须同步" if hands else "单人小幅转面",
+                             risk="interaction" if hands else "simple", pilot="S03")
+            row = staging.choose_route(shot, direction)
+            row["description"] = "Japanese 2D cel-shaded test shot."
+            if not hands:
+                row["seed"] = i
+            board["shots"][i] = row
+        staging.validate(board)
+        tv.check(board)
+        self.assertEqual([s["frames"] for s in board["shots"]], [73, 56, 47, 53])
+        plan.storyboard.check_board(board, plan.timing.check_board(board), report)
+        board["shots"][2]["camera"] = "绕手一周"
+        with self.assertRaisesRegex(ValueError, "机位"):
+            plan.storyboard.check_board(board, plan.timing.check_board(board), report)
 
     def test_sheet_requires_review_and_preserves_originals(self):
         self.begin()

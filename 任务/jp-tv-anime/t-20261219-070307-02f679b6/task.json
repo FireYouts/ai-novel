@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "t-20261219-070307-02f679b6",
+  "title": "日式 TV 动画 V3.15 · 自然演出、分类试拍与逐步验收",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-19T07:03:07+00:00",
+  "updated_at": "2026-12-19T07:20:34+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "design": {
+      "status": "completed",
+      "output": "brief.md",
+      "updated_at": "2026-12-19T07:03:40+00:00"
+    },
+    "pilot": {
+      "status": "completed",
+      "output": "results/剧本对照.md",
+      "updated_at": "2026-12-19T07:03:40+00:00"
+    },
+    "build": {
+      "status": "completed",
+      "updated_at": "2026-12-19T07:19:26+00:00",
+      "output": "brief.md"
+    },
+    "verify": {
+      "status": "completed",
+      "updated_at": "2026-12-19T07:20:34+00:00",
+      "output": "results/逐步验收.md"
+    }
+  }
+}

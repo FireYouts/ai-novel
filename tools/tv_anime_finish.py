@@ -483,7 +483,7 @@ def compose(root, board, version):
     tv.WRITE(out/"composite.json", meta)
     tv.WRITE(out/"edit.json", dict(edit, finish=proof))
     tv.WRITE(out/"media.json", media)
-    tv.WRITE(out/"review.json", tv.review_form(media, tv.FILM_CHECKS+" "+CHECKS))
+    tv.WRITE(out/"review.json", tv.film_form(root, board, media, tv.FILM_CHECKS+" "+CHECKS, out.name))
     return out
 
 

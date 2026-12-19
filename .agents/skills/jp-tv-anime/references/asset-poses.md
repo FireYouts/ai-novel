@@ -1,6 +1,6 @@
 # 给动画镜头做设定图和关键姿势
 
-跟随[日式动画制片技能](../SKILL.md)。V3.14 在同一任务里按作者分镜或[已审 AI 分镜](ai-storyboard.md)制作角色、场景和关键道具，选入 `drafts/production.json` 的 `assets`。逐镜动作原画在配音、预演后制作。旧片按绑定快照安排顺序。
+跟随[日式动画制片技能](../SKILL.md)。V3.15 在同一任务里按作者分镜或[已审 AI 分镜](ai-storyboard.md)制作角色、场景和关键道具，选入 `drafts/production.json` 的 `assets`。逐镜动作原画在配音、预演后制作。旧片按绑定快照安排顺序。
 
 ## 第 0 步　接收原稿
 

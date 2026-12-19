@@ -1,0 +1,46 @@
+{
+  "task": "t-20261218-125013-dbf32f11",
+  "version": "v002",
+  "plan_action": "达妮卡右手攥索猛提，巨锚破水横起。薇斯纳右掌反压，风从刃底灌入，刃面托住两双鞋底，膝盖一同压低。",
+  "plan_camera": "贴浪平移，跟冰蓝刃口上抬到两人膝下。",
+  "source_inputs": {
+    "0": "inputs/keys/v003/S40-00d.png",
+    "40": "inputs/keys/v003/S40-40c.png"
+  },
+  "flagged_phrases": {
+    "inputs/keys/v003/S40-40.png": [
+      "much wider camera",
+      "deep crouch"
+    ]
+  },
+  "missing_under_proposed_timing": [
+    30,
+    35,
+    48
+  ],
+  "evidence_gaps": {
+    "take": "原速合看 需要 JSON 对象",
+    "cut": "原速合看 需要 JSON 对象"
+  },
+  "test_only": {
+    "pose_signature": "87a8b9c3038b0f6054532dd7a30810c4c6572569e1e23d62c5387f6b52ec5fb9",
+    "frames": 52,
+    "geometry_issues": [],
+    "actors": {
+      "front": {
+        "contact": 30,
+        "lowest_hip": 35,
+        "recovered_by_F48_px": 11,
+        "center": "hip_proxy"
+      },
+      "rear": {
+        "contact": 35,
+        "lowest_hip": 40,
+        "recovered_by_F48_px": 6,
+        "center": "hip_proxy"
+      }
+    },
+    "preview_sha256": "bd9f7e42bc974b400a0cbd254fa6862ce3e13c83368a38ecdac09be552a0f2bd"
+  },
+  "limit": "对照示例只计算等长腿段、相对支撑和髋高度。没有把示例或旧版视为新片审片通过。"
+}
