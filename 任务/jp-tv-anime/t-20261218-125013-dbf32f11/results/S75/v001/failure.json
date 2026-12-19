@@ -1,0 +1,4 @@
+{
+  "type": "RuntimeError",
+  "reason": "H3 worker exited 4294967295: WARNING:root:WARNING: You need pytorch with cu130 or higher to use optimized CUDA operations.\nWARNING WARNING WARNING\nIf you are on nvidia 20 series and above it is required that you update your pytorch to cu130 or higher.\n\n\n  0%|          | 0/20 [00:00<?, ?it/s]\n  5%|▌         | 1/20 [00:27<08:44, 27.59s/it]\n 10%|█         | 2/20 [00:46<06:42, 22.34s/it]\n 15%|█▌        | 3/20 [01:05<05:53, 20.82s/it]\n 20%|██        | 4/20 [01:23<05:19, 19.95s/it]\n 25%|██▌       | 5/20 [01:42<04:51, 19.44s/it]\n 30%|███       | 6/20 [02:01<04:28, 19.16s/it]\n 35%|███▌      | 7/20 [02:19<04:07, 19.06s/it]"
+}

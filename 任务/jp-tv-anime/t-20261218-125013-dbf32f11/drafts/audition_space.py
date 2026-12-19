@@ -4,7 +4,7 @@ from scipy.signal import butter,sosfilt
 
 SR=48000
 SPF=2000
-def field():
+def field(*, sync=None):
     rng=np.random.default_rng(10721)
     track=np.zeros((3840*SPF,2),np.float32)
     cues=[]
@@ -45,10 +45,16 @@ def field():
         ph=2*np.pi*hz*t*(1+.5*bend*t/duration)
         env=(1-np.exp(-t*1200))*np.exp(-6*t/duration)
         x=(np.sin(ph)+.33*np.sin(ph*over)+.13*np.sin(ph*3.8))*env
-        add(f,amp*x,pan);cues.append([f,kind])
+        x=amp*x
+        if sync is not None:
+            f,x=sync(f,kind,x)
+        add(f,x,pan);cues.append([f,kind])
     def brush(f,dur,lo,hi,amp,pan=.0,kind='拂动'):
         n=int(SR*dur)
-        add(f,noise(n,lo,hi)*np.sin(np.linspace(0,np.pi,n))**1.6*amp,pan)
+        x=noise(n,lo,hi)*np.sin(np.linspace(0,np.pi,n))**1.6*amp
+        if sync is not None:
+            f,x=sync(f,kind,x)
+        add(f,x,pan)
         cues.append([f,kind])
     # 同一纸声与三次短风。片尾纸声戛止在半揭。
     u=np.linspace(0,1,round(SR*.42))

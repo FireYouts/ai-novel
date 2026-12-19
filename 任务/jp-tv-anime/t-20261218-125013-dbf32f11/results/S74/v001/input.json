@@ -1,0 +1,117 @@
+{
+  "style": "现代日系 TV 动画赛璐璐",
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "canvas": [
+    1344,
+    768
+  ],
+  "shot": {
+    "id": "S74",
+    "storyboard_id": "SHOT-EP001-074",
+    "purpose": "照着清早的构图做一次相反的事。",
+    "layout": "侧前低机位，椅背与弯膝同高，65mm。",
+    "camera": "画面钉在左椅原来的位置。",
+    "action": "黑手套骤然向画右抽，椅子沿铺石斜滑至达妮卡膝前，薇斯纳还在往下坐。",
+    "assets": [
+      "人物·薇斯纳",
+      "人物·达妮卡",
+      "道具·折椅与小桌",
+      "地点·王宫后花园"
+    ],
+    "start": "桶停在叶墙里，手指还按着，不露任何脸。 → 切至 薇斯纳背对左椅弯膝，达妮卡在右侧落座，右手搭着左椅靠框。",
+    "end": "衣摆下只剩空气，折椅仍张开。 → 切至 薇斯纳还在左边往下落，椅子已经抽空，翼根一绷。",
+    "use": [
+      0,
+      34
+    ],
+    "lines": [],
+    "keys_ok": true,
+    "soundscape": "Repeat the short gust a third time, ending on chair feet scraping stone. No intelligible dialogue or score.",
+    "refs": {
+      "layout": {
+        "use": "侧前低机位，椅背与弯膝同高，65mm。 以达妮卡三视图核对比例和朝向。",
+        "file": "inputs/art/v002/lead-d3.png"
+      },
+      "action": {
+        "file": "inputs/art/v002/prop-break.png",
+        "use": "核对折椅与小桌（椅面与木框位置）。",
+        "files_by_asset": {
+          "道具·折椅与小桌": "inputs/art/v002/prop-break.png"
+        }
+      },
+      "identity": {
+        "file": "inputs/art/v002/lead-v.png",
+        "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+        "files_by_asset": {
+          "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+          "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+        }
+      },
+      "space": {
+        "file": "inputs/art/v002/bg-garden.png",
+        "use": "核对王宫后花园（石池与树篱光色）。",
+        "files_by_asset": {
+          "地点·王宫后花园": "inputs/art/v002/bg-garden.png"
+        }
+      }
+    },
+    "frames": 56,
+    "engine": {
+      "mode": "FL2VA",
+      "sampler": "standard",
+      "steps": 20
+    },
+    "seed": 12180074,
+    "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low oblique insert fixed on the original left chair position. The seated teal-haired woman's right glove abruptly pulls the open chair diagonally right across the paving to her own knees. The blonde is still sitting down into air.",
+    "sound_note": "第三次用晨间抽椅的同一声短风“咻！”，结尾补一记椅脚擦石。",
+    "overlay": "",
+    "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。侧前低机位，椅背与弯膝同高，65mm。画左椅面就在衣摆下方，右侧黑手套从靠框后扣住横杆，薇斯纳膝盖刚弯，达妮卡在后侧坐下，池边石砖纹理清楚。细彩线，硬边平涂，背景柔和，无叠字。",
+    "edit_span": [
+      3341,
+      3375
+    ],
+    "animatic": {
+      "file": "inputs/previz/v002/S74.mp4",
+      "method": "分层动作预演 · 侧前低机位 / FL2VA"
+    },
+    "poses": [
+      {
+        "frame": 0,
+        "pose": "左侧衣摆尚未落座，达妮卡黑腕右手扣住左椅靠框。",
+        "phase": "contact",
+        "contact": "指弯压在椅背上沿，受力点紧邻靠框右柱。"
+      },
+      {
+        "frame": 23,
+        "pose": "空椅已滑到达妮卡膝前，右手收回膝头，薇斯纳仍在下坐。"
+      }
+    ],
+    "first": "inputs/keys/v003/S74-00.png",
+    "guides": [
+      {
+        "frame": 23,
+        "file": "inputs/keys/v003/S74-23b.png"
+      }
+    ],
+    "key_review": "达妮卡从自己的右肩伸出暗纹袖，白褶和黑底红钉腕相连，指尖越过画左椅背上沿，掌心被靠框遮住。第23格左椅原位已净空，黑腕右手和红腕左手都落回膝头。试拍核对抽椅离手的瞬间，别让指尖黏住靠框。"
+  },
+  "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Low oblique insert fixed on the original left chair position. The seated teal-haired woman's right glove abruptly pulls the open chair diagonally right across the paving to her own knees. The blonde is still sitting down into air.\noverall_soundscape: Repeat the short gust a third time, ending on chair feet scraping stone. No intelligible dialogue or score.\nnon_diegetic_music: N/A",
+  "sha256": {
+    "inputs/art/v002/bg-garden.png": "7e4bc2fb5bfaed505e3662b9bd1d6f54af725e47f466b60cd6aa209debb24dd2",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/lead-warm3.png": "cee92194bad8c00059958f246630763763a4335a5162a53bb63f075b97be9aad",
+    "inputs/art/v002/prop-break.png": "43c1cf38d46e9c3a0aa8adb2be45f3128acbcbc6b4a06aac2740863e40efc85d",
+    "inputs/keys/v003/S74-00.png": "72d0b7a5a49505dc0f55da1ca7e112461714bb4257f268d20e634c04f7106c08",
+    "inputs/keys/v003/S74-23b.png": "26beb89d095591ae09f4e6b915b0aa0ae3585aa23af1021c402cd48692b28fa0"
+  }
+}

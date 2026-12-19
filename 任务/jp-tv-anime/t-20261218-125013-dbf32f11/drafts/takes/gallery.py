@@ -437,9 +437,19 @@ index();openHash();window.addEventListener('hashchange',openHash);
 
 
 def build(root=ROOT):
-    payload = json.dumps(collect(root), ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    data = collect(root)
+    template = PAGE
+    manifest = Path(root) / "exports/S01-S74/selection.json"
+    if (Path(root) / "drafts/takes/PAUSE").exists() and manifest.exists():
+        edition = read(manifest)
+        subset = data["shots"][:len(edition["shots"])]
+        if [(s["id"],s["preferred"]) for s in subset] == [(s["id"],s["version"]) for s in edition["shots"]]:
+            data.update(shots=subset, total=edition["frames"])
+            template = template.replace("EP 01　/　逐镜审阅", "EP 01　/　第 1–74 镜")
+            template = template.replace('</header>', '<a href="../exports/S01-S74/钓一条就走.mp4">播放合辑 · 02:20.625</a></header>')
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     page = Path(root) / "results/逐镜审阅.html"
-    page.write_text(PAGE.replace("__DATA__", payload), encoding="utf-8")
+    page.write_text(template.replace("__DATA__", payload), encoding="utf-8")
     return page
 
 
