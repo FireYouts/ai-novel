@@ -20,10 +20,29 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def rounded_mp4_duration(movie, stream, frames, tick):
+    """An MP4 edit list can round the end to milliseconds before rescaling to track ticks."""
+    if Path(movie).suffix.lower() != ".mp4" or tick >= Fraction(1, 1000):
+        return False
+    length = Fraction(len(frames), 24)
+    rounded = Fraction(round(length * 1000), 1000)
+    if (int(stream["duration_ts"]) != round(rounded / tick) or
+            any(int(f.get("duration", 0)) * tick != Fraction(1, 24) for f in frames)):
+        return False
+    # Confirm the unedited track itself contains exactly the expected sample duration.
+    raw = sp.run(["ffprobe", "-v", "error", "-ignore_editlist", "1", "-select_streams", "v:0",
+                  "-show_entries", "stream=time_base,nb_frames,duration_ts", "-of", "json", str(movie)],
+                 capture_output=True, check=True)
+    tracks = json.loads(raw.stdout).get("streams", [])
+    return (not raw.stderr and len(tracks) == 1 and tracks[0].get("time_base") == stream["time_base"]
+            and int(tracks[0].get("nb_frames", 0)) == len(frames)
+            and int(tracks[0].get("duration_ts", 0)) * tick == length)
+
+
 def probe(movie):
     """Validate the presentation timeline, allowing for container clock rounding."""
     entries = ("stream=time_base,nb_frames,duration_ts:"
-               "frame=best_effort_timestamp,width,height,pix_fmt,color_range,color_space")
+               "frame=best_effort_timestamp,duration,width,height,pix_fmt,color_range,color_space")
     result = sp.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_frames",
                      "-show_entries", entries, "-of", "json", str(movie)],
                     capture_output=True, check=True)
@@ -40,7 +59,7 @@ def probe(movie):
         raise ValueError("时间基或总帧数不符")
     if "duration_ts" in stream:
         error = abs(int(stream["duration_ts"])*tick - Fraction(count, 24))
-        if error > min(tick, Fraction(1, 48)):
+        if error > min(tick, Fraction(1, 48)) and not rounded_mp4_duration(movie, stream, frames, tick):
             raise ValueError("视频轨时长与总帧数不符")
     keys = ("width", "height", "pix_fmt", "color_range", "color_space")
     if len({tuple(f.get(k) for k in keys) for f in frames}) != 1:

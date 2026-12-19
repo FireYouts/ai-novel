@@ -21,6 +21,31 @@ def pattern():
 
 
 class DetectionTest(unittest.TestCase):
+    def test_mp4_edit_list_clock_requires_exact_samples_and_track(self):
+        frames = [dict(width=64, height=64, duration=512, best_effort_timestamp=512*i)
+                  for i in range(56)]
+        track = dict(time_base="1/12288", nb_frames="56", duration_ts=28672)
+
+        def probe(ticks=28668, raw=track):
+            normal = dict(frames=frames, streams=[dict(track, duration_ts=ticks)])
+            replies = [sp.CompletedProcess([], 0, stdout=json.dumps(r).encode(), stderr=b"")
+                       for r in (normal, dict(streams=[raw]))]
+            with patch.object(sp, "run", side_effect=replies):
+                return scan.probe(Path("sample.mp4"))
+
+        self.assertEqual(probe(), (56, 64, 64))
+        with self.assertRaises(ValueError):
+            probe(ticks=28667)
+        with self.assertRaises(ValueError):
+            probe(raw=dict(track, duration_ts=28668))
+        frames[-1]["duration"] = 508
+        with self.assertRaises(ValueError):
+            probe()
+        frames[-1]["duration"] = 512
+        frames[10]["best_effort_timestamp"] += 512
+        with self.assertRaises(ValueError):
+            probe()
+
     def test_declared_length_and_timeline_must_match(self):
         frames = [dict(width=64, height=64, pix_fmt="yuv444p", best_effort_timestamp=i)
                   for i in range(3)]
