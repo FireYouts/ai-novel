@@ -1,0 +1,477 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "无人机盘旋，红色网格收紧",
+        "shot_size": "远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "环绕",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "莉娜站在中央——被团团包围",
+        "visual": "特写：她的脸，呼吸急促，眼神扫视",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "士兵逼近",
+        "visual": "镜头缓慢推近莉娜，背景士兵模糊逼近",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW014_1.1",
+        "reason": "镜头从无人机俯视环绕切入，插入静止切分，再推近莉娜强化压迫感"
+      },
+      {
+        "rule_id": "BW014_2.2",
+        "reason": "莉娜呼吸急促、眼神扫视体现心理紧张与无畏矛盾"
+      },
+      {
+        "rule_id": "BW014_3.3",
+        "reason": "从中景转特写强化情绪从被动到心理凝固的转变"
+      },
+      {
+        "rule_id": "BW014_4.4",
+        "reason": "士兵逼近时微俯角度配合环境压迫，特写镜头强化失控感"
+      },
+      {
+        "rule_id": "BW014_5.5",
+        "reason": "缓推镜头转为固定静止，符合情绪从加速到凝固的节奏变化"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "执法者站立，背景昏暗街道，镜头静止中景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "执法者",
+        "dialogue": "必须服从。",
+        "dialogue_zh": "必须服从。",
+        "shot_id": 4
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "莉娜后退一步，脚跟停顿，身体僵直，镜头从中景缓慢拉至特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "莉娜",
+        "dialogue": "瑞安！醒醒！你在做什么？",
+        "dialogue_zh": "瑞安！醒醒！你在做什么？",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW014_1.1",
+        "reason": "执法者台词后莉娜动作停顿，镜头从静态中景切入，符合节奏切分要求。"
+      },
+      {
+        "rule_id": "BW014_2.2",
+        "reason": "莉娜喊话时眼神扫视、面部紧绷，强化情绪转折的生理反应。"
+      },
+      {
+        "rule_id": "BW014_3.3",
+        "reason": "从中景转特写，突出心理状态变化与情绪落差。"
+      },
+      {
+        "rule_id": "BW014_5.5",
+        "reason": "镜头由固定转拉，配合动作爆发前的停顿，符合运镜节奏变化。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 5
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "核心系统",
+        "visual": "瑞安站在数据流中。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "核心系统",
+        "visual": "她的声音传来——信号扭曲。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "推至面部",
+        "character": "瑞安",
+        "dialogue": "她的声音传来——信号扭曲。",
+        "dialogue_zh": "她的声音传来——信号扭曲。",
+        "shot_id": 7
+      },
+      {
+        "scene": "核心系统",
+        "visual": "特写：他的眼睛——毫无反应。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW014_1.1",
+        "reason": "镜头从静态全景切入，插入中景推近动作切分，再以特写静止收束，符合情绪转折与压迫节奏。"
+      },
+      {
+        "rule_id": "BW014_2.2",
+        "reason": "信号扭曲对白配合面部无反应，暗示心理压迫与生理停滞。"
+      },
+      {
+        "rule_id": "BW014_3.3",
+        "reason": "全景→中景→特写景别递进，强化从环境到心理状态的转变。"
+      },
+      {
+        "rule_id": "BW014_4.4",
+        "reason": "特写镜头正面固定，配合无反应眼神，体现被动控制与心理凝固。"
+      },
+      {
+        "rule_id": "BW014_5.5",
+        "reason": "推镜动作从全景到中景再到特写，符合运镜节奏变化，强化情绪转折。"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 8
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "莉娜正面迎敌，直面执法者。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "看来我只能靠自己了。喂！看着我！",
+        "dialogue_zh": "看来我只能靠自己了。喂！看着我！",
+        "shot_id": 9
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "执法者逼近，莉娜奋力反击，一拳打倒身前人。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "莉娜踢倒左侧执法者，抓住右侧人撞墙。",
+        "shot_size": "全景→中景",
+        "camera_angle": "微俯",
+        "camera_movement": "摇",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "一名士兵抓住她肩膀，粗暴将她按倒。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW014_1.1",
+        "reason": "镜头从静态中景切入，插入动作切分（反击），再以压迫性静止收尾（被制服）。"
+      },
+      {
+        "rule_id": "BW014_2.2",
+        "reason": "莉娜眼神扫视、呼吸急促，强化情绪转折中的心理对抗。"
+      },
+      {
+        "rule_id": "BW014_3.3",
+        "reason": "从中景转特写，突出被压制时面部状态，强化心理落差。"
+      },
+      {
+        "rule_id": "BW014_4.4",
+        "reason": "俯拍镜头强化被动压迫感，特写固定镜头凝固情绪。"
+      },
+      {
+        "rule_id": "BW014_5.5",
+        "reason": "反击时推镜+摇镜加速，被制服时转为固定静止，符合节奏变化。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 12
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "莉娜贴地喘息，眼神未灭。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍+主观视角",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW014_2.2",
+        "reason": "呼吸紊乱、眼神寻找体现情绪转折点，强化心理压迫与对抗性"
+      },
+      {
+        "rule_id": "BW014_4.4",
+        "reason": "俯拍+主观视角强化被控状态下的无助感与心理压迫"
+      },
+      {
+        "rule_id": "BW014_5.5",
+        "reason": "固定镜头收束情绪凝固，符合动作爆发后静止压迫的节奏结构"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 13
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安站立于控制台前，平静宣布目标捕获。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯抱臂，大笑，面部肌肉放松但嘴角上扬。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 14,
+    "shot_end": 15
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "莉娜被束缚在玻璃舱内，镜头从全景缓慢平移至中景",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓移",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "莉娜挣扎，镜头静止1秒，突出徒劳无功",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "瑞安！你还在里面——",
+        "dialogue_zh": "瑞安！你还在里面——",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "镜头推至莉娜面部特写，呼吸急促、眼神扫视",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "镜头俯拍莉娜被按倒，固定静止",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW014_1.1",
+        "reason": "镜头从静态环境切入，插入静止切分，再以压迫性静止收束，体现情绪转折与动作停顿"
+      },
+      {
+        "rule_id": "BW014_2.2",
+        "reason": "莉娜呼吸急促、眼神扫视强化心理压迫与情绪转折"
+      },
+      {
+        "rule_id": "BW014_3.3",
+        "reason": "中景转特写强化从主动到被动的心理落差"
+      },
+      {
+        "rule_id": "BW014_4.4",
+        "reason": "俯拍与固定镜头强化被控状态下的心理压迫"
+      },
+      {
+        "rule_id": "BW014_5.5",
+        "reason": "从缓移→固定→推→固定，运镜配合情绪节奏变化"
+      }
+    ],
+    "shot_start": 16,
+    "shot_end": 19
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安走下平台，继续向深处走去。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 20,
+    "shot_end": 20
+  },
+  {
+    "group_id": 9,
+    "shots": [
+      {
+        "scene": "内景·权限层大门",
+        "visual": "执法者出现，拦住去路。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "执法者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "伊莱亚斯注视着，平静，专注。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "让他过去。",
+        "dialogue_zh": "让他过去。",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 21,
+    "shot_end": 22
+  },
+  {
+    "group_id": 10,
+    "shots": [
+      {
+        "scene": "内景·权限层大门",
+        "visual": "执法者让开道路。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "执法者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "特写：伊莱亚斯的眼睛。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "他已经脱离控制了，看看他能进化到什么地步。",
+        "dialogue_zh": "他已经脱离控制了，看看他能进化到什么地步。",
+        "shot_id": 24
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW014_2.2",
+        "reason": "伊莱亚斯眼神特写强化情绪转折与心理状态，符合生理反应视觉化要求。"
+      },
+      {
+        "rule_id": "BW014_3.3",
+        "reason": "从全景转特写，突出角色心理状态变化，符合景别过渡强化心理落差。"
+      },
+      {
+        "rule_id": "BW014_4.4",
+        "reason": "伊莱亚斯特写采用正面视角，配合固定镜头强化压迫感与掌控感。"
+      },
+      {
+        "rule_id": "BW014_5.5",
+        "reason": "伊莱亚斯台词镜头为固定静止，符合情绪凝固收束节奏。"
+      }
+    ],
+    "shot_start": 23,
+    "shot_end": 24
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 街角咖啡馆 - 白天",
+        "visual": "朱利安独自坐在落地窗边，凝视手机。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 街角咖啡馆 - 白天",
+        "visual": "手机屏幕特写：未发送短信‘米洛想你。我想你。你什么时候回来？’",
+        "shot_size": "特写",
+        "camera_angle": "主观视角",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 街角咖啡馆 - 白天",
+        "visual": "朱利安手指颤抖，逐字符删除短信，屏幕变空。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 街角咖啡馆 - 白天",
+        "visual": "朱利安翻转手机屏幕，目光投向窗外。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT015_3.3",
+        "reason": "镜头从中景转特写再转中近景，逐步聚焦情绪核心。"
+      },
+      {
+        "rule_id": "HT015_4.4",
+        "reason": "翻转手机时镜头平视转为微仰，模拟心理与环境分离。"
+      },
+      {
+        "rule_id": "HT015_5.5",
+        "reason": "删除短信时镜头固定，翻转屏幕时缓推至面部，引导注意力。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续（朱利安透过玻璃的 POV）",
+        "visual": "朱利安眼睛僵住，呼吸一窒，镜头从主观视角缓慢拉远至中景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "朱利安",
+        "dialogue": "突然，他的眼睛僵住了。他的呼吸 sharply 卡在喉咙里。",
+        "dialogue_zh": "突然，他的眼睛僵住了。他的呼吸 sharply 卡在喉咙里。",
+        "shot_id": 5
+      },
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续（朱利安透过玻璃的 POV）",
+        "visual": "维克多走出精品店，深色大衣显压迫感；塞琳娜牵着米洛，姿态亲密，镜头从中景切至特写塞琳娜微笑。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多、塞琳娜、米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续（朱利安透过玻璃的 POV）",
+        "visual": "朱利安视角中，维克多与塞琳娜影像重叠于玻璃反射，服饰质感对比强烈：维克多深色大衣 vs 塞琳娜设计师礼服，米洛小手微动。",
+        "shot_size": "近景",
+        "camera_angle": "过肩",
+        "camera_movement": "固定",
+        "character": "朱利安（视角）",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT015_1.1",
+        "reason": "朱利安情绪从低落转为僵住，镜头由中景拉远配合呼吸卡顿动作，体现节奏加速与幅度增大。"
+      },
+      {
+        "rule_id": "HT015_2.2",
+        "reason": "镜像叠加强化阶层对比，塞琳娜与维克多影像与朱利安廉价服饰形成视觉冲突，补充生理反应（呼吸卡顿）。"
+      },
+      {
+        "rule_id": "HT015_3.3",
+        "reason": "情绪转折点通过景别由中景→特写→近景逐步聚焦核心人物与心理张力。"
+      },
+      {
+        "rule_id": "HT015_4.4",
+        "reason": "过肩视角强化朱利安主观代入，同时客观镜像叠加模拟心理与环境分离。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 7
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 街角咖啡馆 - 继续",
+        "visual": "朱利安的瞳孔颤抖。他看着自己在咖啡馆窗户上 faint 的倒影——苍白、疲惫、穿着廉价 scrubs——直接叠加在街对面塞琳娜 gleaming 的形象上。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 街角咖啡馆 - 继续",
+        "visual": "他又拿出手机， desperately 打开信息和通话记录。什么都没有。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 街角咖啡馆 - 继续",
+        "visual": "一滴沉重的、无声的泪从朱利安的下巴滴落，溅在木桌上。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 街角咖啡馆 - 继续",
+        "visual": "他 aggressive 地用袖子背面擦眼睛。他发出一声 quiet、 broken 的嘲笑——嘲笑自己的愚蠢。",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "晃动",
+        "character": "朱利安",
+        "dialogue": "嘲笑自己的愚蠢",
+        "dialogue_zh": "嘲笑自己的愚蠢",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 街角咖啡馆 - 继续",
+        "visual": "他抓起他的廉价外套，几乎撞翻椅子，跑向咖啡馆的后门出口。一次 desperate、最后的逃脱。",
+        "shot_size": "全景",
+        "camera_angle": "倾斜",
+        "camera_movement": "跟拍",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT015_1.1",
+        "reason": "镜头从静态中景转为快速移动镜头，配合身体动作与面部表情变化，体现情绪加速。"
+      },
+      {
+        "rule_id": "HT015_2.2",
+        "reason": "镜像叠加强化心理冲突，加入瞳孔颤抖、呼吸一窒等生理反应及服饰质感对比。"
+      },
+      {
+        "rule_id": "HT015_3.3",
+        "reason": "景别从中景→特写→近景逐步聚焦情绪核心，体现心理崩溃递进。"
+      },
+      {
+        "rule_id": "HT015_4.4",
+        "reason": "镜头倾斜与俯拍强化代入感与空间疏离，模拟角色心理与环境分离。"
+      },
+      {
+        "rule_id": "HT015_5.5",
+        "reason": "运镜从固定→推→晃动→跟拍配合动作节奏，引导观众注意力递进。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 12
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续",
+        "visual": "维克多停下脚步，轻轻抽离手臂，表情 darken，查看劳力士。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "你说你把消息告诉他了。",
+        "dialogue_zh": "你说你把消息告诉他了。",
+        "shot_id": 13
+      },
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续",
+        "visual": "塞琳娜 pause，低头看米洛被蝴蝶分散注意力，抬头凝视维克多，表情同情遗憾。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "我不想毁了你回来的第一天，维克多。我试着告诉过你...",
+        "dialogue_zh": "我不想毁了你回来的第一天，维克多。我试着告诉过你...",
+        "shot_id": 14
+      },
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续",
+        "visual": "维克多眼睛 snap 向她，sharp 和 demanding。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续",
+        "visual": "塞琳娜继续说话，维克多下巴 clenches，脸颊肌肉跳动 visible。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "他拒绝了。他说给米洛当\"保姆\"只是个暂时的安排...他想继续自己的生活。",
+        "dialogue_zh": "他拒绝了。他说给米洛当\"保姆\"只是个暂时的安排...他想继续自己的生活。",
+        "shot_id": 16
+      },
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续",
+        "visual": "维克多眼神冰冷，骄傲 hardening 成愤怒之墙。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "好。如果他想一个人待着...我就让他一个人待着。他很快就会求着回来的。",
+        "dialogue_zh": "好。如果他想一个人待着...我就让他一个人待着。他很快就会求着回来的。",
+        "shot_id": 17
+      },
+      {
+        "scene": "外景. 奢侈品 boutique 街道 - 继续",
+        "visual": "维克多转身 stride 走向黑色 SUV，镜头缓推至背影。",
+        "shot_size": "中景→近景",
+        "camera_angle": "背面",
+        "camera_movement": "缓推",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT015_3.3",
+        "reason": "情绪转折点通过景别由中景转近景聚焦维克多面部与动作，强化心理张力。"
+      },
+      {
+        "rule_id": "HT015_5.5",
+        "reason": "维克多转身时镜头缓推配合动作节奏，引导观众注意力集中于情绪递进。"
+      },
+      {
+        "rule_id": "HT015_4.4",
+        "reason": "维克多转身镜头采用背面视角，模拟心理与环境分离，强化空间张力。"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 18
+  }
+]

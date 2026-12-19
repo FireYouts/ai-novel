@@ -1,0 +1,311 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "轻柔鸟鸣过滤进来，阳光洒在特大床上，丝绸床单沙沙作响。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "米洛蜷缩在朱利安胸口，睡态放松。",
+        "shot_size": "小全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛、朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安惊醒，疲惫地试图坐起，动弹不得。",
+        "shot_size": "中近景",
+        "camera_angle": "俯视",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "什么——我动不了。",
+        "dialogue_zh": "什么——我动不了。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安掀开被子，露出维克多晒黑的肌肉手臂锁住腰间。",
+        "shot_size": "中景",
+        "camera_angle": "过肩",
+        "camera_movement": "固定",
+        "character": "朱利安、维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "维克多腿搭朱利安腿，亲密压迫，大腿蹭敏感部位。",
+        "shot_size": "中景",
+        "camera_angle": "俯视",
+        "camera_movement": "固定",
+        "character": "维克多、朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安脸红，颤抖手指推维克多大腿。",
+        "shot_size": "特写",
+        "camera_angle": "过肩",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "维克多低沉呻吟，眼睛睁开，锐利充满欲望。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "rumbles",
+        "dialogue_zh": "低沉呻吟",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安喘息，背部在屈辱热潮中弓起。",
+        "shot_size": "中景",
+        "camera_angle": "俯视",
+        "camera_movement": "缓推至背部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT009_1.1",
+        "reason": "开场镜头以环境铺垫（鸟鸣、阳光）转为角色反应（朱利安惊醒），节奏由缓转急，镜头推进同步角色动作。"
+      },
+      {
+        "rule_id": "HT009_1.2",
+        "reason": "肢体压迫镜头（手臂锁腰、大腿蹭）配合特写与中景，强化身体接触与心理张力。"
+      },
+      {
+        "rule_id": "HT009_1.3",
+        "reason": "朱利安台词后立即切换反应镜头（喘息、弓背），推进镜头强化情绪递进。"
+      },
+      {
+        "rule_id": "HT009_2.5",
+        "reason": "阳光洒床与环境静谧感建立宁静基调，后续转紧张，光影变化强化情绪。"
+      },
+      {
+        "rule_id": "HT009_2.6",
+        "reason": "明确描述‘大腿蹭’‘手臂锁腰’等动作细节，确保视觉还原。"
+      },
+      {
+        "rule_id": "HT009_2.7",
+        "reason": "台词后立即切换角色反应镜头（喘息、弓背），配合面部与身体语言强化情绪。"
+      },
+      {
+        "rule_id": "HT009_3.9",
+        "reason": "环境铺垫用全景，角色反应用中近景与特写，匹配内容与景别。"
+      },
+      {
+        "rule_id": "HT009_3.10",
+        "reason": "肢体压迫镜头聚焦接触点（手臂、大腿），配合拉近或固定强化张力。"
+      },
+      {
+        "rule_id": "HT009_3.11",
+        "reason": "台词后切换反应镜头，配合面部与身体动作强化情绪。"
+      },
+      {
+        "rule_id": "HT009_4.13",
+        "reason": "环境铺垫用平视，角色反应用俯视建立压迫感。"
+      },
+      {
+        "rule_id": "HT009_4.14",
+        "reason": "肢体压迫镜头配合过肩或俯视强化压迫感。"
+      },
+      {
+        "rule_id": "HT009_4.15",
+        "reason": "对话后镜头切换角色反应，配合平视或过肩建立关系。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "维克多用一只手撑着床沿，俯视朱利安。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "早上好，朱利安。你今天感觉很...紧张。",
+        "dialogue_zh": "早上好，朱利安。你今天感觉很...紧张。",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安咬牙切齿，颤抖地后退，脸红。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "拿开。你的。腿。维克多。",
+        "dialogue_zh": "拿开。你的。腿。维克多。",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "米洛揉眼坐起，看向朱利安通红的脸。",
+        "shot_size": "小全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "爸爸，妈咪朱好红！生病？发烧？",
+        "dialogue_zh": "爸爸，妈咪朱好红！生病？发烧？",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "维克多坏笑，俯视朱利安。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "不，buddy。妈咪朱没生病。只是有点...晨僵。",
+        "dialogue_zh": "不，buddy。妈咪朱没生病。只是有点...晨僵。",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安惊恐睁眼，身体后仰。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "维克多继续说话，身体前倾。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "这是自然的。他需要放松...让爸爸来处理这艰苦的工作。",
+        "dialogue_zh": "这是自然的。他需要放松...让爸爸来处理这艰苦的工作。",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安用力推开维克多胸膛，滚下床。",
+        "shot_size": "中景",
+        "camera_angle": "过肩",
+        "camera_movement": "推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "朱利安冲向门口，砰地关门。",
+        "shot_size": "小全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT009_1.1",
+        "reason": "开场镜头从环境铺垫（哈欠）转为角色反应，节奏由缓转急，镜头切换有动作衔接。"
+      },
+      {
+        "rule_id": "HT009_1.2",
+        "reason": "肢体压迫与情绪激化通过特写/中景强化，如朱利安推腿、背部弓起。"
+      },
+      {
+        "rule_id": "HT009_1.3",
+        "reason": "对话后立即切换角色反应镜头，推进强化情绪递进，如维克多台词后朱利安惊恐反应。"
+      },
+      {
+        "rule_id": "HT009_1.4",
+        "reason": "冲突动作后镜头转向凝视或环境，缓推收束情绪余韵，如朱利安挣脱后维克多凝视房门。"
+      },
+      {
+        "rule_id": "HT009_2.5",
+        "reason": "环境氛围通过柔和光线与大空间构图强化情绪基调，如晨光洒床、卧室空间。"
+      },
+      {
+        "rule_id": "HT009_2.6",
+        "reason": "肢体压迫动作明确描述（如‘大腿蹭’），确保视觉还原。"
+      },
+      {
+        "rule_id": "HT009_2.7",
+        "reason": "对话后立即切换角色反应镜头，配合面部或身体语言强化戏剧张力。"
+      },
+      {
+        "rule_id": "HT009_2.8",
+        "reason": "冲突动作后镜头转向凝视或环境，缓推收束情绪余韵。"
+      },
+      {
+        "rule_id": "HT009_3.9",
+        "reason": "环境铺垫用小全景（米洛揉眼），角色反应用近景/特写（朱利安脸红）。"
+      },
+      {
+        "rule_id": "HT009_3.10",
+        "reason": "肢体压迫镜头聚焦接触点，如大腿蹭、手指推腿。"
+      },
+      {
+        "rule_id": "HT009_3.11",
+        "reason": "对话后切换角色反应镜头，配合面部或身体动作强化情绪。"
+      },
+      {
+        "rule_id": "HT009_3.12",
+        "reason": "冲突后用中景/小全景收束，如朱利安挣脱后维克多凝视房门。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 16
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 早晨",
+        "visual": "维克多低沉、渴望的低笑回荡。他望着门，眼睛 ravenous。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "维克多低沉、渴望的低笑回荡。他望着门，眼睛 ravenous。",
+        "dialogue_zh": "维克多低沉、渴望的低笑回荡。他望着门，眼睛 ravenous。",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 17,
+    "shot_end": 17
+  }
+]

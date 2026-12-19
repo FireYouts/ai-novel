@@ -1,0 +1,356 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安站在浴室，still 盯着被保存的牙刷。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "手机铃声响起，朱利安皱眉，手指悬在屏幕前。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安查看手机，表情由紧绷转为震惊，屏幕显示未读信息。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT013_1.1",
+        "reason": "三镜内镜头节奏由缓推→固定→固定，配合情绪从警觉→凝滞→震惊，压缩心理递进时间。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安颤抖呼气，肩膀放松，面部表情舒缓。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安眼神暗沉，手抹嘴，下巴收紧，瞥向门。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安凝视门，身体微缩，眼神充满恐惧。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT013_1.1",
+        "reason": "三镜内镜头节奏由缓推→固定→固定，情绪同步推进，强化转折张力。"
+      },
+      {
+        "rule_id": "HT013_3.3",
+        "reason": "心理压迫场景用中近景+近景聚焦面部与肢体语言，突出情绪反应。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 6
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "轻柔的 authoritative 电梯叮声。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "尖锐的细高跟鞋在大理石上的咔哒声。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安 hurried 进入客厅， expecting 维克多。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT013_1.1",
+        "reason": "三镜内镜头节奏由固定→固定→缓推，压缩情绪递进，强化紧张感。"
+      },
+      {
+        "rule_id": "HT013_2.2",
+        "reason": "电梯声与高跟鞋声在朱利安进入前出现，预示冲突即将发生。"
+      },
+      {
+        "rule_id": "HT013_3.3",
+        "reason": "中近景聚焦朱利安动作与心理预期，突出肢体语言。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 9
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "塞琳娜从门缝踏入，高跟鞋轻响，镜头微俯视捕捉她冷眼扫视朱利安。",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "所以。你就是那个让他为顶层公寓空置的 infamous 幽灵。",
+        "dialogue_zh": "所以。你就是那个让他为顶层公寓空置的 infamous 幽灵。",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安皱眉，手握扶手，镜头从全景缓推至中景，聚焦其紧张表情。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "朱利安",
+        "dialogue": "你是谁？你怎么进来的？",
+        "dialogue_zh": "你是谁？你怎么进来的？",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "塞琳娜逼近，朱利安后退，镜头近景+主观视角，塞琳娜眼神如刀。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT013_1.1",
+        "reason": "三镜内镜头节奏由缓推→固定→固定，情绪从预设→对抗→压迫同步推进。"
+      },
+      {
+        "rule_id": "HT013_2.2",
+        "reason": "高跟鞋声与微俯视角在塞琳娜登场前预示冲突。"
+      },
+      {
+        "rule_id": "HT013_3.3",
+        "reason": "中近景→中景→近景聚焦肢体语言与面部表情，强化心理压迫。"
+      },
+      {
+        "rule_id": "HT013_4.4",
+        "reason": "塞琳娜镜头采用微俯视，强化其权力感与施压姿态。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 12
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "塞琳娜向前走，占据空间，镜头从全景缓推至中景",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "塞琳娜",
+        "dialogue": "塞琳娜。格雷资本执行副总裁。维克多的左右手。来为他伦敦的合并案取安全文件。",
+        "dialogue_zh": "塞琳娜。格雷资本执行副总裁。维克多的左右手。来为他伦敦的合并案取安全文件。",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "塞琳娜走过朱利安身边，镜头固定，俯拍视角，突出其无视空间",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "塞琳娜（续）（对他衣服的厌恶）一个忠告，医生。维克多捡起破碎的东西，扮演救世主。",
+        "dialogue_zh": "塞琳娜（续）（对他衣服的厌恶）一个忠告，医生。维克多捡起破碎的东西，扮演救世主。",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安下巴紧绷，镜头特写面部表情，背景虚化",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "朱利安的下巴 hard clenches——这些话 exact 击中痛处。",
+        "dialogue_zh": "朱利安的下巴 hard clenches——这些话 exact 击中痛处。",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT013_1.1",
+        "reason": "三镜内镜头节奏由缓推→固定→特写，情绪递进强化戏剧张力。"
+      },
+      {
+        "rule_id": "HT013_3.3",
+        "reason": "心理压迫场景用中景与特写聚焦肢体与表情，强化情绪反应。"
+      },
+      {
+        "rule_id": "HT013_4.4",
+        "reason": "塞琳娜镜头采用微俯视，强化施压者权力感。"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 15
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "塞琳娜走近朱利安，脚步轻快，眼神冷峻。",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至面部",
+        "character": "塞琳娜",
+        "dialogue": "趁着 cage 还在，享受它吧。",
+        "dialogue_zh": "趁着笼子还在，享受它吧。",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安僵立原地，手握拳，眼火光闪烁。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "塞琳娜转身，背影决绝，电梯门开启。",
+        "shot_size": "中景→近景",
+        "camera_angle": "背面",
+        "camera_movement": "拉至背影",
+        "character": "塞琳娜",
+        "dialogue": "但当他要选择一位格雷夫人的时候...他会选择一个平等的人。一个能帮他统治帝国的人。而不是一个慈善 case。",
+        "dialogue_zh": "但当他要选择一位格雷夫人的时候……他会选择一个平等的人。一个能帮他统治帝国的人。而不是一个慈善案例。",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "朱利安眼神燃烧，拳头紧绷，无声怒吼。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT013_1.1",
+        "reason": "三镜内镜头节奏由缓推→固定→固定，情绪递进压缩强化戏剧张力。"
+      },
+      {
+        "rule_id": "HT013_2.2",
+        "reason": "电梯门开启声与高跟鞋声在塞琳娜出场前预示冲突。"
+      },
+      {
+        "rule_id": "HT013_3.3",
+        "reason": "心理压迫场景用中近景+近景聚焦肢体语言与表情。"
+      },
+      {
+        "rule_id": "HT013_4.4",
+        "reason": "塞琳娜镜头微俯视强化权力压迫感。"
+      },
+      {
+        "rule_id": "HT013_5.5",
+        "reason": "朱利安愤怒凝固镜头用固定+近景强化心理冲击。"
+      }
+    ],
+    "shot_start": 16,
+    "shot_end": 19
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 白天",
+        "visual": "电梯门砰地关上。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 20,
+    "shot_end": 20
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "mapping": [
+    {
+      "group_id": 1,
+      "script_summary": "凯厄斯松手，艾里斯冲出医院；凯厄斯追去并拨打电话，同时镜头切换至比索拉哄睡露娜后行动。",
+      "shot_start": 1,
+      "shot_end": 2,
+      "evidence": "分镜1-2连续呈现动作推进与角色反应，镜头从POV切换至跟摇，体现节奏紧凑。"
+    },
+    {
+      "group_id": 2,
+      "script_summary": "比索拉轻步行动，倒水、开门、发现床空、杯子碎裂，伴随情绪变化。",
+      "shot_start": 3,
+      "shot_end": 9,
+      "evidence": "镜头从卧室到厨房再回卧室，景别由MS转CU，运镜含摇、手持、推，强化心理转折。"
+    },
+    {
+      "group_id": 3,
+      "script_summary": "露娜被围困于松林，与阿德里安对峙，镜头聚焦其眼神与动作，伴随台词推进。",
+      "shot_start": 10,
+      "shot_end": 16,
+      "evidence": "镜头从环境广景到特写，运镜含猛推、跟摇、仰拍，配合台词节奏强化张力。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "MC016_1.1",
+      "dimension": 1,
+      "dimension_name": "分镜节奏",
+      "condition": "剧本中连续动作推进需镜头组衔接紧密，避免停顿。",
+      "practice": "分镜组内镜头连续切换，运镜保持动态推进。",
+      "example": "从凯厄斯松手到追跑，镜头从POV转跟摇，无停顿。"
+    },
+    {
+      "id": "MC016_2.2",
+      "dimension": 2,
+      "dimension_name": "画面描述",
+      "condition": "情绪转折点需画面具象化，如空床、碎杯、月光、狼嚎。",
+      "practice": "用环境细节与物体状态强化心理状态。",
+      "example": "床空+碎杯+水蔓延，暗示惊惧与失控。"
+    },
+    {
+      "id": "MC016_3.3",
+      "dimension": 3,
+      "dimension_name": "景别",
+      "condition": "角色心理变化需景别由大转小或由中转特，聚焦情绪。",
+      "practice": "从MS转CU，再转MCU，强化主观感受。",
+      "example": "比索拉从卧室到厨房，再回卧室，景别由MS转CU再转MCU。"
+    },
+    {
+      "id": "MC016_4.4",
+      "dimension": 4,
+      "dimension_name": "拍摄角度",
+      "condition": "角色对峙或心理对抗需角度倾斜或仰拍，强化压迫感。",
+      "practice": "对峙场景使用仰拍或倾斜角度，增强角色心理张力。",
+      "example": "阿德里安俯身时仰拍，露娜抬头时微侧，强化对峙。"
+    },
+    {
+      "id": "MC016_5.5",
+      "dimension": 5,
+      "dimension_name": "运镜",
+      "condition": "台词推进需运镜匹配情绪节奏，如推、摇、手持。",
+      "practice": "台词关键句配合运镜推进，增强节奏感。",
+      "example": "露娜台词时镜头手持，阿德里安台词时镜头推近。"
+    }
+  ]
+}

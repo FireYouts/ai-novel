@@ -1,0 +1,283 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "25-1 索恩庄园 客房 夜晚 室内",
+        "visual": "凯厄斯浑身一僵，猛地偏过头，呕出黑血",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "25-1 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯惊愕，手按胸口，银色能量溢出",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "25-1 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯喘息，手背浮现黑色纹路，凯厄斯金纹消散",
+        "shot_size": "特写→中景",
+        "camera_angle": "俯拍→平视",
+        "camera_movement": "缓推至手部→拉远至两人",
+        "character": "艾里斯 & 凯厄斯",
+        "dialogue": "Iris: \"So... it's me. I'm the one who makes you better.\"",
+        "dialogue_zh": "我就是那个让你变好的人。",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC025_1.1",
+        "reason": "男主吐血后插入1镜停顿，强化情绪缓冲"
+      },
+      {
+        "rule_id": "MC025_2.2",
+        "reason": "特写展示能量流动与纹路变化，同步中景角色反应"
+      },
+      {
+        "rule_id": "MC025_3.3",
+        "reason": "中景互动+特写生理反应，强化情感与生理双重确认"
+      },
+      {
+        "rule_id": "MC025_4.4",
+        "reason": "俯拍女主依赖，平视男主凝视，强化关系镜头"
+      },
+      {
+        "rule_id": "MC025_5.5",
+        "reason": "手持运镜配合喘息，摇镜配合凝视，强化情绪流动"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "凯厄斯单膝跪地，靠书桌支撑，金色纹路爬颈，呼吸急促。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "艾里斯双手按住凯厄斯胸口，准备释放能量。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "银色能量涌出，凯厄斯呼吸平复，金纹褪去；艾里斯手背浮现黑色血管。",
+        "shot_size": "中近景→特写",
+        "camera_angle": "特写（手背）",
+        "camera_movement": "推至手背",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "艾里斯喘息倒向凯厄斯怀中，身体虚弱。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "凯厄斯凝视艾里斯，轻声说‘Thank you.’",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "凯厄斯",
+        "dialogue": "Thank you.",
+        "dialogue_zh": "谢谢你。",
+        "shot_id": 8
+      },
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "艾里斯靠胸，低语‘If I’m the only thing…’",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "摇镜",
+        "character": "艾里斯",
+        "dialogue": "If I’m the only thing that helps… I’ll stay. I’ll heal you. But you have to let me finish med school. Don’t take my life away. I don’t belong in the wolf world.",
+        "dialogue_zh": "如果我唯一能帮你的……我会留下。我会治愈你。但你得让我完成医学院。别夺走我的生命。我不属于狼群。",
+        "shot_id": 9
+      },
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "凯厄斯沉默，转身抱起艾里斯，走向卧室。",
+        "shot_size": "中景→全景",
+        "camera_angle": "过肩",
+        "camera_movement": "移镜",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "25-2 索恩庄园 书房 稍后 室内",
+        "visual": "凯厄斯将艾里斯放床上，拉被子，转身离去。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Good night.",
+        "dialogue_zh": "晚安。",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC025_1.1",
+        "reason": "能量释放前插入艾里斯按胸镜，缓冲生理反应与能量互动节奏。"
+      },
+      {
+        "rule_id": "MC025_2.2",
+        "reason": "特写展示手背纹路同步呈现能量变化与生理恢复。"
+      },
+      {
+        "rule_id": "MC025_3.3",
+        "reason": "中景展示相依互动，特写展示生理反应，强化情感与生理双重确认。"
+      },
+      {
+        "rule_id": "MC025_4.4",
+        "reason": "凯厄斯仰拍凝视强化控制力，艾里斯仰拍依赖强化情感依附。"
+      },
+      {
+        "rule_id": "MC025_5.5",
+        "reason": "手持运镜强化喘息情绪波动，摇镜强化凝视情感流动，移镜强化空间关系。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 11
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "25-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "克拉拉端早餐走近，激动拉住艾里斯手",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "克拉拉",
+        "dialogue": "The manor finally has a mistress! The Master has never brought a woman home — not in over ten years. You’re the first!",
+        "dialogue_zh": "庄园终于有了主人！主人十年来从未带女人回家——你是第一个！",
+        "shot_id": 12
+      },
+      {
+        "scene": "25-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "艾里斯脸红，慌乱否认，手微颤",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "No, no, we’re not like that.",
+        "dialogue_zh": "不，不，我们不是那样的。",
+        "shot_id": 13
+      },
+      {
+        "scene": "25-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "克拉拉深意微笑，眼神轻佻",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "克拉拉",
+        "dialogue": "I heard you’re his true mate. Seems the Alpha’s been waiting for you all these years.",
+        "dialogue_zh": "我听说你是他的真伴侣。看来Alpha等了你这么多年了。",
+        "shot_id": 14
+      },
+      {
+        "scene": "25-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "艾里斯脸更红，嘴唇微张，欲言又止",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Really... he was...",
+        "dialogue_zh": "真的……他……",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 12,
+    "shot_end": 15
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "25-4 索恩庄园 二楼走廊 同时 室内",
+        "visual": "凯厄斯站在阴影中，俯视花园里的艾里斯，眼神冷峻。",
+        "shot_size": "全景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I’m aware.",
+        "dialogue_zh": "我已知晓。",
+        "shot_id": 16
+      },
+      {
+        "scene": "25-4 索恩庄园 二楼走廊 同时 室内",
+        "visual": "奥德里克无声走近，低语威胁。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "奥德里克",
+        "dialogue": "Alpha. To purge the curse completely, you must claim the pure-blood Omega. A full mating bond.",
+        "dialogue_zh": "阿尔法，要彻底驱除诅咒，你必须夺取纯血欧米茄。完整的交配契约。",
+        "shot_id": 17
+      },
+      {
+        "scene": "25-4 索恩庄园 二楼走廊 同时 室内",
+        "visual": "凯厄斯眼神骤变，野兽本能显露，低沉嗓音威胁。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至面部",
+        "character": "凯厄斯",
+        "dialogue": "I’m claiming her tonight.",
+        "dialogue_zh": "我今晚就夺她。",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC025_4.4",
+        "reason": "男主俯拍强化控制力，与女主仰视形成依赖对比，符合情感确认与身份认同同步建立。"
+      },
+      {
+        "rule_id": "MC025_5.5",
+        "reason": "推镜强化情绪爆发，手持运镜暗示心理压迫，符合情感与生理恢复同步呈现。"
+      }
+    ],
+    "shot_start": 16,
+    "shot_end": 18
+  }
+]

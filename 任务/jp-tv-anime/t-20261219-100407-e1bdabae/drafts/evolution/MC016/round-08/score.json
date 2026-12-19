@@ -1,0 +1,44 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 70,
+    "画面描述": 65,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 60
+  },
+  "overall_score": 70.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 镜头停顿0.3秒后切镜头，导演未明确停顿，节奏不一致",
+      "shot_ids": [
+        1
+      ],
+      "evidence": "AI 镜头1 vs 导演镜头1"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 未体现比索拉‘轻手轻脚’动作细节，导演有表情和动作描写",
+      "shot_ids": [
+        4
+      ],
+      "evidence": "AI 镜头4 vs 导演镜头3"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 用‘背面’视角，导演用‘倾斜’或‘仰拍’，主观视点不一致",
+      "shot_ids": [
+        2
+      ],
+      "evidence": "AI 镜头2 vs 导演镜头2"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 用‘手持晃动’表现急促，导演用‘摇’或‘推’，动作幅度不匹配",
+      "shot_ids": [
+        5
+      ],
+      "evidence": "AI 镜头5 vs 导演镜头4"
+    }
+  ]
+}

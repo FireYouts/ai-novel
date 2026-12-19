@@ -1,0 +1,52 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 70,
+    "画面描述": 65,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 60
+  },
+  "overall_score": 70.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 镜号 21 用静帧停顿1秒，导演无对应停顿设计，节奏错位。",
+      "shot_ids": [
+        21
+      ],
+      "evidence": "AI 21 vs 导演无对应镜号"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 镜号 22 描述艾里斯‘脚趾滑过大腿’，导演未提此动作细节。",
+      "shot_ids": [
+        22
+      ],
+      "evidence": "AI 22 vs 导演无对应镜号"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 镜号 23 用‘仰拍’，导演镜号 20 为‘仰拍关系’，但未明确仰拍主体。",
+      "shot_ids": [
+        23
+      ],
+      "evidence": "AI 23 vs 导演 20"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 镜号 18 用‘推至人物’，导演镜号 13 为‘移’，动作幅度与方式不一致。",
+      "shot_ids": [
+        18
+      ],
+      "evidence": "AI 18 vs 导演 13"
+    },
+    {
+      "dimension": "景别",
+      "issue": "AI 镜号 20 用‘中景’，导演镜号 20 为‘MS’（中景），但 AI 未体现‘关系’镜头对焦。",
+      "shot_ids": [
+        20
+      ],
+      "evidence": "AI 20 vs 导演 20"
+    }
+  ]
+}

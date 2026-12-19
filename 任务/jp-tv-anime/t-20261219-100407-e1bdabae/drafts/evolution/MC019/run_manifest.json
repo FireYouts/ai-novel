@@ -1,0 +1,24 @@
+{
+  "episode_id": "MC019",
+  "rounds": 10,
+  "generation_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "scorer_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "inputs": {
+    "screenplay": {
+      "name": "script.md",
+      "sha256": "161724593fcf62f65432bef72a79976fd2a3ef8e86585a427de080ed2510e5a1"
+    },
+    "director_storyboard": {
+      "name": "reference.csv",
+      "sha256": "54467d354afb5922afe96ecd62d00d69017c9ebe91626ba5b74f175468df6523"
+    },
+    "vocabulary": {
+      "name": "vocabulary.md",
+      "sha256": "b610f4106d320328dc06517927220109e5e57746cc3b73a739687c7bb3d57f1e"
+    },
+    "scoring_rubric": {
+      "name": "align.md",
+      "sha256": "c6cb37c5695cfc5161a4537a8ef4bf38359d60d88004c1b4ca4202db7054e748"
+    }
+  }
+}

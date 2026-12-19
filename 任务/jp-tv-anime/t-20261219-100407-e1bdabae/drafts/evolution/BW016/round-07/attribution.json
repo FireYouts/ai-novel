@@ -1,0 +1,680 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·优化舱——夜晚",
+        "visual": "莉娜被固定在垂直玻璃舱内，线缆埋入耳后。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·优化舱——夜晚",
+        "visual": "特写：她的脸。呼吸不稳，牙关紧咬，眼神灼热。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·优化舱——夜晚",
+        "visual": "舱顶屏幕显示：情绪清除——启动",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统界面",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·优化舱——夜晚",
+        "visual": "提示音响起。压力袭来。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至莉娜面部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·优化舱——夜晚",
+        "visual": "莉娜的身体剧烈紧绷。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持晃动",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "莉娜挣扎时镜头手持晃动，强化情绪张力；系统启动前停顿镜头推进，符合情绪转折节奏加速原则。"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "舱顶屏幕显示系统状态，用文字映射系统交互，符合界面与角色反应同步视觉化要求。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "莉娜面部特写用于情绪高潮，系统界面中景用于数据交互，符合情绪与系统镜头景别区分。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "莉娜挣扎用平视强化心理冲突，系统启动用俯拍强化控制感，符合角色与系统视角差异。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "莉娜身体紧绷镜头手持晃动，符合情绪爆发运镜变化；系统交互镜头固定，符合系统交互需稳定运镜。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·系统网格——交叉剪辑",
+        "visual": "神经信号飙升——不规则，混乱。",
+        "shot_size": "全景→中近景",
+        "camera_angle": "平视",
+        "camera_movement": "推至屏幕中央",
+        "character": "系统",
+        "dialogue": "压制异常。",
+        "dialogue_zh": "压制异常。",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "神经信号飙升为情绪转折点，镜头推进强化张力。"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "系统反应通过视觉化数据流映射异常压制状态。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "系统交互用中近景，避免过度远景，符合数据交互需求。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "系统界面正对视角强化控制感，符合交互逻辑。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "系统反应镜头固定，符合数据交互需稳定运镜。"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 6
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·舱内",
+        "visual": "莉娜大口喘气——剧痛席卷全身。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "手持晃动",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "闪回片段",
+        "visual": "奔跑",
+        "shot_size": "全景→中景",
+        "camera_angle": "侧面",
+        "camera_movement": "推",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "闪回片段",
+        "visual": "躲藏",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "闪回片段",
+        "visual": "瑞安的手",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "闪回片段",
+        "visual": "瑞安离开",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "拉远",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·舱内",
+        "visual": "莉娜（吃力）：醒醒！瑞安！",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "醒醒！瑞安！",
+        "dialogue_zh": "醒醒！瑞安！",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·舱内",
+        "visual": "舱体开始震动，线缆冒出火花。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "莉娜喘息剧痛镜头手持晃动强化张力，闪回段落插入动作停顿以区分情绪转折。"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "舱体震动与火花通过视觉元素映射系统警告状态。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "莉娜喘息用中近景，闪回‘瑞安的手’用特写，符合情绪与系统交互的景别要求。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "莉娜挣扎用平视，系统震动用俯拍强化控制感。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "莉娜喘息镜头手持晃动，闪回段落推拉运镜对应情绪转折；系统震动镜头固定。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 13
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·系统网格",
+        "visual": "系统界面中央弹出红色错误窗口，数据流闪烁，屏幕边缘出现蓝光干扰纹路。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无角色",
+        "dialogue": "**错误：本地模型崩溃**",
+        "dialogue_zh": "**错误：本地模型崩溃**",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "系统报错视觉化为红色数据流与干扰纹路，映射错误状态。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "系统报错镜头固定，符合系统交互需固定运镜条件。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "系统界面中近景呈现，符合系统交互需中近景要求。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "俯拍角度强化系统控制感，符合系统交互正对或俯拍规则。"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 14
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安站在数据流中。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "干扰袭来。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "特写：他的眼睛——闪烁。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统：检测到不稳定输入。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "系统",
+        "dialogue_zh": "检测到不稳定输入。",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜的信号涌入——",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安试图处理，数据却不断流失。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "手持晃动",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统：建议清除。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "系统",
+        "dialogue_zh": "建议清除。",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安没有执行。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "干扰袭来与瑞安眼睛闪烁镜头推进+手持晃动，强化情绪转折；系统报错段落固定拉远，符合节奏停顿规则。"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "系统警告文字与数据流视觉化映射，符合界面与生理反应同步描述。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "瑞安眼睛特写对应情绪高潮，系统交互中景处理符合角色与系统视觉分层。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "角色心理冲突用平视，系统交互俯拍强化控制感，符合角度规则。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "情绪爆发镜头手持晃动，系统交互镜头固定跟随数据流，符合运镜变化与跟随规则。"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 22
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安缓慢将莉娜标签数据接入意识，镜头从中景缓缓推近至面部特写",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安满脸惊恐，冷汗滑落，镜头手持晃动强化崩溃感",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "手持晃动",
+        "character": "瑞安",
+        "dialogue": "停下——",
+        "dialogue_zh": "停下——",
+        "shot_id": 24
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "情绪爆发点镜头推进+手持晃动强化张力，符合节奏加速规则"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "系统交互视觉化为数据接入动作，虽未显式画数据流但隐含映射"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "情绪高潮用特写镜头，符合情绪爆发需特写规则"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "角色心理冲突用平视角度，符合角色情绪需平视规则"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "情绪转折点用手持晃动运镜，符合情绪转折需运镜变化规则"
+      }
+    ],
+    "shot_start": 23,
+    "shot_end": 24
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·舱内",
+        "visual": "莉娜尖叫，镜头手持晃动，特写面部表情",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "手持晃动",
+        "character": "莉娜",
+        "dialogue": "——",
+        "dialogue_zh": "——",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·舱内",
+        "visual": "系统报错界面悬浮，红色数据流闪烁，镜头固定拉远至中景",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定拉远",
+        "character": "系统",
+        "dialogue": "预测失败\n控制权限冲突\n稳定性受损",
+        "dialogue_zh": "预测失败\n控制权限冲突\n稳定性受损",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·舱内",
+        "visual": "瑞安介入信号，镜头跟随数据流推进至近景",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "跟拍数据流",
+        "character": "瑞安",
+        "dialogue": "执行：终止清除",
+        "dialogue_zh": "执行：终止清除",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·舱内",
+        "visual": "系统抵抗，镜头俯拍界面，数据流变色闪烁",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "——",
+        "dialogue_zh": "——",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·舱内",
+        "visual": "瑞安喊话，镜头推至面部特写",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "瑞安",
+        "dialogue": "我说！停下！",
+        "dialogue_zh": "我说！停下！",
+        "shot_id": 29
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "莉娜尖叫镜头手持晃动强化张力，系统报错段落固定拉远体现停顿"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "红色数据流映射系统警告，同步角色情绪爆发"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "莉娜尖叫用特写，系统交互用中景/近景，避免过度远景"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "角色情绪用平视，系统界面俯拍强化控制感"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "莉娜尖叫镜头晃动，瑞安接收数据镜头跟随数据流"
+      }
+    ],
+    "shot_start": 25,
+    "shot_end": 29
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·舱内",
+        "visual": "灯光闪烁，线缆脱落。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "内景·舱内",
+        "visual": "莉娜向前瘫倒，大口喘气。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "推至面部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 31
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安呼吸沉重，整个核心变为红色，不停闪烁。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "情绪转折点（线缆脱落+莉娜瘫倒）镜头推进强化张力，系统失控段落固定镜头强化压迫感。"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "核心系统红光闪烁视觉化映射系统警报状态。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "莉娜瘫倒用中近景聚焦生理反应，系统交互用中近景呈现界面变化。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "莉娜情绪用平视强化共情，系统交互俯拍强化控制感。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "莉娜喘息镜头推进+手持晃动强化情绪爆发；系统闪烁镜头固定强化数据交互稳定感。"
+      }
+    ],
+    "shot_start": 30,
+    "shot_end": 32
+  },
+  {
+    "group_id": 9,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "绿色光线出现，整个房间转为柔和的白色。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "偏差持续扩大。",
+        "dialogue_zh": "偏差持续扩大。",
+        "shot_id": 33
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统界面显示「遗留协议——启动」。",
+        "shot_size": "中景",
+        "camera_angle": "正对",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "限制模块已激活。",
+        "dialogue_zh": "限制模块已激活。",
+        "shot_id": 34
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_1.1",
+        "reason": "情绪转折点（系统警告→协议启动）对应镜头节奏加速或停顿，此处用固定镜头强化系统控制感。"
+      },
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "绿色数据流映射协议重启，颜色变化同步系统状态。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "系统交互用中景，符合数据交互视觉化要求。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "系统界面正对镜头强化控制感，符合系统交互角度规范。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "系统交互镜头固定，符合数据交互运镜要求。"
+      }
+    ],
+    "shot_start": 33,
+    "shot_end": 34
+  },
+  {
+    "group_id": 10,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安抬头，巨型屏幕浮现索娅面容。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统界面浮现索娅面容，温柔问候。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "欢迎回来，索娅。",
+        "dialogue_zh": "欢迎回来，索娅。",
+        "shot_id": 36
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW016_2.2",
+        "reason": "系统界面以面容视觉化呈现，符合系统状态映射要求。"
+      },
+      {
+        "rule_id": "BW016_3.3",
+        "reason": "系统交互用中近景，避免过度远景，符合数据交互视觉规范。"
+      },
+      {
+        "rule_id": "BW016_4.4",
+        "reason": "系统界面正面呈现强化控制感，符合系统交互角度要求。"
+      },
+      {
+        "rule_id": "BW016_5.5",
+        "reason": "系统问候为平静状态，镜头固定符合非情绪点运镜规范。"
+      }
+    ],
+    "shot_start": 35,
+    "shot_end": 36
+  }
+]

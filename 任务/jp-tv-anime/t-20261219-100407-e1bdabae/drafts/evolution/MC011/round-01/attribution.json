@@ -1,0 +1,518 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "轻薄窗帘，午后阳光透入。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "露娜冲进卧室，手抓药袋，目光投向床边。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "Mama, are you feeling better today?",
+        "dialogue_zh": "妈妈，你今天感觉好些了吗？",
+        "shot_id": 2
+      },
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "艾里斯躺在床上，面带微笑注视门口。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Much better.",
+        "dialogue_zh": "好多了。",
+        "shot_id": 3
+      },
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "西奥站在床边，低头微笑看露娜。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "Luna is such a good girl. There are a few medications your mama needs from the pharmacy — can you go pick them up for me?",
+        "dialogue_zh": "露娜真是个好孩子。你妈妈需要去药房拿几样药，你能帮忙去一趟吗？",
+        "shot_id": 4
+      },
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "露娜点头，双手紧攥处方单，转身冲向门口。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "艾里斯轻唤，眼神微敛。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Look both ways when you cross the street.",
+        "dialogue_zh": "过马路时要左右看看。",
+        "shot_id": 6
+      },
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "露娜转身跑开，背影坚定。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "I know, Mama!",
+        "dialogue_zh": "我知道，妈妈！",
+        "shot_id": 7
+      },
+      {
+        "scene": "11-1 小镇 卧室 下午 室内",
+        "visual": "门关上，西奥与艾里斯对视，艾里斯笑容敛去。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "西奥 & 艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC011_1.1",
+        "reason": "镜头组从阳光入镜→角色互动→门关闭，节奏由缓至紧。"
+      },
+      {
+        "rule_id": "MC011_2.2",
+        "reason": "艾里斯微笑→门关→情绪收束，环境细节强化情绪转折。"
+      },
+      {
+        "rule_id": "MC011_3.3",
+        "reason": "对话用中景（露娜/艾里斯/西奥），情绪收束用中景+对视，空间交代用远景转中景。"
+      },
+      {
+        "rule_id": "MC011_4.4",
+        "reason": "艾里斯对露娜微笑用正面，西奥对露娜微笑用正面，对视镜头用平视强化情感张力。"
+      },
+      {
+        "rule_id": "MC011_5.5",
+        "reason": "关键对话固定镜头，转身动作无运镜变化，符合情绪递进节奏。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "露娜迈着小短腿快步走着，怀里抱着处方单，嘴里哼着歌。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "她在人行横道前停下，左看看，右看看。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "拐角处，一辆黑色越野车疾驰而来——（慢动作）",
+        "shot_size": "远景→中景",
+        "camera_angle": "微俯",
+        "camera_movement": "推镜",
+        "character": "车辆",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "露娜没有看见。她迈步向前。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "刺耳的刹车声。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境音效",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "车停了。离露娜只有半步之遥。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "车辆与露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "露娜站在那儿。处方单掉在了地上。她捡起来，拍了拍灰，没有哭——只是微微皱起了眉头。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "车门开了。凯厄斯走了下来，但丁跟在后面。两人神情凝重。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉至中景",
+        "character": "凯厄斯、但丁",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "Caius \\(crouching down, something suppressed in his voice\\): Are you alright, little one?",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Are you alright, little one?",
+        "dialogue_zh": "你没事吧，小家伙？",
+        "shot_id": 17
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "Luna \\(looking up at him, calm — the way a certain someone is calm\\): I\\&\\#39;m fine\\.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "I’m fine.",
+        "dialogue_zh": "我没事。",
+        "shot_id": 18
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "凯厄斯看着这个孩子。他体内有什么东西动了一下——他无法命名那种感觉。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "他和但丁交换了一个眼神：这个孩子是狼。力量被压制在极深处，但瞒不过Alpha的感知。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯、但丁",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "Caius \\(still crouching, softening his tone\\): Let me cover any medical expenses\\. Where are your parents?",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Let me cover any medical expenses. Where are your parents?",
+        "dialogue_zh": "我来承担医疗费用。你父母在哪？",
+        "shot_id": 21
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "露娜低头看了看手里的处方单，摇了摇头：",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "Luna \\(shaking her head, hugging the slip\\): I\\&\\#39;m fine\\. I need to go find my mama\\.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "I’m fine. I need to go find my mama.",
+        "dialogue_zh": "我没事。我要去找妈妈。",
+        "shot_id": 23
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "Caius: I\\&\\#39;ll walk you home\\.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I’ll walk you home.",
+        "dialogue_zh": "我陪你回家。",
+        "shot_id": 24
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "露娜后退了一步，表情严肃——像是在背诵什么：",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "Luna \\(serious, matter\\-of\\-fact\\): That\\&\\#39;s okay\\. My house is close\\. And Mama says I shouldn\\&\\#39;t go anywhere with strangers\\.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "That’s okay. My house is close. And Mama says I shouldn’t go anywhere with strangers.",
+        "dialogue_zh": "没关系。我家近。妈妈说我不该跟陌生人走。",
+        "shot_id": 26
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "Caius: \\(standing, nodding\\): Alright\\. Be careful out there\\.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Alright. Be careful out there.",
+        "dialogue_zh": "好的。出门小心点。",
+        "shot_id": 27
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "露娜点点头，转身迈开小腿走开了。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "就在她转身的那一刻——",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 29
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "△（特写，慢动作）她的衣领扯动了一下。项链滑了出来——古老的图腾雕刻，只有一半——在光线中闪烁了一瞬。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "慢动作",
+        "character": "项链",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "凯厄斯刚好转头对但丁说什么——",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 31
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "项链闪过光芒，随后被遮住了。他没有看见。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "项链",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "露娜的背影转过街角，消失了。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 33
+      },
+      {
+        "scene": "11-2 小镇 街道 靠近人行横道 下午",
+        "visual": "凯厄斯回过头，看着她刚才站过的地方。没有动。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 34
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC011_1.1",
+        "reason": "情绪从开放空间（露娜独行）→互动紧张（车惊吓）→封闭对话（凯厄斯询问）→收束（露娜拒绝）逐步收束，符合节奏递进。"
+      },
+      {
+        "rule_id": "MC011_2.2",
+        "reason": "项链滑落镜头作为视觉锚点强化内在张力，暗示角色秘密或力量存在。"
+      },
+      {
+        "rule_id": "MC011_3.3",
+        "reason": "对话镜头用中景（如凯厄斯与露娜对视），情绪转折用特写（项链滑落），空间交代用远景/全景（如车停、露娜消失）。"
+      },
+      {
+        "rule_id": "MC011_4.4",
+        "reason": "凯厄斯蹲下对露娜用微俯角强化权威感；露娜严肃回应时平视，体现心理对抗。"
+      },
+      {
+        "rule_id": "MC011_5.5",
+        "reason": "冲突镜头（车惊吓）用慢动作增强真实感；项链滑落用慢动作+特写；结尾用固定镜头收束悬念。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 34
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "小镇街道 靠近人行横道 下午",
+        "visual": "但丁走近凯厄斯，低语询问",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "Alpha — something wrong?",
+        "dialogue_zh": "阿尔法——出问题了吗？",
+        "shot_id": 35
+      },
+      {
+        "scene": "小镇街道 靠近人行横道 下午",
+        "visual": "凯厄斯沉默，眼神游离，背景街道空旷",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "That child... gave me a feeling I can't place.",
+        "dialogue_zh": "那个孩子……让我有种无法形容的感觉。",
+        "shot_id": 36
+      },
+      {
+        "scene": "小镇街道 靠近人行横道 下午",
+        "visual": "但丁低声汇报，镜头微推至凯厄斯面部",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "但丁",
+        "dialogue": "Alpha — new lead. The Madam's presence has been traced to this town.",
+        "dialogue_zh": "阿尔法——新线索。‘夫人’的踪迹已锁定此镇。",
+        "shot_id": 37
+      },
+      {
+        "scene": "小镇街道 靠近人行横道 下午",
+        "visual": "凯厄斯猛然转身，镜头从侧面切至正面特写",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "手持",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 38
+      },
+      {
+        "scene": "小镇街道 靠近人行横道 下午",
+        "visual": "凯厄斯伸手入衣领，紧握项链，镜头聚焦项链与手部",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "跟拍",
+        "character": "凯厄斯",
+        "dialogue": "Iris... this time, I will find you.",
+        "dialogue_zh": "艾里斯……这一次，我一定要找到你。",
+        "shot_id": 39
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC011_1.1",
+        "reason": "情绪递进通过镜头组收束：从开放街道→角色互动→情绪爆发，节奏由缓至紧。"
+      },
+      {
+        "rule_id": "MC011_2.2",
+        "reason": "凯厄斯转身与握项链动作强化视觉暗示，环境空旷衬托心理张力。"
+      },
+      {
+        "rule_id": "MC011_3.3",
+        "reason": "对话用中景，情绪爆发用特写，空间交代用中景→特写转换。"
+      },
+      {
+        "rule_id": "MC011_4.4",
+        "reason": "凯厄斯转身与对视镜头用正面角度强化心理状态，手持增强真实感。"
+      },
+      {
+        "rule_id": "MC011_5.5",
+        "reason": "冲突动作（转身、握项链）配合手持与跟拍运镜，增强情绪张力。"
+      }
+    ],
+    "shot_start": 35,
+    "shot_end": 39
+  }
+]

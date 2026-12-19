@@ -1,0 +1,260 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "16-1 小镇医院 走廊 街道 深夜",
+        "visual": "凯厄斯松开手，镜头从POV转跟拍",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "凯厄斯",
+        "dialogue": "Unknown wolves — track them at full speed. Give me coordinates.",
+        "dialogue_zh": "未知狼群——全速追踪。给我坐标。",
+        "shot_id": 1
+      },
+      {
+        "scene": "16-1 小镇医院 走廊 街道 深夜",
+        "visual": "艾里斯冲出医院大门，镜头拉至特写",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "16-1 小镇医院 走廊 街道 深夜",
+        "visual": "凯厄斯追跑，镜头手持晃动",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "手持",
+        "character": "凯厄斯",
+        "dialogue": "Unknown wolves — track them at full speed. Give me coordinates.",
+        "dialogue_zh": "未知狼群——全速追踪。给我坐标。",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC016_1.1",
+        "reason": "镜头组连续推进，无停顿，运镜动态匹配动作节奏。"
+      },
+      {
+        "rule_id": "MC016_5.5",
+        "reason": "台词关键句配合手持运镜，增强紧迫感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "16-2 小镇 房子 卧室 厨房 同一时间 室内",
+        "visual": "比索拉轻手轻脚走出卧室，走向厨房。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "比索拉",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "16-2 小镇 房子 卧室 厨房 同一时间 室内",
+        "visual": "比索拉倒水，手持杯子，转身回卧室。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "横移",
+        "character": "比索拉",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "16-2 小镇 房子 卧室 厨房 同一时间 室内",
+        "visual": "比索拉推门，窗外夜风掀动窗帘。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "比索拉",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "16-2 小镇 房子 卧室 厨房 同一时间 室内",
+        "visual": "床空，比索拉惊觉，杯子落地碎裂。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "摇",
+        "character": "比索拉",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "16-2 小镇 房子 卧室 厨房 同一时间 室内",
+        "visual": "玻璃碎片散落，水蔓延，比索拉僵立。",
+        "shot_size": "近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "比索拉",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC016_1.1",
+        "reason": "镜头组连续推进，无停顿，动作衔接紧密。"
+      },
+      {
+        "rule_id": "MC016_2.2",
+        "reason": "空床、碎杯、水蔓延具象化惊惧与失控情绪。"
+      },
+      {
+        "rule_id": "MC016_3.3",
+        "reason": "景别由中景→中近景→全景→中景→近景，聚焦心理变化。"
+      },
+      {
+        "rule_id": "MC016_4.4",
+        "reason": "俯拍与微俯角度强化压迫感，呼应心理转折。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 8
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "树林边缘。月光透过树枝，在地上洒下一地破碎的银光。",
+        "visual": "镜头广角固定，月光斑驳投射地面，松树粗皮贴手，暗示压迫感。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "露娜被狼群包围。无路可退——身后是一棵粗大的松树，冰冷的树皮贴着她的手。",
+        "visual": "镜头推近至露娜手部与树皮接触，强化压迫与无助。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至手部",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "她没有哭。",
+        "visual": "特写：露娜双眼平静扫视，项链紧握，眼神如母亲当年。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "阿德里安慢慢从阴影中走出来，弯下腰，看着这个孩子。他眼中闪过一丝扭曲而贪婪的神色——那是盯着一件觊觎已久的猎物的眼神：",
+        "visual": "镜头从低角度仰拍阿德里安俯身，强化压迫与觊觎心理。",
+        "shot_size": "中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "Adrian \\(bending toward her, quiet\\): You look just like your mother\\.",
+        "visual": "镜头轻微横移，聚焦阿德里安面部表情与露娜对视。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "横移",
+        "character": "阿德里安",
+        "dialogue": "You look just like your mother.",
+        "dialogue_zh": "你看起来就像你母亲。",
+        "shot_id": 13
+      },
+      {
+        "scene": "Luna \\(looking straight at him\\): You\\&\\#39;re a bad person\\.",
+        "visual": "镜头手持微晃，露娜直视对峙，眼神沉静，强化心理对抗。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "手持",
+        "character": "露娜",
+        "dialogue": "You're a bad person.",
+        "dialogue_zh": "你是个坏人。",
+        "shot_id": 14
+      },
+      {
+        "scene": "阿德里安盯着她看了一秒。",
+        "visual": "镜头拉远至中景，阿德里安凝视露娜，背景狼群模糊，强化心理张力。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "拉远",
+        "character": "阿德里安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "然后他笑了：",
+        "visual": "镜头微仰，阿德里安嘴角上扬，眼神仍带压迫感。",
+        "shot_size": "中近景",
+        "camera_angle": "微仰",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "Adrian \\(smiling\\): Yeah\\. I am\\.",
+        "visual": "镜头轻微推近阿德里安面部，配合微笑，强化台词情绪。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推近",
+        "character": "阿德里安",
+        "dialogue": "Yeah. I am.",
+        "dialogue_zh": "是的。我就是。",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC016_1.1",
+        "reason": "镜头组连续推进，无停顿，从远景→中景→特写→中近景→近景→中景→特写，动态衔接。"
+      },
+      {
+        "rule_id": "MC016_2.2",
+        "reason": "月光斑驳、树皮贴手、狼群模糊等环境细节强化心理状态与压迫感。"
+      },
+      {
+        "rule_id": "MC016_3.3",
+        "reason": "景别由远景→中景→特写→中近景→近景→中景→特写，聚焦情绪变化。"
+      },
+      {
+        "rule_id": "MC016_4.4",
+        "reason": "阿德里安俯身仰拍、露娜抬头微侧，强化对峙心理张力。"
+      },
+      {
+        "rule_id": "MC016_5.5",
+        "reason": "台词推进配合运镜：手持（露娜）、推近（阿德里安），匹配情绪节奏。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 17
+  }
+]

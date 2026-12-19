@@ -1,0 +1,512 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "宽幅对称镜头，白色光线，没有阴影。人群以完美的节奏移动，步速一致，间距相等。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "人群",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "中景——莉娜站在原地，格格不入。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "特写：她的眼睛——扫视着一切。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "路人从她身边经过，没有眼神交流，没有任何反应。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "路人",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "莉娜：我该跟着人流走吗？他们要去哪里？",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我该跟着人流走吗？他们要去哪里？",
+        "dialogue_zh": "我该跟着人流走吗？他们要去哪里？",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW005_1.1",
+        "reason": "群体同步动作（固定镜头）后插入莉娜异常行为，制造节奏转折。"
+      },
+      {
+        "rule_id": "BW005_R02_1",
+        "reason": "莉娜犹豫阶段镜头未推进，但对话前有停顿切分，符合呼吸感制造。"
+      },
+      {
+        "rule_id": "BW005_R02_2",
+        "reason": "莉娜眼神扫视标注‘扫视’，但未加生理细节，故不适用。"
+      },
+      {
+        "rule_id": "BW005_R02_3",
+        "reason": "无系统控制镜头，未使用非面部特写。"
+      },
+      {
+        "rule_id": "BW005_R02_4",
+        "reason": "无系统介入或心理主观视角，未使用过肩/手持。"
+      },
+      {
+        "rule_id": "BW005_R02_5",
+        "reason": "无动态运镜，未替换固定镜头。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "莉娜向前一步，打破人流秩序。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "两名市民相撞倒地。",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "市民",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "莉娜跑过去帮忙，伸出手。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "哦不！对不起！",
+        "dialogue_zh": "哦不！对不起！",
+        "shot_id": 8
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "系统（画外音）警告：检测到干扰。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "检测到干扰。",
+        "dialogue_zh": "检测到干扰。",
+        "shot_id": 9
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "莉娜身体僵住，手臂传脉冲。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "更强电流击中莉娜，她停下。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢环绕",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW005_1.1",
+        "reason": "群体同步动作（人群移动）后插入个体异常行为（莉娜迈步），用快速运镜制造节奏转折。"
+      },
+      {
+        "rule_id": "BW005_1.2",
+        "reason": "系统反应与生理反应同步发生，镜头聚焦手臂与芯片，强化压迫感。"
+      },
+      {
+        "rule_id": "BW005_R02_1",
+        "reason": "快速推进镜头后插入静止特写，制造心理过渡与呼吸感。"
+      },
+      {
+        "rule_id": "BW005_R02_2",
+        "reason": "系统介入镜头中明确标注生理反应‘手臂僵直’‘脉冲传遍’。"
+      },
+      {
+        "rule_id": "BW005_R02_3",
+        "reason": "系统控制下角色反应镜头使用特写而非面部，强化压迫感。"
+      },
+      {
+        "rule_id": "BW005_R02_4",
+        "reason": "系统介入镜头中替换平视为过肩视角，强化主观感受。"
+      },
+      {
+        "rule_id": "BW005_R02_5",
+        "reason": "系统反应镜头使用动态运镜（缓慢环绕），强化情绪张力。"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 11
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "地上的两名市民一动不动。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "市民",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "特写：他们的脸——平静，安详，表情完全一致。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "市民",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "士兵赶到，高效无声地将他们抬走。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "跟拍",
+        "character": "士兵",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "**系统（画外音）** 违反秩序。",
+        "shot_size": "大远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "违反秩序。",
+        "dialogue_zh": "违反秩序。",
+        "shot_id": 15
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "两人被带走。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉远",
+        "character": "士兵",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "外景·优化之城·主街——白天",
+        "visual": "莉娜看着这一切，呼吸浅促。",
+        "shot_size": "中近景",
+        "camera_angle": "过肩",
+        "camera_movement": "手持微晃",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW005_1.4",
+        "reason": "系统执行群体行为镜头，用固定特写面部强化控制感。"
+      },
+      {
+        "rule_id": "BW005_R02_1",
+        "reason": "快速推进镜头后插入静止镜头，制造呼吸感与心理过渡。"
+      },
+      {
+        "rule_id": "BW005_R02_2",
+        "reason": "莉娜生理反应明确标注‘呼吸浅促’强化情绪转折。"
+      },
+      {
+        "rule_id": "BW005_R02_4",
+        "reason": "系统介入镜头用过肩视角强化主观感受。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 17
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜激活芯片界面。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "全息地图城市网格，精准无误。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜搜索关键词：瑞安·沃恩、索娅·奥卡弗。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至屏幕",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "屏幕显示：权限受限。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜：什么？为什么？",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "什么？为什么？",
+        "dialogue_zh": "什么？为什么？",
+        "shot_id": 22
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "屏幕显示：数据由系统公司存储。她尝试访问，需要权限。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 18,
+    "shot_end": 23
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜滑动屏幕——城市招聘信息。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "屏幕显示‘系统公司——无空缺岗位’，莉娜皱眉。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜抬头，困惑地望向屏幕，手指悬停。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢推近",
+        "character": "莉娜",
+        "dialogue": "这么大的公司怎么会没有职位？",
+        "dialogue_zh": "这么大的公司怎么会没有职位？",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW005_1.3",
+        "reason": "莉娜从困惑到质疑的决策转折，镜头由中景推近至近景特写，强化心理聚焦。"
+      },
+      {
+        "rule_id": "BW005_R02_2",
+        "reason": "莉娜皱眉动作明确标注生理反应，配合情绪转折。"
+      }
+    ],
+    "shot_start": 24,
+    "shot_end": 26
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜反复刷新屏幕，手指在触控屏上快速滑动。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "屏幕闪烁，新岗位信息弹出，莉娜瞳孔微缩。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至屏幕",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜抬头，表情从困惑转为惊讶，手指悬停在屏幕上方。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "这会不会太巧了？",
+        "dialogue_zh": "这会不会太巧了？",
+        "shot_id": 29
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW005_1.2",
+        "reason": "系统反应（屏幕闪烁）与人物生理反应（瞳孔微缩）同步，镜头聚焦屏幕与面部，强化压迫感。"
+      },
+      {
+        "rule_id": "BW005_1.3",
+        "reason": "莉娜心理转变（从困惑到惊讶）时，镜头由中近景转为特写，强化内心聚焦。"
+      }
+    ],
+    "shot_start": 27,
+    "shot_end": 29
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜犹豫着，不确定是否点击申请。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜自言自语：‘反正没有别的选择了，试一下吧，加油，莉娜。’",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "反正没有别的选择了，试一下吧，加油，莉娜。",
+        "dialogue_zh": "反正没有别的选择了，试一下吧，加油，莉娜。",
+        "shot_id": 31
+      },
+      {
+        "scene": "外景·城市街道——连续",
+        "visual": "莉娜按下红色按钮。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW005_1.3",
+        "reason": "莉娜犹豫阶段镜头模糊转为固定特写，强化心理聚焦。"
+      },
+      {
+        "rule_id": "BW005_R02_1",
+        "reason": "犹豫与点击动作间插入静止镜头，制造心理过渡。"
+      },
+      {
+        "rule_id": "BW005_R02_3",
+        "reason": "按钮点击镜头为特写，符合系统介入需强化细节。"
+      }
+    ],
+    "shot_start": 30,
+    "shot_end": 32
+  }
+]

@@ -1,0 +1,133 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 白天",
+        "visual": "雨滴砸窗，朱利安脱白大褂，拉行李箱拉链，面无表情。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 白天",
+        "visual": "朱利安手指停在米洛玩具车上，镜头缓停1秒。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓停",
+        "character": "朱利安",
+        "dialogue": "一切都结束了。把你归还给你的世界。",
+        "dialogue_zh": "一切都结束了。把你归还给你的世界。",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 白天",
+        "visual": "朱利安转身抓行李箱，走向门口，门吱呀关上。",
+        "shot_size": "中景→近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT020_1.1",
+        "reason": "镜头在动作停顿处缓停，配合沉默强化决绝感。"
+      },
+      {
+        "rule_id": "HT020_2.2",
+        "reason": "朱利安面部表情被描述为‘平静而绝望’，符合情绪状态标注。"
+      },
+      {
+        "rule_id": "HT020_3.3",
+        "reason": "情绪爆发前用中近景铺垫，转身动作转近景强化情感张力。"
+      },
+      {
+        "rule_id": "HT020_5.5",
+        "reason": "朱利安说话时镜头缓推，配合情绪递进。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "维克多坐在床边，手停顿在被子上，眼神暗沉面部冻结。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "嘘，他只是...太忙了。没时间来看你。",
+        "dialogue_zh": "嘘，他只是...太忙了。没时间来看你。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "米洛坐起，泪流满面，身体前倾，眼神充满质问。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "米洛",
+        "dialogue": "骗子！那为什么塞琳娜阿姨让警卫把他扔到雨里？",
+        "dialogue_zh": "骗子！那为什么塞琳娜阿姨让警卫把他扔到雨里？",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "维克多瞳孔收缩，表情冻结，随后面部肌肉颤抖，眼神燃起寒意。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓拉并微抖",
+        "character": "维克多",
+        "dialogue": "米洛...你说什么？谁把他扔到雨里的？",
+        "dialogue_zh": "米洛...你说什么？谁把他扔到雨里的？",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "维克多猛地站起，身体前倾，背景空气凝滞，镜头仰拍强化压迫感。",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "缓拉至面部",
+        "character": "维克多",
+        "dialogue": "塞琳娜...",
+        "dialogue_zh": "塞琳娜...",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT020_1.1",
+        "reason": "情绪转折点通过镜头缓停与动作同步强化滞留感，如维克多停顿、米洛坐起、维克多怒吼前的缓推与抖动。"
+      },
+      {
+        "rule_id": "HT020_2.2",
+        "reason": "角色微表情明确标注，如‘眼神暗沉面部冻结’、‘泪流满面’、‘面部肌肉颤抖’。"
+      },
+      {
+        "rule_id": "HT020_3.3",
+        "reason": "情绪爆发前用中近景铺垫，爆发时转近景特写强化张力，如维克多安抚→米洛哭诉→维克多怒吼。"
+      },
+      {
+        "rule_id": "HT020_4.4",
+        "reason": "角色情绪升级时镜头角度由平视转仰视，强化心理压迫，如维克多怒吼时仰拍。"
+      },
+      {
+        "rule_id": "HT020_5.5",
+        "reason": "情绪转折点配合缓推、缓拉、微抖运镜，如米洛坐起缓推、维克多怒吼缓拉并摇移。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 7
+  }
+]

@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>钓一条就走 · 导演分镜对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:20px 26px;max-width:1850px;background:#f5f4ef;color:#233237;font:15px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif}
+header,nav,.top,.mainrow,footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap}h1{margin:0;font:700 27px/1.6 "Microsoft YaHei UI",sans-serif}header,.top,footer{justify-content:space-between}
+small,footer,.muted{color:#55666d;font-size:13px}button,select,input{font:inherit;border:1px solid #d4d9d6;border-radius:7px;padding:6px 12px;background:#fff;color:inherit}
+button,summary{cursor:pointer}button:hover{border-color:#00635d}button[aria-pressed=true]{color:white;background:#105853;border-color:#105853}nav{margin-top:14px}
+.mainrow{margin-top:12px}.mainrow label{margin-left:auto}input{max-width:100%;width:225px}#brief{background:#fff;border-left:4px solid #127469;padding:12px 16px;margin:14px 0 10px;border-radius:4px}
+#brief strong{color:#105853}#brief p{margin:4px 0 0}#script{white-space:pre-wrap;max-height:260px;overflow:auto;font:inherit;line-height:1.65;padding:10px 18px;margin:6px 0;background:#fff;border-radius:7px}
+main{margin:16px 0 10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}article{border:1px solid #d8dfdb;border-radius:10px;overflow:hidden;background:#fff}
+.top{padding:9px 14px;background:#e9edeb;color:#223635}.r05 .top{background:#ddedea;color:#034d4b}.r10 .top{background:#f3e8d7;color:#6d4317}
+.top b{font-size:16px}.scroll{height:max(420px,calc(100vh - 408px));overflow:auto;scrollbar-color:#bcc8c6 transparent}
+.card{padding:14px 16px;border-bottom:1px solid #dce3df;overflow-wrap:anywhere}.card.focus{background:#fff5d8;box-shadow:inset 4px 0 #cc831d}
+.card p{margin:6px 0;white-space:pre-line}.card small{display:block}.key{display:inline-block;font:bold 15px/1.5 Consolas,monospace;margin-right:10px;color:#006a62}
+.voice{color:#8e481b}.card summary{font-size:13px;color:#476367}details p{font-size:14px;color:#334e53}.rule{margin-bottom:6px;padding:9px;background:#f2f6f5}
+a{color:#116e65}mark{background:#fce68a}footer{margin-top:12px}
+@media(max-width:950px){main{grid-template-columns:1fr}.scroll{height:52vh}body{padding:13px}nav{gap:6px}button{font-size:14px}.mainrow label{margin-left:0}h1{font-size:23px}}
+</style>
+<header><h1>钓一条就走　/　分镜对照</h1><small>原计划 160 秒　·　5 场　·　两个独立的 SAGE 候选稿</small></header>
+<nav id="nav"></nav>
+<div id="brief"></div>
+<details><summary>查看本场工作剧本</summary><div id="script"></div></details>
+<div class="mainrow"><button id="jump">定位旧版 38–40 镜</button><button id="reset">本场从头看</button><small>三栏按剧情比对，镜号不一一对应</small>
+<label><input type="search" id="q" placeholder="在三栏中查词，如「哎呀」" aria-label="搜索分镜"></label></div>
+<main id="cols"></main>
+<footer><span>原版保留时间码，新稿为模型文字分镜，未给出逐镜秒数。点开镜头下方可查到规则归因。</span>
+<span><a href="68集剧本与导演分镜.html">查看 68 集来源</a>　·　<a href="情景知识包.md">浏览情景包</a>　·　<a href="试验结论.md">阅读复核记录</a></span></footer>
+<script type="application/json" id="payload">EMBEDDED_DATA</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('payload').textContent), panels=Object.keys(data.names);
+const make=(par,tag,txt='',cls='')=>{const el=document.createElement(tag);el.textContent=txt;el.className=cls;par.append(el);return el};
+const label=['湖底的价签','清晨到黄昏','巨鱼与锚','两盒鱼饵','喷泉边的反击'];
+const scroll=id=>{let n=$(id);if(n)n.parentElement.scrollTop+=n.getBoundingClientRect().top-n.parentElement.getBoundingClientRect().top-2};
+function mark(el,s){const q=$('q').value.trim();if(!q){el.textContent=s;return}let n=0,k;
+while((k=s.indexOf(q,n))!==-1){el.append(s.slice(n,k));make(el,'mark',q);n=k+q.length}el.append(s.slice(n))}
+let scene='SC03',focus=true;
+function render(){
+const n=data.notes[scene];$('brief').replaceChildren();
+make($('brief'),'strong',n.title);make($('brief'),'p',n.note);$('script').textContent=data.sources[scene].trim();
+$('cols').replaceChildren();
+for(const key of panels){
+ const list=data[key].filter(s=>s.source_scene===scene),sum=data.summaries[scene][key];
+ const box=make($('cols'),'article','',key),head=make(box,'div','','top');
+ make(head,'b',data.names[key]+' · '+list.length+' 镜');
+ make(head,'small','固定 '+(sum.locked||0)+'　调焦 '+(sum.focus||0)+'　移动 '+(sum.move||0)+(sum.other?'　未明 '+sum.other:''));
+ const pane=make(box,'div','','scroll');
+ for(const shot of list){
+  const original=key==='old',hit=focus&&scene==='SC03'&&data.notes.jump[key].includes(shot.id);
+  const card=make(pane,'div','',hit?'card focus':'card');card.id=shot.id;
+  const title=make(card,'div');make(title,'span',shot.id,'key');
+  const line=original? (shot.frames/24).toFixed(2)+'s　'+shot.camera : [shot.shot_size,shot.camera_angle,shot.camera_movement].join(' · ');
+  mark(make(title,'span','', 'muted'),line);
+  mark(make(card,'p'),original?shot.action:shot.visual);
+  const sound=original?shot.sound:(shot.dialogue_zh||shot.dialogue);
+  if(sound)mark(make(card,'p','','voice'),(original?'':shot.character+'　')+sound);
+  if(original&&shot.overlay)mark(make(card,'p'),shot.overlay);
+  const detail=make(card,'details');make(detail,'summary',original?'机位、意图与前后姿势':'检索到的情景包和组内归因');
+  if(original){for(const [k,t] of [['layout','机位'],['purpose','意图'],['entry','起点'],['exit','终点']])make(detail,'p',t+'　'+shot[k]);}
+  else{make(detail,'p','第 '+shot.group+' 组　'+shot.packages.join(' / '));for(const a of shot.adopted){
+    let rule=data.rules[key][a.rule_id],block=make(detail,'div','','rule');
+    make(block,'strong',a.rule_id+'　'+rule.dimension_name);
+    make(block,'p','适用　'+rule.condition);make(block,'p','做法　'+rule.practice);
+    make(block,'p','本组归因　'+a.reason);
+  }
+  if(!shot.adopted.length)make(detail,'p','模型未报告采纳规则。');}
+ }
+ if($('q').value){const m=pane.querySelector('mark');if(m)scroll(m.closest('.card').id)}
+ else if(focus&&scene==='SC03')scroll(data.notes.jump[key][0]);
+}
+for(const b of $('nav').children)b.setAttribute('aria-pressed',b.dataset.scene===scene)}
+function go(s,jump=false){scene=s;focus=jump;$('q').value='';render()}
+data.scenes.forEach((s,i)=>{const b=make($('nav'),'button',(i+1)+'　'+label[i]);b.dataset.scene=s.id;b.onclick=()=>go(s.id)});
+$('jump').onclick=()=>go('SC03',true);$('reset').onclick=()=>go(scene);$('q').oninput=()=>{focus=false;render()};
+go('SC03',true)
+</script></html>

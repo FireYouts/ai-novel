@@ -1,0 +1,21 @@
+{
+  "mapping": [
+    {
+      "group_id": 1,
+      "script_summary": "凯厄斯在走廊被艾里斯质问后震惊，台词为‘Your daughter?’，情绪崩溃前的停顿与反应。",
+      "shot_start": 18,
+      "shot_end": 18,
+      "evidence": "导演分镜18标注凯厄斯‘吃惊的表情’与台词‘Your daughter?’，对应剧本中情绪转折点。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "MC015_18-18_1.1",
+      "dimension": 1,
+      "dimension_name": "分镜节奏",
+      "condition": "角色情绪从压抑转向崩溃前的停顿与台词释放",
+      "practice": "用单镜捕捉角色表情与台词的节奏性突变",
+      "example": "台词‘Your daughter?’前有停顿，镜头推近角色面部，强化情绪转折"
+    }
+  ]
+}

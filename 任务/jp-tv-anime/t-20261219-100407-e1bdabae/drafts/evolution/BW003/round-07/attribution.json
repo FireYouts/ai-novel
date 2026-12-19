@@ -1,0 +1,462 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜的脸，泪痕清晰，呼吸渐缓。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "感受这个。",
+        "dialogue_zh": "感受这个。",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安的指尖触碰莉娜脸颊，湿漉漉的。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "液体。",
+        "dialogue_zh": "液体。",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜笑，任由情绪流露。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "是的。",
+        "dialogue_zh": "是的。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安模仿哭泣，僵硬地摸脸。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "莉娜……疼。",
+        "dialogue_zh": "莉娜……疼。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜笑，瑞安注视她反应。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "瑞安……疼……哭。",
+        "dialogue_zh": "瑞安……疼……哭。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜笑，瑞安注视她反应。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "瑞安，你想留下来吗？",
+        "dialogue_zh": "瑞安，你想留下来吗？",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安注视莉娜，眼神延长。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "想……我想学习这个。",
+        "dialogue_zh": "想……我想学习这个。",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安指眼泪，靠近莉娜。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "跟你学。",
+        "dialogue_zh": "跟你学。",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜特写，两人距离缩小。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "别这么快，你需要时间。我会找人安顿你。",
+        "dialogue_zh": "别这么快，你需要时间。我会找人安顿你。",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW003_3.6",
+        "reason": "莉娜面部特写与瑞安触碰动作均标注‘特写’，符合情感引导阶段对细节聚焦的要求。"
+      },
+      {
+        "rule_id": "BW003_4.8",
+        "reason": "镜头多用平视视角配合情绪同步，如莉娜引导时保持平视强化平等感。"
+      },
+      {
+        "rule_id": "BW003_5.10",
+        "reason": "情感引导阶段镜头多为缓慢推进或固定，如莉娜引导瑞安时镜头稳定推进。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 9
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安神情严肃，面对莉娜。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我来这里是为了找一个人。",
+        "dialogue_zh": "我来这里是为了找一个人。",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜反应瞬间，眼神紧绷。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "谁？",
+        "dialogue_zh": "谁？",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安继续说话，背景模糊。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "一个叫……索娅的人。",
+        "dialogue_zh": "一个叫……索娅的人。",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜质问，镜头聚焦面部表情。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "你为什么要找我妈妈？",
+        "dialogue_zh": "你为什么要找我妈妈？",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安解释，镜头微推至手部。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "瑞安",
+        "dialogue": "他们说她能帮我关掉体内的芯片。",
+        "dialogue_zh": "他们说她能帮我关掉体内的芯片。",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·仓库入口——白天",
+        "visual": "索娅破门而入，镜头从主观视角摇至全景。",
+        "shot_size": "全景",
+        "camera_angle": "微俯",
+        "camera_movement": "摇→全景固定",
+        "character": "索娅",
+        "dialogue": "莉娜，离他远点。",
+        "dialogue_zh": "莉娜，离他远点。",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜挡在瑞安前，镜头特写她手臂。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "不。",
+        "dialogue_zh": "不。",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "索娅逼近，镜头从特写手腕拉至中景。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "索娅",
+        "dialogue": "你不知道他是什么东西。",
+        "dialogue_zh": "你不知道他是什么东西。",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安困惑，镜头低角度仰拍强化压迫感。",
+        "shot_size": "中景",
+        "camera_angle": "低角度仰拍",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "（无对白）",
+        "dialogue_zh": "（无对白）",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "两人拉扯瑞安，镜头手持跟随动作。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持跟随",
+        "character": "索娅 & 莉娜",
+        "dialogue": "（无对白）",
+        "dialogue_zh": "（无对白）",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "袖子被扯破，镜头特写破损处。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "（无对白）",
+        "dialogue_zh": "（无对白）",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW003_1.1",
+        "reason": "冲突爆发阶段使用主观视角→全景→特写推进→手持跟随，强化紧张对抗节奏。"
+      },
+      {
+        "rule_id": "BW003_3.6",
+        "reason": "情感引导阶段使用‘特写’聚焦面部/手部细节，如莉娜质问时的面部特写。"
+      },
+      {
+        "rule_id": "BW003_3.7",
+        "reason": "冲突爆发阶段镜头从特写→中景→全景，强化对抗与环境压迫感。"
+      },
+      {
+        "rule_id": "BW003_4.8",
+        "reason": "情感引导阶段镜头动态变化，如莉娜质问时平视→低角度仰拍，同步情绪张力。"
+      },
+      {
+        "rule_id": "BW003_4.9",
+        "reason": "冲突爆发阶段使用低角度仰拍强化压迫感，如索娅逼近瑞安时。"
+      },
+      {
+        "rule_id": "BW003_5.10",
+        "reason": "情感引导阶段镜头缓慢推进与固定，如莉娜轻触瑞安脸颊时的特写推进。"
+      },
+      {
+        "rule_id": "BW003_5.11",
+        "reason": "冲突爆发阶段使用快速推进与手持跟随，如两人拉扯瑞安时。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 20
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜僵住，看向瑞安和索娅的手腕，疤痕一模一样。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜轻声说话，镜头缓慢推进至手腕特写。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "妈妈，你来自墙内。",
+        "dialogue_zh": "妈妈，你来自墙内。",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "瑞安说话，镜头从特写手腕拉至中景，展现两人对峙。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "瑞安",
+        "dialogue": "他们说，是你建造了这个系统。",
+        "dialogue_zh": "他们说，是你建造了这个系统。",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "索娅情绪失控，镜头从中景快速切至特写面部，手持跟随她动作。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "手持跟随",
+        "character": "索娅",
+        "dialogue": "住口。",
+        "dialogue_zh": "住口。",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜后退一步，镜头从特写拉至中景，展现她站在两人中间。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "莉娜",
+        "dialogue": "你到底做了什么？",
+        "dialogue_zh": "你到底做了什么？",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "索娅深吸气，镜头从中景切换至特写面部，保持固定。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "不是那样的，宝贝。我只设计了最初版本，那是差不多15年前的事了。",
+        "dialogue_zh": "不是那样的，宝贝。我只设计了最初版本，那是差不多15年前的事了。",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜质问，镜头从特写推进至中景，同步情绪张力。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "我说我爸爸和哥哥在我一岁时，死于保护区的饥荒。",
+        "dialogue_zh": "我说我爸爸和哥哥在我一岁时，死于保护区的饥荒。",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "索娅脸色惨白，镜头从中景切换至特写面部，保持固定。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "我今年17岁了，妈妈。你在撒谎。",
+        "dialogue_zh": "我今年17岁了，妈妈。你在撒谎。",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "索娅咬牙，镜头从特写推进至中景，手持跟随动作。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "手持跟随",
+        "character": "索娅",
+        "dialogue": "把这个人带到禁闭室。",
+        "dialogue_zh": "把这个人带到禁闭室。",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "两名居民架着瑞安出门，镜头从中景拉至全景，强化环境压迫感。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "两名居民",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW003_3.6",
+        "reason": "莉娜轻触瑞安脸颊时使用特写，聚焦皮肤纹理；索娅质问时用特写面部，符合情感引导阶段景别规范。"
+      },
+      {
+        "rule_id": "BW003_3.7",
+        "reason": "索娅逼近瑞安镜头从特写→中景→全景，强化对抗与环境压迫感。"
+      },
+      {
+        "rule_id": "BW003_4.8",
+        "reason": "莉娜质问时镜头从平视→低角度仰拍，同步情绪张力与角色控制感。"
+      },
+      {
+        "rule_id": "BW003_4.9",
+        "reason": "索娅逼近瑞安镜头使用低角度仰拍，强化压迫与控制感。"
+      },
+      {
+        "rule_id": "BW003_5.10",
+        "reason": "莉娜引导瑞安时镜头缓慢推进，强化情绪与动作同步。"
+      },
+      {
+        "rule_id": "BW003_5.11",
+        "reason": "索娅逼近瑞安镜头使用手持跟随，强化对抗与紧张感。"
+      }
+    ],
+    "shot_start": 21,
+    "shot_end": 30
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "莉娜质问索娅，镜头从平视→低角度仰拍，强化情绪张力与角色控制感。",
+        "shot_size": "中景",
+        "camera_angle": "低角度仰拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "妈妈！告诉我真相！",
+        "dialogue_zh": "妈妈！告诉我真相！",
+        "shot_id": 31
+      },
+      {
+        "scene": "内景·仓库——白天",
+        "visual": "索娅转身离开，镜头从特写→中景拉远，强化情感收束与空间压迫。",
+        "shot_size": "特写→中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "索娅",
+        "dialogue": "我从未骗过你，只是……有些事，你真的不该知道。",
+        "dialogue_zh": "我从未骗过你，只是……有些事，你真的不该知道。",
+        "shot_id": 32
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW003_4.9",
+        "reason": "冲突爆发阶段使用低角度仰拍强化压迫感与控制感。"
+      },
+      {
+        "rule_id": "BW003_5.11",
+        "reason": "冲突爆发阶段镜头快速推进与手持跟随强化对抗与紧张感。"
+      }
+    ],
+    "shot_start": 31,
+    "shot_end": 32
+  }
+]

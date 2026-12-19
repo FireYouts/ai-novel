@@ -1,0 +1,154 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳指喷泉，达妮卡抛竿，树篱后卫兵欲倒鱼，小女仆按住桶。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇斯纳、达妮卡、卫兵、小女仆",
+        "dialogue": "薇斯纳(指喷泉)：特意挑的，一条鱼都没有！",
+        "dialogue_zh": "薇斯纳(指喷泉)：特意挑的，一条鱼都没有！",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳刚要坐，黑手套抽走折椅。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "快速推进",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳悬空翘腿，达妮卡脚搁椅子。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持跟随",
+        "character": "薇斯纳、达妮卡",
+        "dialogue": "薇斯纳(悬空翘腿)：哎呀，忘了我会飞啦？",
+        "dialogue_zh": "薇斯纳(悬空翘腿)：哎呀，忘了我会飞啦？",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "达妮卡把脚搁上椅子，喷泉哗啦啦。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "达妮卡：没忘。",
+        "dialogue_zh": "达妮卡：没忘。",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳翅膀越扇越快，达妮卡回应。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "薇斯纳、达妮卡",
+        "dialogue": "薇斯纳(翅膀越扇越快)：达妮卡，什么时候还我？",
+        "dialogue_zh": "薇斯纳(翅膀越扇越快)：达妮卡，什么时候还我？",
+        "shot_id": 5
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "达妮卡：钓一条就还你。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "达妮卡：钓一条就还你。",
+        "dialogue_zh": "达妮卡：钓一条就还你。",
+        "shot_id": 6
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "小女仆撕价签，价签停在半空。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "缓慢拉远",
+        "character": "小女仆",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳画外喊破音：别撕了！连签儿一块儿倒！",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "薇斯纳",
+        "dialogue": "薇斯纳(画外喊破音)：别撕了！连签儿一块儿倒！",
+        "dialogue_zh": "薇斯纳(画外喊破音)：别撕了！连签儿一块儿倒！",
+        "shot_id": 8
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "价签停在半空，切黑。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "静止",
+        "character": "价签",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW003_1.1",
+        "reason": "冲突爆发阶段，镜头快速切换与推进，配合环境压迫感与人物动作，强化对抗节奏。"
+      },
+      {
+        "rule_id": "BW009_1.5",
+        "reason": "结尾镜头固定远景，人物背影与环境呼应，强化主题。"
+      },
+      {
+        "rule_id": "HT009_3.12",
+        "reason": "行为冲突后需用中景或小全景收束，强化情绪余韵。"
+      },
+      {
+        "rule_id": "BW003_3.7",
+        "reason": "冲突爆发阶段，镜头从特写→中景→全景，强化对抗与环境压迫感。"
+      },
+      {
+        "rule_id": "HT015_5.5",
+        "reason": "台词具威胁性或情感强度高时，镜头同步缓推或固定，强化语义重量。"
+      },
+      {
+        "rule_id": "BW003_4.9",
+        "reason": "冲突爆发阶段，镜头使用低角度仰拍，强化压迫与控制感。"
+      },
+      {
+        "rule_id": "HT008_5.5",
+        "reason": "运镜需跟随动作或情绪变化，如缓推、跟拍。"
+      },
+      {
+        "rule_id": "BW003_5.10",
+        "reason": "情感引导阶段，镜头缓慢推进与固定，强化情绪与动作同步。"
+      },
+      {
+        "rule_id": "HT018_5.5_multi",
+        "reason": "情绪递进需运镜同步变化，从缓推→缓拉→晃动→固定，强化心理波动。"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "对抗升级需镜头从静态转动态，用固定镜头呈现静态对峙，随后手持跟拍或多景别镜头组呈现动态对抗。"
+      },
+      {
+        "rule_id": "HT002_5.19",
+        "reason": "闪回段落需通过硬切+固定镜头推进，聚焦符号性物件与人物状态。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 9
+  }
+]

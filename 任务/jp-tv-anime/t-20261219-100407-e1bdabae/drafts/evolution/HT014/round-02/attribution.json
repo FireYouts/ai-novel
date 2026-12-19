@@ -1,0 +1,254 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "雨水敲窗，朱利安独坐地板，手抚米洛玩具车",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安手指悬停手机，颤抖犹豫，镜头特写手部与屏幕",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安点击“艾玛”，电话响，镜头从手机缓推至面部",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "朱利安",
+        "dialogue": "嘿，艾玛？我是朱利安。米洛怎么样？他睡了吗？",
+        "dialogue_zh": "嘿，艾玛？我是朱利安。米洛怎么样？他睡了吗？",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "塞琳娜画外音响起，镜头从朱利安嘴部俯拍至手机，低角度压迫感",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "艾玛现在不方便，医生。我是塞琳娜。",
+        "dialogue_zh": "艾玛现在不方便，医生。我是塞琳娜。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安脸色苍白，握紧电话，指节发白，镜头特写手部",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "让我跟米洛说话。就一分钟。",
+        "dialogue_zh": "让我跟米洛说话。就一分钟。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "塞琳娜画外音继续，镜头从手机缓慢拉远至朱利安蜷缩膝盖",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉远",
+        "character": "塞琳娜",
+        "dialogue": "米洛是格雷家的人。他在进行 intensive 的继承人训练——礼仪、语言、骑马。没时间分心...或者和 hired 帮手玩耍。",
+        "dialogue_zh": "米洛是格雷家的人。他在进行 intensive 的继承人训练——礼仪、语言、骑马。没时间分心...或者和 hired 帮手玩耍。",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安呼吸一滞，镜头停顿3秒，特写眼睛红肿与玩具车",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "停顿",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "塞琳娜画外音，镜头从朱利安嘴部俯拍至手机，低角度压迫感",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "别再打电话了。认清你的位置。",
+        "dialogue_zh": "别再打电话了。认清你的位置。",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "电话挂断，朱利安放下手机，蜷缩抱膝，玩具车压额头，泪滑落",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT014_1.1",
+        "reason": "朱利安拨号犹豫时镜头缓推至面部并停顿，配合情绪转折"
+      },
+      {
+        "rule_id": "HT014_2.2",
+        "reason": "朱利安公寓昏暗 vs 格雷庄园明亮形成心理落差对比"
+      },
+      {
+        "rule_id": "HT014_3.3",
+        "reason": "朱利安握手机指节发白，镜头特写手部捕捉触觉细节"
+      },
+      {
+        "rule_id": "HT014_4.4",
+        "reason": "塞琳娜画外音镜头采用低角度仰拍强化压迫感"
+      },
+      {
+        "rule_id": "HT014_5.5",
+        "reason": "朱利安呼吸停顿时镜头拉远，配合情绪递进"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 9
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多独自坐在床边，still 穿着西装。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多打开床头柜抽屉，里面躺着黑色皮革项圈。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多拿起项圈，手指 slowly 抚过皮革与 buckle。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多贴近项圈，闭眼吸气，表情痛苦。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多拇指摩擦项圈处，凝视良久。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多起身，走向窗前，一手紧握项圈。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多望向伦敦天际线，下巴紧咬。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多拿出手机，打给某人。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "取消剩下的会议。我今晚飞回去。",
+        "dialogue_zh": "取消剩下的会议。我今晚飞回去。",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景. 伦敦豪华酒店套房 - 夜晚（插切）",
+        "visual": "维克多结束通话，目光落回项圈。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT014_1.1",
+        "reason": "维克多触碰项圈前镜头停顿，配合情绪转折与闪回感，符合缓推/固定+停顿设计"
+      },
+      {
+        "rule_id": "HT014_2.2",
+        "reason": "暗室与城市灯光对比强化心理落差，符合明暗环境对比实践"
+      },
+      {
+        "rule_id": "HT014_3.3",
+        "reason": "特写镜头捕捉手指抚触项圈、闭眼吸气等微动作，符合情感节点聚焦手部或面部"
+      },
+      {
+        "rule_id": "HT014_5.5",
+        "reason": "维克多打电话前镜头固定，通话时镜头无移动，配合情绪递进与台词停顿"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 18
+  }
+]

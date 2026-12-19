@@ -1,0 +1,487 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "8-1 索恩庄园 书房 深夜 战后 室内",
+        "visual": "凯厄斯转向但丁，低语。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Find out who's behind this. Whoever it is — they're not walking away from it.",
+        "dialogue_zh": "找出幕后之人。无论谁——他们不会就此罢手。",
+        "shot_id": 1
+      },
+      {
+        "scene": "8-1 索恩庄园 书房 深夜 战后 室内",
+        "visual": "但丁点头，眼神凝重。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "Yes, Alpha.",
+        "dialogue_zh": "是的，阿尔法。",
+        "shot_id": 2
+      },
+      {
+        "scene": "8-1 索恩庄园 书房 深夜 战后 室内",
+        "visual": "凯厄斯低语，手轻按桌面。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "And tell Aldric to start preparing for the wedding.",
+        "dialogue_zh": "告诉阿尔德里克开始准备婚礼。",
+        "shot_id": 3
+      },
+      {
+        "scene": "8-1 索恩庄园 书房 深夜 战后 室内",
+        "visual": "但丁惊讶，瞳孔微缩。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "Alpha…",
+        "dialogue_zh": "阿尔法……",
+        "shot_id": 4
+      },
+      {
+        "scene": "8-1 索恩庄园 书房 深夜 战后 室内",
+        "visual": "凯厄斯突然低语，眼神锐利，切近镜头。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "凯厄斯",
+        "dialogue": "Yes, I am going to marry her.",
+        "dialogue_zh": "是的，我将娶她。",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC008_1.1",
+        "reason": "凯厄斯台词后插入停顿，强化情绪转折，配合导演节奏。"
+      },
+      {
+        "rule_id": "MC008_2.2",
+        "reason": "凯厄斯低语时镜头特写手部，暗示秘密与决心。"
+      },
+      {
+        "rule_id": "MC008_3.3",
+        "reason": "‘我将娶她’台词前切换至特写，强化情绪表达。"
+      },
+      {
+        "rule_id": "MC008_4.4",
+        "reason": "凯厄斯低语时正面仰拍，配合压迫感；但丁惊讶时侧面平视，表现心理反应。"
+      },
+      {
+        "rule_id": "MC008_5.5",
+        "reason": "‘我将娶她’台词前缓推至手部，配合情绪升温。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "8-2 索恩庄园 卧室 同一个夜晚 室内",
+        "visual": "凯厄斯坐在艾里斯对面，医疗箱在膝上，一言不发。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "How many years have you been suppressing it?",
+        "dialogue_zh": "你压抑了多少年？",
+        "shot_id": 6
+      },
+      {
+        "scene": "8-2 索恩庄园 卧室 同一个夜晚 室内",
+        "visual": "艾里斯坐在椅子上，肩膀擦伤处被凯厄斯轻触，衣领微开。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Since I can remember.",
+        "dialogue_zh": "从我记事起。",
+        "shot_id": 7
+      },
+      {
+        "scene": "8-2 索恩庄园 卧室 同一个夜晚 室内",
+        "visual": "凯厄斯低头，动作更轻，手部靠近伤口。",
+        "shot_size": "近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "缓推至手部",
+        "character": "凯厄斯",
+        "dialogue": "What does it feel like — suppressing it all the time?",
+        "dialogue_zh": "压抑时感觉如何？",
+        "shot_id": 8
+      },
+      {
+        "scene": "8-2 索恩庄园 卧室 同一个夜晚 室内",
+        "visual": "艾里斯轻声回应，眼神平静，手未动。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "It hurt. But I got used to it.",
+        "dialogue_zh": "很疼，但我习惯了。",
+        "shot_id": 9
+      },
+      {
+        "scene": "8-2 索恩庄园 卧室 同一个夜晚 室内",
+        "visual": "凯厄斯沉默，动作更轻，镜头切至项链特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "This is a very old bloodline... one that no longer exists.",
+        "dialogue_zh": "这是一个非常古老的血统……早已不存在。",
+        "shot_id": 10
+      },
+      {
+        "scene": "8-2 索恩庄园 卧室 同一个夜晚 室内",
+        "visual": "艾里斯抬头，泪滴滑落，嘴角微笑，手覆凯厄斯掌心。",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "缓慢推近手部接触",
+        "character": "艾里斯",
+        "dialogue": "My energy is nothing compared to other wolves, I know that... but — I think… I think… I’ve found someone I want to fight for.",
+        "dialogue_zh": "我的能量比其他狼弱，我知道……但我……我想……我找到了想为她战斗的人。",
+        "shot_id": 11
+      },
+      {
+        "scene": "8-2 索恩庄园 卧室 同一个夜晚 室内",
+        "visual": "凯厄斯凝视艾里斯，面部微裂，未抽走她的手。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC008_1.1",
+        "reason": "台词节点插入静止停顿（如凯厄斯低语后1秒切镜），强化情绪张力。"
+      },
+      {
+        "rule_id": "MC008_2.2",
+        "reason": "项链特写镜头配合台词‘古老的血统’，强化秘密与情感暗示。"
+      },
+      {
+        "rule_id": "MC008_3.3",
+        "reason": "艾里斯手覆凯厄斯掌心动作前切换至近景，强化肢体语言与情绪。"
+      },
+      {
+        "rule_id": "MC008_4.4",
+        "reason": "仰拍表现艾里斯泪中微笑的脆弱，平视表现凯厄斯凝视时的情绪裂痕。"
+      },
+      {
+        "rule_id": "MC008_5.5",
+        "reason": "推近手部动作配合情感升温，固定镜头强化沉默张力。"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 12
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "月光透过落地窗倾泻而入。整个房间被淹没在银色之中。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "凯厄斯站在窗前，背对着艾里斯。他胸口的灼痛已经达到了极限——但他没有回头。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "艾里斯走上前，从背后抱住他。她把脸贴在他的背上，闭上眼睛，紧紧抱住他——没有说一句话。",
+        "shot_size": "中近景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "凯厄斯用双手覆上她的手，将她推开，转过身面对她，声音沙哑：",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至面部",
+        "character": "凯厄斯",
+        "dialogue": "Iris —",
+        "dialogue_zh": "艾里斯——",
+        "shot_id": 16
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "艾里斯没有说话。她仰起脸，吻住了他。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "凯厄斯推开了她。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "拉远",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "艾里斯再次上前。这一次，她的双手揪住了他的衣领，不让他后退。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "凯厄斯的呼吸破碎了。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "她的气息渗入他体内——就像某种古老的良药，压在了燃烧多年的烈火上，一点一点地将其熄灭。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢推近",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "他停止了抵抗，回吻了她。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "8-3 索恩庄园 主卧 满月之夜 室内",
+        "visual": "【VFX】（缓慢叠化——空镜头）月光。松树林。连绵的群山。遥远的星河——时间在深夜中缓慢流淌。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC008_1.1",
+        "reason": "台词节点‘Iris —’后插入静止1秒，强化情绪张力，避免机械切换。"
+      },
+      {
+        "rule_id": "MC008_2.2",
+        "reason": "凯厄斯推拒时镜头特写手部与面部表情，配合身体接触细节，暗示情感与秘密。"
+      },
+      {
+        "rule_id": "MC008_3.3",
+        "reason": "推拒、拥抱、吻等高情绪动作前强制切换至特写或近景，确保导演意图被视觉化。"
+      },
+      {
+        "rule_id": "MC008_4.4",
+        "reason": "凯厄斯推拒时仰拍表现压迫感，拥抱时平拍表现亲密，角度配合角色心理状态。"
+      },
+      {
+        "rule_id": "MC008_5.5",
+        "reason": "推进表现情感升温，拉远表现情感融合，运镜配合动作节奏。"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 23
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "8-4 索恩庄园 走廊 白天 室内",
+        "visual": "凯厄斯与但丁并肩走着，镜头中景跟随两人步伐",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "凯厄斯、但丁",
+        "dialogue": "She's been sleeping more and more.",
+        "dialogue_zh": "她睡得越来越多了。",
+        "shot_id": 24
+      },
+      {
+        "scene": "8-4 索恩庄园 走廊 白天 室内",
+        "visual": "但丁低声说话，镜头静止1秒，聚焦其侧脸",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "Maybe she is just too tired...",
+        "dialogue_zh": "也许她只是太累了……",
+        "shot_id": 25
+      },
+      {
+        "scene": "8-4 索恩庄园 走廊 白天 室内",
+        "visual": "凯厄斯转身，镜头从中景切至近景，聚焦其面部表情",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推近",
+        "character": "凯厄斯",
+        "dialogue": "I don't know, I have a doctor look at her just in case.",
+        "dialogue_zh": "我不知道，我会让医生看看她以防万一。",
+        "shot_id": 26
+      },
+      {
+        "scene": "8-5 索恩庄园 主卧 白天 室内",
+        "visual": "凯厄斯转身走向卧室，镜头从近景拉远至中景，跟随其背影",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "拉远",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC008_1.1",
+        "reason": "对话节点插入静止1秒强化情绪张力，如但丁台词后镜头停顿。"
+      },
+      {
+        "rule_id": "MC008_3.3",
+        "reason": "凯厄斯关键台词前切换至近景强化情绪表达。"
+      },
+      {
+        "rule_id": "MC008_5.5",
+        "reason": "推近镜头配合凯厄斯台词，拉远镜头伴随转身动作。"
+      }
+    ],
+    "shot_start": 24,
+    "shot_end": 27
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "8-5 索恩庄园 主卧 白天 室内",
+        "visual": "凯厄斯站在床边，凝视睡着的艾里斯。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "You’ve been sleeping twelve, thirteen hours a day lately... Are you really that tired?",
+        "dialogue_zh": "你最近睡了十二、十三个小时……真的那么累吗？",
+        "shot_id": 28
+      },
+      {
+        "scene": "8-5 索恩庄园 主卧 白天 室内",
+        "visual": "艾里斯半睁眼，眨动眼睛看向凯厄斯。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "What time is it?",
+        "dialogue_zh": "几点了？",
+        "shot_id": 29
+      },
+      {
+        "scene": "8-5 索恩庄园 主卧 白天 室内",
+        "visual": "凯厄斯未答，转向她，语气轻柔。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I’ve made an appointment for you at the hospital today. Just a routine checkup.",
+        "dialogue_zh": "我今天给你约了医院，只是例行检查。",
+        "shot_id": 30
+      },
+      {
+        "scene": "8-5 索恩庄园 主卧 白天 室内",
+        "visual": "艾里斯坐起，伸手从背后抱住凯厄斯，脸颊贴背。",
+        "shot_size": "近景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "I’m fine... I have class this afternoon.",
+        "dialogue_zh": "我很好……下午有课。",
+        "shot_id": 31
+      },
+      {
+        "scene": "8-5 索恩庄园 主卧 白天 室内",
+        "visual": "凯厄斯转过身，将她搂入怀中，轻叹。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I’ll drop you off at campus right after the checkup.",
+        "dialogue_zh": "检查完我就送你去学校。",
+        "shot_id": 32
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC008_1.1",
+        "reason": "凯厄斯低语后镜头停顿1秒，强化情绪张力。"
+      },
+      {
+        "rule_id": "MC008_3.3",
+        "reason": "艾里斯坐起拥抱动作前切换至近景，强化肢体语言。"
+      },
+      {
+        "rule_id": "MC008_4.4",
+        "reason": "凯厄斯拥抱时平拍，表现亲密；艾里斯半睁眼时正面，表现迷糊。"
+      },
+      {
+        "rule_id": "MC008_5.5",
+        "reason": "凯厄斯低语后镜头固定，对话后无运镜推进，符合情绪缓和节奏。"
+      }
+    ],
+    "shot_start": 28,
+    "shot_end": 32
+  }
+]

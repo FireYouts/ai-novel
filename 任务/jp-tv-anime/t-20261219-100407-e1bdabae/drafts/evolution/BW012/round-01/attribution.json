@@ -1,0 +1,773 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "冷光，伊莱亚斯被束缚在透明力场中。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "你们想去核心？",
+        "dialogue_zh": "你们想去核心？",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "瑞安和莉娜站在对面。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安、莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "特写：伊莱亚斯的脸。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "抱歉，不是爸爸不让你们去，是根本不允许。",
+        "dialogue_zh": "抱歉，不是爸爸不让你们去，是根本不允许。",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "冲突开场用中景+特写交替推进情绪张力，符合节奏条件。"
+      },
+      {
+        "rule_id": "BW012_1.2",
+        "reason": "信息揭露通过特写强化台词冲击，符合镜头聚焦条件。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "莉娜上前一步，眼神锐利，满是不信任。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我们不行，但你可以。",
+        "dialogue_zh": "我们不行，但你可以。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "伊莱亚斯打量着瑞安，露出一丝几乎看不见的笑容。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "不，没人能进入核心，除了你们的妈妈。",
+        "dialogue_zh": "不，没人能进入核心，除了你们的妈妈。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "莉娜狠狠一拳打向伊莱亚斯，他倒在地上，咳着血，却依旧在笑。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "伊莱亚斯倒地咳嗽，嘴角带笑，镜头保持近景。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "莉娜逼近，怒吼，背景墙模糊。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我们没时间浪费，给我们指路，不然现在就杀了你，烧掉这面墙。",
+        "dialogue_zh": "我们没时间浪费，给我们指路，不然现在就杀了你，烧掉这面墙。",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "冲突开场三角色对峙后迅速推进台词与情绪张力，分镜1-2中景→特写交替强化节奏。"
+      },
+      {
+        "rule_id": "BW012_1.4",
+        "reason": "情感对峙通过带关系特写+对视镜头强化心理，莉娜怒吼时镜头固定近景对峙。"
+      },
+      {
+        "rule_id": "BW012_1.5",
+        "reason": "系统警告与抉择用镜头推进+特写强化压迫感，莉娜台词伴随镜头推进至面部。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 8
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "伊莱亚斯站在舱内中央，背景是金属墙壁与闪烁警报灯。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "哎呀呀……你们这两个小坏蛋。确实有备用方案，不得不说，你们的妈妈很聪明。",
+        "dialogue_zh": "哎呀呀……你们这两个小坏蛋。确实有备用方案，不得不说，你们的妈妈很聪明。",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "镜头推近至莉娜面部特写，她紧咬牙关，眼神怒视伊莱亚斯。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "莉娜",
+        "dialogue": "你不配提我妈妈！",
+        "dialogue_zh": "你不配提我妈妈！",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "伊莱亚斯转身，镜头跟随其视线扫向舱壁后方的控制面板，暗示数据后门。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "摇",
+        "character": "伊莱亚斯",
+        "dialogue": "索娅离开后，我发现她用孩子们的数据建造了一个后门，而你们两个，就是钥匙。",
+        "dialogue_zh": "索娅离开后，我发现她用孩子们的数据建造了一个后门，而你们两个，就是钥匙。",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "瑞安紧咬牙关，面部特写，镜头固定，强调情绪压抑。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "冲突开场用中景+特写交替，推进情绪张力。"
+      },
+      {
+        "rule_id": "BW012_1.2",
+        "reason": "信息揭露镜头跟随角色视线强化悬念。"
+      },
+      {
+        "rule_id": "BW012_1.4",
+        "reason": "情感对峙用带关系特写+对视强化心理张力。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 12
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·档案界面——片刻后",
+        "visual": "数据流开启，瑞安和莉娜同时连接",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "需要合并数据——数据集不完整",
+        "dialogue_zh": "需要合并数据——数据集不完整",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·档案界面——片刻后",
+        "visual": "莉娜犹豫片刻，将自己的数据流与瑞安相连",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·档案界面——片刻后",
+        "visual": "画面：两组数据形态——混乱的与规整的，相互融合",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "推",
+        "character": "系统界面",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·档案界面——片刻后",
+        "visual": "系统显示：检测到遗留签名——01",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "检测到遗留签名——01",
+        "dialogue_zh": "检测到遗留签名——01",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·档案界面——片刻后",
+        "visual": "屏障解锁",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "系统界面",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.3",
+        "reason": "数据交互镜头用特写+缓慢推进呈现系统解锁，符合规则实践"
+      },
+      {
+        "rule_id": "BW012_1.5",
+        "reason": "系统警告与抉择镜头推进至近景强化压迫感，符合规则实践"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 17
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "两人快步前行，肩膀几乎相碰。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "莉娜问：你害怕吗？",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "你害怕吗？",
+        "dialogue_zh": "你害怕吗？",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "瑞安答：我不否认，有点怕。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我不否认，有点怕。",
+        "dialogue_zh": "我不否认，有点怕。",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "莉娜说：无论你在哪里，我都会陪在你身边。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "无论你在哪里，我都会陪在你身边。",
+        "dialogue_zh": "无论你在哪里，我都会陪在你身边。",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "通道尽头——一扇密封门。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "系统提示：进入核心需要完全同步。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "进入核心需要完全同步。",
+        "dialogue_zh": "进入核心需要完全同步。",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "停顿。禁用所有情绪模块。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "开场用中景转近景交替，强化心理张力与环境压迫。"
+      },
+      {
+        "rule_id": "BW012_1.2",
+        "reason": "系统提示镜头特写，配合信息揭露强化悬念。"
+      },
+      {
+        "rule_id": "BW012_1.5",
+        "reason": "系统警告停顿后镜头固定特写，强化压迫感。"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 24
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "伊莱亚斯大喊，镜头从全景拉近至中景",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "伊莱亚斯",
+        "dialogue": "哦，我忘了告诉你们，你们还有个很棒的爸爸。",
+        "dialogue_zh": "哦，我忘了告诉你们，你们还有个很棒的爸爸。",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "特写：莉娜抗拒，满心恐惧",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "不。",
+        "dialogue_zh": "不。",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "伊莱亚斯大笑，镜头从中景推至近景",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "伊莱亚斯",
+        "dialogue": "为了保护孩子不受有害情绪影响，一旦进入核心，所有情绪都会被永久清除。",
+        "dialogue_zh": "为了保护孩子不受有害情绪影响，一旦进入核心，所有情绪都会被永久清除。",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "瑞安凝视大门，镜头从中景缓慢横移至近景",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "横移",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "伊莱亚斯质问，镜头从近景拉远至中景",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "伊莱亚斯",
+        "dialogue": "所以现在，你们还想进去吗？",
+        "dialogue_zh": "所以现在，你们还想进去吗？",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "瑞安坚定回应，镜头固定特写",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我来。",
+        "dialogue_zh": "我来。",
+        "shot_id": 30
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "冲突开场三角色对峙后迅速推进台词与情绪张力，镜头从环境拉近至面部强化心理压迫。"
+      },
+      {
+        "rule_id": "BW012_1.2",
+        "reason": "信息揭露配合镜头跟随角色视线或特写，伊莱亚斯台词配合推镜强化冲击。"
+      },
+      {
+        "rule_id": "BW012_1.4",
+        "reason": "情感对峙通过带关系特写+对视镜头强化心理张力，莉娜抗拒与瑞安抉择形成对峙。"
+      },
+      {
+        "rule_id": "BW012_1.5",
+        "reason": "系统警告与抉择用镜头推进+特写强化压迫感，瑞安决定时镜头从中景推进至近景。"
+      }
+    ],
+    "shot_start": 25,
+    "shot_end": 30
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "莉娜抓住瑞安手臂，两人对峙。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜、瑞安",
+        "dialogue": "我们一起。",
+        "dialogue_zh": "我们一起。",
+        "shot_id": 31
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "瑞安摇头，表情决绝。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我不会让你再承受一次。如果我出了问题——",
+        "dialogue_zh": "我不会让你再承受一次。如果我出了问题——",
+        "shot_id": 32
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "瑞安停顿，眼神坚定。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "就关闭我。",
+        "dialogue_zh": "就关闭我。",
+        "shot_id": 33
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "莉娜未松手，两人手部紧绷特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 34
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "两人争抢数据接口，瑞安先得。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "推至手部",
+        "character": "莉娜、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "莉娜夺回接口，瑞安扑向她。",
+        "shot_size": "中近景",
+        "camera_angle": "过肩",
+        "camera_movement": "推至面部",
+        "character": "莉娜、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 36
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "瑞安将接口植入体内，动作完成。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 37
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "冲突开场用中景+特写交替，强化情绪张力。"
+      },
+      {
+        "rule_id": "BW012_1.4",
+        "reason": "情感对峙用带关系特写+对视镜头强化心理。"
+      },
+      {
+        "rule_id": "BW012_1.6",
+        "reason": "牺牲场景通过动作+数据交互+情绪爆发呈现。"
+      }
+    ],
+    "shot_start": 31,
+    "shot_end": 37
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "莉娜绝望大喊，镜头从中景拉近至面部特写",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "莉娜",
+        "dialogue": "不！！！",
+        "dialogue_zh": "不！！！",
+        "shot_id": 38
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "瑞安转身向前，镜头从中景跟随其背影推进至近景",
+        "shot_size": "近景",
+        "camera_angle": "背面",
+        "camera_movement": "推",
+        "character": "瑞安",
+        "dialogue": "我先找到的，让我来，求你了。",
+        "dialogue_zh": "我先找到的，让我来，求你了。",
+        "shot_id": 39
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "系统界面弹出，镜头特写瑞安面部，表情逐渐平静",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "情绪抑制——启动",
+        "dialogue_zh": "情绪抑制——启动",
+        "shot_id": 40
+      },
+      {
+        "scene": "内景·核心通道——连续",
+        "visual": "大门开启，镜头从特写缓慢拉远至全景",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 41
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "冲突开场用中景→特写交替，强化情绪张力"
+      },
+      {
+        "rule_id": "BW012_1.3",
+        "reason": "系统启动用特写+缓慢推进镜头呈现技术感"
+      },
+      {
+        "rule_id": "BW012_1.4",
+        "reason": "情感对峙用固定特写强化心理状态"
+      },
+      {
+        "rule_id": "BW012_1.5",
+        "reason": "系统警告镜头推进至面部强化压迫感"
+      },
+      {
+        "rule_id": "BW012_1.7",
+        "reason": "结局镜头从动作推进至系统反馈完成闭环"
+      }
+    ],
+    "shot_start": 38,
+    "shot_end": 41
+  },
+  {
+    "group_id": 9,
+    "shots": [
+      {
+        "scene": "内景·核心室——连续",
+        "visual": "瑞安走进去。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 42
+      },
+      {
+        "scene": "内景·核心室——连续",
+        "visual": "他身后——大门关闭。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 43
+      },
+      {
+        "scene": "内景·核心室——连续",
+        "visual": "莉娜被留在外面。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 44
+      },
+      {
+        "scene": "内景·核心室——连续",
+        "visual": "特写：她的脸——恐惧蔓延。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 45
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安站在中央。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 46
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统\n融合中。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "融合中。",
+        "dialogue_zh": "融合中。",
+        "shot_id": 47
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "数据连接到他身上。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 48
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "特写：他的眼睛——空洞。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 49
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "开场用全景转中景+特写交替，强化环境压迫与心理张力。"
+      },
+      {
+        "rule_id": "BW012_1.3",
+        "reason": "系统融合镜头用特写+缓慢推进，配合数据交互特效，强化技术感。"
+      },
+      {
+        "rule_id": "BW012_1.5",
+        "reason": "系统警告前镜头推进至面部特写，强化心理压迫感。"
+      }
+    ],
+    "shot_start": 42,
+    "shot_end": 49
+  },
+  {
+    "group_id": 10,
+    "shots": [
+      {
+        "scene": "内景·观测层",
+        "visual": "伊莱亚斯挣脱束缚，缓缓露出笑容。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 50
+      },
+      {
+        "scene": "内景·观测层",
+        "visual": "伊莱亚斯开口，镜头推进至面部特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "伊莱亚斯",
+        "dialogue": "命运啊……你终究还是自己走进了圈套。",
+        "dialogue_zh": "命运啊……你终究还是自己走进了圈套。",
+        "shot_id": 51
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.1",
+        "reason": "开场由中景转特写，配合台词推进情绪张力。"
+      },
+      {
+        "rule_id": "BW012_1.2",
+        "reason": "台词内容通过特写强化信息冲击，符合揭露类镜头规则。"
+      }
+    ],
+    "shot_start": 50,
+    "shot_end": 51
+  }
+]

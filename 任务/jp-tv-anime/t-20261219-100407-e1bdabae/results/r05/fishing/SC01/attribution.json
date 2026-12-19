@@ -1,0 +1,136 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "薇斯纳趴在湖底巨石上，把鲈鱼挂上系蓝结的钩。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "黑手套拍拍她的肩，替她撕下鱼尾价签。",
+        "shot_size": "近景",
+        "camera_angle": "微俯",
+        "camera_movement": "推近",
+        "character": "黑手套",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "她点头谢过，游开半米。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "[SFX] 拨弦漏了一拍。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "她倒游回来。达妮卡还在等她。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "薇斯纳探头一瞧。达妮卡背后也藏着条鲈鱼！",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "两条鲈鱼并排定格。气泡倒灌，线轮倒转，天光倒回清晨。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "两条鲈鱼",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT006_1.4",
+        "reason": "镜头从单人特写转多角色对峙，强化关系转折。"
+      },
+      {
+        "rule_id": "MC013_2.5",
+        "reason": "权力交接需视觉对称与空间压迫感。"
+      },
+      {
+        "rule_id": "BW001_4.4",
+        "reason": "角色对峙或威胁场景需使用俯视/仰视/过肩构图，制造权力或压迫感。"
+      },
+      {
+        "rule_id": "HT003_4.4",
+        "reason": "权力反转需俯视→平视→侧视，强化角色地位变化。"
+      },
+      {
+        "rule_id": "BW008_4.4",
+        "reason": "角色情绪需通过角度强化，如仰视表现震惊，平视表现平等或冷静。"
+      },
+      {
+        "rule_id": "HT017_4.4",
+        "reason": "权力/控制场景需用俯视或低机位，情感脆弱场景需用平视或仰视。"
+      },
+      {
+        "rule_id": "BW002_4.4_multi",
+        "reason": "情绪低落或崩溃时，镜头俯拍或仰拍，强化心理状态。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "角色情绪变化需配合角度从俯视/平视/仰视切换。"
+      },
+      {
+        "rule_id": "MC003_4.4",
+        "reason": "能量爆发用仰拍强化压迫感，情感对峙用平视或微俯强化平等与张力。"
+      },
+      {
+        "rule_id": "HT007_4.4",
+        "reason": "权力施加者进入画面时，镜头角度由平视转为俯视或侧面仰拍，强化控制感。"
+      },
+      {
+        "rule_id": "BW011_4.4",
+        "reason": "对峙镜头用平视固定，情绪转折镜头用侧后方推入，制造角色心理距离或压迫感。"
+      },
+      {
+        "rule_id": "HT009_4.13",
+        "reason": "环境铺垫需用平视或俯视建立空间氛围，角色反应需用俯视或过肩建立压迫感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 7
+  }
+]

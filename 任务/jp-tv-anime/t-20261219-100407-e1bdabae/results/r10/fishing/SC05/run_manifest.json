@@ -1,0 +1,21 @@
+{
+  "model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "scenario_count": 11,
+  "top_k": 3,
+  "group_count": 1,
+  "shot_count": 9,
+  "inputs": {
+    "screenplay": {
+      "name": "SC05.md",
+      "sha256": "a34b3a88f9436de94933391111d20e57b91585df2967a6869bee2b30ed09f107"
+    },
+    "vocabulary": {
+      "name": "vocabulary.md",
+      "sha256": "b610f4106d320328dc06517927220109e5e57746cc3b73a739687c7bb3d57f1e"
+    },
+    "scenario_set": {
+      "name": "scenarios.json",
+      "sha256": "31c9cd93cce7c3a2dbdd754d7b375713db9814bf7ae1c6319a39ccaced26a562"
+    }
+  }
+}

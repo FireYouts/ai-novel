@@ -1,0 +1,375 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "温暖的金色光芒从水晶吊灯上 shimmer。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "上流社会的宾客们手持香槟低声交谈。弦乐四重奏轻柔地哼鸣。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "朱利安（29岁），身着朴素廉价的深色西装，潜伏在阴影中，紧握着一个香槟 flute。他的眼睛 franticly 扫视，寻找米洛。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "音乐 subtly 增强，营造不安感。朱利安握紧酒杯——杯梗发出吱嘎声。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT005_1.1",
+        "reason": "镜头在朱利安搜寻时插入缓推与停顿，配合音效制造情绪突变"
+      },
+      {
+        "rule_id": "HT005_2.2",
+        "reason": "特写镜头捕捉酒杯吱嘎声与手部紧握动作，强化紧张感"
+      },
+      {
+        "rule_id": "HT005_3.3",
+        "reason": "景别术语如‘中近景’‘特写’准确对应画面主体范围"
+      },
+      {
+        "rule_id": "HT005_4.4",
+        "reason": "朱利安视角用侧面+正面切换，强化主观压迫感"
+      },
+      {
+        "rule_id": "HT005_5.5",
+        "reason": "镜头从全景→中景→中近景→特写，配合动作节奏递进"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "玻璃杯碎裂声划破空气，房间陷入寂静，四重奏停止。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "一声尖锐的玻璃杯敲击声划破空气。",
+        "dialogue_zh": "一声尖锐的玻璃杯敲击声划破空气。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "聚光灯照亮 grand 楼梯，维克多·格雷影子拉长，缓慢走下楼梯。",
+        "shot_size": "全景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至人物",
+        "character": "维克多·格雷",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT005_1.1",
+        "reason": "碎裂声后静止镜头+缓推强化情绪转折点，避免连续静态导致断层"
+      },
+      {
+        "rule_id": "HT005_3.3",
+        "reason": "使用‘全景’景别准确表达人物与空间关系"
+      },
+      {
+        "rule_id": "HT005_5.5",
+        "reason": "缓推运镜配合维克多走下楼梯的动作，强化情绪递进"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 6
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "维克多通过麦克风致辞，全场静默。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "感谢你们的到来...四年前，我的生命永远改变了...当我的儿子米洛来到这个世界。",
+        "dialogue_zh": "感谢你们的到来...四年前，我的生命永远改变了...当我的儿子米洛来到这个世界。",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "朱利安抬头凝视，香槟杯剧烈颤抖。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT005_1.1",
+        "reason": "维克多台词后插入缓推镜头，制造情绪转折节奏"
+      },
+      {
+        "rule_id": "HT005_2.2",
+        "reason": "香槟杯颤抖特写强化朱利安生理反应"
+      },
+      {
+        "rule_id": "HT005_4.4",
+        "reason": "朱利安正面凝视镜头强化心理压迫感"
+      },
+      {
+        "rule_id": "HT005_5.5",
+        "reason": "从全景固定→中近景缓推，配合情绪递进"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 8
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "心跳声回荡，朱利安静立原地，呼吸急促。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "快速闪回：米洛睁眼，泪水在眼眶打转，瞳孔放大。",
+        "shot_size": "特写",
+        "camera_angle": "主观视角",
+        "camera_movement": "静止定格",
+        "character": "米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "四年前维克多背影消失于门后，衣角飘动。",
+        "shot_size": "远景",
+        "camera_angle": "背面",
+        "camera_movement": "缓推至背影",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "请柬特写：烫金“格雷”字样，纸面微颤。",
+        "shot_size": "大特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "手持微抖",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT005_1.1",
+        "reason": "心跳声强化紧张，镜头固定+停顿制造情绪突变点"
+      },
+      {
+        "rule_id": "HT005_2.2",
+        "reason": "米洛眼神特写+泪水细节强化心理压迫感"
+      },
+      {
+        "rule_id": "HT005_3.3",
+        "reason": "景别术语如‘特写’‘大特写’‘远景’准确对应画面范围"
+      },
+      {
+        "rule_id": "HT005_4.4",
+        "reason": "闪回使用主观视角强化记忆/情绪主观性"
+      },
+      {
+        "rule_id": "HT005_5.5",
+        "reason": "运镜从固定→缓推→手持抖动，配合心理节奏递进"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 12
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "朱利安缓慢后退，半隐入罗马柱阴影，手摸索出口。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "维克多 leisurely 扫视人群，目光突然凝固于柱子边缘。",
+        "shot_size": "全景",
+        "camera_angle": "正面",
+        "camera_movement": "横移",
+        "character": "维克多",
+        "dialogue": "他眼神 sharpened。 narrowing。",
+        "dialogue_zh": "他眼神锐化。收紧。",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT005_1.1",
+        "reason": "朱利安后退与维克多扫视构成情绪转折，镜头静止+横移切镜制造节奏突变"
+      },
+      {
+        "rule_id": "HT005_2.2",
+        "reason": "维克多眼神变化通过特写暗示（虽未显式拍眼，但台词+镜头停顿强化）"
+      },
+      {
+        "rule_id": "HT005_4.4",
+        "reason": "维克多锁定目标时镜头正面+横移强化其主观监视感"
+      },
+      {
+        "rule_id": "HT005_5.5",
+        "reason": "朱利安动作→维克多扫视→镜头横移，符合情绪递进运镜节奏"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 14
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "维克多 impassive 的脸扭曲了。他的嘴角慢慢弯起一个 chilling 的假笑。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "黑暗的眼睛直直穿透人群，将朱利安钉在原处——无处可逃。",
+        "shot_size": "中近景",
+        "camera_angle": "过肩+微仰",
+        "camera_movement": "缓推至朱利安",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "尖锐的鹰一般的锁定声。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "静止定格",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT005_1.1",
+        "reason": "镜头在维克多面部特写后插入静止定格，配合音效制造情绪突变"
+      },
+      {
+        "rule_id": "HT005_2.2",
+        "reason": "维克多面部扭曲与眼神穿透用特写强化心理压迫"
+      },
+      {
+        "rule_id": "HT005_4.4",
+        "reason": "朱利安视角切换为过肩+微仰，强化被锁定的主观感受"
+      },
+      {
+        "rule_id": "HT005_5.5",
+        "reason": "镜头从特写→中近景缓推→全景静止，配合情绪递进"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 17
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园宴会厅 - 夜晚",
+        "visual": "画面定格于维克多掠食者的凝视——冰冷、饥饿、绝对。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT005_1.1",
+        "reason": "定格镜头强化情绪转折点，配合‘凝视’动作制造节奏突变"
+      },
+      {
+        "rule_id": "HT005_2.2",
+        "reason": "特写镜头捕捉凝视细节，强化压迫感与心理张力"
+      },
+      {
+        "rule_id": "HT005_4.4",
+        "reason": "正面角度配合‘凝视’动作，强化角色心理压迫感"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 18
+  }
+]

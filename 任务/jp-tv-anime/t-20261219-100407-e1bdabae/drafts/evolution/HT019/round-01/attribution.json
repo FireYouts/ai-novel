@@ -1,0 +1,264 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外景. 格雷庄园 - 大门 - 傍晚",
+        "visual": "巨大的 wrought-iron 大门 looming 在落日的金色余晖中，投下长长的阴影，像 barriers 一样 stretched 过车道。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外景. 格雷庄园 - 大门 - 傍晚",
+        "visual": "朱利安隐藏在石柱深影中，穿着 trench coat，衣领竖起。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外景. 格雷庄园 - 大门 - 傍晚",
+        "visual": "朱利安脸庞疲惫却坚定，眼睛空洞但安详。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "（旁白）她是对的。保护你的唯一方法...就是消失。",
+        "dialogue_zh": "她是对的。保护你的唯一方法...就是消失。",
+        "shot_id": 3
+      },
+      {
+        "scene": "外景. 格雷庄园 - 大门 - 傍晚",
+        "visual": "一阵 gentle 的风 rustles 附近的叶子。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT019_2.2",
+        "reason": "大门阴影如屏障，风拂树叶隐喻角色内心挣扎与释放。"
+      },
+      {
+        "rule_id": "HT019_3.3",
+        "reason": "旁白情感转折时镜头聚焦面部近景，强化情绪传递。"
+      },
+      {
+        "rule_id": "HT019_5.5",
+        "reason": "旁白‘消失’时镜头从近景缓推至中景，同步节奏强化空间分离感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景. 格雷庄园 - 花园 - 继续（朱利安透过栏杆的 POV）",
+        "visual": "远处，阳光照耀的草坪上：米洛玩着玩具。维克多站在附近，手插口袋， calm 地 watching。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛、维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "外景. 格雷庄园 - 花园 - 继续（朱利安透过栏杆的 POV）",
+        "visual": "朱利安把额头抵在冰冷的栏杆上。泪滑下脸颊。",
+        "shot_size": "中近景",
+        "camera_angle": "主观视角",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外景. 格雷庄园 - 花园 - 继续（朱利安透过栏杆的 POV）",
+        "visual": "尽管流泪，嘴唇还是弯成颤抖、充满爱意、心碎的微笑—— memorizing 米洛的脸。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外景. 格雷庄园 - 花园 - 继续（朱利安透过栏杆的 POV）",
+        "visual": "朱利安（旁白）（破碎的抽泣）我不能给你世界，米洛。不是帝国，不是 legacy。但我能给你一个完美的未来——干净、无瑕的。你应得的。你应得我永远无法成为的一切。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "我不能给你世界，米洛。不是帝国，不是 legacy。但我能给你一个完美的未来——干净、无瑕的。你应得的。你应得我永远无法成为的一切。",
+        "dialogue_zh": "我不能给你世界，米洛。不是帝国，不是 legacy。但我能给你一个完美的未来——干净、无瑕的。你应得的。你应得我永远无法成为的一切。",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT019_1.1",
+        "reason": "旁白情绪递进时镜头节奏放缓，配合朱利安凝视与微笑动作，强化心理张力。"
+      },
+      {
+        "rule_id": "HT019_2.2",
+        "reason": "阳光草坪与栏杆构成视觉屏障隐喻隔绝感，环境具象化情绪。"
+      },
+      {
+        "rule_id": "HT019_3.3",
+        "reason": "旁白情感转折时镜头聚焦朱利安面部特写，强化心碎与爱意传递。"
+      },
+      {
+        "rule_id": "HT019_4.4",
+        "reason": "主观视角配合朱利安心理状态，无仰拍或低机位，未触发该规则适用条件。"
+      },
+      {
+        "rule_id": "HT019_5.5",
+        "reason": "旁白情绪递进时镜头保持静止，未使用缓推/拉等运动，不满足条件。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 8
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "外景. 格雷庄园 - 花园",
+        "visual": "米洛停止玩耍，好奇地、充满希望地看向大门。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "外景. 格雷庄园 - 花园",
+        "visual": "朱利安呼吸一滞，后退一步，躲藏于阴影中。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓拉",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "外景. 格雷庄园 - 花园",
+        "visual": "朱利安（旁白）低语告别：‘再见，我亲爱的宝贝。’",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "再见，我亲爱的宝贝。",
+        "dialogue_zh": "再见，我亲爱的宝贝。",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT019_1.1",
+        "reason": "旁白情绪转折时镜头从静止转为缓慢后退，强化心理张力。"
+      },
+      {
+        "rule_id": "HT019_2.2",
+        "reason": "大门阴影隐喻隔绝，风拂树叶暗示情绪流动。"
+      },
+      {
+        "rule_id": "HT019_3.3",
+        "reason": "旁白情感转折时镜头聚焦面部，强化心碎感。"
+      },
+      {
+        "rule_id": "HT019_4.4",
+        "reason": "仰拍镜头象征角色精神脱离，强化告别仪式感。"
+      },
+      {
+        "rule_id": "HT019_5.5",
+        "reason": "镜头从近景缓推至面部，配合旁白节奏推进情感分离。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 11
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "外景. 格雷庄园 - 花园",
+        "visual": "朱利安转身面向大门，表情由悲伤转为死寂决绝。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "外景. 格雷庄园 - 花园",
+        "visual": "朱利安拉紧外套，步伐坚定走向空荡大门。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓拉",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "外景. 格雷庄园 - 花园",
+        "visual": "大门阴影如屏障，风拂空枝，暗示隔绝与释放。",
+        "shot_size": "远景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT019_1.1",
+        "reason": "旁白情绪转折时镜头从静态中景转缓拉全景，强化心理张力。"
+      },
+      {
+        "rule_id": "HT019_2.2",
+        "reason": "大门阴影隐喻隔绝，风拂枝暗示情绪流动。"
+      },
+      {
+        "rule_id": "HT019_3.3",
+        "reason": "朱利安表情转变用中景聚焦面部与动作，强化情感传递。"
+      },
+      {
+        "rule_id": "HT019_4.4",
+        "reason": "转身镜头从背面转为平视，配合决绝感。"
+      },
+      {
+        "rule_id": "HT019_5.5",
+        "reason": "缓拉镜头配合‘消失’旁白，强化空间与情感分离。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 14
+  }
+]

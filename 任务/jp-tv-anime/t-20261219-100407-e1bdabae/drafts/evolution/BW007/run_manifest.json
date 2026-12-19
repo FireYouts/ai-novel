@@ -1,0 +1,24 @@
+{
+  "episode_id": "BW007",
+  "rounds": 10,
+  "generation_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "scorer_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "inputs": {
+    "screenplay": {
+      "name": "script.md",
+      "sha256": "69dbd6f3f318b6d5830d20d0137abe2d18319048afae2f06e3ab9ae297ea9cfd"
+    },
+    "director_storyboard": {
+      "name": "reference.csv",
+      "sha256": "62ba19fb815894416b698d4a138c0ffe02c2a23b68ff2881c4a8976dae295b9d"
+    },
+    "vocabulary": {
+      "name": "vocabulary.md",
+      "sha256": "b610f4106d320328dc06517927220109e5e57746cc3b73a739687c7bb3d57f1e"
+    },
+    "scoring_rubric": {
+      "name": "align.md",
+      "sha256": "c6cb37c5695cfc5161a4537a8ef4bf38359d60d88004c1b4ca4202db7054e748"
+    }
+  }
+}

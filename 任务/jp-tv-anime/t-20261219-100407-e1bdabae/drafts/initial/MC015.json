@@ -1,0 +1,74 @@
+{
+  "mapping": [
+    {
+      "group_id": 1,
+      "script_summary": "走廊对峙场景，两人情绪递进，从对话到情感爆发，最终因外部事件中断。",
+      "shot_start": 1,
+      "shot_end": 2,
+      "evidence": "剧本中台词情绪从‘不屈’到‘冷笑’再到‘崩溃’，分镜镜头从固定到推移，配合角色情绪变化。"
+    },
+    {
+      "group_id": 1,
+      "script_summary": "对话推进中，镜头聚焦于角色面部与肢体语言，强化情绪张力。",
+      "shot_start": 3,
+      "shot_end": 5,
+      "evidence": "台词情绪递进，镜头从MS切换至MCU并推近，配合角色情绪转折。"
+    },
+    {
+      "group_id": 1,
+      "script_summary": "外部事件介入时，镜头从人物对话转为环境动态，制造戏剧转折。",
+      "shot_start": 9,
+      "shot_end": 10,
+      "evidence": "Dante出现时镜头手持移动，从WS转MS，配合角色反应。"
+    },
+    {
+      "group_id": 1,
+      "script_summary": "角色情绪崩溃时，镜头从固定转为推近与俯拍，强化情感冲击。",
+      "shot_start": 15,
+      "shot_end": 17,
+      "evidence": "Iris情绪崩溃，镜头从MS推至MCU俯拍，配合台词‘眼睛红了’与‘声音破碎’。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "MC015_1.1",
+      "dimension": 1,
+      "dimension_name": "分镜节奏",
+      "condition": "台词情绪递进时，镜头节奏由固定转为推移或移动。",
+      "practice": "台词从冷静到爆发，镜头同步推进或环绕，强化情绪张力。",
+      "example": "角色从冷笑到崩溃，镜头从MS推至MCU俯拍。"
+    },
+    {
+      "id": "MC015_2.2",
+      "dimension": 2,
+      "dimension_name": "画面描述",
+      "condition": "角色情绪转折时，画面需体现肢体或表情变化。",
+      "practice": "镜头聚焦面部或肢体动作，配合台词情绪变化。",
+      "example": "角色转身时镜头微侧倾斜，配合‘转身快步离开’。"
+    },
+    {
+      "id": "MC015_3.3",
+      "dimension": 3,
+      "dimension_name": "景别",
+      "condition": "情绪高潮时，景别由中景转为特写或近景。",
+      "practice": "台词情绪爆发时，景别缩小至MCU或MS，聚焦面部表情。",
+      "example": "角色崩溃时镜头从MS转MCU，聚焦眼睛与嘴部。"
+    },
+    {
+      "id": "MC015_4.4",
+      "dimension": 4,
+      "dimension_name": "拍摄角度",
+      "condition": "角色情绪转折时，角度由平视转为仰拍或俯拍。",
+      "practice": "情绪低落或崩溃时，镜头俯拍或仰拍，强化心理状态。",
+      "example": "角色崩溃时镜头俯拍，配合‘眼睛红了’。"
+    },
+    {
+      "id": "MC015_5.5",
+      "dimension": 5,
+      "dimension_name": "运镜",
+      "condition": "外部事件介入时，运镜由固定转为手持或推移。",
+      "practice": "角色反应时镜头手持移动或推近，制造动态张力。",
+      "example": "Dante出现时镜头手持移动，配合‘大步走来’。"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 70,
+    "画面描述": 65,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 60
+  },
+  "overall_score": 70.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 分镜中部分动作衔接突兀，如莉娜被执法者压制后镜头静止3秒缺乏节奏铺垫。",
+      "shot_ids": [
+        48
+      ],
+      "evidence": "AI 48 vs 导演 28"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 缺少微表情细节，如导演 2 中莉娜从悲伤绝望到愤怒的面部变化未被捕捉。",
+      "shot_ids": [
+        2
+      ],
+      "evidence": "AI 2 vs 导演 2"
+    },
+    {
+      "dimension": "景别",
+      "issue": "AI 多次使用全景或中景替代导演特写镜头，如导演 5 的特写未被对应。",
+      "shot_ids": [
+        5
+      ],
+      "evidence": "AI 5 vs 导演 5"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 多次使用正面平视而导演采用仰拍或俯拍强化情绪，如导演 23 的仰拍未被对应。",
+      "shot_ids": [
+        23
+      ],
+      "evidence": "AI 23 vs 导演 23"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 多处固定镜头替代导演手持跟拍或摇镜，如导演 14 的手持跟拍未被对应。",
+      "shot_ids": [
+        14
+      ],
+      "evidence": "AI 14 vs 导演 14"
+    }
+  ]
+}

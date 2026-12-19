@@ -1,0 +1,236 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "19-1 小镇医院 病房 白天 室内",
+        "visual": "窗台上向日葵花瓶特写，无署名，静置。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "19-1 小镇医院 病房 白天 室内",
+        "visual": "西奥翻看病历，面带宽慰，镜头从病历推至其面部。",
+        "shot_size": "中近景→近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "西奥",
+        "dialogue": "Best medical team money can buy — all fees signed off by someone who said it was owed to you.",
+        "dialogue_zh": "最好的医疗团队，所有费用已结清，由某人说欠你钱。",
+        "shot_id": 2
+      },
+      {
+        "scene": "19-1 小镇医院 病房 白天 室内",
+        "visual": "艾里斯静坐，目光凝视向日葵，镜头拉远至中景。",
+        "shot_size": "中景→特写",
+        "camera_angle": "平视",
+        "camera_movement": "拉出",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "19-1 小镇医院 病房 白天 室内",
+        "visual": "西奥转身，门关闭，镜头跟随其背影微仰，暗示离开。",
+        "shot_size": "中景→近景",
+        "camera_angle": "背面",
+        "camera_movement": "跟拍→仰拍",
+        "character": "西奥",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC019_1.1",
+        "reason": "西奥台词后镜头推至面部强化情绪转折，配合节奏推进。"
+      },
+      {
+        "rule_id": "MC019_2.2",
+        "reason": "向日葵花瓶作为环境细节强化静谧与等待氛围。"
+      },
+      {
+        "rule_id": "MC019_3.3",
+        "reason": "从特写转中景再拉远，引导观众关注艾里斯情绪。"
+      },
+      {
+        "rule_id": "MC019_4.4",
+        "reason": "西奥正面镜头体现宽慰，与艾里斯对视时平视强化平等对话。"
+      },
+      {
+        "rule_id": "MC019_5.5",
+        "reason": "西奥离开时镜头跟拍+仰拍，配合动作强化情绪落寞。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "露娜坐在角落，凯厄斯对面，镜头固定中景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "So, you are my daddy?",
+        "dialogue_zh": "你是我爸爸吗？",
+        "shot_id": 5
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯点头，镜头微推至露娜面部特写，眼眶泛红。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "露娜",
+        "dialogue": "Then you have to save Mama. Mama's not well right now... is it because she had me? Is that why she's like this?",
+        "dialogue_zh": "那你得救救妈妈。妈妈现在病了……是因为她生了我吗？为什么她会这样？",
+        "shot_id": 6
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯站起，蹲下，镜头切换至平视中景，两人视线对齐。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "凯厄斯",
+        "dialogue": "No. That's not true.",
+        "dialogue_zh": "不。那不是真的。",
+        "shot_id": 7
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯眼神凝视露娜，镜头拉近至特写，背景虚化。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "凯厄斯",
+        "dialogue": "You are your mama's angel. From before you were even born, you were already protecting her.",
+        "dialogue_zh": "你是你妈妈的天使。你出生前就一直在保护她。",
+        "shot_id": 8
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯声音压低，镜头微摇，聚焦于露娜手背拭泪动作。",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "摇",
+        "character": "露娜",
+        "dialogue": "Really?",
+        "dialogue_zh": "真的吗？",
+        "shot_id": 9
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯点头，镜头切换至两人手部特写，手指相勾。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "无",
+        "character": "凯厄斯",
+        "dialogue": "Really.",
+        "dialogue_zh": "真的。",
+        "shot_id": 10
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "露娜凑近，镜头横移至侧面，背景咖啡馆环境虚化。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "横移",
+        "character": "露娜",
+        "dialogue": "But Mama really doesn't want to see you right now. If she finds out I came to see you, she'll be upset.",
+        "dialogue_zh": "但妈妈现在真的不想见你。如果她发现我来找你，会很生气的。",
+        "shot_id": 11
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯低头，镜头手持跟随其动作，表现压抑情绪。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "手持",
+        "character": "凯厄斯",
+        "dialogue": "Then let's keep it between us for now. I'll work on it — slowly. Until Mama stops being upset with me. Deal?",
+        "dialogue_zh": "那我们先保密吧。我会慢慢来，直到妈妈不再生我的气。成交？",
+        "shot_id": 12
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "露娜点头，镜头拉远至中景，两人手部特写。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "露娜",
+        "dialogue": "Pinky promise.",
+        "dialogue_zh": "小指头发誓。",
+        "shot_id": 13
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯伸手，镜头特写手指相勾，背景虚化。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "无",
+        "character": "凯厄斯",
+        "dialogue": "Pinky promise.",
+        "dialogue_zh": "小指头发誓。",
+        "shot_id": 14
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "露娜起身，镜头跟随她移动，手持跟拍至门口。",
+        "shot_size": "中景",
+        "camera_angle": "过肩",
+        "camera_movement": "跟拍",
+        "character": "露娜",
+        "dialogue": "I'll come back tomorrow.",
+        "dialogue_zh": "我明天再回来。",
+        "shot_id": 15
+      },
+      {
+        "scene": "19-2 小镇 街角咖啡馆 同一天 室内",
+        "visual": "凯厄斯低头，镜头固定特写，背景虚化。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I'll wait.",
+        "dialogue_zh": "我会等。",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC019_1.1",
+        "reason": "质问→泪光→确认→秘密约定：镜头推拉摇配合情绪跃升，强化节奏张力。"
+      },
+      {
+        "rule_id": "MC019_2.2",
+        "reason": "咖啡馆环境细节（如桌面、背景）强化温柔与秘密氛围。"
+      },
+      {
+        "rule_id": "MC019_3.3",
+        "reason": "从中景转特写聚焦情绪，再拉远强调关系联结。"
+      },
+      {
+        "rule_id": "MC019_4.4",
+        "reason": "凯厄斯蹲下平视露娜，体现温柔与平等关系。"
+      },
+      {
+        "rule_id": "MC019_5.5",
+        "reason": "情绪高潮时使用推、摇、拉、手持运镜增强沉浸感。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 16
+  }
+]

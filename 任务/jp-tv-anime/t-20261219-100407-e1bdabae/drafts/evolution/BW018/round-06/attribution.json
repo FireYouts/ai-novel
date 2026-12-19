@@ -1,0 +1,509 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·核心系统——碰撞状态",
+        "visual": "数据层撕裂，光线剧烈闪烁。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·核心系统——碰撞状态",
+        "visual": "索娅喊出‘伊莱亚斯！一切到此为止！’",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "伊莱亚斯！一切到此为止！",
+        "dialogue_zh": "伊莱亚斯！一切到此为止！",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·核心系统——碰撞状态",
+        "visual": "索娅的限制代码扩散，吞噬瑞安发出的所有数据。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推至数据流",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·核心系统——碰撞状态",
+        "visual": "系统剧烈震动，电路板砸中伊莱亚斯额头，鲜血涌出。",
+        "shot_size": "中景",
+        "camera_angle": "仰视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·核心系统——碰撞状态",
+        "visual": "瑞安踉跄倒向莉娜怀中。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至莉娜",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW018_1.1",
+        "reason": "关键台词配合特写+推进运镜强化压迫感，情绪转折后插入静止缓冲"
+      },
+      {
+        "rule_id": "BW018_2.2",
+        "reason": "数据层撕裂场景光色变化（隐含红→白）同步角色状态转变"
+      },
+      {
+        "rule_id": "BW018_3.3",
+        "reason": "对抗性台词‘一切到此为止’用特写强化情绪张力"
+      },
+      {
+        "rule_id": "BW018_4.4",
+        "reason": "系统崩溃场景用仰视镜头增强压迫感"
+      },
+      {
+        "rule_id": "BW018_5.5",
+        "reason": "瑞安倒向莉娜动作配合缓推运镜强化心理转折"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯画外音愤怒，镜头固定中景，环境红光弥漫",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "你骗我！你为什么要瞒着我！",
+        "dialogue_zh": "你骗我！你为什么要瞒着我！",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯怒吼，镜头推进至特写，手持晃动强化失控",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推+手持晃动",
+        "character": "伊莱亚斯",
+        "dialogue": "你们！所有人！都背叛了我！哈哈！你们都背叛了我！那我就毁掉一切！",
+        "dialogue_zh": "你们！所有人！都背叛了我！哈哈！你们都背叛了我！那我就毁掉一切！",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统警报全屏红光覆盖，镜头仰视固定，强化压迫感",
+        "shot_size": "全景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "系统警报——全局",
+        "dialogue_zh": "系统警报——全局",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "核心显示特写，强制重置启动文字滚动，镜头缓慢摇移缓冲",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢摇移",
+        "character": "系统界面",
+        "dialogue": "强制重置启动\n目标：所有不可预测变量\\+限制系统\\*\\*",
+        "dialogue_zh": "强制重置启动\n目标：所有不可预测变量\\+限制系统\\*\\*",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "名单滚动特写，瑞安、莉娜标记闪烁，镜头静止1帧缓冲",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "系统界面",
+        "dialogue": "瑞安——已标记\n莉娜——已标记",
+        "dialogue_zh": "瑞安——已标记\n莉娜——已标记",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "倒计时00:60→00:59，镜头推近至数字特写，手持晃动强化紧迫",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推+手持晃动",
+        "character": "系统倒计时",
+        "dialogue": "00:60… 00:59…",
+        "dialogue_zh": "00:60… 00:59…",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW018_1.1",
+        "reason": "情绪转折后插入静止帧缓冲，配合推进运镜强化压迫感；系统警报切分节奏强化动态冲击"
+      },
+      {
+        "rule_id": "BW018_2.2",
+        "reason": "系统警报红光覆盖环境，同步角色愤怒情绪映射"
+      },
+      {
+        "rule_id": "BW018_3.3",
+        "reason": "伊莱亚斯怒吼镜头用特写+手持晃动，强化情绪张力"
+      },
+      {
+        "rule_id": "BW018_4.4",
+        "reason": "系统警报镜头仰视固定，强化失控压迫感"
+      },
+      {
+        "rule_id": "BW018_5.5",
+        "reason": "倒计时推进+手持晃动镜头，增强心理紧迫感"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 11
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安僵住，镜头固定中景",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜挡身前，抓住瑞安，镜头推进至近景",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "（坚定）",
+        "dialogue_zh": "（坚定）",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜对视瑞安，镜头静止1帧",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "莉娜",
+        "dialogue": "这都是他想要的。",
+        "dialogue_zh": "这都是他想要的。",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "倒计时00:45，镜头拉远至全景",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜继续说话，镜头缓慢摇移至特写",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "摇",
+        "character": "莉娜",
+        "dialogue": "你不是他的系统，",
+        "dialogue_zh": "你不是他的系统，",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜停顿，镜头静止1帧",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "莉娜",
+        "dialogue": "你不是他的实验品。",
+        "dialogue_zh": "你不是他的实验品。",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW018_1.1",
+        "reason": "关键台词配合推进+静止缓冲，强化情绪转折节奏"
+      },
+      {
+        "rule_id": "BW018_2.2",
+        "reason": "未体现环境光色变化，不适用"
+      },
+      {
+        "rule_id": "BW018_3.3",
+        "reason": "莉娜台词用近景+特写，符合对抗性台词强化情绪"
+      },
+      {
+        "rule_id": "BW018_4.4",
+        "reason": "系统警报场景未出现仰视或平视固定镜头，不适用"
+      },
+      {
+        "rule_id": "BW018_5.5",
+        "reason": "莉娜台词配合推进+摇移，增强心理张力"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 17
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜尖叫，手拉住瑞安",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜对瑞安说‘感受这一切，瑞安。’",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "莉娜",
+        "dialogue": "感受这一切，瑞安。",
+        "dialogue_zh": "感受这一切，瑞安。",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安轻声吃力说‘……莉娜。’",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "手持晃动",
+        "character": "瑞安",
+        "dialogue": "……莉娜。",
+        "dialogue_zh": "……莉娜。",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW018_1.1",
+        "reason": "闪回片段用固定特写+推进切分强化情绪转折，后接手持晃动缓冲心理恢复节奏"
+      },
+      {
+        "rule_id": "BW018_2.2",
+        "reason": "环境光从红转白同步角色心理变化，强化情绪映射"
+      },
+      {
+        "rule_id": "BW018_3.3",
+        "reason": "莉娜台词用中近景+特写强化情绪张力，瑞安台词用近景强化心理转折"
+      },
+      {
+        "rule_id": "BW018_5.5",
+        "reason": "瑞安台词配合手持晃动增强心理张力，符合情绪转折运镜要求"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 20
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统偏差持续扩大，数据剧烈涌动。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯疯狂嘶吼，镜头推进至面部特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "伊莱亚斯",
+        "dialogue": "覆盖权限！瑞安！立刻关闭所有系统！",
+        "dialogue_zh": "覆盖权限！瑞安！立刻关闭所有系统！",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安向前迈步，镜头手持晃动跟随。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "手持",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜紧握瑞安，镜头静止1帧缓冲。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯怒吼，镜头仰拍固定，红光笼罩。",
+        "shot_size": "中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "你们就是缺陷。",
+        "dialogue_zh": "你们就是缺陷。",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安回应，镜头推进至近景，手持晃动。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推+手持",
+        "character": "瑞安",
+        "dialogue": "我们是变数。",
+        "dialogue_zh": "我们是变数。",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "金属板坠落，镜头摇移至俯拍，系统失稳。",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍→平视",
+        "camera_movement": "摇",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW018_1.1",
+        "reason": "关键台词+系统警报切分节奏，用固定→推进→静止缓冲强化情绪冲击"
+      },
+      {
+        "rule_id": "BW018_2.2",
+        "reason": "伊莱亚斯怒吼时红光转白光（隐含），环境光色同步角色情绪转变"
+      },
+      {
+        "rule_id": "BW018_3.3",
+        "reason": "伊莱亚斯与瑞安关键台词镜头用特写+近景，强化情绪张力"
+      },
+      {
+        "rule_id": "BW018_4.4",
+        "reason": "系统警报/爆炸场景用仰视镜头强化压迫感"
+      },
+      {
+        "rule_id": "BW018_5.5",
+        "reason": "瑞安台词情绪转折时推进+手持晃动，增强心理张力"
+      }
+    ],
+    "shot_start": 21,
+    "shot_end": 27
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜喊停，瑞安锁定权限，倒计时定格",
+        "shot_size": "特写→中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定→缓推至手部",
+        "character": "莉娜、瑞安",
+        "dialogue": "结束了，伊莱亚斯！",
+        "dialogue_zh": "结束了，伊莱亚斯！",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安改写数据，锁定伊莱亚斯路径，倒计时定格00:03",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "主权限移除。",
+        "dialogue_zh": "主权限移除。",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "倒计时定格00:03，伊莱亚斯信号破碎中断",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢摇移",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安和莉娜将昏迷的伊莱亚斯按在地上",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安、莉娜、伊莱亚斯",
+        "dialogue": "他死了。",
+        "dialogue_zh": "他死了。",
+        "shot_id": 31
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW018_1.1",
+        "reason": "关键台词与系统警报配合固定+推进镜头强化压迫感，转折后插入摇移缓冲"
+      },
+      {
+        "rule_id": "BW018_3.3",
+        "reason": "莉娜喊停用特写+中景强化情绪张力"
+      },
+      {
+        "rule_id": "BW018_4.4",
+        "reason": "系统崩溃场景用俯拍增强压迫感"
+      },
+      {
+        "rule_id": "BW018_5.5",
+        "reason": "瑞安台词配合固定镜头+缓推强化心理转折"
+      }
+    ],
+    "shot_start": 28,
+    "shot_end": 31
+  }
+]

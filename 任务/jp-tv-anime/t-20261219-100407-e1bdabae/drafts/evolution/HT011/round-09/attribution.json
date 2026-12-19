@@ -1,0 +1,268 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 医院自助餐厅 - 白天",
+        "visual": "熙熙攘攘的自助餐厅声音。借记卡机尖锐的'哔哔'拒绝声。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 医院自助餐厅 - 白天",
+        "visual": "朱利安，穿着 scrubs 疲惫不堪，刷他的借记卡买黑咖啡。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 医院自助餐厅 - 白天",
+        "visual": "收银员（同情地）对不起，海耶斯医生。'卡被冻结。请联系分行。'",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "收银员",
+        "dialogue": "对不起，海耶斯医生。'卡被冻结。请联系分行。'",
+        "dialogue_zh": "对不起，海耶斯医生。'卡被冻结。请联系分行。'",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 医院自助餐厅 - 白天",
+        "visual": "朱利安皱眉，尴尬。他后面排队的人不耐烦地抱怨。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安 & 排队人群",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 医院自助餐厅 - 白天",
+        "visual": "朱利安 哦，那我用现金吧...可能是欺诈警报。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "哦，那我用现金吧...可能是欺诈警报。",
+        "dialogue_zh": "哦，那我用现金吧...可能是欺诈警报。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 医院自助餐厅 - 白天",
+        "visual": "他走出队伍，拿出手机打开银行应用。屏幕显示一个醒目的红色感叹号。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手机屏幕",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 医院自助餐厅 - 白天",
+        "visual": "朱利安发出一声长长的、exhausted 的叹息，用一只手揉脸。",
+        "shot_size": "特写",
+        "camera_angle": "仰视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT011_1.1",
+        "reason": "刷卡机'哔'声后镜头缓推至屏幕停留2秒，强化心理过渡"
+      },
+      {
+        "rule_id": "HT011_3.3",
+        "reason": "朱利安情绪从困惑→震惊，镜头由中景转近景再特写，明确主体范围"
+      },
+      {
+        "rule_id": "HT011_4.4",
+        "reason": "朱利安看卡时镜头仰视，强化无力感"
+      },
+      {
+        "rule_id": "HT011_5.5",
+        "reason": "朱利安看卡时镜头从特写→缓推→摇，配合数字显示，强化震惊"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 7
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "朱利安紧张地坐在豪华的皮革沙发上，在红木和艺术品中完全格格不入。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "沉重的玻璃门打开。经理（年长些， pristine 西装）走进来，满头大汗，恭顺地。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至经理",
+        "character": "经理",
+        "dialogue": "海耶斯医生。我们为不便道歉。您的借记卡被锁定是由于... incoming 转账的金额。",
+        "dialogue_zh": "海耶斯医生。我们为不便道歉。您的借记卡被锁定是由于... incoming 转账的金额。",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "朱利安（困惑）转账？我是个住院医生。每月一次直接存款。一定是搞错了。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "转账？我是个住院医生。每月一次直接存款。一定是搞错了。",
+        "dialogue_zh": "转账？我是个住院医生。每月一次直接存款。一定是搞错了。",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "经理紧张地微笑。把 iPad 放在桌上，滑过一个黑色天鹅绒盒子。它打开——哑光黑色钛金百夫长卡。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "缓推至卡面",
+        "character": "经理",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "经理 没有错，先生。维克多·格雷先生四年前的 standing order 从未取消。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "经理",
+        "dialogue": "没有错，先生。维克多·格雷先生四年前的 standing order 从未取消。",
+        "dialogue_zh": "没有错，先生。维克多·格雷先生四年前的 standing order 从未取消。",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT011_1.1",
+        "reason": "经理登场前镜头缓推衔接情绪转折点，强化心理过渡；朱利安反应前镜头静止，明确触发时点"
+      },
+      {
+        "rule_id": "HT011_2.2",
+        "reason": "红木家具与艺术品强化环境奢华感，对比朱利安格格不入，突出视觉张力"
+      },
+      {
+        "rule_id": "HT011_3.3",
+        "reason": "朱利安情绪从困惑→震惊，镜头由中景→近景→特写，明确主体范围"
+      },
+      {
+        "rule_id": "HT011_4.4",
+        "reason": "经理解释时平视，朱利安看卡时仰视，强化无力感与压迫感"
+      },
+      {
+        "rule_id": "HT011_5.5",
+        "reason": "朱利安震惊反应前镜头固定，后缓推至卡面，配合情绪转折强化视觉冲击"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 12
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "朱利安瞳孔放大，盯着卡，像盯着毒液。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "经理把 iPad 转向他。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "经理",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "朱利安低头看，数字映入眼帘，耳鸣增强。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "iPad 屏幕显示投资组合余额 - 超过 5000 万美元。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "iPad",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景. 环球银行 - 贵宾室 - 稍后",
+        "visual": "朱利安双手颤抖，后退一步，血色尽失，咬牙，肌肉跳动。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT011_1.1",
+        "reason": "朱利安看卡前镜头静止，强化心理过渡；数字显示前无跳切，符合情绪转折点停顿要求。"
+      },
+      {
+        "rule_id": "HT011_3.3",
+        "reason": "朱利安情绪升级时景别明确：特写→中近景→特写→中近景，主体范围清晰。"
+      },
+      {
+        "rule_id": "HT011_4.4",
+        "reason": "朱利安看卡时镜头仰视，强化无力感；经理转屏时平视，体现权威对比。"
+      },
+      {
+        "rule_id": "HT011_5.5",
+        "reason": "朱利安看卡时镜头从特写缓推至手部，再摇动配合数字显示，强化心理冲击。"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 17
+  }
+]

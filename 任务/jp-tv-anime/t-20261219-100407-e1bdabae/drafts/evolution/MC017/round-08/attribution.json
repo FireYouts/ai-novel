@@ -1,0 +1,331 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "17-1 松树林边缘 深夜 连续 室外",
+        "visual": "艾里斯拨开灌木丛，冲进树林——看到露娜被困在中央",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "艾里斯",
+        "dialogue": "Luna!",
+        "dialogue_zh": "露娜！",
+        "shot_id": 1
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜 连续 室外",
+        "visual": "露娜看到母亲，惊呼",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "Mama!",
+        "dialogue_zh": "妈妈！",
+        "shot_id": 2
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜 连续 室外",
+        "visual": "阿德里安手下拦住艾里斯，两人按住她，她挣扎",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "手持",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜 连续 室外",
+        "visual": "凯厄斯冲破灌木丛，停在树林边缘",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜 连续 室外",
+        "visual": "凯厄斯看到露娜，第一眼——感知能量",
+        "shot_size": "中景→近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至近景",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜 连续 室外",
+        "visual": "凯厄斯胸膛内感觉碎裂，无言",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜 连续 室外",
+        "visual": "阿德里安按住露娜肩膀，微笑看向凯厄斯",
+        "shot_size": "中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC017_1.1",
+        "reason": "艾里斯冲入→露娜惊呼镜头暂停0.5秒后推近，配合呼吸声切点"
+      },
+      {
+        "rule_id": "MC017_2.2",
+        "reason": "凯厄斯感知能量时镜头聚焦面部与身体关键部位"
+      },
+      {
+        "rule_id": "MC017_3.3",
+        "reason": "凯厄斯情绪转折点由中景转近景突出表情"
+      },
+      {
+        "rule_id": "MC017_4.4",
+        "reason": "阿德里安笑时仰拍表现压迫感，凯厄斯凝视时正面强化脆弱感"
+      },
+      {
+        "rule_id": "MC017_5.5",
+        "reason": "凯厄斯冲入树林镜头推近配合动作节奏，情绪爆发点加速运镜"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 7
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "阿德里安微笑，手轻拍凯厄斯肩膀，背景松林幽暗。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "Adrian",
+        "dialogue": "Six years, brother. I thought you’d come sooner.",
+        "dialogue_zh": "兄弟，六年了。我本以为你会早点来。",
+        "shot_id": 8
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "凯厄斯金色双瞳燃火，冰层般声音低沉，镜头拉近至面部特写。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "Caius",
+        "dialogue": "Let her go.",
+        "dialogue_zh": "放开她。",
+        "shot_id": 9
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "艾里斯停止挣扎，转头看向凯厄斯，镜头切换至中景，捕捉她与凯厄斯对视。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "阿德里安狂笑，身体前倾，镜头从中景推至近景，聚焦其面部表情。",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "推",
+        "character": "Adrian",
+        "dialogue": "You stupid bitch. Are you still holding a grudge against Caius? Hahahaha! Caius had no idea healing him would kill you! He was busy planning your damn wedding!",
+        "dialogue_zh": "你这个蠢货！你还在记恨凯厄斯？哈哈哈！凯厄斯根本不知道治愈他会让你死！他正忙着给你办婚礼呢！",
+        "shot_id": 11
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "艾里斯惊呆，手悬在半空，镜头缓慢拉远至中景，凯厄斯震惊凝视她。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "凯厄斯愣住，瞳孔收缩，镜头聚焦其双眼特写，背景虚化。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Caius",
+        "dialogue": "What the hell are you talking about?",
+        "dialogue_zh": "你在说什么？",
+        "shot_id": 13
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "阿德里安继续大笑，镜头从近景缓慢拉远至中景，展现其狂态。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "Adrian",
+        "dialogue": "You’re so slow, brother. Her heart is failing because she absorbed your Alpha Rage curse to heal you. Six years ago, I told her you knew about it all along—that you were just using her, and once you were cured, you’d toss her aside. Hahahaha! And the stupid bitch actually bought it!",
+        "dialogue_zh": "你太慢了，兄弟。她的心脏在衰竭，因为她吸收了你的Alpha Rage诅咒来治愈你。六年前我就告诉她，你早就知道——你只是在利用她，等你痊愈了就扔下她。哈哈哈！那个蠢货居然信了！",
+        "shot_id": 14
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "艾里斯抬头，泪水滑落，镜头从近景缓慢拉远至中景，展现其脆弱表情。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "凯厄斯震惊凝视艾里斯，镜头聚焦其瞳孔与面部肌肉，背景虚化。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Caius",
+        "dialogue": "So that’s why you left me?",
+        "dialogue_zh": "这就是你离开我的原因？",
+        "shot_id": 16
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "艾里斯低头，泪水滴落，镜头缓慢推近至特写，聚焦泪痕与眼眶。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC017_1.1",
+        "reason": "情绪转折点插入静帧与POV切换，如凯厄斯回应后镜头暂停0.5秒再推近，强化观众共鸣。"
+      },
+      {
+        "rule_id": "MC017_2.2",
+        "reason": "核心角色情绪变化聚焦面部或身体关键部位，如艾里斯泪痕、凯厄斯瞳孔特写。"
+      },
+      {
+        "rule_id": "MC017_3.3",
+        "reason": "情绪高潮处景别由中景转近景，如阿德里安笑时从中景推至近景，突出表情。"
+      },
+      {
+        "rule_id": "MC017_4.4",
+        "reason": "角色情绪变化配合角度，如阿德里安仰拍表现压迫感，凯厄斯俯拍表现脆弱。"
+      },
+      {
+        "rule_id": "MC017_5.5",
+        "reason": "情绪爆发点运镜加速，如阿德里安大笑时镜头推近，配合动作节奏。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 17
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "露娜扭动身子，哭喊‘妈妈’，镜头聚焦其眼眶与紧攥项链的手。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "露娜扭动着身子，呼喊着妈妈——她的声音，第一次带上了哭腔。",
+        "dialogue_zh": "露娜扭动着身子，呼喊着妈妈——她的声音，第一次带上了哭腔。",
+        "shot_id": 18
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "凯厄斯凝视露娜，镜头从中景缓慢推近至其面部，眼神冷峻。",
+        "shot_size": "中景→近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "凯厄斯",
+        "dialogue": "凯厄斯看着她。看着这个他从未见过的孩子。看着那只紧紧攥着项链的小手。",
+        "dialogue_zh": "凯厄斯看着她。看着这个他从未见过的孩子。看着那只紧紧攥着项链的小手。",
+        "shot_id": 19
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "Alpha之怒爆发，镜头从全景拉至凯厄斯双臂纹路特写，金光眼眸特写。",
+        "shot_size": "全景→大特写",
+        "camera_angle": "正面",
+        "camera_movement": "拉→推",
+        "character": "凯厄斯",
+        "dialogue": "这一次——没有任何压制。",
+        "dialogue_zh": "这一次——没有任何压制。",
+        "shot_id": 20
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "凯厄斯迈步向前，镜头俯拍，树木颤抖背景虚化，突出压迫感。",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "推",
+        "character": "凯厄斯",
+        "dialogue": "Caius \\(moving forward, voice very low, very cold\\): You\\&\\#39;re going to pay for this, brother\\.",
+        "dialogue_zh": "Caius \\(moving forward, voice very low, very cold\\): 你将为此付出代价，兄弟。",
+        "shot_id": 21
+      },
+      {
+        "scene": "17-1 松树林边缘 深夜",
+        "visual": "阿德里安表情由笑转恨，镜头从侧面仰拍，突出面部情绪变化。",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "阿德里安脸上的笑容满满变成了恨意。",
+        "dialogue_zh": "阿德里安脸上的笑容满满变成了恨意。",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC017_1.1",
+        "reason": "露娜哭喊后镜头暂停0.5秒，配合情绪停顿与呼吸声切点，强化共鸣。"
+      },
+      {
+        "rule_id": "MC017_2.2",
+        "reason": "露娜哭泣时聚焦眼眶与手部，能量纹路同步显现，突出情绪关键部位。"
+      },
+      {
+        "rule_id": "MC017_3.3",
+        "reason": "凯厄斯愤怒时镜头由中景转近景，突出面部表情变化。"
+      },
+      {
+        "rule_id": "MC017_4.4",
+        "reason": "阿德里安情绪转变用仰拍表现压迫感，凯厄斯用俯拍强化压迫与力量。"
+      },
+      {
+        "rule_id": "MC017_5.5",
+        "reason": "凯厄斯释放能量时镜头推拉配合动作节奏，强化爆发感。"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 22
+  }
+]

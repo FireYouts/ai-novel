@@ -1,0 +1,21 @@
+{
+  "mapping": [
+    {
+      "group_id": 1,
+      "script_summary": "莉娜与瑞安在城市街道相遇，情感转折点，对话后拥抱并决定同行。",
+      "shot_start": 30,
+      "shot_end": 30,
+      "evidence": "导演分镜30对应剧本中莉娜与瑞安对峙后情感升华场景，台词为‘Don't fear. I stay here with you.’，画面为大远景平视缓慢拉远。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "BW007_30-30_1.1",
+      "dimension": 1,
+      "dimension_name": "分镜节奏",
+      "condition": "情感转折点需以缓慢拉远镜头收束，强化角色关系的稳定与承诺。",
+      "practice": "在角色达成共识或情感确认后，用大远景平视缓慢拉远镜头收束。",
+      "example": "莉娜与瑞安拥抱后，镜头缓慢拉远，台词‘Don't fear. I stay here with you.’，画面为大远景平视。"
+    }
+  ]
+}

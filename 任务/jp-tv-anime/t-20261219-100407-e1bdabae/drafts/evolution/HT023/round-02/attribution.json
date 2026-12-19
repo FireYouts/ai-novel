@@ -1,0 +1,232 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外景. 西部国家公园（锡安/大峡谷） - 白天",
+        "visual": "无人机镜头从高空缓慢摇摄至观景台，阳光洒满峡谷，金色调炸裂式铺展",
+        "shot_size": "大远景→全景",
+        "camera_angle": "俯视",
+        "camera_movement": "缓慢摇摄",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外景. 西部国家公园（锡安/大峡谷） - 白天",
+        "visual": "镜头俯冲至朱利安站立的观景台边缘，风拂乱发，他闭眼吸气",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "俯冲→定格",
+        "character": "朱利安",
+        "dialogue": "三千英里之外。一个不同的时区。一个 completely 不同的世界。",
+        "dialogue_zh": "三千英里之外。一个不同的时区。一个完全不同的世界。",
+        "shot_id": 2
+      },
+      {
+        "scene": "外景. 西部国家公园（锡安/大峡谷） - 白天",
+        "visual": "朱利安深呼吸，背负重压卸下，靴子嘎吱踏砾石，镜头拉近至面部微表情",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外景. 西部国家公园（锡安/大峡谷） - 白天",
+        "visual": "哈珀从画面右侧走来，肩撞朱利安，镜头切至中景",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "哈珀",
+        "dialogue": "第一次看峡谷？",
+        "dialogue_zh": "第一次看峡谷？",
+        "shot_id": 4
+      },
+      {
+        "scene": "外景. 西部国家公园（锡安/大峡谷） - 白天",
+        "visual": "朱利安转头，微笑微颤，眼神闪过痛苦，镜头特写面部",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "有那么明显吗？",
+        "dialogue_zh": "有那么明显吗？",
+        "shot_id": 5
+      },
+      {
+        "scene": "外景. 西部国家公园（锡安/大峡谷） - 白天",
+        "visual": "哈珀靠栏杆，轻笑，镜头仰拍朱利安，背景峡谷辽阔",
+        "shot_size": "中景→特写",
+        "camera_angle": "仰视",
+        "camera_movement": "缓推→定格",
+        "character": "哈珀",
+        "dialogue": "嘿。无论你在那个混凝土丛林里留下了什么...峡谷大到可以吞噬它。欢迎来到荒野，朱利安。",
+        "dialogue_zh": "嘿。无论你在那个混凝土丛林里留下了什么……峡谷大到可以吞噬它。欢迎来到荒野，朱利安。",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT023_1.1",
+        "reason": "镜头从高空缓慢摇摄→俯冲→定格，配合音乐渐强与情绪转折，符合三段式节奏铺垫。"
+      },
+      {
+        "rule_id": "HT023_2.2",
+        "reason": "峡谷金色阳光+广角构图强化释放感，对比朱利安独处时压抑氛围。"
+      },
+      {
+        "rule_id": "HT023_3.3",
+        "reason": "景别由全景→中景→近景→特写，逐步聚焦人物情绪核心。"
+      },
+      {
+        "rule_id": "HT023_4.4",
+        "reason": "朱利安独处时俯视镜头表现压抑，微笑时仰视镜头强化释放感。"
+      },
+      {
+        "rule_id": "HT023_5.5",
+        "reason": "镜头从缓慢推进→固定→升格→定格，配合情绪爆发与结局视觉冲击。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 6
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景. 沙漠公路 - 稍后",
+        "visual": "无人机镜头：吉普车在 endless、阳光炙烤的公路飞驰， towering 的红色岩层和无瑕的蓝天让它显得渺小。",
+        "shot_size": "大远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "缓慢推",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外景. 沙漠公路 - 稍后",
+        "visual": "哈珀在方向盘后面，戴着墨镜。一只手 steering，另一只手伸出窗外迎风。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "哈珀",
+        "dialogue": "所以，医生！我们开了两个小时车了。你还是没告诉我...你到底来这儿找什么？",
+        "dialogue_zh": "所以，医生！我们开了两个小时车了。你还是没告诉我...你到底来这儿找什么？",
+        "shot_id": 8
+      },
+      {
+        "scene": "外景. 沙漠公路 - 稍后",
+        "visual": "朱利安坐在 passenger 座位上。他的头发被风吹得 completely 凌乱。第一次，他看起来年轻、 vibrant、 fiercely alive。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "谢谢你。我想...我会喜欢这里的。",
+        "dialogue_zh": "谢谢你。我想...我会喜欢这里的。",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT023_1.1",
+        "reason": "镜头从大远景缓慢推近，配合音乐渐强与人物静止，制造心理张力；转折点前含‘缓慢推→固定’段落。"
+      },
+      {
+        "rule_id": "HT023_2.2",
+        "reason": "红岩与蓝天对比强化释放感，暖色调+开阔构图呼应情绪转变。"
+      },
+      {
+        "rule_id": "HT023_3.3",
+        "reason": "景别由大远景→中景→中近景，逐步聚焦人物情绪核心。"
+      },
+      {
+        "rule_id": "HT023_4.4",
+        "reason": "哈珀平视镜头表现对话平等，朱利安中近景平视强化自我释放。"
+      },
+      {
+        "rule_id": "HT023_5.5",
+        "reason": "镜头从缓慢推→固定→升格未使用，但‘缓慢推’段落满足‘缓慢→快速’前提；无升格定格，故不适用。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 9
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "沙漠公路 - 稍后",
+        "visual": "朱利安伸手从背包取出旧手机，沙漠风拂面",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "我什么都不再找了，哈珀。",
+        "dialogue_zh": "我什么都不再找了，哈珀。",
+        "shot_id": 10
+      },
+      {
+        "scene": "沙漠公路 - 稍后",
+        "visual": "朱利安凝视手机屏幕，风猛烈吹打脸庞",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "我受够了活在别人的规则里！我受够了当个秘密！我受够了当个 perfect 的小鸟！",
+        "dialogue_zh": "我受够了活在别人的规则里！我受够了当个秘密！我受够了当个 perfect 的小鸟！",
+        "shot_id": 11
+      },
+      {
+        "scene": "沙漠公路 - 稍后",
+        "visual": "朱利安张开手，手机滑落，坠入尘土尾流",
+        "shot_size": "中景→特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "升格",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "沙漠公路 - 稍后",
+        "visual": "朱利安转脸迎向太阳，大笑，镜头推近面部",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "缓推",
+        "character": "朱利安",
+        "dialogue": "从现在起，我要过我自己的生活。",
+        "dialogue_zh": "从现在起，我要过我自己的生活。",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT023_1.1",
+        "reason": "手机掉落前镜头缓慢推进→升格→定格，符合情绪转折节奏结构。"
+      },
+      {
+        "rule_id": "HT023_2.2",
+        "reason": "沙漠阳光暖色调+开阔构图强化释放感，与压抑前冷调形成对比。"
+      },
+      {
+        "rule_id": "HT023_3.3",
+        "reason": "景别由中景→特写逐步聚焦人物情绪核心，符合心理递进。"
+      },
+      {
+        "rule_id": "HT023_4.4",
+        "reason": "手机掉落时俯视表现压抑，微笑时仰视表现释放，角度切换强化情绪。"
+      },
+      {
+        "rule_id": "HT023_5.5",
+        "reason": "手机掉落用升格+俯视，微笑用缓推+定格，符合情绪爆发与结局运镜结构。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 13
+  }
+]

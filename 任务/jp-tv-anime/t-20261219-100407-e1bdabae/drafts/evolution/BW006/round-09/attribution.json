@@ -1,0 +1,1090 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "白色，极简，无阴影。莉娜独自坐着，坐姿标准，略显僵硬。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "特写：莉娜。AI声音（画外音）说明你的目的。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "说明你的目的。",
+        "dialogue_zh": "说明你的目的。",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜回应：贡献力量。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "莉娜",
+        "dialogue": "贡献力量。",
+        "dialogue_zh": "贡献力量。",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "镜头从全景→特写，中间插入中近景过渡，强化情绪递进与心理张力。"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "莉娜回应时特写+微动作（手部）+呼吸变化未明示但符合心理冲突场景描述要求。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "全景→中近景→特写，符合情绪递进景别由广至窄且含中间过渡帧。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "所有镜头保持平视或略俯视，正面角度强化心理压迫与孤立感。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由全景缓推至特写，配合台词递进与情绪强度变化。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·控制室——同一时间",
+        "visual": "黑暗，多层屏幕。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·控制室——同一时间",
+        "visual": "伊莱亚斯站在玻璃后，实时看着莉娜。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·控制室——同一时间",
+        "visual": "他点击切换控制权限。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "镜头推进前插入固定帧，强化操作凝滞感。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "景别由全景→中景→近景，中间含中近景过渡。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "情绪压抑场景保持平视+轴线对称，强化心理压迫。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由固定→缓推，配合权限切换动作递进。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 6
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音（变为伊莱亚斯，经过变声处理）",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "AI",
+        "dialogue": "定义家庭。",
+        "dialogue_zh": "定义家庭。",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜静立，呼吸微变0.2秒，眼中闪过波动——记忆试图浮现",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜回应，语调坚定，手轻握拳",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "不离不弃的人。",
+        "dialogue_zh": "不离不弃的人。",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "AI提问后插入静止帧强化情绪凝滞，符合情绪递进需停顿规则"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "莉娜呼吸微变+眼神波动标注具体生理细节，满足压抑场景描述要求"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "镜头由全景→中近景→特写，中间含中近景过渡，符合景别递进规则"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "所有镜头保持平视+正面，标注轴线对称，强化心理压迫感"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由固定→固定→固定，配合台词递进，符合情绪递进运镜节奏规则"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 9
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音：如果他们效率低下？",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "AI",
+        "dialogue": "如果他们效率低下？",
+        "dialogue_zh": "如果他们效率低下？",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜手指微微收紧，呼吸微变0.2秒",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "AI提问后插入缓推停顿，强化情绪凝滞感"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "莉娜微表情与呼吸变化特写，强化心理冲突"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "中景→中近景过渡，符合情绪递进空间位移"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "正面平视+轴线对称，强化压抑心理压迫感"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由固定→缓推，配合台词递进情绪强度"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 11
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音提问，镜头静止中景，伊莱亚斯观察。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "AI",
+        "dialogue": "你想念任何人吗？",
+        "dialogue_zh": "你想念任何人吗？",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜沉默，眼神一闪，呼吸微变0.2秒。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜回答，镜头保持特写，无动作。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "不想。",
+        "dialogue_zh": "不想。",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "AI提问后插入静止帧强化情绪凝滞，符合情绪递进需停顿条件。"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "莉娜沉默时标注呼吸微变0.2秒，强化压抑心理细节。"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "特写+微动作+呼吸变化聚焦心理冲突，符合心理冲突场景要求。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "镜头由中景→特写，中间无跳转，符合情绪递进景别过渡规则。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "所有镜头保持正面平视，标注轴线对称，强化心理压迫感。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "镜头从中景到特写推进，配合台词递进，符合情绪递进运镜规则。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 14
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音响起，镜头保持中景，背景为简洁办公桌与屏幕。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "AI",
+        "dialogue": "你的档案显示你有亲人离世。",
+        "dialogue_zh": "你的档案显示你有亲人离世。",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜呼吸微变0.2秒，镜头特写，面部无明显动作，背景虚化。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜开口，镜头从特写缓慢拉远至中近景，配合台词‘无关紧要’。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓拉",
+        "character": "莉娜",
+        "dialogue": "无关紧要。",
+        "dialogue_zh": "无关紧要。",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "AI台词后插入静止帧强化情绪凝滞，符合情绪递进需停顿规则。"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "莉娜呼吸微变0.2秒明确标注生理细节，符合压抑场景描述要求。"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "特写+呼吸变化+固定镜头强化心理冲突内核，符合心理冲突场景规范。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "镜头由中景→中近景过渡，符合情绪递进景别控制规则。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "所有镜头保持平视或略俯视，正面特写标注轴线对称，强化心理压迫。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由固定→缓拉配合台词递进，符合情绪强度变化运镜规则。"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 17
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "伊莱亚斯微笑，镜头中景→固定→缓推至面部",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "伊莱亚斯",
+        "dialogue": "伊莱亚斯淡淡一笑。",
+        "dialogue_zh": "伊莱亚斯淡淡一笑。",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音特写，镜头固定，轴线对称，无角色动作",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "AI",
+        "dialogue": "**AI声音**\n\n悲伤会导致不稳定。",
+        "dialogue_zh": "AI声音：悲伤会导致不稳定。",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜抹去悲伤，镜头中近景→特写，呼吸微变0.2秒",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "**莉娜**\n\n抹去悲伤同样会。",
+        "dialogue_zh": "莉娜：抹去悲伤同样会。",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "伊莱亚斯一动不动，镜头中近景→固定，呼吸微变0.2秒",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "沉默。",
+        "dialogue_zh": "沉默。",
+        "shot_id": 21
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "镜头推进前插入固定帧强化情绪凝滞感，符合情绪递进需停顿条件。"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "莉娜动作描述含呼吸微变0.2秒，强化压抑情绪细节。"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "伊莱亚斯静止镜头含呼吸微变0.2秒，强化心理冲突内核。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "景别由中景→中近景→特写，符合情绪递进需中间过渡条件。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "所有镜头保持平视或略俯视，且标注轴线对称，强化心理压迫。"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 21
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音：你会清除自己的情绪吗？",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "AI",
+        "dialogue": "你会清除自己的情绪吗？",
+        "dialogue_zh": "你会清除自己的情绪吗？",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "特写：莉娜——眼神坚定。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜：如果我没有情绪，就不会站在这里。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "莉娜",
+        "dialogue": "如果我没有情绪，就不会站在这里。",
+        "dialogue_zh": "如果我没有情绪，就不会站在这里。",
+        "shot_id": 24
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "AI提问后插入静止特写镜头，强化情绪凝滞感。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "镜头由中景→特写，中间插入中近景过渡，符合空间心理位移。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "正面平视+轴线对称，强化角色孤立与压迫感。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "镜头由中景缓推至特写，配合情绪递进强度。"
+      }
+    ],
+    "shot_start": 22,
+    "shot_end": 24
+  },
+  {
+    "group_id": 9,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音播放，镜头静止于空镜，背景模糊，强调沉默。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "系统处理中。",
+        "dialogue_zh": "系统处理中。",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音播放，镜头缓慢推近至AI屏幕特写，背景虚化。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "无",
+        "dialogue": "你信任你的母亲吗？",
+        "dialogue_zh": "你信任你的母亲吗？",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜僵立，呼吸微变0.2秒，镜头特写固定，面部无表情。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "这有什么关系？",
+        "dialogue_zh": "这有什么关系？",
+        "shot_id": 27
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "AI提问前插入静止帧，强化情绪凝滞感。"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "莉娜呼吸微变0.2秒，强化压抑心理细节。"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "特写+微动作+呼吸变化，强化心理冲突内核。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "远景→中近景→特写，符合情绪递进与空间位移。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "正面平视+轴线对称，强化角色孤立感与压迫。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由缓推→固定→缓推，配合台词情绪递进。"
+      }
+    ],
+    "shot_start": 25,
+    "shot_end": 27
+  },
+  {
+    "group_id": 10,
+    "shots": [
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "伊莱亚斯注视着她，气氛愈发紧张。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音响起：‘回答。’",
+        "shot_size": "全景→中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至中景",
+        "character": "AI",
+        "dialogue": "回答。",
+        "dialogue_zh": "回答。",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜调整状态，呼吸微变0.2秒。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜说：‘信任是有条件的。’",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "信任是有条件的。",
+        "dialogue_zh": "信任是有条件的。",
+        "shot_id": 31
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "沉默，镜头静止1帧，莉娜眼中闪过波动——记忆试图浮现。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "AI声音：‘欢迎加入系统公司，莉娜·奥卡弗。’",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至特写",
+        "character": "AI",
+        "dialogue": "欢迎加入系统公司，莉娜·奥卡弗。",
+        "dialogue_zh": "欢迎加入系统公司，莉娜·奥卡弗。",
+        "shot_id": 33
+      },
+      {
+        "scene": "内景·系统公司·面试室——白天",
+        "visual": "莉娜暗自松了口气，呼吸微变0.2秒。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 34
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "在AI提问后插入静止帧强化心理张力。"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "莉娜沉默时标注呼吸微变与记忆波动，强化压抑感。"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "心理冲突场景聚焦面部微表情与呼吸变化。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "情绪递进镜头由广至窄，插入中近景过渡。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "情绪压抑场景保持平视+轴线对称，强化压迫感。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由缓推→固定→缓推，配合台词递进与情绪转折。"
+      }
+    ],
+    "shot_start": 28,
+    "shot_end": 34
+  },
+  {
+    "group_id": 11,
+    "shots": [
+      {
+        "scene": "内景·保护区——夜晚",
+        "visual": "索娅在营地中快步走动，强压着恐慌。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      },
+      {
+        "scene": "内景·保护区——夜晚",
+        "visual": "众人纷纷避开她的目光。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "众人",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 36
+      },
+      {
+        "scene": "内景·保护区——夜晚",
+        "visual": "索娅停步，呼吸微变0.2秒。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 37
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "快步走动后插入静止帧强化心理凝滞，符合情绪递进需停顿条件。"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "呼吸微变0.2秒标注生理细节，满足情绪压抑场景需细化描述。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "全景→中近景过渡符合景别由广至窄但含中间过渡帧要求。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "平视+轴线对称标注强化压抑心理压迫感，符合情绪场景角度规范。"
+      }
+    ],
+    "shot_start": 35,
+    "shot_end": 37
+  },
+  {
+    "group_id": 12,
+    "shots": [
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅一脚踹开门，抓住瑞安。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至中景",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 38
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅质问：‘你对她做了什么？’",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "你对她做了什么？",
+        "dialogue_zh": "你对她做了什么？",
+        "shot_id": 39
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "踹门动作后插入固定镜头，强化情绪凝滞感。"
+      },
+      {
+        "rule_id": "BW006_1.2",
+        "reason": "对峙对话采用正反打结构，突出心理张力。"
+      },
+      {
+        "rule_id": "BW006_3.8",
+        "reason": "对抗场景景别交替使用中景与特写，强化对峙感。"
+      },
+      {
+        "rule_id": "BW006_4.11",
+        "reason": "对峙时镜头正反打交替，突出眼神与肢体冲突。"
+      }
+    ],
+    "shot_start": 38,
+    "shot_end": 39
+  },
+  {
+    "group_id": 13,
+    "shots": [
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "瑞安站立，双手垂落，无反抗动作。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我告诉了她真相。",
+        "dialogue_zh": "我告诉了她真相。",
+        "shot_id": 40
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅双手紧握，指节发白，呼吸微变0.2秒。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "你跟她说了什么！",
+        "dialogue_zh": "你跟她说了什么！",
+        "shot_id": 41
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "对话前镜头静止，强化情绪凝滞感。"
+      },
+      {
+        "rule_id": "BW006_2.6",
+        "reason": "索娅特写+呼吸微变，强化心理冲突内核。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "中景→近景过渡，符合情绪递进空间位移。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "平视+轴线对称，强化压抑感与孤立。"
+      }
+    ],
+    "shot_start": 40,
+    "shot_end": 41
+  },
+  {
+    "group_id": 14,
+    "shots": [
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "瑞安站在禁闭室中央，双手交叠于身前，目光直视前方。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "是她自己的选择，我尽力阻止过。",
+        "dialogue_zh": "是她自己的选择，我尽力阻止过。",
+        "shot_id": 42
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅转身面对瑞安，呼吸微变0.2秒，嘴角无动，眼神凝滞。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "沉默——",
+        "dialogue_zh": "沉默——",
+        "shot_id": 43
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅轻步向前一步，右手微抬，指节紧绷。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推至手部",
+        "character": "索娅",
+        "dialogue": "她越墙了。",
+        "dialogue_zh": "她越墙了。",
+        "shot_id": 44
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "瑞安点头，眼神未移，面部肌肉微动，呼吸同步放缓。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "瑞安点头。",
+        "dialogue_zh": "瑞安点头。",
+        "shot_id": 45
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "对话后插入静止帧强化情绪凝滞，符合情绪递进需停顿条件。"
+      },
+      {
+        "rule_id": "BW006_2.4",
+        "reason": "索娅沉默时标注呼吸微变0.2秒，强化压抑细节。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "镜头由中景→中近景过渡，符合情绪递进景别控制规则。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "所有镜头保持平视或略俯视，且轴线对称，强化心理压迫。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由缓推→固定→缓推，配合台词强度变化。"
+      }
+    ],
+    "shot_start": 42,
+    "shot_end": 45
+  },
+  {
+    "group_id": 15,
+    "shots": [
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅转身，对着通讯器说话。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "准备进入墙内。",
+        "dialogue_zh": "准备进入墙内。",
+        "shot_id": 46
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "瑞安从侧面拦住索娅，身体前倾。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推至手部",
+        "character": "瑞安",
+        "dialogue": "我去。",
+        "dialogue_zh": "我去。",
+        "shot_id": 47
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.2",
+        "reason": "对抗性对话时镜头正反打交替，突出对峙动作。"
+      },
+      {
+        "rule_id": "BW006_3.8",
+        "reason": "对抗场景景别交替使用中景与特写，强化对峙感。"
+      },
+      {
+        "rule_id": "BW006_4.11",
+        "reason": "对抗场景角度交替正反打，突出心理张力。"
+      }
+    ],
+    "shot_start": 46,
+    "shot_end": 47
+  },
+  {
+    "group_id": 16,
+    "shots": [
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅直视瑞安，气场强大。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 48
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "瑞安回应：‘这是我的责任，你需要守住保护区。’",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "瑞安",
+        "dialogue": "这是我的责任，你需要守住保护区。",
+        "dialogue_zh": "这是我的责任，你需要守住保护区。",
+        "shot_id": 49
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.2",
+        "reason": "对峙对话正反打交替，强化心理张力。"
+      },
+      {
+        "rule_id": "BW006_3.8",
+        "reason": "对抗场景景别交替中景与特写，突出对峙感。"
+      },
+      {
+        "rule_id": "BW006_4.11",
+        "reason": "对抗场景角度正反打，强化角色心理张力。"
+      },
+      {
+        "rule_id": "BW006_5.13",
+        "reason": "运镜由缓推→固定→缓推，配合情绪递进。"
+      }
+    ],
+    "shot_start": 48,
+    "shot_end": 49
+  },
+  {
+    "group_id": 17,
+    "shots": [
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "两人目光对峙，充满冲突。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 50
+      },
+      {
+        "scene": "内景·禁闭室——夜晚",
+        "visual": "索娅微微点头。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "索娅",
+        "dialogue": "我们引开他们。",
+        "dialogue_zh": "我们引开他们。",
+        "shot_id": 51
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "对峙镜头后插入缓推停顿，强化情绪凝滞感。"
+      },
+      {
+        "rule_id": "BW006_1.2",
+        "reason": "对峙动作与台词交替切换，强化心理张力。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "景别由中景→中近景过渡，符合情绪递进空间位移。"
+      },
+      {
+        "rule_id": "BW006_4.10",
+        "reason": "平视+轴线对称，强化心理压迫与孤立感。"
+      }
+    ],
+    "shot_start": 50,
+    "shot_end": 51
+  },
+  {
+    "group_id": 18,
+    "shots": [
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "火把晃动，人员行动，佯攻开始。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无具体角色",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 52
+      },
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "无人机转向混乱区域。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "摇",
+        "character": "无人机",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 53
+      },
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "阴影中——瑞安开始攀爬。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "跟拍",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 54
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW006_2.5",
+        "reason": "火把晃动、无人机转向强化行动紧迫感，符合对抗场景动态元素要求。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "全景→中景→中近景过渡，符合情绪递进时景别由广至窄且含中间过渡帧。"
+      },
+      {
+        "rule_id": "BW006_4.12",
+        "reason": "镜头从平视转为微俯跟拍，体现空间位移与角色动作转换。"
+      }
+    ],
+    "shot_start": 52,
+    "shot_end": 54
+  }
+]

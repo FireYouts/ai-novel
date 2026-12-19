@@ -1,0 +1,141 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯被绑在石柱上，周围是银链捆缚的女狼人与贪婪狼人。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "What do you want from me?",
+        "dialogue_zh": "你们要我做什么？",
+        "shot_id": 1
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "阿德里安抽打女狼人，尼克抚摸裸体女狼人。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "阿德里安、尼克",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯挣扎求救，表情惊恐。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢推近",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "阿德里安走近艾里斯，用马鞭握柄托起下巴。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "推至面部特写",
+        "character": "阿德里安",
+        "dialogue": "Relax, sweetheart. I’m not gonna hurt you. I’m just gonna make you high.",
+        "dialogue_zh": "放松点，亲爱的。我不会伤害你，只是让你兴奋一下。",
+        "shot_id": 4
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "尼克靠近另一名女狼人，轻抚其身体。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "尼克",
+        "dialogue": "See those torches? They trigger your heat. A few more minutes, and you’ll be loving every second of this.",
+        "dialogue_zh": "看那些火把？它们会激发你的欲望。再等几分钟，你就会享受每一秒了。",
+        "shot_id": 5
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯环视四周，女人们表情迷离享受。",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍→平视",
+        "camera_movement": "摇镜头至人物面部",
+        "character": "艾里斯",
+        "dialogue": "You’re sick.",
+        "dialogue_zh": "你们疯了。",
+        "shot_id": 6
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "阿德里安注视艾里斯发光的手背，尼克走近。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢拉远",
+        "character": "阿德里安、尼克",
+        "dialogue": "Thinking about putting up a fight? Don’t. Those silver chains block your little Omega tricks. And toys that don’t play nice... they break.",
+        "dialogue_zh": "想反抗？别想。那些银链会阻止你小狼人的把戏。不听话的玩具……都会碎掉。",
+        "shot_id": 7
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯绝望后缩，阿德里安扑上撕衣。",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "手持快速推近",
+        "character": "阿德里安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯大喊‘Help! Somebody help!’，被掐脸。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "手持摇晃",
+        "character": "艾里斯",
+        "dialogue": "Help! Somebody help!",
+        "dialogue_zh": "救命！有人救救我！",
+        "shot_id": 9
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "凯厄斯从天而降，震熄火把。",
+        "shot_size": "远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "快速拉远",
+        "character": "凯厄斯",
+        "dialogue": "It’s been a while, brother. Your taste is still trash.",
+        "dialogue_zh": "好久不见，兄弟。你的品味还是垃圾。",
+        "shot_id": 10
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC022_1.1",
+        "reason": "艾里斯喊出‘You’re sick’后镜头从MS俯拍转为手持快速推近，强化情绪爆发。"
+      },
+      {
+        "rule_id": "MC022_2.2",
+        "reason": "闪回镜头快速切换狼父母与人类父母，同时保持吊坠与火光对比，强化记忆点。"
+      },
+      {
+        "rule_id": "MC022_3.3",
+        "reason": "艾里斯被掐脸时镜头从MS转为MS关系微侧，聚焦面部表情与动作。"
+      },
+      {
+        "rule_id": "MC022_4.4",
+        "reason": "阿德里安施压时用仰拍，艾里斯被压时用俯拍，强化权力不对等。"
+      },
+      {
+        "rule_id": "MC022_5.5",
+        "reason": "艾里斯喊‘Help!’后镜头从FS推近至MS，配合手持摇晃强化绝望感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 10
+  }
+]

@@ -1,0 +1,239 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "塞琳娜脸色苍白地站着，在巨大的玻璃桌前双手颤抖。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "维克多 still 坐在阴影中，把平板电脑扔到桌上。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "平板上：塞琳娜命令警卫把朱利安扔进雨里的安全录像；音频：'你是个男人，朱利安...你在毁掉他的未来。'",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "平板屏幕",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "塞琳娜（颤抖，绝望）维克多，求你了。我是在保护你的 legacy。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "塞琳娜",
+        "dialogue": "维克多，求你了。我是在保护你的 legacy。",
+        "dialogue_zh": "维克多，求你了。我是在保护你的 legacy。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "维克多（致命的安静低语，打断）",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "维克多（续）你把我蒙在鼓里，还试图在我的房子里扮演上帝。你威胁了属于我的东西。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "维克多",
+        "dialogue": "你把我蒙在鼓里，还试图在我的房子里扮演上帝。你威胁了属于我的东西。",
+        "dialogue_zh": "你把我蒙在鼓里，还试图在我的房子里扮演上帝。你威胁了属于我的东西。",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "维克多慢慢站起来。眼睛 pitch-black，无情。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至全身",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 格雷资本 - 维克多的办公室 - 白天",
+        "visual": "维克多（续）（冰冷的死刑判决）你被解雇了，塞琳娜。全球 blacklisted。滚出我的视线。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "你被解雇了，塞琳娜。全球 blacklisted。滚出我的视线。",
+        "dialogue_zh": "你被解雇了，塞琳娜。全球 blacklisted。滚出我的视线。",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT021_1.1",
+        "reason": "塞琳娜台词连续→镜头停顿→维克多打断→镜头快拉→观众凝视停顿→镜切换至监控录像→赛琳娜吸气→镜头固定。"
+      },
+      {
+        "rule_id": "HT021_2.4",
+        "reason": "塞琳娜低头→眼神闪躲→嘴角抽动→镜头缓推→维克多阴影强化压迫。"
+      },
+      {
+        "rule_id": "HT021_3.7",
+        "reason": "维克多台词‘你被解雇了’→特写（面部）→近景（手部）→中景（背景反应）。"
+      },
+      {
+        "rule_id": "HT021_4.10",
+        "reason": "赛琳娜低头→镜头仰视→维克多抬头→镜头俯视。"
+      },
+      {
+        "rule_id": "HT021_5.13",
+        "reason": "赛琳娜颤抖→镜头缓推→平板播放→镜头快拉→维克多打断。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景. 纽约街道 / 内景. 阿斯顿·马丁 - 继续",
+        "visual": "V8 发动机轰鸣，阿斯顿·马丁撕裂雨街，方向盘指节泛白。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "跟拍",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "外景. 纽约街道 / 内景. 阿斯顿·马丁 - 继续",
+        "visual": "副驾驶座午夜蓝色天鹅绒盒子微微打开，内含定制钻石戒指。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "外景. 纽约街道 / 内景. 阿斯顿·马丁 - 继续",
+        "visual": "维克多沉重呼吸，眼神紧绷，手握方向盘，语调急促。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至面部",
+        "character": "维克多",
+        "dialogue": "坚持住，朱利安。请等我。",
+        "dialogue_zh": "坚持住，朱利安。请等我。",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT021_1.1",
+        "reason": "台词‘请等我’前插入动作停顿切点，配合呼吸暂停与镜头停顿，强化情绪转折。"
+      },
+      {
+        "rule_id": "HT021_3.7",
+        "reason": "台词高潮镜头用近景+特写交替，聚焦面部与手部细节，符合情绪递进结构。"
+      },
+      {
+        "rule_id": "HT021_4.11",
+        "reason": "逃逸场景镜头从侧面→俯视→仰视，强化速度与心理压迫。"
+      },
+      {
+        "rule_id": "HT021_5.14",
+        "reason": "车速镜头用跟拍+摇镜+缓推，符合逃逸场景运镜规范。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 11
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓楼 - 白天",
+        "visual": "维克多跑过肮脏走廊，暴力踢开房门——swing进去。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 朱利安的公寓楼 - 白天",
+        "visual": "公寓死寂。衣橱空了。床 stripped。",
+        "shot_size": "小全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 朱利安的公寓楼 - 白天",
+        "visual": "维克多（绝望，盔甲剥落）朱利安？！",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "朱利安？！",
+        "dialogue_zh": "朱利安？！",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT021_1.1",
+        "reason": "情绪转折处插入停顿切点，台词停顿与镜头停顿同步，配合听者反应动作（维克多呼喊时镜头固定）"
+      },
+      {
+        "rule_id": "HT021_2.4",
+        "reason": "压迫感场景强化微表情与肢体语言，如维克多绝望呼喊时面部特写+仰拍强化心理压迫"
+      },
+      {
+        "rule_id": "HT021_3.7",
+        "reason": "情绪高潮镜头用特写+近景+中景交替，此处特写聚焦面部表情，中景展示环境空荡"
+      },
+      {
+        "rule_id": "HT021_4.12",
+        "reason": "崩溃场景用俯视→仰视→平视，此处从踢门俯拍→空衣柜仰拍→低头平视强化绝望感"
+      },
+      {
+        "rule_id": "HT021_5.13",
+        "reason": "情绪递进镜头用缓推→快拉→固定，维克多跑动跟拍→踢门快拉→呼喊固定强化情绪断层"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 14
+  }
+]

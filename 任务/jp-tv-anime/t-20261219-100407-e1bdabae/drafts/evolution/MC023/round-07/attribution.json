@@ -1,0 +1,141 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "凯厄斯浑身是血，捡起西装外套走向艾里斯。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "You’re a wolf too. What do you want? Why save me?",
+        "dialogue_zh": "你也是狼。你想干什么？为什么救我？",
+        "shot_id": 1
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯瑟瑟发抖坐在地上，眼泪汪汪，凯厄斯为她披上外套。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "凯厄斯居高临下注视艾里斯，语气冷峻。",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "You have the moon mark. You’re my fated Omega.",
+        "dialogue_zh": "你有月牙印记。你是我的命运Omega。",
+        "shot_id": 3
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯愣住，眼神震惊。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Fated Omega? Me?",
+        "dialogue_zh": "命运Omega？我？",
+        "shot_id": 4
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "凯厄斯语气低沉，强调保护承诺。",
+        "shot_size": "中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "But the Clan knows your scent now. Marry me. I’ll keep you safe.",
+        "dialogue_zh": "但氏族已知你的气息。嫁给我，我会保护你。",
+        "shot_id": 5
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯颤抖，眼神动摇。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Marry you?",
+        "dialogue_zh": "嫁给你？",
+        "shot_id": 6
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "凯厄斯一字一顿，压迫感增强。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Yes.",
+        "dialogue_zh": "是的。",
+        "shot_id": 7
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯沉默凝视，周身开始冒出银金粒子，能量雾气弥漫。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至两人",
+        "character": "艾里斯 & 凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "凯厄斯眼睛变金，身体失控，将艾里斯拽入怀中。",
+        "shot_size": "中景",
+        "camera_angle": "仰拍→俯拍",
+        "camera_movement": "推+环绕",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "23-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯呜咽，被粗暴吻住，男主手抚后背，挑开内衣扣。",
+        "shot_size": "特写→中近景",
+        "camera_angle": "过肩→侧面",
+        "camera_movement": "摇+推",
+        "character": "艾里斯 & 凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC023_1.1",
+        "reason": "AI镜1后插入静帧，强化心理停顿，匹配情绪转折。"
+      },
+      {
+        "rule_id": "MC023_2.2",
+        "reason": "能量粒子从银转金再合为粉，同步角色内在状态变化。"
+      },
+      {
+        "rule_id": "MC023_3.3",
+        "reason": "吻合时用中景+特写交替，突出肢体压迫与反抗。"
+      },
+      {
+        "rule_id": "MC023_4.4",
+        "reason": "凯厄斯仰拍强化压迫，艾里斯俯拍体现被支配，吻合时角度动态变化。"
+      },
+      {
+        "rule_id": "MC023_5.5",
+        "reason": "动作升级从静态手持转推+环绕+摇镜，增强节奏与压迫感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 10
+  }
+]

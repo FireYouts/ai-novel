@@ -1,0 +1,325 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "露娜推门跑回，手握药袋",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "△",
+        "dialogue_zh": "△",
+        "shot_id": 1
+      },
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "艾里斯坐床沿，微笑",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris \\(smiling\\): My sweet heart — Mama\\&#39;s decided to go to the hospital\\.",
+        "dialogue_zh": "艾里斯（微笑）：我亲爱的，妈妈决定去医院了。",
+        "shot_id": 2
+      },
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "露娜僵住一秒，药袋落地",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至药袋",
+        "character": "露娜",
+        "dialogue": "△",
+        "dialogue_zh": "△",
+        "shot_id": 3
+      },
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "露娜扑进艾里斯怀中，断续哭喊",
+        "shot_size": "特写",
+        "camera_angle": "微侧拍",
+        "camera_movement": "手持摇镜",
+        "character": "露娜",
+        "dialogue": "Luna \\(in Iris\\&#39;s arms, cracking\\): Really, Mama? Really?",
+        "dialogue_zh": "露娜（在艾里斯怀里哭喊）：真的吗，妈妈？真的吗？",
+        "shot_id": 4
+      },
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "艾里斯轻拍露娜背，微笑安抚",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris \\(softly\\): Really\\.",
+        "dialogue_zh": "艾里斯（轻声）：真的。",
+        "shot_id": 5
+      },
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "西奥蹲下捡药袋，摸露娜头",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "Theo \\(warmly\\): My wife will stay with you tonight\\. I\\&#39;ll take your mama to check in, alright?",
+        "dialogue_zh": "西奥（温暖）：我老婆今晚会陪你。我去接你妈妈，好吗？",
+        "shot_id": 6
+      },
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "比索拉进门张开双臂，露娜抬头看艾里斯，靠向比索拉",
+        "shot_size": "全景→中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至比索拉",
+        "character": "比索拉、露娜",
+        "dialogue": "△",
+        "dialogue_zh": "△",
+        "shot_id": 7
+      },
+      {
+        "scene": "13-1 小镇 卧室 傍晚 室内",
+        "visual": "艾里斯微笑，眼神安抚",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris \\(gently\\): Mama will be back soon\\.",
+        "dialogue_zh": "艾里斯（轻柔）：妈妈很快就会回来。",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC013_1.1",
+        "reason": "露娜僵住一秒→药袋落地→扑抱→艾里斯安抚→三人互动完成，符合情绪转折点动作停顿与听者反应切入规则。"
+      },
+      {
+        "rule_id": "MC013_2.4",
+        "reason": "药袋掉落、露娜扑抱、断续哭喊，道具交互强化情绪爆发，特写镜头捕捉微表情与身体动态。"
+      },
+      {
+        "rule_id": "MC013_3.7",
+        "reason": "情绪爆发点使用中景与特写镜头，聚焦动作与表情，避免全景遮蔽关键细节。"
+      },
+      {
+        "rule_id": "MC013_4.10",
+        "reason": "露娜扑抱时采用正拍→微侧拍，强化角色互动。"
+      },
+      {
+        "rule_id": "MC013_5.13",
+        "reason": "露娜扑抱动作使用手持+摇镜，强化动态感与情绪爆发。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "13-2 Adrian和Vivienne的庄园 客厅 同一时间 室内",
+        "visual": "阿德里安坐在角落阴影中，身体微颤，嘴角上扬。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Adrian",
+        "dialogue": "Mom — you know what? One of my contacts just told me — Caius found the town where the Omega is hiding\\.",
+        "dialogue_zh": "妈妈——你知道吗？我一个联系人刚告诉我——凯乌斯找到了Omega藏身的小镇。",
+        "shot_id": 9
+      },
+      {
+        "scene": "13-2 Adrian和Vivienne的庄园 客厅 同一时间 室内",
+        "visual": "阿德里安笑声渐大，身体剧烈晃动，面部扭曲。",
+        "shot_size": "特写",
+        "camera_angle": "微侧拍",
+        "camera_movement": "手持摇镜",
+        "character": "Adrian",
+        "dialogue": "And\\.\\.\\. the Omega has a daughter\\.",
+        "dialogue_zh": "而且……Omega有个女儿。",
+        "shot_id": 10
+      },
+      {
+        "scene": "13-2 Adrian和Vivienne的庄园 客厅 同一时间 室内",
+        "visual": "薇薇安僵立原地，瞳孔收缩，呼吸骤停。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Vivienne",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "13-2 Adrian和Vivienne的庄园 客厅 同一时间 室内",
+        "visual": "薇薇安眼中火光一闪，瞳孔骤亮，眼神锐利。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至眼部",
+        "character": "Vivienne",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "13-2 Adrian和Vivienne的庄园 客厅 同一时间 室内",
+        "visual": "母子对视，阿德里安嘴角微扬，薇薇安冷眼直视。",
+        "shot_size": "中景",
+        "camera_angle": "倾斜",
+        "camera_movement": "推镜",
+        "character": "Adrian & Vivienne",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "13-2 Adrian和Vivienne的庄园 客厅 同一时间 室内",
+        "visual": "薇薇安冷声开口，语调斩钉截铁。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Vivienne",
+        "dialogue": "We grab the mother and the brat\\. We use them as leverage against Caius\\. Let\\&\\#39;s finish this\\. That Alpha throne belongs to you\\.",
+        "dialogue_zh": "我们抓母亲和那个混蛋。用他们逼迫凯乌斯。让我们终结这一切。那Alpha王座归你。",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC013_1.1",
+        "reason": "阿德里安笑声爆发前静止镜头铺垫，薇薇安僵住一秒后动作推进，符合情绪转折点需停顿与反应切入。"
+      },
+      {
+        "rule_id": "MC013_1.2",
+        "reason": "阿德里安狂笑→薇薇安冷语，镜头由动态（手持摇镜）转静态（固定），强化心理转变。"
+      },
+      {
+        "rule_id": "MC013_2.4",
+        "reason": "阿德里安笑声中身体扭曲、面部表情夸张，强化情绪爆发具象化动作细节。"
+      },
+      {
+        "rule_id": "MC013_2.5",
+        "reason": "母子对视镜头采用倾斜+推镜，强化压迫感与心理博弈。"
+      },
+      {
+        "rule_id": "MC013_3.7",
+        "reason": "情绪爆发点使用中景与特写镜头，聚焦动作与表情，避免全景遮蔽关键细节。"
+      },
+      {
+        "rule_id": "MC013_4.10",
+        "reason": "对视镜头采用正拍与微侧拍，强化角色互动与心理张力。"
+      },
+      {
+        "rule_id": "MC013_4.11",
+        "reason": "对视镜头倾斜+仰拍，强化权力交接的压迫感。"
+      },
+      {
+        "rule_id": "MC013_5.13",
+        "reason": "阿德里安笑声段使用手持+摇镜，强化动态情绪爆发。"
+      },
+      {
+        "rule_id": "MC013_5.14",
+        "reason": "对视镜头推镜+环绕，强化决断与压迫感。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 14
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "卧室。艾里斯将一件毛衣叠进行李袋，嘴角挂着平静的微笑。",
+        "visual": "艾里斯双手叠毛衣，动作轻缓，嘴角微扬。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "卧室角落。露娜乖乖躺在床上，比索拉在旁边读着睡前故事。露娜的小手紧紧攥着项链。",
+        "visual": "露娜闭眼蜷身，小手紧握项链，比索拉低语读故事。",
+        "shot_size": "近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "露娜、比索拉",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "医院VIP休息室。凯厄斯和但丁并肩而坐。但丁低声汇报。",
+        "visual": "但丁低头说话，凯厄斯静坐，手指轻压桌面。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "但丁、凯厄斯",
+        "dialogue": "但丁：...情况稳定。",
+        "dialogue_zh": "但丁：...情况稳定。",
+        "shot_id": 17
+      },
+      {
+        "scene": "小镇入口。一条漆黑的公路。",
+        "visual": "空镜，公路延伸至远方，无车无灯。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "几个狼形的黑影悄无声息地潜入沉睡的小镇。",
+        "visual": "慢动作，狼影从暗处掠过，脚步轻如风。",
+        "shot_size": "大远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "四条线索。同一个夜晚。缓慢交汇。",
+        "visual": "画面叠化，四镜快速切回，最终定格于小镇夜空。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC013_1.3",
+        "reason": "蒙太奇剪辑四条线索，镜头节奏统一，时间线同步。"
+      },
+      {
+        "rule_id": "MC013_2.6",
+        "reason": "多场景同步使用蒙太奇，镜头运动与节奏统一，确保时间线对齐。"
+      },
+      {
+        "rule_id": "MC013_3.7",
+        "reason": "情绪爆发点（如狼潜入）用中景或特写强化动作细节。"
+      },
+      {
+        "rule_id": "MC013_4.10",
+        "reason": "情绪爆发点（如露娜攥项链）用正拍或微侧拍强化角色互动。"
+      },
+      {
+        "rule_id": "MC013_5.15",
+        "reason": "多场景同步使用蒙太奇，镜头运动与节奏统一，确保时间线对齐。"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 20
+  }
+]

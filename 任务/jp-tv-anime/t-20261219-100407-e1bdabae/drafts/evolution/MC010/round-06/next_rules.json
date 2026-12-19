@@ -1,0 +1,58 @@
+[
+  {
+    "id": "MC010_1.1",
+    "dimension": 1,
+    "dimension_name": "分镜节奏",
+    "condition": "镜号必须严格按导演顺序编号，三镜空间+情绪推进含停顿标记",
+    "practice": "AI生成镜号时强制校验与导演顺序一致，禁止错位编号；在情绪转折点插入停顿标记（如静止镜头或无动作描述）",
+    "example": "导演镜1→AI镜1；导演镜2→AI镜2；导演镜3→AI镜3；导演镜4→AI镜4（静止，无动作，强化停顿）"
+  },
+  {
+    "id": "MC010_2.2",
+    "dimension": 2,
+    "dimension_name": "画面描述",
+    "condition": "儿童行为与视觉细节推进叙事",
+    "practice": "镜头从固定到跟拍，强化隐喻",
+    "example": "小镇花园镜头从固定到跟拍，特写项链"
+  },
+  {
+    "id": "MC010_3.3",
+    "dimension": 3,
+    "dimension_name": "景别",
+    "condition": "景别必须精确匹配导演指定，禁止跳跃或错配",
+    "practice": "AI镜头生成时强制校验景别与导演分镜一致，拒绝非指定景别",
+    "example": "导演镜11为WS双人→AI镜5必须为WS；导演镜12为MS关系→AI镜6必须为MS"
+  },
+  {
+    "id": "MC010_4.4",
+    "dimension": 4,
+    "dimension_name": "拍摄角度",
+    "condition": "微侧/平视角强化角色情绪与空间关系",
+    "practice": "根据导演指定角度调整镜头，避免仰俯泛化",
+    "example": "导演分镜13为MS微侧，AI需匹配该角度"
+  },
+  {
+    "id": "MC010_3.8",
+    "dimension": 3,
+    "dimension_name": "景别",
+    "condition": "从广角到特写递进强化心理状态",
+    "practice": "镜头从环境推进至人物细节，确保景别与情绪递进一致；AI生成时校验景别范围并标注主体范围",
+    "example": "花园场景从广角→中景→特写项链，强化心理状态；导演镜14为MS，AI镜8必须为MS且标注主体"
+  },
+  {
+    "id": "MC010_4.9",
+    "dimension": 4,
+    "dimension_name": "拍摄角度",
+    "condition": "微侧/平视角强化角色情绪与空间关系",
+    "practice": "根据导演指定角度调整镜头，避免仰俯泛化",
+    "example": "导演分镜13为MS微侧，AI需匹配该角度"
+  },
+  {
+    "id": "MC010_5.10",
+    "dimension": 5,
+    "dimension_name": "运镜",
+    "condition": "手持+摇移+推移强化情绪波动",
+    "practice": "运镜与台词同步，增强心理张力",
+    "example": "大巴车场景手持+摇移配合眼眶红"
+  }
+]

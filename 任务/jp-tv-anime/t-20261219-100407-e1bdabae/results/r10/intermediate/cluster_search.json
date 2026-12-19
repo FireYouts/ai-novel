@@ -1,0 +1,16 @@
+{
+  "params": {
+    "components": 25,
+    "neighbors": 20,
+    "k": 11
+  },
+  "mode": "grid-search",
+  "score": 0.6893236576677834,
+  "metrics": {
+    "score": 0.6893236576677834,
+    "silhouette": 0.32203105092048645,
+    "in_range_ratio": 0.7272727272727273,
+    "size_cv": 0.21928187479480757,
+    "dimension_coverage": 0.9272727272727272
+  }
+}

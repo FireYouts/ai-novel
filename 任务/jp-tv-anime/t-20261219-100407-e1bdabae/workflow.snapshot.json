@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "version": 3,
+  "id": "jp-tv-anime",
+  "title": "SAGE · PROSE 全 68 集演化与《钓一条就走》分镜对照",
+  "description": "全样本方法试验，绑定制作工作流 V3.17，另存导演研究结果，不改变旧片",
+  "work_binding": "none",
+  "skills": [
+    "jp-tv-anime"
+  ],
+  "steps": [
+    {
+      "id": "inputs",
+      "title": "核对原始输入",
+      "dependencies": [],
+      "completion": "核对原始输入"
+    },
+    {
+      "id": "extract",
+      "title": "68 集初始规则和证据",
+      "dependencies": [
+        "inputs"
+      ],
+      "completion": "68 集初始规则和证据"
+    },
+    {
+      "id": "evolution",
+      "title": "逐集十轮演化",
+      "dependencies": [
+        "extract"
+      ],
+      "completion": "逐集十轮演化"
+    },
+    {
+      "id": "packages",
+      "title": "第 5 和第 10 轮情景包",
+      "dependencies": [
+        "evolution"
+      ],
+      "completion": "第 5 和第 10 轮情景包"
+    },
+    {
+      "id": "trial",
+      "title": "《钓一条就走》盲拆与对比",
+      "dependencies": [
+        "packages"
+      ],
+      "completion": "《钓一条就走》盲拆与对比"
+    },
+    {
+      "id": "verify",
+      "title": "检查与交接",
+      "dependencies": [
+        "trial"
+      ],
+      "completion": "检查与交接"
+    }
+  ]
+}

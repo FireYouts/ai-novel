@@ -1,0 +1,247 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "凯厄斯站在走廊，声音压低，表情不屈",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Come back to me. I will cure you, I swear it on my name as Caius Thorne!",
+        "dialogue_zh": "回来找我。我会治好你，我以我的名字发誓——凯厄斯·索恩！",
+        "shot_id": 1
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯凝视他，轻笑，眼神冷峻",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "You want to talk about taking responsibility. Now?",
+        "dialogue_zh": "你谈责任？现在？",
+        "shot_id": 2
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯直视凯厄斯，一字一顿，停顿1帧→推近",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "停顿1帧→推近",
+        "character": "艾里斯",
+        "dialogue": "Where was that responsibility when you were using me to cure yourself? You knew it was killing me!",
+        "dialogue_zh": "你当时在用我治愈自己时，责任在哪？你明明知道我在死！",
+        "shot_id": 3
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "凯厄斯僵住，身体微颤，镜头轻微手持移动",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持移动",
+        "character": "凯厄斯",
+        "dialogue": "What... what are you talking about?",
+        "dialogue_zh": "什么……你在说什么？",
+        "shot_id": 4
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯转身，背对凯厄斯，声音平缓如压扁的纸",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "You used me. I don't blame you for it — that was your instinct. That was your fate.",
+        "dialogue_zh": "你用了我。我不怪你——那是你的本能，你的命运。",
+        "shot_id": 5
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "凯厄斯急问，镜头微仰拍，突出其震惊",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Who told you that? !",
+        "dialogue_zh": "谁告诉你的？！",
+        "shot_id": 6
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯转身面对他，愤怒，镜头推近至面部特写",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推近",
+        "character": "艾里斯",
+        "dialogue": "But I have my own fate too. I don't owe you anything. And you don't owe me anything.",
+        "dialogue_zh": "但我也有自己的命运。我不欠你什么，你也不欠我什么。",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC015_1.1",
+        "reason": "艾里斯台词转折处标注‘停顿1帧→推近’，配合情绪张力与角色反应。"
+      },
+      {
+        "rule_id": "MC015_2.2",
+        "reason": "艾里斯转身时镜头微侧倾斜，配合肢体动作体现情绪变化。"
+      },
+      {
+        "rule_id": "MC015_3.3",
+        "reason": "凯厄斯僵住后镜头推近至近景，聚焦面部表情强化情绪。"
+      },
+      {
+        "rule_id": "MC015_4.4",
+        "reason": "艾里斯转身时镜头仰拍，强化其心理压迫感。"
+      },
+      {
+        "rule_id": "MC015_5.5",
+        "reason": "凯厄斯反应时镜头手持移动，制造动态张力。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 7
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "但丁大步走来，凑近凯厄斯",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持移动",
+        "character": "但丁",
+        "dialogue": "Alpha — unknown wolf signatures have appeared in the town. Whereabouts unknown.",
+        "dialogue_zh": "阿尔法——镇上出现了未知狼类踪迹。地点不明。",
+        "shot_id": 8
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯僵住，身体未动",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "凯厄斯转头看向艾里斯",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "What?\\n",
+        "dialogue_zh": "怎么了？",
+        "shot_id": 10
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯转身快步离开",
+        "shot_size": "中景→近景",
+        "camera_angle": "微侧倾斜",
+        "camera_movement": "推近",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "凯厄斯上前一步挡住她",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Calm down. Talk to me —",
+        "dialogue_zh": "冷静点，跟我说说。",
+        "shot_id": 12
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯猛地转身，眼睛红了",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "停顿1帧→推近",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯声音崩溃，请求离开",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Please — let me go!",
+        "dialogue_zh": "求你——让我走！",
+        "shot_id": 14
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "凯厄斯呆立，镜头停顿",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "艾里斯继续说话，声音颤抖",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "I need to get back to my daughter.",
+        "dialogue_zh": "我得回去看我的女儿。",
+        "shot_id": 16
+      },
+      {
+        "scene": "小镇医院走廊 深夜",
+        "visual": "凯厄斯呆立，镜头停顿1帧后推近",
+        "shot_size": "中景→近景",
+        "camera_angle": "正面",
+        "camera_movement": "停顿1帧→推近",
+        "character": "凯厄斯",
+        "dialogue": "Your daughter?",
+        "dialogue_zh": "你女儿？",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC015_1.1",
+        "reason": "情绪转折处标注停顿帧数或运镜动作，如‘停顿1帧→推近’。"
+      },
+      {
+        "rule_id": "MC015_2.2",
+        "reason": "角色情绪转折时画面体现肢体或表情变化，如转身快步离开、眼睛红了。"
+      },
+      {
+        "rule_id": "MC015_3.3",
+        "reason": "情绪高潮时景别由中景转为特写或近景，聚焦面部表情。"
+      },
+      {
+        "rule_id": "MC015_4.4",
+        "reason": "角色情绪转折时角度由平视转为仰拍，强化心理状态。"
+      },
+      {
+        "rule_id": "MC015_5.5",
+        "reason": "外部事件介入时运镜由固定转为手持或推移，如但丁出现时手持移动。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 17
+  }
+]

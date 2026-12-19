@@ -1,0 +1,52 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 70,
+    "画面描述": 65,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 60
+  },
+  "overall_score": 70.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 分镜中部分镜头动作与台词停顿不匹配，如薇薇安砸杯后无明显停顿即接台词。",
+      "shot_ids": [
+        1
+      ],
+      "evidence": "AI 1 vs 导演 2"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 缺少角色微表情和身体反应细节，如薇薇安倒吸凉气未体现面部抽动。",
+      "shot_ids": [
+        4
+      ],
+      "evidence": "AI 4 vs 导演 7"
+    },
+    {
+      "dimension": "景别",
+      "issue": "AI 多处使用全景或中景替代导演要求的特写与中近景，如薇薇安微笑镜头。",
+      "shot_ids": [
+        9
+      ],
+      "evidence": "AI 9 vs 导演 14"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 多次使用正面视角，导演偏好仰拍/倾斜强化情绪，如阿德里安台词镜头。",
+      "shot_ids": [
+        5
+      ],
+      "evidence": "AI 5 vs 导演 6"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 多处固定镜头，导演使用手持/推拉/摇移增强戏剧张力，如长老B发言镜头。",
+      "shot_ids": [
+        11
+      ],
+      "evidence": "AI 11 vs 导演 24"
+    }
+  ]
+}

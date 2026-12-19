@@ -1,0 +1,317 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "大雨猛烈敲打窗玻璃，雷声隆隆，房间完全黑暗，朱利安坐在床边，空无一物地凝视玩具车。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "手机在床头柜上嗡鸣，屏幕闪烁‘艾玛（保姆）’，镜头静止1秒。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安猛然抓手机，心提至嗓子眼，镜头推至面部特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推镜",
+        "character": "朱利安",
+        "dialogue": "艾玛？米洛没事吧？",
+        "dialogue_zh": "艾玛？米洛没事吧？",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "手机震动后插入静止镜强化心理停顿，再推镜加速推进情绪转折。"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "雨声、雷声、黑暗与空房间同步强化环境压迫感。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "朱利安凝视玩具车时用全景，但后续情绪转折用特写强化主观沉浸。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "朱利安抓手机动作未用非正面视角，但后续推镜面部特写符合主观体验。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安坐在椅子上，表情苍白，背景昏暗，窗玻璃反射微弱灯光。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "维克多在哪里？！给他打电话！",
+        "dialogue_zh": "维克多在哪里？！给他打电话！",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "镜头静止1秒，朱利安面部特写，眼神锐利，背景黑暗无光。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安抓起外套，动作迅猛，镜头快速推至手部。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推镜",
+        "character": "朱利安",
+        "dialogue": "我他妈不管塞琳娜的 stupid 规矩了。我就来。",
+        "dialogue_zh": "我他妈不管塞琳娜的 stupid 规矩了。我就来。",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安挂断电话，转身冲向门口，镜头跟随移动，背景空旷。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "跟拍",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "朱利安怒吼后插入静止镜强化心理停顿，再加速推进动作。"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "窗玻璃与黑暗环境同步强化压迫感，配合画外音恐惧情绪。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "朱利安抓外套时用近景镜头强化主观沉浸，避免客观全景。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "朱利安怒吼时用侧面角度增强心理张力，非正面视角强化压迫感。"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "挂断电话后快速推镜推进动作，符合情绪递进加速规则。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 7
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安从仆人入口窥视着广阔、奢华的 foyer。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "一个 tiny、fragile 的身影独自坐在最底层的大理石台阶上。是米洛。",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "拉",
+        "character": "米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安（破碎的低语）米洛...",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至面部",
+        "character": "朱利安",
+        "dialogue": "米洛...",
+        "dialogue_zh": "米洛...",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "米洛疲倦的、充满泪水的眼睛慢慢向上看。他的下唇颤抖。玩具 plush 从他麻木的手指间掉落。",
+        "shot_size": "特写",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "米洛（声音虚弱，沙哑）妈咪朱...？你...你回来了。",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "缓推至手部",
+        "character": "米洛",
+        "dialogue": "妈咪朱...？你...你回来了。",
+        "dialogue_zh": "妈咪朱...？你...你回来了。",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "朱利安低语后插入静止镜强化心理停顿，再推镜推进情感冲击。"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "大理石台阶与空旷门厅强化环境压迫感，同步暗调与静止。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "朱利安窥视用远景+平视，米洛情绪低点用近景+主观视角强化沉浸。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "米洛低头时用侧面与仰拍，增强心理张力与空间压迫。"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "米洛台词前推镜加速推进，强化情感递进。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 12
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安跪地，双手环抱米洛，两人泪流满面。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安、米洛",
+        "dialogue": "我在这儿，宝贝。对不起...对不起我不在这儿。我保证...我会永远为你回来的。妈咪朱保证。",
+        "dialogue_zh": "我在这儿，宝贝。对不起...对不起我不在这儿。我保证...我会永远为你回来的。妈咪朱保证。",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 13,
+    "shot_end": 13
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "米洛依偎朱利安，深呼吸，眼神含泪望向他",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "米洛好想妈咪朱...好想。米洛想让妈咪朱睡这里...爸爸说——",
+        "dialogue_zh": "米洛好想妈咪朱...好想。米洛想让妈咪朱睡这里...爸爸说——",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "镜头静止1秒，环境黑暗，大理石台阶空旷，高跟鞋声渐近",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "塞琳娜高跟鞋声从楼上逼近，镜头快速推至门厅中央",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "推镜",
+        "character": "塞琳娜",
+        "dialogue": "多么 pathetic 啊。流浪狗找到后门进来了？",
+        "dialogue_zh": "多么 pathetic 啊。流浪狗找到后门进来了？",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "米洛情绪低点后插入静止镜强化心理停顿，再加速推进高跟鞋声镜头"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "环境压迫感通过空旷大理石台阶与高跟鞋声同步强化"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "米洛凝视朱利安时用中近景主观视角强化心理沉浸"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "塞琳娜出场用侧面拍摄增强心理张力与空间压迫感"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "高跟鞋声出现后快速推镜加速推进，强化情绪转折冲击"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 16
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安僵住，整个身体僵硬。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 17,
+    "shot_end": 17
+  }
+]

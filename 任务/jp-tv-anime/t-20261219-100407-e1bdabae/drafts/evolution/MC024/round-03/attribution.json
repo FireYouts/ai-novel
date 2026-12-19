@@ -1,0 +1,327 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "24-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯惊慌地将手死死抵在凯厄斯胸口，推不开。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯、凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "24-1 狼人的树林法阵 夜晚 室外",
+        "visual": "银色能量从艾里斯掌心释放，注入凯厄斯体内。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至手部",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "24-1 狼人的树林法阵 夜晚 室外",
+        "visual": "凯厄斯倒抽一口气，眼底狂乱褪去，逐渐清醒。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "24-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯大口喘气，月光下两人久久对视。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯、凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC024_1.1",
+        "reason": "能量释放后镜头静止1秒，配合呼吸与眼神变化，避免连续推进"
+      },
+      {
+        "rule_id": "MC024_3.3",
+        "reason": "肢体接触时用中景强化身体反应"
+      },
+      {
+        "rule_id": "MC024_4.4",
+        "reason": "凯厄斯被压制时用微俯角度强化心理压迫"
+      },
+      {
+        "rule_id": "MC024_5.5",
+        "reason": "推镜配合能量释放，表现情绪递进"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯穿着真丝吊带睡衣，在奢华卧室中打电话。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "There's a werewolf who helped me... and he wants to marry me.",
+        "dialogue_zh": "有个狼人帮我……还想娶我。",
+        "shot_id": 5
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "镜头切至玩具房，闺蜜跨坐狼人腹部，手指抚摸狼尾。",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "闺蜜",
+        "dialogue": "Hold up. A werewolf? Is he hot? Is he loaded?",
+        "dialogue_zh": "等等，狼人？他帅吗？有钱吗？",
+        "shot_id": 6
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯愣住，脸颊泛红。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "静帧",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "[闪回] 松树林中，凯厄斯迎战群狼，衬衫血污，烈吻压迫。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯声音变小，结巴回应。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢推至面部",
+        "character": "艾里斯",
+        "dialogue": "Yeah. He's hot. Like, crazy built.",
+        "dialogue_zh": "嗯……他超帅，肌肉爆表。",
+        "shot_id": 9
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "闺蜜手指划过狼人胸膛，狼人低吟。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "闺蜜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "男狼人低语。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "静帧",
+        "character": "男狼人",
+        "dialogue": "Love me, Mommy.",
+        "dialogue_zh": "爱我，妈妈。",
+        "shot_id": 11
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯困惑，举起手机环顾卧室。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢拉远",
+        "character": "艾里斯",
+        "dialogue": "I'm at his place right now... It's massive.",
+        "dialogue_zh": "我现在在他家……太大了。",
+        "shot_id": 12
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "闺蜜爆鸣尖叫。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "闺蜜",
+        "dialogue": "WHAT! You're already living together?!!",
+        "dialogue_zh": "什么？！你已经和他同居了？！",
+        "shot_id": 13
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "男狼人舔闺蜜丝足，镜头俯拍。",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "男狼人",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯紧张捏被角，解释。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "It's not like that. He's just letting me crash here because the werewolf is after me. It's too dangerous outside.",
+        "dialogue_zh": "不是那样的。他只是让我住这儿，因为狼人追我，外面太危险了。",
+        "shot_id": 15
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "闺蜜挂电话，拿起皮鞭。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "闺蜜",
+        "dialogue": "Alright babe, listen. I've got pressing matters here. But before you even think about putting a ring on it, take that man for a test drive. Have fun!",
+        "dialogue_zh": "好啦宝贝，听我说。我有急事。但你别急着求婚，先带他去试驾一下。玩得开心！",
+        "shot_id": 16
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "卧室门被推开，凯厄斯入镜，空气粘稠。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "推至人物",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯紧张捏被角，开口。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Caius, we need to talk.",
+        "dialogue_zh": "凯厄斯，我们得谈谈。",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC024_1.1",
+        "reason": "艾里斯愣住时镜头静帧，配合情绪转折与脸颊泛红，避免连续推进。"
+      },
+      {
+        "rule_id": "MC024_2.2",
+        "reason": "闺蜜玩弄狼人脚部镜头俯拍，与卧室落地窗形成奢华与粗暴的视觉反差。"
+      },
+      {
+        "rule_id": "MC024_3.3",
+        "reason": "艾里斯结巴回应时用中景强化肢体语言，突出情绪波动。"
+      },
+      {
+        "rule_id": "MC024_4.4",
+        "reason": "凯厄斯入镜时镜头正面，配合空气粘稠感，强化心理压迫。"
+      },
+      {
+        "rule_id": "MC024_5.5",
+        "reason": "艾里斯解释时镜头缓慢拉远，配合情绪递进节奏。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 18
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "凯厄斯大步跨前吻住艾里斯，艾里斯在唇齿间挣扎。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯、艾里斯",
+        "dialogue": "△ 凯厄斯根本没给她说话的机会，大步跨过去猛地吻住了她。艾里斯在唇齿间挣扎。",
+        "dialogue_zh": "凯厄斯根本没给她说话的机会，大步跨过去猛地吻住了她。艾里斯在唇齿间挣扎。",
+        "shot_id": 19
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "艾里斯喊出“Wait—”，凯厄斯眼神转纯金色，房间泛起粉色契约气息。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "凯厄斯、艾里斯",
+        "dialogue": "艾里斯：\\\"Wait—\\\"",
+        "dialogue_zh": "艾里斯：\\\"Wait—\\\"",
+        "shot_id": 20
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "凯厄斯掀翻艾里斯，她脱下外套，双手撑床，脚趾滑过凯厄斯大腿。",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇至脚部",
+        "character": "凯厄斯、艾里斯",
+        "dialogue": "△ 他一把将艾里斯掀翻在床上。艾里斯体内的本能也被唤醒，她脱掉丝绸外套，只留下单薄的吊带睡裙，双手撑住床榻，用脚趾轻轻滑过凯厄斯的大腿。",
+        "dialogue_zh": "△ 他一把将艾里斯掀翻在床上。艾里斯体内的本能也被唤醒，她脱掉丝绸外套，只留下单薄的吊带睡裙，双手撑住床榻，用脚趾轻轻滑过凯厄斯的大腿。",
+        "shot_id": 21
+      },
+      {
+        "scene": "24-2 索恩庄园 客房 夜晚 室内",
+        "visual": "凯厄斯喉结滚动，压制艾里斯，拉下她肩带。",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "推至手部",
+        "character": "凯厄斯、艾里斯",
+        "dialogue": "凯厄斯（嗓音沙哑欲裂）：\\\"I'm done waiting. Let's finish what we started.\\\"",
+        "dialogue_zh": "凯厄斯（嗓音沙哑欲裂）：\\\"I'm done waiting. Let's finish what we started.\\\"",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC024_1.1",
+        "reason": "情绪转折点（吻住）后插入静帧+缓慢运镜，配合眼神与呼吸变化，避免连续推进。"
+      },
+      {
+        "rule_id": "MC024_2.2",
+        "reason": "对话场景中行为（吻、压制）与环境反差（奢华卧室 vs 粗暴动作）通过镜头切换强化。"
+      },
+      {
+        "rule_id": "MC024_3.3",
+        "reason": "肢体接触（吻、压制）用中景/特写强化身体反应，突出压迫感。"
+      },
+      {
+        "rule_id": "MC024_4.4",
+        "reason": "凯厄斯压制艾里斯时用仰拍，强化心理控制与压迫感。"
+      },
+      {
+        "rule_id": "MC024_5.5",
+        "reason": "从固定→推→摇→推运镜，配合情绪递进节奏，表现从慌乱到失控。"
+      }
+    ],
+    "shot_start": 19,
+    "shot_end": 22
+  }
+]

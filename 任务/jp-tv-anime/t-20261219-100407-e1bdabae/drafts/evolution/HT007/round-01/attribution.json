@@ -1,0 +1,354 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安绝望地站在巨大的门边，米洛紧紧抱住他的腿，哭得很厉害，肩膀颤抖。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安、米洛",
+        "dialogue": "朱利安 米洛，宝贝，别哭了。妈咪朱明天有手术。我真的得回家了...",
+        "dialogue_zh": "朱利安 米洛，宝贝，别哭了。妈咪朱明天有手术。我真的得回家了...",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "米洛歇斯底里地喊话，朱利安跪下，gently撬开米洛的手。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛、朱利安",
+        "dialogue": "米洛（歇斯底里地）不！妈咪朱睡这里！和爸爸一起！",
+        "dialogue_zh": "米洛（歇斯底里地）不！妈咪朱睡这里！和爸爸一起！",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "维克多走过来，低头看着哭泣的儿子，然后 slowly 把他 dark、沉重的目光移向朱利安。",
+        "shot_size": "中景→近景",
+        "camera_angle": "侧面仰拍",
+        "camera_movement": "缓慢推至面部",
+        "character": "维克多",
+        "dialogue": "维克多 我儿子的情绪稳定是我的首要任务，医生。",
+        "dialogue_zh": "维克多 我儿子的情绪稳定是我的首要任务，医生。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安惊慌地开口，维克多冰冷回应。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安、维克多",
+        "dialogue": "朱利安（惊慌地）格雷先生，我不能——\n维克多（冰冷，绝对地）你今晚不会离开，朱利安。这不是请求。",
+        "dialogue_zh": "朱利安（惊慌地）格雷先生，我不能——\n维克多（冰冷，绝对地）你今晚不会离开，朱利安。这不是请求。",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT007_3.3",
+        "reason": "朱利安从中景转近景，聚焦身体反应与面部微表情，强化心理崩溃。"
+      },
+      {
+        "rule_id": "HT007_4.4",
+        "reason": "维克多出场镜头由平视转侧面仰拍，强化控制感。"
+      },
+      {
+        "rule_id": "HT007_5.5",
+        "reason": "朱利安被控制时镜头固定，未触发推拉运镜，因尚未进入主动抵抗阶段。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 夜晚",
+        "visual": "沉重的红木门咔哒一声关上并自动锁上。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "管家",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧室 - 夜晚",
+        "visual": "朱利安被带入，站在中央，揉着胳膊，深感不安。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧步入式衣帽间 - 继续",
+        "visual": "朱利安走进巨大的步入式衣帽间，灯光昏暗，镀金笼子。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视→微俯",
+        "camera_movement": "推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT007_1.1",
+        "reason": "朱利安进入衣帽间时镜头由全景推至中景，配合心理压迫感，符合情绪转折点加速与聚焦要求。"
+      },
+      {
+        "rule_id": "HT007_2.2",
+        "reason": "衣帽间环境强化压迫感，镀金笼子与昏暗灯光同步呈现感官压迫，符合环境元素与触觉细节描述。"
+      },
+      {
+        "rule_id": "HT007_3.3",
+        "reason": "从中景转近景（未显式拍）但镜头推近暗示聚焦身体反应，符合心理崩溃时景别收缩要求。"
+      },
+      {
+        "rule_id": "HT007_4.4",
+        "reason": "管家出场镜头平视，未转俯视或仰拍，未满足权力施压者角度条件，不适用。"
+      },
+      {
+        "rule_id": "HT007_5.5",
+        "reason": "朱利安被动进入衣帽间，无主动抵抗动作，运镜未由固定转推拉，不适用。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 7
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 主卧步入式衣帽间",
+        "visual": "朱利安闭眼，深色西装环绕，空气中弥漫维克多气息。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧步入式衣帽间",
+        "visual": "朱利安睁眼，嗅觉触发闪回，镜头快速拉近至鼻部特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "拉",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧步入式衣帽间",
+        "visual": "朱利安踉跄后退，膝盖发软，脸泛红，镜头从特写缓慢推至中近景。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 格雷庄园 - 主卧步入式衣帽间",
+        "visual": "缓慢脚步声从后逼近，镜头从中近景缓慢推至近景，聚焦朱利安颤抖的脚踝。",
+        "shot_size": "近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT007_1.1",
+        "reason": "情绪转折点用快速闪回与特写强化爆发，镜头从全景拉至鼻部特写。"
+      },
+      {
+        "rule_id": "HT007_2.2",
+        "reason": "气味触发心理压迫，镜头拉近鼻部特写并同步环境细节（西装、气息）。"
+      },
+      {
+        "rule_id": "HT007_3.3",
+        "reason": "情绪崩溃时由中景转近景与特写，聚焦身体反应。"
+      },
+      {
+        "rule_id": "HT007_4.4",
+        "reason": "脚步逼近镜头转俯拍，强化控制感。"
+      },
+      {
+        "rule_id": "HT007_5.5",
+        "reason": "朱利安后退时镜头推近，配合身体颤抖，体现心理抵抗。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 11
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "维克多从阴影中现身，贴靠朱利安背部，胸膛灼热。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "维克多手掌收紧，拇指轻触朱利安喉部旧咬痕。",
+        "shot_size": "近景",
+        "camera_angle": "侧面仰拍",
+        "camera_movement": "缓慢推至手部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "朱利安压抑喘息，身体微颤。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "维克多俯身，唇擦耳廓，低语。",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "去洗澡，朱利安...",
+        "dialogue_zh": "去洗澡，朱利安...",
+        "shot_id": 15
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "维克多手滑至朱利安腰侧，另一只手轻抚。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "维克多低语，朱利安腿软如果冻。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢拉远",
+        "character": "维克多",
+        "dialogue": "你闻起来 still 像医院...而我无法停止想你过去完全失控时的味道...湿透了，求着我。",
+        "dialogue_zh": "你闻起来 still 像医院...而我无法停止想你过去完全失控时的味道...湿透了，求着我。",
+        "shot_id": 17
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "朱利安咬唇，面部肌肉抽搐。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "维克多鼻尖磨蹭耳垂，吸气后退。",
+        "shot_size": "近景",
+        "camera_angle": "侧面仰拍",
+        "camera_movement": "缓慢拉远",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "格雷庄园 - 主卧步入式衣帽间",
+        "visual": "维克多后退，朱利安空虚颤抖。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢推至全身",
+        "character": "维克多",
+        "dialogue": "去吧...我等着。",
+        "dialogue_zh": "去吧...我等着。",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT007_1.1",
+        "reason": "朱利安被维克多控制时，镜头由中景快速推至特写，强化身体失控感。"
+      },
+      {
+        "rule_id": "HT007_2.2",
+        "reason": "维克多鼻尖磨蹭耳垂时，镜头聚焦鼻部与环境压迫感同步呈现心理压迫。"
+      },
+      {
+        "rule_id": "HT007_3.3",
+        "reason": "朱利安咬唇时镜头推至近景，强化抗拒与崩溃生理反应。"
+      },
+      {
+        "rule_id": "HT007_4.4",
+        "reason": "维克多靠近时镜头转为侧面仰拍，强化其主导地位。"
+      },
+      {
+        "rule_id": "HT007_5.5",
+        "reason": "朱利安抵抗阶段镜头由固定转为缓慢推拉，强化心理对抗。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 20
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 主卧步入式衣帽间",
+        "visual": "屏幕切至黑，朱利安 flushed、泪水盈眶的眼睛。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT007_3.3",
+        "reason": "情绪从外在冲突转向内在崩溃，用特写聚焦生理反应强化心理压迫。"
+      }
+    ],
+    "shot_start": 21,
+    "shot_end": 21
+  }
+]

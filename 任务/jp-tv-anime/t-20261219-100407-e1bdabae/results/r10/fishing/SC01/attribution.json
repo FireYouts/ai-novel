@@ -1,0 +1,147 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "薇斯纳趴在湖底巨石上，把鲈鱼挂上系蓝结的钩。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "黑手套拍拍她的肩，替她撕下鱼尾价签。",
+        "shot_size": "近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "黑手套",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "SFX: 水下闷响里，一声格外清楚的‘嘶啦’。",
+        "shot_size": "特写",
+        "camera_angle": "近景",
+        "camera_movement": "静止",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "她点头谢过，游开半米。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "SFX: 拨弦漏了一拍。",
+        "shot_size": "特写",
+        "camera_angle": "近景",
+        "camera_movement": "静止",
+        "character": "达妮卡",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "她倒游回来。达妮卡还在等她。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "薇斯纳探头一瞧。达妮卡背后也藏着条鲈鱼！",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外 · 湖底 · 黄昏",
+        "visual": "两条鲈鱼并排定格。气泡倒灌，线轮倒转，天光倒回清晨。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "静止",
+        "character": "薇斯纳、达妮卡",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW012_1.2",
+        "reason": "镜头跟随角色视线或特写台词，增强信息冲击力。"
+      },
+      {
+        "rule_id": "HT002_2.5",
+        "reason": "情绪对比场景需通过环境与人物状态形成视觉反差。"
+      },
+      {
+        "rule_id": "BW018_2.2",
+        "reason": "角色心理变化需通过环境与光影同步呈现。"
+      },
+      {
+        "rule_id": "HT005_2.2",
+        "reason": "角色情绪变化需通过画面细节强化。"
+      },
+      {
+        "rule_id": "BW014_3.3_multi",
+        "reason": "角色情绪转折点需配合景别变化，从中景过渡到特写以强化心理状态。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "情绪低点需用主观视角强化心理沉浸，避免客观全景。"
+      },
+      {
+        "rule_id": "MC006_2.2",
+        "reason": "环境氛围需与人物情绪同步强化戏剧张力。"
+      },
+      {
+        "rule_id": "HT002_5.17",
+        "reason": "情绪对比场景需通过航拍、慢摇强化视觉与心理落差。"
+      },
+      {
+        "rule_id": "BW001_1.1_multi",
+        "reason": "情绪转折处必须插入镜头停顿或运镜暂停，强化心理张力。"
+      },
+      {
+        "rule_id": "HT002_1.3",
+        "reason": "闪回段落需硬切+固定镜头推进，聚焦符号性物件与人物状态。"
+      },
+      {
+        "rule_id": "BW007_1.2_multi",
+        "reason": "情绪转折点需配合镜头从外部到内部或从静态到动态的转换。"
+      },
+      {
+        "rule_id": "HT002_4.16",
+        "reason": "心理转变场景需通过平视与微俯视强化心理清醒感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  }
+]

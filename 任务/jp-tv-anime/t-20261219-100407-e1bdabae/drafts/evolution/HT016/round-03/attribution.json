@@ -1,0 +1,317 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "大雨敲打窗玻璃，雷声隆隆，房间完全黑暗，朱利安坐在床边，空无一物地盯着玩具车。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "手机在床头柜上嗡嗡作响，屏幕闪烁显示“艾玛（保姆）”，镜头静止1秒。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安猛然抓手机，动作突然，镜头瞬间推至面部特写，表情紧绷。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推镜",
+        "character": "朱利安",
+        "dialogue": "艾玛？米洛没事吧？",
+        "dialogue_zh": "艾玛？米洛没事吧？",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "朱利安抓手机后插入静止镜体现心理停顿，再推镜强化情绪爆发。"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "窗玻璃与雷声、黑暗环境同步强化压迫感。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "情绪爆发时用特写，符合高点情感聚焦。"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "推镜加速推进，强化情绪转折冲击力。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安坐在椅子上，背景是昏暗的客厅，窗外透入微弱月光。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "维克多在哪里？！给他打电话！",
+        "dialogue_zh": "维克多在哪里？！给他打电话！",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安猛地站起，外套抓在手中，面部特写，血色尽失。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推镜至面部",
+        "character": "朱利安",
+        "dialogue": "我他妈不管塞琳娜的 stupid 规矩了。我就来。",
+        "dialogue_zh": "我他妈不管塞琳娜的 stupid 规矩了。我就来。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 夜晚",
+        "visual": "朱利安挂断电话，转身冲向门口，镜头跟随其背影快速移动。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "跟拍",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "朱利安动作爆发后插入静止镜强化心理停顿，再加速推进。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "情绪高点用近景特写，情感收束用中景跟随镜头。"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "朱利安动作爆发后推镜加速推进，强化情绪递进。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 6
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安从仆人入口窥视着广阔、奢华的 foyer。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "一个 tiny、fragile 的身影独自坐在最底层的大理石台阶上。是米洛。他穿着昂贵的丝绸睡衣，但他看起来很糟糕。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安（破碎的低语）米洛...",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "米洛...",
+        "dialogue_zh": "米洛...",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "米洛疲倦的、充满泪水的眼睛慢慢向上看。他的下唇颤抖。玩具 plush 从他麻木的手指间掉落。",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "缓推至面部",
+        "character": "米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "米洛（声音虚弱，沙哑）妈咪朱...？你...你回来了。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "妈咪朱...？你...你回来了。",
+        "dialogue_zh": "妈咪朱...？你...你回来了。",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "朱利安低语后镜头静止，再推镜至米洛面部强化心理停顿与情绪爆发前的张力。"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "大理石台阶、空旷门厅与暗夜环境同步强化压迫感，配合静止镜头营造孤独氛围。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "米洛哭泣时用特写收束情绪高点，后续对话转为近景体现情感收束。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "米洛抬头时仰拍强化情感投射，朱利安窥视时平视强化观察者视角。"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "推镜至米洛面部动作加速推进，配合情绪递进与听者反应停顿。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 11
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安跪地，双手环抱米洛，两人泪流满面。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安、米洛",
+        "dialogue": "我在这儿，宝贝。对不起...对不起我不在这儿。我保证...我会永远为你回来的。妈咪朱保证。",
+        "dialogue_zh": "我在这儿，宝贝。对不起...对不起我不在这儿。我保证...我会永远为你回来的。妈咪朱保证。",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "拥抱动作情绪高点用中景，符合情感爆发时景别要求。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "朱利安跪地动作用平视，体现平等与共情。"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "拥抱动作后未使用升格或推镜，因情绪爆发已通过中景与对白完成冲击。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 12
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "米洛依偎朱利安，深呼吸，眼神充满希望与绝望。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "米洛好想妈咪朱...好想。米洛想让妈咪朱睡这里...爸爸说——",
+        "dialogue_zh": "米洛好想妈咪朱...好想。米洛想让妈咪朱睡这里...爸爸说——",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "楼上高跟鞋声咔哒、咔哒，镜头静止1秒，强调听者心理停顿。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "（画外音）多么 pathetic 啊。流浪狗找到后门进来了？",
+        "dialogue_zh": "（画外音）多么 pathetic 啊。流浪狗找到后门进来了？",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "米洛情绪爆发后插入静止镜，体现心理停顿，再加速推进至塞琳娜台词。"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "高跟鞋声与空旷门厅结合，强化环境压迫感。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "米洛情绪高点用中近景，塞琳娜台词用全景体现空间压迫。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "米洛眼神低落用平视，塞琳娜画外音用中景+环境压迫强化权威感。"
+      },
+      {
+        "rule_id": "HT016_5.5",
+        "reason": "高跟鞋声后镜头静止1秒（停顿），再推进至台词，符合情绪递进加速。"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 14
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安僵住，全身僵硬。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT016_1.1",
+        "reason": "情绪转折点前镜头静止，强化心理停顿。"
+      },
+      {
+        "rule_id": "HT016_2.2",
+        "reason": "环境压迫感通过黑暗与空旷门厅强化。"
+      },
+      {
+        "rule_id": "HT016_3.3",
+        "reason": "情绪低点用全景，避免镜头拉远。"
+      },
+      {
+        "rule_id": "HT016_4.4",
+        "reason": "平视角度强化现实压迫感与角色孤立。"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 15
+  }
+]

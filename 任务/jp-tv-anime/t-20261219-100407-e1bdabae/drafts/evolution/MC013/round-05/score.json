@@ -1,0 +1,52 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 70,
+    "画面描述": 65,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 60
+  },
+  "overall_score": 70.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 镜号3后无停顿，导演镜号3-4有情绪转折与动作衔接。",
+      "shot_ids": [
+        3
+      ],
+      "evidence": "AI 镜3：露娜僵住一秒，药袋落地；导演镜3：Luna的笑变成委屈的瘪嘴，然后扑进Iris的怀里大哭。"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 镜4未体现“断续哭喊”的声音细节，导演镜4有“cracking”提示。",
+      "shot_ids": [
+        4
+      ],
+      "evidence": "AI 镜4：露娜（在艾里斯怀里哭喊）；导演镜4：Luna (in Iris's arms, cracking)。"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 镜7未标注“微侧拍”，导演镜7为“关系正”（暗示非正面）。",
+      "shot_ids": [
+        7
+      ],
+      "evidence": "AI 镜7：比索拉、露娜，正面；导演镜7：Bisola走进来，微笑着看着Luna和Iris。"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 镜10未标注“手持摇镜”，导演镜10为“手持摇镜”且有动作幅度提示。",
+      "shot_ids": [
+        10
+      ],
+      "evidence": "AI 镜10：阿德里安笑声渐大，身体剧烈晃动；导演镜10：Adrian笑声渐大，身体剧烈晃动，面部扭曲。"
+    },
+    {
+      "dimension": "景别",
+      "issue": "AI 镜16未标注“近景”，导演镜16为“WS/CU”（近景/特写）。",
+      "shot_ids": [
+        16
+      ],
+      "evidence": "AI 镜16：露娜闭眼蜷身，小手紧握项链；导演镜16：Luna躺在床上，Bisola读着睡前故事，Luna胸前的项链。"
+    }
+  ]
+}

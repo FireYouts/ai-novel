@@ -1,0 +1,294 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "3-1 松树林空地 深夜 连续 室外",
+        "visual": "凯厄斯挥拳击飞狼，冲击波扩散，松树摇晃，树叶炸裂",
+        "shot_size": "全景",
+        "camera_angle": "仰拍",
+        "camera_movement": "手持+快速切",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "3-1 松树林空地 深夜 连续 室外",
+        "visual": "艾里斯静立原地，凝视战斗，无动作",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "3-1 松树林空地 深夜 连续 室外",
+        "visual": "阿德里安转身，对艾里斯说‘Enjoy it. He and I... are no different.’，随后消失",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "Enjoy it. He and I... are no different.",
+        "dialogue_zh": "享受吧。他和我……并无不同。",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC003_1.1",
+        "reason": "战斗爆发后插入静止镜头，强化情绪缓冲与视觉停顿"
+      },
+      {
+        "rule_id": "MC003_2.2",
+        "reason": "战斗后镜头固定，环境音效减弱，树摇、月光成为视觉锚点"
+      },
+      {
+        "rule_id": "MC003_3.3",
+        "reason": "对话前用中近景特写情绪，对话中用中景关系镜头，关键台词用固定强化"
+      },
+      {
+        "rule_id": "MC003_4.4",
+        "reason": "能量爆发用仰拍强化压迫感，情感对峙用平视强化平等与张力"
+      },
+      {
+        "rule_id": "MC003_5.5",
+        "reason": "战斗段落用手持+快速切，情感段落用固定+缓慢摇移"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "森林归于平静。凯厄斯站在原地，肩膀和手臂多处裂开，衬衫被鲜血浸透，呼吸急促。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯走向他，在他面前停下，看着他的伤口。她的眼眶在不经意间红了。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯开口：Why did you save me?",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Why did you save me?",
+        "dialogue_zh": "你为何救我？",
+        "shot_id": 6
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "凯厄斯看着她。没有立刻回答。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯追问：You’re a werewolf too. What do you get out of saving me?",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "You’re a werewolf too. What do you get out of saving me?",
+        "dialogue_zh": "你也是狼人。你救我的目的何在？",
+        "shot_id": 8
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "凯厄斯看着她，声音平稳：You have the moon mark. You’re my fated Omega.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "You have the moon mark. You’re my fated Omega.",
+        "dialogue_zh": "你有月痕。你是我的命定Omega。",
+        "shot_id": 9
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯沉默，手移向项链。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯问：The fated Omega? Me?",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "The fated Omega? Me?",
+        "dialogue_zh": "命定Omega？是我？",
+        "shot_id": 11
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "凯厄斯不否认，停顿：I saved you, because they don’t deserve you.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I saved you, because they don’t deserve you.",
+        "dialogue_zh": "我救你，因为他们不配拥有你。",
+        "shot_id": 12
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯凝视他，内心动摇。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "凯厄斯低语：The wolf clans have you in their sights now. Marry me. I’ll keep you safe. In the werewolf world, no one dares touch a woman who belongs to Caius Thorne.",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "The wolf clans have you in their sights now. Marry me. I’ll keep you safe. In the werewolf world, no one dares touch a woman who belongs to Caius Thorne.",
+        "dialogue_zh": "狼族已盯上你。嫁给我吧，我会保护你。在狼人世界，没人敢碰属于凯厄斯·索恩的女人。",
+        "shot_id": 14
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯沉默，注视他良久。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC003_1.1",
+        "reason": "战斗后插入静止镜头强化情绪缓冲，如凯厄斯伤痕镜头后无动作切镜"
+      },
+      {
+        "rule_id": "MC003_2.2",
+        "reason": "环境静默+视觉锚点（月光、树影）强化对峙前的凝固感"
+      },
+      {
+        "rule_id": "MC003_3.3",
+        "reason": "对话前用中景+关系镜头，关键台词用固定镜头强化情感张力"
+      },
+      {
+        "rule_id": "MC003_4.4",
+        "reason": "对峙用平视/微俯强化平等与张力，非能量爆发场景"
+      },
+      {
+        "rule_id": "MC003_5.5",
+        "reason": "情感段落全部采用固定镜头+缓慢摇移，避免快速切镜"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 15
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "艾里斯抬头看向凯厄斯——像是下定了决心。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Alright. I'm willing to talk.",
+        "dialogue_zh": "好吧，我愿意说话。",
+        "shot_id": 16
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "两人在月光下相对而立。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯 & 凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "凯厄斯手上的金色纹路与艾里斯指尖渗出的银色能量在他们之间缓慢交织。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "摇移",
+        "character": "凯厄斯 & 艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "3-1 松树林空地 深夜",
+        "visual": "画面定格在凯厄斯的侧脸上——他的眼神深处，藏着某种深埋的、未曾言说的情绪。",
+        "shot_size": "特写",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC003_2.2",
+        "reason": "对峙前环境静默+视觉焦点集中于角色，树影摇曳与月光透下强化静默氛围。"
+      },
+      {
+        "rule_id": "MC003_3.3",
+        "reason": "对话前用中景表现对峙，关键台词用固定镜头强化情绪张力。"
+      },
+      {
+        "rule_id": "MC003_4.4",
+        "reason": "能量交织用正面视角强化平等对峙感，特写侧脸用侧面角度深化情绪内核。"
+      },
+      {
+        "rule_id": "MC003_5.5",
+        "reason": "情感段落用固定+缓慢摇移运镜，避免快切，强化呼吸感与宿命感。"
+      }
+    ],
+    "shot_start": 16,
+    "shot_end": 19
+  }
+]

@@ -1,0 +1,698 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·中央舞台——白天",
+        "visual": "纯白对称空间，观众静止，伊莱亚斯立于聚光灯下，身后屏幕启动播放战争画面。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "这就是不受约束的人性。",
+        "dialogue_zh": "这就是不受约束的人性。",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·中央舞台——白天",
+        "visual": "镜头缓慢推进至伊莱亚斯特写，屏幕内容同步切换为混乱曲线图表。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢推进",
+        "character": "伊莱亚斯",
+        "dialogue": "冲突，不稳定，走向灭绝。",
+        "dialogue_zh": "冲突，不稳定，走向灭绝。",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·中央舞台——白天",
+        "visual": "伊莱亚斯抬手，图表平缓为直线，镜头固定于手势。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "优化不是控制，",
+        "dialogue_zh": "优化不是控制，",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·中央舞台——白天",
+        "visual": "伊莱亚斯停顿，镜头微仰，屏幕保持平缓曲线。",
+        "shot_size": "近景",
+        "camera_angle": "微仰",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "而是生存。",
+        "dialogue_zh": "而是生存。",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_1.1",
+        "reason": "镜头推进与环绕配合屏幕动态，强化理性主题。"
+      },
+      {
+        "rule_id": "BW010_2.5",
+        "reason": "纯白空间+对称构图+动态屏幕，强化理性主题。"
+      },
+      {
+        "rule_id": "BW010_3.9",
+        "reason": "远景→中景→特写→近景，配合台词与屏幕内容。"
+      },
+      {
+        "rule_id": "BW010_4.13",
+        "reason": "对称居中→平视→微仰→平视，强化理性主题。"
+      },
+      {
+        "rule_id": "BW010_5.17",
+        "reason": "缓慢推进→缓慢环绕→固定→缓慢推进，配合台词与屏幕内容。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·后台——同一时间",
+        "visual": "莉娜与瑞安快速移动，瑞安操作面板。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "不确定。",
+        "dialogue_zh": "不确定。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·后台——同一时间",
+        "visual": "莉娜双手稳定，呼吸却不均匀。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "你确定？",
+        "dialogue_zh": "你确定？",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·后台——同一时间",
+        "visual": "瑞安输入指令。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "但还是要做。",
+        "dialogue_zh": "但还是要做。",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·后台——同一时间",
+        "visual": "系统屏幕显示：情绪调节——已启动",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "情绪调节——已启动",
+        "dialogue_zh": "情绪调节——已启动",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·后台——同一时间",
+        "visual": "瑞安强行覆盖屏幕，系统显示：已禁用",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "已禁用",
+        "dialogue_zh": "已禁用",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_1.2",
+        "reason": "后台操作场景特写镜头配合屏幕文字变化，体现系统对抗与情绪控制失败。"
+      },
+      {
+        "rule_id": "BW010_2.6",
+        "reason": "后台操作场景昏暗空间+屏幕文字动态变化+人物操作动作，强化紧张感。"
+      },
+      {
+        "rule_id": "BW010_3.10",
+        "reason": "后台操作场景特写→中景→特写，配合屏幕文字与人物动作，体现系统对抗。"
+      },
+      {
+        "rule_id": "BW010_4.14",
+        "reason": "后台操作场景平视→平视→平视，配合屏幕文字与人物动作，体现系统对抗。"
+      },
+      {
+        "rule_id": "BW010_5.18",
+        "reason": "后台操作场景穿越机快速飞越→固定→固定→固定，配合屏幕文字与人物动作，体现系统对抗。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 9
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·舞台——连续",
+        "visual": "伊莱亚斯退到一旁，舞台开启，一群人走出来。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·舞台——连续",
+        "visual": "一名实验体上前一步，笑容标准。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "新一代实验体",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·舞台——连续",
+        "visual": "伊莱亚斯轻声介绍：‘我们的下一代。’",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "介绍我们的下一代。",
+        "dialogue_zh": "介绍我们的下一代。",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·舞台——连续",
+        "visual": "伊莱亚斯继续说：‘没有恐惧，没有愤怒。’",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "没有恐惧，没有愤怒。",
+        "dialogue_zh": "没有恐惧，没有愤怒。",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_3.11",
+        "reason": "全景→中景→特写，配合异常反应与观众静止，突出秩序崩塌。"
+      },
+      {
+        "rule_id": "BW010_3.9",
+        "reason": "远景→中景→特写→近景，配合台词与屏幕内容，强化理性与控制主题。"
+      },
+      {
+        "rule_id": "BW010_4.15",
+        "reason": "平视→平视→平视，配合异常反应与观众静止，突出秩序崩塌。"
+      },
+      {
+        "rule_id": "BW010_5.19",
+        "reason": "全景→中景→特写→手持微晃→手持微晃→快速切片，配合异常反应与观众静止，突出秩序崩塌。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 13
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·控制系统——同一时间",
+        "visual": "瑞安连接设备，界面闪烁，系统抵抗。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·控制系统——同一时间",
+        "visual": "屏幕显示‘安全等级：受限’",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·控制系统——同一时间",
+        "visual": "瑞安手指操作更快，额头渗出一滴冷汗。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_1.2",
+        "reason": "特写镜头配合屏幕文字变化与人物操作动作，体现系统抵抗与权限突破。"
+      },
+      {
+        "rule_id": "BW010_2.6",
+        "reason": "昏暗空间+屏幕文字动态变化+人物操作动作，强化紧张感。"
+      },
+      {
+        "rule_id": "BW010_3.10",
+        "reason": "特写→中景→特写，配合屏幕文字与人物动作，体现系统对抗。"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 16
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "莉娜混在侧廊，目光死死锁定舞台。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·控制系统",
+        "visual": "瑞安破解一层权限，隐藏通道打开。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "插入画面",
+        "visual": "情绪调节——已启动",
+        "shot_size": "大特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统界面",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "瑞安停顿片刻，随即禁用。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "一片寂静。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "观众",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "一名实验体快速眨眼。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "实验体",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "另一名——呼吸急促。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "实验体",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "特写：第一名实验体的笑容——双眼睁大，满是困惑。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "实验体",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "一声尖锐的尖叫响起。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "实验体",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "观众毫无反应。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "观众",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "更多实验体出现异常，呼吸紊乱，双手颤抖，有人倒地，有人开始哭泣。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢推至人群",
+        "character": "实验体",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "完美的秩序——彻底崩塌。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·礼堂——连续",
+        "visual": "伊莱亚斯看着这一切，依旧平静，却眯起了眼睛。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 29
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_2.5",
+        "reason": "礼堂场景纯白对称空间，舞台中央人物突出，背景屏幕动态变化。"
+      },
+      {
+        "rule_id": "BW010_2.6",
+        "reason": "后台操作场景昏暗空间，控制面板与屏幕文字动态变化，体现系统对抗。"
+      },
+      {
+        "rule_id": "BW010_3.11",
+        "reason": "舞台实验体出场场景全景→中景→特写，配合异常反应与观众静止，突出秩序崩塌。"
+      },
+      {
+        "rule_id": "BW010_3.12",
+        "reason": "舞台实验体出场场景中景→近景→特写，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_4.15",
+        "reason": "舞台实验体出场场景平视→平视→平视，配合异常反应与观众静止，突出秩序崩塌。"
+      },
+      {
+        "rule_id": "BW010_5.19",
+        "reason": "舞台实验体出场场景全景→中景→特写→手持微晃→手持微晃→快速切片，配合异常反应与观众静止，突出秩序崩塌。"
+      }
+    ],
+    "shot_start": 17,
+    "shot_end": 29
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "外景·后出口——片刻后",
+        "visual": "伊莱亚斯快步走出，安保人员簇拥着他。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "外景·后出口——片刻后",
+        "visual": "他上车，车门关闭，落锁。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 31
+      },
+      {
+        "scene": "外景·后出口——片刻后",
+        "visual": "他突然僵住。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      },
+      {
+        "scene": "车内——莉娜和瑞安",
+        "visual": "特写：伊莱亚斯。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 33
+      },
+      {
+        "scene": "车内——莉娜和瑞安",
+        "visual": "莉娜说：‘我们谈谈。’",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我们谈谈。",
+        "dialogue_zh": "我们谈谈。",
+        "shot_id": 34
+      },
+      {
+        "scene": "车内——莉娜和瑞安",
+        "visual": "车辆启动。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "车辆",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_1.4",
+        "reason": "车内对话场景镜头从中景切换至特写，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_3.12",
+        "reason": "车内对话场景采用中景→近景→特写，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_4.16",
+        "reason": "车内对话场景镜头保持平视，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_5.20",
+        "reason": "车内对话场景采用固定→正反打→固定→固定→固定→固定，配合台词与动作，展现情绪从冷静到失控。"
+      }
+    ],
+    "shot_start": 30,
+    "shot_end": 35
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "瑞安看着伊莱亚斯，眼神冰冷，态度坚决。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "闭嘴。",
+        "dialogue_zh": "闭嘴。",
+        "shot_id": 36
+      },
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "伊莱亚斯前倾身体看向莉娜，瑞安挡住他。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "我得谢谢你把我的女儿带回来。",
+        "dialogue_zh": "我得谢谢你把我的女儿带回来。",
+        "shot_id": 37
+      },
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "莉娜一拳打在他脸上，鼻血涌出。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "闭嘴！我刚才说的话你没听见吗！",
+        "dialogue_zh": "闭嘴！我刚才说的话你没听见吗！",
+        "shot_id": 38
+      },
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "在瑞安震惊又敬佩的目光中，莉娜捋了捋头发。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "学点坏脾气，对情绪有好处。",
+        "dialogue_zh": "学点坏脾气，对情绪有好处。",
+        "shot_id": 39
+      },
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "瑞安笑了，两人对视一眼，忍不住笑出声来。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 40
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_1.4",
+        "reason": "镜头从中景切换至特写，配合台词与动作，制造情绪张力。"
+      },
+      {
+        "rule_id": "BW010_2.8",
+        "reason": "车内对话场景需镜头切换从中景到特写，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_3.12",
+        "reason": "车内对话场景需中景→近景→特写，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_4.16",
+        "reason": "车内对话场景需平视→平视→平视，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_5.20",
+        "reason": "车内对话场景需固定→正反打→固定→固定→固定→固定，配合台词与动作，展现情绪从冷静到失控。"
+      }
+    ],
+    "shot_start": 36,
+    "shot_end": 40
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "伊莱亚斯坐在副驾，面带诡异笑容，望向窗外。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "多么温馨的一家人……团结一心……索娅，如果你看到这一幕，一定会后悔离开这座城市。",
+        "dialogue_zh": "多么温馨的一家人……团结一心……索娅，如果你看到这一幕，一定会后悔离开这座城市。",
+        "shot_id": 41
+      },
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "瑞安一拳击中伊莱亚斯脸颊，动作迅猛。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "闭嘴！带我们去系统核心。",
+        "dialogue_zh": "闭嘴！带我们去系统核心。",
+        "shot_id": 42
+      },
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "车辆驶向城市深处，镜头从车窗缓缓拉远至全景。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 43
+      },
+      {
+        "scene": "内景·行驶中的车辆",
+        "visual": "伊莱亚斯嘴角上扬，眼神阴鸷，镜头特写其面部表情。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "历史会证明，我才是对的。",
+        "dialogue_zh": "历史会证明，我才是对的。",
+        "shot_id": 44
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW010_1.4",
+        "reason": "镜头从中景切换至特写，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_3.12",
+        "reason": "中景→近景→特写，配合台词与动作，展现情绪从冷静到失控。"
+      },
+      {
+        "rule_id": "BW010_5.20",
+        "reason": "固定→正反打→固定→固定→固定→固定，配合台词与动作，展现情绪从冷静到失控。"
+      }
+    ],
+    "shot_start": 41,
+    "shot_end": 44
+  }
+]

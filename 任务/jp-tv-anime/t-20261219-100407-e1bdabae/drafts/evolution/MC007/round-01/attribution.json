@@ -1,0 +1,297 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "索恩庄园 大门走廊 白天 连续 室内/室外",
+        "visual": "猎狼人涌入大门，银弹上膛。家族成员与入侵者展开激战。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "快切",
+        "character": "猎狼人、家族成员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天 连续 室内/室外",
+        "visual": "大厅内，两名对凯厄斯积怨已久的家族成员趁乱发难——他们从背后死死按住他，将他的手臂反折。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "家族成员、凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天 连续 室内/室外",
+        "visual": "一名猎人走上前，将枪管顶在了凯厄斯的太阳穴上。手指在扳机上收紧……",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推近",
+        "character": "猎人、凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC007_1.1",
+        "reason": "快切镜头强化情绪爆发点，符合剧本开场混乱与动作密集节奏。"
+      },
+      {
+        "rule_id": "MC007_3.3",
+        "reason": "中景与特写镜头分别呈现群体冲突与个体压迫，强化情绪转折细节。"
+      },
+      {
+        "rule_id": "MC007_5.5",
+        "reason": "推近运镜配合枪口对准动作，增强心理压迫感与紧张度。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "艾里斯站在走廊尽头，目睹混乱，目光锁定指向凯厄斯的枪。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "她胸腔里的某种东西猛地揪紧——就像一根紧绷了多年的弦终于断裂。",
+        "dialogue_zh": "她胸腔里的某种东西猛地揪紧——就像一根紧绷了多年的弦终于断裂。",
+        "shot_id": 4
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "艾里斯深吸一口气，面部肌肉紧绷，情绪即将爆发。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢推近",
+        "character": "艾里斯",
+        "dialogue": "她压抑了一生的本能彻底爆发。",
+        "dialogue_zh": "她压抑了一生的本能彻底爆发。",
+        "shot_id": 5
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "慢动作中，银灰色狼形幻化成形，毛色皎洁，体型庞大，姿态古老，气息纯粹。",
+        "shot_size": "全景→中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "环绕+拉高",
+        "character": "艾里斯（幻化为狼）",
+        "dialogue": "[VFX]（慢动作）",
+        "dialogue_zh": "[VFX]（慢动作）",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC007_1.1",
+        "reason": "情绪爆发点与视觉奇观同步发生，采用快切+慢动作+运镜推进强化冲击。"
+      },
+      {
+        "rule_id": "MC007_2.2",
+        "reason": "狼形幻化为高对比度动态构图，使用仰拍+环绕+慢动作强化视觉奇观。"
+      },
+      {
+        "rule_id": "MC007_3.3",
+        "reason": "角色情绪转折处采用中景与近景，强化情感与动作细节。"
+      },
+      {
+        "rule_id": "MC007_4.4",
+        "reason": "狼形幻化使用仰拍，强化神圣感与视觉压迫感。"
+      },
+      {
+        "rule_id": "MC007_5.5",
+        "reason": "情绪转折配合运镜推进（环绕+拉高），增强戏剧张力。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 6
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "猎狼人们僵住，枪未开火。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "猎狼人",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "家族成员按住凯厄斯，手松开。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "家族成员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "凯厄斯僵住，身体静止。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "年迈家族成员颤抖发声，背诵神话记载。",
+        "shot_size": "中景",
+        "camera_angle": "微仰",
+        "camera_movement": "固定",
+        "character": "Elder A",
+        "dialogue": "I have never... seen a wolf form this ancient. I have only ever read of it in mythology...",
+        "dialogue_zh": "我从未见过如此古老的狼形……我只在神话中读到过。",
+        "shot_id": 10
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "另一位家族成员震惊失语，身体僵直。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "Elder B",
+        "dialogue": "The sacred pure-blood Omega... she's real.",
+        "dialogue_zh": "神圣的纯血Omega……她是真的。",
+        "shot_id": 11
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "银灰色狼爆发扑向凯厄斯，动作迅猛。",
+        "shot_size": "大远景→中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "推近+环绕",
+        "character": "银狼",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "凯厄斯变身，Alpha之怒爆发，击退入侵者。",
+        "shot_size": "特写→全景",
+        "camera_angle": "仰拍",
+        "camera_movement": "拉高+手持",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC007_1.1",
+        "reason": "情绪爆发点与视觉奇观同步，用快切+慢动作+运镜推进强化冲击。"
+      },
+      {
+        "rule_id": "MC007_2.2",
+        "reason": "银狼幻化与能量爆发采用仰拍+环绕+慢动作强化视觉对比度。"
+      },
+      {
+        "rule_id": "MC007_3.3",
+        "reason": "角色情绪转折处（如僵住、发声）用中景或特写强化情感细节。"
+      },
+      {
+        "rule_id": "MC007_4.4",
+        "reason": "凯厄斯变身与狼扑击采用仰拍强化神圣压迫感。"
+      },
+      {
+        "rule_id": "MC007_5.5",
+        "reason": "情绪转折处配合手持、环绕、拉高推进运镜，增强动态张力。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 13
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "艾里斯狼形缩小，银色能量消散。",
+        "shot_size": "全景→中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "拉高",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "艾里斯变回人形，衣服破裂，长发凌乱，肩部中弹留痕。",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "推近",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "艾里斯喘气低头看双手，随后倒地。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "索恩庄园 大门走廊 白天",
+        "visual": "凯厄斯瞬间跨过走廊接住她，温柔抱入怀中。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "环绕",
+        "character": "凯厄斯",
+        "dialogue": "Caius: Iris\\!",
+        "dialogue_zh": "凯厄斯：艾里斯！",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC007_1.1",
+        "reason": "情绪爆发点（狼形消散、倒地）配合快切+慢动作+运镜推进强化视觉冲击。"
+      },
+      {
+        "rule_id": "MC007_2.2",
+        "reason": "狼形幻化与能量消散用仰拍+拉高+慢动作强化动态奇观。"
+      },
+      {
+        "rule_id": "MC007_3.3",
+        "reason": "角色情绪转折（倒地、被接住）用中景/特写强化情感细节。"
+      },
+      {
+        "rule_id": "MC007_4.4",
+        "reason": "艾里斯倒地与凯厄斯接住处用仰拍/平视强化压迫感与神圣感。"
+      },
+      {
+        "rule_id": "MC007_5.5",
+        "reason": "情绪转折处配合手持、环绕、推近等运镜推进增强节奏与情感张力。"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 17
+  }
+]

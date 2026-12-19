@@ -1,0 +1,52 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 70,
+    "画面描述": 65,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 60
+  },
+  "overall_score": 70.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 镜头停顿0.3秒未体现听者反应切入时点，导演有动作-反应配对。",
+      "shot_ids": [
+        1
+      ],
+      "evidence": "AI 1 vs 导演 1"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 无微表情或身体反应细节，导演有‘害怕的表情’‘皱着眉头’等具体反应。",
+      "shot_ids": [
+        9
+      ],
+      "evidence": "AI 9 vs 导演 9"
+    },
+    {
+      "dimension": "景别",
+      "issue": "AI 用‘全景’描述月光场景，导演用‘LS’（广角）+‘MS’（中景）分层，AI未体现空间层次。",
+      "shot_ids": [
+        9
+      ],
+      "evidence": "AI 9 vs 导演 10"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 用‘平视’描述阿德里安仰拍镜头，导演明确‘仰拍’，AI未匹配主观视角。",
+      "shot_ids": [
+        12
+      ],
+      "evidence": "AI 12 vs 导演 13"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 用‘缓推’描述对话镜头，导演用‘推’+‘手持’+‘摇’组合，AI未体现动态配合。",
+      "shot_ids": [
+        16
+      ],
+      "evidence": "AI 16 vs 导演 16"
+    }
+  ]
+}

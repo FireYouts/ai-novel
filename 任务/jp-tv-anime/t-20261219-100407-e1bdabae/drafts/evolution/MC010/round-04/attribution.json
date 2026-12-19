@@ -1,0 +1,353 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "Aldric在指挥拆除婚礼现场的布置，Clara走过来一脸失落的表情。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "Aldric, Clara",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "Dante和几个手下还在车站，机场，询问着Iris的消息。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "摇",
+        "character": "Dante, 手下",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "Caius坐在卧室里，卧室里Iris的东西都还在，他手里攥着那枚订婚戒指。Caius看着戒指，仿佛失了神。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "Caius",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "Iris用毯子包裹着自己，坐在一辆大巴上，大巴车有些摇晃，窗外是阴天。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "手持+摇移",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "Adrian和Vivienne高兴地喝着红酒，庆祝奸计得逞",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "Adrian, Vivienne",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "Caius站在落地窗前，看着外面",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "Caius",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "Iris走下大巴，提着行李，走在一个小镇的道路上，越来越远",
+        "shot_size": "远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "拉",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "第10集 开场镜头",
+        "visual": "（字幕：六年后）",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC010_1.1",
+        "reason": "三镜呈现空间变化与情绪同步推进，含停顿标记（如Caius凝视戒指后镜头静止）"
+      },
+      {
+        "rule_id": "MC010_3.3",
+        "reason": "景别递进精确匹配主体聚焦与情绪核心（全景→中近景→特写）"
+      },
+      {
+        "rule_id": "MC010_4.9",
+        "reason": "微侧/平视角强化角色情绪与空间关系（如Iris大巴镜头用微俯+手持）"
+      },
+      {
+        "rule_id": "MC010_5.10",
+        "reason": "运镜与台词同步，增强心理张力（大巴摇晃+手持+摇移配合眼眶红）"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "10-1 索恩庄园 书房 白天 室内",
+        "visual": "书房全景，无变化，静止镜头",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "Alpha. Still no trace of the Madam. We&rsquo;ve had eyes everywhere across the globe. Six years.",
+        "dialogue_zh": "阿尔法。还没找到那位夫人。我们全球布控了六年。",
+        "shot_id": 9
+      },
+      {
+        "scene": "10-1 索恩庄园 书房 白天 室内",
+        "visual": "但丁站在书桌前，未说完话，镜头微推至中景",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "但丁",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "10-1 索恩庄园 书房 白天 室内",
+        "visual": "凯厄斯坐于椅上，手持旧照片，镜头从后方中景切至特写照片",
+        "shot_size": "特写",
+        "camera_angle": "背面",
+        "camera_movement": "推至特写",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "10-1 索恩庄园 书房 白天 室内",
+        "visual": "凯厄斯猛然抬头，镜头仰拍至面部特写",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "She&rsquo;s alive. I can feel it.",
+        "dialogue_zh": "她还活着。我能感觉到。",
+        "shot_id": 12
+      },
+      {
+        "scene": "10-1 索恩庄园 书房 白天 室内",
+        "visual": "凯厄斯背对但丁，镜头拉远至中景，他低语",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "拉远",
+        "character": "凯厄斯",
+        "dialogue": "I don&rsquo;t know why she left, but I must find her, whatever it takes!",
+        "dialogue_zh": "我不知道她为何离开，但我必须找到她，不惜一切代价！",
+        "shot_id": 13
+      },
+      {
+        "scene": "10-1 索恩庄园 书房 白天 室内",
+        "visual": "凯厄斯抬手捂眼，镜头静止特写面部表情",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC010_1.1",
+        "reason": "三镜含情绪转折与停顿：但丁未说完→凯厄斯抬头→沉默捂眼，符合空间+情绪推进+停顿"
+      },
+      {
+        "rule_id": "MC010_3.3",
+        "reason": "镜头从全景→中景→特写，精准聚焦人物关键动作与心理状态"
+      },
+      {
+        "rule_id": "MC010_4.4",
+        "reason": "凯厄斯仰拍表现情绪爆发，但丁正面平视强化凝重感，角度配合台词情绪递进"
+      },
+      {
+        "rule_id": "MC010_3.8",
+        "reason": "镜头从环境广角推进至人物特写，强化心理状态转变"
+      },
+      {
+        "rule_id": "MC010_5.10",
+        "reason": "推镜与静帧配合台词节奏，增强心理张力"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 14
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "灿烂的阳光。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "小女孩露娜跑过花园，手握向日葵。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "露娜跑向花房，举花献给比索拉。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "露娜",
+        "dialogue": "Bisola! I just picked this sunflower!",
+        "dialogue_zh": "比索拉！我刚摘了这朵向日葵！",
+        "shot_id": 17
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "比索拉接过花，低头微笑。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "比索拉",
+        "dialogue": "Thank you, Luna.",
+        "dialogue_zh": "谢谢你，露娜。",
+        "shot_id": 18
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "露娜挥手转身跑开。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "跟拍",
+        "character": "露娜",
+        "dialogue": "You're welcome! I'm going to find Mama!",
+        "dialogue_zh": "谢谢！我要去找妈妈！",
+        "shot_id": 19
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "比索拉递花给露娜。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "比索拉",
+        "dialogue": "Give my regards to your mother.",
+        "dialogue_zh": "代我向你妈妈问好。",
+        "shot_id": 20
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "露娜接过花，转身跑出花房。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "跟拍",
+        "character": "露娜",
+        "dialogue": "Okay!",
+        "dialogue_zh": "好的！",
+        "shot_id": 21
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "阳光洒在露娜脸上，镜头下移至胸前。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢下移",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "VFX：项链图腾半缺，暗示线索。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "10-5 一个小镇 花园 白天 室外",
+        "visual": "露娜背影奔跑，笑声消散。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC010_1.1",
+        "reason": "镜头序列含动作停顿（如比索拉接花、露娜转身）与情绪转折，符合三镜空间变化+停顿要求"
+      },
+      {
+        "rule_id": "MC010_2.2",
+        "reason": "从固定镜头到跟拍强化儿童行为与视觉隐喻（项链缺失）"
+      },
+      {
+        "rule_id": "MC010_3.3",
+        "reason": "景别由远景→中景→特写，精准聚焦关键细节（项链），无跳跃"
+      },
+      {
+        "rule_id": "MC010_3.8",
+        "reason": "镜头从广角花园推进至特写项链，强化心理状态与线索暗示"
+      },
+      {
+        "rule_id": "MC010_4.9",
+        "reason": "多镜采用平视/背面视角，避免仰俯泛化，强化角色空间关系与情绪"
+      },
+      {
+        "rule_id": "MC010_5.10",
+        "reason": "跟拍+缓慢下移运镜配合心理张力，增强隐喻视觉冲击"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 24
+  }
+]

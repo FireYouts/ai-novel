@@ -1,0 +1,549 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "残留的扭曲逐渐消失，数据流放缓。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "瑞安和莉娜站在中央界面前。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安、莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "索娅出现——投影稳定，却略显暗淡。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "**索娅**\n\n现在权限属于你们了。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "现在权限属于你们了。",
+        "dialogue_zh": "现在权限属于你们了。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "特写：瑞安。\n\n眼神专注，毫不犹豫。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "他上前一步，将手放在界面上。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "**系统显示**\n\n**主权限：已授予**",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统界面",
+        "dialogue": "**主权限：已授予**",
+        "dialogue_zh": "主权限：已授予",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·核心系统——稳定中",
+        "visual": "空间溶解。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉远",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW019_1.1",
+        "reason": "瑞安操作界面与系统显示同步停顿，强化决策时刻节奏。"
+      },
+      {
+        "rule_id": "BW019_2.2",
+        "reason": "瑞安眼神专注+无犹豫描述具象化心理状态。"
+      },
+      {
+        "rule_id": "BW019_3.3",
+        "reason": "瑞安操作界面镜头用特写强化决策与系统交互。"
+      },
+      {
+        "rule_id": "BW019_4.4",
+        "reason": "索娅对话镜头平视强化角色平等关系。"
+      },
+      {
+        "rule_id": "BW019_5.5",
+        "reason": "空间溶解镜头拉远强化场景切换冲击感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "黑暗中系统启动音效，镜头缓慢拉远至全屏黑幕。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "系统",
+        "dialogue": "欢迎进入模拟系统。",
+        "dialogue_zh": "欢迎进入模拟系统。",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "镜头切至模拟A世界：完美城市全景，静止无动，时间加速音效渐起。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "生成两个世界。",
+        "dialogue_zh": "生成两个世界。",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "模拟A城市中，图表数据缓慢下降，镜头推近至图表特写，人口数字静止。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "系统",
+        "dialogue": "人口稳定——随后缩减。",
+        "dialogue_zh": "人口稳定——随后缩减。",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "模拟A城市崩塌瞬间，镜头环绕崩塌中心，灰烬弥漫。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "环绕",
+        "character": "系统",
+        "dialogue": "最终崩塌。",
+        "dialogue_zh": "最终崩塌。",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "镜头切至模拟B世界：色彩喧嚣，人群奔走，镜头横移展示混乱场景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "横移",
+        "character": "系统",
+        "dialogue": "时间加速——创新力飙升。",
+        "dialogue_zh": "时间加速——创新力飙升。",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "冲突画面：暴力蔓延，镜头推近至手部撕扯动作，特写强化情绪。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "系统",
+        "dialogue": "冲突画面。",
+        "dialogue_zh": "冲突画面。",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "模拟B世界崩塌，镜头拉远至全黑，伴随系统音效。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "系统",
+        "dialogue": "最终崩塌。",
+        "dialogue_zh": "最终崩塌。",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·模拟虚空",
+        "visual": "镜头切回核心，系统界面亮起，镜头固定于中央屏幕。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "回到核心。",
+        "dialogue_zh": "回到核心。",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW019_1.1",
+        "reason": "镜头节奏与台词时间轴对齐，如系统启动后立即切至世界生成，强化事件衔接。"
+      },
+      {
+        "rule_id": "BW019_2.2",
+        "reason": "模拟A崩塌镜头中图表特写含数据微动，强化情绪与心理状态。"
+      },
+      {
+        "rule_id": "BW019_3.3",
+        "reason": "关键决策镜头（如人口下降、创新力飙升）使用特写或近景聚焦系统界面与动作。"
+      },
+      {
+        "rule_id": "BW019_4.4",
+        "reason": "冲突镜头采用平视角度强化对峙感，符合情绪转折需求。"
+      },
+      {
+        "rule_id": "BW019_5.5",
+        "reason": "模拟世界切换与崩塌使用环绕、推拉运镜强化空间与情绪冲击。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 16
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统嘲讽台词浮现，镜头固定特写系统界面。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "期望人类保持理性，本就是不切实际的幻想。",
+        "dialogue_zh": "期望人类保持理性，本就是不切实际的幻想。",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜凝视瑞安，眼神专注，微垂眉梢。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安直视镜头，双手自然垂放，无犹豫。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "两条路都会失败。",
+        "dialogue_zh": "两条路都会失败。",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅轻声开口，镜头微推至面部特写。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "索娅",
+        "dialogue": "这是仅有的稳定结果。",
+        "dialogue_zh": "这是仅有的稳定结果。",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安转向莉娜，眼神坚定，镜头拉远至中景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉远",
+        "character": "瑞安",
+        "dialogue": "那我们不做选择。",
+        "dialogue_zh": "那我们不做选择。",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜点头，嘴角微扬，镜头保持中景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我们创造新的路。",
+        "dialogue_zh": "我们创造新的路。",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW019_1.1",
+        "reason": "瑞安台词与动作同步停顿，强化决断感。"
+      },
+      {
+        "rule_id": "BW019_2.2",
+        "reason": "莉娜微表情与肢体反应具象化描述。"
+      },
+      {
+        "rule_id": "BW019_3.3",
+        "reason": "瑞安决策镜头聚焦面部与身体语言。"
+      },
+      {
+        "rule_id": "BW019_4.4",
+        "reason": "对话镜头使用平视强化对峙平等感。"
+      },
+      {
+        "rule_id": "BW019_5.5",
+        "reason": "无系统事件，未触发运镜规则。"
+      }
+    ],
+    "shot_start": 17,
+    "shot_end": 22
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安转向系统，手悬于界面，表情坚定。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "开启未定义路径。",
+        "dialogue_zh": "开启未定义路径。",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统界面闪烁，警报音效突响，镜头微推至屏幕裂痕。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "系统",
+        "dialogue": "结果未知。",
+        "dialogue_zh": "结果未知。",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安抬手，动作果断，镜头同步加速推进至手部。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "瑞安",
+        "dialogue": "执行。",
+        "dialogue_zh": "执行。",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统界面剧烈扭曲，镜头环绕撕裂空间，伴随倒计时浮现。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "环绕→拉远",
+        "character": "系统",
+        "dialogue": "警报——核心破裂",
+        "dialogue_zh": "警报——核心破裂",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯形态崩解，镜头特写其面部扭曲与肢体碎裂。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "如果我失去控制——",
+        "dialogue_zh": "如果我失去控制——",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "倒计时00:30浮现，镜头拉远至系统全貌，背景碎裂。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉远",
+        "character": "系统",
+        "dialogue": "核心状态——自毁启动",
+        "dialogue_zh": "核心状态——自毁启动",
+        "shot_id": 28
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW019_1.1",
+        "reason": "瑞安下达指令后立即接续警报镜头，镜头加速推进强化事件衔接。"
+      },
+      {
+        "rule_id": "BW019_2.2",
+        "reason": "伊莱亚斯面部扭曲与肢体碎裂具象化描述强化情绪。"
+      },
+      {
+        "rule_id": "BW019_3.3",
+        "reason": "瑞安下达指令时镜头聚焦手部动作与系统界面，强化决策心理。"
+      },
+      {
+        "rule_id": "BW019_5.5",
+        "reason": "系统崩溃镜头使用环绕+拉远运镜强化空间与情绪冲击。"
+      }
+    ],
+    "shot_start": 23,
+    "shot_end": 28
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅震惊地瞪视伊莱亚斯，嘴角微张，瞳孔收缩。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯嘴角带血，疯狂大笑，手指指向瑞安和莉娜。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "索娅！你想到过吗？我的孩子和你的孩子，现在要毁掉我们一起创造的系统！",
+        "dialogue_zh": "索娅！你想到过吗？我的孩子和你的孩子，现在要毁掉我们一起创造的系统！",
+        "shot_id": 30
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅双手紧握，眼神锐利，身体前倾，语调急促。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "系统让他们受尽苦难。",
+        "dialogue_zh": "系统让他们受尽苦难。",
+        "shot_id": 31
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯面部扭曲，手指颤抖，背景数据流撕裂屏幕。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至面部",
+        "character": "伊莱亚斯",
+        "dialogue": "他们不过是两行代码！你们又一次毁了我的家庭！",
+        "dialogue_zh": "他们不过是两行代码！你们又一次毁了我的家庭！",
+        "shot_id": 32
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "镜头快速拉远，城市被数据风暴撕裂，伊莱亚斯脚下一滑坠落。",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "拉远",
+        "character": "伊莱亚斯",
+        "dialogue": "和我一起下地狱吧……",
+        "dialogue_zh": "和我一起下地狱吧……",
+        "shot_id": 33
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW019_1.1",
+        "reason": "台词与动作同步停顿或加速，如索娅震惊时镜头固定，伊莱亚斯坠落前镜头拉远强化情绪递进。"
+      },
+      {
+        "rule_id": "BW019_2.2",
+        "reason": "索娅瞳孔收缩、伊莱亚斯面部扭曲等微表情具象化，强化情绪状态。"
+      },
+      {
+        "rule_id": "BW019_4.4",
+        "reason": "冲突对话使用平视角度，强化对峙关系。"
+      },
+      {
+        "rule_id": "BW019_5.5",
+        "reason": "系统崩溃时镜头拉远并伴随空间撕裂，强化事件冲击。"
+      }
+    ],
+    "shot_start": 29,
+    "shot_end": 33
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安双手紧握控制台，表情凝重，镜头固定于面部特写",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "所有控制模块都失效了！我们该怎么办！",
+        "dialogue_zh": "所有控制模块都失效了！我们该怎么办！",
+        "shot_id": 34
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅侧身站立，手指轻点界面，眼神锐利，镜头从侧面平移至正面",
+        "shot_size": "中近景",
+        "camera_angle": "侧面→正面",
+        "camera_movement": "横移",
+        "character": "索娅",
+        "dialogue": "等等……还有第三条路。",
+        "dialogue_zh": "等等……还有第三条路。",
+        "shot_id": 35
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW019_1.1",
+        "reason": "瑞安台词后镜头停顿，强化危机紧迫感；索娅台词前镜头缓动，预示转折"
+      },
+      {
+        "rule_id": "BW019_2.2",
+        "reason": "瑞安面部微动+紧握动作具象化紧张心理；索娅眼神锐利强化决策意图"
+      },
+      {
+        "rule_id": "BW019_3.3",
+        "reason": "瑞安镜头聚焦控制台与手部，强化系统失效的决策压力"
+      },
+      {
+        "rule_id": "BW019_4.4",
+        "reason": "索娅对话镜头平视，强化平等对峙关系，暗示新方案非单方面决定"
+      }
+    ],
+    "shot_start": 34,
+    "shot_end": 35
+  }
+]

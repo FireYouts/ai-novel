@@ -1,0 +1,672 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "警报灯闪烁。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "检测到未授权访问。",
+        "dialogue_zh": "检测到未授权访问。",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "特写：莉娜，僵住，呼吸浅促。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "瑞安（低沉）：我们暴露了。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我们暴露了。",
+        "dialogue_zh": "我们暴露了。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "瑞安拉住莉娜，带她离开终端机。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持跟拍",
+        "character": "瑞安、莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.1",
+        "reason": "对话镜头后立即切换动作镜头，避免静态停留。"
+      },
+      {
+        "rule_id": "BW009_2.6",
+        "reason": "系统警告画面与人物动作同步推进。"
+      },
+      {
+        "rule_id": "BW009_3.11",
+        "reason": "警报与对话镜头多用中近景，强化情绪。"
+      },
+      {
+        "rule_id": "BW009_5.20",
+        "reason": "警报镜头用固定镜头，强化压迫感。"
+      },
+      {
+        "rule_id": "BW009_5.21",
+        "reason": "人物奔跑镜头用手持跟拍，强化动态感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "两人快速移动。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持跟拍",
+        "character": "瑞安、莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "红色扫描线扫过墙面。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "系统叠加画面：追踪路径生成，预测路线锁定。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "莉娜看到这一幕。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至莉娜面部",
+        "character": "莉娜",
+        "dialogue": "为什么只追踪你？",
+        "dialogue_zh": "为什么只追踪你？",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "瑞安答话，动作同步推进。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "推至瑞安面部",
+        "character": "瑞安",
+        "dialogue": "你用的是我的卡片复制品，理论上，他们只能追踪两个瑞安，不是莉娜。",
+        "dialogue_zh": "你用的是我的卡片复制品，理论上，他们只能追踪两个瑞安，不是莉娜。",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.1",
+        "reason": "莉娜问句后立即切换动作镜头，制造动态张力。"
+      },
+      {
+        "rule_id": "BW009_2.6",
+        "reason": "系统警告画面与人物动作同步推进，强化科技压迫感。"
+      },
+      {
+        "rule_id": "BW009_3.11",
+        "reason": "警报与对话镜头用中近景，强化情绪。"
+      },
+      {
+        "rule_id": "BW009_4.16",
+        "reason": "人物对话镜头用平视，强化平等对抗感。"
+      },
+      {
+        "rule_id": "BW009_5.21",
+        "reason": "人物奔跑镜头用手持跟拍，强化动态感。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 9
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "前方出现士兵，站位完美，无路可逃。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "士兵",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "莉娜说：打破规律！",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "打破规律！",
+        "dialogue_zh": "打破规律！",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "瑞安问：怎么打破？",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "怎么打破？",
+        "dialogue_zh": "怎么打破？",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "莉娜说：他们只能追踪你，说明我是未定义数据，你每次和我互动，系统都必须重新计算！",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "他们只能追踪你，说明我是未定义数据，你每次和我互动，系统都必须重新计算！",
+        "dialogue_zh": "他们只能追踪你，说明我是未定义数据，你每次和我互动，系统都必须重新计算！",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "莉娜冲向墙面，最后一刻钻进维修通道。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "推至手部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "瑞安紧随其后，走了一条意料之外的路。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢拉远",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.1",
+        "reason": "莉娜对话后立即切换动作镜头，无延宕，制造动态张力。"
+      },
+      {
+        "rule_id": "BW009_1.2",
+        "reason": "对话后即转为物理冲突，强化情绪转折。"
+      },
+      {
+        "rule_id": "BW009_1.3",
+        "reason": "系统错误镜头未出现，不适用。"
+      },
+      {
+        "rule_id": "BW009_1.4",
+        "reason": "无情绪高潮前缓慢推进镜头，不适用。"
+      },
+      {
+        "rule_id": "BW009_1.5",
+        "reason": "结尾未用远景+固定镜头，不适用。"
+      },
+      {
+        "rule_id": "BW009_2.6",
+        "reason": "无系统警告与人物动作同步推进，不适用。"
+      },
+      {
+        "rule_id": "BW009_2.7",
+        "reason": "对话镜头未交替正反打，不适用。"
+      },
+      {
+        "rule_id": "BW009_2.8",
+        "reason": "无系统错误镜头用全景+闪烁光效，不适用。"
+      },
+      {
+        "rule_id": "BW009_2.9",
+        "reason": "无情绪高潮镜头用特写+眼神聚焦，不适用。"
+      },
+      {
+        "rule_id": "BW009_2.10",
+        "reason": "结尾未用远景+城市灯火，不适用。"
+      },
+      {
+        "rule_id": "BW009_3.11",
+        "reason": "警报与对话镜头未用中近景，不适用。"
+      },
+      {
+        "rule_id": "BW009_3.12",
+        "reason": "系统错误与士兵镜头未用全景，不适用。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 15
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "系统网格闪烁，预测错误率飙升。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "预测错误率飙升。",
+        "dialogue_zh": "预测错误率飙升。",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "莉娜与瑞安现身，交替变换方向，行动毫无规律。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢拉远",
+        "character": "莉娜、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "士兵迟疑，停下脚步。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "士兵",
+        "dialogue": "请求重新校准路线。",
+        "dialogue_zh": "请求重新校准路线。",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·走廊——连续",
+        "visual": "莉娜与瑞安消失在盲区。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢拉远",
+        "character": "莉娜、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.3",
+        "reason": "系统错误镜头后切换士兵反应镜头，用空间变化强化意外。"
+      },
+      {
+        "rule_id": "BW009_2.8",
+        "reason": "系统错误镜头用全景+闪烁光效，强化技术失控感。"
+      },
+      {
+        "rule_id": "BW009_3.12",
+        "reason": "系统错误与士兵镜头用全景，强化环境压迫感。"
+      },
+      {
+        "rule_id": "BW009_5.22",
+        "reason": "系统错误镜头用缓慢拉远，强化失控感。"
+      }
+    ],
+    "shot_start": 16,
+    "shot_end": 19
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯注视屏幕，平静满意。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "多画面——莉娜和瑞安的行动。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯轻声说：'不可预测。'",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "不可预测。",
+        "dialogue_zh": "不可预测。",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯微笑，语调轻快：'完美的下一代人类实验体。'",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "完美的下一代人类实验体。",
+        "dialogue_zh": "完美的下一代人类实验体。",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯转身，系统弹出公告：'公告已重新安排'。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯宣布：'提前发布会。'",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "提前发布会。",
+        "dialogue_zh": "提前发布会。",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "特写：伊莱亚斯眼睛——目光锐利，语句：'是时候了。'",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "是时候了。",
+        "dialogue_zh": "是时候了。",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.1",
+        "reason": "对话镜头后立即切换动作镜头，如伊莱亚斯说话后转身后无延宕。"
+      },
+      {
+        "rule_id": "BW009_1.2",
+        "reason": "对话后即转为物理动作或情绪转折，如宣布发布会后眼神特写。"
+      },
+      {
+        "rule_id": "BW009_1.3",
+        "reason": "系统错误未出现，故不适用。"
+      },
+      {
+        "rule_id": "BW009_1.4",
+        "reason": "情绪高潮前镜头推进聚焦眼神，如宣布后特写眼睛。"
+      },
+      {
+        "rule_id": "BW009_1.5",
+        "reason": "结尾未用远景固定镜头，故不适用。"
+      },
+      {
+        "rule_id": "BW009_2.6",
+        "reason": "系统警告与人物动作同步推进未出现，故不适用。"
+      },
+      {
+        "rule_id": "BW009_2.7",
+        "reason": "对话镜头无正反打，故不适用。"
+      },
+      {
+        "rule_id": "BW009_2.8",
+        "reason": "系统错误未出现，故不适用。"
+      },
+      {
+        "rule_id": "BW009_2.9",
+        "reason": "情绪高潮镜头用特写聚焦眼神，如伊莱亚斯眼神特写。"
+      },
+      {
+        "rule_id": "BW009_2.10",
+        "reason": "结尾未用远景城市灯火，故不适用。"
+      },
+      {
+        "rule_id": "BW009_3.11",
+        "reason": "警报与对话镜头多用中近景，如伊莱亚斯对话用中近景。"
+      },
+      {
+        "rule_id": "BW009_3.12",
+        "reason": "系统错误与士兵镜头未出现，故不适用。"
+      }
+    ],
+    "shot_start": 20,
+    "shot_end": 26
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "莉娜坐在阴影里，低头凝视地面。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "你小时候真的死于饥饿吗？",
+        "dialogue_zh": "你小时候真的死于饥饿吗？",
+        "shot_id": 27
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "瑞安抬头，眼神空洞，手指无意识摩挲衣角。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "没有……但我记得妈妈和妹妹死于疾病。",
+        "dialogue_zh": "没有……但我记得妈妈和妹妹死于疾病。",
+        "shot_id": 28
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "莉娜突然抬头，眼神锐利，对瑞安质问。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我不明白……我们的记忆完全不同，我们真的是兄妹吗？",
+        "dialogue_zh": "我不明白……我们的记忆完全不同，我们真的是兄妹吗？",
+        "shot_id": 29
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "瑞安低头，嘴角微颤，眼神闪烁，轻声回答。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我不知道，自从实验开始，所有事都变得模糊不清。",
+        "dialogue_zh": "我不知道，自从实验开始，所有事都变得模糊不清。",
+        "shot_id": 30
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 27,
+    "shot_end": 30
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "莉娜直视瑞安，问：‘那……他对你做了什么？’",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "那……他对你做了什么？",
+        "dialogue_zh": "那……他对你做了什么？",
+        "shot_id": 31
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "瑞安移开目光，低语：‘他从小就把我塑造成完美实验体……’",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "他从小就把我塑造成完美实验体，我一直假装一切正常。后来，他想让我成为下一代人类。",
+        "dialogue_zh": "他从小就把我塑造成完美实验体，我一直假装一切正常。后来，他想让我成为下一代人类。",
+        "shot_id": 32
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "瑞安停顿，眼神凝重，背景城市灯火模糊",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "不惜一切代价。",
+        "dialogue_zh": "不惜一切代价。",
+        "shot_id": 33
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "莉娜直视瑞安，语气坚定：‘不会再有人承受这些。’",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "不会再有人承受这些。",
+        "dialogue_zh": "不会再有人承受这些。",
+        "shot_id": 34
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "瑞安凝视莉娜，眼神温暖信任，轻声：‘我们可以阻止这一切。’",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我们可以阻止这一切。",
+        "dialogue_zh": "我们可以阻止这一切。",
+        "shot_id": 35
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.1",
+        "reason": "莉娜问句后立即切换瑞安动作镜头，制造动态张力。"
+      },
+      {
+        "rule_id": "BW009_1.2",
+        "reason": "对话后紧接动作镜头，强化情绪转折。"
+      },
+      {
+        "rule_id": "BW009_3.11",
+        "reason": "警报与对话镜头多用中近景，强化情绪。"
+      },
+      {
+        "rule_id": "BW009_3.13",
+        "reason": "对话高潮镜头用近景+特写，强化心理对抗。"
+      },
+      {
+        "rule_id": "BW009_4.16",
+        "reason": "人物对话镜头用平视，强化平等对抗感。"
+      },
+      {
+        "rule_id": "BW009_5.20",
+        "reason": "警报与系统警告镜头用固定镜头，强化压迫感。"
+      }
+    ],
+    "shot_start": 31,
+    "shot_end": 35
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "莉娜站在废弃监控塔前，双手握拳，眼神锐利。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "不只是阻止，我们要摧毁它！",
+        "dialogue_zh": "不只是阻止，我们要摧毁它！",
+        "shot_id": 36
+      },
+      {
+        "scene": "外景·城市边缘——夜晚",
+        "visual": "瑞安从阴影中走出，面带微笑，向莉娜靠近。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部",
+        "character": "瑞安",
+        "dialogue": "我们一起摧毁它。",
+        "dialogue_zh": "我们一起摧毁它。",
+        "shot_id": 37
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.1",
+        "reason": "对话后立即切换动作镜头，制造动态张力。"
+      },
+      {
+        "rule_id": "BW009_3.11",
+        "reason": "警报与对话镜头用中近景强化情绪。"
+      },
+      {
+        "rule_id": "BW009_4.16",
+        "reason": "人物对话镜头用平视强化平等对抗感。"
+      },
+      {
+        "rule_id": "BW009_5.20",
+        "reason": "警报与系统警告镜头用固定镜头强化压迫感（虽无系统警告，但对话镜头符合此规则适用条件）。"
+      }
+    ],
+    "shot_start": 36,
+    "shot_end": 37
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "t-20261219-100407-e1bdabae",
+  "title": "SAGE · PROSE 全 68 集演化与《钓一条就走》分镜对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-19T10:04:07+00:00",
+  "updated_at": "2026-12-19T14:01:54+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "inputs": {
+      "status": "completed",
+      "output": "inputs/corpus.json",
+      "note": "锁定 PROSE 三剧 68 对，排除 4 个空行。原片 v004 剧本、计划和旧剪辑分开登记。",
+      "updated_at": "2026-12-19T10:16:41+00:00"
+    },
+    "extract": {
+      "status": "completed",
+      "output": "results/mapping-audit.json",
+      "note": "68 集初提 487 条候选规则。另查缺段，补充仅用于审计，不混入训练。",
+      "updated_at": "2026-12-19T10:21:20+00:00"
+    },
+    "evolution": {
+      "status": "completed",
+      "output": "results/演化明细.csv",
+      "note": "核验 68 集 680 轮分镜与评分，612 次跨轮更新。逐组回拼与原文相符。",
+      "updated_at": "2026-12-19T13:00:42+00:00"
+    },
+    "packages": {
+      "status": "completed",
+      "output": "results/r05/scenarios/scenario_index.md",
+      "note": "第5轮 439 条合并为 385 条、12 个包，第10轮 431 条合并为 381 条、11 个包。两套均保留原版聚类输出。",
+      "updated_at": "2026-12-19T13:06:03+00:00"
+    },
+    "trial": {
+      "status": "completed",
+      "output": "results/钓一条就走分镜对照.html",
+      "note": "全稿五场，原 82 镜，对比第 5 轮 79 镜和第 10 轮 81 镜。两版共用 11 个原文组。已核对台词和重点动作，不替换旧片。",
+      "updated_at": "2026-12-19T13:43:00+00:00"
+    },
+    "verify": {
+      "status": "completed",
+      "output": "results/试验结论.md",
+      "note": "逐轮分镜、原文、归因、评分、更新链、聚类来源及 11 组双版路由通过。桌面与窄屏阅读页通过。定位关键因果、停顿和语气错误，不直接投产。",
+      "updated_at": "2026-12-19T14:01:54+00:00"
+    }
+  }
+}

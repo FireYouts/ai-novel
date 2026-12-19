@@ -1,0 +1,271 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "镜头静止于空荡客厅，绝对寂静。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "维克多缓慢走过客厅，脚步沉重。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "维克多凝视空墙，眼神低垂，扫视房间。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至眼部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "镜头聚焦木桌，钛金黑卡、玩具车、信封压在桌面。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "缓推至信封",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT022_1.1",
+        "reason": "开场插入静止帧强化‘绝对寂静’氛围铺垫。"
+      },
+      {
+        "rule_id": "HT022_2.2",
+        "reason": "维克多扫视动作与微表情通过主观视角强化心理状态。"
+      },
+      {
+        "rule_id": "HT022_3.3",
+        "reason": "信件特写强化情绪焦点，中近景表现身体反应。"
+      },
+      {
+        "rule_id": "HT022_4.4",
+        "reason": "信件俯视强化压迫感，符合低谷情绪。"
+      },
+      {
+        "rule_id": "HT022_5.5",
+        "reason": "运镜同步角色动作：缓推至信封、跟拍维克多移动。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "镜头静止于桌角，信件平放，维克多双手悬停，颤抖未触碰。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "维克多缓缓抬起眼，凝视信件，嘴角微颤，眼神空洞。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部",
+        "character": "维克多",
+        "dialogue": "朱利安（画外音）（柔软，回荡）别找我，格雷先生。我把你还给你的完美世界。",
+        "dialogue_zh": "朱利安（画外音）（柔软，回荡）别找我，格雷先生。我把你还给你的完美世界。",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "维克多颤抖着展开信件，手指发白，信纸边缘微卷。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "拉远至中景",
+        "character": "维克多",
+        "dialogue": "朱利安（画外音）（柔软，回荡）请...代我祝米洛健康快乐的生活。",
+        "dialogue_zh": "朱利安（画外音）（柔软，回荡）请...代我祝米洛健康快乐的生活。",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "维克多低头，双手颤抖，信纸滑落，身体晃动，情绪崩溃。",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "跟拍后退",
+        "character": "维克多",
+        "dialogue": "朱利安（画外音）（柔软，回荡）再见，维克多。",
+        "dialogue_zh": "朱利安（画外音）（柔软，回荡）再见，维克多。",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT022_1.1",
+        "reason": "动作前插入静止帧，强化情绪酝酿。"
+      },
+      {
+        "rule_id": "HT022_2.2",
+        "reason": "主观视角捕捉维克多凝视与微颤，强化心理状态。"
+      },
+      {
+        "rule_id": "HT022_3.3",
+        "reason": "近景表现颤抖，中景表现崩溃，符合情绪递进。"
+      },
+      {
+        "rule_id": "HT022_4.4",
+        "reason": "俯拍强化绝望感，后退跟拍同步情绪坠落。"
+      },
+      {
+        "rule_id": "HT022_5.5",
+        "reason": "运镜与动作同步推进：缓推→拉远→跟拍后退，强化心理冲击。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 8
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "维克多盯着'别找我'，呼吸 ragged、shallow——胸口发紧。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "信从手指滑落，落在地板上。",
+        "shot_size": "特写→中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "缓推至信件",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "他踉跄后退，膝盖碰到破旧的沙发。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "跟拍后退",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "沉重地 collapse 在上面。伸手拿起玩具车，紧紧握着它。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "身体前倾，把脸埋在手心。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "低沉、raw 的抽泣撕裂开来——身体颤抖。",
+        "shot_size": "近景",
+        "camera_angle": "微仰",
+        "camera_movement": "轻微晃动",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT022_1.1",
+        "reason": "情绪起始前插入静止帧，强化酝酿感。"
+      },
+      {
+        "rule_id": "HT022_2.2",
+        "reason": "主观视角捕捉视线与微表情强化心理状态。"
+      },
+      {
+        "rule_id": "HT022_3.3",
+        "reason": "近景表现颤抖，中景表现瘫倒，符合情绪递进。"
+      },
+      {
+        "rule_id": "HT022_4.4",
+        "reason": "俯视强化绝望，仰视表现脆弱与希望回流。"
+      },
+      {
+        "rule_id": "HT022_5.5",
+        "reason": "运镜同步角色动作，缓推与晃动强化情绪递进。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 14
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 继续",
+        "visual": "镜头从维克多独自在空公寓里慢慢拉远",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT022_3.3",
+        "reason": "情绪高潮用全景拉远表现空间空旷与失落感"
+      },
+      {
+        "rule_id": "HT022_5.5",
+        "reason": "镜头拉远同步角色情绪收束，强化叙事终结感"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 15
+  }
+]

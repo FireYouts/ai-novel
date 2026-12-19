@@ -1,0 +1,332 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "轻柔的电梯叮声。沉重、犹豫的脚步声。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "朱利安站在 imposing 的双开门前，呼吸困难——愤怒、困惑和恐惧在他脸上交战。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "他打开银行的那个黑色天鹅绒盒子。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "钛金黑卡下面躺着一张 sleek 的哑光黑色钥匙卡。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "朱利安僵住了。他的拇指 slowly 抚过钥匙卡。他的下巴收紧。眼神因 bitter 的 realization 而 darken。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "很长一段时间他只是盯着它——无声的证据表明维克多知道他会来，知道他无法远离。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "他的手指颤抖，但他 still 把卡按向锁。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "尖锐的哔声。沉重的咔哒声。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 豪华顶层公寓走廊 - 白天",
+        "visual": "他深吸一口气，推开门，步入黑暗。",
+        "shot_size": "中景",
+        "camera_angle": "过肩",
+        "camera_movement": "推至门框",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT012_1.1",
+        "reason": "连续三镜（3-5）缓慢推进与固定镜头，强化情绪酝酿。"
+      },
+      {
+        "rule_id": "HT012_1.2",
+        "reason": "钥匙卡特写（4）后接眼神暗淡（5），形成认知-情绪链。"
+      },
+      {
+        "rule_id": "HT012_1.3",
+        "reason": "无环境静止镜头，未满足条件。"
+      },
+      {
+        "rule_id": "HT012_1.4",
+        "reason": "无台词，未触发。"
+      },
+      {
+        "rule_id": "HT012_1.5",
+        "reason": "无警报触发，未触发。"
+      },
+      {
+        "rule_id": "HT012_1.6",
+        "reason": "无环境与人物交替镜头，未满足条件。"
+      },
+      {
+        "rule_id": "HT012_1.7",
+        "reason": "无道具特写前的情绪爆发点，未触发。"
+      },
+      {
+        "rule_id": "HT012_1.8",
+        "reason": "开门后镜头从过肩转中景，非角度或运镜变化，未满足条件。"
+      },
+      {
+        "rule_id": "HT012_1.9",
+        "reason": "无台词，未触发。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 9
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "寒冷 filtered 的阳光沐浴着空间。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "朱利安进入。他的眼睛因震惊而睁大。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "他走过客厅——一切都和他四年前离开时一模一样。没有一件家具移动过。一个 frozen 的博物馆。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "横移",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "朱利安（对着死寂低语）什么...这是什么？",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "什么...这是什么？",
+        "dialogue_zh": "什么...这是什么？",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "他走进套间浴室。走向大理石水槽。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至水槽",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "在 pristine 的台面上， perfectly aligned 地放在维克多昂贵的电动牙刷旁边，放着朱利安旧旧的、褪色的塑料牙刷——一尘不染，像神圣的 relics 一样被保存着。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "朱利安踉跄后退，手飞向嘴巴。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓拉至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 继续",
+        "visual": "维克多 obsessive  devotion 的 sheer 重量 crash  over 他。",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT012_1.1",
+        "reason": "前三镜（1-3）用慢推、缓移、固定镜头延长情绪酝酿，强化心理冲击。"
+      },
+      {
+        "rule_id": "HT012_1.2",
+        "reason": "牙刷特写后立即切至朱利安手部动作，强化认知冲击。"
+      },
+      {
+        "rule_id": "HT012_1.3",
+        "reason": "客厅环境静止镜头（3）铺垫情绪高潮，强化“时间胶囊”概念。"
+      },
+      {
+        "rule_id": "HT012_1.6",
+        "reason": "环境镜头（3）与人物移动镜头（5）交替出现，强化空间对峙感。"
+      },
+      {
+        "rule_id": "HT012_1.7",
+        "reason": "牙刷特写（6）强化情绪爆发点，避免直接动作。"
+      },
+      {
+        "rule_id": "HT012_1.8",
+        "reason": "朱利安进入浴室前（5）平视，进入后（8）仰拍，强化情绪转折。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 17
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 格雷资本 - 董事会会议室 - 白天",
+        "visual": "维克多坐在巨大的玻璃桌首位，高管们在他冰冷的气场下 sweating 做演示。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多、高管们",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景. 格雷资本 - 董事会会议室 - 白天",
+        "visual": "私人手机震动嗡嗡作响，屏幕亮起：警报：顶层公寓 01 号 - 已解锁（访客：朱利安·海耶斯）。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "手机",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景. 格雷资本 - 董事会会议室 - 白天",
+        "visual": "高管们僵住，维克多盯着手机，眼神缓慢点燃危险火光。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至维克多面部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景. 格雷资本 - 董事会会议室 - 白天",
+        "visual": "维克多嘴角弯起一个 dark、胜利的假笑。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "欢迎回家，小鸟儿。",
+        "dialogue_zh": "欢迎回家，小鸟儿。",
+        "shot_id": 21
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT012_1.5",
+        "reason": "手机警报特写后立即切至维克多反应镜头，强化事件即时性。"
+      },
+      {
+        "rule_id": "HT012_1.4",
+        "reason": "维克多台词前镜头聚焦其眼神变化，强化情绪。"
+      },
+      {
+        "rule_id": "HT012_1.8",
+        "reason": "维克多嘴角动作伴随镜头角度未变，但情绪转折点通过面部特写与表情变化强化。"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 21
+  }
+]

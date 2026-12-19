@@ -1,0 +1,58 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 70,
+    "画面描述": 65,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 60
+  },
+  "overall_score": 70.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 镜头密集但缺乏停顿与听者反应切点，导演有明确呼吸停顿和情绪转折时的镜头停顿。",
+      "shot_ids": [
+        10,
+        16,
+        28
+      ],
+      "evidence": "AI 10 vs 导演 10；AI 16 vs 导演 16；AI 28 vs 导演 28"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 缺少微表情细节，如导演镜头中莉娜喉结滚动、眼神波动等。",
+      "shot_ids": [
+        3,
+        14
+      ],
+      "evidence": "AI 3 vs 导演 3；AI 14 vs 导演 14"
+    },
+    {
+      "dimension": "景别",
+      "issue": "AI 多次使用中近景特写，导演偏好特写→近景→全景组合以强化情绪与空间关系。",
+      "shot_ids": [
+        2,
+        5
+      ],
+      "evidence": "AI 2 vs 导演 2；AI 5 vs 导演 5"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 多数镜头为正面平视，导演有低角度、过肩、侧面等动态视角。",
+      "shot_ids": [
+        1,
+        4
+      ],
+      "evidence": "AI 1 vs 导演 1；AI 4 vs 导演 4"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 多为固定镜头，导演有缓慢推进、环绕、跟拍等动态运镜。",
+      "shot_ids": [
+        2,
+        6
+      ],
+      "evidence": "AI 2 vs 导演 2；AI 6 vs 导演 6"
+    }
+  ]
+}

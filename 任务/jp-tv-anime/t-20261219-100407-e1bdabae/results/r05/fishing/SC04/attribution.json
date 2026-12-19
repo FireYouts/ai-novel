@@ -1,0 +1,131 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "两人裹毛毯，竿从伞架取回，鱼线缠成一团。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "达妮卡、薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡(解线)：那条，算一人半条。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "那条，算一人半条。",
+        "dialogue_zh": "那条，算一人半条。",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "薇斯纳：还差半条。借我点饵？",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "薇斯纳",
+        "dialogue": "还差半条。借我点饵？",
+        "dialogue_zh": "还差半条。借我点饵？",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡递来饵盒。封条完好。",
+        "shot_size": "特写",
+        "camera_angle": "过肩特写",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡(摊手)：你的呢？",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "你的呢？",
+        "dialogue_zh": "你的呢？",
+        "shot_id": 5
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "毯子下慢吞吞顶出另一盒。封条也在。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡推齐两盒。薇斯纳埋进她右肩笑。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "达妮卡、薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "笑到一半，她绕去左肩，接着笑。",
+        "shot_size": "特写",
+        "camera_angle": "过肩特写",
+        "camera_movement": "固定",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_3.3_multi",
+        "reason": "情绪转折点交替使用特写与近景，强化心理与行为张力。"
+      },
+      {
+        "rule_id": "BW003_3.6",
+        "reason": "情感引导阶段，特写必须明确为‘特写’，不得误用‘近景’或‘中近景’；过肩特写用于角色互动视角。"
+      },
+      {
+        "rule_id": "BW004_3.3",
+        "reason": "角色互动需用中近景+过肩正反打。"
+      },
+      {
+        "rule_id": "BW006_3.7",
+        "reason": "情绪递进时景别由广至窄，但需在关键帧插入‘中近景’过渡。"
+      },
+      {
+        "rule_id": "BW008_3.3",
+        "reason": "关键台词或情绪爆发需用特写或近景，次要动作用中景或远景。"
+      },
+      {
+        "rule_id": "HT010_3.7",
+        "reason": "情感互动需中近景聚焦人物关系。"
+      },
+      {
+        "rule_id": "HT009_3.9_multi",
+        "reason": "环境铺垫需用广角或小全景，角色反应需用近景或特写。"
+      },
+      {
+        "rule_id": "BW010_5.20",
+        "reason": "车内对话场景需固定→正反打→固定→固定→固定→固定，配合台词与动作，展现情绪从冷静到失控。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  }
+]

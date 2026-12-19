@@ -1,0 +1,614 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "莉娜攀爬电网墙，动作熟练。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "特写：莉娜的脸，神情坚定，目光死死锁定上方。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "莉娜看了眼手表，露出微笑。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推至手部",
+        "character": "莉娜",
+        "dialogue": "183秒……比昨天快了5秒。",
+        "dialogue_zh": "183秒……比昨天快了5秒。",
+        "shot_id": 3
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "士兵A喊话：‘喂！你！站住！’",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "士兵A",
+        "dialogue": "喂！你！站住！",
+        "dialogue_zh": "喂！你！站住！",
+        "shot_id": 4
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "全景——巡逻无人机，黑色，无声，红色光束扫过墙面。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "无人机",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "莉娜趴下，滚到废墟后方，呼吸平稳。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "手持晃动",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "慢镜头——瑞安撞在电网上，蓝色电流涌动，身体抽搐坠落。",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "慢推至躯干",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "士兵A喊：‘长官！他从墙上掉下去了！’",
+        "shot_size": "中景",
+        "camera_angle": "过肩",
+        "camera_movement": "跳切",
+        "character": "士兵A",
+        "dialogue": "长官！他从墙上掉下去了！",
+        "dialogue_zh": "长官！他从墙上掉下去了！",
+        "shot_id": 8
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "士兵B喊：‘去找他！不然我们都会被清除……’",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "士兵B",
+        "dialogue": "去找他！不然我们都会被清除……",
+        "dialogue_zh": "去找他！不然我们都会被清除……",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_1.1",
+        "reason": "莉娜攀爬后僵住、呼吸平稳，镜头停顿强化心理张力。"
+      },
+      {
+        "rule_id": "BW001_2.2",
+        "reason": "冷蓝灯光+雨幕+红光扫描线组合，强化环境压迫感。"
+      },
+      {
+        "rule_id": "BW001_3.3",
+        "reason": "莉娜面部特写→手部近景交替，呈现情绪与行为张力。"
+      },
+      {
+        "rule_id": "BW001_4.4",
+        "reason": "无人机俯拍+瑞安仰视构图，强化压迫感与无助感。"
+      },
+      {
+        "rule_id": "BW001_5.5",
+        "reason": "情绪转折点如坠落、喊话处使用跳切、慢推、手持晃动等运镜变化。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 9
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "莉娜愣住，满脸震惊。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "瑞安躺在地上，面色苍白，嘴唇微张，双眼半睁。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "无人机转向，朝坠落点扫描。",
+        "shot_size": "远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "无人机",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "外景·保护区·电网墙——夜晚",
+        "visual": "在扫描光束照到之前，莉娜抱起昏迷的瑞安，躲进黑暗中。",
+        "shot_size": "中近景",
+        "camera_angle": "过肩",
+        "camera_movement": "推近至手部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "莉娜低声自语：他来自……乌托邦？",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "他来自……乌托邦？",
+        "dialogue_zh": "他来自……乌托邦？",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_1.1",
+        "reason": "莉娜震惊反应后镜头停顿，配合动作切入强化心理张力。"
+      },
+      {
+        "rule_id": "BW001_2.2",
+        "reason": "无人机扫描光束与环境暗调结合冷蓝+红光视觉元素，强化压迫感。"
+      },
+      {
+        "rule_id": "BW001_3.3",
+        "reason": "莉娜面部特写→手部近景交替呈现情绪与行为张力。"
+      },
+      {
+        "rule_id": "BW001_4.4",
+        "reason": "无人机俯视构图强化威胁感，配合角色无助姿态。"
+      },
+      {
+        "rule_id": "BW001_5.5",
+        "reason": "镜头从远景摇至中近景推近，配合动作转折强化节奏。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 14
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库",
+        "visual": "黑暗，寂静。门砰地关上。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·废弃仓库",
+        "visual": "莉娜放下他，大口喘气，试图触碰他脸上的伤口。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·废弃仓库",
+        "visual": "瑞安猛地睁开眼睛。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·废弃仓库",
+        "visual": "他猛地后退，躲开她的触碰。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推至手部",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·废弃仓库",
+        "visual": "**瑞安**\n\n（低沉，平淡）\n\n别碰我。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "别碰我。",
+        "dialogue_zh": "别碰我。",
+        "shot_id": 19
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_1.1",
+        "reason": "瑞安睁眼与后退动作前后停顿，强化心理张力。"
+      },
+      {
+        "rule_id": "BW001_3.3",
+        "reason": "情绪转折处交替使用特写（眼神）与中近景（动作），强化心理与行为张力。"
+      },
+      {
+        "rule_id": "BW001_4.4",
+        "reason": "瑞安后退时侧面构图，暗示压迫感；对话特写正面，强化对抗关系。"
+      },
+      {
+        "rule_id": "BW001_5.5",
+        "reason": "从中景推近至手部动作配合情绪转折，强化节奏变化。"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 19
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "莉娜僵住，举起双手做出友好的姿势。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安看着她，上下打量。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "放我走。把我交回去换不到奖赏，他会清除所有目击者。",
+        "dialogue_zh": "放我走。把我交回去换不到奖赏，他会清除所有目击者。",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "特写：她的脸——鲜活，情绪外露，满是困惑。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安看着她，上下打量。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "你是墙外的人。",
+        "dialogue_zh": "你是墙外的人。",
+        "shot_id": 23
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_1.1",
+        "reason": "莉娜僵住动作与瑞安台词转折处镜头停顿，强化心理张力。"
+      },
+      {
+        "rule_id": "BW001_3.3",
+        "reason": "情绪转折点交替使用特写（莉娜面部）与中景（瑞安对视），强化心理与行为张力。"
+      },
+      {
+        "rule_id": "BW001_4.4",
+        "reason": "对峙场景采用平视构图，未使用俯仰角，但符合角色平等对峙关系，非强制适用。"
+      },
+      {
+        "rule_id": "BW001_5.5",
+        "reason": "无情绪转折点配合运镜变化，未触发该规则。"
+      }
+    ],
+    "shot_start": 20,
+    "shot_end": 23
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "无人机逼近，瑞安威胁，莉娜质疑。",
+        "shot_size": "中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "推近",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "莉娜质问，镜头切至她面部特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "停顿",
+        "character": "莉娜",
+        "dialogue": "什么意思？谁要伤害你？",
+        "dialogue_zh": "什么意思？谁要伤害你？",
+        "shot_id": 25
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_1.1",
+        "reason": "莉娜质问时镜头停顿强化心理转折"
+      },
+      {
+        "rule_id": "BW001_3.3",
+        "reason": "特写与中景交替呈现情绪张力"
+      },
+      {
+        "rule_id": "BW001_4.4",
+        "reason": "俯拍强化威胁者压迫感"
+      },
+      {
+        "rule_id": "BW001_5.5",
+        "reason": "推近运镜配合情绪递进"
+      }
+    ],
+    "shot_start": 24,
+    "shot_end": 25
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "无人机靠近，发出嗡嗡声。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无人机",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安犹豫了。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "求你了，他们会清除我的。",
+        "dialogue_zh": "求你了，他们会清除我的。",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "莉娜皱眉，不肯相信。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "莉娜皱眉，不肯相信。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "这不是真的。他们是墙内的人——世界上最美好的地方。",
+        "dialogue_zh": "这不是真的。他们是墙内的人——世界上最美好的地方。",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安抓起一块锋利的金属碎片，划开自己的手臂，鲜血涌出。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "莉娜倒吸一口冷气。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 31
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安毫无反应，面无表情。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "他把手指伸进伤口里。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 33
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安说：我感觉不到任何东西，我们所有人都一样。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我感觉不到任何东西，我们所有人都一样。",
+        "dialogue_zh": "我感觉不到任何东西，我们所有人都一样。",
+        "shot_id": 34
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_1.1",
+        "reason": "瑞安犹豫与自残动作间插入镜头停顿，强化心理张力。"
+      },
+      {
+        "rule_id": "BW001_3.3",
+        "reason": "情绪高潮处交替使用特写（面部）与近景（动作），强化心理与行为张力。"
+      },
+      {
+        "rule_id": "BW001_5.5",
+        "reason": "自残动作推近镜头，配合生理反应强化情绪转折节奏。"
+      }
+    ],
+    "shot_start": 26,
+    "shot_end": 34
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "特写：莉娜的眼睛——充满恐惧。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "莉娜喊话：你疯了吗？住手！",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "你疯了吗？住手！",
+        "dialogue_zh": "你疯了吗？住手！",
+        "shot_id": 36
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安平静陈述：在墙里。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "在墙里。",
+        "dialogue_zh": "在墙里。",
+        "shot_id": 37
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "停顿。门下闪过无人机灯光。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 38
+      },
+      {
+        "scene": "内景·废弃仓库——连续",
+        "visual": "瑞安看着她，语气平淡。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "（轻声）藏起我，求你了。",
+        "dialogue_zh": "（轻声）藏起我，求你了。",
+        "shot_id": 39
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW001_1.1",
+        "reason": "莉娜喊话后镜头停顿，配合情绪转折强化心理张力。"
+      },
+      {
+        "rule_id": "BW001_2.2",
+        "reason": "无人机灯光与环境压迫感结合，冷色调+红光暗示危险。"
+      },
+      {
+        "rule_id": "BW001_3.3",
+        "reason": "特写（眼睛）→中近景（喊话）→中景（陈述），交替呈现情绪与行为。"
+      },
+      {
+        "rule_id": "BW001_4.4",
+        "reason": "瑞安被俯拍，莉娜仰视构图，强化对峙压迫感。"
+      },
+      {
+        "rule_id": "BW001_5.5",
+        "reason": "情绪转折处镜头停顿+运镜暂停，配合台词节奏强化心理停顿。"
+      }
+    ],
+    "shot_start": 35,
+    "shot_end": 39
+  }
+]

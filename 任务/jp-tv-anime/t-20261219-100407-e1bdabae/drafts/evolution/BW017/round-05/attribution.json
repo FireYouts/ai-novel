@@ -1,0 +1,613 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·保护区·密室——夜晚",
+        "visual": "索娅跪在隐蔽的旧控制台前，面板打开——露出遗留硬件。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·保护区·密室——夜晚",
+        "visual": "特写：她的脸。专注。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·保护区·密室——夜晚",
+        "visual": "她将线缆连接到手腕，疤痕完美契合。",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至手部",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·保护区·密室——夜晚",
+        "visual": "系统（画外音）检测到访问。",
+        "shot_size": "空镜",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "检测到访问。",
+        "dialogue_zh": "检测到访问。",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·保护区·密室——夜晚",
+        "visual": "索娅说：覆盖：限制层。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "覆盖：限制层。",
+        "dialogue_zh": "覆盖：限制层。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·保护区·密室——夜晚",
+        "visual": "系统：权限已授予。",
+        "shot_size": "空镜",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "权限已授予。",
+        "dialogue_zh": "权限已授予。",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·核心系统——连续",
+        "visual": "镜头切至核心系统界面，无角色动作。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "索娅操作后停顿0.5秒，再切系统提示，避免压迫感。"
+      },
+      {
+        "rule_id": "BW017_3.3",
+        "reason": "索娅说‘覆盖：限制层’时用特写，强化情绪与决策点。"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "系统提示用固定镜头，符合数据反馈静态呈现。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 7
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·核心系统——连续",
+        "visual": "瑞安站在中央，数据不稳定波动。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·核心系统——连续",
+        "visual": "新信号接入——身份：索娅·奥卡弗，系统界面闪烁。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景·核心系统——连续",
+        "visual": "瑞安转身，眼神凝滞，瞳孔收缩。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "你怎么进来的？",
+        "dialogue_zh": "你怎么进来的？",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·核心系统——连续",
+        "visual": "索娅说话，背景数据流轻微震荡。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "我为自己留了限制模块，以防有一天你们陷入危险。",
+        "dialogue_zh": "我为自己留了限制模块，以防有一天你们陷入危险。",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·核心系统——连续",
+        "visual": "系统地图弹出：保护区已隔离，与主网络断开连接。",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "拉远",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·核心系统——连续",
+        "visual": "索娅继续说话，语气平静但带压迫感。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "你本不该留在这里。",
+        "dialogue_zh": "你本不该留在这里。",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "瑞安转身后镜头停顿0.5秒再切系统反馈，强化动作与反应的因果逻辑。"
+      },
+      {
+        "rule_id": "BW017_2.2",
+        "reason": "瑞安眼神特写呈现情绪转折，配合数据波动强化心理张力。"
+      },
+      {
+        "rule_id": "BW017_3.3",
+        "reason": "索娅对话用中近景，瑞安回应用特写，符合情绪与对话分镜要求。"
+      },
+      {
+        "rule_id": "BW017_4.4",
+        "reason": "系统地图俯拍强化失控感，呼应冲突升级。"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "系统地图镜头拉远强化动态冲突，符合数据碰撞视觉化要求。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 13
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安双手在控制台操作，数据流闪烁。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安抬头，眼神坚定，嘴唇微动。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我不会离开莉娜。",
+        "dialogue_zh": "我不会离开莉娜。",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安手指轻点控制台，数据流汇聚成通道入口。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至通道入口",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安侧身，目光投向通道，数据波动轻微震动。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "莉娜，你现在可以进来了。",
+        "dialogue_zh": "莉娜，你现在可以进来了。",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "瑞安操作后留0.5秒停顿，再切系统反馈镜头，强化动作与反应因果。"
+      },
+      {
+        "rule_id": "BW017_2.2",
+        "reason": "瑞安说‘我不会离开莉娜’时眼神坚定，配合数据波动震动，强化情绪张力。"
+      },
+      {
+        "rule_id": "BW017_3.3",
+        "reason": "对话镜头用中景正反打，情绪镜头用近景特写，避免冗余信息。"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "瑞安操作时镜头推近通道，强化动态推进感与系统响应。"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 17
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "外景·系统入口",
+        "visual": "莉娜站在开启的通道前，脸疲惫而坚定。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "外景·系统入口",
+        "visual": "莉娜说：‘待在那里，我马上过来。’",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "待在那里，我马上过来。",
+        "dialogue_zh": "待在那里，我马上过来。",
+        "shot_id": 19
+      },
+      {
+        "scene": "外景·系统入口",
+        "visual": "莉娜转身走入通道。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至通道入口",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "莉娜说完台词后镜头未立即切系统，留有0.5秒停顿以强化动作与反馈的因果逻辑。"
+      },
+      {
+        "rule_id": "BW017_3.3",
+        "reason": "莉娜情绪转折用中近景呈现面部表情，符合对话镜头要求。"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 20
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安走向索娅，步伐坚定。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "对不起，妈妈，但我必须摧毁你的成果。系统已经濒临崩溃。",
+        "dialogue_zh": "对不起，妈妈，但我必须摧毁你的成果。系统已经濒临崩溃。",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅眼神紧绷，身体微颤，未动，回应前停顿。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "没那么容易。",
+        "dialogue_zh": "没那么容易。",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅轻声，嘴唇微动，数据界面轻微波动。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "停顿。",
+        "dialogue_zh": "停顿。",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅继续说话，数据界面剧烈波动，核心震动。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "推至核心震动区域",
+        "character": "索娅",
+        "dialogue": "它正在自我修正。",
+        "dialogue_zh": "它正在自我修正。",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "系统核心剧烈震动，画面黑屏闪现‘伊莱亚斯信号——强行接入’字样。",
+        "shot_size": "全景→中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "快速拉远",
+        "character": "系统",
+        "dialogue": "伊莱亚斯（画外音）",
+        "dialogue_zh": "是你设置了限制。",
+        "shot_id": 25
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "瑞安动作后留0.5秒停顿，再切系统反馈镜头，强化因果逻辑。"
+      },
+      {
+        "rule_id": "BW017_2.2",
+        "reason": "索娅微表情与数据波动强化情绪张力。"
+      },
+      {
+        "rule_id": "BW017_3.3",
+        "reason": "对话用中景，情绪转折用特写，符合角色心理与剧情节奏。"
+      },
+      {
+        "rule_id": "BW017_4.4",
+        "reason": "系统失控用仰拍强化压迫感。"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "系统震动用快速拉远镜头强化动态冲突。"
+      }
+    ],
+    "shot_start": 21,
+    "shot_end": 25
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安站姿稳定，系统数据流在背景中静止。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "瑞安，清除他们。",
+        "dialogue_zh": "瑞安，清除他们。",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅伸手阻拦，身体微颤，眼神急切。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "瑞安，不要——",
+        "dialogue_zh": "瑞安，不要——",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安面部无表情，数据流突然波动，系统提示浮现。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "（平淡）检测到威胁。",
+        "dialogue_zh": "（平淡）检测到威胁。",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "镜头快速推近瑞安动作，数据流开始构建包围圈。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "推",
+        "character": "瑞安",
+        "dialogue": "他快速行动。",
+        "dialogue_zh": "他快速行动。",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "数据流以不同颜色碰撞，镜头环绕冲突区域。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "环绕",
+        "character": "系统",
+        "dialogue": "数据构建——将索娅包围。",
+        "dialogue_zh": "数据构建——将索娅包围。",
+        "shot_id": 30
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "索娅反击，数据流注入限制代码，镜头快速拉远。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉远",
+        "character": "索娅",
+        "dialogue": "索娅反击——注入限制代码。",
+        "dialogue_zh": "索娅反击——注入限制代码。",
+        "shot_id": 31
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "数据碰撞剧烈震动，镜头固定特写瑞安面部无表情。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "两股不同颜色的数据激烈碰撞。",
+        "dialogue_zh": "两股不同颜色的数据激烈碰撞。",
+        "shot_id": 32
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "瑞安动作后留0.5秒停顿，再切系统反馈镜头，强化因果逻辑。"
+      },
+      {
+        "rule_id": "BW017_2.2",
+        "reason": "索娅阻拦时微颤与眼神急切，强化情绪转折视觉化。"
+      },
+      {
+        "rule_id": "BW017_3.3",
+        "reason": "索娅说‘不要’用中近景，瑞安回应用近景，符合对话与情绪镜头分镜规范。"
+      },
+      {
+        "rule_id": "BW017_4.4",
+        "reason": "数据冲突镜头用仰拍强化系统压迫感，符合冲突场景角度要求。"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "数据碰撞用环绕镜头，系统动作用快速拉远，强化动态张力。"
+      }
+    ],
+    "shot_start": 26,
+    "shot_end": 32
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·核心入口",
+        "visual": "莉娜奔跑中突然失去平衡摔倒在地，抬头感受震动",
+        "shot_size": "全景→近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "缓拉至手部",
+        "character": "莉娜",
+        "dialogue": "瑞安——",
+        "dialogue_zh": "瑞安——",
+        "shot_id": 33
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "摔倒动作后留停顿再切系统反馈，强化因果逻辑"
+      },
+      {
+        "rule_id": "BW017_2.2",
+        "reason": "抬头感受震动体现情绪转折，微表情与身体震颤视觉化"
+      },
+      {
+        "rule_id": "BW017_4.4",
+        "reason": "俯拍强化角色失控感，呼应系统冲突"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "缓拉镜头配合摔倒动作，体现动态与空间压迫"
+      }
+    ],
+    "shot_start": 33,
+    "shot_end": 33
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯以碎片化形态注视系统，未完全接入。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 34
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安与索娅指尖流转数据，激烈对抗，数据流碰撞发光。",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "瑞安、索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜脸特写：震惊→坚定，眼睑微颤，嘴角紧绷。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 36
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "莉娜走向瑞安，脚步轻缓，数据流背景震动。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推至脚部",
+        "character": "莉娜",
+        "dialogue": "瑞安！停下。",
+        "dialogue_zh": "瑞安！停下。",
+        "shot_id": 37
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW017_1.1",
+        "reason": "动作触发后留0.5秒停顿，莉娜走向前前切反应镜头，强化因果逻辑。"
+      },
+      {
+        "rule_id": "BW017_2.2",
+        "reason": "莉娜面部微表情从震惊到坚定，配合数据波动强化情绪递进。"
+      },
+      {
+        "rule_id": "BW017_3.3",
+        "reason": "莉娜对话用中近景+侧面，符合情绪转折需近景/特写与对话镜头区分。"
+      },
+      {
+        "rule_id": "BW017_4.4",
+        "reason": "数据对抗用俯拍强化系统冲突压迫感，符合冲突爆发视角要求。"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "数据碰撞镜头用摇镜动态呈现，符合动态冲突运镜规范。"
+      }
+    ],
+    "shot_start": 34,
+    "shot_end": 37
+  }
+]

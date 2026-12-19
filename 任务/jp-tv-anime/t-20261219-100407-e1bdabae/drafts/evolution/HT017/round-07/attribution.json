@@ -1,0 +1,347 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安本能地把米洛抱得更紧，像受伤的动物保护幼崽一样护着他。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "塞琳娜站在楼梯顶端，穿着白色丝绸连衣裙，低头看着他们，像垃圾。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "把这个擅闯者赶出我家。还有，他碰过的东西都消毒。",
+        "dialogue_zh": "把这个擅闯者赶出我家。还有，他碰过的东西都消毒。",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "两个魁梧警卫 flank 她，动作同步、压迫感强。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "横移",
+        "character": "警卫",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安尖叫挣扎，被警卫抓住胳膊。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "推至手部",
+        "character": "朱利安",
+        "dialogue": "不！放开我！他发烧了！维克多！让我见维克多！",
+        "dialogue_zh": "不！放开我！他发烧了！维克多！让我见维克多！",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "警卫粗暴撕开米洛，米洛尖叫伸出手。",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "不！别带走他！妈咪朱！妈咪朱，爸爸，救救我！",
+        "dialogue_zh": "不！别带走他！妈咪朱！妈咪朱，爸爸，救救我！",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT017_1.1",
+        "reason": "朱利安被拖时镜头升格+缓推，配合动作切分强化节奏张力；塞琳娜出场前插入静止帧强化压迫感。"
+      },
+      {
+        "rule_id": "HT017_3.3",
+        "reason": "朱利安挣扎用中近景+特写交替，米洛尖叫用特写强化脆弱状态。"
+      },
+      {
+        "rule_id": "HT017_4.4",
+        "reason": "塞琳娜俯视镜头强化权力；米洛仰拍强化情感脆弱。"
+      },
+      {
+        "rule_id": "HT017_5.5",
+        "reason": "朱利安被拖时升格强化痛苦，米洛尖叫时固定镜头强化凝固感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "朱利安被拖向巨大的橡木门，脸苍白，雨水与泪水混合，眼神锁定挣扎的孩子。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "升格+缓推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 格雷庄园 - 门厅 - 夜晚",
+        "visual": "沉重的橡木门砰地关上，淹没米洛的尖叫声。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "门与米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT017_1.1",
+        "reason": "朱利安被拖时升格+缓推，配合情绪冲突升级与空间压迫感增强，符合节奏加速与停顿要求。"
+      },
+      {
+        "rule_id": "HT017_3.3",
+        "reason": "朱利安被拖用中景强化状态，门关闭用全景强化空间压迫，符合情绪高潮与空间压迫场景分镜要求。"
+      },
+      {
+        "rule_id": "HT017_4.4",
+        "reason": "朱利安被拖时平视表现脆弱，门关闭俯拍强化控制权力，符合角色关系与情绪对比。"
+      },
+      {
+        "rule_id": "HT017_5.5",
+        "reason": "朱利安被拖升格强化痛苦，门关闭固定强化凝固感，符合情绪转折运镜变化要求。"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 7
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多坐在巨大的橡木桌后，多显示器显示伦敦高管视频会议。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多按按钮静音麦克风，动作冷峻无声。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多拿出私人手机，避开摄像头视角。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推至手部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "插入镜头 - 手机屏幕",
+        "visual": "手机屏幕显示朱利安与米洛在花园沙发上睡着的 candid 照片。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "手机屏幕",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT017_2.2",
+        "reason": "镜头聚焦手机屏幕特写，暗示维克多心理状态与秘密行动。"
+      },
+      {
+        "rule_id": "HT017_3.3",
+        "reason": "手机特写用于心理转折，符合心理场景用特写聚焦细节。"
+      },
+      {
+        "rule_id": "HT017_4.4",
+        "reason": "维克多动作采用正面与侧面角度，强化其控制感与权威。"
+      },
+      {
+        "rule_id": "HT017_5.5",
+        "reason": "缓推至手部运镜强化动作节奏与心理张力。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 11
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多凝视照片，嘴角浮现一丝温柔微笑。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多拇指轻抚玻璃，镜头聚焦手部动作。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多笑容渐淡，眉头微皱，手指滑动屏幕。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "插入镜头：塞琳娜短信内容显示在手机屏幕上。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "手机屏幕",
+        "dialogue": "和海耶斯医生谈过了。他很清楚：他想切断联系，继续自己的生活。拒绝见米洛。",
+        "dialogue_zh": "和海耶斯医生谈过了。他很清楚：他想切断联系，继续自己的生活。拒绝见米洛。",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多低头看短信，表情凝重。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT017_2.2",
+        "reason": "镜头聚焦拇指与屏幕，暗示维克多分析矛盾心理。"
+      },
+      {
+        "rule_id": "HT017_3.3",
+        "reason": "读短信时用近景+特写强化内心挣扎，符合心理场景要求。"
+      },
+      {
+        "rule_id": "HT017_5.5",
+        "reason": "缓推镜头配合情绪转折，强化心理节奏。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 16
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多盯着短信，手指悬停在‘呼叫’按钮上。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "这说不通。他那么爱他，不会 cold 地一走了之。",
+        "dialogue_zh": "这说不通。他那么爱他，不会冷地一走了之。",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "镜头特写维克多拇指悬停于绿色‘呼叫’按钮上方，屏幕反光映出他紧绷的面部。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多下巴紧绷，脸颊肌肉跳动，镜头缓慢横移至他锁住手机的侧脸。",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "横移",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景. 格雷庄园 - 顶层书房 - 夜晚",
+        "visual": "维克多将手机面朝下重重砸在桌上，镜头从俯视角度捕捉其动作，桌面反射出他冷硬的眼神。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT017_1.1",
+        "reason": "情绪转折点插入缓动镜头与停顿，强化心理张力；动作切分体现节奏节点。"
+      },
+      {
+        "rule_id": "HT017_2.2",
+        "reason": "通过特写镜头聚焦手部与屏幕内容暗示分析行为。"
+      },
+      {
+        "rule_id": "HT017_3.3",
+        "reason": "心理场景用特写+近景聚焦细节，冲突高潮用全景强化压迫感。"
+      },
+      {
+        "rule_id": "HT017_4.4",
+        "reason": "权力/控制场景用俯视镜头强化维克多的决断与孤立。"
+      },
+      {
+        "rule_id": "HT017_5.5",
+        "reason": "缓推强化沉思，横移强化空间压迫，固定强化内心凝固。"
+      }
+    ],
+    "shot_start": 17,
+    "shot_end": 20
+  }
+]

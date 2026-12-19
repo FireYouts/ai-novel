@@ -1,0 +1,626 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "特写：瑞安的脸，紧绷，压抑着愤怒。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "门打开，莉娜悄悄溜进来，安静又急切。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安被束缚着坐在地上。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "你不该来这里。",
+        "dialogue_zh": "你不该来这里。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜走近一步，眼神急切。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "我妈妈有没有伤害你？",
+        "dialogue_zh": "我妈妈有没有伤害你？",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安愣住，面部无动。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "没有，她只是警告我离你远点。",
+        "dialogue_zh": "没有，她只是警告我离你远点。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜拿出一个自制的装置，动作轻快。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我要去墙那边，你照顾好自己，等我回来救你。",
+        "dialogue_zh": "我要去墙那边，你照顾好自己，等我回来救你。",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安皱眉，身体后倾，表情凝重。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "不行，太危险了。",
+        "dialogue_zh": "不行，太危险了。",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜逼近，眼神锐利，手握装置。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "那你告诉我，我爸爸和哥哥到底是怎么死的？",
+        "dialogue_zh": "那你告诉我，我爸爸和哥哥到底是怎么死的？",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安沉默，镜头静止，环境昏暗压迫。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "你不知道，索娅也不会告诉我，我要自己去查。",
+        "dialogue_zh": "你不知道，索娅也不会告诉我，我要自己去查。",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW004_1.1",
+        "reason": "对话切分处插入静止特写镜头（瑞安紧绷脸），并覆盖听者反应时点（莉娜提问后瑞安沉默）"
+      },
+      {
+        "rule_id": "BW004_2.2",
+        "reason": "拘留室环境昏暗、静止构图强化心理压迫感，符合关键转折场景"
+      },
+      {
+        "rule_id": "BW004_3.3",
+        "reason": "对话场景使用中近景+过肩正反打（如莉娜逼近时镜头切换至瑞安正面）"
+      },
+      {
+        "rule_id": "BW004_4.4",
+        "reason": "莉娜提问时用平视，瑞安恐惧时用正面俯角特写，符合情绪转折心理强化"
+      },
+      {
+        "rule_id": "BW004_5.5",
+        "reason": "莉娜靠近动作使用推镜，符合角色移动推进需求"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 9
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安低头，手握芯片，眼神紧绷。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "那是我的芯片。",
+        "dialogue_zh": "那是我的芯片。",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜面对镜头，平静微笑，背景昏暗，门缝透光。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "只是复制品，我黑进系统，把所有数据都改成了我的信息。",
+        "dialogue_zh": "只是复制品，我黑进系统，把所有数据都改成了我的信息。",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安挣扎起身，镜头从地面缓慢推至其面部，表情惊恐。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "缓推至面部",
+        "character": "瑞安",
+        "dialogue": "数据库里没有你的数据，这没用的。",
+        "dialogue_zh": "数据库里没有你的数据，这没用的。",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜将芯片植入手臂，特写其脸庞闪过疼痛表情。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我设置了程序，只要我靠近墙面连接，我的数据就会被发送到数据库。",
+        "dialogue_zh": "我设置了程序，只要我靠近墙面连接，我的数据就会被发送到数据库。",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安惊恐瞪眼，镜头从他脸部缓慢拉远至中近景，背景静止。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓拉",
+        "character": "瑞安",
+        "dialogue": "（恐惧）别这么做！你会失去所有情绪的！",
+        "dialogue_zh": "（恐惧）别这么做！你会失去所有情绪的！",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜眼神清澈，嘴角微扬，镜头从她面部缓慢上移至手臂植入处。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手臂",
+        "character": "莉娜",
+        "dialogue": "放心，只是假芯片，我很快就回来。",
+        "dialogue_zh": "放心，只是假芯片，我很快就回来。",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW004_1.1",
+        "reason": "对话切分处插入静止特写与情绪停顿镜头，如瑞安恐惧时的面部特写和莉娜植入芯片时的疼痛表情。"
+      },
+      {
+        "rule_id": "BW004_2.2",
+        "reason": "关键转折（芯片植入）用昏暗环境+静止构图强化压迫感。"
+      },
+      {
+        "rule_id": "BW004_3.3",
+        "reason": "对话场景使用中近景+过肩正反打，如瑞安与莉娜对峙镜头。"
+      },
+      {
+        "rule_id": "BW004_4.4",
+        "reason": "瑞安恐惧用俯角，莉娜镇定用正面仰角强化心理对比。"
+      },
+      {
+        "rule_id": "BW004_5.5",
+        "reason": "莉娜植入芯片动作用特写固定镜头，非推进；瑞安挣扎用缓推镜头。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 15
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安盯着莉娜，焦虑凝视。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜停顿，温柔转头，眼神平静。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "瑞安低头，手紧握，表情崩溃。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "让我跟你一起去，求你了。",
+        "dialogue_zh": "让我跟你一起去，求你了。",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·保护区·禁闭室——夜晚",
+        "visual": "莉娜转身，背对镜头，门缝冷光映面。",
+        "shot_size": "中近景",
+        "camera_angle": "背面",
+        "camera_movement": "缓慢拉远",
+        "character": "莉娜",
+        "dialogue": "再见，瑞安。到时候见。",
+        "dialogue_zh": "再见，瑞安。到时候见。",
+        "shot_id": 19
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW004_1.1",
+        "reason": "对话切分处插入瑞安特写与莉娜转头镜头，体现情绪停顿与听者反应。"
+      },
+      {
+        "rule_id": "BW004_2.2",
+        "reason": "禁闭室门缝冷光+静止构图强化心理压迫感。"
+      },
+      {
+        "rule_id": "BW004_3.3",
+        "reason": "对话使用中近景+正反打，突出角色心理对抗。"
+      },
+      {
+        "rule_id": "BW004_4.4",
+        "reason": "瑞安恐惧用俯角，莉娜决断用背面+缓慢拉远强化心理转折。"
+      }
+    ],
+    "shot_start": 16,
+    "shot_end": 19
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "狂风大作，天色漆黑。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "莉娜攀爬得更快了。",
+        "shot_size": "中近景",
+        "camera_angle": "微仰",
+        "camera_movement": "跟拍",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "前方就是电网。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至电网",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "她算准时机，穿了过去。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "快速推进",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "火花四溅——",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "外景·墙边缘——夜晚",
+        "visual": "她勉强通过，坠落到墙内。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉至地面",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW004_5.5",
+        "reason": "莉娜攀爬与穿越电网动作使用跟拍和快速推进镜头，符合动作推进需用快速推进或跟拍的规则。"
+      },
+      {
+        "rule_id": "BW004_4.4",
+        "reason": "莉娜穿越电网时仰拍强化决断感，坠落时俯拍强化心理压迫，符合情绪转折用仰角或俯角的规则。"
+      },
+      {
+        "rule_id": "BW004_2.2",
+        "reason": "电网场景用昏暗、静止构图强化环境压迫感，符合关键转折需用环境压迫感强化的规则。"
+      }
+    ],
+    "shot_start": 20,
+    "shot_end": 25
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·内门——连续",
+        "visual": "无人机降落，红色光束扫描她的身份证。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "虹膜不匹配。",
+        "dialogue_zh": "虹膜不匹配。",
+        "shot_id": 26
+      },
+      {
+        "scene": "内景·内门——连续",
+        "visual": "系统重新加载。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "系统重新加载。",
+        "dialogue_zh": "系统重新加载。",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·内门——连续",
+        "visual": "莉娜紧张地咽了口唾沫。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW004_1.1",
+        "reason": "对话切分处插入静止特写镜头，覆盖听者反应时点。"
+      },
+      {
+        "rule_id": "BW004_2.2",
+        "reason": "关键转折用环境压迫感强化，如系统警报与静止构图。"
+      },
+      {
+        "rule_id": "BW004_3.3",
+        "reason": "角色互动使用中近景+过肩正反打，避免全景。"
+      },
+      {
+        "rule_id": "BW004_4.4",
+        "reason": "情绪转折用俯角强化角色心理紧张感。"
+      }
+    ],
+    "shot_start": 26,
+    "shot_end": 28
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·控制室——夜晚",
+        "visual": "特写：伊莱亚斯盯着监控屏幕，手指悬停在操作界面上。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 29
+      },
+      {
+        "scene": "内景·控制室——夜晚",
+        "visual": "监控画面特写：莉娜植入芯片，屏幕闪烁红光。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜（画面）",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "内景·控制室——夜晚",
+        "visual": "伊莱亚斯轻声说话，镜头拉至操作界面，手指点击授权按钮。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "伊莱亚斯",
+        "dialogue": "找到你了。",
+        "dialogue_zh": "找到你了。",
+        "shot_id": 31
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW004_1.1",
+        "reason": "对话前插入静止特写镜头，体现情绪停顿与专注。"
+      },
+      {
+        "rule_id": "BW004_2.2",
+        "reason": "监控画面昏暗、静止构图强化心理压迫感。"
+      },
+      {
+        "rule_id": "BW004_3.3",
+        "reason": "对话场景用中近景+操作界面特写，符合角色互动需求。"
+      },
+      {
+        "rule_id": "BW004_4.4",
+        "reason": "伊莱亚斯操作时镜头保持平视，未使用仰角或俯角，不适用。"
+      },
+      {
+        "rule_id": "BW004_5.5",
+        "reason": "点击动作用缓推镜头，非快速推进或跟拍，不适用。"
+      }
+    ],
+    "shot_start": 29,
+    "shot_end": 31
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·内门——连续",
+        "visual": "莉娜再次确认身份证上是自己的脸，重新扫描。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      },
+      {
+        "scene": "内景·内门——连续",
+        "visual": "系统警报声渐响。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "重新验证中……",
+        "dialogue_zh": "重新验证中……",
+        "shot_id": 33
+      },
+      {
+        "scene": "内景·内门——连续",
+        "visual": "特写：莉娜——一动不动，满心紧张。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 34
+      },
+      {
+        "scene": "内景·内门——连续",
+        "visual": "系统故障，画面闪烁。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "系统",
+        "dialogue": "……处理中……",
+        "dialogue_zh": "……处理中……",
+        "shot_id": 35
+      },
+      {
+        "scene": "内景·内门——连续",
+        "visual": "大门打开，莉娜走进去，神情困惑，却松了口气。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 36
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW004_1.1",
+        "reason": "警报声切换前插入莉娜特写，体现情绪停顿与听者反应。"
+      },
+      {
+        "rule_id": "BW004_2.2",
+        "reason": "系统故障时画面闪烁+静止构图强化心理压迫感。"
+      },
+      {
+        "rule_id": "BW004_3.3",
+        "reason": "莉娜与系统交互用中近景，符合角色互动要求。"
+      },
+      {
+        "rule_id": "BW004_4.4",
+        "reason": "莉娜紧张时用平视特写，开门后松口气未用仰角，不适用。"
+      },
+      {
+        "rule_id": "BW004_5.5",
+        "reason": "开门动作用拉镜头推进，符合动作推进规则。"
+      }
+    ],
+    "shot_start": 32,
+    "shot_end": 36
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·未知地点·控制室",
+        "visual": "伊莱亚斯注视屏幕，平静满意。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 37
+      },
+      {
+        "scene": "内景·未知地点·控制室",
+        "visual": "伊莱亚斯缓缓露出微笑。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 38
+      },
+      {
+        "scene": "内景·未知地点·控制室",
+        "visual": "伊莱亚斯轻声说话，镜头静止。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "欢迎回家，我的小女儿。",
+        "dialogue_zh": "欢迎回家，我的小女儿。",
+        "shot_id": 39
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 37,
+    "shot_end": 39
+  }
+]

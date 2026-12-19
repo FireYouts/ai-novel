@@ -1,0 +1,144 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 朱利安的公寓 - 白天",
+        "visual": "雨滴 pounding 玻璃，朱利安脱去白大褂，拉上行李箱拉链，面无表情。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 白天",
+        "visual": "朱利安手指在米洛玩具车上停留，镜头微停顿。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓停",
+        "character": "朱利安",
+        "dialogue": "一切都结束了。回到我所属的地方...把你归还给你的世界。",
+        "dialogue_zh": "一切都结束了。回到我所属的地方...把你归还给你的世界。",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 白天",
+        "visual": "朱利安转身抓行李箱，走向门口，门吱呀作响。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 朱利安的公寓 - 白天",
+        "visual": "门砰然关上，镜头切黑。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT020_1.1",
+        "reason": "朱利安动作停顿与镜头缓停同步，强化决绝情绪。"
+      },
+      {
+        "rule_id": "HT020_2.2",
+        "reason": "朱利安面部表情被标注为‘绝望而平静眼里带点泪’。"
+      },
+      {
+        "rule_id": "HT020_3.3",
+        "reason": "镜头从中景转特写，体现主观视角聚焦于玩具车与手部动作。"
+      },
+      {
+        "rule_id": "HT020_5.5",
+        "reason": "朱利安转身时镜头缓推，配合情绪递进。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "维克多坐床边，手停顿，眼神暗沉，面部冻结。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "嘘，他只是...太忙了。没时间来看你。",
+        "dialogue_zh": "嘘，他只是……太忙了。没时间来看你。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "米洛坐起，泪流满面，身体前倾，眼神质问。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "骗子！那为什么塞琳娜阿姨让警卫把他扔到雨里？",
+        "dialogue_zh": "骗子！那为什么塞琳娜阿姨让警卫把他扔到雨里？",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "维克多瞳孔收缩，表情冻结，随后面部碎裂般崩塌。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "维克多",
+        "dialogue": "米洛...你说什么？谁把他扔到雨里的？",
+        "dialogue_zh": "米洛……你说什么？谁把他扔到雨里的？",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 格雷庄园 - 米洛的卧室 - 夜晚",
+        "visual": "维克多猛地站起，镜头仰拍强化压迫感。",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "缓拉",
+        "character": "维克多",
+        "dialogue": "塞琳娜...",
+        "dialogue_zh": "塞琳娜……",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT020_1.1",
+        "reason": "情绪转折点通过镜头缓停与动作停顿同步推进，强化心理滞留。"
+      },
+      {
+        "rule_id": "HT020_2.2",
+        "reason": "维克多面部冻结、米洛泪流满面等微表情明确呈现。"
+      },
+      {
+        "rule_id": "HT020_3.3",
+        "reason": "从中近景转近景体现主观视角，强化角色情绪沉浸。"
+      },
+      {
+        "rule_id": "HT020_4.4",
+        "reason": "维克多怒视时镜头仰拍，增强心理压迫与控制欲。"
+      },
+      {
+        "rule_id": "HT020_5.5",
+        "reason": "情绪转折点用缓推、缓拉强化节奏，避免急切切镜。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 8
+  }
+]

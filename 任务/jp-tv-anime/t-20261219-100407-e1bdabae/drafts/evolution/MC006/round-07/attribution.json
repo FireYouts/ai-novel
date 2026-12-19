@@ -1,0 +1,335 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "薇薇安将酒杯重重砸在桌上，杯子碎裂，酒水四溅。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇薇安",
+        "dialogue": "He took her. He took the Omega!",
+        "dialogue_zh": "他把她带走了。他把Omega带走了！",
+        "shot_id": 1
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "阿德里安靠在椅背上，手指缓慢敲击扶手。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "So what.",
+        "dialogue_zh": "那又怎样。",
+        "shot_id": 2
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "阿德里安停止敲击，缓缓抬头，站起身。",
+        "shot_size": "中景→近景",
+        "camera_angle": "微仰",
+        "camera_movement": "缓推至面部",
+        "character": "阿德里安",
+        "dialogue": "She grew up in the human world. Didn't she.",
+        "dialogue_zh": "她是在人类世界长大的，不是吗。",
+        "shot_id": 3
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "薇薇安倒吸凉气，语速加快。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "薇薇安",
+        "dialogue": "Yes.",
+        "dialogue_zh": "是的。",
+        "shot_id": 4
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "阿德里安嘴角上扬，眼神冷峻。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "What does the werewolf clan fear most? Abandoning the bloodline. Becoming one with the humans.",
+        "dialogue_zh": "狼族最恐惧什么？断绝血统。与人类融合。",
+        "shot_id": 5
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "阿德里安继续说话，薇薇安静听。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "An Omega raised by humans, brought into the inner circle of the clan by Caius — what do you think the elders will make of that?",
+        "dialogue_zh": "由人类抚养长大的Omega，被凯厄斯带入狼族核心——长老们会怎么看？",
+        "shot_id": 6
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "薇薇安突然停顿，眼神锐利。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "薇薇安",
+        "dialogue": "He's in league with humans. Using the Omega as a cover story —",
+        "dialogue_zh": "他与人类勾结，用Omega当掩护——",
+        "shot_id": 7
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "阿德里安抬手示意，薇薇安停顿。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "We fabricate some 'evidence'. Make it convincing. And while we're at it — we bring the wolf hunters in.",
+        "dialogue_zh": "我们伪造一些‘证据’。让它令人信服。顺便——我们把狼猎人请来。",
+        "shot_id": 8
+      },
+      {
+        "scene": "6-1 阿德里安的宅邸 密室 白天 室内",
+        "visual": "烛光噼啪，空气凝滞，薇薇安微笑。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇薇安",
+        "dialogue": "Chaos from within. Pressure from without. Hahaha — my brilliant boy. The Alpha throne will be yours. It will be yours.",
+        "dialogue_zh": "内有混乱，外有压力。哈哈——我天才的男孩。阿尔法王座将属于你。它将属于你。",
+        "shot_id": 9
+      },
+      {
+        "scene": "6-2 索恩庄园 议事厅 几天后 白天 室内",
+        "visual": "墙影融为一整体，烛光闪烁。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC006_1.1",
+        "reason": "薇薇安砸杯后镜头停顿1秒，配合台词停顿强化情绪张力。"
+      },
+      {
+        "rule_id": "MC006_2.2",
+        "reason": "密室烛光摇曳与影子拉长，强化人物情绪压迫感。"
+      },
+      {
+        "rule_id": "MC006_3.3",
+        "reason": "从环境全景切换至人物面部特写，强化心理博弈张力。"
+      },
+      {
+        "rule_id": "MC006_4.4",
+        "reason": "阿德里安起身时仰拍与倾斜角度，强化压迫感。"
+      },
+      {
+        "rule_id": "MC006_5.5",
+        "reason": "阿德里安微笑时镜头从特写推至中景，配合台词节奏强化情绪。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 10
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "议事厅。烛光暗黄。气氛沉重——暴风雨前的宁静。",
+        "visual": "十几个家族成员靠墙站立，神情各异，有怀疑、有愤怒，也有小心翼翼的中立。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "长老们",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "首席长老将一份文件重重拍在桌上。",
+        "visual": "首席长老拍桌，文件扬起，烛光晃动。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Elder A",
+        "dialogue": "Caius. What is the meaning of this report? It states clearly — you have been secretly selling our clan's territorial coordinates and member identities to a human wolf-hunting organization.",
+        "dialogue_zh": "凯厄斯。这份报告什么意思？它清楚说明——你秘密将我们家族的领地坐标和成员身份卖给了一个猎狼的人类组织。",
+        "shot_id": 12
+      },
+      {
+        "scene": "房间炸开议论声。",
+        "visual": "众人惊愕，低语蔓延，镜头轻微摇晃以强化混乱感。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "微摇",
+        "character": "长老们",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "长老B上前，声音更冷。",
+        "visual": "镜头缓慢推近长老B面部，强化压迫感。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "Elder B",
+        "dialogue": "And that's not all. This so-called fated Omega you went to such lengths to find — a woman raised entirely by humans, who speaks like a human, lives like a human. Whatever wolf blood she carries has long since been diluted beyond recognition.",
+        "dialogue_zh": "不仅如此。你费尽心机寻找的所谓命运Omega——一个完全由人类抚养、说话像人、生活像人的女人。她体内哪怕残留一丝狼血，早已被稀释到无法辨认。",
+        "shot_id": 14
+      },
+      {
+        "scene": "长老B停顿，压抑怒火。",
+        "visual": "镜头静止1秒，烛光微颤，强化沉默张力。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "Elder B",
+        "dialogue": "What does our clan forbid above all else? Assimilation with humans. The abandonment of our bloodline. You bring this woman into the clan and call her your fated Omega, call her the cure for your Alpha rage — isn't that just too convenient?",
+        "dialogue_zh": "我们家族最禁止的是什么？与人类融合。抛弃我们的血统。你把她带进家族，称她为命运Omega，称她是压制你Alpha狂怒的解药——这不正太方便了吗？",
+        "shot_id": 15
+      },
+      {
+        "scene": "长老C插话，严丝合缝扣上拼图。",
+        "visual": "镜头从环境全景切至长老C特写，强化心理压迫。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "切",
+        "character": "Elder C",
+        "dialogue": "All this trouble. All this searching. And in the end, you bring home an Omega raised by humans and install her at the heart of the clan. Alpha — what exactly are you trying to do?",
+        "dialogue_zh": "所有麻烦。所有搜寻。最终，你把一个由人类抚养的Omega带回家，把她安放在家族核心。Alpha——你到底想做什么？",
+        "shot_id": 16
+      },
+      {
+        "scene": "房间瞬间引爆。",
+        "visual": "镜头快速拉远至全景，人群惊愕后退，烛光剧烈晃动。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "长老们",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "凯厄斯站立中央，一动不动。",
+        "visual": "镜头缓慢推近凯厄斯面部，特写其冰冷表情。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "Caius",
+        "dialogue": "This report. Is a forgery.",
+        "dialogue_zh": "这份报告。是伪造的。",
+        "shot_id": 18
+      },
+      {
+        "scene": "长老A冷笑，滑动文件。",
+        "visual": "镜头从凯厄斯面部切至长老A手部动作，强调对抗。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "切",
+        "character": "Elder A",
+        "dialogue": "Then where's your proof?",
+        "dialogue_zh": "那你有什么证据？",
+        "shot_id": 19
+      },
+      {
+        "scene": "凯厄斯拳头收紧。",
+        "visual": "镜头静止1秒，配合呼吸停顿，强化压抑张力。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "静止",
+        "character": "Caius",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "庄园外引擎声逼近。",
+        "visual": "镜头从大厅切至窗外，引擎声渐强，镜头轻微推近。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "但丁大步走进大厅，凑近凯厄斯。",
+        "visual": "镜头从但丁脚步切至面部特写，强调紧迫感。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "切",
+        "character": "Dante",
+        "dialogue": "Alpha — the werewolf hunters have surrounded the outer perimeter. Armed. Silver bullets.",
+        "dialogue_zh": "Alpha——狼人猎手已包围庄园外围。武装。银弹。",
+        "shot_id": 22
+      },
+      {
+        "scene": "大厅凝固，众人后退。",
+        "visual": "镜头缓慢拉远至全景，人群僵住，烛光摇曳。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "长老们",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "凯厄斯扫视全场，无动于衷。",
+        "visual": "镜头从凯厄斯面部切至大厅全景，强化心理博弈。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "切",
+        "character": "Caius",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "庄园大门从内推开，月光劈入。",
+        "visual": "镜头特写门缝月光，冷白光线斜切画面，强化危机感。",
+        "shot_size": "大特写",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC006_1.1",
+        "reason": "情绪转折处（如长老B发言、凯厄斯回应）配合镜头推进与停顿切点，强化戏剧张力。"
+      },
+      {
+        "rule_id": "MC006_2.2",
+        "reason": "烛光晃动、月光劈入等环境光影随情绪变化同步强化压迫感。"
+      },
+      {
+        "rule_id": "MC006_3.3",
+        "reason": "情绪转折处（如长老B、长老C发言）镜头从环境切换至人物特写，强化心理博弈。"
+      },
+      {
+        "rule_id": "MC006_4.4",
+        "reason": "长老B、长老C对峙时镜头正面+微仰角度强化压迫感。"
+      },
+      {
+        "rule_id": "MC006_5.5",
+        "reason": "情绪递进段落（如凯厄斯回应、但丁警报）配合推拉运镜强化戏剧张力。"
+      }
+    ],
+    "shot_start": 11,
+    "shot_end": 25
+  }
+]

@@ -1,0 +1,395 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外景·系统公司——白天",
+        "visual": "莉娜从玻璃门走出，神情克制却警觉。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外景·系统公司——白天",
+        "visual": "街对面人群被士兵押送，莉娜僵住认出他们。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "摇",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外景·系统公司——白天",
+        "visual": "莉娜悄悄跟上，保持距离。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "跟拍",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外景·系统公司——白天",
+        "visual": "莉娜低声自语：‘他们为什么在这里？要去哪里？’",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓慢推进",
+        "character": "莉娜",
+        "dialogue": "他们为什么在这里？要去哪里？",
+        "dialogue_zh": "他们为什么在这里？要去哪里？",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW007_1.1",
+        "reason": "镜头从中景固定转缓慢推进至近景，建立观察后制造心理冲击。"
+      },
+      {
+        "rule_id": "BW007_1.2",
+        "reason": "镜头从远景摇至中景跟拍，配合角色情绪转折。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "白色，寂静，冰冷。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "莉娜溜进去，躲在柱子后。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "一排排休眠舱，人们被引导进入。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "特写：其中一个受试者。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "受试者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "一名技术人员轻声说——",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "技术人员1",
+        "dialogue": "确认不稳定偏差。",
+        "dialogue_zh": "确认不稳定偏差。",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "技术人员2说——",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "技术人员2",
+        "dialogue": "我们刚清除了一批，等待可用舱位。",
+        "dialogue_zh": "我们刚清除了一批，等待可用舱位。",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "莉娜浑身僵硬。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "技术人员1说——",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "技术人员1",
+        "dialogue": "上报任务，核对名单。",
+        "dialogue_zh": "上报任务，核对名单。",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "技术人员2说——",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "技术人员2",
+        "dialogue": "瑞安叛逃，负责此次任务的所有士兵。",
+        "dialogue_zh": "瑞安叛逃，负责此次任务的所有士兵。",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "莉娜的呼吸骤然急促。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "镜头切回休眠舱——受试者躺好，玻璃舱关闭，光线闪烁，释放气体。",
+        "shot_size": "全景→特写",
+        "camera_angle": "平视→正面",
+        "camera_movement": "拉→固定",
+        "character": "受试者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "系统（画外音）说——",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "清除完成。",
+        "dialogue_zh": "清除完成。",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "莉娜后退，恐惧席卷全身。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "拉远",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·清除中心——连续",
+        "visual": "她转身狂奔。",
+        "shot_size": "中景→近景",
+        "camera_angle": "正面→侧面",
+        "camera_movement": "跟拍→推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW007_1.2",
+        "reason": "莉娜听到对话后镜头从广角拉近至呼吸急促特写，强化情绪递进。"
+      },
+      {
+        "rule_id": "BW007_1.1",
+        "reason": "外部观察（全景）转内部行动（特写）配合推进制造心理冲击。"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 18
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "人群有序移动，镜头固定于远景，莉娜冲入画面。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "莉娜冲向人群，镜头推近至中景，展现她急促步伐与面部表情。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "我必须救瑞安……他留在这里会被发现的！",
+        "dialogue_zh": "我必须救瑞安……他留在这里会被发现的！",
+        "shot_id": 20
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "莉娜停下，镜头切至特写：她与瑞安对视，震惊表情。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜 & 瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "瑞安拉住莉娜，镜头从特写缓慢拉远至中景，两人躲入阴影。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "瑞安",
+        "dialogue": "你不该来这里。",
+        "dialogue_zh": "你不该来这里。",
+        "shot_id": 22
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "莉娜逼近，镜头推近至近景，她握紧拳头，情绪爆发。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "他们在杀人，你很危险！",
+        "dialogue_zh": "他们在杀人，你很危险！",
+        "shot_id": 23
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "瑞安回应，镜头固定特写，表情凝重。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我知道。",
+        "dialogue_zh": "我知道。",
+        "shot_id": 24
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "瑞安轻声说，镜头缓慢推近至近景，莉娜摇头。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "瑞安",
+        "dialogue": "你回去，我来解决这一切。",
+        "dialogue_zh": "你回去，我来解决这一切。",
+        "shot_id": 25
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "莉娜摇头，镜头切至特写，她哽咽低语。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "是我造成的。",
+        "dialogue_zh": "是我造成的。",
+        "shot_id": 26
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "莉娜继续低语，镜头缓慢推进至她握紧瑞安手的特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "因为我，他们才会摔倒；因为我，他们才会死！",
+        "dialogue_zh": "因为我，他们才会摔倒；因为我，他们才会死！",
+        "shot_id": 27
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "瑞安凝视莉娜，镜头从近景缓慢拉远至中景，表情温柔。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "莉娜靠近，镜头切至特写，她握住瑞安手，泪光闪烁。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我不会逃跑。",
+        "dialogue_zh": "我不会逃跑。",
+        "shot_id": 29
+      },
+      {
+        "scene": "外景·城市街道——日落",
+        "visual": "瑞安轻吻莉娜额头，镜头缓慢拉远至大远景，两人并肩。",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "瑞安",
+        "dialogue": "（温柔）别害怕，我陪你一起。",
+        "dialogue_zh": "（温柔）别害怕，我陪你一起。",
+        "shot_id": 30
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW007_1.1",
+        "reason": "镜头从远景固定转中景推近，建立观察后制造心理冲击。"
+      },
+      {
+        "rule_id": "BW007_1.2",
+        "reason": "莉娜情绪爆发前镜头由外向内推进，强化张力转折。"
+      },
+      {
+        "rule_id": "BW007_1.3",
+        "reason": "对话中镜头从对视特写切换正反打，强化情感交流。"
+      },
+      {
+        "rule_id": "BW007_1.4",
+        "reason": "莉娜表达决心时镜头缓慢推进至特写，强化情感浓度。"
+      },
+      {
+        "rule_id": "BW007_1.5",
+        "reason": "瑞安吻莉娜后镜头拉远至大远景，强化陪伴与承诺。"
+      }
+    ],
+    "shot_start": 19,
+    "shot_end": 30
+  }
+]

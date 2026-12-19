@@ -1,0 +1,400 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "莉娜穿过一排排终端机。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "莉娜对瑞安说：'我有工牌，但需要你的身份证才能访问更深层的数据库。'",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "我有工牌，但需要你的身份证才能访问更深层的数据库。",
+        "dialogue_zh": "我有工牌，但需要你的身份证才能访问更深层的数据库。",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "瑞安回应：'但我的访问权限已经被锁了。'",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "但我的访问权限已经被锁了。",
+        "dialogue_zh": "但我的访问权限已经被锁了。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "莉娜连接设备，屏幕显示：'正在开放访问层。'",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "系统显示",
+        "dialogue_zh": "系统显示",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "莉娜对瑞安说：'我能短暂绕过防火墙，相信我。' 瑞安低沉回应：'动作快。'",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "手持跟拍",
+        "character": "莉娜",
+        "dialogue": "我能短暂绕过防火墙，相信我。",
+        "dialogue_zh": "我能短暂绕过防火墙，相信我。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "瑞安低沉回应：'动作快。' 莉娜点头。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "动作快。",
+        "dialogue_zh": "动作快。",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "莉娜输入关键词：'索娅·奥卡弗'，屏幕显示：'信息极少。状态：已归档——已锁定。' 莉娜皱眉。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "瑞安警惕扫视四周，神情紧张。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓慢推近",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·系统公司·数据层——夜晚",
+        "visual": "莉娜用协议强行破解，系统闪烁。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯注视屏幕。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW008_1.1",
+        "reason": "莉娜输入关键词后快速切换至屏幕反应与角色反应，强化紧迫感。"
+      },
+      {
+        "rule_id": "BW008_2.2",
+        "reason": "数据层用冷蓝色调，强化压抑氛围。"
+      },
+      {
+        "rule_id": "BW008_3.3",
+        "reason": "莉娜台词与震惊反应用特写，瑞安警惕动作用近景，系统警告用特写。"
+      },
+      {
+        "rule_id": "BW008_4.4",
+        "reason": "莉娜震惊时镜头略仰，瑞安代言时平视，强化情绪对比。"
+      },
+      {
+        "rule_id": "BW008_5.5",
+        "reason": "关键信息与系统反应用固定镜头，情感过渡用缓慢推进。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 10
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯手指滑动屏幕，面部抽搐，嘴角微扬。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "真是聪明的女孩……你最想先看什么？不如看看你父亲为你选的路？",
+        "dialogue_zh": "真是聪明的女孩……你最想先看什么？不如看看你父亲为你选的路？",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·控制室",
+        "visual": "伊莱亚斯低头凝视屏幕，背景数据流模糊，面部表情痛苦。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部",
+        "character": "伊莱亚斯",
+        "dialogue": "这样的秘密……你的情绪会给我带来多少变数啊？",
+        "dialogue_zh": "这样的秘密……你的情绪会给我带来多少变数啊？",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW008_1.1",
+        "reason": "连续镜头快速推进关键台词与情绪转折，压缩信息传递时间。"
+      },
+      {
+        "rule_id": "BW008_3.3",
+        "reason": "台词与情绪爆发用特写+中近景，符合关键情绪表达需求。"
+      },
+      {
+        "rule_id": "BW008_4.4",
+        "reason": "正面平视镜头强化角色冷静但压抑的情绪状态。"
+      },
+      {
+        "rule_id": "BW008_5.5",
+        "reason": "关键台词用固定镜头，情绪过渡用缓推，避免晃动干扰观众注意力。"
+      }
+    ],
+    "shot_start": 11,
+    "shot_end": 12
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "莉娜手指在键盘上快速敲击，屏幕闪烁异常数据。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "屏幕突然黑屏，数据列乱码闪烁，系统警报声响起。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "数据损坏",
+        "dialogue_zh": "数据损坏",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景·实验室——闪回",
+        "visual": "温暖灯光下，索娅专注工作，伊莱亚斯站在她身旁。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅、伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·实验室——闪回",
+        "visual": "特写：两人无名指上的同款戒指，手部紧贴腹部。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅、伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·实验室——闪回",
+        "visual": "索娅手放在腹部，停顿凝视前方。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "我们的女儿该叫什么名字？",
+        "dialogue_zh": "我们的女儿该叫什么名字？",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·实验室——闪回",
+        "visual": "伊莱亚斯站起，跪下轻抚腹部，凑近倾听。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓慢推至手部",
+        "character": "伊莱亚斯",
+        "dialogue": "这孩子真活泼！以后一定结实又坚强！",
+        "dialogue_zh": "这孩子真活泼！以后一定结实又坚强！",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景·实验室——闪回",
+        "visual": "索娅微笑点头，轻声说出名字。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "那就叫莉娜吧。",
+        "dialogue_zh": "那就叫莉娜吧。",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "莉娜僵住，瞳孔放大，面部特写显恍然大悟。",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "画面故障，数据列乱码闪烁，文件中断。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "数据损坏",
+        "dialogue_zh": "数据损坏",
+        "shot_id": 21
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW008_1.1",
+        "reason": "关键信息获取与情绪转折在连续镜头中快速推进，如莉娜操作→系统故障→闪回切入，压缩时间传递紧迫感。"
+      },
+      {
+        "rule_id": "BW008_2.2",
+        "reason": "数据层用冷色调对应压抑，实验室用暖黄光对应回忆，强化情绪对比。"
+      },
+      {
+        "rule_id": "BW008_3.3",
+        "reason": "台词与情绪爆发用特写（如索娅问话、莉娜震惊），动作推进用中景（如伊莱亚斯动作），环境交代用远景（如实验室全景）。"
+      },
+      {
+        "rule_id": "BW008_4.4",
+        "reason": "情绪化镜头用仰拍（莉娜震惊）、平视（对话场景），避免主观视角干扰叙事。"
+      },
+      {
+        "rule_id": "BW008_5.5",
+        "reason": "重要台词与视觉冲击用固定镜头（如闪回中对话），情感过渡用缓慢推进（如伊莱亚斯靠近腹部）。"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 21
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "莉娜轻声说‘他是——’，镜头特写她颤抖的嘴唇与屏幕闪烁的蓝光。",
+        "shot_size": "特写",
+        "camera_angle": "略仰",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "他是——",
+        "dialogue_zh": "他是——",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "瑞安凝视她，镜头从特写拉至中景，两人对视，背景数据流暗蓝。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓拉",
+        "character": "瑞安",
+        "dialogue": "我们的父亲。",
+        "dialogue_zh": "我们的父亲。",
+        "shot_id": 23
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "莉娜震惊，镜头切至特写她僵直的面部与屏幕‘警告：已启动追踪’闪烁。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "他故意让我看这个。",
+        "dialogue_zh": "他故意让我看这个。",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "瑞安伸手抓住莉娜手臂，镜头中景跟随动作，背景数据层冷蓝光闪烁。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "瑞安",
+        "dialogue": "我们得找出口。",
+        "dialogue_zh": "我们得找出口。",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·数据层——夜晚",
+        "visual": "莉娜一动不动，镜头定格于她凝视屏幕的特写，数据列静止，冷蓝光映其脸。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW008_1.1",
+        "reason": "关键信息与情绪转折在连续镜头中快速推进，用特写+中景组合压缩时间。"
+      },
+      {
+        "rule_id": "BW008_2.2",
+        "reason": "数据层冷蓝色调强化压抑氛围，与角色震惊情绪同步。"
+      },
+      {
+        "rule_id": "BW008_3.3",
+        "reason": "莉娜震惊用特写，瑞安台词用中景，系统警告用特写，符合情绪与信息层级。"
+      },
+      {
+        "rule_id": "BW008_4.4",
+        "reason": "莉娜震惊镜头略仰，瑞安对话平视，强化情绪与角色关系。"
+      },
+      {
+        "rule_id": "BW008_5.5",
+        "reason": "关键台词与视觉冲击用固定镜头，情感过渡用跟拍与缓拉，避免干扰。"
+      }
+    ],
+    "shot_start": 22,
+    "shot_end": 26
+  }
+]

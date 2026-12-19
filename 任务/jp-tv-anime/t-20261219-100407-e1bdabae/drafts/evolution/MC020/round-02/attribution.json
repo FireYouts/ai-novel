@@ -1,0 +1,371 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "20-1 小镇医院 病房 某个下午 室内",
+        "visual": "窗台上向日葵静置，阳光斜照。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "20-1 小镇医院 病房 某个下午 室内",
+        "visual": "艾里斯靠床头，手捧书，凝视向日葵。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "20-1 小镇医院 病房 某个下午 室内",
+        "visual": "西奥走近监护仪，面带放松表情。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "Vital signs improving. Keep this up and you'll be okay.",
+        "dialogue_zh": "生命体征改善。坚持下去，你会没事的。",
+        "shot_id": 3
+      },
+      {
+        "scene": "20-1 小镇医院 病房 某个下午 室内",
+        "visual": "艾里斯靠回枕头，掩面，肩微颤。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "20-1 小镇医院 病房 某个下午 室内",
+        "visual": "西奥退门，关门声轻。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "20-1 小镇医院 病房 某个下午 室内",
+        "visual": "艾里斯掀书，抬头看天花板，眼红嘴角上扬。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC020_1.1",
+        "reason": "镜头连续呈现角色心理变化，节奏紧凑无冗余停顿。"
+      },
+      {
+        "rule_id": "MC020_2.2",
+        "reason": "向日葵作为环境元素强化情绪转折。"
+      },
+      {
+        "rule_id": "MC020_3.3",
+        "reason": "关键情绪节点用中景聚焦人物表情与肢体语言。"
+      },
+      {
+        "rule_id": "MC020_5.5",
+        "reason": "艾里斯微笑流泪时镜头固定，无运镜推进。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 6
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "脚步声由远及近，镜头推至病房门开启。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "露娜",
+        "dialogue": "Come in!",
+        "dialogue_zh": "进来！",
+        "shot_id": 7
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "凯厄斯立于门边，手持向日葵，镜头静止。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "阳光投下向日葵影子在地板摇曳，镜头微摇。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "艾里斯开口，镜头切至中景，聚焦面部。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "That wedding you were preparing... what was it like?",
+        "dialogue_zh": "你准备的婚礼……是什么样的？",
+        "shot_id": 10
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "凯厄斯入室，镜头推至床沿坐下，低首。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "凯厄斯",
+        "dialogue": "It was massive. We invited everyone. I kept it a secret because I wanted to surprise you.",
+        "dialogue_zh": "规模很大。我们邀请了所有人。我保密是因为想给你惊喜。",
+        "shot_id": 11
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "凯厄斯停顿，镜头静止，聚焦面部。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I am sorry about that.",
+        "dialogue_zh": "对不起。",
+        "shot_id": 12
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "艾里斯沉默一拍，镜头切至特写手部。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "凯厄斯抬头，镜头切至中景，双人对视。",
+        "shot_size": "中景",
+        "camera_angle": "正面互切",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I love you.",
+        "dialogue_zh": "我爱你。",
+        "shot_id": 14
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "艾里斯微笑，镜头切至特写面部。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "But you haven't even proposed to me yet.",
+        "dialogue_zh": "但你连求婚都没做。",
+        "shot_id": 15
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "凯厄斯跪下，镜头推至戒指盒与手部。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "推",
+        "character": "凯厄斯",
+        "dialogue": "I thought I already did that on our first night.",
+        "dialogue_zh": "我以为我们在第一次晚上已经做过了。",
+        "shot_id": 16
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "凯厄斯取出戒指盒，镜头切至特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "What about now?",
+        "dialogue_zh": "现在呢？",
+        "shot_id": 17
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "露娜贴门缝，镜头切至特写手部紧握项链。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "艾里斯眼眶红，镜头切至特写。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "20-2 小镇医院 病房 走廊 同一天 稍后 室内",
+        "visual": "露娜呼气，镜头切至特写手部收紧。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC020_1.1",
+        "reason": "镜头节奏紧凑推进角色心理变化，避免冗余停顿。"
+      },
+      {
+        "rule_id": "MC020_2.2",
+        "reason": "向日葵影子在阳光中摇曳强化情绪节点。"
+      },
+      {
+        "rule_id": "MC020_3.3",
+        "reason": "求婚关键动作采用特写聚焦手部与戒指盒。"
+      },
+      {
+        "rule_id": "MC020_4.4",
+        "reason": "凯厄斯与艾里斯对视采用正面互切镜头。"
+      },
+      {
+        "rule_id": "MC020_5.5",
+        "reason": "情绪转折配合推镜、摇镜推进，如艾里斯微笑流泪镜头推至俯拍。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 20
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "20-3 索恩庄园 花园 多年后 室外",
+        "visual": "艾里斯坐在花园椅子上，阳光洒落，神情从容。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "20-3 索恩庄园 花园 多年后 室外",
+        "visual": "露娜抱着向日葵跑来，撞翻书本，扑进艾里斯怀中。",
+        "shot_size": "中景→近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至近景",
+        "character": "露娜",
+        "dialogue": "Mama!",
+        "dialogue_zh": "妈妈！",
+        "shot_id": 22
+      },
+      {
+        "scene": "20-3 索恩庄园 花园 多年后 室外",
+        "visual": "艾里斯笑着轻拍露娜，表情放松。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "You little monster —",
+        "dialogue_zh": "你这个小恶魔——",
+        "shot_id": 23
+      },
+      {
+        "scene": "20-3 索恩庄园 花园 多年后 室外",
+        "visual": "凯厄斯从后方走近，手搭艾里斯肩，低头吻其头顶。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "20-3 索恩庄园 花园 多年后 室外",
+        "visual": "艾里斯止笑，转头凝视凯厄斯，眼神平静安定。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "20-3 索恩庄园 花园 多年后 室外",
+        "visual": "画面定格，字幕浮现：她的名字是露娜·索恩。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC020_1.1",
+        "reason": "镜头节奏紧凑推进角色情绪变化，无冗余停顿。"
+      },
+      {
+        "rule_id": "MC020_2.2",
+        "reason": "阳光与花坛环境强化情感节点。"
+      },
+      {
+        "rule_id": "MC020_3.3",
+        "reason": "露娜扑入怀中、艾里斯轻拍为近景，突出肢体互动。"
+      },
+      {
+        "rule_id": "MC020_4.4",
+        "reason": "凯厄斯吻头顶采用仰拍，强化情感释放。"
+      },
+      {
+        "rule_id": "MC020_5.5",
+        "reason": "推镜至近景配合情绪转折，增强视觉推进感。"
+      }
+    ],
+    "shot_start": 21,
+    "shot_end": 26
+  }
+]

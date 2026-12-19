@@ -1,0 +1,119 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯苏醒，发现自己被绑在石柱上，周围是银链捆缚的女狼人与狼尾。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "What do you want from me?",
+        "dialogue_zh": "你们要我做什么？",
+        "shot_id": 1
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "阿德里安抽打女狼人，尼克抚摸裸体女狼人，艾里斯挣扎。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "摇",
+        "character": "阿德里安、尼克、艾里斯",
+        "dialogue": "Relax, sweetheart. I'm not gonna hurt you. I'm just gonna make you high.",
+        "dialogue_zh": "放松点，亲爱的。我不会伤害你，只是让你兴奋一下。",
+        "shot_id": 2
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯环顾四周，女人们表情迷离。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至面部",
+        "character": "艾里斯",
+        "dialogue": "You're sick.",
+        "dialogue_zh": "你们疯了。",
+        "shot_id": 3
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "闪回：母亲抓住艾里斯肩膀，背景是狼父母伤感告别。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "母亲、艾里斯",
+        "dialogue": "Iris, listen to me. Keep your pure-blood Omega bloodline a secret. Never use your powers.",
+        "dialogue_zh": "艾瑞丝，听我说。保守你纯血Omega血脉的秘密，永远别用你的力量。",
+        "shot_id": 4
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "阿德里安注意艾里斯手背发光，尼克逼近。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "推近至手部",
+        "character": "阿德里安、尼克",
+        "dialogue": "Thinking about putting up a fight? Don't. Those silver chains block your little Omega tricks.",
+        "dialogue_zh": "想反抗？别。银链会阻止你那些小把戏。",
+        "shot_id": 5
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "艾里斯后退，阿德里安撕衣，镜头聚焦内衣。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "手持摇晃",
+        "character": "艾里斯、阿德里安",
+        "dialogue": "Help! Somebody help!",
+        "dialogue_zh": "救命！有人救救我！",
+        "shot_id": 6
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "阿德里安掐艾里斯脸，压身，艾里斯崩溃哭泣。",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "推至面部",
+        "character": "阿德里安、艾里斯",
+        "dialogue": "Keep crying. It only turns me on more.",
+        "dialogue_zh": "继续哭吧，只会让我更兴奋。",
+        "shot_id": 7
+      },
+      {
+        "scene": "22-1 狼人的树林法阵 夜晚 室外",
+        "visual": "狂风骤起，凯厄斯从天而降，火把熄灭。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "凯厄斯",
+        "dialogue": "It's been a while, brother. Your taste is still trash.",
+        "dialogue_zh": "好久不见，兄弟。你的品味还是垃圾。",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC022_1.1",
+        "reason": "艾里斯从苏醒到环顾插入静止+微摇镜头，强化心理铺垫。"
+      },
+      {
+        "rule_id": "MC022_2.2",
+        "reason": "闪回镜头快速切换狼父母与人类父母，保持吊坠与火光对比。"
+      },
+      {
+        "rule_id": "MC022_3.3",
+        "reason": "艾里斯挣扎、被撕衣、被掐脸均用中景或特写强化反应。"
+      },
+      {
+        "rule_id": "MC022_4.4",
+        "reason": "阿德里安施压用仰拍，艾里斯被压用俯拍，强化权力不对等。"
+      },
+      {
+        "rule_id": "MC022_5.5",
+        "reason": "艾里斯喊‘Help!’后镜头推近+手持摇晃，配合绝望感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  }
+]

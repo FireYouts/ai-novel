@@ -1,0 +1,473 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "医院 检查科 白天 室内",
+        "visual": "医生手持报告，Caius瞳孔地震，手在颤抖。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Caius",
+        "dialogue": "Why? She was perfectly fine! Why would her heart fail?!",
+        "dialogue_zh": "为什么？！她原本好好的！为什么心脏会衰竭？！",
+        "shot_id": 1
+      },
+      {
+        "scene": "医院 检查科 白天 室内",
+        "visual": "医生陈述病情，Caius震惊反应。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "医生",
+        "dialogue": "We can't pinpoint an exact cause... she doesn't have much time left.",
+        "dialogue_zh": "目前的检查查不出具体原因，但从她现在的体征来看……她恐怕时日无多了。",
+        "shot_id": 2
+      },
+      {
+        "scene": "医院 走廊 白天 室内",
+        "visual": "Caius在走廊打电话，Iris未接，他站着打手机。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "Caius",
+        "dialogue": "[无对白]",
+        "dialogue_zh": "[无对白]",
+        "shot_id": 3
+      },
+      {
+        "scene": "医院 走廊 白天 室内",
+        "visual": "Caius上车，Dante开车，飞驰离开。",
+        "shot_size": "中景→近景",
+        "camera_angle": "过肩",
+        "camera_movement": "推至手部",
+        "character": "Caius",
+        "dialogue": "[无对白]",
+        "dialogue_zh": "[无对白]",
+        "shot_id": 4
+      },
+      {
+        "scene": "街道 白天 室内",
+        "visual": "Caius在雨中行走，Iris电话打来，红灯前。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持",
+        "character": "Caius",
+        "dialogue": "Iris, why aren't you answering? Where are you?",
+        "dialogue_zh": "Iris，你为什么不接电话？你在哪？",
+        "shot_id": 5
+      },
+      {
+        "scene": "街道 白天 室内",
+        "visual": "Caius急切说话，雨水流下，周围人看过来。",
+        "shot_size": "近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "Caius",
+        "dialogue": "I know. But listen to me... I will cure you...",
+        "dialogue_zh": "我知道。但是你听我说，我会动用索恩家族一切资源，我会找世界上最好的医生，我一定会治好你……",
+        "shot_id": 6
+      },
+      {
+        "scene": "街道 白天 室内",
+        "visual": "Iris打断Caius，电话断线，Caius浑身湿透。",
+        "shot_size": "中景",
+        "camera_angle": "微侧",
+        "camera_movement": "摇镜",
+        "character": "Iris",
+        "dialogue": "[无对白]",
+        "dialogue_zh": "[无对白]",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC009_1.1",
+        "reason": "连续动作组（打电话→上车→雨中行走）插入静止帧+切分，强化心理断层。"
+      },
+      {
+        "rule_id": "MC009_3.3",
+        "reason": "情绪转折处用中景（对话）+特写（Caius表情）交替呈现角色与环境关系。"
+      },
+      {
+        "rule_id": "MC009_4.4",
+        "reason": "Caius情绪从震惊到急切用仰拍强化脆弱，微侧镜头表现警觉对抗。"
+      },
+      {
+        "rule_id": "MC009_5.5",
+        "reason": "推镜聚焦Caius台词、手持表现雨中真实感、摇镜强化心理波动。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 7
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "医学院 洗手间 白天 室内",
+        "visual": "艾里斯坐在合上的马桶盖上，双腿并拢，手里拿着一根验孕棒。她一动不动地盯着它。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "**△**",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "医学院 洗手间 白天 室内",
+        "visual": "两道杠。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "**△**",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "医学院 洗手间 白天 室内",
+        "visual": "Iris低声自语，眼眶红了，嘴角缓慢上扬。",
+        "shot_size": "中近景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "Iris \\(V.O.\\): So, this is why I\\&\\#39;ve been so weak these past few weeks\\.",
+        "dialogue_zh": "所以，这就是我最近几周虚弱的原因。",
+        "shot_id": 10
+      },
+      {
+        "scene": "医学院 洗手间 白天 室内",
+        "visual": "Iris将手放在小腹上，表情温柔喜悦。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "Iris \\(softly, mouth curving\\): This is mine and Caius\\&\\#39;s baby\\.\\.\\.",
+        "dialogue_zh": "这是我和Caius的孩子。",
+        "shot_id": 11
+      },
+      {
+        "scene": "医学院 洗手间 白天 室内",
+        "visual": "Iris坐了很久，然后站起身，深吸一口气，推开洗手间门。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部→拉出",
+        "character": "Iris",
+        "dialogue": "**△**",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "医学院 校园小道 白天 连续 室外",
+        "visual": "Iris推门走出洗手间，走向校园小道。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "Iris",
+        "dialogue": "**△**",
+        "dialogue_zh": "",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC009_1.1",
+        "reason": "镜头组内动作堆叠（盯验孕棒→手放小腹→起身）插入静止帧+切分，强化情绪断层。"
+      },
+      {
+        "rule_id": "MC009_2.2",
+        "reason": "环境光（荧光灯）+验孕棒特写+眼眶红+触碰小腹，配合V.O.强化心理接受。"
+      },
+      {
+        "rule_id": "MC009_3.3",
+        "reason": "中景表现人物静坐→特写表现心理变化（眼眶、嘴角），避免单一景别。"
+      },
+      {
+        "rule_id": "MC009_4.4",
+        "reason": "微俯+正面角度配合情绪从震惊到喜悦，强化心理状态转变。"
+      },
+      {
+        "rule_id": "MC009_5.5",
+        "reason": "推镜聚焦验孕棒→拉出表现起身→跟拍表现移动，强化动态递进。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 13
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "医学院 校园小道 白天",
+        "visual": "艾里斯走出大楼，抬头快步走着",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "医学院 校园小道 白天",
+        "visual": "迎面撞上阿德里安和薇薇安",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Vivienne & Adrian",
+        "dialogue": "Vivienne \\(clear and cold\\): I hear you\\&\\#39;ve been unwell lately?",
+        "dialogue_zh": "薇薇安 \\(清晰而冷淡\\): 你最近不太舒服？",
+        "shot_id": 15
+      },
+      {
+        "scene": "医学院 校园小道 白天",
+        "visual": "薇薇安上前，嘴角上扬，语气如宣读判决",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Vivienne",
+        "dialogue": "Vivienne \\(cont\\.\\): **\\&\\#34;Sleeping more and more? I suppose he\\&\\#39;s not told you\\. Caius\\&\\#39;s curse requires a pure\\-blood Omega to absorb it\\. Once he\\&\\#39;s completely cured, you die\\. And he\\&\\#39;s known it all along.\\&\\#34;**",
+        "dialogue_zh": "薇薇安 \\(续\\): **\\&\\#34;越来越嗜睡了？我猜他肯定没告诉你——凯厄斯的诅咒需要一只纯血Omega来吸收。一旦他彻底痊愈，你就会死。而他一直都知道。\\&\\#34;**",
+        "shot_id": 16
+      },
+      {
+        "scene": "医学院 校园小道 白天",
+        "visual": "艾里斯脸色惨白，沉默站立",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "Iris: **\\&\\#34;What\\.\\.\\. what are you talking about?\\&\\#34;**",
+        "dialogue_zh": "艾里斯: **\\&\\#34;什么……你在说什么？\\&\\#34;**",
+        "shot_id": 17
+      },
+      {
+        "scene": "医学院 校园小道 白天",
+        "visual": "薇薇安继续说话，语气坚定",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Vivienne",
+        "dialogue": "Vivienne: **\\&\\#34;Trust me, I\\&\\#39;m an Omega too\\. Why do you think your parents hid you in the human world? They didn\\&\\#39;t want you to end up as a sacrifice for a ruthless Alpha\\!\\&\\#34;**",
+        "dialogue_zh": "薇薇安: **\\&\\#34;相信我，我也是Omega。你以为你父母为什么把你藏在人类世界？他们不想让你沦为残暴Alpha的献祭品！\\&\\#34;**",
+        "shot_id": 18
+      },
+      {
+        "scene": "医学院 校园小道 白天",
+        "visual": "阿德里安接话，语气冷酷",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Adrian",
+        "dialogue": "Adrian: **\\&\\#34;Why do you think Caius was in such a rush to fuck you? He needed your life force to cure himself\\. You\\&\\#39;ve served your purpose, little girl\\. You\\&\\#39;re useless to him now.\\&\\#34;**",
+        "dialogue_zh": "阿德里安: **\\&\\#34;你以为凯厄斯为什么急着跟你上床？他需要你的生命力来治愈他自己。你已经完成使命了，小丫头。你对他没用了。\\&\\#34;**",
+        "shot_id": 19
+      },
+      {
+        "scene": "医学院 校园小道 白天",
+        "visual": "艾里斯转身，步伐平稳，背对镜头",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "校园附近的巷子 白天",
+        "visual": "艾里斯走向巷子，镜头跟随",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "跟拍",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC009_1.1",
+        "reason": "对话冲突后插入静止帧（艾里斯转身）强化情绪断层"
+      },
+      {
+        "rule_id": "MC009_3.3",
+        "reason": "中景呈现角色互动，特写未使用但通过中景+动作表现心理变化"
+      },
+      {
+        "rule_id": "MC009_4.4",
+        "reason": "艾里斯转身背对镜头为背面角度，强化沉默与决绝"
+      },
+      {
+        "rule_id": "MC009_5.5",
+        "reason": "跟拍运镜表现艾里斯离开的动态延续性"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 21
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "巷子里空无一人",
+        "visual": "空巷，静止镜头，强调孤独与压抑",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "艾里斯拐进巷子，停下脚步，靠在墙上，捂住嘴",
+        "visual": "Iris从巷口进入，靠墙，手捂嘴，镜头推进至中景",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "她咳出了一口血",
+        "visual": "特写掌心血迹，镜头微俯，强调生理冲击",
+        "shot_size": "特写",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "她低头看着掌心的血迹。漫长的沉默。手臂上的黑色裂纹逐渐生长。",
+        "visual": "中景，Iris低头，手臂特写裂纹缓慢扩展，镜头静止",
+        "shot_size": "中景→特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "然后眼泪涌了出来——无声地、不断地流淌，仿佛一堵她支撑了很久的墙悄然倒塌了。",
+        "visual": "特写泪流，镜头微仰，强调情绪崩溃",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      },
+      {
+        "scene": "她抬起头。用手背抹去眼泪。将手掌贴在小腹上。停顿了很久——",
+        "visual": "中景，抬头动作+手贴小腹，镜头缓慢拉远至中景",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓拉",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      },
+      {
+        "scene": "她的神情变了。不是崩溃。而是某种更深邃、更平静、更笃定的东西。",
+        "visual": "中景，面部特写切换，眼神坚定，镜头微侧",
+        "shot_size": "中景→特写",
+        "camera_angle": "微侧",
+        "camera_movement": "切分",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "Iris \\(barely above a whisper, but unshakeable\\): No matter what — I will save myself. And I will save my own child.",
+        "visual": "近景，Iris直视镜头，背景虚化，强调内心独白",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "No matter what — I will save myself. And I will save my own child.",
+        "dialogue_zh": "无论发生什么——我会救自己，也会救我的孩子。",
+        "shot_id": 29
+      },
+      {
+        "scene": "Iris拿出了手机，上面是无数个Caius的未接来电。",
+        "visual": "特写手机屏幕，未接来电图标密集，镜头轻微推近",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "Iris",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "Iris: \\&\\#34;You knew I was dying, is it?\\&\\#34;",
+        "visual": "中景，Iris手持手机，眼神锐利，镜头微仰",
+        "shot_size": "中景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "You knew I was dying, is it?",
+        "dialogue_zh": "你知道我要死了，是吗？",
+        "shot_id": 31
+      },
+      {
+        "scene": "Iris: \\&\\#34;Don\\&\\#92;t. You don\\&\\#92;t have to do anything for me anymore.\\&\\#34;",
+        "visual": "特写Iris面部，眼神冷峻，镜头微侧",
+        "shot_size": "特写",
+        "camera_angle": "微侧",
+        "camera_movement": "固定",
+        "character": "Iris",
+        "dialogue": "Don't. You don't have to do anything for me anymore.",
+        "dialogue_zh": "别说了。你不必再为我做任何事了。",
+        "shot_id": 32
+      },
+      {
+        "scene": "Iris: \\&\\#34;We\\&\\#92;re never going to see each other again.\\&\\#34;",
+        "visual": "中景，Iris转身背对镜头，镜头缓慢拉远",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "缓拉",
+        "character": "Iris",
+        "dialogue": "We're never going to see each other again.",
+        "dialogue_zh": "我们这辈子都不会再见了。",
+        "shot_id": 33
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC009_1.1",
+        "reason": "连续动作组（咳血→低头→泪流→抬头）插入静止帧与切分，强化情绪断层。"
+      },
+      {
+        "rule_id": "MC009_2.2",
+        "reason": "血迹特写+裂纹环境+泪流镜头配合独白，强化心理冲击。"
+      },
+      {
+        "rule_id": "MC009_3.3",
+        "reason": "中景表现动作→特写表现心理变化，交替呈现角色与环境关系。"
+      },
+      {
+        "rule_id": "MC009_4.4",
+        "reason": "仰拍表现崩溃→微侧表现坚定→背面表现决绝，强化情绪转变。"
+      },
+      {
+        "rule_id": "MC009_5.5",
+        "reason": "推镜聚焦独白→缓拉表现空间与决心→手持表现真实感，强化动态变化。"
+      }
+    ],
+    "shot_start": 22,
+    "shot_end": 33
+  }
+]

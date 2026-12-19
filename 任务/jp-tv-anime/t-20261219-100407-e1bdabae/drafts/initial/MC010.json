@@ -1,0 +1,135 @@
+{
+  "mapping": [
+    {
+      "group_id": 1,
+      "script_summary": "婚礼现场拆除与角色情绪对比开场，伴随阴天与失落表情。",
+      "shot_start": 1,
+      "shot_end": 3,
+      "evidence": "分镜1-3连续呈现空间拆除与人物情绪变化，无跳跃，节奏紧凑。"
+    },
+    {
+      "group_id": 2,
+      "script_summary": "车站/机场场景聚焦信息传递与角色行动，构图封闭与分散交替。",
+      "shot_start": 4,
+      "shot_end": 5,
+      "evidence": "分镜4-5用封闭构图与分散构图对比，强化角色行动与环境张力。"
+    },
+    {
+      "group_id": 3,
+      "script_summary": "卧室场景聚焦人物内心独白与道具象征，镜头缓慢推进与摇移。",
+      "shot_start": 6,
+      "shot_end": 8,
+      "evidence": "分镜6-8以戒指与照片为视觉锚点，镜头拉出摇移强化心理状态。"
+    },
+    {
+      "group_id": 4,
+      "script_summary": "大巴车场景以阴天与身体语言表现情绪，镜头手持与摇移增强不安感。",
+      "shot_start": 9,
+      "shot_end": 10,
+      "evidence": "分镜9-10用阴天+手持+摇移，配合眼眶红与手放肚子，强化情绪。"
+    },
+    {
+      "group_id": 5,
+      "script_summary": "客厅庆祝场景通过构图与动作表现角色关系，镜头摇移与关系构图强化情绪。",
+      "shot_start": 11,
+      "shot_end": 12,
+      "evidence": "分镜11-12用双人构图+摇移+关系镜头，表现庆祝与反差。"
+    },
+    {
+      "group_id": 6,
+      "script_summary": "书房对话场景以角色情绪递进与镜头运动强化心理张力。",
+      "shot_start": 13,
+      "shot_end": 29,
+      "evidence": "分镜13-29镜头从静止到移动，配合台词递进与角色动作，强化心理变化。"
+    },
+    {
+      "group_id": 7,
+      "script_summary": "小镇花园场景以儿童行为与视觉细节推进叙事，镜头跟随与特写强化隐喻。",
+      "shot_start": 30,
+      "shot_end": 42,
+      "evidence": "分镜30-42镜头从固定到跟拍，特写项链与图腾半件，强化隐喻。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "MC010_1.1",
+      "dimension": 1,
+      "dimension_name": "分镜节奏",
+      "condition": "连续三镜呈现空间变化与情绪同步推进",
+      "practice": "镜头连续推进，无跳跃，节奏紧凑",
+      "example": "婚礼现场拆除与角色失落表情同步呈现"
+    },
+    {
+      "id": "MC010_2.2",
+      "dimension": 2,
+      "dimension_name": "画面描述",
+      "condition": "封闭构图与分散构图交替使用",
+      "practice": "用构图对比强化角色行动与环境张力",
+      "example": "车站场景用封闭构图与分散构图对比"
+    },
+    {
+      "id": "MC010_3.3",
+      "dimension": 3,
+      "dimension_name": "景别",
+      "condition": "以道具为视觉锚点，景别从广角到特写递进",
+      "practice": "镜头从环境推进至人物细节强化心理状态",
+      "example": "卧室场景从广角到戒指特写"
+    },
+    {
+      "id": "MC010_4.4",
+      "dimension": 4,
+      "dimension_name": "拍摄角度",
+      "condition": "仰拍与俯拍交替强化角色情绪",
+      "practice": "用角度变化配合台词情绪递进",
+      "example": "Caius仰拍表达疯狂，Dante俯拍表达凝重"
+    },
+    {
+      "id": "MC010_5.5",
+      "dimension": 5,
+      "dimension_name": "运镜",
+      "condition": "手持+摇移+推移强化情绪波动",
+      "practice": "运镜与台词同步，增强心理张力",
+      "example": "大巴车场景手持+摇移配合眼眶红"
+    },
+    {
+      "id": "MC010_1.6",
+      "dimension": 1,
+      "dimension_name": "分镜节奏",
+      "condition": "对话场景镜头连续推进与摇移",
+      "practice": "镜头跟随台词情绪变化，强化心理递进",
+      "example": "书房对话从静止到移动，配合台词递进"
+    },
+    {
+      "id": "MC010_2.7",
+      "dimension": 2,
+      "dimension_name": "画面描述",
+      "condition": "儿童行为与视觉细节推进叙事",
+      "practice": "镜头从固定到跟拍，强化隐喻",
+      "example": "小镇花园镜头从固定到跟拍，特写项链"
+    },
+    {
+      "id": "MC010_3.8",
+      "dimension": 3,
+      "dimension_name": "景别",
+      "condition": "从广角到特写递进强化心理状态",
+      "practice": "镜头从环境推进至人物细节",
+      "example": "花园场景从广角到特写项链"
+    },
+    {
+      "id": "MC010_4.9",
+      "dimension": 4,
+      "dimension_name": "拍摄角度",
+      "condition": "仰拍与俯拍交替强化角色情绪",
+      "practice": "用角度变化配合台词情绪递进",
+      "example": "Caius仰拍表达疯狂，Dante俯拍表达凝重"
+    },
+    {
+      "id": "MC010_5.10",
+      "dimension": 5,
+      "dimension_name": "运镜",
+      "condition": "手持+摇移+推移强化情绪波动",
+      "practice": "运镜与台词同步，增强心理张力",
+      "example": "大巴车场景手持+摇移配合眼眶红"
+    }
+  ]
+}

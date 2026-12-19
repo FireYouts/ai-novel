@@ -1,0 +1,475 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "露娜离开，房间只剩艾里斯和西奥。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "西奥拉椅子至床边，表情严肃。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "手持微推",
+        "character": "西奥",
+        "dialogue": "Iris. I need to talk to you straight.",
+        "dialogue_zh": "艾里斯，我得直接和你谈谈。",
+        "shot_id": 2
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "艾里斯靠枕，静默凝视西奥。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "西奥继续说话，语气加重。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "手持微推",
+        "character": "西奥",
+        "dialogue": "You're getting worse, Iris. I've done everything I can do here — this is out of my hands now. You need a real hospital.",
+        "dialogue_zh": "艾里斯，你情况越来越糟了。我在这里已经尽了全力——现在已超出了我的掌控。你需要去真正的医院。",
+        "shot_id": 4
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "艾里斯平静回应，眼神坚定。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "I'm not going.",
+        "dialogue_zh": "我不去。",
+        "shot_id": 5
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "西奥情绪激动，试图压制。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "手持微推",
+        "character": "西奥",
+        "dialogue": "Iris —",
+        "dialogue_zh": "艾里斯——",
+        "shot_id": 6
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "艾里斯打断，语气冷淡。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "I'm not going.",
+        "dialogue_zh": "我不去。",
+        "shot_id": 7
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "西奥深吸气，语调轻却压迫。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "手持缓推至手部",
+        "character": "西奥",
+        "dialogue": "If you don't go to a hospital, you will die. Can you live with leaving Luna an orphan?",
+        "dialogue_zh": "如果你不去医院，你会死。你能否接受让露娜变成孤儿？",
+        "shot_id": 8
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "艾里斯闭眼，面部被重物压住。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "12-1 小镇 卧室 下午 室内",
+        "visual": "沉默，镜头拉远至中景。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓拉",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "闪回：同一房间，床与灯位置不变。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC012_1.1",
+        "reason": "西奥台词递进时镜头从MS推至MCU，配合手持运镜强化心理压迫。"
+      },
+      {
+        "rule_id": "MC012_1.2",
+        "reason": "闪回镜头保持房间构图，仅调整景别与运镜区分时间维度。"
+      },
+      {
+        "rule_id": "MC012_2.4",
+        "reason": "闪回场景保留现实空间结构，仅通过景别与运镜区分时间。"
+      },
+      {
+        "rule_id": "MC012_2.5",
+        "reason": "现实与闪回在空间结构上一致，仅通过景别与运镜区分时间。"
+      },
+      {
+        "rule_id": "MC012_3.7",
+        "reason": "闪回镜头保持房间构图，仅调整景别与运镜区分时间维度。"
+      },
+      {
+        "rule_id": "MC012_3.8",
+        "reason": "现实与闪回在空间结构上一致，仅通过景别与运镜区分时间。"
+      },
+      {
+        "rule_id": "MC012_4.10",
+        "reason": "闪回镜头保持房间构图，仅调整景别与运镜区分时间维度。"
+      },
+      {
+        "rule_id": "MC012_4.11",
+        "reason": "现实与闪回在空间结构上一致，仅通过景别与运镜区分时间。"
+      },
+      {
+        "rule_id": "MC012_5.13",
+        "reason": "闪回镜头保持房间构图，仅调整景别与运镜区分时间维度。"
+      },
+      {
+        "rule_id": "MC012_5.14",
+        "reason": "现实与闪回在空间结构上一致，仅通过景别与运镜区分时间。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 11
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "字幕：六年前",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "艾里斯躺在床上，肚子隆起，脸色苍白，嘴角有血迹，手捂嘴",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "西奥站在床边，眉头紧锁",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "You need to go to a hospital — the way you are right now —",
+        "dialogue_zh": "你必须去医院——你现在这样",
+        "shot_id": 14
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "艾里斯虚弱但坚定摇头",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "手持微推",
+        "character": "艾里斯",
+        "dialogue": "I can't. I can't be found.",
+        "dialogue_zh": "我不能。我不能被找到。",
+        "shot_id": 15
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "西奥低头说话，语气低沉",
+        "shot_size": "中近景",
+        "camera_angle": "过肩",
+        "camera_movement": "缓推至面部",
+        "character": "西奥",
+        "dialogue": "No one is going to find you —",
+        "dialogue_zh": "没人会找到你——",
+        "shot_id": 16
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "艾里斯沉默，然后点头",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "This is my principle. I cannot go to a hospital.",
+        "dialogue_zh": "这是我的原则。我不能去医院。",
+        "shot_id": 17
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "西奥凝视艾里斯，无言",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "艾里斯心率骤降，西奥手颤，婴儿在腹中动弹",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍→平视",
+        "camera_movement": "缓推至腹部",
+        "character": "艾里斯、西奥、婴儿",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "12-2 小镇 六年前 深夜 室内",
+        "visual": "婴儿轻柔动弹，艾里斯心率稳定，眼泪无声滑落",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "I can feel it... my baby is protecting me.",
+        "dialogue_zh": "我能感觉到……我的宝宝在保护我。",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC012_1.1",
+        "reason": "对话镜头交替使用MS与MCU，配合手持移/推，强化心理压迫。"
+      },
+      {
+        "rule_id": "MC012_2.4",
+        "reason": "闪回场景保留现实空间结构，仅通过景别与运镜区分时间维度。"
+      },
+      {
+        "rule_id": "MC012_3.7",
+        "reason": "闪回场景保留现实空间结构，仅通过景别与运镜区分时间维度。"
+      },
+      {
+        "rule_id": "MC012_4.10",
+        "reason": "闪回场景保留现实空间结构，仅通过景别与运镜区分时间维度。"
+      },
+      {
+        "rule_id": "MC012_5.13",
+        "reason": "闪回场景保留现实空间结构，仅通过景别与运镜区分时间维度。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 20
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "12-3 小镇 卧室 下午 现在 室内",
+        "visual": "艾里斯睁开眼，看着天花板，久久没有说话。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris (V.O.): I've been hiding for six years. Maybe Caius has long forgotten I exist. And besides — he already got what he needed from me. As long as he's alive, he probably won't come after me.",
+        "dialogue_zh": "艾里斯（内心独白）：我躲了六年。也许凯厄斯早已忘了我的存在。况且——他已从我这里得到了他想要的东西。只要他还活着，大概就不会再追杀我了。",
+        "shot_id": 21
+      },
+      {
+        "scene": "12-3 小镇 卧室 下午 现在 室内",
+        "visual": "艾里斯抬头看向西奥。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris (eyes red, voice rough — but steady): You're right.",
+        "dialogue_zh": "艾里斯（双眼泛红，声音沙哑但稳定）：你说得对。",
+        "shot_id": 22
+      },
+      {
+        "scene": "12-3 小镇 卧室 下午 现在 室内",
+        "visual": "西奥眨了眨眼。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "12-3 小镇 卧室 下午 现在 室内",
+        "visual": "艾里斯深吸一口气，一字一句地说。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "手持微推",
+        "character": "艾里斯",
+        "dialogue": "Iris (cont.): I'm a mother. I need to live — for Luna.",
+        "dialogue_zh": "艾里斯（继续，一字一句）：我是母亲。我需要活下去——为了露娜。",
+        "shot_id": 24
+      },
+      {
+        "scene": "12-3 小镇 卧室 下午 现在 室内",
+        "visual": "艾里斯深吸一口气，继续说。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris (cont.): I'll go to the hospital.",
+        "dialogue_zh": "艾里斯（继续）：我会去医院。",
+        "shot_id": 25
+      },
+      {
+        "scene": "12-3 小镇 卧室 下午 现在 室内",
+        "visual": "西奥盯着她看了一秒，然后慢慢点头，眼眶微红，转身拿起手机假装查号码。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "西奥",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC012_1.1",
+        "reason": "情绪递进对话镜头节奏同步推进，从静态全景到动态近景手持推，强化心理压迫。"
+      },
+      {
+        "rule_id": "MC012_3.7",
+        "reason": "闪回场景未出现，但现实镜头通过景别与运镜变化体现情绪递进，符合规则适用条件。"
+      },
+      {
+        "rule_id": "MC012_4.10",
+        "reason": "现实镜头中无闪回，但空间结构保持一致，仅通过景别与运镜区分时间维度，符合规则适用条件。"
+      },
+      {
+        "rule_id": "MC012_5.13",
+        "reason": "现实镜头中无闪回，但镜头运镜变化配合情绪推进，符合规则适用条件。"
+      }
+    ],
+    "shot_start": 21,
+    "shot_end": 26
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "医院大厅",
+        "visual": "凯厄斯的人在药房窗口就位。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯势力人员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      },
+      {
+        "scene": "小镇入口",
+        "visual": "凯厄斯的人在入口处站岗。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯势力人员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "街角咖啡馆",
+        "visual": "凯厄斯的人在咖啡馆内观察。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯势力人员",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 29
+      },
+      {
+        "scene": "但丁站在街上",
+        "visual": "但丁手持对讲机，声音低沉清晰。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "The entire town. Not a single corner gets missed.",
+        "dialogue_zh": "整个小镇，没有一个角落被遗漏。",
+        "shot_id": 30
+      },
+      {
+        "scene": "对讲机特写",
+        "visual": "对讲机发出噼啪声，信号强烈。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "对讲机",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 31
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC012_1.3",
+        "reason": "快切镜头统一使用摇移+手持，镜头从WS拉出至MCU，配合Dante台词强化控制感。"
+      },
+      {
+        "rule_id": "MC012_2.6",
+        "reason": "多地点快切镜头需统一运镜节奏，配合对讲机台词强化监控压迫感。"
+      },
+      {
+        "rule_id": "MC012_3.9",
+        "reason": "多地点快切镜头需统一运镜节奏，配合对讲机台词强化监控压迫感。"
+      },
+      {
+        "rule_id": "MC012_4.12",
+        "reason": "多地点快切镜头需统一运镜节奏，配合对讲机台词强化监控压迫感。"
+      },
+      {
+        "rule_id": "MC012_5.15",
+        "reason": "多地点快切镜头需统一运镜节奏，配合对讲机台词强化监控压迫感。"
+      }
+    ],
+    "shot_start": 27,
+    "shot_end": 31
+  }
+]

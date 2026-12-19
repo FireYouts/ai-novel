@@ -1,0 +1,503 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "艾里斯将凯厄斯推开。他站在那儿，胸口剧烈起伏——",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "凯厄斯猛地捂住胸口，单膝跪地。Alpha之怒发作。深金色的纹路在他身上燃起。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "艾里斯愣了一秒，随后猛冲上前：",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "艾里斯将手按在凯厄斯胸口。银色能量流入体内。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "凯厄斯呼吸平稳，纹路消退。艾里斯盯着自己的手。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "艾里斯低声自语：‘So... it's me. I'm the one who makes you better.’",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris \\(quietly, to herself\\)",
+        "dialogue_zh": "艾里斯 \\(低声自语\\)",
+        "shot_id": 6
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "凯厄斯站起，凝视艾里斯。沉默。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "凯厄斯开口：‘I heard everything you said just now. I’ll keep you away from the werewolf clan world.’",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Caius \\(low, deliberate\\)",
+        "dialogue_zh": "凯厄斯 \\(低沉、刻意\\)",
+        "shot_id": 8
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "艾里斯注视他，犹豫一瞬。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "5-1 索恩庄园 艾里斯的卧室 深夜 室内",
+        "visual": "艾里斯轻声：‘Okay. I believe you.’",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Iris \\(quietly\\)",
+        "dialogue_zh": "艾里斯 \\(轻声\\)",
+        "shot_id": 10
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC005_1.1",
+        "reason": "分镜2（跪地静止）与分镜3（冲上前）动作停顿与切分配合，强化情绪张力。"
+      },
+      {
+        "rule_id": "MC005_2.2",
+        "reason": "深金色纹路与银色能量流动通过视觉元素强化角色状态变化。"
+      },
+      {
+        "rule_id": "MC005_3.3",
+        "reason": "艾里斯顿悟与承诺时刻使用特写与中景聚焦面部与肢体语言。"
+      },
+      {
+        "rule_id": "MC005_4.4",
+        "reason": "凯厄斯跪地时镜头平视，站起后转为正面，配合情绪与权力关系变化。"
+      },
+      {
+        "rule_id": "MC005_5.5",
+        "reason": "推镜至手部强化能量注入，摇镜配合能量流动（虽未显式写，但视觉动效隐含）。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 10
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "艾里斯坐在沙发角落，打量空旷房间。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "凯厄斯单膝跪地，靠书桌支撑，金色纹路蔓延。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "艾里斯跑过去跪地，手按凯厄斯胸口。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "银色能量从艾里斯掌心流出，凯厄斯呼吸平复。",
+        "shot_size": "特写",
+        "camera_angle": "特写",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "I\\.\\.\\. I can actually make it better for you?",
+        "dialogue_zh": "我……真的能帮你好转吗？",
+        "shot_id": 14
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "凯厄斯抬手扣艾里斯后颈，吻她。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "艾里斯僵住一秒，随后迎吻。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "凯厄斯停下，被她回应惊到。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "艾里斯握他手，开口说话。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "If being near me helps you — I\\&\\#39;m willing to stay near you and help you heal. In return, please let me finish my studies. Don\\&\\#39;t take me away from the life I have. I won\\&\\#39;t live as a breeding tool.",
+        "dialogue_zh": "如果你靠近我就能好些——我愿意陪你疗愈。但请让我完成学业，别把我从我生活里带走。我不想当生育工具。",
+        "shot_id": 18
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "凯厄斯凝视她，眼神复杂。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "艾里斯微笑，手滑过凯厄斯手背。",
+        "shot_size": "特写",
+        "camera_angle": "特写",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "凯厄斯抽离手，起身走向门口。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "艾里斯看着门，嘴角上扬。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "He seems\\.\\.\\. better than I thought.",
+        "dialogue_zh": "他……比我想象的要好些。",
+        "shot_id": 22
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "凯厄斯靠墙，转身离开。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "闪回：艾里斯微笑，说‘Then I believe you too’。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Then I believe you too.",
+        "dialogue_zh": "那我也相信你。",
+        "shot_id": 24
+      },
+      {
+        "scene": "5-2 索恩庄园 书房 深夜 室内",
+        "visual": "凯厄斯表情挣扎，转身消失。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "5-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "凯厄斯靠墙，背影消失。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC005_1.1",
+        "reason": "关键情绪转折如吻与回应时插入动作停顿，配合镜头节奏强化张力。"
+      },
+      {
+        "rule_id": "MC005_2.2",
+        "reason": "书房空旷空间与灯光暗示心理隔阂，走廊阴影强化孤独感。"
+      },
+      {
+        "rule_id": "MC005_3.3",
+        "reason": "情绪转折点如吻、承诺对话使用中景与特写聚焦面部与肢体语言。"
+      },
+      {
+        "rule_id": "MC005_4.4",
+        "reason": "凯厄斯从仰拍（压迫）转为侧面/正面（无力感），配合情绪变化。"
+      },
+      {
+        "rule_id": "MC005_5.5",
+        "reason": "推镜至手部强化情感聚焦，摇镜配合能量流动（VFX）强化节奏。"
+      }
+    ],
+    "shot_start": 11,
+    "shot_end": 26
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "5-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "艾里斯坐在花园桌旁，单手托腮，浅笑。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      },
+      {
+        "scene": "5-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "克拉拉端早餐走近，一把拉住艾里斯手，面带兴奋。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "克拉拉",
+        "dialogue": "The manor finally has a mistress! The Master has never brought a woman home — not in over ten years. You’re the first! Please give us lots of little babies, the manor is far too quiet!",
+        "dialogue_zh": "庄园终于有了女主人！主人十年来从未带女人回家——你才是第一个！请多生些小宝宝，庄园太安静了！",
+        "shot_id": 28
+      },
+      {
+        "scene": "5-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "艾里斯脸微红，低头轻语，手垂落。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "No no, we’re not like that — but I do believe Caius is a good person.",
+        "dialogue_zh": "不不，我们不是那种关系——但我确实觉得凯厄斯是个好人。",
+        "shot_id": 29
+      },
+      {
+        "scene": "5-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "克拉拉微笑点头，眼神温暖，身体前倾。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓摇",
+        "character": "克拉拉",
+        "dialogue": "I’ve heard you’re his one true mate — it seems the Alpha has been waiting for you all these years.",
+        "dialogue_zh": "我听说你是他的唯一伴侣——看来Alpha等了你这么多年。",
+        "shot_id": 30
+      },
+      {
+        "scene": "5-3 索恩庄园 花园 次日早晨 室外",
+        "visual": "艾里斯呼吸微顿，眼神闪烁，嘴唇微启。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Really… He was…",
+        "dialogue_zh": "真的……他……",
+        "shot_id": 31
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC005_1.1",
+        "reason": "艾里斯在对话中情绪转折时插入呼吸停顿，镜头同步静止，强化情感张力。"
+      },
+      {
+        "rule_id": "MC005_2.2",
+        "reason": "花园桌与阳光构成空间暗示，强化角色心理状态。"
+      },
+      {
+        "rule_id": "MC005_3.3",
+        "reason": "艾里斯情绪转折点使用特写镜头聚焦面部微表情。"
+      },
+      {
+        "rule_id": "MC005_4.4",
+        "reason": "克拉拉从正面转侧面，配合角色情感递进与权力关系变化。"
+      },
+      {
+        "rule_id": "MC005_5.5",
+        "reason": "推镜至手部强化互动能量，摇镜配合对话节奏流动。"
+      }
+    ],
+    "shot_start": 27,
+    "shot_end": 31
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "5-4 索恩庄园 二楼走廊 同时 室内",
+        "visual": "凯厄斯低头俯视花园，阴影中凝视艾里斯笑容",
+        "shot_size": "大远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      },
+      {
+        "scene": "5-4 索恩庄园 二楼走廊 同时 室内",
+        "visual": "奥德里克·赛拉斯上前，压低声音说话",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "奥德里克·赛拉斯",
+        "dialogue": "Alpha. The full moon is one month away. When it arrives, your Alpha rage will reach its critical point. You must bond with the Omega that night in order to suppress the poison. I will have everything arranged.",
+        "dialogue_zh": "阿尔法。满月一个月后。届时你的阿尔法狂怒将达到临界点。你必须在那晚与欧米茄结合以压制毒液。我会安排一切。",
+        "shot_id": 33
+      },
+      {
+        "scene": "5-4 索恩庄园 二楼走廊 同时 室内",
+        "visual": "凯厄斯背对镜头，声音平静回应",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "Go ahead and pick out a burial site for her.",
+        "dialogue_zh": "去选个埋葬她的地方吧。",
+        "shot_id": 34
+      },
+      {
+        "scene": "5-4 索恩庄园 二楼走廊 同时 室内",
+        "visual": "花园下方艾里斯笑声飘来，凯厄斯静立不动",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓慢推近",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC005_1.1",
+        "reason": "凯厄斯回应前镜头静止，配合情绪转折停顿，强化节奏张力。"
+      },
+      {
+        "rule_id": "MC005_2.2",
+        "reason": "花园阴影与笑声暗示角色心理隔阂，环境强化情感张力。"
+      },
+      {
+        "rule_id": "MC005_3.3",
+        "reason": "凯厄斯回应镜头用中景聚焦背影与肢体语言，强化心理状态。"
+      },
+      {
+        "rule_id": "MC005_4.4",
+        "reason": "奥德里克正面镜头暗示权力关系，凯厄斯背面镜头强化压迫感。"
+      },
+      {
+        "rule_id": "MC005_5.5",
+        "reason": "推镜至凯厄斯静止画面，配合情绪停顿与聚焦，强化叙事节奏。"
+      }
+    ],
+    "shot_start": 32,
+    "shot_end": 35
+  }
+]

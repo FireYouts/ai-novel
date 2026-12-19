@@ -1,0 +1,269 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 医院走廊 - 白天",
+        "visual": "朱利安快步走，手悬看病历，脚步声轻快。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 医院走廊 - 白天",
+        "visual": "米洛跑出，抱住朱利安腿，喊话。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至人物",
+        "character": "米洛",
+        "dialogue": "妈妈！",
+        "dialogue_zh": "妈妈！",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 医院走廊 - 白天",
+        "visual": "朱利安僵住，手悬空，嘴角紧绷。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "嘿...我是男人，小家伙。我是朱医生。",
+        "dialogue_zh": "嘿...我是男人，小家伙。我是朱医生。",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景. 医院走廊 - 白天",
+        "visual": "米洛抱紧，转身喊话，走廊静默。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "米洛没有妈妈！爸爸的老婆是妈咪朱！爸爸爱妈咪朱——一起生宝宝！",
+        "dialogue_zh": "米洛没有妈妈！爸爸的老婆是妈咪朱！爸爸爱妈咪朱——一起生宝宝！",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 医院走廊 - 白天",
+        "visual": "护士僵住，埃莉诺微笑，艾玛急走。",
+        "shot_size": "全景",
+        "camera_angle": "略微俯视",
+        "camera_movement": "摇至人群",
+        "character": "埃莉诺·格雷",
+        "dialogue": "哦天哪...孩子们和他们 wild 的想象力！来吧，米洛，我们 terribly 迟到了。",
+        "dialogue_zh": "哦天哪...孩子们和他们 wild 的想象力！来吧，米洛，我们 terribly 迟到了。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景. 医院走廊 - 白天",
+        "visual": "朱利安脸红，后退一步，手垂落。",
+        "shot_size": "小全景",
+        "camera_angle": "俯视",
+        "camera_movement": "缓推至人物",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT004_1.1",
+        "reason": "米洛喊话后插入听觉停顿与朱利安僵住反应镜头，同步情绪转折。"
+      },
+      {
+        "rule_id": "HT004_2.4",
+        "reason": "朱利安结巴时嘴角紧绷、眼神闭合，强化心理崩溃细节。"
+      },
+      {
+        "rule_id": "HT004_3.9",
+        "reason": "朱利安心理崩溃镜头从特写→近景→小全景，强化压迫感。"
+      },
+      {
+        "rule_id": "HT004_4.10",
+        "reason": "米洛喊话为客观视角，朱利安僵住镜头为略微俯视，区分主观/客观。"
+      },
+      {
+        "rule_id": "HT004_5.13",
+        "reason": "米洛喊话→朱利安僵住→后退，镜头用缓推+固定+摇镜头强化情绪递进。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 6
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 格雷庄园书房 - 白天",
+        "visual": "米洛在皮革沙发上撅着嘴。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "米洛",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 格雷庄园书房 - 白天",
+        "visual": "维克多·格雷跪在他面前，擦去一滴泪。",
+        "shot_size": "近景",
+        "camera_angle": "略微俯视",
+        "camera_movement": "固定",
+        "character": "维克多·格雷",
+        "dialogue": "好了， buddy。爸爸保证...",
+        "dialogue_zh": "好了， buddy。爸爸保证...",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景. 格雷庄园书房 - 白天",
+        "visual": "维克多继续说话，手轻抚胸口。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推",
+        "character": "维克多·格雷",
+        "dialogue": "...我会把妈咪朱带回家嫁给他。",
+        "dialogue_zh": "...我会把妈咪朱带回家嫁给他。",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT004_3.7",
+        "reason": "米洛撅嘴动作需匹配中近景，确保关键肢体细节完整呈现。"
+      },
+      {
+        "rule_id": "HT004_3.8",
+        "reason": "维克多跪地擦泪→镜头拉至中景→再推至全景，符合情感承诺场景的近景+中景+全景组合。"
+      },
+      {
+        "rule_id": "HT004_4.11",
+        "reason": "维克多说话时采用侧面视角，强化情感浓度，符合导演指定角度。"
+      },
+      {
+        "rule_id": "HT004_5.14",
+        "reason": "镜头从近景缓推至中景再固定，配合台词推进情感闭环。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 9
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 医院更衣室 - 白天",
+        "visual": "朱利安疲惫地打开黑色天鹅绒信封，手指微颤。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 医院更衣室 - 白天",
+        "visual": "朱利安抽出烫金卡片，卡片上文字：'请柬诚邀您参加米洛·格雷的3岁生日派对。'下方粗体手写体：'我知道你会来。- V'。",
+        "shot_size": "特写→近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至卡片",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 医院更衣室 - 白天",
+        "visual": "朱利安瞥见夹带的照片——昨日离开医院时的偷拍画面，呼吸一滞，手指颤抖。",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 医院更衣室 - 白天",
+        "visual": "手机屏幕突然亮起，来电显示'格雷'，铃声持续。",
+        "shot_size": "特写",
+        "camera_angle": "俯视+过人物关系",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 医院更衣室 - 白天",
+        "visual": "朱利安盯着屏幕，血色尽失，额头冒汗，不自觉后退一步。",
+        "shot_size": "中近景",
+        "camera_angle": "略微俯视",
+        "camera_movement": "缓推→固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 医院更衣室 - 白天",
+        "visual": "铃声停，朱利安慢慢合上请柬，眼中充满纯粹恐惧。",
+        "shot_size": "小全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 医院更衣室 - 白天",
+        "visual": "朱利安低声说：'好吧...就这一次，为了米洛。'",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "好吧...就这一次，为了米洛。",
+        "dialogue_zh": "好吧...就这一次，为了米洛。",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT004_1.1",
+        "reason": "手机来电触发点插入听觉停顿与心理反应切入，同步动作与台词停顿。"
+      },
+      {
+        "rule_id": "HT004_1.3",
+        "reason": "心理崩溃场景镜头从特写→缓推→固定，强化压迫感。"
+      },
+      {
+        "rule_id": "HT004_2.4",
+        "reason": "动作描述中加入嘴部结巴与眼神闭合等微表情，强化情绪浓度。"
+      },
+      {
+        "rule_id": "HT004_2.6",
+        "reason": "更衣室封闭空间+俯视主观视角+打破水平倾斜镜头，强化心理压迫。"
+      },
+      {
+        "rule_id": "HT004_3.9",
+        "reason": "心理崩溃镜头采用特写→近景→小全景组合，强化心理压迫。"
+      },
+      {
+        "rule_id": "HT004_4.12",
+        "reason": "心理崩溃使用俯视+过人物关系，强化心理压迫。"
+      },
+      {
+        "rule_id": "HT004_5.15",
+        "reason": "心理崩溃镜头采用缓推+打破水平倾斜+固定，强化心理压迫。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 16
+  }
+]

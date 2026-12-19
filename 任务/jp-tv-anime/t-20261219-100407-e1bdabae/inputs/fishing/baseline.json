@@ -1,0 +1,5656 @@
+{
+  "schema": "fishing-baseline/1",
+  "source_task": "t-20261218-125013-dbf32f11",
+  "plan": "revisions/plan/v004/plan.json",
+  "board": "revisions/cut/source/board.json",
+  "original": "inputs/钓一条就走_漫剧剧本.md",
+  "script": "revisions/plan/v004/剧本.md",
+  "inputs_sha256": {
+    "钓一条就走_漫剧剧本.md": "e8e37f55090946c2190c3313b815afe4337914fc2761a4ed661519bad1fc2ccc",
+    "剧本.md": "ada71365e17c09aa3d2275160f1c8de6997eb033d3058973137f3c7fcd8242ec",
+    "SC01.md": "109d82931d6de7dac94392e0377f14b9144b74fbe00e299ca222cd417ce7f3d2",
+    "SC02.md": "cb3d50e933e321aa4e62ca6a4329308dbc48642fed1020d9c857d659a9d90264",
+    "SC03.md": "c083eb8edce6bc84c5d80040cf6675fe6fa8ce81a65707b26f16bc3e854b5a58",
+    "SC04.md": "6a797c17a74cde58414908fd78e43deca0f61b54a93a1ab76af65a12a6580442",
+    "SC05.md": "e5827a64b5410fde0cffce331f87eb71ffb9405df12e7e357151b6602dad6fc2"
+  },
+  "fps": 24,
+  "shot_count": 82,
+  "frames": 3840,
+  "seconds": 160.0,
+  "mean_seconds": 1.9512,
+  "median_frames": 44.5,
+  "min_frames": 20,
+  "max_frames": 96,
+  "under_1s": 3,
+  "under_1_5s": 18,
+  "at_least_3s": 7,
+  "camera_counts": {
+    "move": 43,
+    "locked": 33,
+    "focus": 6
+  },
+  "scenes": [
+    {
+      "id": "SC01",
+      "file": "SC01.md",
+      "source": "EP001-SC001",
+      "title": "外 · 湖底 · 黄昏",
+      "shot_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "start": 0,
+      "end": 240,
+      "speech_count": 0,
+      "overlay_count": 2,
+      "shot_count": 7,
+      "frames": 240,
+      "seconds": 10.0,
+      "mean_seconds": 1.4286,
+      "median_frames": 34,
+      "min_frames": 20,
+      "max_frames": 46,
+      "under_1s": 1,
+      "under_1_5s": 4,
+      "at_least_3s": 0,
+      "camera_counts": {
+        "move": 4,
+        "locked": 3
+      }
+    },
+    {
+      "id": "SC02",
+      "file": "SC02.md",
+      "source": "EP001-SC002",
+      "title": "外 · 湖畔钓台 · 日",
+      "shot_ids": [
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S31"
+      ],
+      "start": 240,
+      "end": 1416,
+      "speech_count": 10,
+      "overlay_count": 3,
+      "shot_count": 24,
+      "frames": 1176,
+      "seconds": 49.0,
+      "mean_seconds": 2.0417,
+      "median_frames": 48.0,
+      "min_frames": 22,
+      "max_frames": 96,
+      "under_1s": 1,
+      "under_1_5s": 6,
+      "at_least_3s": 2,
+      "camera_counts": {
+        "move": 9,
+        "locked": 13,
+        "focus": 2
+      }
+    },
+    {
+      "id": "SC03",
+      "file": "SC03.md",
+      "source": "EP001-SC003",
+      "title": "外 · 湖面与餐馆栈台 · 黄昏",
+      "shot_ids": [
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S38",
+        "S39",
+        "S40",
+        "S41",
+        "S42",
+        "S43",
+        "S44",
+        "S45",
+        "S46",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51",
+        "S52",
+        "S53",
+        "S54",
+        "S55",
+        "S56",
+        "S57",
+        "S58",
+        "S59",
+        "S60",
+        "S61",
+        "S62"
+      ],
+      "start": 1416,
+      "end": 2736,
+      "speech_count": 8,
+      "overlay_count": 0,
+      "shot_count": 31,
+      "frames": 1320,
+      "seconds": 55.0,
+      "mean_seconds": 1.7742,
+      "median_frames": 42,
+      "min_frames": 21,
+      "max_frames": 72,
+      "under_1s": 1,
+      "under_1_5s": 7,
+      "at_least_3s": 1,
+      "camera_counts": {
+        "locked": 9,
+        "focus": 2,
+        "move": 20
+      }
+    },
+    {
+      "id": "SC04",
+      "file": "SC04.md",
+      "source": "EP001-SC004",
+      "title": "外 · 湖畔钓台 · 黄昏",
+      "shot_ids": [
+        "S63",
+        "S64",
+        "S65",
+        "S66",
+        "S67",
+        "S68",
+        "S69",
+        "S70"
+      ],
+      "start": 2736,
+      "end": 3168,
+      "speech_count": 3,
+      "overlay_count": 0,
+      "shot_count": 8,
+      "frames": 432,
+      "seconds": 18.0,
+      "mean_seconds": 2.25,
+      "median_frames": 51.0,
+      "min_frames": 40,
+      "max_frames": 76,
+      "under_1s": 0,
+      "under_1_5s": 0,
+      "at_least_3s": 1,
+      "camera_counts": {
+        "focus": 1,
+        "locked": 3,
+        "move": 4
+      }
+    },
+    {
+      "id": "SC05",
+      "file": "SC05.md",
+      "source": "EP001-SC005",
+      "title": "外 · 王宫后花园 · 日",
+      "shot_ids": [
+        "S71",
+        "S72",
+        "S73",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S82"
+      ],
+      "start": 3168,
+      "end": 3840,
+      "speech_count": 6,
+      "overlay_count": 1,
+      "shot_count": 12,
+      "frames": 672,
+      "seconds": 28.0,
+      "mean_seconds": 2.3333,
+      "median_frames": 53.0,
+      "min_frames": 34,
+      "max_frames": 76,
+      "under_1s": 0,
+      "under_1_5s": 1,
+      "at_least_3s": 3,
+      "camera_counts": {
+        "move": 6,
+        "locked": 5,
+        "focus": 1
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "storyboard_id": "SHOT-EP001-001",
+      "source": "EP001-SC001",
+      "start": 0,
+      "end": 46,
+      "purpose": "先让观众看见总司令在干一件得偷偷干的小事。",
+      "layout": "贴着石背的中近景，水平方向略仰，35mm。",
+      "camera": "从蓝色绳结小幅后移到她紧张的侧脸即止。",
+      "entry": "薇斯纳趴在画左的黑石上，双手捧鲈鱼，鱼嘴抵住蓝结钩。",
+      "action": "她把鱼挂实，撤掉托腹的手，余光向水面瞟了一眼。尾巴上有一小块纸，刚好在她视线外。",
+      "exit": "鱼身随线悬停，尾尖露一角浅色纸片。",
+      "sound": "水下低鸣压住岸声，鱼线轻绷一下。先不出旋律。",
+      "overlay": "薇斯纳，冬契军总司令",
+      "assets": [
+        "人物·薇斯纳",
+        "地点·湖底",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "人物·鲈鱼",
+        "道具·鱼尾价签",
+        "人物·巨型黑鱼"
+      ],
+      "frames": 46,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S01-00.png",
+      "guides": [
+        {
+          "frame": 36,
+          "file": "inputs/keys/v004/S01-36.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S02",
+      "storyboard_id": "SHOT-EP001-002",
+      "source": "EP001-SC001",
+      "start": 46,
+      "end": 80,
+      "purpose": "让观众先于她发现，这双手根本不该在这里。",
+      "layout": "肩后切入的近景，斜俯，65mm，右侧卡在腕骨。",
+      "camera": "沿黑手套下摇半掌，落到鱼尾。",
+      "entry": "白手套刚松开，鱼尾带签贴着她的肩线，画右探进一只黑手套。",
+      "action": "黑手套两指轻拍两下肩，顺手捏住纸角揭下，收向画右。薇斯纳只管看鱼尾。",
+      "exit": "撕净的尾鳍弹回，纸签攥在黑手套里离画。",
+      "sound": "两下隔水闷拍。揭到一半突然插入干净的“嘶啦”，原声留给片尾复用。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "人物·鲈鱼",
+        "道具·鱼尾价签",
+        "地点·湖底"
+      ],
+      "frames": 34,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S02-00b.png",
+      "guides": [
+        {
+          "frame": 8,
+          "file": "inputs/keys/v004/S02-08.png"
+        },
+        {
+          "frame": 22,
+          "file": "inputs/keys/v003/S02-22.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S03",
+      "storyboard_id": "SHOT-EP001-003",
+      "source": "EP001-SC001",
+      "start": 80,
+      "end": 113,
+      "purpose": "把道谢做完，再给她半拍反应。",
+      "layout": "与石背齐平的中景，侧面，40mm。",
+      "camera": "定机让她几乎游出左边。",
+      "entry": "薇斯纳朝画右，蓝结上的鲈鱼浮在身侧，身下黑石纹路连成一片。",
+      "action": "她朝右认真点头。肩膀带着腰胯转向画左，发尾慢半拍扫过眼角。蹬水游开半米，头先出画，两脚突然并住。",
+      "exit": "画面左缘剩一对僵住的靴尖，右边没有人追。",
+      "sound": "两颗气泡接两下拨弦，预期的第三下留空。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "地点·湖底",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "人物·鲈鱼",
+        "人物·巨型黑鱼"
+      ],
+      "frames": 33,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S03-00.png",
+      "guides": [
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S03-16.png"
+        },
+        {
+          "frame": 30,
+          "file": "inputs/keys/v004/S03-30.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S04",
+      "storyboard_id": "SHOT-EP001-004",
+      "source": "EP001-SC001",
+      "start": 113,
+      "end": 156,
+      "purpose": "揭开黑手套的主人，让观众看清她一直没动。",
+      "layout": "平视双人中近景，50mm，留两副镜片间的空隙。",
+      "camera": "接靴尖向右小摇，黑手套主人出现就锁住。",
+      "entry": "靴尖从画左探回，蓝结的鱼在前景下沿，后方仅有一只攥着纸的黑手套。",
+      "action": "两只靴尖领着薇斯纳向画右倒游，脚、膝、肩依次退回画内。她扭头顺着黑手套抬眼。达妮卡稳稳悬在右边，左手合着，右臂藏在背后。两人隔着镜片互看。",
+      "exit": "两双眼睛在同一高度，达妮卡右肘在腰后凸出一点。",
+      "sound": "只有面镜旁一颗小气泡脱开。人物出现就上身份字，跨到探头一镜再淡出。",
+      "overlay": "达妮卡，宫廷女仆长",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖底",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "人物·鲈鱼",
+        "道具·鱼尾价签"
+      ],
+      "frames": 43,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S04-00b.png",
+      "guides": [
+        {
+          "frame": 14,
+          "file": "inputs/keys/v004/S04-14.png"
+        },
+        {
+          "frame": 37,
+          "file": "inputs/keys/v003/S04-37.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S05",
+      "storyboard_id": "SHOT-EP001-005",
+      "source": "EP001-SC001",
+      "start": 156,
+      "end": 195,
+      "purpose": "薇斯纳发现对方也来替她作弊。",
+      "layout": "双人近景，稍低于胸口，前后错开，50mm。",
+      "camera": "随薇斯纳第二次探头横移，绕开右肘，停在第二条鱼。",
+      "entry": "薇斯纳在左，头刚偏向达妮卡肩外。达妮卡右肘挡住背后，左拳未张开。",
+      "action": "达妮卡往同一边挪了半掌。薇斯纳立刻改从低处探头，越过她的肘弯，看见右手提着的另一条鲈鱼。",
+      "exit": "黑手套右手和鱼一同露出，薇斯纳眼睛睁圆。",
+      "sound": "布料拂水，第二条鱼露出时，补回刚才漏掉的拨弦。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·潜水镜",
+        "人物·鲈鱼",
+        "地点·湖底"
+      ],
+      "frames": 39,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S05-00.png",
+      "guides": [
+        {
+          "frame": 15,
+          "file": "inputs/keys/v004/S05-15.png"
+        },
+        {
+          "frame": 32,
+          "file": "inputs/keys/v003/S05-32.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S06",
+      "storyboard_id": "SHOT-EP001-006",
+      "source": "EP001-SC001",
+      "start": 195,
+      "end": 220,
+      "purpose": "把两条鱼的距离和方向记在观众眼里，供鱼铺切回。",
+      "layout": "鱼身高度的并列近景，正面，65mm。",
+      "camera": "定机，鱼身齐平时定格。",
+      "entry": "一条鲈鱼在蓝结钩下，右边一条还在黑手套里，鱼身一高一低。",
+      "action": "右手被发现后稍稍放低，两道鱼腹并到一条水平线上，定住末十二格。",
+      "exit": "两条鱼并排，只有一根线承重。",
+      "sound": "补回那一拍的余韵被抽走，定格里留一串小泡响。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "人物·鲈鱼",
+        "道具·双竿钓组"
+      ],
+      "frames": 25,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S06-00b.png",
+      "guides": [
+        {
+          "frame": 13,
+          "file": "inputs/keys/v004/S06-13.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S07",
+      "storyboard_id": "SHOT-EP001-007",
+      "source": "EP001-SC001",
+      "start": 220,
+      "end": 240,
+      "purpose": "交代接下来的清晨在湖底之前。",
+      "layout": "气泡极近，正视，85mm，右三分线下方留空。",
+      "camera": "固定。第八格后硬切，下一格轮轴对准泡心。",
+      "entry": "上沿一颗气泡映出刚才并排的两条小鱼。",
+      "action": "前八格气泡倒坠到画面右三分线中点。第九格切同圆心、同直径的线轮，棘轮逆转，边缘的暮金退成晨光。末两格轮轴不动。",
+      "exit": "银白线轮停在画右三分线中点，竿身斜向左上，停在抛竿前。",
+      "sound": "倒放气泡和棘轮，最后两格断干净，让下一场的线声先出头。",
+      "overlay": "",
+      "assets": [
+        "地点·湖底",
+        "人物·鲈鱼",
+        "道具·双竿钓组"
+      ],
+      "frames": 20,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S07-00b.png",
+      "guides": [
+        {
+          "frame": 8,
+          "file": "inputs/keys/v003/S08-00d.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S08",
+      "storyboard_id": "SHOT-EP001-008",
+      "source": "EP001-SC002",
+      "start": 240,
+      "end": 308,
+      "purpose": "从倒转的线轮回到难得同休的清晨，摆明两人的竿和邻桌的距离。",
+      "layout": "全景，湖面一侧正拍，略低于台面上的人腰。",
+      "camera": "从右侧线轮拉开，停在两人和画右餐馆同框。",
+      "entry": "晨光落在达妮卡的线轮上，蓝结钩悬在竿尖下方。",
+      "action": "画右达妮卡向前挥竿。画左薇斯纳晚半拍跟上，金结钩从蓝结钩左边划出。下方水面留给后期叠字。",
+      "exit": "蓝结钩在前，金结钩在后，两条线各自绷直。",
+      "sound": "倒放声收住，两记轻快的放线声一前一后。",
+      "overlay": "七点一刻　三个月来头回同休",
+      "assets": [
+        "人物·达妮卡",
+        "人物·薇斯纳",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "地点·湖畔钓台",
+        "道具·折椅与小桌",
+        "道具·茶具",
+        "地点·湖面",
+        "地点·餐馆栈台",
+        "道具·格篷与红绳"
+      ],
+      "frames": 68,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S08-00d.png",
+      "guides": [
+        {
+          "frame": 34,
+          "file": "inputs/keys/v004/S08-34.png"
+        },
+        {
+          "frame": 66,
+          "file": "inputs/keys/v003/S08-58d.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S09",
+      "storyboard_id": "SHOT-EP001-009",
+      "source": "EP001-SC002",
+      "start": 308,
+      "end": 332,
+      "purpose": "给两处落点做记号，下午再看这里。",
+      "layout": "近景，湖面正上方微偏岸侧，斜俯。",
+      "camera": "固定。",
+      "entry": "画右蓝结钩离水一指，左边的金结钩还在空中。",
+      "action": "蓝结入水，紧跟着金结点破左侧倒影，两圈波纹向中间相遇。",
+      "exit": "两只浮漂一左一右立稳，水下的钩沉出视野。",
+      "sound": "水点两响，一轻一重。",
+      "overlay": "",
+      "assets": [
+        "地点·湖面",
+        "道具·双竿钓组"
+      ],
+      "frames": 24,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S09-00.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S10",
+      "storyboard_id": "SHOT-EP001-010",
+      "source": "EP001-SC002",
+      "start": 332,
+      "end": 380,
+      "purpose": "先说好只钓一条，把后面漫长的等待藏进一句轻巧的约定。",
+      "layout": "双人中景，湖侧正面胸高，桌在前景偏右。",
+      "camera": "固定。",
+      "entry": "两竿已经朝水面放低，薇斯纳在左椅前，达妮卡在右椅前。",
+      "action": "达妮卡把自己的竿搁稳，朝左说话。薇斯纳也放好竿，先一步坐下。达妮卡左手端起茶杯。",
+      "exit": "右椅还空着，达妮卡端茶屈膝，薇斯纳坐在左边。",
+      "sound": "第一声竿柄落架。达妮卡：钓一条就走。第二声轻轻跟在句尾。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·茶具",
+        "道具·折椅与小桌",
+        "地点·湖畔钓台"
+      ],
+      "frames": 48,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S10-00c.png",
+      "guides": [
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S10-16.png"
+        },
+        {
+          "frame": 44,
+          "file": "inputs/keys/v004/S10-44.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S11",
+      "storyboard_id": "SHOT-EP001-011",
+      "source": "EP001-SC002",
+      "start": 380,
+      "end": 415,
+      "purpose": "让观众提前看穿恶作剧，达妮卡仍只顾端茶。",
+      "layout": "近景，桌沿高度斜侧拍，前景手指与后景眼睛分层。",
+      "camera": "焦点自薇斯纳仰看的双眼转到桌沿下的白手套。",
+      "entry": "薇斯纳抬眼偷看右上方达妮卡的脸，右手藏在桌沿下。",
+      "action": "达妮卡垂眼看茶。薇斯纳眼睛仍盯着她，右手小指在暗处向画右轻轻一勾。",
+      "exit": "小指勾住，右椅椅布刚被风鼓起。",
+      "sound": "托碟的余音消失，风声蓄起。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·茶具",
+        "道具·折椅与小桌",
+        "地点·湖畔钓台"
+      ],
+      "frames": 35,
+      "camera_mode": "focus",
+      "first": "inputs/keys/v003/S11-00d.png",
+      "guides": [
+        {
+          "frame": 29,
+          "file": "inputs/keys/v003/S11-29b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S12",
+      "storyboard_id": "SHOT-EP001-012",
+      "source": "EP001-SC002",
+      "start": 415,
+      "end": 437,
+      "purpose": "在落座前的一瞬抽掉支撑，记住以后抽锚的风声。",
+      "layout": "膝下近景，贴钓台木板正拍，右侧给椅脚留出滑道。",
+      "camera": "固定。",
+      "entry": "右椅正对达妮卡弯下的膝窝，帆布椅面刚鼓起。",
+      "action": "一股横风将整把折椅抽向画右，四脚沿板缝齐滑。达妮卡右脚掌压实，膝尖转向画左。",
+      "exit": "右椅停到画右边缘，原处空了，达妮卡重心已偏左。",
+      "sound": "[SFX] 咻！短风响压过椅脚摩擦，留作抽锚与反抽椅的同一声。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "人物·薇斯纳",
+        "道具·折椅与小桌",
+        "地点·湖畔钓台"
+      ],
+      "frames": 22,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S12-00.png",
+      "guides": [
+        {
+          "frame": 8,
+          "file": "inputs/keys/v004/S12-08.png"
+        },
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S12-16.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S13",
+      "storyboard_id": "SHOT-EP001-013",
+      "source": "EP001-SC002",
+      "start": 437,
+      "end": 485,
+      "purpose": "把本该摔倒的人和等着看笑话的人一起留在画里。",
+      "layout": "双人中景，湖侧斜前方坐姿胸高，取到膝下。",
+      "camera": "固定。",
+      "entry": "达妮卡右脚撑住，腰已向画左偏，左手把杯端平。薇斯纳还笑着等她出丑。",
+      "action": "达妮卡顺势侧坐到薇斯纳腿上，膝朝画右，手腕向回找平。椅面一沉，薇斯纳的笑僵住，茶面晃到杯沿又退下。",
+      "exit": "薇斯纳在左后，达妮卡坐稳在右前，茶一滴没洒，小抄网的柄横抵座侧。",
+      "sound": "左椅吱一声，乐句停在半空，只留茶水荡回杯底的轻响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·折椅与小桌",
+        "道具·茶具",
+        "道具·小抄网",
+        "地点·湖畔钓台"
+      ],
+      "frames": 48,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v002/S13-00c.png",
+      "guides": [
+        {
+          "frame": 40,
+          "file": "inputs/keys/v002/S13-40b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S14",
+      "storyboard_id": "SHOT-EP001-014",
+      "source": "EP001-SC002",
+      "start": 485,
+      "end": 549,
+      "purpose": "观众和薇斯纳一起等惊叫，等来的却是挪东西的请求。",
+      "layout": "双人近景，略俯过杯沿，取到两人腰间。",
+      "camera": "随达妮卡目光轻摇下去，停在压住的网柄。",
+      "entry": "茶面恢复平静，薇斯纳偏着脸看达妮卡，达妮卡目光落到座侧。",
+      "action": "达妮卡略抬身让出缝隙，右手点点网柄。薇斯纳顺着指头看向自己右腰。",
+      "exit": "网柄露出来，薇斯纳右手摸到扣子。",
+      "sound": "达妮卡：抄网挪挪，硌着我了。顿一下才有搭扣轻响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·茶具",
+        "道具·小抄网",
+        "道具·折椅与小桌"
+      ],
+      "frames": 64,
+      "camera_mode": "move",
+      "first": "inputs/keys/v002/S14-00d.png",
+      "guides": [
+        {
+          "frame": 36,
+          "file": "inputs/keys/v002/S14-36b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S15",
+      "storyboard_id": "SHOT-EP001-015",
+      "source": "EP001-SC002",
+      "start": 549,
+      "end": 605,
+      "purpose": "边照办边抱怨，交代后面摘网要用的左腰。",
+      "layout": "中近景，正面略偏左，从腰线看到两张脸。",
+      "camera": "从右腰解扣的手抬到薇斯纳向右探出的脸。",
+      "entry": "右腰扣子已打开，达妮卡抬身腾出空隙，杯在左手。",
+      "action": "薇斯纳右手把网抽离腿面，从身后递到左手，扣在自己左腰后侧，探出脸讨一句回应。达妮卡把杯沿送到唇边。",
+      "exit": "抄网挂牢在薇斯纳左腰，柄朝后，达妮卡嘴唇刚碰杯。",
+      "sound": "薇斯纳：好歹叫声哎呀嘛！网扣轻合，尾音向上挑。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·小抄网",
+        "道具·茶具",
+        "道具·折椅与小桌"
+      ],
+      "frames": 56,
+      "camera_mode": "move",
+      "first": "inputs/keys/v002/S15-00b.png",
+      "guides": [
+        {
+          "frame": 14,
+          "file": "inputs/keys/v004/S15-14.png"
+        },
+        {
+          "frame": 22,
+          "file": "inputs/keys/v004/S15-22.png"
+        },
+        {
+          "frame": 42,
+          "file": "inputs/keys/v002/S15-42.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S16",
+      "storyboard_id": "SHOT-EP001-016",
+      "source": "EP001-SC002",
+      "start": 605,
+      "end": 658,
+      "purpose": "把反应延迟到茶咽下去以后，定下两声惊叹共用的平调。",
+      "layout": "双人面部近景，坐姿眼高，杯缘下方留出喉部。",
+      "camera": "固定。",
+      "entry": "杯沿抵住达妮卡嘴唇，薇斯纳从左边探脸等着。",
+      "action": "达妮卡喝一口，移杯，喉间轻动。等吞咽落下才张口，眼神始终平静。薇斯纳的眉毛慢慢抬高。",
+      "exit": "杯口离唇，达妮卡已经说完，薇斯纳眉梢停在最高处。",
+      "sound": "先吞咽，隔半拍平声。达妮卡：哎呀。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "人物·薇斯纳",
+        "道具·茶具"
+      ],
+      "frames": 53,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v002/S16-00.png",
+      "guides": [
+        {
+          "frame": 24,
+          "file": "inputs/keys/v004/S16-24.png"
+        },
+        {
+          "frame": 36,
+          "file": "inputs/keys/v004/S16-36.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S17",
+      "storyboard_id": "SHOT-EP001-017",
+      "source": "EP001-SC002",
+      "start": 658,
+      "end": 684,
+      "purpose": "让薇斯纳抢回节拍，一声短促的抗议把椅子催回来。",
+      "layout": "面部特写，正面微仰，右缘留达妮卡近肩。",
+      "camera": "固定。",
+      "entry": "薇斯纳眉头高挑，仍瞪着画右达妮卡。",
+      "action": "她眉毛猛地压下来，探脸喊完，肩膀向后一弹。",
+      "exit": "薇斯纳收回下巴，画右传来椅脚动静。",
+      "sound": "薇斯纳：晚了！末字收短，右侧椅脚轻颤。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡"
+      ],
+      "frames": 26,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v002/S17-00b.png",
+      "guides": [
+        {
+          "frame": 6,
+          "file": "inputs/keys/v004/S17-06.png"
+        },
+        {
+          "frame": 20,
+          "file": "inputs/keys/v004/S17-20.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S18",
+      "storyboard_id": "SHOT-EP001-018",
+      "source": "EP001-SC002",
+      "start": 684,
+      "end": 724,
+      "purpose": "看清折椅先到、人才坐实，给薇斯纳腾出起飞的位置。",
+      "layout": "双人全身，中低机位正拍，右侧露出整把折椅。",
+      "camera": "固定。",
+      "entry": "达妮卡坐在薇斯纳腿上，右边空椅开始滑回。",
+      "action": "达妮卡脚尖点地稍稍起身，重心转回画右。椅面刚好滑到身下接住她，四脚停稳。左边薇斯纳被岸上一闪的白尾巴引走视线。",
+      "exit": "两人各坐一椅，达妮卡仍端着茶，薇斯纳已转头望向画左。",
+      "sound": "椅脚刷过木板，布面噗地接住重量，岸边草叶轻响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·折椅与小桌",
+        "道具·茶具",
+        "道具·小抄网",
+        "地点·湖畔钓台",
+        "人物·雪狐"
+      ],
+      "frames": 40,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v002/S18-00b.png",
+      "guides": [
+        {
+          "frame": 10,
+          "file": "inputs/keys/v004/S18-10.png"
+        },
+        {
+          "frame": 18,
+          "file": "inputs/keys/v004/S18-18.png"
+        },
+        {
+          "frame": 32,
+          "file": "inputs/keys/v002/S18-37b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S19",
+      "storyboard_id": "SHOT-EP001-019",
+      "source": "EP001-SC002",
+      "start": 724,
+      "end": 759,
+      "purpose": "让薇斯纳一见雪狐就飞走，借尾毛的形状跳到正午。",
+      "layout": "沿岸低位广角全景，狐在近处，椅子在右后方。",
+      "camera": "跟雪狐向左短移，尾巴掠过镜头时切走。",
+      "entry": "画左雪狐贴着台边探出半身，右后方薇斯纳已俯身蓄力。",
+      "action": "雪狐贴近镜头向左窜开，薇斯纳薄翼一振离椅追远。狐尾末梢最后扫过左三分线，白毛铺满前景。",
+      "exit": "白尾尖在左三分线向上翘，画面被白毛遮满。",
+      "sound": "草叶刷响，翼声迅速远去，尾毛一擦衔接丝线声。",
+      "overlay": "",
+      "assets": [
+        "人物·雪狐",
+        "人物·薇斯纳",
+        "道具·小抄网",
+        "道具·折椅与小桌",
+        "地点·湖畔钓台"
+      ],
+      "frames": 35,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S19-00d.png",
+      "guides": [
+        {
+          "frame": 10,
+          "file": "inputs/keys/v004/S19-10.png"
+        },
+        {
+          "frame": 20,
+          "file": "inputs/keys/v004/S19-20.png"
+        },
+        {
+          "frame": 33,
+          "file": "inputs/keys/v004/S19-33.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S20",
+      "storyboard_id": "SHOT-EP001-020",
+      "source": "EP001-SC002",
+      "start": 759,
+      "end": 855,
+      "purpose": "让观众比达妮卡早一拍看见是谁捣乱，记住篷布左端的机关。",
+      "layout": "餐馆篷下中景，湖侧平视，左下薇斯纳、右上达妮卡，白流苏在左三分线。",
+      "camera": "从白丝特写拉开到上下两层同框，第三次翘起时停稳。",
+      "entry": "正午白流苏接住狐尾的弧度，一只黑手套捏住翘尖。",
+      "action": "达妮卡立在矮梯上，伸手捋平一绺。左下捧着馅饼的薇斯纳噘嘴一吹，尖又翘起。第二次更快，第三次达妮卡沿丝捋到底，长风偏把整绺托成弓。",
+      "exit": "黑手套停在半空，流苏横翘，薇斯纳手里还剩最后一口馅饼。",
+      "sound": "[SFX] 两短一长。噗，噗，噗—— 每次都等手指离开丝尖才起音。",
+      "overlay": "正午",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·格篷与红绳",
+        "地点·餐馆栈台",
+        "道具·馅饼"
+      ],
+      "frames": 96,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S20-00.png",
+      "guides": [
+        {
+          "frame": 10,
+          "file": "inputs/keys/v004/S20-10.png"
+        },
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S20-36.png"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v004/S20-28.png"
+        },
+        {
+          "frame": 36,
+          "file": "inputs/keys/v004/S20-36.png"
+        },
+        {
+          "frame": 53,
+          "file": "inputs/keys/v004/S20-28.png"
+        },
+        {
+          "frame": 64,
+          "file": "inputs/keys/v003/S20-82.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S21",
+      "storyboard_id": "SHOT-EP001-021",
+      "source": "EP001-SC002",
+      "start": 855,
+      "end": 890,
+      "purpose": "给达妮卡等她吃完的细心留一个能回看的眼神。",
+      "layout": "中近景，桌面略仰，薇斯纳在左，达妮卡的脸从右上入画。",
+      "camera": "焦点从馅饼移到达妮卡低垂的眼睛。",
+      "entry": "薇斯纳捧着最后一口，达妮卡从上面看她。",
+      "action": "薇斯纳把馅饼送进口中，腮帮一瘪咽了下去。达妮卡的视线从她嘴边移到红绳，黑手套仍没拉。",
+      "exit": "白手套空了，薇斯纳抬眼盯住流苏，达妮卡看着绳头。",
+      "sound": "酥皮咔嚓，吞咽一声，篷布轻拍。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·馅饼",
+        "道具·格篷与红绳",
+        "地点·餐馆栈台"
+      ],
+      "frames": 35,
+      "camera_mode": "focus",
+      "first": "inputs/keys/v003/S21-00b.png",
+      "guides": [
+        {
+          "frame": 9,
+          "file": "inputs/keys/v004/S21-09.png"
+        },
+        {
+          "frame": 25,
+          "file": "inputs/keys/v004/S21-25.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S22",
+      "storyboard_id": "SHOT-EP001-022",
+      "source": "EP001-SC002",
+      "start": 890,
+      "end": 930,
+      "purpose": "把薇斯纳引进将要卷起的篷角。",
+      "layout": "中景，篷下斜侧仰拍，左端铜环在上，右边黑手套和红绳入画。",
+      "camera": "跟随薇斯纳上摇，从张翼起身停在手里的两股白丝。",
+      "entry": "薇斯纳仰脸，空手抬高，达妮卡右手虚拢着红绳。",
+      "action": "薇斯纳扇翼飞到左篷角下，双手各拢一股流苏交成环，膝盖收起。达妮卡右手握紧。",
+      "exit": "两股白丝刚交叉，薇斯纳悬在卷边内侧，红绳已握实。",
+      "sound": "薄翼轻振，丝线窸窣，铜环碰出一点脆音。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·格篷与红绳",
+        "地点·餐馆栈台",
+        "道具·小抄网"
+      ],
+      "frames": 40,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S22-00c.png",
+      "guides": [
+        {
+          "frame": 28,
+          "file": "inputs/keys/v004/S22-28.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S23",
+      "storyboard_id": "SHOT-EP001-023",
+      "source": "EP001-SC002",
+      "start": 930,
+      "end": 984,
+      "purpose": "同一镜看清红绳、铜环和篷角如何把人兜住。",
+      "layout": "中全景，篷下正面微仰，卷边与吊点全部在画内。",
+      "camera": "固定。",
+      "entry": "画左薇斯纳悬在左端铜环内侧，两手拢丝，画右达妮卡握住红绳。",
+      "action": "达妮卡右手向下一扯，绳穿铜环收紧。左篷角自下兜起薇斯纳的腰，她松开流苏、收翼，双腿顺势翻高。兜布一沉又回弹。",
+      "exit": "薇斯纳腰背被兜住，头从左侧布口倒垂，双腿在上。达妮卡在右侧稳住绳。",
+      "sound": "绳索滑响，铜环叮地一碰，布面哗啦卷起，绷紧时闷响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·格篷与红绳",
+        "地点·餐馆栈台",
+        "道具·小抄网"
+      ],
+      "frames": 54,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S23-00b.png",
+      "guides": [
+        {
+          "frame": 11,
+          "file": "inputs/keys/v004/S23-11.png"
+        },
+        {
+          "frame": 25,
+          "file": "inputs/keys/v004/S23-25.png"
+        },
+        {
+          "frame": 48,
+          "file": "inputs/keys/v003/S23-48b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S24",
+      "storyboard_id": "SHOT-EP001-024",
+      "source": "EP001-SC002",
+      "start": 984,
+      "end": 1054,
+      "purpose": "让薇斯纳从被捉的错愕转成得意，她发现达妮卡是在等她咽完。",
+      "layout": "倒挂面部近景，机位水平，布口在上方，保留画右视线。",
+      "camera": "随兜布回摆轻跟一小段，脸停时定住。",
+      "entry": "格布口外，薇斯纳金发朝下，倒垂的脸还在轻摆。",
+      "action": "她先睁圆眼看向画右下方，第一问后停一拍，嘴角挑起来，歪头追问。",
+      "exit": "薇斯纳笑着等答案，目光落向画右达妮卡。",
+      "sound": "布褶轻响后让出对白。薇斯纳：还等我吃完？怕我噎着呀？",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "道具·格篷与红绳"
+      ],
+      "frames": 70,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S24-00.png",
+      "guides": [
+        {
+          "frame": 31,
+          "file": "inputs/keys/v004/S24-31.png"
+        },
+        {
+          "frame": 48,
+          "file": "inputs/keys/v004/S24-48.png"
+        },
+        {
+          "frame": 60,
+          "file": "inputs/keys/v004/S24-31.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S25",
+      "storyboard_id": "SHOT-EP001-025",
+      "source": "EP001-SC002",
+      "start": 1054,
+      "end": 1116,
+      "purpose": "一句实在话顶回去，留两条腿晃出下一镜的形状。",
+      "layout": "近景，达妮卡在画右，略低机位仰拍，左上留出兜布边。",
+      "camera": "前半固定，尾字后沿绳上摇，停在伸出篷口的两条腿。",
+      "entry": "达妮卡在右边稳稳握着绳，抬眼望着左上方倒挂的薇斯纳。",
+      "action": "达妮卡平静回答。布上两条腿一晃，脚尖分开一点，摆至顶端切水面。",
+      "exit": "两只鞋尖一左一右并立在画面中段。",
+      "sound": "达妮卡：怕你把油蹭上去。布面吱呀一声，切点抽掉餐馆底声。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·格篷与红绳",
+        "地点·餐馆栈台"
+      ],
+      "frames": 62,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S25-00b.png",
+      "guides": [
+        {
+          "frame": 15,
+          "file": "inputs/keys/v004/S25-15.png"
+        },
+        {
+          "frame": 21,
+          "file": "inputs/keys/v004/S25-21.png"
+        },
+        {
+          "frame": 36,
+          "file": "inputs/keys/v004/S25-15.png"
+        },
+        {
+          "frame": 59,
+          "file": "inputs/keys/v003/S25-59b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S26",
+      "storyboard_id": "SHOT-EP001-026",
+      "source": "EP001-SC002",
+      "start": 1116,
+      "end": 1160,
+      "purpose": "用彻底静止的两只浮漂交代整天没鱼咬钩。",
+      "layout": "水面近景，同清晨落钩位斜俯，漂尖对齐上镜鞋尖。",
+      "camera": "固定。",
+      "entry": "画面中段两只浮漂与鞋尖同位，湖面已映出松林长影。",
+      "action": "一枚松针从两漂中间漂过，浮漂纹丝不动。",
+      "exit": "松针离开，漂尖依然平齐。",
+      "sound": "湖水细响，隔岸传来一声暮鸟。",
+      "overlay": "下午五点",
+      "assets": [
+        "道具·双竿钓组",
+        "地点·湖面"
+      ],
+      "frames": 44,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S26-00.png",
+      "guides": [
+        {
+          "frame": 21,
+          "file": "inputs/keys/v004/S26-21.png"
+        },
+        {
+          "frame": 42,
+          "file": "inputs/keys/v004/S26-42.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S27",
+      "storyboard_id": "SHOT-EP001-027",
+      "source": "EP001-SC002",
+      "start": 1160,
+      "end": 1234,
+      "purpose": "让她先看见对方疼，才肯把自己没打完的哈欠咽回去。",
+      "layout": "双人中近景，湖侧眼高正拍，达妮卡右肩在两人之间。",
+      "camera": "固定。",
+      "entry": "两人各坐一椅。画右达妮卡用左手揉右肩，画左薇斯纳嘴张到一半。",
+      "action": "达妮卡偏头向左，正撞上薇斯纳的视线。薇斯纳目光落在她揉肩的手上，合嘴忍住哈欠，再抬眼提议收竿。",
+      "exit": "薇斯纳认真看着达妮卡，达妮卡按肩的手停住。",
+      "sound": "半声吸气截住，短停。薇斯纳：又疼啦？收竿吧。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖畔钓台",
+        "道具·折椅与小桌",
+        "道具·双竿钓组"
+      ],
+      "frames": 74,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S27-00b.png",
+      "guides": [
+        {
+          "frame": 24,
+          "file": "inputs/keys/v004/S27-24.png"
+        },
+        {
+          "frame": 43,
+          "file": "inputs/keys/v004/S27-43.png"
+        },
+        {
+          "frame": 59,
+          "file": "inputs/keys/v004/S27-24.png"
+        },
+        {
+          "frame": 70,
+          "file": "inputs/keys/v004/S27-43.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S28",
+      "storyboard_id": "SHOT-EP001-028",
+      "source": "EP001-SC002",
+      "start": 1234,
+      "end": 1294,
+      "purpose": "达妮卡先顾及她的等待，两人都在替对方惋惜。",
+      "layout": "近景，达妮卡四分之三侧脸，视线朝画左，眼高。",
+      "camera": "固定。",
+      "entry": "黑手套停在达妮卡右肩，脸偏向左边的薇斯纳。",
+      "action": "达妮卡松开压着肩头的指尖，朝下看了一眼竿尖，说到一天时把目光还给画左。",
+      "exit": "达妮卡看着薇斯纳，手从肩上落下。",
+      "sound": "达妮卡：可你都等了一天了。句尾放轻，留湖水声。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡"
+      ],
+      "frames": 60,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S28-00.png",
+      "guides": [
+        {
+          "frame": 22,
+          "file": "inputs/keys/v004/S28-22.png"
+        },
+        {
+          "frame": 44,
+          "file": "inputs/keys/v004/S28-44.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S29",
+      "storyboard_id": "SHOT-EP001-029",
+      "source": "EP001-SC002",
+      "start": 1294,
+      "end": 1330,
+      "purpose": "把半句留在两人之间，让下一镜的同一选择接上。",
+      "layout": "近景，薇斯纳眼高斜侧，眼睛朝画右。",
+      "camera": "固定。",
+      "entry": "薇斯纳仍望着达妮卡，唇刚分开。",
+      "action": "她反问到一半，目光短短偏向下方，又抬回去。嘴合上，话没说完。",
+      "exit": "薇斯纳看向画右，话音悬住。",
+      "sound": "薇斯纳：你不也…… 尾音散去，静半拍。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳"
+      ],
+      "frames": 36,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S29-00.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S30",
+      "storyboard_id": "SHOT-EP001-030",
+      "source": "EP001-SC002",
+      "start": 1330,
+      "end": 1378,
+      "purpose": "拉开两人的距离，让观众先以为她们各自回去了。",
+      "layout": "沿岸远景，略高正拍，东西两间鱼铺的门各占宽画幅一端。",
+      "camera": "固定。",
+      "entry": "跳至岸街，薇斯纳在左向西，达妮卡在右向东，背向彼此，各离门槛两步。",
+      "action": "两人同时跨进各自那家店，左右门帘向内掀开，分别遮住背影。",
+      "exit": "两扇门帘落回，正中间空了。",
+      "sound": "左右脚步逐渐分开，两扇门帘先后扑响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·岸街鱼铺",
+        "道具·小抄网"
+      ],
+      "frames": 48,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S30-00.png",
+      "guides": [
+        {
+          "frame": 28,
+          "file": "inputs/keys/v004/S30-28.png"
+        },
+        {
+          "frame": 44,
+          "file": "inputs/keys/v004/S30-44.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S31",
+      "storyboard_id": "SHOT-EP001-031",
+      "source": "EP001-SC002",
+      "start": 1378,
+      "end": 1416,
+      "purpose": "揭开两个人瞒着对方做了同一件事，接回湖底那一双。",
+      "layout": "左右等宽分屏，柜台高度正面近景，两只手和鱼尾都在焦内。",
+      "camera": "双侧同时小幅上摇，停在与片头双鱼相同的位置。",
+      "entry": "两间铺子各有一条贴价签的鲈鱼。左屏白手套、右屏达妮卡右手黑手套各握住一条。",
+      "action": "两手同时将鱼提离柜面，两张尾签随惯性摆起。两侧鱼身对齐，停半拍切回湖底。",
+      "exit": "两条带签鲈鱼并排，左右间距和大小对准开场双鱼。",
+      "sound": "两声湿响叠在一起，价签轻拍鱼尾，水下闷响从切点接进来。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "人物·鲈鱼",
+        "道具·鱼尾价签",
+        "地点·岸街鱼铺"
+      ],
+      "frames": 38,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S31-00.png",
+      "guides": [
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S31-16.png"
+        },
+        {
+          "frame": 32,
+          "file": "inputs/keys/v004/S31-32.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S32",
+      "storyboard_id": "SHOT-EP001-032",
+      "source": "EP001-SC003",
+      "start": 1416,
+      "end": 1459,
+      "purpose": "把分屏里的两笔买卖接回同一块石头上。",
+      "layout": "双人中近景，潜镜高度，正面稍俯。",
+      "camera": "固定。",
+      "entry": "薇斯纳在左，蓝结下挂着第一条鲈鱼。达妮卡在右，右手托着第二条，左拳扣在胸前。",
+      "action": "薇斯纳笑得肩膀直抖，右手越过空着的金结钩去摸第二条鱼的尾巴。达妮卡左手在鱼尾下翻掌。",
+      "exit": "白手套刚挨到尾鳍，黑手套已经摊开。",
+      "sound": "水下闷响，笑气一串接一串。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "人物·鲈鱼",
+        "地点·湖底",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·鱼尾价签"
+      ],
+      "frames": 43,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S32-00b.png",
+      "guides": [
+        {
+          "frame": 18,
+          "file": "inputs/keys/v004/S32-18.png"
+        },
+        {
+          "frame": 38,
+          "file": "inputs/keys/v004/S32-38.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S33",
+      "storyboard_id": "SHOT-EP001-033",
+      "source": "EP001-SC003",
+      "start": 1459,
+      "end": 1490,
+      "purpose": "让薇斯纳和观众一起数出两张。",
+      "layout": "手掌特写，沿薇斯纳右肩向下看，左缘留侧脸。",
+      "camera": "从两道纸边移焦到左缘镜片下的眼睛。",
+      "entry": "两张价签齐整叠在达妮卡摊开的左掌，厚度从斜侧看得分明。",
+      "action": "薇斯纳停手，笑眼睁圆。最后一颗气泡沿镜框上浮，唇边再没有第二颗。",
+      "exit": "白指尖悬在鱼尾下方，左眼定住。",
+      "sound": "笑出的气泡声戛然而止，空八格。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖底",
+        "道具·鱼尾价签",
+        "人物·鲈鱼",
+        "道具·潜水镜"
+      ],
+      "frames": 31,
+      "camera_mode": "focus",
+      "first": "inputs/keys/v003/S33-00.png",
+      "guides": [
+        {
+          "frame": 20,
+          "file": "inputs/keys/v004/S33-20.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S34",
+      "storyboard_id": "SHOT-EP001-034",
+      "source": "EP001-SC003",
+      "start": 1490,
+      "end": 1532,
+      "purpose": "达妮卡替搭档补上了她自己的空钩。",
+      "layout": "局部近景，侧面平视双钩。",
+      "camera": "固定。",
+      "entry": "达妮卡右手托鱼，金结钩在鱼嘴前。薇斯纳的手缩回画左。",
+      "action": "达妮卡左指合住价签收进袖口，空出的左手稳住金线，右手送上鱼嘴，等线吃重才从鱼腹下撤走。",
+      "exit": "金线绷直，两条鲈鱼各自悬住，黑手套离开。",
+      "sound": "细线轻颤一声，水下低鸣。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖底",
+        "人物·鲈鱼",
+        "道具·双竿钓组",
+        "道具·鱼尾价签"
+      ],
+      "frames": 42,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S34-00.png",
+      "guides": [
+        {
+          "frame": 7,
+          "file": "inputs/keys/v004/S34-07.png"
+        },
+        {
+          "frame": 14,
+          "file": "inputs/keys/v004/S34-14.png"
+        },
+        {
+          "frame": 27,
+          "file": "inputs/keys/v003/S34-27.png"
+        },
+        {
+          "frame": 39,
+          "file": "inputs/keys/v004/S34-39.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S35",
+      "storyboard_id": "SHOT-EP001-035",
+      "source": "EP001-SC003",
+      "start": 1532,
+      "end": 1566,
+      "purpose": "把得意的手势折成指向脚下的警告。",
+      "layout": "双人中近景，侧前方平视。",
+      "camera": "顺指尖下摇，停在两人脚下的石面。",
+      "entry": "两条鱼在两人中间轻摆，薇斯纳的右手正握成拳。",
+      "action": "薇斯纳朝达妮卡亮起右拇指，达妮卡右食指把它轻轻按回拳里，手腕一翻指向脚下。两人视线随指尖下垂。",
+      "exit": "食指尖下方，石面有条窄缝。",
+      "sound": "手套相触一声闷擦，低音渐近。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖底",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "人物·鲈鱼",
+        "人物·巨型黑鱼"
+      ],
+      "frames": 34,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S35-00.png",
+      "guides": [
+        {
+          "frame": 15,
+          "file": "inputs/keys/v003/S35-15b.png"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v003/S35-28b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S36",
+      "storyboard_id": "SHOT-EP001-036",
+      "source": "EP001-SC003",
+      "start": 1566,
+      "end": 1592,
+      "purpose": "让观众认出刚才供她趴伏的石头是活的。",
+      "layout": "大特写，贴着石面斜俯。",
+      "camera": "固定。",
+      "entry": "石缝闭合，两尾小鱼的影子落在缝上。",
+      "action": "窄缝两边分开，湿亮的眼珠转向两条鱼。缝旁水草同时往一侧伏倒。",
+      "exit": "眼睛里映着一双银色小影，草尖已贴平。",
+      "sound": "极低的滚动声，吸水声起。",
+      "overlay": "",
+      "assets": [
+        "人物·巨型黑鱼",
+        "地点·湖底",
+        "人物·鲈鱼"
+      ],
+      "frames": 26,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S36-00.png",
+      "guides": [
+        {
+          "frame": 19,
+          "file": "inputs/keys/v003/S36-19.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S37",
+      "storyboard_id": "SHOT-EP001-037",
+      "source": "EP001-SC003",
+      "start": 1592,
+      "end": 1622,
+      "purpose": "把两个小把戏合成一次真上钩。",
+      "layout": "水下大全景，侧面略仰，鱼口与人错开。",
+      "camera": "急拉开，露出鱼头全宽及人物脱身方向。",
+      "entry": "两条鲈鱼悬在黑鱼眼前，两根线平行向上。",
+      "action": "黑鱼仰头张口，水草倒伏的方向汇进嘴里，两尾鲈鱼一同没入。达妮卡左臂揽住薇斯纳，薇斯纳薄翼张开，借风向斜上方脱出。",
+      "exit": "鱼口合拢，蓝金双线猛绷，两人已在鱼嘴侧上方。",
+      "sound": "吞下时水声骤然抽空，留一瞬真空。",
+      "overlay": "",
+      "assets": [
+        "人物·巨型黑鱼",
+        "人物·鲈鱼",
+        "地点·湖底",
+        "道具·双竿钓组",
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·潜水镜",
+        "道具·小抄网"
+      ],
+      "frames": 30,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S37-00e.png",
+      "guides": [
+        {
+          "frame": 10,
+          "file": "inputs/keys/v004/S37-10.png"
+        },
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S37-16.png"
+        },
+        {
+          "frame": 21,
+          "file": "inputs/keys/v003/S37-21.png"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v004/S37-28.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S38",
+      "storyboard_id": "SHOT-EP001-038",
+      "source": "EP001-SC003",
+      "start": 1622,
+      "end": 1672,
+      "purpose": "从双线的力道切回钓台，两个人赶在竿弹走前冲出水。",
+      "layout": "中全景，贴栈板朝水面略仰，两支竿沿下沿分列。",
+      "camera": "从竿铃往上摇到越过台沿的两张脸。",
+      "entry": "两根竿同时向水面弯下，竿梢铃铛偏向湖心。",
+      "action": "铃舌撞响，双翼卷着一束水破出，水流把两副潜水镜冲翻到额头。达妮卡松开左臂，两人借风分扑各自的竿柄。",
+      "exit": "薇斯纳左手扑金竿，达妮卡左手扑蓝竿，指尖距竿柄半掌。",
+      "sound": "钓铃双响，鼓点抢进，出水的碎响压在鼓后。",
+      "overlay": "",
+      "assets": [
+        "道具·双竿钓组",
+        "地点·湖畔钓台",
+        "地点·湖面",
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·潜水镜",
+        "道具·小抄网"
+      ],
+      "frames": 50,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S38-00.png",
+      "guides": [
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S38-16.png"
+        },
+        {
+          "frame": 24,
+          "file": "inputs/keys/v004/S38-24.png"
+        },
+        {
+          "frame": 32,
+          "file": "inputs/keys/v003/S38-32.png"
+        },
+        {
+          "frame": 46,
+          "file": "inputs/keys/v004/S38-46.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S39",
+      "storyboard_id": "SHOT-EP001-039",
+      "source": "EP001-SC003",
+      "start": 1672,
+      "end": 1714,
+      "purpose": "让竿先绷、手再吃力，脚刚着地就被拔空。",
+      "layout": "双人全景，从钓台一侧腰高正侧拍。",
+      "camera": "顺绷直的钓线向画右跟出平台，止于两道白浪。",
+      "entry": "薇斯纳在左，达妮卡在右，额上挂着潜镜，左手各距自己的竿柄半掌。",
+      "action": "两只左手抓实，各有一只前脚掌踩上木板。竿弓先加深再弹起，手臂、肩、后脚相继被带出，鞋尖犁开水面。",
+      "exit": "两人左手各执一竿被拖向画右，薇斯纳在后，达妮卡空出的右腕翻向浪面。",
+      "sound": "线轮尖啸，鼓点跟着两次落脚加密。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖畔钓台",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网"
+      ],
+      "frames": 42,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S39-00c.png",
+      "guides": [
+        {
+          "frame": 9,
+          "file": "inputs/keys/v004/S39-09.png"
+        },
+        {
+          "frame": 20,
+          "file": "inputs/keys/v004/S39-20.png"
+        },
+        {
+          "frame": 29,
+          "file": "inputs/keys/v003/S39-29b.png"
+        },
+        {
+          "frame": 40,
+          "file": "inputs/keys/v004/S39-40.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S40",
+      "storyboard_id": "SHOT-EP001-040",
+      "source": "EP001-SC003",
+      "start": 1714,
+      "end": 1766,
+      "purpose": "让锚接住双脚，给冲上水墙一个受力面。",
+      "layout": "低机位中全景，从水面侧前方看，预留锚刃横展宽度。",
+      "camera": "贴浪平移，跟冰蓝刃口上抬到两人膝下。",
+      "entry": "两人各用左手持竿。达妮卡贴水领先，右腕外翻，锚索自腕下没入白浪。",
+      "action": "达妮卡右手攥索猛提，巨锚破水横起。薇斯纳右掌反压，风从刃底灌入，刃面托住两双鞋底，膝盖一同压低。",
+      "exit": "锚刃平托两人，达妮卡右手留一弯松索，前方浪头陡起。",
+      "sound": "接一记破浪声，接着两声鞋底落铁的钝响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·巨锚与锚索"
+      ],
+      "frames": 52,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S40-00d.png",
+      "guides": [
+        {
+          "frame": 40,
+          "file": "inputs/keys/v003/S40-40c.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S41",
+      "storyboard_id": "SHOT-EP001-041",
+      "source": "EP001-SC003",
+      "start": 1766,
+      "end": 1816,
+      "purpose": "让两人由被拖着跑变成主动驾锚冲浪。",
+      "layout": "侧面远景，水墙横占右半幅，湖面作水平参照。",
+      "camera": "从水墙根部沿斜坡摇升，到锚刃冲出浪尖时停。",
+      "entry": "两人压低重心，薇斯纳在锚刃左后，达妮卡在右前。",
+      "action": "薇斯纳右掌由下往上挑，贴水的风把飞沫压成两道弧。锚头顺坡抬起，两人屈膝顶住上升的刃面，过浪尖后发梢和索弯才浮起。",
+      "exit": "锚刃越过白沫，脚下整片湖摊开。",
+      "sound": "风由低到高，离水一瞬抽掉鼓底。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·巨锚与锚索"
+      ],
+      "frames": 50,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S41-00c.png",
+      "guides": [
+        {
+          "frame": 12,
+          "file": "inputs/keys/v004/S41-12.png"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v004/S41-28.png"
+        },
+        {
+          "frame": 44,
+          "file": "inputs/keys/v004/S41-44.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S42",
+      "storyboard_id": "SHOT-EP001-042",
+      "source": "EP001-SC003",
+      "start": 1816,
+      "end": 1854,
+      "purpose": "让薇斯纳抢在危险露面前主动邀战。",
+      "layout": "双人中景，迎着锚行进的方向略仰。",
+      "camera": "随锚短暂平行，锁住翼尖与上身。",
+      "entry": "两人刚冲上浪尖，膝盖还弯着，薇斯纳的薄翼贴向背后。",
+      "action": "薇斯纳挺身张翼迎风喊，左手的竿仍斜向外。达妮卡微抬下巴，视线越过她的翼尖。",
+      "exit": "薇斯纳笑着展足双翼，一道阴影压上达妮卡的额头。",
+      "sound": "薇斯纳：再来一回！扬声，尾音随翼展开，风声漏进来。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·巨锚与锚索",
+        "道具·小抄网"
+      ],
+      "frames": 38,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S42-00.png",
+      "guides": [
+        {
+          "frame": 24,
+          "file": "inputs/keys/v003/S42-24.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S43",
+      "storyboard_id": "SHOT-EP001-043",
+      "source": "EP001-SC003",
+      "start": 1854,
+      "end": 1889,
+      "purpose": "用达妮卡的平静回答反衬鱼尾的尺寸。",
+      "layout": "双人近景，贴肩侧仰，达妮卡在右前。",
+      "camera": "从达妮卡的目光上摇到遮住夕阳的尾鳍。",
+      "entry": "阴影刚扫上达妮卡额头，薇斯纳的笑还在。",
+      "action": "达妮卡看着高处答话。薇斯纳循她的视线抬眼，只盯住迎头压来的尾鳍。",
+      "exit": "巨尾遮住天光，下缘正向左扫落。",
+      "sound": "达妮卡：它同意了。平声，句尾压进低沉的风啸。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "人物·巨型黑鱼"
+      ],
+      "frames": 35,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S43-00.png",
+      "guides": [
+        {
+          "frame": 10,
+          "file": "inputs/keys/v004/S43-10.png"
+        },
+        {
+          "frame": 22,
+          "file": "inputs/keys/v004/S43-22.png"
+        },
+        {
+          "frame": 32,
+          "file": "inputs/keys/v004/S43-32.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S44",
+      "storyboard_id": "SHOT-EP001-044",
+      "source": "EP001-SC003",
+      "start": 1889,
+      "end": 1910,
+      "purpose": "复现抽椅动作，这次她连搭档的脸都不用看。",
+      "layout": "手部特写，贴薇斯纳右胯微俯，后景压住鞋底与锚刃。",
+      "camera": "固定。",
+      "entry": "薇斯纳右手悬在身侧，两人鞋底还踩实冰蓝锚刃，达妮卡右手的索有余量。",
+      "action": "右小指一勾，风横掠鞋底，巨锚平抽向画右，索弯跟着放长。",
+      "exit": "刃尾离开最后一只鞋，脚下全空。",
+      "sound": "咻！复用抽走折椅的同一声，短促干净。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·巨锚与锚索",
+        "地点·湖面"
+      ],
+      "frames": 21,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S44-00b.png",
+      "guides": [
+        {
+          "frame": 14,
+          "file": "inputs/keys/v003/S44-14b.png"
+        },
+        {
+          "frame": 17,
+          "file": "inputs/keys/v004/S44-17.png"
+        },
+        {
+          "frame": 20,
+          "file": "inputs/keys/v004/S44-20.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S45",
+      "storyboard_id": "SHOT-EP001-045",
+      "source": "EP001-SC003",
+      "start": 1910,
+      "end": 1952,
+      "purpose": "在同一画面里交代脚底撤空、接住人和避开扫尾。",
+      "layout": "双人中景，正侧平拍，前后两人脸错开半个头高。",
+      "camera": "跟两人重心下移，停在尾缘与鼻尖间隙。",
+      "entry": "达妮卡脚下失去支撑，身子向画左后仰。薇斯纳在她后方，眼睛始终对着画右上方的鱼尾。",
+      "action": "薇斯纳薄翼向后刹住，右臂兜住达妮卡肩背，顺势沉肘让两人一起仰低。两人左手的竿各自偏开，尾鳍从右往左贴鼻尖扫过。",
+      "exit": "尾缘刚离开鼻尖，达妮卡稳躺在她臂弯里，右手仍扣住锚索。",
+      "sound": "扫尾声从右掠到左，最近处压掉风声。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "人物·巨型黑鱼",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·巨锚与锚索",
+        "道具·小抄网"
+      ],
+      "frames": 42,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S45-00c.png",
+      "guides": [
+        {
+          "frame": 30,
+          "file": "inputs/keys/v003/S45-30b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S46",
+      "storyboard_id": "SHOT-EP001-046",
+      "source": "EP001-SC003",
+      "start": 1952,
+      "end": 1996,
+      "purpose": "用一声迟来的平调打断两人的浪漫定格。",
+      "layout": "双人近景，达妮卡侧脸与薇斯纳的脸同高。",
+      "camera": "固定，浪花转粉花的时点由后期卡住。",
+      "entry": "达妮卡仰在薇斯纳臂间，最后一线黑鳍退到画左边缘。",
+      "action": "尾尖退出，飞溅的白沫定成一圈粉花。达妮卡只动嘴，薇斯纳的目光这才落回她脸上。",
+      "exit": "达妮卡话音刚落，薇斯纳一脸呆滞，粉花还悬着。",
+      "sound": "琴声刚起，达妮卡：哎呀。沿用喝茶后那一声的平调，字收净再断。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "人物·巨型黑鱼",
+        "地点·湖面",
+        "道具·潜水镜"
+      ],
+      "frames": 44,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S46-00.png",
+      "guides": [
+        {
+          "frame": 31,
+          "file": "inputs/keys/v003/S46-31.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S47",
+      "storyboard_id": "SHOT-EP001-047",
+      "source": "EP001-SC003",
+      "start": 1996,
+      "end": 2034,
+      "purpose": "让忍了一整天的薇斯纳一秒破功。",
+      "layout": "双人中近景，正面平视。",
+      "camera": "固定，断弦时切换Q版比例。",
+      "entry": "粉花围着两人的脸，达妮卡的后背还压在薇斯纳右臂上。",
+      "action": "琴弦一断，粉花散回水花。薇斯纳瞬间缩成Q版，金发炸开，右肘慌忙往上一托。达妮卡依然平躺，黑手套收短松索。",
+      "exit": "两人肩背略抬，薄翼收拢，锚索向右下牵直。切点恢复原身比例。",
+      "sound": "弦音“嘣”地断掉，浪声猛地拍回来。薇斯纳：偏挑这时候？！",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·巨锚与锚索"
+      ],
+      "frames": 38,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S47-00b.png",
+      "guides": [
+        {
+          "frame": 13,
+          "file": "inputs/keys/v003/S47-13b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S48",
+      "storyboard_id": "SHOT-EP001-048",
+      "source": "EP001-SC003",
+      "start": 2034,
+      "end": 2078,
+      "purpose": "把达妮卡的追问和两个人重新站稳卡在一起。",
+      "layout": "双人全景，正侧略低，恢复常规比例。",
+      "camera": "下摇跟两人回落，落脚后停稳。",
+      "entry": "薇斯纳收翼托着达妮卡肩背，两人正下坠。右下方的锚刃循风兜回。",
+      "action": "达妮卡右手收索让刃面转平，薇斯纳右臂送她起身。两双脚落刃屈膝，达妮卡回头问，薇斯纳松手。",
+      "exit": "两人各持一竿站稳，竿梢忽然一松。",
+      "sound": "踏铁声后达妮卡：这回晚了吗？尾音微扬，线轮突然停转。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·巨锚与锚索",
+        "道具·小抄网"
+      ],
+      "frames": 44,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S48-00b.png",
+      "guides": [
+        {
+          "frame": 5,
+          "file": "inputs/keys/v004/S48-05.png"
+        },
+        {
+          "frame": 17,
+          "file": "inputs/keys/v004/S48-17.png"
+        },
+        {
+          "frame": 33,
+          "file": "inputs/keys/v003/S48-33b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S49",
+      "storyboard_id": "SHOT-EP001-049",
+      "source": "EP001-SC003",
+      "start": 2078,
+      "end": 2126,
+      "purpose": "让两枚空钩和满座餐馆同时进入视野。",
+      "layout": "远景，从钓台上空斜俯，湖在左，餐馆在右。",
+      "camera": "顺水线向右摇，停在鱼腹越过临水栏杆的一刻。",
+      "entry": "两人在左下乘锚，竿弓卸力，一道粗白的水线向右转弯。",
+      "action": "黑鱼腾空，蓝金空钩向两侧弹回。达妮卡偏头避过，巨鱼从湖面越过栈台外沿，红白格篷下坐满了人。",
+      "exit": "黑鱼腹部越过栏杆上空，水滴悬起，从这里转入短慢放。",
+      "sound": "双线弹响，水声拉长，餐馆人声含混，无可辨台词。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "人物·巨型黑鱼",
+        "地点·湖面",
+        "地点·餐馆栈台",
+        "地点·湖畔钓台",
+        "人物·餐馆客人",
+        "道具·双竿钓组",
+        "道具·潜水镜",
+        "道具·巨锚与锚索",
+        "道具·格篷与红绳",
+        "道具·小抄网"
+      ],
+      "frames": 48,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S49-00b.png",
+      "guides": [
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S49-16.png"
+        },
+        {
+          "frame": 26,
+          "file": "inputs/keys/v004/S49-26.png"
+        },
+        {
+          "frame": 39,
+          "file": "inputs/keys/v003/S49-39b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S50",
+      "storyboard_id": "SHOT-EP001-050",
+      "source": "EP001-SC003",
+      "start": 2126,
+      "end": 2177,
+      "purpose": "把薇斯纳的左手腾出来，交代两支竿最后归谁。",
+      "layout": "双人中近景，锚刃上方侧俯，双手居中。",
+      "camera": "慢放，跟金竿柄平移到两只黑白手套重合处。",
+      "entry": "薇斯纳左手持金竿，达妮卡左手持蓝竿，右拳始终扣着锚索。",
+      "action": "薇斯纳把金竿柄并到蓝柄旁。达妮卡左掌张开半边接住，指节合紧后白手套才抽出，折回摸向自己左腰。",
+      "exit": "达妮卡左手并握双柄，薇斯纳左指扣进小抄网柄。",
+      "sound": "压低浪声，突出双柄相碰与腰扣轻响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·餐馆栈台",
+        "地点·湖面",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·巨锚与锚索"
+      ],
+      "frames": 51,
+      "camera_mode": "move",
+      "first": "inputs/keys/v002/S50-00d.png",
+      "guides": [
+        {
+          "frame": 21,
+          "file": "inputs/keys/v002/S50-21e.png"
+        },
+        {
+          "frame": 50,
+          "file": "inputs/keys/v002/S50-50e.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S51",
+      "storyboard_id": "SHOT-EP001-051",
+      "source": "EP001-SC003",
+      "start": 2177,
+      "end": 2212,
+      "purpose": "紧急关头，达妮卡仍把线轮摆得一样齐。",
+      "layout": "中景，临湖门口一侧平视，伞架在画右。",
+      "camera": "慢放，随两个竿尾向右下短摇，落在架口。",
+      "entry": "两根竿并在达妮卡左手中，竿尾指向门旁的空伞架。",
+      "action": "达妮卡左腕外翻对齐线轮，借锚掠过门前的速度顺势送出双竿。两柄滑入架中，松线在上方交叠。",
+      "exit": "两只线轮齐朝外，左手已松开，右手的索仍牵向湖边。",
+      "sound": "两记短促的碰架声，第二记稍轻。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "道具·双竿钓组",
+        "道具·伞架",
+        "地点·餐馆栈台",
+        "道具·巨锚与锚索"
+      ],
+      "frames": 35,
+      "camera_mode": "move",
+      "first": "inputs/keys/v002/S51-00d.png",
+      "guides": [
+        {
+          "frame": 19,
+          "file": "inputs/keys/v002/S51-19b.png"
+        },
+        {
+          "frame": 34,
+          "file": "inputs/keys/v002/S51-34.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S52",
+      "storyboard_id": "SHOT-EP001-052",
+      "source": "EP001-SC003",
+      "start": 2212,
+      "end": 2252,
+      "purpose": "用网口给巨鱼量一次大小。",
+      "layout": "近景，越薇斯纳左肩仰拍，网圈与鱼眼重叠。",
+      "camera": "慢放，贴网柄抬起到眼睛正中。",
+      "entry": "薇斯纳左手已扣上腰间网柄，黑鱼身侧的鳞片遮住上半幅。",
+      "action": "左手拔网举高，网口朝向掠过头顶的黑鱼。鳞片过后，一只圆眼恰好塞满网圈。",
+      "exit": "眼珠与网沿套在一起，网兜空着，留十格看清。",
+      "sound": "金属网圈轻鸣，音乐拖住一个长音。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·巨型黑鱼",
+        "道具·小抄网",
+        "地点·餐馆栈台",
+        "道具·潜水镜"
+      ],
+      "frames": 40,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S52-00c.png",
+      "guides": [
+        {
+          "frame": 13,
+          "file": "inputs/keys/v004/S52-13.png"
+        },
+        {
+          "frame": 22,
+          "file": "inputs/keys/v004/S52-22.png"
+        },
+        {
+          "frame": 30,
+          "file": "inputs/keys/v004/S52-30.png"
+        },
+        {
+          "frame": 39,
+          "file": "inputs/keys/v004/S52-30.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S53",
+      "storyboard_id": "SHOT-EP001-053",
+      "source": "EP001-SC003",
+      "start": 2252,
+      "end": 2289,
+      "purpose": "把午间的恶作剧换成救人的办法。",
+      "layout": "主观近景，顺薇斯纳视线由高向低。",
+      "camera": "开镜就跟网圈向右下摇，焦点从黑鱼切到篷角。",
+      "entry": "网圈正好框住一只鱼眼。",
+      "action": "前十二格网圈滑离鱼眼，框住最左一绺白流苏。第十三至十八格看清上方的红绳活结。第十九格鱼腹影压住结，恢复原速，画右达妮卡侧脸露出，张嘴喊。",
+      "exit": "白流苏在左三分线，网圈往下撤，红绳露出来。右缘木栏旁露出达妮卡戴着额镜的侧脸。",
+      "sound": "第十九格起音，达妮卡：扯红的！第三十六格收音，留一格再切。",
+      "overlay": "",
+      "assets": [
+        "人物·巨型黑鱼",
+        "道具·小抄网",
+        "地点·餐馆栈台",
+        "道具·格篷与红绳",
+        "人物·达妮卡",
+        "道具·潜水镜"
+      ],
+      "frames": 37,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S53-00.png",
+      "guides": [
+        {
+          "frame": 15,
+          "file": "inputs/keys/v003/S53-15.png"
+        },
+        {
+          "frame": 29,
+          "file": "inputs/keys/v003/S53-29.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S54",
+      "storyboard_id": "SHOT-EP001-054",
+      "source": "EP001-SC003",
+      "start": 2289,
+      "end": 2329,
+      "purpose": "让薇斯纳一面顶嘴一面清出扯绳的手。",
+      "layout": "中景，桌沿高度迎着她斜拍。",
+      "camera": "沿桌面后退，退到红绳垂下的位置。",
+      "entry": "薇斯纳从篷角外俯冲，左手的小网降到腰边，右手空着。",
+      "action": "她左手把网柄按回左腰扣，收窄双翼掠进篷下，右肩前送，白手套对准红绳。",
+      "exit": "身子贴平桌面，右食指伸到红绳活头后方。",
+      "sound": "第三格起音，薇斯纳：我能不认识吗！俯冲中一口喊完，第三十八格末字落在伸手那拍。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "地点·餐馆栈台",
+        "人物·餐馆客人",
+        "道具·小抄网",
+        "道具·潜水镜",
+        "道具·格篷与红绳"
+      ],
+      "frames": 40,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S54-00b.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S55",
+      "storyboard_id": "SHOT-EP001-055",
+      "source": "EP001-SC003",
+      "start": 2329,
+      "end": 2371,
+      "purpose": "让观众看清哪一处松开，哪一阵风托住了篷布。",
+      "layout": "近景转中景，篷下左端斜侧低机位。",
+      "camera": "从右手跟摇到掀起的篷角，停在一排露出的铜环。",
+      "entry": "薇斯纳右食指在红绳活头后，绳结仍紧，脸几乎贴到桌面。",
+      "action": "她合指顺飞势一扯，活结沿边散开。右手松绳改抓布角，薄翼向下一扇，风兜住布底往上翻。",
+      "exit": "左角在薇斯纳右手里升起，铜环从画左到画右排开。",
+      "sound": "活结轻擦，乐声收细，只剩铜环一串脆响。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "地点·餐馆栈台",
+        "道具·格篷与红绳",
+        "道具·潜水镜",
+        "道具·小抄网"
+      ],
+      "frames": 42,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S55-00.png",
+      "guides": [
+        {
+          "frame": 34,
+          "file": "inputs/keys/v003/S55-34.png"
+        },
+        {
+          "frame": 41,
+          "file": "inputs/keys/v004/S55-41.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S56",
+      "storyboard_id": "SHOT-EP001-056",
+      "source": "EP001-SC003",
+      "start": 2371,
+      "end": 2411,
+      "purpose": "让达妮卡把松开的篷边变成能收紧的袋口。",
+      "layout": "中近景，沿铜环轴向斜拍，近端靠临湖栏杆。",
+      "camera": "随索头从靠湖一端掠过铜环，止于远环。",
+      "entry": "达妮卡立在贴近栏杆的锚刃上，右手握索，索头松垂在外，铜环已经排直。",
+      "action": "达妮卡右腕先沉再抖，索头带着一道波穿过整排铜环。她左手压稳靠锚的一端，右手收掉余弯。",
+      "exit": "铜环沿索聚拢，布肚敞在黑鱼下方。",
+      "sound": "脆响由近及远，最后一枚环撞紧时止住。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "道具·巨锚与锚索",
+        "道具·格篷与红绳",
+        "地点·餐馆栈台",
+        "道具·潜水镜",
+        "人物·巨型黑鱼"
+      ],
+      "frames": 40,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S56-00c.png",
+      "guides": [
+        {
+          "frame": 28,
+          "file": "inputs/keys/v003/S56-28.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S57",
+      "storyboard_id": "SHOT-EP001-057",
+      "source": "EP001-SC003",
+      "start": 2411,
+      "end": 2457,
+      "purpose": "把黑鱼全部的分量压到一个客人的鼻尖上。",
+      "layout": "从桌侧看客人侧脸的中近景，鼻尖高度平拍。",
+      "camera": "固定，让篷布自己冲进画面。",
+      "entry": "前排客人仰头，鼻尖正上方格布鼓起，篷外能看见黑鱼下落的尾端。",
+      "action": "鱼落进布兜，边缘先一紧，布肚带着重量砸低。客人闭眼，格纹被拉长，兜底在鼻尖上方一寸猛停。",
+      "exit": "鼻尖和红格之间留一道透亮的窄缝，停八格。",
+      "sound": "布面一声闷扑，收住时绳索绷响，留白。",
+      "overlay": "",
+      "assets": [
+        "人物·餐馆客人",
+        "道具·格篷与红绳",
+        "人物·巨型黑鱼",
+        "地点·餐馆栈台"
+      ],
+      "frames": 46,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S57-00b.png",
+      "guides": [
+        {
+          "frame": 38,
+          "file": "inputs/keys/v003/S57-38d.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S58",
+      "storyboard_id": "SHOT-EP001-058",
+      "source": "EP001-SC003",
+      "start": 2457,
+      "end": 2513,
+      "purpose": "把向下的冲力改成越栏向湖心的一摆。",
+      "layout": "侧面大全景，临湖栏杆竖在画左三分处，桌席在右。",
+      "camera": "从脚踏栏处向左跟摇，留出整条抛物线。",
+      "entry": "达妮卡一脚在锚上，右手握紧受力的索，布兜压在客人鼻尖上方。薇斯纳提住另一角。",
+      "action": "达妮卡左脚踏实栏顶，屈膝卸力，拧髋带肩，右腕翻向湖面。薇斯纳顺摆托高布角，格布擦过众人头顶，越过栏杆才松手撤风。",
+      "exit": "整兜鱼荡到画左栏外，达妮卡送直右臂，索沿铜环向回抽，袋口朝湖展开。",
+      "sound": "绳索绷响由低转高，翻腕处一声急促滑索。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "人物·薇斯纳",
+        "道具·巨锚与锚索",
+        "道具·格篷与红绳",
+        "地点·餐馆栈台",
+        "人物·餐馆客人",
+        "地点·湖面",
+        "道具·小抄网",
+        "道具·潜水镜"
+      ],
+      "frames": 56,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S58-00b.png",
+      "guides": [
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S58-16.png"
+        },
+        {
+          "frame": 35,
+          "file": "inputs/keys/v003/S58-35d.png"
+        },
+        {
+          "frame": 44,
+          "file": "inputs/keys/v004/S58-44.png"
+        },
+        {
+          "frame": 53,
+          "file": "inputs/keys/v004/S58-53.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S59",
+      "storyboard_id": "SHOT-EP001-059",
+      "source": "EP001-SC003",
+      "start": 2513,
+      "end": 2561,
+      "purpose": "让鱼与空布分离，落水的位置远离栈台。",
+      "layout": "远景，栏外略高俯看，湖在画左，餐馆在画右。",
+      "camera": "跟黑鱼向左压下，切在水柱翻顶处。",
+      "entry": "篷口越过栏杆向湖敞开，索头刚退出最末一枚铜环，黑鱼露出前半身。",
+      "action": "黑鱼借余势翻离篷布，越过空水面砸回湖心。空布回飘向餐馆，溅起的水墙追着它翻过栏杆。",
+      "exit": "湖心一道白圈，密密水珠铺向格篷。",
+      "sound": "落水一记重音，余响收在第一滴敲上篷布前。",
+      "overlay": "",
+      "assets": [
+        "人物·巨型黑鱼",
+        "道具·格篷与红绳",
+        "道具·巨锚与锚索",
+        "地点·餐馆栈台",
+        "地点·湖面"
+      ],
+      "frames": 48,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S59-00b.png",
+      "guides": [
+        {
+          "frame": 36,
+          "file": "inputs/keys/v003/S59-36.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S60",
+      "storyboard_id": "SHOT-EP001-060",
+      "source": "EP001-SC003",
+      "start": 2561,
+      "end": 2633,
+      "purpose": "替屏住气的客人松一口气，让观众听完这场短雨。",
+      "layout": "中全景，客人席间坐姿眼高，仰看篷底。",
+      "camera": "固定，整整三秒不切。",
+      "entry": "红白格布已展到席上，第一滴水把布面砸出一个小凹点，底下的人还闭着眼。",
+      "action": "一片凹点从临湖侧密密扫过整幅。风托着篷角回到柱头，四边重新绷平。最后几滴落下，客人才试着睁眼。左端黑手套顺势扣回活结。",
+      "exit": "篷布归位，左端白流苏直垂，水点止住。",
+      "sound": "足72格只听水珠敲打篷面，先密后疏，末滴落完即停，不垫乐。",
+      "overlay": "",
+      "assets": [
+        "道具·格篷与红绳",
+        "地点·餐馆栈台",
+        "人物·餐馆客人",
+        "人物·达妮卡"
+      ],
+      "frames": 72,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S60-00.png",
+      "guides": [
+        {
+          "frame": 14,
+          "file": "inputs/keys/v004/S60-14.png"
+        },
+        {
+          "frame": 32,
+          "file": "inputs/keys/v004/S60-32.png"
+        },
+        {
+          "frame": 52,
+          "file": "inputs/keys/v004/S60-52.png"
+        },
+        {
+          "frame": 62,
+          "file": "inputs/keys/v003/S60-62.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S61",
+      "storyboard_id": "SHOT-EP001-061",
+      "source": "EP001-SC003",
+      "start": 2633,
+      "end": 2691,
+      "purpose": "从大难过后的平静里捉到那个熟悉的小动作。",
+      "layout": "中近景，沿临湖栏杆平视篷角，达妮卡在画右。",
+      "camera": "固定，焦点从手中绳头移到左边流苏。",
+      "entry": "达妮卡左脚踩在栏杆上，两手捏着已系回的红绳两端，白流苏直垂。",
+      "action": "她把长出的那一截往回送。画左最边上一绺流苏悄悄翘起。她只斜眼看它，拉齐两截绳头才开口。",
+      "exit": "黑手套各捏一截等长红绳，白流苏还翘着。",
+      "sound": "雨后短静，达妮卡：薇斯纳。平静点名，尾字落后留六格。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "地点·餐馆栈台",
+        "道具·格篷与红绳",
+        "道具·潜水镜"
+      ],
+      "frames": 58,
+      "camera_mode": "focus",
+      "first": "inputs/keys/v003/S61-00c.png",
+      "guides": [
+        {
+          "frame": 45,
+          "file": "inputs/keys/v003/S61-45c.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S62",
+      "storyboard_id": "SHOT-EP001-062",
+      "source": "EP001-SC003",
+      "start": 2691,
+      "end": 2736,
+      "purpose": "用一滴水从篷角接到下一场的毛毯。",
+      "layout": "大特写，平视左端流苏，背景压成湖面暖光。",
+      "camera": "固定，水珠离丝一刻切毯角。",
+      "entry": "左三分线那一绺白丝翘着，根部贴着一滴水。",
+      "action": "丝尖慢慢伏下，与身边几绺齐平。水珠沿丝线滑到最末端，拉长，脱离。",
+      "exit": "水滴悬在左三分线丝尖下，按这个位置接下场毯角滴水。",
+      "sound": "只留轻轻的湖水声，滴声留给下一镜。",
+      "overlay": "",
+      "assets": [
+        "道具·格篷与红绳",
+        "地点·餐馆栈台",
+        "地点·湖面"
+      ],
+      "frames": 45,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S62-00.png",
+      "guides": [
+        {
+          "frame": 14,
+          "file": "inputs/keys/v004/S62-14.png"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v004/S62-28.png"
+        },
+        {
+          "frame": 39,
+          "file": "inputs/keys/v003/S62-39.png"
+        },
+        {
+          "frame": 43,
+          "file": "inputs/keys/v004/S62-43.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S63",
+      "storyboard_id": "SHOT-EP001-063",
+      "source": "EP001-SC004",
+      "start": 2736,
+      "end": 2778,
+      "purpose": "把大水收成挂在毯角的一滴，换掉上一场的速度。",
+      "layout": "毯角特写向桌面近景，略俯，55mm。",
+      "camera": "前八格不动，随后移焦到灯下的乱线。",
+      "entry": "左三分线垂着一只湿毯角，水珠挂在绒毛上。",
+      "action": "水珠坠出底边。灯下两双手各扯一头，线结越拉越小，又一起放松。",
+      "exit": "同一个死结横在两人手心之间，取回的两支竿搭在桌后。",
+      "sound": "最后一滴落在木板，雨声已停，只剩线擦过毯面。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖畔钓台",
+        "道具·毛毯",
+        "道具·小灯",
+        "道具·双竿钓组",
+        "道具·折椅与小桌"
+      ],
+      "frames": 42,
+      "camera_mode": "focus",
+      "first": "inputs/keys/v003/S63-00b.png",
+      "guides": [
+        {
+          "frame": 11,
+          "file": "inputs/keys/v004/S63-11.png"
+        },
+        {
+          "frame": 27,
+          "file": "inputs/keys/v004/S63-27.png"
+        },
+        {
+          "frame": 40,
+          "file": "inputs/keys/v004/S63-40.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S64",
+      "storyboard_id": "SHOT-EP001-064",
+      "source": "EP001-SC004",
+      "start": 2778,
+      "end": 2826,
+      "purpose": "看她郑重其事地把一条鱼分给两个人。",
+      "layout": "双人中近景，隔桌平视，50mm。",
+      "camera": "固定，让手和侧脸同时可读。",
+      "entry": "薇斯纳在左，达妮卡在右，毯子下两颗脑袋靠拢。黑手套挑起一只线圈。",
+      "action": "达妮卡一面解线，一面用两指把线环摊成差不多大的两个圈。薇斯纳抬眼看她。",
+      "exit": "两个圈垂在指间，薇斯纳还没有松开自己这一头。",
+      "sound": "达妮卡：那条，算一人半条。把“半”说得跟报账一样，湖水轻拍木桩。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·毛毯",
+        "道具·小灯",
+        "道具·双竿钓组",
+        "地点·湖畔钓台",
+        "道具·折椅与小桌"
+      ],
+      "frames": 48,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S64-00c.png",
+      "guides": [
+        {
+          "frame": 9,
+          "file": "inputs/keys/v004/S64-09.png"
+        },
+        {
+          "frame": 33,
+          "file": "inputs/keys/v004/S64-33.png"
+        },
+        {
+          "frame": 46,
+          "file": "inputs/keys/v004/S64-46.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S65",
+      "storyboard_id": "SHOT-EP001-065",
+      "source": "EP001-SC004",
+      "start": 2826,
+      "end": 2886,
+      "purpose": "说要继续钓，两人却都坐得稳稳的。",
+      "layout": "桌高偏薇斯纳一侧的双人近景，50mm。",
+      "camera": "沿桌面向右平移一小段，跟到她摊开的掌心。",
+      "entry": "薇斯纳看着两个线环，自己的白手套还钩住线头。",
+      "action": "她松开一指，等了半拍，索性把整只手从毯子下伸向达妮卡。达妮卡从自己一侧把铁盒推来。",
+      "exit": "盒子碰到摊开的指尖，盖口还背光。",
+      "sound": "薇斯纳：还差半条。借我点饵？第一句落下等半拍，再把后半句说得漫不经心。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·毛毯",
+        "道具·双竿钓组",
+        "道具·饵盒",
+        "道具·小灯",
+        "道具·折椅与小桌"
+      ],
+      "frames": 60,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S65-00b.png",
+      "guides": [
+        {
+          "frame": 29,
+          "file": "inputs/keys/v004/S65-29.png"
+        },
+        {
+          "frame": 43,
+          "file": "inputs/keys/v004/S65-43.png"
+        },
+        {
+          "frame": 58,
+          "file": "inputs/keys/v004/S65-58.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S66",
+      "storyboard_id": "SHOT-EP001-066",
+      "source": "EP001-SC004",
+      "start": 2886,
+      "end": 2940,
+      "purpose": "等观众自己发现她一整天没开过盒。",
+      "layout": "桌面大特写，斜俯至能看清盒盖侧边，90mm。",
+      "camera": "跟住盒子转过小半圈，封条正对光时停足一秒。",
+      "entry": "铁盒短边碰着白手套，纸条的一小截藏在暗处。",
+      "action": "薇斯纳转盒。斜光照到横跨盖缝的纸条，拇指沿纸边走到一半便停住，没有掀盖。",
+      "exit": "第一道纸条从盖到盒身连成一整片，停住二十四格以上。",
+      "sound": "铁皮擦桌后留一拍清楚的湖水声，不给提示音。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "道具·饵盒",
+        "道具·折椅与小桌"
+      ],
+      "frames": 54,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S66-00.png",
+      "guides": [
+        {
+          "frame": 8,
+          "file": "inputs/keys/v004/S66-08.png"
+        },
+        {
+          "frame": 16,
+          "file": "inputs/keys/v004/S66-16.png"
+        },
+        {
+          "frame": 23,
+          "file": "inputs/keys/v004/S66-23.png"
+        },
+        {
+          "frame": 28,
+          "file": "inputs/keys/v003/S66-28.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S67",
+      "storyboard_id": "SHOT-EP001-067",
+      "source": "EP001-SC004",
+      "start": 2940,
+      "end": 2980,
+      "purpose": "用摊手把刚才的发现原样还给她。",
+      "layout": "达妮卡近景，隔薇斯纳肩平视，65mm。",
+      "camera": "固定，留左侧视线空间。",
+      "entry": "薇斯纳从画左慢慢抬头，达妮卡已抬眼等她。",
+      "action": "达妮卡向左摊开黑手套。薇斯纳停了一下，低头缩回手。",
+      "exit": "掌心空着，停在两人中间，毯下鼓起一点。",
+      "sound": "达妮卡：你的呢？尾音平，不催。毯子窸窣。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·毛毯"
+      ],
+      "frames": 40,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S67-00c.png",
+      "guides": [
+        {
+          "frame": 10,
+          "file": "inputs/keys/v004/S67-10.png"
+        },
+        {
+          "frame": 18,
+          "file": "inputs/keys/v004/S67-18.png"
+        },
+        {
+          "frame": 34,
+          "file": "inputs/keys/v004/S67-34.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S68",
+      "storyboard_id": "SHOT-EP001-068",
+      "source": "EP001-SC004",
+      "start": 2980,
+      "end": 3044,
+      "purpose": "重复同一个尺寸和光位，让她的秘密也无处可藏。",
+      "layout": "复用第一盒的俯角与镜高，稍宽的桌面特写，75mm。",
+      "camera": "不动，先留空半个盒宽，等它自己挤进来。",
+      "entry": "第一盒在右，左边只有一截起伏的毯沿。",
+      "action": "另一只同款铁盒从毯下分两次顶出来。白手套退开，第二条封纸露全。最后二十六格留给两盒同框。",
+      "exit": "两道封条都完好，左盒稍稍歪出一个角。",
+      "sound": "铁皮先蹭布，后碰桌。第二下比第一下轻。两人都不出声。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "道具·毛毯",
+        "道具·饵盒",
+        "道具·折椅与小桌"
+      ],
+      "frames": 64,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S68-00.png",
+      "guides": [
+        {
+          "frame": 38,
+          "file": "inputs/keys/v003/S68-38.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S69",
+      "storyboard_id": "SHOT-EP001-069",
+      "source": "EP001-SC004",
+      "start": 3044,
+      "end": 3092,
+      "purpose": "达妮卡先管两盒有没有对齐，薇斯纳才笑出声。",
+      "layout": "高于桌面半臂的双人近景，50mm，盒子在下沿。",
+      "camera": "由盒沿缓抬到肩线。",
+      "entry": "左盒歪着，达妮卡的食指悬在盒角，薇斯纳低着头。",
+      "action": "黑手套只往前推了半指。两盖齐平，薇斯纳肩头抖了两下，一头埋进达妮卡右肩。",
+      "exit": "薇斯纳额头抵在画面靠左的那侧肩头，达妮卡右肩微沉。",
+      "sound": "盒角微微一嗒，压着的笑从鼻子里漏出来。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·饵盒",
+        "道具·折椅与小桌",
+        "道具·毛毯",
+        "道具·小灯"
+      ],
+      "frames": 48,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S69-00b.png",
+      "guides": [
+        {
+          "frame": 7,
+          "file": "inputs/keys/v004/S69-07.png"
+        },
+        {
+          "frame": 36,
+          "file": "inputs/keys/v004/S69-36.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S70",
+      "storyboard_id": "SHOT-EP001-070",
+      "source": "EP001-SC004",
+      "start": 3092,
+      "end": 3168,
+      "purpose": "不说破她记得哪边疼。让笑声和这个动作自己说明。",
+      "layout": "正面双人中景，椅背上沿低于肩，40mm。",
+      "camera": "守住达妮卡中轴，轻轻拉开半人宽，整次换边不切。",
+      "entry": "薇斯纳正靠在达妮卡右肩，位置在画左，毯角跟着笑轻颤。",
+      "action": "她瞥见被压低的肩，嘴角仍弯着，先抬下巴卸力。裹毯起身绕过相邻的椅背，越过达妮卡身后从画右探回，轻靠左肩。达妮卡的头向她偏了一点。",
+      "exit": "金发落在画右，毯角重新颤起来。两只盒子仍并排。",
+      "sound": "笑声中间只断一口气，重心移开时椅子轻响，到左肩上把那口笑接完。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·毛毯",
+        "道具·折椅与小桌",
+        "道具·饵盒",
+        "道具·小灯",
+        "地点·湖畔钓台"
+      ],
+      "frames": 76,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S70-00.png",
+      "guides": [
+        {
+          "frame": 35,
+          "file": "inputs/keys/v003/S70-35b.png"
+        },
+        {
+          "frame": 71,
+          "file": "inputs/keys/v003/S70-71b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S71",
+      "storyboard_id": "SHOT-EP001-071",
+      "source": "EP001-SC005",
+      "start": 3168,
+      "end": 3244,
+      "purpose": "两个熟面孔又坐回原来的左右，休假终于不用赶了。",
+      "layout": "喷泉水面反打岸边的全景，略低，32mm。",
+      "camera": "从空水底缓抬到池沿，椅子、树篱与两个人同框。",
+      "entry": "一枚亮斑在空池底晃，倒影里一左一右两把折椅。",
+      "action": "画左的薇斯纳伸手指着清澈见底的池子，回头等达妮卡看。达妮卡手握蓝竿站在自己的折椅前，目光沿池底走一圈。",
+      "exit": "水里只有她们的倒影。达妮卡点一下头。",
+      "sound": "喷泉落水。薇斯纳：特意挑的，一条鱼都没有！“都”字扬起来。",
+      "overlay": "十七号　又是同一天休假",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·王宫后花园",
+        "道具·折椅与小桌",
+        "道具·双竿钓组"
+      ],
+      "frames": 76,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S71-00.png",
+      "guides": [
+        {
+          "frame": 53,
+          "file": "inputs/keys/v003/S71-53c.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S72",
+      "storyboard_id": "SHOT-EP001-072",
+      "source": "EP001-SC005",
+      "start": 3244,
+      "end": 3294,
+      "purpose": "让达妮卡接受“没有鱼”这件事，比听见有鱼还高兴。",
+      "layout": "正面中景，胸高，50mm。",
+      "camera": "前半定机，后半顺钓线朝右带过亮水面。",
+      "entry": "达妮卡在右，黑手套握蓝结竿。薇斯纳还站在左椅前。",
+      "action": "达妮卡下眼睑微弯，抛竿后把竿柄压进支架。竿尖回弹，背景树篱跟着动了一下。",
+      "exit": "一小簇月桂叶逆着风往里缩。",
+      "sound": "卷线器一声轻响，浮漂点水。远处传来很轻的木桶磕碰。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "人物·薇斯纳",
+        "道具·双竿钓组",
+        "地点·王宫后花园",
+        "道具·折椅与小桌"
+      ],
+      "frames": 50,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S72-00b.png",
+      "guides": [
+        {
+          "frame": 17,
+          "file": "inputs/keys/v004/S72-17.png"
+        },
+        {
+          "frame": 35,
+          "file": "inputs/keys/v004/S72-35.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S73",
+      "storyboard_id": "SHOT-EP001-073",
+      "source": "EP001-SC005",
+      "start": 3294,
+      "end": 3341,
+      "purpose": "只把池里即将有鱼的事告诉观众。",
+      "layout": "树篱背面近景，正俯，55mm，裁在肘下。",
+      "camera": "定机，不随手向上摇。",
+      "entry": "叶隙下是一只桶，卫兵袖口压着桶沿，桶里两条鲈鱼的尾巴朝上。",
+      "action": "卫兵把桶口倾向池子，女仆两手从另一头按住边沿。鱼身滑回桶里，两张小纸签粘在尾鳍上。",
+      "exit": "桶停在叶墙里，手指还按着，不露任何脸。",
+      "sound": "桶水咣当一声，金属扣被手按哑。",
+      "overlay": "",
+      "assets": [
+        "地点·王宫后花园",
+        "人物·卫兵",
+        "人物·小女仆",
+        "道具·木提桶",
+        "人物·鲈鱼",
+        "道具·鱼尾价签"
+      ],
+      "frames": 47,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S73-00.png",
+      "guides": [
+        {
+          "frame": 19,
+          "file": "inputs/keys/v003/S73-19.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S74",
+      "storyboard_id": "SHOT-EP001-074",
+      "source": "EP001-SC005",
+      "start": 3341,
+      "end": 3375,
+      "purpose": "照着清早的构图做一次相反的事。",
+      "layout": "侧前低机位，椅背与弯膝同高，65mm。",
+      "camera": "画面钉在左椅原来的位置。",
+      "entry": "薇斯纳背对左椅弯膝，达妮卡在右侧落座，右手搭着左椅靠框。",
+      "action": "黑手套骤然向画右抽，椅子沿铺石斜滑至达妮卡膝前，薇斯纳还在往下坐。",
+      "exit": "衣摆下只剩空气，折椅仍张开。",
+      "sound": "第三次用晨间抽椅的同一声短风“咻！”，结尾补一记椅脚擦石。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·折椅与小桌",
+        "地点·王宫后花园"
+      ],
+      "frames": 34,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S74-00.png",
+      "guides": [
+        {
+          "frame": 23,
+          "file": "inputs/keys/v003/S74-23b.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S75",
+      "storyboard_id": "SHOT-EP001-075",
+      "source": "EP001-SC005",
+      "start": 3375,
+      "end": 3444,
+      "purpose": "让她以为这次赢定了。",
+      "layout": "平视双人中全景，40mm，脚下留出空隙。",
+      "camera": "微退到翼尖和鞋底都入画，停住。",
+      "entry": "薇斯纳还在左边往下落，椅子已经抽空，翼根一绷。",
+      "action": "双翼扇下，她在原椅面高度悬住，慢条斯理翘起腿，朝右扬下巴。达妮卡只看那把椅子。",
+      "exit": "薇斯纳轻松悬坐。达妮卡的视线落在空椅面上。",
+      "sound": "翼声托起一句。薇斯纳：哎呀，忘了我会飞啦？故意学对方先前的平调，到“飞”才扬高。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·折椅与小桌",
+        "地点·王宫后花园"
+      ],
+      "frames": 69,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S75-00b.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S76",
+      "storyboard_id": "SHOT-EP001-076",
+      "source": "EP001-SC005",
+      "start": 3444,
+      "end": 3496,
+      "purpose": "拿走椅子的理由由脚说出来。",
+      "layout": "从空椅侧面看的中景，略低，50mm。",
+      "camera": "从达妮卡的眼睛往下摇至鞋跟，跟住落点。",
+      "entry": "达妮卡已经坐稳，左边的空椅在她前面，双脚仍着地。",
+      "action": "达妮卡略向后靠，把两只脚一先一后搁上椅面。第二只鞋跟落稳，布面下陷。",
+      "exit": "脚架好了，空椅变成脚凳。",
+      "sound": "达妮卡：没忘。两字说完才听到第二只鞋跟那一声。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "道具·折椅与小桌",
+        "地点·王宫后花园"
+      ],
+      "frames": 52,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S76-00b.png",
+      "guides": [
+        {
+          "frame": 44,
+          "file": "inputs/keys/v003/S76-44.png"
+        }
+      ],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S77",
+      "storyboard_id": "SHOT-EP001-077",
+      "source": "EP001-SC005",
+      "start": 3496,
+      "end": 3552,
+      "purpose": "给观众时间自己看出谁会先累。",
+      "layout": "正面双人全景，坐姿胸高平视，35mm，喷泉居中，左侧悬空的鞋底下留半个椅面高的亮地。",
+      "camera": "锁定机位，完整等两拍。",
+      "entry": "左边悬空翘腿，右边两脚搁好。喷泉从两人之间落下。",
+      "action": "水柱起落两轮。第一轮薇斯纳还昂着下巴，第二轮翘起的脚往下滑了一点。达妮卡安然不动。",
+      "exit": "鞋尖压低，薇斯纳向右偷看。",
+      "sound": "两拍只听喷泉哗啦啦。撤掉配乐、翅膀声和环境闲声。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·王宫后花园",
+        "道具·折椅与小桌"
+      ],
+      "frames": 56,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S77-00c.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S78",
+      "storyboard_id": "SHOT-EP001-078",
+      "source": "EP001-SC005",
+      "start": 3552,
+      "end": 3624,
+      "purpose": "让翅膀先替嘴服软。",
+      "layout": "薇斯纳中近景，侧前平视，55mm，翼根与脸同画面。",
+      "camera": "轻跟她下沉的那一点，随即停住。",
+      "entry": "薇斯纳往画右瞟，翘起的腿不及刚才高，薄翼拍幅还大。",
+      "action": "翅膀越拍越快。她把膝盖偷偷往上提，脸上还端着笑，一句话问到最后，身体又沉下一寸。",
+      "exit": "她直看达妮卡，停在略低的位置，笑意绷住。",
+      "sound": "翼声从稀到密。薇斯纳：达妮卡，什么时候还我？开口前先换一口气。",
+      "overlay": "",
+      "assets": [
+        "人物·薇斯纳",
+        "地点·王宫后花园"
+      ],
+      "frames": 72,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S78-00.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S79",
+      "storyboard_id": "SHOT-EP001-079",
+      "source": "EP001-SC005",
+      "start": 3624,
+      "end": 3678,
+      "purpose": "把清晨的约定变成一道眼下解不开的条件。",
+      "layout": "达妮卡近景，平视，75mm，画面下缘虚入两只鞋尖。",
+      "camera": "固定，台词说完仍不切。",
+      "entry": "达妮卡枕着椅背，眼睛看向画左，脚仍在另一把椅子上。",
+      "action": "她朝空池子望一眼，再把视线递回画左。说完，眼睛在笑，嘴角不动。",
+      "exit": "她继续靠好，镜中空池一角发亮。",
+      "sound": "达妮卡：钓一条就还你。重音和清晨“钓一条就走”对齐，尾音收平。",
+      "overlay": "",
+      "assets": [
+        "人物·达妮卡",
+        "地点·王宫后花园",
+        "道具·折椅与小桌"
+      ],
+      "frames": 54,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S79-00.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S80",
+      "storyboard_id": "SHOT-EP001-080",
+      "source": "EP001-SC005",
+      "start": 3678,
+      "end": 3727,
+      "purpose": "最后的救星偏偏想把事情做得天衣无缝。",
+      "layout": "树篱后大特写，微俯，85mm。",
+      "camera": "先对准两条尾鳍，焦点落到其中一枚纸角。",
+      "entry": "木桶在树篱下扶正，卫兵托住桶底，小女仆一手压桶沿。",
+      "action": "小女仆腾出两指，捏起最近一枚价签的一角，先抿平弯折处，再换个舒服的捏法。",
+      "exit": "纸角绷出小三角，尚未撕开。",
+      "sound": "喷泉隔着叶墙发闷，指甲轻刮湿纸，先不出撕裂声。",
+      "overlay": "",
+      "assets": [
+        "人物·卫兵",
+        "人物·小女仆",
+        "道具·木提桶",
+        "人物·鲈鱼",
+        "道具·鱼尾价签",
+        "地点·王宫后花园"
+      ],
+      "frames": 49,
+      "camera_mode": "focus",
+      "first": "inputs/keys/v003/S80-00.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S81",
+      "storyboard_id": "SHOT-EP001-081",
+      "source": "EP001-SC005",
+      "start": 3727,
+      "end": 3765,
+      "purpose": "让观众和薇斯纳同时认出开头的声音。",
+      "layout": "纸签与尾鳍极近特写，侧逆光，100mm。",
+      "camera": "沿揭起的纸角短移半寸，停。",
+      "entry": "纸角在两指间绷紧，尾鳍下沿水珠发亮。",
+      "action": "纸层从粘接处裂开，走到正中间，半张纸翘在空中，手指还没松。",
+      "exit": "一半在手里，一半还贴着鱼尾。",
+      "sound": "重放片头那条干净的“嘶啦”，只用撕到一半的长度，响度压过喷泉。",
+      "overlay": "",
+      "assets": [
+        "人物·小女仆",
+        "人物·鲈鱼",
+        "道具·鱼尾价签"
+      ],
+      "frames": 38,
+      "camera_mode": "move",
+      "first": "inputs/keys/v003/S81-00.png",
+      "guides": [],
+      "engine": "FL2VA"
+    },
+    {
+      "id": "S82",
+      "storyboard_id": "SHOT-EP001-082",
+      "source": "EP001-SC005",
+      "start": 3765,
+      "end": 3840,
+      "purpose": "把最后一眼留给停住的手，让那声喊直接把画面切黑。",
+      "layout": "保持鱼尾极近特写，纸签斜角和片头同向，100mm。",
+      "camera": "定机不回人物，最后四格黑场。",
+      "entry": "半张纸翘在空中，手指和尾鳍还牵在一起。",
+      "action": "第一声惊喊让手抖了一下。纸角颤了两次便僵住，始终没有撕断。第七十一格最后一个字落下，硬切黑。",
+      "exit": "黑场，既不倒鱼，也不给答复。",
+      "sound": "[OS] 薇斯纳：别撕了！连签儿一块儿倒！第一句破音，两句之间抢半口气，喊到“倒”一起断声。",
+      "overlay": "",
+      "assets": [
+        "人物·小女仆",
+        "人物·鲈鱼",
+        "道具·鱼尾价签"
+      ],
+      "frames": 75,
+      "camera_mode": "locked",
+      "first": "inputs/keys/v003/S82-00.png",
+      "guides": [],
+      "engine": "FL2VA"
+    }
+  ],
+  "speech": [
+    {
+      "speaker": "达妮卡",
+      "text": "钓一条就走。",
+      "tag": "",
+      "shot": "S10",
+      "frames": [
+        341,
+        370
+      ],
+      "id": "D01",
+      "file": "inputs/audio/v001/clips/D01.wav",
+      "sha256": "61a227265b88df27672d3d2b76de03c979148b2d005702dc73194d23bdf63a17"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "抄网挪挪，硌着我了。",
+      "tag": "",
+      "shot": "S14",
+      "frames": [
+        490,
+        532
+      ],
+      "id": "D02",
+      "file": "inputs/audio/v001/clips/D02.wav",
+      "sha256": "ce6aef26beef6469aba4e4586e925b9517c5b0cff4e414442cd6edf1b5ad1e2b"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "好歹叫声哎呀嘛！",
+      "tag": "",
+      "shot": "S15",
+      "frames": [
+        562,
+        597
+      ],
+      "id": "D03",
+      "file": "inputs/audio/v001/clips/D03.wav",
+      "sha256": "7ae0822d28d1ddb31f3d2fcbfd580773d7473162587911d53024ff729f997060"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "哎呀。",
+      "tag": "",
+      "shot": "S16",
+      "frames": [
+        637,
+        649
+      ],
+      "id": "D04",
+      "file": "inputs/audio/v001/clips/D04.wav",
+      "sha256": "88b839ed343c298cf9674873b03af31d230ba323261308a5efcaba724630c1ac"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "晚了！",
+      "tag": "",
+      "shot": "S17",
+      "frames": [
+        660,
+        676
+      ],
+      "id": "D05",
+      "file": "inputs/audio/v001/clips/D05.wav",
+      "sha256": "9345415fea0e0e10d0ed9762c73afbd857aa1678b39c976b918c0576efd0d4c3"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "还等我吃完？怕我噎着呀？",
+      "tag": "",
+      "shot": "S24",
+      "frames": [
+        994,
+        1041
+      ],
+      "id": "D06",
+      "file": "inputs/audio/v001/clips/D06.wav",
+      "sha256": "948db270ab2567159cbcf997b6748ac5aba543bea2b066274020c4182c857831"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "怕你把油蹭上去。",
+      "tag": "",
+      "shot": "S25",
+      "frames": [
+        1061,
+        1092
+      ],
+      "id": "D07",
+      "file": "inputs/audio/v001/clips/D07.wav",
+      "sha256": "bfe6d44b24a3111d07f2234551de4a73eae43fc59339e731411162358e664836"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "又疼啦？收竿吧。",
+      "tag": "",
+      "shot": "S27",
+      "frames": [
+        1166,
+        1229
+      ],
+      "id": "D08",
+      "file": "inputs/audio/v001/clips/D08.wav",
+      "sha256": "3bbbd6e91b7d1c00b715fd592b025a83387b8b43b4af31e230a2ab49a11d622e"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "可你都等了一天了。",
+      "tag": "",
+      "shot": "S28",
+      "frames": [
+        1251,
+        1281
+      ],
+      "id": "D09",
+      "file": "inputs/audio/v001/clips/D09.wav",
+      "sha256": "6be5349ac65aa27db7700744cb2b70581e0c3a7117c3566367cdd3e7c73e35e3"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "你不也……",
+      "tag": "",
+      "shot": "S29",
+      "frames": [
+        1296,
+        1318
+      ],
+      "id": "D10",
+      "file": "inputs/audio/v001/clips/D10.wav",
+      "sha256": "f3c02a649053e274cfe30f67143c18217375c2e7c853160f4240135aaf0485cf"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "再来一回！",
+      "tag": "",
+      "shot": "S42",
+      "frames": [
+        1825,
+        1843
+      ],
+      "id": "D11",
+      "file": "inputs/audio/v001/clips/D11.wav",
+      "sha256": "0ca3072a8d7e3699184c12a1cb181fac99ded550b373ec67495b8919865fdaf5"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "它同意了。",
+      "tag": "",
+      "shot": "S43",
+      "frames": [
+        1861,
+        1879
+      ],
+      "id": "D12",
+      "file": "inputs/audio/v001/clips/D12.wav",
+      "sha256": "1ce9feca95b8762d7e15022174187a70a4b6fac49b90a4b9cd6a7cb05e35e193"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "哎呀。",
+      "tag": "",
+      "shot": "S46",
+      "frames": [
+        1969,
+        1981
+      ],
+      "id": "D13",
+      "file": "inputs/audio/v001/clips/D13.wav",
+      "sha256": "88b839ed343c298cf9674873b03af31d230ba323261308a5efcaba724630c1ac"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "偏挑这时候？！",
+      "tag": "",
+      "shot": "S47",
+      "frames": [
+        2000,
+        2029
+      ],
+      "id": "D14",
+      "file": "inputs/audio/v001/clips/D14.wav",
+      "sha256": "483cbb6cea58de505403c5fbce55c4ebffa7db5865fb3cbb563d893091c2ce56"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "这回晚了吗？",
+      "tag": "",
+      "shot": "S48",
+      "frames": [
+        2052,
+        2073
+      ],
+      "id": "D15",
+      "file": "inputs/audio/v001/clips/D15.wav",
+      "sha256": "691123077eeabd6ee064ae58e315e7ebc053010cd0f90deb5bbb801118fd7976"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "扯红的！",
+      "tag": "",
+      "shot": "S53",
+      "frames": [
+        2270,
+        2288
+      ],
+      "id": "D16",
+      "file": "inputs/audio/v001/clips/D16.wav",
+      "sha256": "8cc1b5ab9718fa91ab59dbc67fb726dfff640f3a960628ce13e06ec5c68a8960"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "我能不认识吗！",
+      "tag": "",
+      "shot": "S54",
+      "frames": [
+        2291,
+        2327
+      ],
+      "id": "D17",
+      "file": "inputs/audio/v001/clips/D17.wav",
+      "sha256": "cf16c8d36ca2276428ef079e53f04affed1a41a6d596490ac51761b1e9c5929f"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "薇斯纳。",
+      "tag": "",
+      "shot": "S61",
+      "frames": [
+        2671,
+        2685
+      ],
+      "id": "D18",
+      "file": "inputs/audio/v001/clips/D18.wav",
+      "sha256": "cf140f8e9fa35d9b35ba14818c0584e5501fd697ea3ef45f1f89dff28e752469"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "那条，算一人半条。",
+      "tag": "",
+      "shot": "S64",
+      "frames": [
+        2782,
+        2822
+      ],
+      "id": "D19",
+      "file": "inputs/audio/v001/clips/D19.wav",
+      "sha256": "23587fa8616ff2cf5195a529ea3094b14d03258183672aa294eccec247f6d798"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "还差半条。借我点饵？",
+      "tag": "",
+      "shot": "S65",
+      "frames": [
+        2828,
+        2884
+      ],
+      "id": "D20",
+      "file": "inputs/audio/v001/clips/D20.wav",
+      "sha256": "1e5b612ea77911cbafb4608f560dfaae1ab06955453c9f9b8f02ca5451ab957a"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "你的呢？",
+      "tag": "",
+      "shot": "S67",
+      "frames": [
+        2947,
+        2963
+      ],
+      "id": "D21",
+      "file": "inputs/audio/v001/clips/D21.wav",
+      "sha256": "2256bb1a207c2df7ad690a7ed837641c7844cc24166ab5cb81186515cdcee0a7"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "特意挑的，一条鱼都没有！",
+      "tag": "",
+      "shot": "S71",
+      "frames": [
+        3176,
+        3231
+      ],
+      "id": "D22",
+      "file": "inputs/audio/v001/clips/D22.wav",
+      "sha256": "be203ead547a4a0cb215b3147765a7fe19c4c60fc9bf18308208b86d1fabdd93"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "哎呀，忘了我会飞啦？",
+      "tag": "",
+      "shot": "S75",
+      "frames": [
+        3381,
+        3438
+      ],
+      "id": "D23",
+      "file": "inputs/audio/v001/clips/D23.wav",
+      "sha256": "1637e6473402d3f603c0c0df27a85f39d6c5af7288c9ae4dd834283d99b956df"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "没忘。",
+      "tag": "",
+      "shot": "S76",
+      "frames": [
+        3457,
+        3470
+      ],
+      "id": "D24",
+      "file": "inputs/audio/v001/clips/D24.wav",
+      "sha256": "c842e1cbcfd6f02b1761e65ba95c58547137cfde9f9491672661f67aa1193fa2"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "达妮卡，什么时候还我？",
+      "tag": "",
+      "shot": "S78",
+      "frames": [
+        3562,
+        3616
+      ],
+      "id": "D25",
+      "file": "inputs/audio/v001/clips/D25.wav",
+      "sha256": "fd4b9f2c03899948668946a4a8c8f384527fb7a549b2c9581797f8baadfe5d5c"
+    },
+    {
+      "speaker": "达妮卡",
+      "text": "钓一条就还你。",
+      "tag": "",
+      "shot": "S79",
+      "frames": [
+        3632,
+        3673
+      ],
+      "id": "D26",
+      "file": "inputs/audio/v001/clips/D26.wav",
+      "sha256": "1b23e2118985ccef334c6dfb3a7b3e62952853111db7bf2c4aaa0f7eabec1acf"
+    },
+    {
+      "speaker": "薇斯纳",
+      "text": "别撕了！连签儿一块儿倒！",
+      "tag": "OS",
+      "shot": "S82",
+      "frames": [
+        3779,
+        3836
+      ],
+      "id": "D27",
+      "file": "inputs/audio/v001/clips/D27.wav",
+      "sha256": "4dc69987d73b87f78467b99330e912b4764e3332baff8fcade3555eb35702d47"
+    }
+  ],
+  "laughs": [
+    {
+      "id": "L1",
+      "frames": [
+        3065,
+        3100
+      ],
+      "file": "inputs/audio/v001/clips/L1.wav",
+      "speaker": "薇斯纳"
+    },
+    {
+      "id": "L1b",
+      "frames": [
+        3103,
+        3121
+      ],
+      "file": "inputs/audio/v001/clips/L1b.wav",
+      "speaker": "薇斯纳"
+    },
+    {
+      "id": "L2",
+      "frames": [
+        3141,
+        3166
+      ],
+      "file": "inputs/audio/v001/clips/L2.wav",
+      "speaker": "薇斯纳"
+    }
+  ],
+  "overlays": [
+    {
+      "shot": "S01",
+      "text": "薇斯纳，冬契军总司令",
+      "source": "EP001-SC001"
+    },
+    {
+      "shot": "S04",
+      "text": "达妮卡，宫廷女仆长",
+      "source": "EP001-SC001"
+    },
+    {
+      "shot": "S08",
+      "text": "七点一刻　三个月来头回同休",
+      "source": "EP001-SC002"
+    },
+    {
+      "shot": "S20",
+      "text": "正午",
+      "source": "EP001-SC002"
+    },
+    {
+      "shot": "S26",
+      "text": "下午五点",
+      "source": "EP001-SC002"
+    },
+    {
+      "shot": "S71",
+      "text": "十七号　又是同一天休假",
+      "source": "EP001-SC005"
+    }
+  ],
+  "key_slots": 243,
+  "key_paths": 235,
+  "assets": 28,
+  "animatic": {
+    "file": "revisions/animatic/v003/animatic.mp4",
+    "canvas": [
+      1280,
+      784
+    ],
+    "fps": 24,
+    "frames": 3840,
+    "seconds": 160.0,
+    "audio_hz": 48000,
+    "channels": 2
+  },
+  "dialogue": {
+    "file": "inputs/audio/v001/dialogue.wav",
+    "samples": 7680000,
+    "channels": 1,
+    "rate": 48000
+  },
+  "preview": {
+    "file": "inputs/audio/v001/preview.wav",
+    "samples": 7680000,
+    "channels": 2,
+    "rate": 48000
+  },
+  "cut": {
+    "file": "exports/v002/film.mp4",
+    "canvas": [
+      1920,
+      810
+    ],
+    "fps": 24,
+    "frames": 3375,
+    "seconds": 140.625,
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "b8cf71f9ac5e0b7591bc27e29f430a2aeded72a6b8970a734b305a3ec22285f3",
+    "mix": {
+      "file": "inputs/audio/v003/mix.wav",
+      "samples": 6750000,
+      "channels": 2,
+      "rate": 48000
+    },
+    "shots": [
+      {
+        "id": "S01",
+        "start": 0,
+        "end": 46,
+        "file": "results/S01/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S02",
+        "start": 46,
+        "end": 80,
+        "file": "results/S02/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 33
+      },
+      {
+        "id": "S03",
+        "start": 80,
+        "end": 113,
+        "file": "results/S03/v004/take.mp4",
+        "retimed": false,
+        "correction_frames": 23
+      },
+      {
+        "id": "S04",
+        "start": 113,
+        "end": 156,
+        "file": "results/S04/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S05",
+        "start": 156,
+        "end": 195,
+        "file": "results/S05/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S06",
+        "start": 195,
+        "end": 220,
+        "file": "results/S06/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S07",
+        "start": 220,
+        "end": 240,
+        "file": "results/S07/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 20
+      },
+      {
+        "id": "S08",
+        "start": 240,
+        "end": 308,
+        "file": "results/S08/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 44
+      },
+      {
+        "id": "S09",
+        "start": 308,
+        "end": 332,
+        "file": "results/S09/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S10",
+        "start": 332,
+        "end": 380,
+        "file": "results/S10/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 29
+      },
+      {
+        "id": "S11",
+        "start": 380,
+        "end": 415,
+        "file": "results/S11/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S12",
+        "start": 415,
+        "end": 437,
+        "file": "results/S12/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S13",
+        "start": 437,
+        "end": 485,
+        "file": "results/S13/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S14",
+        "start": 485,
+        "end": 549,
+        "file": "results/S14/v001/take.mp4",
+        "retimed": true,
+        "correction_frames": 0
+      },
+      {
+        "id": "S15",
+        "start": 549,
+        "end": 605,
+        "file": "results/S15/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 43
+      },
+      {
+        "id": "S16",
+        "start": 605,
+        "end": 658,
+        "file": "results/S16/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S17",
+        "start": 658,
+        "end": 684,
+        "file": "results/S17/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 19
+      },
+      {
+        "id": "S18",
+        "start": 684,
+        "end": 724,
+        "file": "results/S18/v004/take.mp4",
+        "retimed": false,
+        "correction_frames": 40
+      },
+      {
+        "id": "S19",
+        "start": 724,
+        "end": 759,
+        "file": "results/S19/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 35
+      },
+      {
+        "id": "S20",
+        "start": 759,
+        "end": 855,
+        "file": "results/S20/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 84
+      },
+      {
+        "id": "S21",
+        "start": 855,
+        "end": 890,
+        "file": "results/S21/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 9
+      },
+      {
+        "id": "S22",
+        "start": 890,
+        "end": 930,
+        "file": "results/S22/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 40
+      },
+      {
+        "id": "S23",
+        "start": 930,
+        "end": 984,
+        "file": "results/S23/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 54
+      },
+      {
+        "id": "S24",
+        "start": 984,
+        "end": 1054,
+        "file": "results/S24/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 41
+      },
+      {
+        "id": "S25",
+        "start": 1054,
+        "end": 1116,
+        "file": "results/S25/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S26",
+        "start": 1116,
+        "end": 1160,
+        "file": "results/S26/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S27",
+        "start": 1160,
+        "end": 1234,
+        "file": "results/S27/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 53
+      },
+      {
+        "id": "S28",
+        "start": 1234,
+        "end": 1294,
+        "file": "results/S28/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 44
+      },
+      {
+        "id": "S29",
+        "start": 1294,
+        "end": 1330,
+        "file": "results/S29/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S30",
+        "start": 1330,
+        "end": 1378,
+        "file": "results/S30/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S31",
+        "start": 1378,
+        "end": 1416,
+        "file": "results/S31/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S32",
+        "start": 1416,
+        "end": 1459,
+        "file": "results/S32/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 15
+      },
+      {
+        "id": "S33",
+        "start": 1459,
+        "end": 1490,
+        "file": "results/S33/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 11
+      },
+      {
+        "id": "S34",
+        "start": 1490,
+        "end": 1532,
+        "file": "results/S34/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 20
+      },
+      {
+        "id": "S35",
+        "start": 1532,
+        "end": 1566,
+        "file": "results/S35/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 10
+      },
+      {
+        "id": "S36",
+        "start": 1566,
+        "end": 1592,
+        "file": "results/S36/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S37",
+        "start": 1592,
+        "end": 1622,
+        "file": "results/S37/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S38",
+        "start": 1622,
+        "end": 1672,
+        "file": "results/S38/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 36,
+        "correction_windows": [
+          {
+            "range": [
+              14,
+              50
+            ],
+            "cells": [
+              [
+                "inputs/keys/v004/S38-16.png",
+                5
+              ],
+              [
+                "inputs/keys/v005/S38-21.png",
+                4
+              ],
+              [
+                "inputs/keys/v004/S38-24.png",
+                6
+              ],
+              [
+                "inputs/keys/v003/S38-32.png",
+                7
+              ],
+              [
+                "inputs/keys/v005/S38-40.png",
+                7
+              ],
+              [
+                "inputs/keys/v004/S38-46.png",
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "S39",
+        "start": 1672,
+        "end": 1714,
+        "file": "results/S39/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 24,
+        "correction_windows": [
+          {
+            "range": [
+              8,
+              32
+            ],
+            "cells": [
+              [
+                "inputs/keys/v004/S39-09.png",
+                4
+              ],
+              [
+                "inputs/keys/v005/S39-14.png",
+                5
+              ],
+              [
+                "inputs/keys/v004/S39-20.png",
+                5
+              ],
+              [
+                "inputs/keys/v005/S39-24.png",
+                5
+              ],
+              [
+                "inputs/keys/v003/S39-29b.png",
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "S40",
+        "start": 1714,
+        "end": 1766,
+        "file": "results/S40/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 52,
+        "correction_windows": [
+          {
+            "range": [
+              0,
+              52
+            ],
+            "cells": [
+              [
+                0,
+                6
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                14,
+                1
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                18,
+                2
+              ],
+              [
+                20,
+                2
+              ],
+              [
+                22,
+                1
+              ],
+              [
+                24,
+                1
+              ],
+              [
+                26,
+                1
+              ],
+              [
+                28,
+                1
+              ],
+              [
+                30,
+                1
+              ],
+              [
+                32,
+                1
+              ],
+              [
+                34,
+                2
+              ],
+              [
+                36,
+                2
+              ],
+              [
+                38,
+                2
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                42,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "S41",
+        "start": 1766,
+        "end": 1816,
+        "file": "results/S41/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 18
+      },
+      {
+        "id": "S42",
+        "start": 1816,
+        "end": 1854,
+        "file": "results/S42/v001/take.mp4",
+        "retimed": true,
+        "correction_frames": 0
+      },
+      {
+        "id": "S43",
+        "start": 1854,
+        "end": 1889,
+        "file": "results/S43/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 33
+      },
+      {
+        "id": "S44",
+        "start": 1889,
+        "end": 1910,
+        "file": "results/S44/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S45",
+        "start": 1910,
+        "end": 1952,
+        "file": "results/S45/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S46",
+        "start": 1952,
+        "end": 1996,
+        "file": "results/S46/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S47",
+        "start": 1996,
+        "end": 2034,
+        "file": "results/S47/v001/take.mp4",
+        "retimed": true,
+        "correction_frames": 0
+      },
+      {
+        "id": "S48",
+        "start": 2034,
+        "end": 2078,
+        "file": "results/S48/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 28
+      },
+      {
+        "id": "S49",
+        "start": 2078,
+        "end": 2126,
+        "file": "results/S49/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 33
+      },
+      {
+        "id": "S50",
+        "start": 2126,
+        "end": 2177,
+        "file": "results/S50/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 36
+      },
+      {
+        "id": "S51",
+        "start": 2177,
+        "end": 2212,
+        "file": "results/S51/v002/take.mp4",
+        "retimed": true,
+        "correction_frames": 19
+      },
+      {
+        "id": "S52",
+        "start": 2212,
+        "end": 2252,
+        "file": "results/S52/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S53",
+        "start": 2252,
+        "end": 2289,
+        "file": "results/S53/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S54",
+        "start": 2289,
+        "end": 2329,
+        "file": "results/S54/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S55",
+        "start": 2329,
+        "end": 2371,
+        "file": "results/S55/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 31
+      },
+      {
+        "id": "S56",
+        "start": 2371,
+        "end": 2411,
+        "file": "results/S56/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S57",
+        "start": 2411,
+        "end": 2457,
+        "file": "results/S57/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 8
+      },
+      {
+        "id": "S58",
+        "start": 2457,
+        "end": 2513,
+        "file": "results/S58/v004/take.mp4",
+        "retimed": false,
+        "correction_frames": 56
+      },
+      {
+        "id": "S59",
+        "start": 2513,
+        "end": 2561,
+        "file": "results/S59/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S60",
+        "start": 2561,
+        "end": 2633,
+        "file": "results/S60/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S61",
+        "start": 2633,
+        "end": 2691,
+        "file": "results/S61/v001/take.mp4",
+        "retimed": true,
+        "correction_frames": 0
+      },
+      {
+        "id": "S62",
+        "start": 2691,
+        "end": 2736,
+        "file": "results/S62/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S63",
+        "start": 2736,
+        "end": 2778,
+        "file": "results/S63/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 7
+      },
+      {
+        "id": "S64",
+        "start": 2778,
+        "end": 2826,
+        "file": "results/S64/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S65",
+        "start": 2826,
+        "end": 2886,
+        "file": "results/S65/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 38
+      },
+      {
+        "id": "S66",
+        "start": 2886,
+        "end": 2940,
+        "file": "results/S66/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S67",
+        "start": 2940,
+        "end": 2980,
+        "file": "results/S67/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 9
+      },
+      {
+        "id": "S68",
+        "start": 2980,
+        "end": 3044,
+        "file": "results/S68/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 64
+      },
+      {
+        "id": "S69",
+        "start": 3044,
+        "end": 3092,
+        "file": "results/S69/v003/take.mp4",
+        "retimed": false,
+        "correction_frames": 15
+      },
+      {
+        "id": "S70",
+        "start": 3092,
+        "end": 3168,
+        "file": "results/S70/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S71",
+        "start": 3168,
+        "end": 3244,
+        "file": "results/S71/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 35
+      },
+      {
+        "id": "S72",
+        "start": 3244,
+        "end": 3294,
+        "file": "results/S72/v002/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S73",
+        "start": 3294,
+        "end": 3341,
+        "file": "results/S73/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      },
+      {
+        "id": "S74",
+        "start": 3341,
+        "end": 3375,
+        "file": "results/S74/v001/take.mp4",
+        "retimed": false,
+        "correction_frames": 0
+      }
+    ],
+    "shot_count": 74,
+    "speech": [
+      {
+        "id": "D01",
+        "shot": "S10",
+        "text": "钓一条就走。",
+        "original": [
+          341,
+          370
+        ],
+        "frames": [
+          341,
+          370
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D02",
+        "shot": "S14",
+        "text": "抄网挪挪，硌着我了。",
+        "original": [
+          490,
+          532
+        ],
+        "frames": [
+          502,
+          544
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D03",
+        "shot": "S15",
+        "text": "好歹叫声哎呀嘛！",
+        "original": [
+          562,
+          597
+        ],
+        "frames": [
+          562,
+          597
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D04",
+        "shot": "S16",
+        "text": "哎呀。",
+        "original": [
+          637,
+          649
+        ],
+        "frames": [
+          637,
+          649
+        ],
+        "gain_db": 1
+      },
+      {
+        "id": "D05",
+        "shot": "S17",
+        "text": "晚了！",
+        "original": [
+          660,
+          676
+        ],
+        "frames": [
+          660,
+          676
+        ],
+        "gain_db": -0.7
+      },
+      {
+        "id": "D06",
+        "shot": "S24",
+        "text": "还等我吃完？怕我噎着呀？",
+        "original": [
+          994,
+          1041
+        ],
+        "frames": [
+          994,
+          1041
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D07",
+        "shot": "S25",
+        "text": "怕你把油蹭上去。",
+        "original": [
+          1061,
+          1092
+        ],
+        "frames": [
+          1061,
+          1092
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D08",
+        "shot": "S27",
+        "text": "又疼啦？收竿吧。",
+        "original": [
+          1166,
+          1229
+        ],
+        "frames": [
+          1166,
+          1229
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D09",
+        "shot": "S28",
+        "text": "可你都等了一天了。",
+        "original": [
+          1251,
+          1281
+        ],
+        "frames": [
+          1251,
+          1281
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D10",
+        "shot": "S29",
+        "text": "你不也……",
+        "original": [
+          1296,
+          1318
+        ],
+        "frames": [
+          1296,
+          1318
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D11",
+        "shot": "S42",
+        "text": "再来一回！",
+        "original": [
+          1825,
+          1843
+        ],
+        "frames": [
+          1833,
+          1851
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D12",
+        "shot": "S43",
+        "text": "它同意了。",
+        "original": [
+          1861,
+          1879
+        ],
+        "frames": [
+          1861,
+          1879
+        ],
+        "gain_db": 0.6
+      },
+      {
+        "id": "D13",
+        "shot": "S46",
+        "text": "哎呀。",
+        "original": [
+          1969,
+          1981
+        ],
+        "frames": [
+          1969,
+          1981
+        ],
+        "gain_db": 1
+      },
+      {
+        "id": "D14",
+        "shot": "S47",
+        "text": "偏挑这时候？！",
+        "original": [
+          2000,
+          2029
+        ],
+        "frames": [
+          2000,
+          2029
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D15",
+        "shot": "S48",
+        "text": "这回晚了吗？",
+        "original": [
+          2052,
+          2073
+        ],
+        "frames": [
+          2052,
+          2073
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D16",
+        "shot": "S53",
+        "text": "扯红的！",
+        "original": [
+          2270,
+          2288
+        ],
+        "frames": [
+          2270,
+          2288
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D17",
+        "shot": "S54",
+        "text": "我能不认识吗！",
+        "original": [
+          2291,
+          2327
+        ],
+        "frames": [
+          2291,
+          2327
+        ],
+        "gain_db": -1.25
+      },
+      {
+        "id": "D18",
+        "shot": "S61",
+        "text": "薇斯纳。",
+        "original": [
+          2671,
+          2685
+        ],
+        "frames": [
+          2671,
+          2685
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D19",
+        "shot": "S64",
+        "text": "那条，算一人半条。",
+        "original": [
+          2782,
+          2822
+        ],
+        "frames": [
+          2782,
+          2822
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D20",
+        "shot": "S65",
+        "text": "还差半条。借我点饵？",
+        "original": [
+          2828,
+          2884
+        ],
+        "frames": [
+          2828,
+          2884
+        ],
+        "gain_db": 0
+      },
+      {
+        "id": "D21",
+        "shot": "S67",
+        "text": "你的呢？",
+        "original": [
+          2947,
+          2963
+        ],
+        "frames": [
+          2947,
+          2963
+        ],
+        "gain_db": 1
+      },
+      {
+        "id": "D22",
+        "shot": "S71",
+        "text": "特意挑的，一条鱼都没有！",
+        "original": [
+          3176,
+          3231
+        ],
+        "frames": [
+          3176,
+          3231
+        ],
+        "gain_db": 0
+      }
+    ],
+    "cues": [
+      [
+        28,
+        "鱼线轻颤"
+      ],
+      [
+        229,
+        "线轮棘爪"
+      ],
+      [
+        230.4,
+        "线轮棘爪"
+      ],
+      [
+        231.8,
+        "线轮棘爪"
+      ],
+      [
+        233.1,
+        "线轮棘爪"
+      ],
+      [
+        234.4,
+        "线轮棘爪"
+      ],
+      [
+        235.6,
+        "线轮棘爪"
+      ],
+      [
+        236.7,
+        "线轮棘爪"
+      ],
+      [
+        247,
+        "放线"
+      ],
+      [
+        266,
+        "放线"
+      ],
+      [
+        311,
+        "水点"
+      ],
+      [
+        322,
+        "水点"
+      ],
+      [
+        417,
+        "触木、脚步或压膝"
+      ],
+      [
+        418,
+        "同一声抽走支点",
+        416
+      ],
+      [
+        418,
+        "椅脚擦过"
+      ],
+      [
+        445,
+        "触木、脚步或压膝"
+      ],
+      [
+        455,
+        "水点"
+      ],
+      [
+        465,
+        "水点"
+      ],
+      [
+        698,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        702,
+        "触木、脚步或压膝"
+      ],
+      [
+        735,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        857,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        912,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        946,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        972,
+        "触木、脚步或压膝"
+      ],
+      [
+        1340,
+        "触木、脚步或压膝"
+      ],
+      [
+        1352,
+        "触木、脚步或压膝"
+      ],
+      [
+        1360,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        1371,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        1389,
+        "水点"
+      ],
+      [
+        1394,
+        "水点"
+      ],
+      [
+        1460,
+        "水点"
+      ],
+      [
+        1464,
+        "水点"
+      ],
+      [
+        1540,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        1567,
+        "鱼眼睁开，水压下沉"
+      ],
+      [
+        1594,
+        "吸水，出水前骤停"
+      ],
+      [
+        1622,
+        "短拨弦"
+      ],
+      [
+        1622,
+        "鼓点"
+      ],
+      [
+        1623,
+        "左铃"
+      ],
+      [
+        1623,
+        "浪头低频"
+      ],
+      [
+        1629,
+        "右铃"
+      ],
+      [
+        1634,
+        "小鼓"
+      ],
+      [
+        1640,
+        "短拨弦"
+      ],
+      [
+        1640,
+        "鼓点"
+      ],
+      [
+        1646,
+        "短拨弦"
+      ],
+      [
+        1646,
+        "鼓点"
+      ],
+      [
+        1658,
+        "小鼓"
+      ],
+      [
+        1658,
+        "短拨弦"
+      ],
+      [
+        1664,
+        "鼓点"
+      ],
+      [
+        1670,
+        "短拨弦"
+      ],
+      [
+        1670,
+        "鼓点"
+      ],
+      [
+        1680,
+        "放线"
+      ],
+      [
+        1682,
+        "小鼓"
+      ],
+      [
+        1682,
+        "触木、脚步或压膝"
+      ],
+      [
+        1683,
+        "放线"
+      ],
+      [
+        1688,
+        "短拨弦"
+      ],
+      [
+        1688,
+        "鼓点"
+      ],
+      [
+        1694,
+        "短拨弦"
+      ],
+      [
+        1694,
+        "鼓点"
+      ],
+      [
+        1696,
+        "触木、脚步或压膝"
+      ],
+      [
+        1706,
+        "小鼓"
+      ],
+      [
+        1706,
+        "短拨弦"
+      ],
+      [
+        1709,
+        "浪头低频"
+      ],
+      [
+        1712,
+        "鼓点"
+      ],
+      [
+        1718,
+        "短拨弦"
+      ],
+      [
+        1718,
+        "鼓点"
+      ],
+      [
+        1730,
+        "小鼓"
+      ],
+      [
+        1736,
+        "短拨弦"
+      ],
+      [
+        1736,
+        "鼓点"
+      ],
+      [
+        1742,
+        "短拨弦"
+      ],
+      [
+        1742,
+        "鼓点"
+      ],
+      [
+        1744,
+        "触木、脚步或压膝"
+      ],
+      [
+        1749,
+        "触木、脚步或压膝"
+      ],
+      [
+        1752,
+        "浪头低频"
+      ],
+      [
+        1754,
+        "小鼓"
+      ],
+      [
+        1754,
+        "短拨弦"
+      ],
+      [
+        1760,
+        "鼓点"
+      ],
+      [
+        1766,
+        "短拨弦"
+      ],
+      [
+        1766,
+        "鼓点"
+      ],
+      [
+        1778,
+        "小鼓"
+      ],
+      [
+        1784,
+        "短拨弦"
+      ],
+      [
+        1784,
+        "鼓点"
+      ],
+      [
+        1790,
+        "短拨弦"
+      ],
+      [
+        1790,
+        "鼓点"
+      ],
+      [
+        1802,
+        "小鼓"
+      ],
+      [
+        1802,
+        "短拨弦"
+      ],
+      [
+        1808,
+        "鼓点"
+      ],
+      [
+        1814,
+        "短拨弦"
+      ],
+      [
+        1814,
+        "鼓点"
+      ],
+      [
+        1826,
+        "小鼓"
+      ],
+      [
+        1832,
+        "短拨弦"
+      ],
+      [
+        1832,
+        "鼓点"
+      ],
+      [
+        1838,
+        "短拨弦"
+      ],
+      [
+        1838,
+        "鼓点"
+      ],
+      [
+        1850,
+        "小鼓"
+      ],
+      [
+        1850,
+        "短拨弦"
+      ],
+      [
+        1856,
+        "鼓点"
+      ],
+      [
+        1862,
+        "短拨弦"
+      ],
+      [
+        1862,
+        "鼓点"
+      ],
+      [
+        1874,
+        "小鼓"
+      ],
+      [
+        1880,
+        "短拨弦"
+      ],
+      [
+        1880,
+        "鼓点"
+      ],
+      [
+        1886,
+        "短拨弦"
+      ],
+      [
+        1886,
+        "鼓点"
+      ],
+      [
+        1898,
+        "小鼓"
+      ],
+      [
+        1898,
+        "短拨弦"
+      ],
+      [
+        1900,
+        "同一声抽走支点",
+        1893
+      ],
+      [
+        1900,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        1904,
+        "鼓点"
+      ],
+      [
+        1910,
+        "短拨弦"
+      ],
+      [
+        1910,
+        "鼓点"
+      ],
+      [
+        1914,
+        "浪头低频"
+      ],
+      [
+        1922,
+        "小鼓"
+      ],
+      [
+        1928,
+        "短拨弦"
+      ],
+      [
+        1928,
+        "鼓点"
+      ],
+      [
+        1934,
+        "短拨弦"
+      ],
+      [
+        1934,
+        "鼓点"
+      ],
+      [
+        1996,
+        "浪头低频"
+      ],
+      [
+        1996,
+        "短拨弦"
+      ],
+      [
+        1996,
+        "鼓点"
+      ],
+      [
+        2008,
+        "小鼓"
+      ],
+      [
+        2014,
+        "短拨弦"
+      ],
+      [
+        2014,
+        "鼓点"
+      ],
+      [
+        2020,
+        "短拨弦"
+      ],
+      [
+        2020,
+        "鼓点"
+      ],
+      [
+        2032,
+        "小鼓"
+      ],
+      [
+        2032,
+        "短拨弦"
+      ],
+      [
+        2036,
+        "触木、脚步或压膝"
+      ],
+      [
+        2038,
+        "鼓点"
+      ],
+      [
+        2044,
+        "短拨弦"
+      ],
+      [
+        2044,
+        "鼓点"
+      ],
+      [
+        2056,
+        "小鼓"
+      ],
+      [
+        2062,
+        "短拨弦"
+      ],
+      [
+        2062,
+        "鼓点"
+      ],
+      [
+        2068,
+        "短拨弦"
+      ],
+      [
+        2068,
+        "鼓点"
+      ],
+      [
+        2080,
+        "小鼓"
+      ],
+      [
+        2080,
+        "短拨弦"
+      ],
+      [
+        2082,
+        "浪头低频"
+      ],
+      [
+        2086,
+        "鼓点"
+      ],
+      [
+        2088,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2092,
+        "短拨弦"
+      ],
+      [
+        2092,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2092,
+        "鼓点"
+      ],
+      [
+        2104,
+        "小鼓"
+      ],
+      [
+        2110,
+        "短拨弦"
+      ],
+      [
+        2110,
+        "鼓点"
+      ],
+      [
+        2116,
+        "短拨弦"
+      ],
+      [
+        2116,
+        "鼓点"
+      ],
+      [
+        2128,
+        "小鼓"
+      ],
+      [
+        2128,
+        "短拨弦"
+      ],
+      [
+        2134,
+        "鼓点"
+      ],
+      [
+        2140,
+        "短拨弦"
+      ],
+      [
+        2140,
+        "鼓点"
+      ],
+      [
+        2144,
+        "触木、脚步或压膝"
+      ],
+      [
+        2148,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2152,
+        "小鼓"
+      ],
+      [
+        2158,
+        "短拨弦"
+      ],
+      [
+        2158,
+        "鼓点"
+      ],
+      [
+        2164,
+        "短拨弦"
+      ],
+      [
+        2164,
+        "鼓点"
+      ],
+      [
+        2176,
+        "小鼓"
+      ],
+      [
+        2176,
+        "短拨弦"
+      ],
+      [
+        2182,
+        "鼓点"
+      ],
+      [
+        2188,
+        "短拨弦"
+      ],
+      [
+        2188,
+        "鼓点"
+      ],
+      [
+        2193,
+        "触木、脚步或压膝"
+      ],
+      [
+        2198,
+        "触木、脚步或压膝"
+      ],
+      [
+        2200,
+        "小鼓"
+      ],
+      [
+        2206,
+        "短拨弦"
+      ],
+      [
+        2206,
+        "鼓点"
+      ],
+      [
+        2212,
+        "短拨弦"
+      ],
+      [
+        2212,
+        "鼓点"
+      ],
+      [
+        2224,
+        "小鼓"
+      ],
+      [
+        2224,
+        "短拨弦"
+      ],
+      [
+        2230,
+        "鼓点"
+      ],
+      [
+        2236,
+        "短拨弦"
+      ],
+      [
+        2236,
+        "鼓点"
+      ],
+      [
+        2248,
+        "小鼓"
+      ],
+      [
+        2254,
+        "短拨弦"
+      ],
+      [
+        2254,
+        "鼓点"
+      ],
+      [
+        2260,
+        "短拨弦"
+      ],
+      [
+        2260,
+        "鼓点"
+      ],
+      [
+        2272,
+        "小鼓"
+      ],
+      [
+        2272,
+        "短拨弦"
+      ],
+      [
+        2278,
+        "鼓点"
+      ],
+      [
+        2284,
+        "短拨弦"
+      ],
+      [
+        2284,
+        "鼓点"
+      ],
+      [
+        2296,
+        "小鼓"
+      ],
+      [
+        2300,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2302,
+        "短拨弦"
+      ],
+      [
+        2302,
+        "鼓点"
+      ],
+      [
+        2308,
+        "短拨弦"
+      ],
+      [
+        2308,
+        "鼓点"
+      ],
+      [
+        2320,
+        "小鼓"
+      ],
+      [
+        2320,
+        "短拨弦"
+      ],
+      [
+        2326,
+        "鼓点"
+      ],
+      [
+        2332,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2440,
+        "布兜受力"
+      ],
+      [
+        2443,
+        "绳索绷紧"
+      ],
+      [
+        2474,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2495,
+        "回掷收索"
+      ],
+      [
+        2536,
+        "水花散开"
+      ],
+      [
+        2536,
+        "鱼身落水"
+      ],
+      [
+        2740,
+        "触木、脚步或压膝"
+      ],
+      [
+        2741,
+        "水点"
+      ],
+      [
+        2752,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2868,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2890,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2952,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        2994,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        3010,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        3020,
+        "铁盒触木"
+      ],
+      [
+        3121,
+        "触木、脚步或压膝"
+      ],
+      [
+        3273,
+        "水点"
+      ],
+      [
+        3300,
+        "水点"
+      ],
+      [
+        3301,
+        "衣料、篷面或索具摩擦"
+      ],
+      [
+        3312,
+        "按住桶扣"
+      ],
+      [
+        3348,
+        "同一声抽走支点",
+        3353
+      ],
+      [
+        3349,
+        "椅脚擦过"
+      ],
+      [
+        3361,
+        "触木、脚步或压膝"
+      ]
+    ],
+    "laughs": [
+      {
+        "id": "L1",
+        "shot": null,
+        "text": "",
+        "original": [
+          3065,
+          3100
+        ],
+        "frames": [
+          3065,
+          3100
+        ],
+        "gain_db": 1.8
+      },
+      {
+        "id": "L1b",
+        "shot": null,
+        "text": "",
+        "original": [
+          3103,
+          3121
+        ],
+        "frames": [
+          3103,
+          3121
+        ],
+        "gain_db": 1.4
+      },
+      {
+        "id": "L2",
+        "shot": null,
+        "text": "",
+        "original": [
+          3141,
+          3166
+        ],
+        "frames": [
+          3141,
+          3166
+        ],
+        "gain_db": 0
+      }
+    ],
+    "correction_shots": 38,
+    "correction_frames": 1209
+  }
+}

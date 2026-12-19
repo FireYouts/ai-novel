@@ -1,0 +1,427 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安坐在书桌前，揉太阳穴，眼神疲惫。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安轻抚儿童书封面，笔尖悬空。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安翻开书页，动作骤停，镜头切分。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "切分",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT018_1.1",
+        "reason": "朱利安写题词前缓推镜头铺垫，翻开书页骤停+切分强化心理断层。"
+      },
+      {
+        "rule_id": "HT018_2.2",
+        "reason": "手悬空特写+缓推突出动作停顿，符合视觉隐喻强化情绪。"
+      },
+      {
+        "rule_id": "HT018_3.3",
+        "reason": "从中景→特写→中近景递进，视觉逻辑连贯强化心理压迫。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 3
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安笔迹颤抖，书页上爱意题词未完成",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "致米洛。妈咪朱保证他永远会——",
+        "dialogue_zh": "致米洛。妈咪朱保证他永远会——",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "门锁咔哒声回荡，朱利安抬头瞬间警觉",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "骤停+切分",
+        "character": "朱利安",
+        "dialogue": "朱利安 startled 地抬头。",
+        "dialogue_zh": "朱利安 startled 地抬头。",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT018_1.1",
+        "reason": "情绪转折点前用固定镜头铺垫，转折时切分强化心理断层。"
+      },
+      {
+        "rule_id": "HT018_2.2",
+        "reason": "门锁声特写+过关系强化微动作细节，呼应压迫感。"
+      },
+      {
+        "rule_id": "HT018_3.3",
+        "reason": "从特写→中近景递进，视觉逻辑连贯强化心理压迫。"
+      },
+      {
+        "rule_id": "HT018_5.5",
+        "reason": "转折点切分镜头配合骤停，符合运镜加速节奏。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 5
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "塞琳娜靠在关闭的门上，穿着 pristine、blinding 的设计师套装。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安 abruptly 站起，姿势 instantly 防御性。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "你无权待在这儿。",
+        "dialogue_zh": "你无权待在这儿。",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "塞琳娜无视他，slowly 走向书桌，高跟鞋 rhythmic 地咔哒作响。",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至脚部",
+        "character": "塞琳娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT018_1.1",
+        "reason": "朱利安站起动作后骤停，镜头切分强化心理断层；塞琳娜走向书桌为情绪转折点，运镜同步加速。"
+      },
+      {
+        "rule_id": "HT018_2.2",
+        "reason": "高跟鞋咔哒声特写+过关系，强化压迫性节奏与视觉隐喻。"
+      },
+      {
+        "rule_id": "HT018_3.3",
+        "reason": "从中景→中近景→中景推进，视觉逻辑连贯，强化心理压迫感。"
+      },
+      {
+        "rule_id": "HT018_4.4",
+        "reason": "塞琳娜微俯镜头强化权力压迫，朱利安防御姿态用平视强化被动。"
+      },
+      {
+        "rule_id": "HT018_5.5",
+        "reason": "朱利安站起后固定镜头→塞琳娜移动缓推，运镜由静转动，同步情绪递进。"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 8
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "塞琳娜站在书桌旁，锐利目光 flick 向下看儿童书与未完成题词",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "我不是来吵架的，医生。我是来给你一剂现实。你是 medical 专业人士...我们谈谈心理学。",
+        "dialogue_zh": "我不是来吵架的，医生。我是来给你一剂现实。你是医疗专业人士……我们谈谈心理学。",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "塞琳娜俯身，刀锋般锐利，轻柔 mocking 嘲笑声",
+        "shot_size": "近景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至手部",
+        "character": "塞琳娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "塞琳娜俯身说话，镜头倾斜强化压迫感",
+        "shot_size": "中近景",
+        "camera_angle": "倾斜",
+        "camera_movement": "摇镜",
+        "character": "塞琳娜",
+        "dialogue": "米洛是格雷帝国的唯一继承人。他需要一个传统的、 powerful 的家庭才能生存。一个坚强的父亲...和一个 respectable 的母亲。",
+        "dialogue_zh": "米洛是格雷帝国的唯一继承人。他需要一个传统而强大的家庭才能生存。一个坚强的父亲……和一位体面的母亲。",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT018_1.1",
+        "reason": "情绪转折点前用固定镜头铺垫，转折时用摇镜+近景强化心理断层"
+      },
+      {
+        "rule_id": "HT018_2.2",
+        "reason": "塞琳娜‘flick’目光与‘mocking’笑声用特写+过关系强化视觉隐喻"
+      },
+      {
+        "rule_id": "HT018_3.3",
+        "reason": "景别从中景→近景→中近景递进，强化心理压迫感"
+      },
+      {
+        "rule_id": "HT018_4.4",
+        "reason": "塞琳娜俯身说话用倾斜镜头，强化权力压迫"
+      },
+      {
+        "rule_id": "HT018_5.5",
+        "reason": "从固定→缓推→摇镜运镜同步情绪递进"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 11
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安的脸紧绷，呼吸浅促",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "塞琳娜低语逼近，镜头切分至朱利安面部",
+        "shot_size": "近景",
+        "camera_angle": "俯视",
+        "camera_movement": "快速切分",
+        "character": "塞琳娜",
+        "dialogue": "你是个男人，朱利安。让一个男人扮演'妈妈'只会给继承人带来严重的性别认同问题。这会让他成为上流社会的笑柄。你不是在救他。你是在毁掉他的未来。",
+        "dialogue_zh": "你是个男人，朱利安。让一个男人扮演'妈妈'只会给继承人带来严重的性别认同问题。这会让他成为上流社会的笑柄。你不是在救他。你是在毁掉他的未来。",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安脸色完全失去血色，身体僵直",
+        "shot_size": "中近景",
+        "camera_angle": "仰视",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT018_1.1",
+        "reason": "情绪转折点前用固定镜头铺垫，转折点用快速切分强化心理断层"
+      },
+      {
+        "rule_id": "HT018_2.2",
+        "reason": "朱利安面部失去血色为视觉隐喻，通过特写强化生理反应"
+      },
+      {
+        "rule_id": "HT018_3.3",
+        "reason": "景别从特写→中近景递进，强化心理压迫感"
+      },
+      {
+        "rule_id": "HT018_4.4",
+        "reason": "塞琳娜俯视镜头强化权力压迫，朱利安仰视强化被压迫感"
+      },
+      {
+        "rule_id": "HT018_5.5",
+        "reason": "从固定→快速切分→缓推运镜，同步情绪递进"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 14
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "塞琳娜转身离去，门大敞着",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "塞琳娜",
+        "dialogue": "如果你真的爱他...你就该滚出他的生活。永远。",
+        "dialogue_zh": "如果你真的爱他...你就该滚出他的生活。永远。",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安被完全独自留在办公室震耳欲聋的寂静中",
+        "shot_size": "全景",
+        "camera_angle": "仰视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT018_1.1",
+        "reason": "台词转折后镜头切分强化心理断层，符合情绪加速要求"
+      },
+      {
+        "rule_id": "HT018_3.3",
+        "reason": "全景→全景无递进，但场景内空间压迫感通过景别维持统一，符合情绪递进逻辑"
+      },
+      {
+        "rule_id": "HT018_4.4",
+        "reason": "塞琳娜离开用平视镜头，朱利安孤立用仰视强化心理压迫"
+      },
+      {
+        "rule_id": "HT018_5.5",
+        "reason": "台词后固定镜头延续寂静，符合情绪递进中缓推→固定逻辑"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 16
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安颤抖的手伸向那本书。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "一滴泪 directly 滴在墨水上， blurring 了\"保证\"这个词。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "缓推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "朱利安发出一声哽咽、 agonizing 的 gasp。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "骤停",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "他抓住扉页， violently 把它从书中撕下，在拳头里揉碎。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "晃动",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "他的腿终于支持不住。他沉重地陷进椅子里，把毁坏的儿童书抱在胸口。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景. 医院 - 朱利安的办公室 - 白天",
+        "visual": "他蜷缩向前，把脸埋在臂弯里。他的肩膀 violently 颤抖，无声的、 gut-wrenching 的抽泣。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT018_1.1",
+        "reason": "情绪转折点前用缓推/固定镜头铺垫，转折点用晃动强化冲击，体现心理断层。"
+      },
+      {
+        "rule_id": "HT018_2.2",
+        "reason": "泪滴晕染题词用特写+过关系强化视觉隐喻，突出微动作细节。"
+      },
+      {
+        "rule_id": "HT018_3.3",
+        "reason": "景别从特写→中景→全景递进，强化心理与环境压迫。"
+      },
+      {
+        "rule_id": "HT018_5.5",
+        "reason": "运镜从固定→晃动→缓推同步情绪波动，符合心理递进节奏。"
+      }
+    ],
+    "shot_start": 17,
+    "shot_end": 22
+  }
+]

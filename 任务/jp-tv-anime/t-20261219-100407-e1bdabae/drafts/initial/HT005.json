@@ -1,0 +1,95 @@
+{
+  "mapping": [
+    {
+      "group_id": 1,
+      "script_summary": "宴会厅氛围铺陈与角色潜伏状态建立",
+      "shot_start": 1,
+      "shot_end": 3,
+      "evidence": "吊灯金光、宾客交谈、朱利安藏身阴影，镜头从全景到小全景，逐步聚焦人物"
+    },
+    {
+      "group_id": 2,
+      "script_summary": "朱利安搜寻与心理紧张递进",
+      "shot_start": 4,
+      "shot_end": 7,
+      "evidence": "主观视角→近景→特写，镜头跟随人物动作，配合“颤抖”“咯吱”等细节强化情绪"
+    },
+    {
+      "group_id": 3,
+      "script_summary": "环境突变与角色反应同步",
+      "shot_start": 8,
+      "shot_end": 10,
+      "evidence": "玻璃碎裂→全场静默→朱利安转向楼梯，镜头从全景切换至近景，强化事件转折"
+    },
+    {
+      "group_id": 4,
+      "script_summary": "维克多登场与压迫感构建",
+      "shot_start": 11,
+      "shot_end": 13,
+      "evidence": "楼梯特写→维克多讲话→朱利安凝视，镜头从全景到中景，配合“帝王”“致命魅力”等描述"
+    },
+    {
+      "group_id": 5,
+      "script_summary": "闪回与心理冲击叠加",
+      "shot_start": 16,
+      "shot_end": 18,
+      "evidence": "主观视角闪回→特写请柬→近景婴儿眼，镜头跟随主角视角，强化记忆与恐惧"
+    },
+    {
+      "group_id": 6,
+      "script_summary": "朱利安逃亡动作与环境互动",
+      "shot_start": 19,
+      "shot_end": 20,
+      "evidence": "横移镜头→特写摸索，镜头跟随人物移动，配合“隐藏”“摸索”动作强化无助感"
+    },
+    {
+      "group_id": 7,
+      "script_summary": "维克多锁定与压迫性凝视",
+      "shot_start": 21,
+      "shot_end": 27,
+      "evidence": "扫视→主观视角→近景凝视→面部扭曲→眼神锁定，镜头从中景到近景，配合“鹰隼”“绝对”等词强化压迫"
+    }
+  ],
+  "rules": [
+    {
+      "id": "HT005_1.1",
+      "dimension": 1,
+      "dimension_name": "分镜节奏",
+      "condition": "环境铺陈后接角色心理动作，节奏由缓转急",
+      "practice": "先用广角建立空间，再用中近景聚焦人物动作，配合音效与台词推进情绪",
+      "example": "从吊灯全景→宾客交谈→朱利安藏身，镜头逐步收窄，节奏渐紧"
+    },
+    {
+      "id": "HT005_2.2",
+      "dimension": 2,
+      "dimension_name": "画面描述",
+      "condition": "角色情绪变化需通过画面细节强化",
+      "practice": "用特写镜头捕捉手部、眼神、物体震动等微小动作，配合台词或音效",
+      "example": "朱利安握杯特写+咯吱声，强化紧张感"
+    },
+    {
+      "id": "HT005_3.3",
+      "dimension": 3,
+      "dimension_name": "景别",
+      "condition": "情绪转折需景别由大转小或由小转大",
+      "practice": "从全景→中景→近景→特写，配合角色动作与心理变化",
+      "example": "从楼梯全景→维克多讲话中近景→朱利安凝视近景，景别递进强化压迫"
+    },
+    {
+      "id": "HT005_4.4",
+      "dimension": 4,
+      "dimension_name": "拍摄角度",
+      "condition": "角色心理状态需通过角度强化主观感受",
+      "practice": "使用主观视角、过肩、微仰等角度，配合角色视角或情绪",
+      "example": "朱利安主观视角闪回→维克多主观视角扫视→朱利安被锁定"
+    },
+    {
+      "id": "HT005_5.5",
+      "dimension": 5,
+      "dimension_name": "运镜",
+      "condition": "情绪递进需运镜配合动作节奏",
+      "practice": "固定→缓推→摇→跟→横移，配合角色动作与心理变化",
+      "example": "朱利安搜寻→镜头摇动→特写缓推→维克多扫视→镜头横移"
+    }
+  ]
+}

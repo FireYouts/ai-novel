@@ -1,0 +1,52 @@
+{
+  "dimension_scores": {
+    "分镜节奏": 85,
+    "画面描述": 90,
+    "景别": 80,
+    "拍摄角度": 75,
+    "运镜": 80
+  },
+  "overall_score": 82.0,
+  "review": [
+    {
+      "dimension": "分镜节奏",
+      "issue": "AI 镜号 1-3 与导演 1-3 前后衔接紧凑，但 AI 未体现导演镜头 6 的“切至侧脸特写”与情绪转折的停顿。",
+      "shot_ids": [
+        6
+      ],
+      "evidence": "AI 5 vs 导演 6"
+    },
+    {
+      "dimension": "画面描述",
+      "issue": "AI 12 缺少‘面部微裂’细节，导演明确标注此反应。",
+      "shot_ids": [
+        12
+      ],
+      "evidence": "AI 12 vs 导演 12"
+    },
+    {
+      "dimension": "景别",
+      "issue": "AI 18 使用中景，导演用特写强调‘推拒’动作，AI 损失关键肢体语言。",
+      "shot_ids": [
+        18
+      ],
+      "evidence": "AI 18 vs 导演 38"
+    },
+    {
+      "dimension": "拍摄角度",
+      "issue": "AI 25 用‘平视’，导演 50 用‘微侧’+‘跟拍’强化Dante犹豫，AI 视角单一。",
+      "shot_ids": [
+        25
+      ],
+      "evidence": "AI 25 vs 导演 50"
+    },
+    {
+      "dimension": "运镜",
+      "issue": "AI 46 多镜头混合描述但未标注‘手持’或‘推移’，导演明确用‘WS，侧，平移’等动态运镜。",
+      "shot_ids": [
+        4
+      ],
+      "evidence": "AI 4 vs 导演 4"
+    }
+  ]
+}

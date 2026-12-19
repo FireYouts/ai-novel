@@ -1,0 +1,123 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "两人裹毛毯，竿从伞架取回，鱼线缠成一团。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "达妮卡、薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡(解线)：那条，算一人半条。",
+        "shot_size": "特写",
+        "camera_angle": "近景",
+        "camera_movement": "静止",
+        "character": "达妮卡",
+        "dialogue": "那条，算一人半条。",
+        "dialogue_zh": "那条，算一人半条。",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "薇斯纳：还差半条。借我点饵？",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "薇斯纳",
+        "dialogue": "还差半条。借我点饵？",
+        "dialogue_zh": "还差半条。借我点饵？",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡递来饵盒。封条完好。",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "静止",
+        "character": "达妮卡",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡(摊手)：你的呢？",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "达妮卡",
+        "dialogue": "你的呢？",
+        "dialogue_zh": "你的呢？",
+        "shot_id": 5
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "毯子下慢吞吞顶出另一盒。封条也在。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "静止",
+        "character": "达妮卡",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "达妮卡推齐两盒。薇斯纳埋进她右肩笑。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "静止",
+        "character": "达妮卡、薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "外 · 湖畔钓台 · 黄昏",
+        "visual": "笑到一半，她绕去左肩，接着笑。",
+        "shot_size": "近景",
+        "camera_angle": "侧面",
+        "camera_movement": "静止",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW009_1.1",
+        "reason": "对话后必须留有动作停顿或听者反应切点，避免无呼吸节奏。"
+      },
+      {
+        "rule_id": "BW008_1.1",
+        "reason": "动作衔接处需插入静帧或慢动作缓冲，避免突兀推进；动作延展段落需标注停顿意图。"
+      },
+      {
+        "rule_id": "BW006_1.1",
+        "reason": "情绪递进时镜头切换需插入1-2帧静止或缓推停顿，避免连续动作。"
+      },
+      {
+        "rule_id": "HT010_1.3",
+        "reason": "情绪转折需镜头从特写到近景推移，强化生理与心理双重压迫。"
+      },
+      {
+        "rule_id": "MC008_2.2",
+        "reason": "镜头聚焦于伤口、项链、手部接触等细节，暗示情感与秘密。"
+      },
+      {
+        "rule_id": "HT019_3.3",
+        "reason": "情绪高潮需用近景特写，关键台词需配合面部表情与身体语言。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  }
+]

@@ -1,0 +1,438 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "冷蓝色灯光，无尽的垂直数据柱。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "瑞安和莉娜推着伊莱亚斯往前走。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "瑞安、莉娜、伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "特写：伊莱亚斯，平静地看着他们。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "瑞安抓住他，强迫他的手按在界面上。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "系统提示：身份确认。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统界面",
+        "dialogue": "系统",
+        "dialogue_zh": "身份确认。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·档案库——夜晚",
+        "visual": "档案库启动，文件访问：索娅·奥卡弗。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统界面",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW011_1.1",
+        "reason": "镜头节奏由缓（推）→急（系统提示）→缓（固定收束），符合情绪转折点节奏。"
+      },
+      {
+        "rule_id": "BW011_3.3",
+        "reason": "关键动作前用特写聚焦伊莱亚斯表情，后用近景收束角色关系，避免全景分散注意力。"
+      },
+      {
+        "rule_id": "BW011_5.5",
+        "reason": "运镜从缓推→固定→固定，符合情绪转折点节奏，避免连续运动。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 6
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "闪回切入·记忆投影——连续",
+        "visual": "充满欢声笑语的家，两个孩子奔跑嬉戏。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "闪回切入·记忆投影——连续",
+        "visual": "特写：莉娜——屏住呼吸。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "闪回切入·记忆投影——连续",
+        "visual": "画面故障——崩塌，大火，寂静。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "摇",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "伊莱亚斯独自一人，眼神空洞，双手颤抖。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "他启动系统——情绪调节原型机。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "索娅冲进来，神情急切。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "推入",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "索娅：你在做什么！我们不能抹去悲伤。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "你在做什么！我们不能抹去悲伤。",
+        "dialogue_zh": "你在做什么！我们不能抹去悲伤。",
+        "shot_id": 13
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "伊莱亚斯没有看她。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "伊莱亚斯：你想看着我自杀吗？",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "你想看着我自杀吗？",
+        "dialogue_zh": "你想看着我自杀吗？",
+        "shot_id": 15
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "索娅停在门口，看着伊莱亚斯修改代码。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "系统标签修改：调节→清除。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "切至——实验室",
+        "visual": "他将自己连接到系统。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW011_1.1",
+        "reason": "闪回从慢速固定镜头建立温馨氛围，转折处用快速切片与特效强化冲击，后用固定镜头收束情绪。"
+      },
+      {
+        "rule_id": "BW011_2.2",
+        "reason": "记忆闪回场景暖色调+动态空间重构，实验室冷光形成视觉反差。"
+      },
+      {
+        "rule_id": "BW011_3.3",
+        "reason": "关键台词前用特写聚焦表情，后用近景收束角色关系，避免中景分散注意力。"
+      },
+      {
+        "rule_id": "BW011_4.4",
+        "reason": "对峙镜头用平视+侧后方视角强化心理压迫感。"
+      },
+      {
+        "rule_id": "BW011_5.5",
+        "reason": "情绪转折前用缓慢运镜建立节奏，转折处用快速切片，后用固定镜头收束。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 18
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "闪回结束·档案库",
+        "visual": "特写：他的脸——痛苦消失。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "闪回结束·档案库",
+        "visual": "莉娜后退一步。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "是你抹去了他们。",
+        "dialogue_zh": "是你抹去了他们。",
+        "shot_id": 20
+      },
+      {
+        "scene": "闪回结束·档案库",
+        "visual": "伊莱亚斯没有回应。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "闪回结束·档案库",
+        "visual": "下一个文件加载。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW011_1.1",
+        "reason": "情绪转折点前用缓慢运镜建立氛围，此处特写固定镜头铺垫情绪，后接文件加载的静态画面收束，符合节奏由缓转急再缓。"
+      },
+      {
+        "rule_id": "BW011_3.3",
+        "reason": "莉娜台词前用特写聚焦表情，后用中近景收束角色关系，符合关键对白需特写+近景组合原则。"
+      },
+      {
+        "rule_id": "BW011_5.5",
+        "reason": "情绪转折处（莉娜台词）镜头保持固定，后续文件加载画面无运镜变化，符合从稳定到动态再到稳定的运镜节奏。"
+      }
+    ],
+    "shot_start": 19,
+    "shot_end": 22
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "闪回切入·克隆实验室",
+        "visual": "两个胚胎标签显示：莉娜——实验体L-02，瑞安——实验体R-02",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "闪回切入·克隆实验室",
+        "visual": "莉娜僵住，瑞安盯着屏幕一动不动",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜、瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "闪回切入·克隆实验室",
+        "visual": "年幼瑞安站在人群前，伊莱亚斯站在他身边",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "年幼瑞安、伊莱亚斯",
+        "dialogue": "伊莱亚斯（过去）：未来是稳定的。",
+        "dialogue_zh": "伊莱亚斯（过去）：未来是稳定的。",
+        "shot_id": 25
+      },
+      {
+        "scene": "闪回切入·克隆实验室",
+        "visual": "年幼瑞安露出虚假的笑容",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "年幼瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW011_2.2",
+        "reason": "胚胎标签与人物反应场景采用冷色调数据阵列，闪回场景暖色+固定镜头强化记忆沉浸感。"
+      },
+      {
+        "rule_id": "BW011_3.3",
+        "reason": "关键台词前用中景建立角色状态，后用中近景聚焦表情，避免全景分散注意力。"
+      },
+      {
+        "rule_id": "BW011_5.5",
+        "reason": "从标签特写→人物凝固中景→闪回全景→表情特写，运镜由静转稳再静，符合情绪波峰节奏。"
+      }
+    ],
+    "shot_start": 23,
+    "shot_end": 26
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "闪回结束·现实对视",
+        "visual": "莉娜与瑞安对视，镜头缓慢推近面部",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "我们不是——",
+        "dialogue_zh": "我们不是——",
+        "shot_id": 27
+      },
+      {
+        "scene": "闪回结束·现实对视",
+        "visual": "瑞安轻声回应，镜头固定于面部",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "我们是被制造出来的。",
+        "dialogue_zh": "我们是被制造出来的。",
+        "shot_id": 28
+      },
+      {
+        "scene": "闪回结束·现实对视",
+        "visual": "伊莱亚斯从后方侧方推入，凝视两人",
+        "shot_size": "中近景",
+        "camera_angle": "侧后方",
+        "camera_movement": "推入",
+        "character": "伊莱亚斯",
+        "dialogue": "我修复了失去的一切，几乎找回了我的家人，这不好吗？",
+        "dialogue_zh": "我修复了失去的一切，几乎找回了我的家人，这不好吗？",
+        "shot_id": 29
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW011_1.1",
+        "reason": "对视对话前缓推建立情绪张力，台词后固定收束，符合节奏由缓转急再缓。"
+      },
+      {
+        "rule_id": "BW011_3.3",
+        "reason": "莉娜与瑞安关键台词均用特写聚焦面部，符合情绪高潮需特写+近景组合。"
+      },
+      {
+        "rule_id": "BW011_4.4",
+        "reason": "伊莱亚斯对峙镜头用侧后方推入，强化心理压迫感。"
+      },
+      {
+        "rule_id": "BW011_5.5",
+        "reason": "对话前缓推→台词后固定→伊莱亚斯推入，运镜稳定→动态→稳定，符合情绪转折节奏。"
+      }
+    ],
+    "shot_start": 27,
+    "shot_end": 29
+  }
+]

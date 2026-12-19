@@ -1,0 +1,24 @@
+{
+  "episode_id": "HT004",
+  "rounds": 10,
+  "generation_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "scorer_model": "Qwen3VL-4B-Instruct-Q4_K_M",
+  "inputs": {
+    "screenplay": {
+      "name": "script.md",
+      "sha256": "bb0b2e1de020e846321abd6b2b1c7478003a0b093186b13fd05fb9f926eb605f"
+    },
+    "director_storyboard": {
+      "name": "reference.csv",
+      "sha256": "5de0458c714616157bd36dd6a81c0b2b00056367c08adc6dc0f5489e1e64b528"
+    },
+    "vocabulary": {
+      "name": "vocabulary.md",
+      "sha256": "b610f4106d320328dc06517927220109e5e57746cc3b73a739687c7bb3d57f1e"
+    },
+    "scoring_rubric": {
+      "name": "align.md",
+      "sha256": "c6cb37c5695cfc5161a4537a8ef4bf38359d60d88004c1b4ca4202db7054e748"
+    }
+  }
+}

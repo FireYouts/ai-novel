@@ -1,0 +1,139 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳指喷泉，达妮卡抛竿。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "薇斯纳、达妮卡",
+        "dialogue": "特意挑的，一条鱼都没有！",
+        "dialogue_zh": "特意挑的，一条鱼都没有！",
+        "shot_id": 1
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "树篱后卫兵欲倒鱼，小女仆按住桶。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "卫兵、小女仆",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳刚坐，黑手套抽走折椅。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "快速推进",
+        "character": "薇斯纳",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳悬空翘腿，达妮卡脚搁椅子。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "手持跟随",
+        "character": "薇斯纳、达妮卡",
+        "dialogue": "哎呀，忘了我会飞啦？",
+        "dialogue_zh": "哎呀，忘了我会飞啦？",
+        "shot_id": 4
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "薇斯纳翅膀扇动，达妮卡回应。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "薇斯纳、达妮卡",
+        "dialogue": "达妮卡，什么时候还我？",
+        "dialogue_zh": "达妮卡，什么时候还我？",
+        "shot_id": 5
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "达妮卡答：钓一条就还你。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "达妮卡",
+        "dialogue": "钓一条就还你。",
+        "dialogue_zh": "钓一条就还你。",
+        "shot_id": 6
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "小女仆撕价签，薇斯纳喊破音。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "缓推",
+        "character": "小女仆、薇斯纳",
+        "dialogue": "别撕了！连签儿一块儿倒！",
+        "dialogue_zh": "别撕了！连签儿一块儿倒！",
+        "shot_id": 7
+      },
+      {
+        "scene": "外 · 王宫后花园 · 日",
+        "visual": "价签停在半空，切黑。",
+        "shot_size": "特写",
+        "camera_angle": "俯视",
+        "camera_movement": "固定",
+        "character": "价签",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW003_3.7",
+        "reason": "冲突爆发阶段镜头从特写→中景→全景，强化对抗与环境压迫感。"
+      },
+      {
+        "rule_id": "HT004_3.9",
+        "reason": "心理崩溃需特写+近景+小全景组合，强化心理压迫。"
+      },
+      {
+        "rule_id": "BW010_5.19",
+        "reason": "舞台实验体出场场景需全景→中景→特写→手持微晃→快速切片，配合异常反应与观众静止，突出秩序崩塌。"
+      },
+      {
+        "rule_id": "HT004_2.6",
+        "reason": "心理崩溃场景需环境封闭+人物动作+镜头压迫感，强化心理压迫。"
+      },
+      {
+        "rule_id": "BW003_4.9",
+        "reason": "冲突爆发阶段，镜头使用低角度仰拍，强化压迫与控制感。"
+      },
+      {
+        "rule_id": "HT004_5.13",
+        "reason": "冲突爆发需缓推+固定+摇镜头，强化情绪递进。"
+      },
+      {
+        "rule_id": "BW003_5.11",
+        "reason": "冲突爆发阶段，镜头快速推进与手持跟随，强化对抗与紧张感。"
+      },
+      {
+        "rule_id": "HT004_5.15",
+        "reason": "心理崩溃需缓推+打破水平倾斜+固定，强化心理压迫。"
+      },
+      {
+        "rule_id": "MC013_5.13",
+        "reason": "情绪爆发需使用手持或摇镜强化动态感。"
+      },
+      {
+        "rule_id": "BW017_5.5",
+        "reason": "数据冲突或情绪爆发需用快速推进、环绕或快速拉远镜头强化动态感。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 8
+  }
+]

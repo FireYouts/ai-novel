@@ -1,0 +1,804 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "黑暗，广阔无垠。数据如引力般流动。",
+        "visual": "镜头固定于无垠黑暗，数据流以引力形态缓慢流动。",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 1,
+    "shot_end": 1
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "瑞安向前走去。",
+        "visual": "瑞安向前行走，镜头从全景缓推至中景。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 2,
+    "shot_end": 2
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "特写：他的脸——面无表情，与系统同步。",
+        "visual": "镜头聚焦主角面部，保持静止，无动作。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "主角",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "镜头固定配合系统语音与弹窗出现，避免移动干扰信息传递。"
+      },
+      {
+        "rule_id": "BW015_1.5",
+        "reason": "镜头特写配合心跳音效，暗示内在反应。"
+      }
+    ],
+    "shot_start": 3,
+    "shot_end": 3
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "**系统（画外音）**\n融合完成。",
+        "visual": "系统画外音响起，镜头保持静止，无画面动作。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "**系统（画外音）**",
+        "dialogue_zh": "融合完成。",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "系统语音与弹窗同步出现，镜头固定避免干扰信息传递。"
+      }
+    ],
+    "shot_start": 4,
+    "shot_end": 4
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "数据流更快、更密集地连接到他身上。",
+        "visual": "数据流高速涌入并密集缠绕人物躯干",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 5,
+    "shot_end": 5
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "城市，信号，人类行为模式。",
+        "visual": "系统视角展示全局网络可视化",
+        "shot_size": "大远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 6,
+    "shot_end": 6
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "瑞安处理着所有信息。",
+        "visual": "瑞安站立于数据终端前，双手操作界面。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 7,
+    "shot_end": 7
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "随后——一个新层级出现。",
+        "visual": "镜头静止于空旷空间，系统弹窗浮现。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "系统评估启动，镜头固定配合弹窗与语音，避免移动干扰信息传递。"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 8
+  },
+  {
+    "group_id": 9,
+    "shots": [
+      {
+        "scene": "**系统**\n自我修正启动。",
+        "visual": "系统界面中央浮现‘自我修正启动’字样，无角色动作。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "**系统**\n自我修正启动。",
+        "dialogue_zh": "自我修正启动。",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "系统语音与弹窗同步出现，镜头固定避免干扰信息传递。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 9
+  },
+  {
+    "group_id": 10,
+    "shots": [
+      {
+        "scene": "停顿。",
+        "visual": "系统暂停，画面静止，无动作",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "停顿。",
+        "dialogue_zh": "停顿。",
+        "shot_id": 10
+      },
+      {
+        "scene": "评估主架构师。",
+        "visual": "系统弹窗出现，瑞安静止站立",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "评估主架构师。",
+        "dialogue_zh": "评估主架构师。",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.1",
+        "reason": "停顿镜头插入静止帧，配合系统语音前的缓冲，避免急促推进。"
+      },
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "系统评估启动时镜头固定，配合弹窗与语音出现，无移动干扰信息传递。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 11
+  },
+  {
+    "group_id": 11,
+    "shots": [
+      {
+        "scene": "瑞安一动不动。",
+        "visual": "瑞安静止站立，镜头固定拍摄。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "镜头固定配合系统语音与弹窗出现，避免移动干扰信息传递。"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 12
+  },
+  {
+    "group_id": 12,
+    "shots": [
+      {
+        "scene": "目标宣告独立节拍",
+        "visual": "系统文字‘目标：伊莱亚斯·沃恩’居中浮现，背景为纯黑。",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 13,
+    "shot_end": 13
+  },
+  {
+    "group_id": 13,
+    "shots": [
+      {
+        "scene": "数据重构——",
+        "visual": "系统启动界面浮现，数据流静止0.8秒，镜头固定。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.1",
+        "reason": "镜头切换后插入0.8秒静止帧，配合数据流静止，强化节奏缓冲。"
+      },
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "系统语音与弹窗同步出现时镜头保持固定，避免移动干扰信息传递。"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 14
+  },
+  {
+    "group_id": 14,
+    "shots": [
+      {
+        "scene": "内景·记忆序列——闪回",
+        "visual": "年长的索娅和伊莱亚斯并肩而立，疲惫不堪。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅、伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 15,
+    "shot_end": 15
+  },
+  {
+    "group_id": 15,
+    "shots": [
+      {
+        "scene": "伊莱亚斯伸手触碰她——",
+        "visual": "伊莱亚斯伸出右手，指尖轻触对方肩部，动作缓慢而克制。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 16,
+    "shot_end": 16
+  },
+  {
+    "group_id": 16,
+    "shots": [
+      {
+        "scene": "伊莱亚斯（过去）说出关键台词",
+        "visual": "伊莱亚斯站立于空旷场景，背景模糊，镜头保持中景",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "我们可以回到过去。",
+        "dialogue_zh": "我们可以回到过去。",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 17,
+    "shot_end": 17
+  },
+  {
+    "group_id": 17,
+    "shots": [
+      {
+        "scene": "他抬手——模拟场景——他们的孩子重新活过来，虚假的鲜活。",
+        "visual": "镜头从空无一物的桌面缓缓推至他抬起的手，背景虚化，手部动作凝滞如停顿。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "他",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 18,
+    "shot_end": 18
+  },
+  {
+    "group_id": 18,
+    "shots": [
+      {
+        "scene": "索娅看着，满脸惊恐。",
+        "visual": "索娅面部特写，眼神凝滞，瞳孔放大，嘴角微张。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 19,
+    "shot_end": 19
+  },
+  {
+    "group_id": 19,
+    "shots": [
+      {
+        "scene": "索娅说出否定句",
+        "visual": "索娅站立，镜头中景，面部正对镜头，无动作但对白响起",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "这不是他们。",
+        "dialogue_zh": "这不是他们。",
+        "shot_id": 20
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 20,
+    "shot_end": 20
+  },
+  {
+    "group_id": 20,
+    "shots": [
+      {
+        "scene": "伊莱亚斯固执地坚持——绝望。",
+        "visual": "伊莱亚斯站在空旷房间中央，背对镜头，双手紧握栏杆，身体僵直。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 21,
+    "shot_end": 21
+  },
+  {
+    "group_id": 21,
+    "shots": [
+      {
+        "scene": "伊莱亚斯台词",
+        "visual": "伊莱亚斯站立，背景虚化，镜头静止中景",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "这就够了。",
+        "dialogue_zh": "这就够了。",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 22,
+    "shot_end": 22
+  },
+  {
+    "group_id": 22,
+    "shots": [
+      {
+        "scene": "索娅后退一步。",
+        "visual": "索娅在画面中向后退一步，动作幅度明确。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 23,
+    "shot_end": 23
+  },
+  {
+    "group_id": 23,
+    "shots": [
+      {
+        "scene": "**索娅**\n立刻停下。",
+        "visual": "索娅站立，镜头固定中景，面部正对镜头，无动作但对白响起。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "索娅",
+        "dialogue": "立刻停下。",
+        "dialogue_zh": "立刻停下。",
+        "shot_id": 24
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 24,
+    "shot_end": 24
+  },
+  {
+    "group_id": 24,
+    "shots": [
+      {
+        "scene": "她调取数据，看到系统扩张——已不可逆。",
+        "visual": "镜头从全景缓慢拉至中景，聚焦人物操作界面，系统数据流动态浮现。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "她",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 25,
+    "shot_end": 25
+  },
+  {
+    "group_id": 25,
+    "shots": [
+      {
+        "scene": "特写：她的脸——下定决心。",
+        "visual": "镜头聚焦面部，无动作，仅保留情绪凝固感。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "她",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 26,
+    "shot_end": 26
+  },
+  {
+    "group_id": 26,
+    "shots": [
+      {
+        "scene": "外景·建筑工地·墙初建时",
+        "visual": "巨型建筑拔地而起。",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 27,
+    "shot_end": 27
+  },
+  {
+    "group_id": 27,
+    "shots": [
+      {
+        "scene": "人群分裂——索娅带领一部分人离开——未被改造的人类。",
+        "visual": "镜头从大全景切换至中景，索娅背对镜头走向人群分界线，墙体钢架雏形在背景中。",
+        "shot_size": "全景→中景",
+        "camera_angle": "俯拍",
+        "camera_movement": "拉→切",
+        "character": "索娅",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.4",
+        "reason": "镜头从大全景切换至中景与长焦关系，配合人物背影与俯视角度，强化空间与情感隔离。"
+      }
+    ],
+    "shot_start": 28,
+    "shot_end": 28
+  },
+  {
+    "group_id": 28,
+    "shots": [
+      {
+        "scene": "人群中——年幼的莉娜。",
+        "visual": "镜头静止特写莉娜的脸部，眼神清澈，背景人群模糊。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 29
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 29,
+    "shot_end": 29
+  },
+  {
+    "group_id": 29,
+    "shots": [
+      {
+        "scene": "伊莱亚斯站在对面，静静看着。",
+        "visual": "伊莱亚斯站立于画面中央，静止凝视。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 30,
+    "shot_end": 30
+  },
+  {
+    "group_id": 30,
+    "shots": [
+      {
+        "scene": "距离越来越远。",
+        "visual": "镜头从大全景缓缓拉远至远景，人物背影被墙体分割，空间感强化。",
+        "shot_size": "远景→大远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "拉",
+        "character": "无具体角色",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 31
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.4",
+        "reason": "镜头从大全景切换至远景，配合墙体分割与俯拍角度，强化空间与情感距离。"
+      }
+    ],
+    "shot_start": 31,
+    "shot_end": 31
+  },
+  {
+    "group_id": 31,
+    "shots": [
+      {
+        "scene": "**墙面分割画面**",
+        "visual": "镜头从大全景切换至中景，墙体钢架雏形，人群与个体分离",
+        "shot_size": "大全景→中景",
+        "camera_angle": "俯视",
+        "camera_movement": "切换",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.4",
+        "reason": "镜头从大全景切换至中景与长焦关系，强化空间与情感隔离"
+      }
+    ],
+    "shot_start": 32,
+    "shot_end": 32
+  },
+  {
+    "group_id": 32,
+    "shots": [
+      {
+        "scene": "切回——",
+        "visual": "画面静止，无动作或对白",
+        "shot_size": "全画幅",
+        "camera_angle": "平视",
+        "camera_movement": "无",
+        "character": "无",
+        "dialogue": "切回——",
+        "dialogue_zh": "切回——",
+        "shot_id": 33
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 33,
+    "shot_end": 33
+  },
+  {
+    "group_id": 33,
+    "shots": [
+      {
+        "scene": "内景·深层核心",
+        "visual": "瑞安站立于中央，系统数据流在屏幕中静止。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 34
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "系统评估启动时镜头固定，配合语音与弹窗出现，避免移动干扰信息传递。"
+      }
+    ],
+    "shot_start": 34,
+    "shot_end": 34
+  },
+  {
+    "group_id": 34,
+    "shots": [
+      {
+        "scene": "系统（画外音）",
+        "visual": "画外音响起，镜头静止于黑屏或系统界面静态画面",
+        "shot_size": "大远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "结论：偏离最优路径。",
+        "dialogue_zh": "结论：偏离最优路径。",
+        "shot_id": 35
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.2",
+        "reason": "系统评估启动后，镜头固定配合语音与弹窗出现，避免移动干扰信息传递。"
+      }
+    ],
+    "shot_start": 35,
+    "shot_end": 35
+  },
+  {
+    "group_id": 35,
+    "shots": [
+      {
+        "scene": "停顿。",
+        "visual": "镜头静止，画面无动作",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "停顿。",
+        "dialogue_zh": "停顿。",
+        "shot_id": 36
+      },
+      {
+        "scene": "建议：修正。",
+        "visual": "镜头静止，画面无动作",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "建议：修正。",
+        "dialogue_zh": "建议：修正。",
+        "shot_id": 37
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 36,
+    "shot_end": 37
+  },
+  {
+    "group_id": 36,
+    "shots": [
+      {
+        "scene": "瑞安站在数据流之间。",
+        "visual": "瑞安站立于数据流中央，镜头保持固定。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 38
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 38,
+    "shot_end": 38
+  },
+  {
+    "group_id": 37,
+    "shots": [
+      {
+        "scene": "特写：他的眼睛——微微闪烁。",
+        "visual": "镜头特写瑞安双眼，微动闪烁。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 39
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW015_1.5",
+        "reason": "镜头特写配合心跳音效，强化情绪转折。"
+      }
+    ],
+    "shot_start": 39,
+    "shot_end": 39
+  }
+]

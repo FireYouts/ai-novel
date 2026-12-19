@@ -1,0 +1,440 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "外景. 医科大学毕业典礼 - 体育场 - 白天",
+        "visual": "欢呼声爆炸式响起。相机快门声咔嚓作响。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼 - 体育场 - 白天",
+        "visual": "朱利安（26岁），惊人地漂亮但脸色苍白，僵硬地穿着毕业袍站着。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "推至朱利安",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼 - 体育场 - 白天",
+        "visual": "伊万（26岁）突然用一只胳膊搂住他，猛地拉开他的衣领。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推至动作",
+        "character": "伊万",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼 - 体育场 - 白天",
+        "visual": "极端特写：一个 vivid、暗红色的咬痕在朱利安的脖子上灼烧——新鲜的、占有性的、不容置疑的。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼 - 体育场 - 白天",
+        "visual": "伊万（咧嘴大笑）该死！...朱利安，昨晚有人把你标记得不轻啊。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至伊万面部",
+        "character": "伊万",
+        "dialogue": "该死！...朱利安，昨晚有人把你标记得不轻啊。",
+        "dialogue_zh": "该死！...朱利安，昨晚有人把你标记得不轻啊。",
+        "shot_id": 5
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT001_1.1",
+        "reason": "镜头从全景推至中景强化环境喧闹到人物孤立的心理落差。"
+      },
+      {
+        "rule_id": "HT001_1.2",
+        "reason": "镜头从特写咬痕推至近景强化暴力与心理冲击。"
+      },
+      {
+        "rule_id": "HT001_1.5",
+        "reason": "镜头从特写到近景推移配合台词，强化生理与心理双重压迫。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 5
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "朱利安猛地拉回衣领，脸因恐慌而紧绷。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "小声点。",
+        "dialogue_zh": "小声点。",
+        "shot_id": 6
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "镜头从人群全景推至朱利安中近景，强化心理落差。",
+        "shot_size": "全景→中近景",
+        "camera_angle": "平视",
+        "camera_movement": "推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "镜头从近景缓拉至中景，配合闪回切换。",
+        "shot_size": "近景→中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓拉",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT001_1.3",
+        "reason": "镜头从近景缓推，配合台词‘小声点’强化心理转折。"
+      },
+      {
+        "rule_id": "HT001_1.6",
+        "reason": "镜头从近景到中景缓拉，强化现实与记忆切换。"
+      }
+    ],
+    "shot_start": 6,
+    "shot_end": 8
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "冰冷的霓虹灯如刀般划破黑暗，将身体染成电蓝和洋红色。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "一只强壮的手——戴着价值百万美元的手表闪烁——扯开丝质领带。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "维克多·格雷",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "维克多·格雷（32岁），外套脱掉，衬衫半解，将赤裸的朱利安按在落地玻璃上。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多·格雷",
+        "dialogue": "你以为你能让别人那样看你？",
+        "dialogue_zh": "你以为你能让别人那样看你？",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "维克多的牙齿狠狠咬进朱利安的脖子——正是同一个印记的位置。",
+        "shot_size": "特写",
+        "camera_angle": "近景",
+        "camera_movement": "推至咬痕",
+        "character": "维克多·格雷",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "朱利安的头向后仰。一声尖锐、破碎的呻吟从他喉咙里撕扯出来。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "背景中，一个玻璃柜反射出：里面有一个黑色皮革项圈和手铐。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "拉至柜体",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "维克多把他从玻璃上拽开，让他转身，把他推到丝绸床单上。把他压在身下。",
+        "shot_size": "中景→近景",
+        "camera_angle": "正面→背面",
+        "camera_movement": "横移至近景",
+        "character": "维克多·格雷",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "维克多（续）（呼吸炽热地贴在耳边）再过一天你就自由了...",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多·格雷",
+        "dialogue": "再过一天你就自由了...",
+        "dialogue_zh": "再过一天你就自由了...",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "他深深挺入——粗暴地，面对面。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多·格雷",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT001_1.1",
+        "reason": "镜头从全景推至中景，配合环境与人物动作，强化心理落差。"
+      },
+      {
+        "rule_id": "HT001_1.2",
+        "reason": "镜头从特写到近景推移，配合维克多台词与动作，强化暴力与心理冲击。"
+      },
+      {
+        "rule_id": "HT001_1.4",
+        "reason": "镜头从全景到近景横移，配合维克多动作与台词，强化控制与压迫。"
+      },
+      {
+        "rule_id": "HT001_1.5",
+        "reason": "镜头从特写到近景推移，配合维克多动作与朱利安呻吟，强化生理与心理双重压迫。"
+      },
+      {
+        "rule_id": "HT001_1.7",
+        "reason": "镜头从中景到近景固定，配合台词与动作，强化控制与压迫。"
+      }
+    ],
+    "shot_start": 9,
+    "shot_end": 17
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "维克多的手锁住朱利安的喉咙，臀部撞击得更用力。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多、朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "朱利安（喘息着）啊——！",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "啊——！",
+        "dialogue_zh": "啊——！",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "维克多黑暗的眼睛燃烧般盯着朱利安——原始的、令人恐惧的占有欲。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景. 豪华顶层公寓 - 夜晚",
+        "visual": "朱利安（续）（无耻地呻吟）操...太深了——啊... ...你的...我是你的——！",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "朱利安",
+        "dialogue": "操...太深了——啊... ...你的...我是你的——！",
+        "dialogue_zh": "操...太深了——啊... ...你的...我是你的——！",
+        "shot_id": 21
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT001_1.2",
+        "reason": "镜头从特写到近景推移，配合维克多动作与朱利安呻吟，强化暴力与心理冲击。"
+      },
+      {
+        "rule_id": "HT001_1.5",
+        "reason": "镜头从特写到近景推移，配合维克多动作与朱利安呻吟，强化生理与心理双重压迫。"
+      },
+      {
+        "rule_id": "HT001_1.8",
+        "reason": "镜头从中景到近景缓推，配合维克多眼神扫视，强化控制与压迫。"
+      }
+    ],
+    "shot_start": 18,
+    "shot_end": 21
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "震耳欲聋的掌声将朱利安拉回现实。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "院长在麦克风前笑容满面。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "院长",
+        "dialogue": "请欢迎我们最大的资助人...格雷资本董事长，维克多·格雷先生！",
+        "dialogue_zh": "请欢迎我们最大的资助人...格雷资本董事长，维克多·格雷先生！",
+        "shot_id": 23
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "朱利安的头猛地抬起。脸上血色尽失，瞳孔颤抖。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "舞台上，维克多流利地说着话——但他的目光直直穿过人群，锁定在朱利安身上。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "横移",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "他的眼睛缓缓下移，看向那个咬痕。一抹掠食者般的假笑弯起他的嘴角。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "推至面部",
+        "character": "维克多",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT001_1.1",
+        "reason": "镜头从全景推至中景，配合环境喧闹与人物孤立心理落差。"
+      },
+      {
+        "rule_id": "HT001_1.2",
+        "reason": "镜头从特写咬痕推至近景，强化暴力与心理冲击。"
+      },
+      {
+        "rule_id": "HT001_1.4",
+        "reason": "镜头从全景横移至近景，强化维克多对人群的控制感。"
+      },
+      {
+        "rule_id": "HT001_1.7",
+        "reason": "镜头从中景固定至近景，配合院长发言与维克多注视，强化权力压迫。"
+      },
+      {
+        "rule_id": "HT001_1.8",
+        "reason": "镜头从中景缓推至近景，配合维克多眼神扫视，强化控制感。"
+      }
+    ],
+    "shot_start": 22,
+    "shot_end": 26
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "朱利安握紧拳头，直到指节发白。表情 hardened 成冰冷的决绝。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "朱利安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      },
+      {
+        "scene": "外景. 医科大学毕业典礼-体育场-白天",
+        "visual": "朱利安（旁白）没关系。今晚过后合同就结束了。我要拿回我的自由。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "朱利安",
+        "dialogue": "没关系。今晚过后合同就结束了。我要拿回我的自由。",
+        "dialogue_zh": "没关系。今晚过后合同就结束了。我要拿回我的自由。",
+        "shot_id": 28
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "HT001_1.10",
+        "reason": "旁白台词配合从近景缓推，强化心理决定的决绝感。"
+      }
+    ],
+    "shot_start": 27,
+    "shot_end": 28
+  }
+]

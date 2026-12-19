@@ -1,0 +1,268 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "松树林 深夜 连续 室外",
+        "visual": "凯厄斯以绝对实力击溃阿德里安，快切动作结束。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯、阿德里安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "松树林 深夜 连续 室外",
+        "visual": "薇薇安试图逃跑，但丁截住她，两人无路可退。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "薇薇安、但丁",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "松树林 深夜 连续 室外",
+        "visual": "树林归于平静，环境微动（落叶/烟尘）。",
+        "shot_size": "远景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "松树林 深夜 连续 室外",
+        "visual": "阿德里安躺在地上，大口喘气，抬头看凯厄斯，嘴角带血。",
+        "shot_size": "中近景",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "阿德里安",
+        "dialogue": "You won, brother. No matter what... I just can't beat you.",
+        "dialogue_zh": "你赢了，兄弟。不管怎样……我打不过你。",
+        "shot_id": 4
+      },
+      {
+        "scene": "松树林 深夜 连续 室外",
+        "visual": "凯厄斯转身走向艾里斯与露娜，无对白。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至人物",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "松树林 深夜 连续 室外",
+        "visual": "露娜挣脱束缚扑入艾里斯怀中，艾里斯颤抖抱住她。",
+        "shot_size": "中近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "露娜、艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC018_1.1",
+        "reason": "快切战斗后插入静止镜头+环境微动，制造呼吸感与节奏张力。"
+      },
+      {
+        "rule_id": "MC018_2.2",
+        "reason": "阿德里安喘息镜头聚焦面部与肢体，艾里斯拥抱镜头强化关系张力。"
+      },
+      {
+        "rule_id": "MC018_3.3",
+        "reason": "阿德里安喘息与艾里斯拥抱均用中近景，避免全景干扰情绪焦点。"
+      },
+      {
+        "rule_id": "MC018_4.4",
+        "reason": "阿德里安仰拍表现屈服，艾里斯俯拍表现脆弱，符合情感递进。"
+      },
+      {
+        "rule_id": "MC018_5.5",
+        "reason": "凯厄斯转身用推镜引导动向，露娜挣脱用固定镜头强化情绪凝固。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 6
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "松树林 深夜",
+        "visual": "凯厄斯走过来，在两步外停下，凝视艾里斯与露娜。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "艾里斯抬头，眼神复杂，含感激、心痛、委屈、疏离。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Thank you.",
+        "dialogue_zh": "谢谢你。",
+        "shot_id": 8
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "艾里斯低头，将露娜抱入怀中，转身走出树林。",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "跟拍",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "凯厄斯站在原地，注视她们背影。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "但丁走近凯厄斯，两人静立无语。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "凯厄斯低头，手按胸口，Alpha之怒空荡。",
+        "shot_size": "特写",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC018_2.2",
+        "reason": "艾里斯眼神与动作同步呈现情感转折，双人构图强化关系张力。"
+      },
+      {
+        "rule_id": "MC018_3.3",
+        "reason": "情感高潮用中景与特写聚焦人物互动，避免全景干扰心理状态。"
+      },
+      {
+        "rule_id": "MC018_4.4",
+        "reason": "镜头从平视转俯拍表现凯厄斯脆弱与内省，符合情绪递进。"
+      },
+      {
+        "rule_id": "MC018_5.5",
+        "reason": "固定→跟拍→推镜引导观众关注角色动向与情感变化。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 12
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "松树林 深夜",
+        "visual": "露娜挣脱艾里斯，转身直视凯厄斯，神情严肃",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "露娜",
+        "dialogue": "Mama — he is my daddy?",
+        "dialogue_zh": "妈妈——他是我爸爸吗？",
+        "shot_id": 13
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "树林死寂，镜头静止，微风拂动树叶",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "艾里斯看向凯厄斯，再望露娜，点头确认",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "Yes. He is your daddy.",
+        "dialogue_zh": "是的。他是你爸爸。",
+        "shot_id": 15
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "凯厄斯背对镜头，低语承诺，艾里斯未回头",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "I will make it up to you. On my name as Alpha… My love.",
+        "dialogue_zh": "我会弥补你。以我作为Alpha之名……我的爱。",
+        "shot_id": 16
+      },
+      {
+        "scene": "松树林 深夜",
+        "visual": "艾里斯脚步微顿，身体略前倾，未转身",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "艾里斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC018_2.2",
+        "reason": "露娜质问与艾里斯确认均通过面部与肢体动作同步呈现，强化情感张力"
+      },
+      {
+        "rule_id": "MC018_3.3",
+        "reason": "露娜质问、艾里斯确认、凯厄斯低语等关键情感节点使用中景或近景聚焦人物互动"
+      },
+      {
+        "rule_id": "MC018_4.4",
+        "reason": "凯厄斯低语时背对镜头（背面角度），艾里斯确认时侧面，暗示心理状态变化"
+      },
+      {
+        "rule_id": "MC018_5.5",
+        "reason": "露娜挣脱动作用固定镜头强化情绪，凯厄斯低语后艾里斯脚步放缓用静止镜头引导节奏"
+      }
+    ],
+    "shot_start": 13,
+    "shot_end": 17
+  }
+]

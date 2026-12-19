@@ -1,0 +1,949 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "警报声微弱，力场闪烁。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "莉娜拽着伊莱亚斯，抓得很紧。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜、伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "突然，舱门破裂，滑开。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至门缝",
+        "character": "无",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "执法者涌入。",
+        "shot_size": "中近景",
+        "camera_angle": "过肩",
+        "camera_movement": "手持跟拍",
+        "character": "执法者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "情绪转折前用固定镜头凝固（警报→拽人），动作爆发后运镜（舱门破裂→执法者涌入）并含停顿"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "对抗升级从静态对峙（警报+拽人）转动态对抗（执法者涌入），镜头由固定转手持跟拍"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 4
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "莉娜的脸特写，表情凶狠",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "莉娜揪住伊莱亚斯衣领，镜头跟随动作推进",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "莉娜",
+        "dialogue": "你对他做了什么？",
+        "dialogue_zh": "你对他做了什么？",
+        "shot_id": 6
+      },
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "伊莱亚斯静立，镜头固定3秒",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "如果我是你，现在就跑。",
+        "dialogue_zh": "如果我是你，现在就跑。",
+        "shot_id": 7
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "莉娜情绪爆发前镜头凝固，动作后推镜并停顿，符合节奏控制要求"
+      },
+      {
+        "rule_id": "BW013_1.3",
+        "reason": "莉娜被压迫时用近景特写强化心理变化，配合仰拍可选但未使用，因无压迫环境"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "对峙转对抗未发生，故不适用动态镜头转换规则"
+      }
+    ],
+    "shot_start": 5,
+    "shot_end": 7
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·禁闭舱——夜晚",
+        "visual": "莉娜转身狂奔，镜头固定凝固3秒",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 8
+      },
+      {
+        "scene": "外景·后勤通道——连续",
+        "visual": "莉娜脚步沉重，镜头缓推至中景",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "外景·后勤通道——连续",
+        "visual": "执法者紧追，镜头跟拍，步伐整齐",
+        "shot_size": "中景",
+        "camera_angle": "背面",
+        "camera_movement": "跟拍",
+        "character": "执法者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 10
+      },
+      {
+        "scene": "外景·后勤通道——连续",
+        "visual": "莉娜急转弯，镜头横移+慢动作停顿1帧",
+        "shot_size": "小全景",
+        "camera_angle": "微俯",
+        "camera_movement": "横移",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "情绪转折前用固定镜头凝固，动作爆发后跟随运镜并插入停顿"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "对抗升级从静态对峙转为动态跟拍，体现角色行为与环境压迫同步"
+      }
+    ],
+    "shot_start": 8,
+    "shot_end": 11
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·系统网格——叠加画面",
+        "visual": "系统计算延迟，路径不断变化",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "无",
+        "dialogue": "**她的路径不断变化，系统重新计算——出现延迟。**",
+        "dialogue_zh": "她的路径不断变化，系统重新计算——出现延迟。",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·系统网格——叠加画面",
+        "visual": "莉娜消失在阴影中",
+        "shot_size": "中景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推至阴影",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 13
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.2",
+        "reason": "系统反应与人物行为镜像同步，固定镜头呈现数据流与路径变化"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "对抗升级从静态转动态，镜头由固定转手持推近阴影，体现角色消失"
+      }
+    ],
+    "shot_start": 12,
+    "shot_end": 13
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "切至——核心系统",
+        "visual": "瑞安站在数据流中。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "特写：他的脸。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "全城输入数据。",
+        "shot_size": "全景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "行为模式。修正指令。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 17
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "瑞安瞬间处理完毕。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 18
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "插入画面——多项任务：交通修正、人群同步、偏差压制。",
+        "shot_size": "小全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "系统：效率提升。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 20
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "一个新的异常出现。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 21
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "瑞安将其隔离，构建模型。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "身份确认——实验体：莉娜",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "瑞安停顿片刻，随后——标记。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "高优先级异常",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 25
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "数据发送。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "瑞安处理数据后镜头固定，动作爆发前停顿，符合情绪转折与动作爆发同步切换并含停顿控制"
+      },
+      {
+        "rule_id": "BW013_1.2",
+        "reason": "系统数据流与瑞安动作同步呈现，镜头固定保持节奏对齐"
+      },
+      {
+        "rule_id": "BW013_1.5",
+        "reason": "标记异常时镜头聚焦手部特写，与‘高优先级异常’同步呈现"
+      }
+    ],
+    "shot_start": 14,
+    "shot_end": 26
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·观测层",
+        "visual": "伊莱亚斯接收数据，屏幕亮起。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 27
+      },
+      {
+        "scene": "内景·观测层",
+        "visual": "特写：莉娜的路径——",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统界面",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 28
+      },
+      {
+        "scene": "内景·观测层",
+        "visual": "伊莱亚斯轻声说话，镜头保持静止。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "找到你了。",
+        "dialogue_zh": "找到你了。",
+        "shot_id": 29
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.2",
+        "reason": "系统数据流与人物动作同步呈现，镜头固定对应数据亮起与伊莱亚斯台词。"
+      },
+      {
+        "rule_id": "BW013_1.5",
+        "reason": "特写镜头聚焦系统界面，与人物台词同步呈现路径信息。"
+      }
+    ],
+    "shot_start": 27,
+    "shot_end": 29
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "莉娜放慢脚步，呼吸愈发急促，她察觉到不对劲，停下脚步。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 30
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "特写：她的眼睛——危险降临。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 31
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "上方——无人机转向。红色网格将她锁定在地面。所有逃生路线被封死。",
+        "shot_size": "远景",
+        "camera_angle": "俯拍",
+        "camera_movement": "固定",
+        "character": "无人机",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 32
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "莉娜背靠墙壁后退。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 33
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "特写：她的脸——恐惧蔓延，随即转为愤怒。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 34
+      },
+      {
+        "scene": "外景·低城区——夜晚",
+        "visual": "她握紧拳头，呼吸急促。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 35
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "情绪转折前用固定镜头凝固，动作爆发后跟随运镜，中间插入1-2帧静止或慢动作停顿（如恐惧转愤怒的特写镜头）"
+      },
+      {
+        "rule_id": "BW013_1.3",
+        "reason": "环境压迫与角色心理变化需镜头视角同步（俯拍强化压迫，特写强化心理转变）"
+      }
+    ],
+    "shot_start": 30,
+    "shot_end": 35
+  },
+  {
+    "group_id": 8,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安注视着，毫无情绪。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 36
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 36,
+    "shot_end": 36
+  },
+  {
+    "group_id": 9,
+    "shots": [
+      {
+        "scene": "外景·街道",
+        "visual": "执法者步步紧逼，镜头固定全景。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "执法者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 37
+      },
+      {
+        "scene": "外景·街道",
+        "visual": "莉娜后退，突然停下，镜头拉近至中景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "莉娜",
+        "dialogue": "（大喊）",
+        "dialogue_zh": "瑞安！醒醒！你在做什么？",
+        "shot_id": 38
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "执法者对峙镜头固定凝固，莉娜大喊前停顿，符合情绪转折与动作爆发同步切换规则。"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "执法者静态压迫转莉娜动作爆发，镜头从全景固定转中景拉近，符合对抗升级动态转换规则。"
+      }
+    ],
+    "shot_start": 37,
+    "shot_end": 38
+  },
+  {
+    "group_id": 10,
+    "shots": [
+      {
+        "scene": "切至——核心系统",
+        "visual": "瑞安站在数据流中。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 39
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "她的声音传来——信号扭曲。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "她的声音传来——信号扭曲。",
+        "dialogue_zh": "她的声音传来——信号扭曲。",
+        "shot_id": 40
+      },
+      {
+        "scene": "切至——核心系统",
+        "visual": "特写：他的眼睛——毫无反应。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 41
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "情绪转折前用固定镜头凝固，动作爆发后跟随运镜，中间插入1-2帧静止或慢动作停顿——本组三镜均固定，无动作爆发，未触发该规则。"
+      },
+      {
+        "rule_id": "BW013_1.2",
+        "reason": "系统反应与人物行为需镜像同步——数据流与瑞安站立、声音扭曲、眼神无反应同步呈现，镜头固定保持节奏对齐。"
+      },
+      {
+        "rule_id": "BW013_1.3",
+        "reason": "环境压迫与角色心理变化需镜头视角同步——特写眼睛强化心理无反应，全景转特写暗示系统压迫感，符合规则。"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "对抗升级需镜头从静态转动态——本组无对抗升级，未触发该规则。"
+      },
+      {
+        "rule_id": "BW013_1.5",
+        "reason": "系统界面与人物行为需镜头同步——数据流为视觉界面，与瑞安动作同步呈现，符合特写镜头对齐要求。"
+      }
+    ],
+    "shot_start": 39,
+    "shot_end": 41
+  },
+  {
+    "group_id": 11,
+    "shots": [
+      {
+        "scene": "切回街道",
+        "visual": "莉娜向前走去，直面执法者。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 42
+      },
+      {
+        "scene": "切回街道",
+        "visual": "莉娜怒吼：'看来我只能靠自己了。喂！看着我！'",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "看来我只能靠自己了。喂！看着我！",
+        "dialogue_zh": "看来我只能靠自己了。喂！看着我！",
+        "shot_id": 43
+      },
+      {
+        "scene": "切回街道",
+        "visual": "执法者逼近，莉娜一拳打倒身前的人。",
+        "shot_size": "中近景",
+        "camera_angle": "侧面",
+        "camera_movement": "推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 44
+      },
+      {
+        "scene": "切回街道",
+        "visual": "莉娜踢倒左侧的人，镜头横移跟随动作。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "横移",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 45
+      },
+      {
+        "scene": "切回街道",
+        "visual": "莉娜抓住右侧的人狠狠撞在墙上。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 46
+      },
+      {
+        "scene": "切回街道",
+        "visual": "一名士兵抓住她的肩膀，粗暴将她按在地上。",
+        "shot_size": "近景",
+        "camera_angle": "俯拍",
+        "camera_movement": "手持",
+        "character": "士兵",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 47
+      },
+      {
+        "scene": "切回街道",
+        "visual": "莉娜被死死压制，镜头固定3秒强化压迫感。",
+        "shot_size": "特写",
+        "camera_angle": "仰拍",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 48
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "莉娜怒吼后镜头固定3秒，动作爆发后跟随运镜，中间无急促切换。"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "对抗升级从静态对峙转为动态对抗，镜头由全景固定转为近景特写配合动作。"
+      },
+      {
+        "rule_id": "BW013_1.3",
+        "reason": "莉娜被压制时镜头仰拍强化压迫感，同步心理变化。"
+      }
+    ],
+    "shot_start": 42,
+    "shot_end": 48
+  },
+  {
+    "group_id": 12,
+    "shots": [
+      {
+        "scene": "特写：她的脸贴在地面",
+        "visual": "莉娜挣扎无果，眼神依旧在寻找。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 49
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "情绪停滞用固定镜头凝固，符合‘情绪转折前凝固’条件"
+      },
+      {
+        "rule_id": "BW013_1.3",
+        "reason": "俯拍未使用，但平视特写强化心理状态，符合‘心理变化+近景特写’条件"
+      }
+    ],
+    "shot_start": 49,
+    "shot_end": 49
+  },
+  {
+    "group_id": 13,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安站立于控制台前，平静宣告目标捕获。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 50
+      },
+      {
+        "scene": "内景·核心系统",
+        "visual": "伊莱亚斯抱臂，大笑，身体微晃，面部表情得意。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 51
+      }
+    ],
+    "adopted_rules": [],
+    "shot_start": 50,
+    "shot_end": 51
+  },
+  {
+    "group_id": 14,
+    "shots": [
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "莉娜被束缚在玻璃舱内，镜头固定于中景。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 52
+      },
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "屏幕显示‘情绪清除准备就绪’，镜头特写屏幕，保持静止。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "系统界面",
+        "dialogue": "情绪清除准备就绪",
+        "dialogue_zh": "情绪清除准备就绪",
+        "shot_id": 53
+      },
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "莉娜挣扎，镜头缓慢推近至近景，动作幅度小但持续。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "（低沉，颤抖）瑞安！你还在里面——",
+        "dialogue_zh": "（低沉，颤抖）瑞安！你还在里面——",
+        "shot_id": 54
+      },
+      {
+        "scene": "内景·转移舱——片刻后",
+        "visual": "屏幕无变化，莉娜继续挣扎，镜头保持静止。",
+        "shot_size": "近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 55
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "情绪转折前用固定镜头凝固，动作爆发后跟随运镜，中间插入静止停顿"
+      },
+      {
+        "rule_id": "BW013_1.2",
+        "reason": "系统数据流与人物动作同步呈现，镜头固定对齐节奏"
+      },
+      {
+        "rule_id": "BW013_1.3",
+        "reason": "环境压迫感通过中景平视转近景，心理变化通过特写强化"
+      }
+    ],
+    "shot_start": 52,
+    "shot_end": 55
+  },
+  {
+    "group_id": 15,
+    "shots": [
+      {
+        "scene": "内景·核心系统",
+        "visual": "瑞安走下平台，继续向深处走去。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 56
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "执法者出现，拦住去路。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "执法者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 57
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "伊莱亚斯注视着，平静，专注。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 58
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "伊莱亚斯说：‘让他过去。’",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "让他过去。",
+        "dialogue_zh": "让他过去。",
+        "shot_id": 59
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "执法者让开道路。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "执法者",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 60
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "特写：伊莱亚斯的眼睛。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 61
+      },
+      {
+        "scene": "内景·权限层大门",
+        "visual": "伊莱亚斯说：‘他已经脱离控制了，看看他能进化到什么地步。’",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "伊莱亚斯",
+        "dialogue": "他已经脱离控制了，看看他能进化到什么地步。",
+        "dialogue_zh": "他已经脱离控制了，看看他能进化到什么地步。",
+        "shot_id": 62
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW013_1.1",
+        "reason": "伊莱亚斯下令前镜头固定凝固，后接特写停顿强化情绪转折，符合节奏控制要求。"
+      },
+      {
+        "rule_id": "BW013_1.4",
+        "reason": "执法者拦路→让路为静态对峙转动态释放，镜头保持固定→无动作爆发切换，符合对抗升级镜头转换逻辑。"
+      }
+    ],
+    "shot_start": 56,
+    "shot_end": 62
+  }
+]

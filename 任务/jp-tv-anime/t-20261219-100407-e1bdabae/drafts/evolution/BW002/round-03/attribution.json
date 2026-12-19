@@ -1,0 +1,455 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜跪地，双手颤抖按住瑞安伤口，镜头特写其手部与面部",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安靠墙，手臂流血，镜头缓推至面部，表情平静",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至手部→面部",
+        "character": "瑞安",
+        "dialogue": "没关系，我感觉不到疼。",
+        "dialogue_zh": "没关系，我感觉不到疼。",
+        "shot_id": 2
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW002_1.1",
+        "reason": "莉娜质问后镜头停顿缓推，强化情绪对抗的呼吸停顿"
+      },
+      {
+        "rule_id": "BW002_2.2",
+        "reason": "瑞安面部平静无痛表情与手臂流血形成生理反应对比"
+      },
+      {
+        "rule_id": "BW002_3.3",
+        "reason": "莉娜手部特写→面部近景切换，强化情绪不可逆性"
+      },
+      {
+        "rule_id": "BW002_4.4",
+        "reason": "瑞安镜头平视，体现心理重置；莉娜镜头未变，维持情绪张力"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 2
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜抬头，手指按压伤口，眼神愤怒。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜语气加重，镜头缓推至面部，呼吸停滞半秒。",
+        "shot_size": "中近景→特写",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "你感觉不到疼，但你本应该能感觉到，不然你怎么知道自己受伤了？",
+        "dialogue_zh": "你感觉不到疼，但你本应该能感觉到，不然你怎么知道自己受伤了？",
+        "shot_id": 4
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜用力按压伤口，镜头特写其面部微颤与眼睑紧闭。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "试着去感受。",
+        "dialogue_zh": "试着去感受。",
+        "shot_id": 5
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安手臂芯片闪烁，镜头从手部缓慢上移至面部，保持平视。",
+        "shot_size": "中近景→近景",
+        "camera_angle": "平视",
+        "camera_movement": "拉",
+        "character": "瑞安",
+        "dialogue": "没用的，我的情绪被系统控制着……",
+        "dialogue_zh": "没用的，我的情绪被系统控制着……",
+        "shot_id": 6
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW002_1.1",
+        "reason": "莉娜质问后停顿，镜头缓推强化心理空间。"
+      },
+      {
+        "rule_id": "BW002_2.2",
+        "reason": "瑞安芯片闪烁时镜头特写面部微表情与肢体细节，强化生理反应真实感。"
+      },
+      {
+        "rule_id": "BW002_3.3",
+        "reason": "莉娜按压伤口时用特写+近景交替，配合情绪转折强化心理与生理反应。"
+      },
+      {
+        "rule_id": "BW002_4.4",
+        "reason": "瑞安回应时镜头保持平视，未转仰拍，符合情绪重置阶段设定。"
+      }
+    ],
+    "shot_start": 3,
+    "shot_end": 6
+  },
+  {
+    "group_id": 3,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安屏住呼吸，面部紧绷，身体僵直。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 7
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安骤然放松，表情重置，呼吸恢复。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至面部",
+        "character": "瑞安",
+        "dialogue": "情绪抑制完成。",
+        "dialogue_zh": "情绪抑制完成。",
+        "shot_id": 8
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜僵住，面部恐惧蔓延，瞳孔放大。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜开口质问，手部微颤，镜头从手部缓推至面部。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "你……刚才发生了什么？",
+        "dialogue_zh": "你……刚才发生了什么？",
+        "shot_id": 10
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW002_1.1",
+        "reason": "瑞安屏息与情绪重置处镜头缓推留白，强化心理空间。"
+      },
+      {
+        "rule_id": "BW002_2.2",
+        "reason": "瑞安面部紧绷与呼吸停滞同步呈现，强化生理反应真实感。"
+      },
+      {
+        "rule_id": "BW002_3.3",
+        "reason": "莉娜恐惧时用特写+近景交替，配合泪光与哽咽强化情绪不可逆性。"
+      },
+      {
+        "rule_id": "BW002_4.4",
+        "reason": "莉娜质问时镜头平视，后续未变，保持心理张力。"
+      }
+    ],
+    "shot_start": 7,
+    "shot_end": 10
+  },
+  {
+    "group_id": 4,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜的手在瑞安外套内摸索，触到一张干净崭新的身份证。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 11
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "镜头缓推至莉娜颤抖的手，她低头凝视卡片。",
+        "shot_size": "近景",
+        "camera_angle": "微俯",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 12
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜轻声说‘你是对的……’，眼神空洞，手仍紧握卡片。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "你是对的……",
+        "dialogue_zh": "你是对的……",
+        "shot_id": 13
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜抬头凝视瑞安，眼神破碎，手部微颤，镜头略仰。",
+        "shot_size": "中景",
+        "camera_angle": "略仰",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 14
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW002_1.1",
+        "reason": "莉娜台词停顿后镜头缓推留白，强化心理空间。"
+      },
+      {
+        "rule_id": "BW002_2.2",
+        "reason": "莉娜手部颤抖与凝视卡片动作同步呈现生理反应。"
+      },
+      {
+        "rule_id": "BW002_3.3",
+        "reason": "特写与近景交替聚焦手部与面部，强化情绪不可逆性。"
+      },
+      {
+        "rule_id": "BW002_4.4",
+        "reason": "镜头从平视转略仰，强化莉娜崩溃心理状态。"
+      }
+    ],
+    "shot_start": 11,
+    "shot_end": 14
+  },
+  {
+    "group_id": 5,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜独白，镜头从中景缓慢推至面部，呼吸停滞。",
+        "shot_size": "中景→特写",
+        "camera_angle": "平视→略仰",
+        "camera_movement": "缓推",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 15
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安静立，镜头固定，面部无表情，肩部微垂。",
+        "shot_size": "中景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 16
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜泪流，手部颤抖，镜头从手部摇至面部特写。",
+        "shot_size": "近景→特写",
+        "camera_angle": "略仰",
+        "camera_movement": "摇",
+        "character": "莉娜",
+        "dialogue": "我这辈子……",
+        "dialogue_zh": "我这辈子……",
+        "shot_id": 17
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜瘫软，肩部剧烈颤抖，镜头保持特写。",
+        "shot_size": "特写",
+        "camera_angle": "略仰",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "都在努力去到那里。",
+        "dialogue_zh": "都在努力去到那里。",
+        "shot_id": 18
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW002_1.1",
+        "reason": "莉娜台词停顿处镜头缓推留白，强化心理空间。"
+      },
+      {
+        "rule_id": "BW002_3.3",
+        "reason": "情绪崩溃阶段使用特写与近景交替，强化生理反应。"
+      },
+      {
+        "rule_id": "BW002_4.4",
+        "reason": "莉娜崩溃时镜头略仰，强化心理状态。"
+      }
+    ],
+    "shot_start": 15,
+    "shot_end": 18
+  },
+  {
+    "group_id": 6,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安特写，静静看着，呼吸变化。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 19
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安低语，镜头缓推至手部，呼吸停滞。",
+        "shot_size": "特写→近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推",
+        "character": "瑞安",
+        "dialogue": "这是——",
+        "dialogue_zh": "这是——",
+        "shot_id": 20
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安抱头，面部扭曲，呼吸急促。",
+        "shot_size": "特写",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "太多了——",
+        "dialogue_zh": "太多了——",
+        "shot_id": 21
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安挣脱，呼吸恢复，眼神重燃。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "缓推至全身",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 22
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安笨拙伸手拥抱莉娜，镜头手持晃动。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "手持",
+        "character": "瑞安",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 23
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW002_1.1",
+        "reason": "台词停顿处镜头缓推留白，强化心理空间。"
+      },
+      {
+        "rule_id": "BW002_2.2",
+        "reason": "生理反应同步呈现面部微表情与肢体细节。"
+      },
+      {
+        "rule_id": "BW002_3.3",
+        "reason": "情绪崩溃阶段聚焦面部与手部，强化不可逆性。"
+      },
+      {
+        "rule_id": "BW002_5.5",
+        "reason": "拥抱场景镜头从手持转为固定，强化情感重建。"
+      }
+    ],
+    "shot_start": 19,
+    "shot_end": 23
+  },
+  {
+    "group_id": 7,
+    "shots": [
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "莉娜僵住，随后没有推开。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "莉娜",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 24
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安轻声说：'疼……'，镜头停顿半秒。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至面部",
+        "character": "瑞安",
+        "dialogue": "疼……",
+        "dialogue_zh": "疼……",
+        "shot_id": 25
+      },
+      {
+        "scene": "内景·废弃仓库——夜晚",
+        "visual": "瑞安继续说：'需要这样……对吗？'，莉娜越抓越紧衣服。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "瑞安",
+        "dialogue": "需要这样……对吗？",
+        "dialogue_zh": "需要这样……对吗？",
+        "shot_id": 26
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "BW002_1.1",
+        "reason": "瑞安台词停顿处镜头缓推留白，强化心理空间。"
+      },
+      {
+        "rule_id": "BW002_3.3",
+        "reason": "莉娜抓握动作与面部特写交替呈现，强化情绪不可逆性。"
+      },
+      {
+        "rule_id": "BW002_5.5",
+        "reason": "拥抱场景未发生，但镜头从手持转为固定预设于后续动作，为情感重建留空间。"
+      }
+    ],
+    "shot_start": 24,
+    "shot_end": 26
+  }
+]

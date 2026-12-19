@@ -1,0 +1,302 @@
+[
+  {
+    "group_id": 1,
+    "shots": [
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 密室。石墙上雕刻着古老的狼族图腾。烛光昏暗。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "环境",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 1
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 凯厄斯·索恩（CAIUS THORNE，30岁，深色西装）双膝跪地，胸口如火烧般灼热，强行压制着体内翻涌的力量。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 2
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ \\[VFX\\] 金色的狂暴纹路从他的手背一直蔓延到手臂。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至手部",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 3
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 凯厄斯吐出一口血，从地上站了起来。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "缓推至站立姿态",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 4
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 奥德里克·赛拉斯（ALDRIC SILAS，狼族长老，60多岁）走进来，看都没看一眼倒在地上的手下，直接跨了过去。",
+        "shot_size": "全景→中景",
+        "camera_angle": "微俯",
+        "camera_movement": "拉至奥德里克",
+        "character": "奥德里克",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 5
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 奥德里克在距离凯厄斯三步远的地方停下。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "奥德里克",
+        "dialogue": "奥德里克：\\\"Alpha. You must find your fated pure-blood Omega immediately, or the curse of Alpha rage will kill you.\\\"",
+        "dialogue_zh": "奥德里克：‘Alpha。你必须立刻找到命运的纯血Omega，否则Alpha狂怒诅咒将杀死你。’",
+        "shot_id": 6
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 凯厄斯站起身，极其克制地整理了一下西装，拍掉膝盖上的灰尘。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "凯厄斯：\\\"She's here. I can feel her in this town.\\\"",
+        "dialogue_zh": "凯厄斯：‘她在这里。我能在城里感受到她。’",
+        "shot_id": 7
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 奥德里克：\\\"And watch your back. Your brother and your stepmother are making moves.\\\"",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "奥德里克",
+        "dialogue": "奥德里克：\\\"And watch your back. Your brother and your stepmother are making moves.\\\"",
+        "dialogue_zh": "奥德里克：‘小心后路。你哥哥和继母正在行动。’",
+        "shot_id": 8
+      },
+      {
+        "scene": "21-1 索恩狼族庄园 密室 深夜 室内",
+        "visual": "△ 凯厄斯的眼神瞬间变得凌厉。",
+        "shot_size": "特写",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "",
+        "dialogue_zh": "",
+        "shot_id": 9
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC021_1.1",
+        "reason": "导演标注切分点明确，AI严格按顺序插入镜头，无跳号或断层。"
+      },
+      {
+        "rule_id": "MC021_2.2",
+        "reason": "狼族图腾在开场全景镜头中清晰呈现，符合关键视觉符号要求。"
+      },
+      {
+        "rule_id": "MC021_3.3",
+        "reason": "凯厄斯失控时用中景强化情绪冲击，站起时用中景同步动作幅度。"
+      },
+      {
+        "rule_id": "MC021_4.4",
+        "reason": "奥德里克进入场景用微俯角度，强化权威感；凯厄斯眼神凌厉时用特写强化压迫。"
+      },
+      {
+        "rule_id": "MC021_5.5",
+        "reason": "凯厄斯站起时镜头缓推至站立姿态，符合情绪转折同步运镜要求。"
+      }
+    ],
+    "shot_start": 1,
+    "shot_end": 9
+  },
+  {
+    "group_id": 2,
+    "shots": [
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "夕阳染街道，艾里斯背书包边走边笑，手持手机。",
+        "shot_size": "全景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯·温",
+        "dialogue": "闺蜜（电话音，兴奋）：\\&\\#34;Iris\\! you got into medical school\\!\\&\\#34;",
+        "dialogue_zh": "闺蜜（电话音，兴奋）：艾里斯！你考上了医学院！",
+        "shot_id": 10
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "闺蜜身处SM玩具房，穿内衣吊带袜束腰，慵懒打电话，旁有壮硕男人。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "闺蜜",
+        "dialogue": "艾里斯：\\&\\#34;If Mom and Dad could see this\\.\\.\\. They\\&\\#39;d be so happy\\.\\&\\#34;",
+        "dialogue_zh": "艾里斯：如果爸妈能看到……他们一定会很开心。",
+        "shot_id": 11
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "艾里斯走到红绿灯前，轻声自语。",
+        "shot_size": "中近景",
+        "camera_angle": "平视",
+        "camera_movement": "固定",
+        "character": "艾里斯·温",
+        "dialogue": "艾里斯（轻声）：\\&\\#34;Medical school\\.\\.\\. I think my life won\\&\\#39;t feel so lonely anymore\\.\\&\\#34;",
+        "dialogue_zh": "艾里斯（轻声）：医学院……我觉得我的生活不会再那么孤独了。",
+        "shot_id": 12
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "闺蜜继续通话，语气放软。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "闺蜜",
+        "dialogue": "闺蜜：\\&\\#34;They\\&\\#39;re watching from heaven\\. They must be so proud of you\\.\\&\\#34;",
+        "dialogue_zh": "她们在天堂看着你，一定为你骄傲。",
+        "shot_id": 13
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "闺蜜继续通话，语气放软。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "闺蜜",
+        "dialogue": "闺蜜：\\&\\#34;Honey, Don\\&\\#39;t worry\\. It\\&\\#39;s about time you found a man to keep you company through every lonely night, isn\\&\\#39;t it? Hmm? \\&\\#34;",
+        "dialogue_zh": "亲爱的，别担心。该找个人陪你度过每个孤独的夜晚了，不是吗？",
+        "shot_id": 14
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "艾里斯羞涩回应，低头轻语。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯·温",
+        "dialogue": "艾里斯（有些羞涩）：\\&\\#34;Maybe\\.\\.\\.\\&\\#34;",
+        "dialogue_zh": "也许……",
+        "shot_id": 15
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "艾里斯朝前走，劳斯莱斯驶来，差点撞到她，她摔倒。",
+        "shot_size": "全景→中景",
+        "camera_angle": "平视",
+        "camera_movement": "推至艾里斯摔倒瞬间",
+        "character": "艾里斯·温",
+        "dialogue": "艾里斯（有点生气）：\\&\\#34;Hey, what\\&\\#39;s wrong with you?\\&\\#34;",
+        "dialogue_zh": "嘿，你干嘛的？",
+        "shot_id": 16
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "但丁司机怒斥，后座凯厄斯看向窗外。",
+        "shot_size": "中景",
+        "camera_angle": "侧面",
+        "camera_movement": "固定",
+        "character": "但丁",
+        "dialogue": "但丁：\\&\\#34;Watch it, lady\\! It\\&\\#39;s a red light\\!\\&\\#34;",
+        "dialogue_zh": "小心点，女士！是红灯！",
+        "shot_id": 17
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "凯厄斯目光锁定艾里斯后腰月亮印记，镜头聚焦该处。",
+        "shot_size": "中近景",
+        "camera_angle": "正面",
+        "camera_movement": "推至后腰印记",
+        "character": "凯厄斯",
+        "dialogue": "凯厄斯（低沉，不容置疑）：\\&\\#34;Stop！\\&\\#34;",
+        "dialogue_zh": "停下！",
+        "shot_id": 18
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "凯厄斯死盯艾里斯，艾里斯惊退，但丁猛打方向盘。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "跟拍但丁转向",
+        "character": "凯厄斯",
+        "dialogue": "凯厄斯：\\&\\#34;Follow her\\. She has the moon mark\\. She is my fated Omega\\.\n\n△ 但丁猛打方向盘，开始跟着艾里斯。 △ 艾里斯看了看那辆车，敏锐地意识到被跟踪，迅速拐入了一个小巷子里。 △ 但丁跟了上去，但是到了拐弯处，艾里斯已经不见了踪影。",
+        "dialogue_zh": "跟着她。她有月亮印记。她是我的命运Omega。",
+        "shot_id": 19
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "但丁追至巷口，凯厄斯阴沉凝视。",
+        "shot_size": "中景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "凯厄斯",
+        "dialogue": "但丁：\\&\\#34;Damn it\\.\\&\\#34;",
+        "dialogue_zh": "该死！",
+        "shot_id": 20
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "艾里斯贴墙，内心独白。",
+        "shot_size": "近景",
+        "camera_angle": "正面",
+        "camera_movement": "固定",
+        "character": "艾里斯·温",
+        "dialogue": "艾里斯（内心独白）：\\&\\#34;Those two were wolves\\. Thank God I lost them\\.\\&\\#34;",
+        "dialogue_zh": "那两个狼崽……谢天谢地我甩掉了他们。",
+        "shot_id": 21
+      },
+      {
+        "scene": "21-2 小镇 街道 黄昏 室外",
+        "visual": "艾里斯转身，被尼克从背后蒙嘴，阿德里安邪笑现身。",
+        "shot_size": "中近景",
+        "camera_angle": "背面",
+        "camera_movement": "推至蒙嘴动作",
+        "character": "阿德里安",
+        "dialogue": "阿德里安：\\&\\#34;Gotcha, you little tease\\.\\&\\#34;",
+        "dialogue_zh": "抓到你了，小调皮。",
+        "shot_id": 22
+      }
+    ],
+    "adopted_rules": [
+      {
+        "rule_id": "MC021_1.1",
+        "reason": "导演标注切分点处（如对话转折、被跟踪、巷口消失）插入停顿或调整镜号顺序，确保节奏断层不出现。"
+      },
+      {
+        "rule_id": "MC021_2.2",
+        "reason": "凯厄斯看到艾里斯后腰月亮印记时镜头聚焦该部位，无遮挡，明确呈现关键视觉符号。"
+      },
+      {
+        "rule_id": "MC021_3.3",
+        "reason": "艾里斯摔倒、被跟踪、拐入巷子等情绪转折点使用中近景或近景强化视觉冲击。"
+      },
+      {
+        "rule_id": "MC021_4.4",
+        "reason": "凯厄斯命令时用正面仰拍，强化压迫感；阿德里安现身用背面视角突出威胁。"
+      },
+      {
+        "rule_id": "MC021_5.5",
+        "reason": "艾里斯被跟踪时镜头环绕跟移；但丁追车时镜头推近或跟拍，同步角色移动与情绪转折。"
+      }
+    ],
+    "shot_start": 10,
+    "shot_end": 22
+  }
+]
