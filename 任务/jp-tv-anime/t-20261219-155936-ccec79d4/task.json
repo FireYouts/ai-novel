@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "t-20261219-155936-ccec79d4",
+  "title": "导演与分镜脚本工具独立项目",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-19T15:59:36+00:00",
+  "updated_at": "2026-12-19T16:21:54+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "inspect": {
+      "status": "completed",
+      "output": "brief.md",
+      "note": "原23项测试通过。仅小说缺转剧本入口，分镜有漏查新增对白问题。",
+      "updated_at": "2026-12-19T16:02:04+00:00"
+    },
+    "extract": {
+      "status": "completed",
+      "output": "results/独立项目.md",
+      "note": "已移植双入口、导演规则与出处、检查、导出和版本审查，原制片入口保留。",
+      "updated_at": "2026-12-19T16:20:26+00:00"
+    },
+    "samples": {
+      "status": "completed",
+      "output": "results/验收.md",
+      "note": "21 项独立测试、原项目 23 项、三入口与 82 镜旧版数据兼容复核。",
+      "updated_at": "2026-12-19T16:21:54+00:00"
+    },
+    "delivery": {
+      "status": "completed",
+      "output": "results/交付.md",
+      "note": "独立项目已推送 codex/ai-storyboard 并核对 GitHub 版本。",
+      "updated_at": "2026-12-19T16:21:54+00:00"
+    }
+  }
+}

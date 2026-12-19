@@ -1,0 +1,281 @@
+You are a professional film director and script supervisor. Your task is to evaluate the quality of a generated shooting script based on the provided coarse-grained dialogue and context.
+
+**Input Data:**
+- **Source Dialogue:** # 灯
+
+人物：小顾、老周、婆婆
+
+## EP001-SC001 内 · 放映厅 · 夜
+
+银幕上只有片尾字幕的白光在动。出口旁，小顾抬手，食指快碰到墙上的灯开关。
+
+[SFX] 楼上传来两下轻敲栏杆的声音。
+
+[OS] 老周：等她看完。
+
+小顾循声回头。最后一排，一位婆婆还仰着脸。白光从她镜片上缓缓升过去。
+
+小顾的手离开开关，灯一直亮着。
+
+- **Generated Script:** 【DIALOGUE】
+[0s-5.5s] SHOT-EP001-001 EP001-SC001「银幕上只有片尾字幕的白光在动。出口旁，小顾抬手，食指快碰到墙上的灯开关。」「[SFX] 楼上传来两下轻敲栏杆的声音。」「[OS] 老周：等她看完。」「小顾循声回头。」 侧面中近景，50mm自然透视，胸口略上方平拍，取至腰上。小顾侧脸在画左，右手与开关在画面中右部。机位略偏墙面侧方，能同时看见按板的凸边和指尖间隙。远处银幕一角留在抬手路径上方。 固定。 第001—048格，小顾抬右臂，手腕逐渐伸平，食指向按板靠近。第049格第一下轻敲，指腹停在按板外约半个指腹宽处。第061格第二下轻敲，手保持悬停。第073—108格，老周在楼上说话，小顾没有继续按下去。第109—132格，小顾先抬眼看向左后上方，头颈跟着转过去，最后视线落向末排。右手留在原处。 极轻的放映厅底声。第049格、第061格从画左后上方传来两下轻敲栏杆的声音，短促，间隔十二格。第073—108格，同一方向轻声传来，[OS] 老周：等她看完。尾音落下，留二十四格给小顾回头。没有按键声。
+[5.5s-9.5s] SHOT-EP001-002 EP001-SC001「最后一排，一位婆婆还仰着脸。白光从她镜片上缓缓升过去。」 侧面近景，85mm，坐姿眼高平视，略见婆婆近侧眼睛，取至肩下。婆婆居画面偏左，鼻尖和视线前方留空。后墙紧接她的椅背，画面下沿露出少量前排椅背。 固定。 第133—156格，白光由镜片下缘缓慢进入。第157—204格，窄白光顺着镜片弧面升过视线，保留瞳孔与眼睑的轮廓。第205—228格，白光越过镜片上缘，最后一点反光离开。婆婆的头、目光和肩膀始终不动。 延续极轻的放映厅底声，整镜九十六格不加对白、提示音或音乐。白光越过镜框时也保持安静。
+[9.5s-12s] SHOT-EP001-003 EP001-SC001「小顾的手离开开关，灯一直亮着。」 复用S01出口侧面中近景，50mm，机高、裁切、开关位置和远处银幕边界完全一致。 固定。 第229—240格，右手先沿接近时的方向往回收，指尖和按板之间的空隙变宽。第241—264格，食指自然放松，手腕随前臂向左下方撤回，手退出画面下沿。小顾保持回望。第265—288格，人物停住，开关和受光墙面完整可见，深处的白色字幕行继续上移。 放映厅底声延续至片末。撤手没有按键声，灯光没有开闭声。最后二十四格仍留底声。
+【CHARACTER PROFILES】
+## 人物 · 小顾
+
+- 外观特征：年轻成年人，身形清瘦，短黑发，鬓角贴耳，后颈发际整齐。侧脸鼻梁平直，下颌略窄，深褐眼。手指修长，食指指腹圆，指甲短。
+- 本集状态：EP001-SC001 穿暗青灰翻领工作外套，内搭浅灰圆领衫，袖口平直。站在出口旁，右手抬向灯开关。听见楼上的声音后回头，右手仍悬在原处，看到婆婆后才撤下。
+- 连戏锁：LOCK-GU《小顾》（镜头：入画）· 锁定词：短黑发，暗青灰翻领工作外套，浅灰内领，右手食指伸出，其余三指自然弯曲，拇指贴近食指根部。
+## 人物 · 老周
+
+- 外观特征：全片画外，无可见身体、衣饰或投影。
+- 本集状态：EP001-SC001 位于放映厅楼上。轻敲声先传来，随后从同一方向说话。
+- 角色声线：年长男性，中低音，音量轻，吐字清楚，句尾自然落下。保留楼上与出口之间的空气距离。
+- 声音参考：待选型。
+## 人物 · 婆婆
+
+- 外观特征：老年女性，脸颊略瘦，下颌圆缓。灰白头发向后拢成低髻，耳前留一小束灰发。眼尾两道短纹，眼睑略垂，鼻梁上架深灰细框眼镜。
+- 本集状态：EP001-SC001 穿低饱和度栗褐色开衫，内衬灰米色衣领。独自坐在最后一排，背靠椅背，脸微仰，双眼始终望向银幕。嘴唇自然合着。
+- 连戏锁：LOCK-GRANDMA《婆婆》（镜头：入画）· 锁定词：灰白低髻，深灰细框眼镜，栗褐开衫，仰脸朝画右上方。
+【SCENE DESCRIPTION】
+## 地点 · 放映厅
+
+- 外观特征：纵深较长的室内影厅，前方为银幕，座椅逐排向后升高。暗蓝灰侧墙，暗酒红软座，末排紧邻深灰后墙。出口设在侧墙，门框旁有灯开关，楼上有栏杆。
+- 本集状态：EP001-SC001 夜，影片已到片尾。出口一带有稳定的暖色照明，厅内座椅保留暗部层次。银幕的冷白光落在观众朝前的一侧脸上。
+- 出口布局：小顾居画左至中部，开关在画右，二者之间能看清右手的完整伸缩路径。画面深处从小顾与墙边之间露出一角银幕。最后一排位于小顾身后，留在画左外。
+- 末排布局：婆婆居画面偏左，面朝画右上方。椅背上缘托住肩颈，后墙紧接末排，画面下沿压入一小段前排椅背。银幕在画右外。
+- 连戏锁：LOCK-HALL《放映厅》（镜头：全集）· 锁定词：暗蓝灰墙面，暗酒红椅背，银幕在厅前，末排在厅后，出口暖光恒定。
+## 道具 · 灯开关
+
+- 外观特征：浅灰白方形面板，中央一块竖向宽按板，按板下缘略突出。面板边缘与墙面形成一条窄暗线，无文字、无指示灯。
+- 本集状态：EP001-SC001 固定在出口门框旁，约在小顾胸口高度。食指最接近时，指腹与按板之间仍能看见约半个指腹宽的亮墙。全程按板角度不变。
+- 连戏锁：LOCK-SWITCH《灯开关》（镜头：入画）· 锁定词：浅灰白方形面板，竖向宽按板，下缘微凸，右手从画左接近。
+## 道具 · 出口灯
+
+- 外观特征：出口上方的固定照明，暖米白漫射光。灯体在取景框上方，开关旁的墙面有一块边缘柔和、亮度稳定的受光区。
+- 本集状态：EP001-SC001 从开场到结束一直亮着。手撤下后，原先被手遮住的墙面重新完整露出。
+- 连戏锁：LOCK-LIGHT《出口灯》（镜头：SHOT-EP001-001、SHOT-EP001-003）· 锁定词：右上方暖米白光，面板与墙面亮度恒定，手影向左下落。
+## 道具 · 银幕与片尾字幕
+
+- 外观特征：深色银幕上有疏密分明的横向白色字幕行。远处只辨出行列与上移方向，单字不可读。反射在镜片上时收成一条带有细小断续的窄白光。
+- 本集状态：EP001-SC001 片尾字幕持续自下向上滚动。S01、S03 从出口看见银幕一角，S02 在婆婆镜片上看见一行反光缓缓升过。
+- 连戏锁：LOCK-CREDITS《银幕与片尾字幕》（镜头：全集）· 锁定词：深底，冷白横行，匀速向上，亮度平稳。
+## 道具 · 婆婆的眼镜
+
+- 外观特征：深灰细金属框，镜片为横向圆角椭圆形，镜腿平直贴耳。透明镜片能看清瞳孔，近侧镜片留出完整的上下缘。
+- 本集状态：EP001-SC001 戴在婆婆鼻梁上。字幕反光沿镜面弧度由下缘移至上缘，经过瞳孔时仍能辨认她的视线。
+- 连戏锁：LOCK-GLASSES《婆婆的眼镜》（镜头：入画）· 锁定词：细深灰框，横椭圆透明镜片，框线固定，冷白反光向上。
+## 道具 · 楼上栏杆
+
+- 外观特征：楼上看台前沿的金属栏杆。全片位于画外。
+- 本集状态：EP001-SC001 传来两下轻敲，音头短，金属余振轻微，第二下收住后能听清老周的声音。
+## 道具 · 手电
+
+- 外观特征：普通深色筒形手电，背景设定。
+- 本集状态：EP001-SC001 不进入三镜构图，不取用，不发光，不产生声音。
+【BLOCKING】
+# EP001 灯 · 分镜
+
+- 全片：24格／秒，288格，12.000s。三镜，两组固定构图，两次直接切换。
+- 计时：全片格号从001起算，镜内节拍从0起算。累计切点为第132格末5.500s、第228格末9.500s、第288格末12.000s。
+
+## 场景站位 · EP001-SC001 · 放映厅
+
+- 人物与轴线：出口机位从小顾右手一侧看向墙边，小顾在画左，开关在画右。厅前银幕从画面深处露出一角。楼上声源在画左后上方，最后一排在画左后方。小顾先抬眼循声回头，再把目光落低到末排。切到末排时，婆婆侧脸朝画右上方的银幕。
+- 光线：出口灯从右上方照亮手背、开关与墙面，手影落向左下。银幕冷白光从厅前照来。末排压暗后墙和座椅，只让镜片上的一行反光缓缓通过。
+- 持物：小顾右手空着，食指伸向按板。悬停时指腹与按板之间始终可见一线亮墙。婆婆戴眼镜，镜框位置不变。
+- 声源：两下轻敲和老周的声音来自同一处楼上空间。老周不入画。全片无配乐，无解说。
+
+
+# 导演分镜表
+
+每镜从 0 计格，按剪辑段 24 fps。
+
+人物用深褐灰细彩线，衣服与座椅用接近固有色的轮廓线。小顾的指腹、按板凸边和婆婆的近侧镜框保留清楚的边线，后墙与远排座椅收成大色块。
+
+出口右上方暖米白光恒定，手背受光，指下与袖口左下方各留一层薄硬影。厅前银幕提供冷白光，婆婆颌下略暗，镜片上的窄白行是末排唯一移动的亮部。
+
+字幕只保留可辨的横行与上移方向，压低门框、座椅和后墙的对比。省去装饰字样、其他观众、楼上人物形象和额外光效。手电仅留在背景设定中。
+
+## S01 至 S03　EP001-SC001。小顾抬手准备关灯，两下轻敲使食指停下。老周的画外声让观众知道还有人在看。顺着小顾的回望，观众看见字幕白光升过婆婆的镜片。回到出口，手撤下，灯一直亮着。
+
+楼上栏杆和老周留在画外。银幕只露一角，出口灯通过墙面受光交代。不给开关另切特写，省去小顾的表态、婆婆的回应和散场过程。
+
+暗蓝灰厅壁和暗酒红软座压住背景。出口的暖米白受光区衬出指尖间隙，末排用冷白反光引向婆婆的眼睛。回到出口沿用开场的墙面亮度和色温。
+
+### S01　连续作画 · 132 格
+
+画右食指将触未触时，楼上两声轻敲截住动作。手悬着，小顾循声回头，视线落向最后一排。
+
+保持　出口机位、门框与侧墙、灯开关面板及按板角度、出口灯的亮度和受光范围、远处银幕边界、小顾站位与躯干朝向
+
+画内变化　小顾右上臂、肘、前臂、手腕和食指、右袖褶皱与墙上手影、小顾眼睛、头颈与转面时的发际轮廓、银幕上的白色片尾字幕行
+
+- F0　小顾看向开关，右手在画面下沿。深处字幕白行上移。
+- F12　右臂抬起，肘部带动前臂，食指逐渐伸出。
+- F36　手腕伸平，指腹靠近按板，抬手速度放缓。
+- F47　指尖与按板之间只剩约半个指腹宽的亮墙。
+- F48　第一下轻敲从左后上方传来，右手停住。
+- F60　第二下轻敲，手保持原位，按板没有移动。
+- F72　老周在楼上开口。小顾仍悬着右手。
+- F107　老周尾音收住，指尖间隙未变。
+- F108　小顾先抬眼循声看向左后上方。
+- F114　头颈跟着转过来，右臂留在开关前。
+- F126　回头后目光从楼上落向最后一排。
+- F131　视线落稳，手仍悬着，字幕继续上移。
+
+轻微放映厅底声。镜内第48、60格，左后上方传来两下轻敲栏杆的声音。第72—107格，同一方向，[OS] 老周：等她看完。随后留二十四格安静给回头动作，无按键声。
+
+第132格末顺小顾落向末排的目光直切S02。
+
+抬臂接近、突然停住和保持右手原位时的回头需要连续交代。转面会改变鼻梁、耳朵与发际的遮挡，分开画头颈和抬臂的关键姿势，确保回头时指尖没有随肩移动。
+
+### S02　局部表演 · 96 格
+
+婆婆一直仰脸看着银幕，一行字幕白光从她的镜片下缘缓缓升过去。
+
+保持　末排机位、后墙和前后椅背、婆婆的仰脸角度、眼睛与肩线、眼镜框、镜腿和透明镜片轮廓、面部冷光与颌下暗影
+
+画内变化　镜片范围内由下向上移动的一行冷白字幕反光
+
+- F0　婆婆仰着脸，近侧镜片下缘刚接住白光。
+- F23　窄白行进入镜片下部，眼睛仍清楚。
+- F47　白光缓缓升到镜片中部，越过视线。
+- F71　白光移到镜片上部，婆婆仍望向银幕。
+- F90　反光碰到镜片上缘，亮线逐渐缩短。
+- F95　最后一点白光越过上缘，镜片清透，仰脸姿势未变。
+
+延续放映厅底声。整镜没有对白、提示音或配乐。
+
+第228格末，反光离开镜片上缘，直切S03原出口机位。
+
+### S03　局部表演 · 60 格
+
+同一处指尖间隙逐渐拉开。手退出后，开关和仍旧亮着的墙面留在眼前。
+
+保持　与S01一致的机位、门框、侧墙和银幕边界、小顾回望末排的头颈姿势及躯干、灯开关的位置与按板角度、出口灯的受光范围、亮度和色温
+
+画内变化　小顾右手食指由伸直到放松、右手腕、前臂和袖口向左下方撤回、随手撤离的局部投影、远处银幕上接续上移的片尾字幕行
+
+- F0　接S01悬停末姿，指尖与按板之间仍有一线亮墙。
+- F5　指尖向左退，按板保持原位。
+- F11　间隙明显拉开，食指开始放松。
+- F21　手腕随前臂向左下撤，手影从开关旁移开。
+- F35　右手退出画面下沿，受光墙面完整露出。
+- F36　开始留最后二十四格。小顾保持回望，灯光稳定。
+- F59　开关未动，墙面仍亮，深处字幕继续上移。
+
+轻微厅内底声持续。没有按键声和灯光开闭声，末二十四格保持安静。
+
+第288格末在灯仍亮着的画面上结束。
+
+SHOT-EP001-001 小顾面朝画右，眼睛看着墙上的开关，右手尚在画面下沿。开关旁的墙面亮着。银幕深底上的白色字幕行向上移。 → 小顾回头望向画左后方，右臂仍抬着。指尖和按板之间的一线亮墙清楚可见，字幕继续上移。
+SHOT-EP001-002 婆婆已经仰着脸，视线越过画右上缘。镜片下缘刚接到一线冷白反光，瞳孔清楚。 → 镜片重新清透，婆婆还仰着脸看银幕。
+SHOT-EP001-003 接S01末姿。小顾仍回头望向画左后方，右手悬在按板前，指腹与按板之间留着原来的一线亮墙。远处字幕已滚动到后续行。 → 小顾的手已离开，开关按板仍在原位。出口灯照着同一块墙，银幕上的白光还在动。
+
+**IMPORTANT CONTEXT:**
+The generated script is in a structured screenplay format with sections marked by 【】brackets (Chinese-style format). This is a VALID and PROFESSIONAL format commonly used in Chinese film production. Scripts that contain all required sections (DIALOGUE with detailed shot breakdowns, CHARACTER PROFILES, SCENE DESCRIPTION, and BLOCKING) should be considered high-quality and well-formatted.
+
+**Evaluation Criteria:**
+Please score the generated script on a scale of 0.0 to 5.0 for each of the following dimensions.
+**IMPORTANT: Scores can be continuous decimal values (e.g., 3.5, 4.2, 2.7). The integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate, but you can use any value between them for more precise evaluation.**
+
+**Scoring Philosophy:**
+- Well-structured scripts with all required sections and detailed descriptions should score 4.5+ on Format Compliance
+- Professional-quality scripts with comprehensive details should score 4.0+ overall
+- Score 5.0 is for truly exceptional, flawless work
+- Be fair and recognize quality work appropriately
+
+For each dimension, use the following general guideline (integer scores are reference points):
+
+- Score 0.0: Completely unusable or fails the requirement.
+- Score 1.0: Very poor quality; severe issues in most parts.
+- Score 2.0: Clearly below acceptable quality; many issues.
+- Score 3.0: Acceptable but with noticeable issues. This is the baseline for functional scripts.
+- Score 4.0: Good quality with only minor issues. Above average but not exceptional.
+- Score 5.0: **Exceptional quality; near-perfect execution with virtually no flaws. Reserve this for truly outstanding work that demonstrates professional-level craftsmanship.**
+
+**You can use decimal values to provide more nuanced scores. For example:**
+- 3.2 = Slightly above acceptable (3.0) but still has noticeable issues
+- 3.7 = Approaching good quality (4.0) but not quite there
+- 4.3 = Good quality (4.0) with some minor positive aspects
+- 4.8 = Very close to exceptional (5.0) but has minor imperfections
+
+Then, judge each dimension more concretely as follows:
+
+1. **Format Compliance (0.0–5.0):**
+Does the output follow the required structured screenplay format? The script should contain all essential sections with proper formatting:
+- **【DIALOGUE】**: Shot-by-shot descriptions with time codes [Xs-Xs], camera movements (e.g., Arc Shot, Handheld Camera Effect), shot types (e.g., Medium Shot, Close-up), and detailed plot descriptions
+- **【CHARACTER PROFILES】**: Physical descriptions (height, build, facial features, hair, clothing) and personality/demeanor for each character
+- **【SCENE DESCRIPTION】**: Setting details and atmospheric description
+- **【BLOCKING】**: Character positioning and movement choreography
+
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely unstructured or missing all required sections.
+   - 1.0: Missing 3+ required sections or severely malformed structure.
+   - 2.0: Missing 2 required sections or multiple sections with poor formatting.
+   - 3.0: All major sections present but with noticeable formatting inconsistencies or incomplete details in 1-2 sections.
+   - 4.0: All required sections present with proper structure. Only minor issues like occasional missing time codes or slight formatting variations.
+   - 4.5-4.9: Excellent format with all sections well-structured. Very minor imperfections such as one or two missing details.
+   - 5.0: **Perfect format with all sections impeccably structured, complete time codes, detailed descriptions, and consistent formatting throughout.**
+
+2. **Shot Division Rationality (0.0–5.0):**
+Is the script segmented into shots reasonably? Do the shot breaks align with narrative beats and emotional shifts without being too fragmented or too long?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: No meaningful shot division; essentially a single block or random splitting.
+   - 1.0: Very unreasonable segmentation; shots break the flow and ignore story structure.
+   - 2.0: Many inappropriate shot boundaries; frequent over- or under-segmentation.
+   - 3.0: Basic correspondence to narrative beats, but with several awkward or suboptimal shot splits.
+   - 4.0-4.4: Well-aligned with emotional and narrative shifts, with only minor segmentation issues.
+   - 4.5-4.9: Excellent shot division that enhances storytelling, with shots clearly aligned to dialogue turns and emotional beats.
+   - 5.0: **Perfectly crafted shot division with every break serving a clear narrative purpose.**
+
+3. **Content Completeness (0.0–5.0):**
+Does the script provide rich, actionable details for filming? Does it supplement necessary visual information that was missing in the source dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Almost no additional visual or staging information beyond the raw dialogue.
+   - 1.0: Very sparse detail; crucial information for filming is largely missing.
+   - 2.0: Some useful details, but important aspects (scene, actions, camera) remain underspecified.
+   - 3.0: Contains enough information to stage the scene, but important visual details are still missing.
+   - 4.0-4.4: Rich and specific details covering visual elements, character actions, and camera work.
+   - 4.5-4.9: Comprehensive details including character profiles, scene atmosphere, blocking, and shot-by-shot descriptions with time codes.
+   - 5.0: **Exceptionally complete with every visual element thoroughly specified and production-ready.**
+
+4. **Narrative Coherence (0.0–5.0):**
+Is the sequence of shots logically connected? Does the visual storytelling flow smoothly and match the context of the dialogue?
+**You can use decimal scores (e.g., 3.5, 4.2) for more precise evaluation.**
+   - 0.0: Completely incoherent sequence; shots appear random and unrelated to the dialogue.
+   - 1.0: Very confusing progression; frequent contradictions or abrupt jumps.
+   - 2.0: A rough story is visible, but there are many logical gaps, contradictions, or unnatural transitions.
+   - 3.0: Overall story is understandable, but several transitions or details break the narrative flow.
+   - 4.0-4.4: Coherent narrative with smooth transitions and logical shot progression.
+   - 4.5-4.9: Excellent narrative flow with clear blocking, consistent character positions, and seamless transitions between shots.
+   - 5.0: **Perfectly crafted visual narrative with flawless coherence and masterful storytelling.**
+
+**Scoring Guidelines:**
+- Be fair, objective, and recognize quality work appropriately.
+- Scores can be decimal values (e.g., 3.5, 4.2, 4.7) for more precise evaluation.
+- Integer scores (0, 1, 2, 3, 4, 5) are reference points to help you calibrate.
+- Score 3.0 is basic/acceptable quality with noticeable issues.
+- Score 4.0-4.4 is good quality - well-executed with only minor issues.
+- Score 4.5-4.9 is excellent quality - professional-level work with very minor imperfections.
+- Score 5.0 is exceptional/perfect - flawless execution in every aspect.
+- For Format Compliance: Scripts with all required sections properly formatted should score 4.5+.
+- Use decimal values to provide nuanced scores that accurately reflect the quality level.
+
+**Output Format:**
+Return the result in the following JSON format ONLY (no additional text):
+Scores should be numbers (can be integers like 3 or decimals like 3.5, 4.2, etc.):
+{
+  "Format Compliance": [Score as number, e.g., 3.5 or 4],
+  "Shot Division Rationality": [Score as number, e.g., 4.2 or 3],
+  "Content Completeness": [Score as number, e.g., 3.7 or 4],
+  "Narrative Coherence": [Score as number, e.g., 4.1 or 3],
+  "Reasoning": {
+    "Format Compliance": "[Brief explanation]",
+    "Shot Division Rationality": "[Brief explanation]",
+    "Content Completeness": "[Brief explanation]",
+    "Narrative Coherence": "[Brief explanation]"
+  }
+}
