@@ -1,0 +1,110 @@
+{
+  "source_task": "t-20261218-125013-dbf32f11",
+  "storyboard": "revisions/plan/v004/plan.json",
+  "assets": "revisions/plan/v006/plan.json",
+  "fps": 24,
+  "canvas": [
+    1344,
+    768
+  ],
+  "delivery": {
+    "canvas": [
+      1920,
+      810
+    ],
+    "crop_xywh": [
+      0,
+      100,
+      1344,
+      567
+    ],
+    "note": "原生画布顶部去 100 像素，底部去 101 像素，等比放大。后期另叠画面字。"
+  },
+  "frames": 144,
+  "shots": [
+    {
+      "id": "S38",
+      "storyboard_id": "SHOT-EP001-038",
+      "source_span": [
+        1622,
+        1672
+      ],
+      "edit_span": [
+        0,
+        50
+      ],
+      "assets": [
+        "道具·双竿钓组",
+        "地点·湖畔钓台",
+        "地点·湖面",
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·潜水镜",
+        "道具·小抄网"
+      ],
+      "animatic": "inputs/previz/v001/S38.mp4"
+    },
+    {
+      "id": "S39",
+      "storyboard_id": "SHOT-EP001-039",
+      "source_span": [
+        1672,
+        1714
+      ],
+      "edit_span": [
+        50,
+        92
+      ],
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖畔钓台",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网"
+      ],
+      "animatic": "inputs/previz/v001/S39.mp4"
+    },
+    {
+      "id": "S40",
+      "storyboard_id": "SHOT-EP001-040",
+      "source_span": [
+        1714,
+        1766
+      ],
+      "edit_span": [
+        92,
+        144
+      ],
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·巨锚与锚索"
+      ],
+      "animatic": "inputs/previz/v001/S40.mp4"
+    }
+  ],
+  "sha256": {
+    "inputs/art/v002/bg-lake.png": "2d0cf34239de42c05711acd4e4a8338fe85bff981b9f921dd7518933fd6ae0ed",
+    "inputs/art/v002/bg-pier.png": "64696217320671968b1193b46da2b3097142fa6b38e5def81280baf080606c93",
+    "inputs/art/v002/bit-hands-final.png": "56d78ec8a2eea02c1fee49297c5184704051a959acf468c00f946bae322b1744",
+    "inputs/art/v002/lead-d3.png": "2f3b37ad2794cdccf58d5f1defb96f22dee36ebcad3ebeabc250282b41944bd0",
+    "inputs/art/v002/lead-dive3.png": "e8c06c13ffce91f0aa29212d7a4a5d2bceb35cb0c3b0a2a393bc8f73ce33a760",
+    "inputs/art/v002/lead-net.png": "0d6ce6c078832dcca3ee2f415e7ceea31462457ed67917171d3293b1b2fc8709",
+    "inputs/art/v002/lead-v.png": "187860aadbe8e50f34432fe0a1bb26748988d61dae22b29b1bac9cc2da50b17d",
+    "inputs/art/v002/prop-rigging.png": "9a53e20f9e671c13d6a71498e5052fe80b24e9747d53a958ad12785752506686",
+    "inputs/art/v002/prop-tackle.png": "f37c4f3e5ec3f12da1620c9d77b09058724560bc496129def03060357c5c2e83",
+    "inputs/previz/v001/S38.mp4": "e239845a3b20a1afa061a5924c87997bd4f2a0c49ce416d788163cf71d958c55",
+    "inputs/previz/v001/S39.mp4": "4a60b68ce034fcfa17f1766ebf6f26088e24b58eeb24e39789b95a22178add20",
+    "inputs/previz/v001/S40.mp4": "202f5a537e683b098ef63131fcc879b028cf7c280e64ec166498413942faa1c8",
+    "inputs/钓一条就走_小说优化版.md": "63283f875ac09dd411856ef608b45ee5dd96925e83aca7180269479671624f46",
+    "inputs/钓一条就走_漫剧剧本.md": "e8e37f55090946c2190c3313b815afe4337914fc2761a4ed661519bad1fc2ccc",
+    "inputs/S38-S40/分镜.md": "b3ab35c5e0841a259dd05e46f842416e1f8143f93d98fb7d59bca3387ae72e40",
+    "inputs/S38-S40/视觉设定.md": "a598be534930cb5f9cecc63b733224d058c41434a40d6738d76136a7fda939d5"
+  }
+}

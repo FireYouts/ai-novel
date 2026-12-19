@@ -1,0 +1,516 @@
+{
+  "schema": "tv-cel/2",
+  "style": "现代日系 TV 动画赛璐璐",
+  "canvas": [
+    1344,
+    768
+  ],
+  "edit_frames": 144,
+  "shots": [
+    {
+      "id": "S38",
+      "storyboard_id": "SHOT-EP001-038",
+      "purpose": "从双线的力道切回钓台，两个人赶在竿弹走前冲出水。",
+      "layout": "中全景，贴栈板朝水面略仰，两支竿沿下沿分列。",
+      "camera": "从竿铃往上摇到越过台沿的两张脸。",
+      "action": "铃舌撞响，双翼卷着一束水破出，水流把两副潜水镜冲翻到额头。达妮卡松开左臂，两人借风分扑各自的竿柄。",
+      "assets": [
+        "道具·双竿钓组",
+        "地点·湖畔钓台",
+        "地点·湖面",
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "道具·潜水镜",
+        "道具·小抄网"
+      ],
+      "start": "鱼口合拢，蓝金双线猛绷，两人已在鱼嘴侧上方。 → 切至 两根竿同时向水面弯下，竿梢铃铛偏向湖心。",
+      "end": "薇斯纳左手扑金竿，达妮卡左手扑蓝竿，指尖距竿柄半掌。 → 切至 薇斯纳在左，达妮卡在右，额上挂着潜镜，左手各距自己的竿柄半掌。",
+      "use": [
+        0,
+        50
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "soundscape": "A pair of fishing bells and a burst of spray. No intelligible dialogue or score.",
+      "refs": {
+        "layout": {
+          "use": "中全景，贴栈板朝水面略仰，两支竿沿下沿分列。 以达妮卡三视图核对比例和朝向。",
+          "file": "inputs/art/v002/lead-d3.png"
+        },
+        "action": {
+          "file": "inputs/art/v002/prop-tackle.png",
+          "use": "核对双竿钓组（蓝金归属与线位）、潜水镜（镜框位置与反光）、小抄网（网圈尺度与腰扣）。",
+          "files_by_asset": {
+            "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+            "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+            "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+          }
+        },
+        "identity": {
+          "file": "inputs/art/v002/lead-v.png",
+          "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+          "files_by_asset": {
+            "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+            "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+          }
+        },
+        "space": {
+          "file": "inputs/art/v002/bg-pier.png",
+          "use": "核对湖畔钓台（板缝与台沿）、湖面（水纹与天光）。",
+          "files_by_asset": {
+            "地点·湖畔钓台": "inputs/art/v002/bg-pier.png",
+            "地点·湖面": "inputs/art/v002/bg-lake.png"
+          }
+        },
+        "state": {
+          "file": "inputs/art/v002/lead-dive3.png",
+          "use": "出水时镜框翻上前额。"
+        }
+      },
+      "frames": 56,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "seed": 12190338,
+      "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. One smooth continuous shot from the low pier. Two bent rods ring. The blonde on screen left and the teal haired woman on screen right rise steadily through a single burst of lake water. Both pairs of goggles slide up from eyes to forehead once and stay there. Their eyes open and find the rods. Shoulders then arms reach forward over the pier for the gold and blue handles. They remain above water reaching through the final moment while water runs off their hair. Maintain the same camera axis, steady scale and horizon. No text.",
+      "sound_note": "钓铃双响，鼓点抢进，出水的碎响压在鼓后。",
+      "overlay": "",
+      "first_prompt": "日系 TV 赛璐璐动画，64∶27 横幅。32mm 栈板低视角，两只金属铃夹在绷弯的竿梢上，前景两柄分开伸向两角，板外一团翻白的湖水，左上夕照勾亮水脊。细彩线，硬边平涂，背景柔和，无叠字。",
+      "edit_span": [
+        0,
+        50
+      ],
+      "animatic": {
+        "file": "inputs/previz/v001/S38.mp4",
+        "method": "分层动作预演 · 中全景 / FL2VA"
+      },
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "竿梢绷弯，铃下垂，水尚未破。"
+        },
+        {
+          "frame": 13,
+          "pose": "额头和镜片一起出水，镜带还在眼前。"
+        },
+        {
+          "frame": 24,
+          "pose": "水从两侧排开，闭眼护目，镜框到额。"
+        },
+        {
+          "frame": 39,
+          "pose": "双肩顺势前送，两手分开扑向柄。"
+        },
+        {
+          "frame": 48,
+          "pose": "指尖接近各自竿柄，仍在台沿上方。"
+        }
+      ],
+      "first": "inputs/keys/v003/S38-00.png",
+      "guides": [
+        {
+          "frame": 13,
+          "file": "inputs/keys/v004/S38-16.png"
+        },
+        {
+          "frame": 24,
+          "file": "inputs/keys/v004/S38-24.png"
+        },
+        {
+          "frame": 39,
+          "file": "inputs/keys/v005/S38-40.png"
+        },
+        {
+          "frame": 48,
+          "file": "inputs/keys/v004/S38-46.png"
+        }
+      ],
+      "key_review": "F16 两副镜片罩在眼前，F24 闭眼冲破水面、镜片上翻。F46 两只左手指向各自竿轮，白手套从本人左肩斜跨到画左，达妮卡红结左腕扑蓝柄，右手隐在后方保持平衡。宽幅保留两手指尖。",
+      "direction": {
+        "intensity": "D",
+        "focus": "出水上翻的镜片与伸手够竿的先后",
+        "camera_reason": "贴板低角度只轻微上摇，保持两柄有定位。",
+        "route": "FL2VA",
+        "route_reason": "同轴多张姿势逐点控制，交给同一次连续生成补足发梢、水流与关节过渡。",
+        "risk": "interaction",
+        "weight_bearing": false,
+        "pilot": "S38",
+        "justification": "双线突然绷紧，两人只来得及破水抢竿。"
+      },
+      "last": "inputs/keys/v004/S38-46.png",
+      "blocking": {
+        "approved": true,
+        "silhouette": "两人分居左右，竿柄斜线通向各自手指，不让水墙一直挡脸。",
+        "camera_match": "低角度看两人迎面出水，板缘不换位。",
+        "joints": "肩向前带肘，肘再带腕。镜片上翻时保持头颈朝向。",
+        "support": "水面浮力与薄翼共同支承，手掌此时尚未承力。",
+        "recovery": "出水后前倾伸臂，水花回落，人保持在水面之上。",
+        "previz_match": "沿用原预演的破水、合睑、找柄、扑竿顺序，伸臂贯穿尾段。",
+        "art_prompt": "从原项目 v003 至 v005 取压竿、破水、闭眼、前送与够柄五姿。v001 的七姿试拍显存不足，眼睑回落和抬眉之间交给模型连贯生成。",
+        "pose_choice": "保留已有左右分列的伸臂姿态，末端用同一前伸约束，防止再次入水。",
+        "events": [
+          {
+            "frame": 0,
+            "file": "inputs/keys/v003/S38-00.png",
+            "action": "竿梢绷弯，铃下垂，水尚未破。"
+          },
+          {
+            "frame": 13,
+            "file": "inputs/keys/v004/S38-16.png",
+            "action": "额头和镜片一起出水，镜带还在眼前。"
+          },
+          {
+            "frame": 24,
+            "file": "inputs/keys/v004/S38-24.png",
+            "action": "水从两侧排开，闭眼护目，镜框到额。"
+          },
+          {
+            "frame": 39,
+            "file": "inputs/keys/v005/S38-40.png",
+            "action": "双肩顺势前送，两手分开扑向柄。"
+          },
+          {
+            "frame": 48,
+            "file": "inputs/keys/v004/S38-46.png",
+            "action": "指尖接近各自竿柄，仍在台沿上方。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S39",
+      "storyboard_id": "SHOT-EP001-039",
+      "purpose": "让竿先绷、手再吃力，脚刚着地就被拔空。",
+      "layout": "双人全景，从钓台一侧腰高正侧拍。",
+      "camera": "顺绷直的钓线向画右跟出平台，止于两道白浪。",
+      "action": "两只左手抓实，各有一只前脚掌踩上木板。竿弓先加深再弹起，手臂、肩、后脚相继被带出，鞋尖犁开水面。",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖畔钓台",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网"
+      ],
+      "start": "薇斯纳左手扑金竿，达妮卡左手扑蓝竿，指尖距竿柄半掌。 → 切至 薇斯纳在左，达妮卡在右，额上挂着潜镜，左手各距自己的竿柄半掌。",
+      "end": "两人左手各执一竿被拖向画右，薇斯纳在后，达妮卡空出的右腕翻向浪面。 → 切至 两人各用左手持竿。达妮卡贴水领先，右腕外翻，锚索自腕下没入白浪。",
+      "use": [
+        0,
+        42
+      ],
+      "lines": [],
+      "keys_ok": true,
+      "soundscape": "Reels whine sharply, two quick foot plants, water skimming. No intelligible dialogue or score.",
+      "refs": {
+        "layout": {
+          "use": "双人全景，从钓台一侧腰高正侧拍。 以达妮卡三视图核对比例和朝向。",
+          "file": "inputs/art/v002/lead-d3.png"
+        },
+        "action": {
+          "file": "inputs/art/v002/prop-tackle.png",
+          "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、小抄网（网圈尺度与腰扣）。",
+          "files_by_asset": {
+            "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+            "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+            "道具·小抄网": "inputs/art/v002/prop-tackle.png"
+          }
+        },
+        "identity": {
+          "file": "inputs/art/v002/lead-v.png",
+          "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+          "files_by_asset": {
+            "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+            "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+          }
+        },
+        "space": {
+          "file": "inputs/art/v002/bg-pier.png",
+          "use": "核对湖畔钓台（板缝与台沿）、湖面（水纹与天光）。",
+          "files_by_asset": {
+            "地点·湖畔钓台": "inputs/art/v002/bg-pier.png",
+            "地点·湖面": "inputs/art/v002/bg-lake.png"
+          }
+        },
+        "state": {
+          "file": "inputs/art/v002/lead-dive3.png",
+          "use": "潜镜留在额头，发色透过镜片。"
+        }
+      },
+      "frames": 56,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "seed": 12190339,
+      "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Continuous medium full side view tracking smoothly to screen right. Both women grab their respective fishing rods in their left hands low over a pier. The rods bend under tension and pull their wrists up first. Their shoulders follow. Front toes push off the wet deck and lift once. Their feet trail back as both skim right over the lake towed by the lines. Teal stays ahead with the free black glove swinging down to graze the water. Blonde follows just behind. Both keep their rod handles firmly gripped throughout as their hair and wake stream left. No camera jolts or text.",
+      "sound_note": "线轮尖啸，鼓点跟着两次落脚加密。",
+      "overlay": "",
+      "edit_span": [
+        50,
+        92
+      ],
+      "animatic": {
+        "file": "inputs/previz/v001/S39.mp4",
+        "method": "分层动作预演 · 双人全景 / FL2VA"
+      },
+      "first": "inputs/keys/v003/S39-00c.png",
+      "direction": {
+        "intensity": "D",
+        "focus": "手腕先承力，肩再起，前脚最后离开栈板",
+        "camera_reason": "侧向跟拍保留台沿和脚尖，看清向右离板。",
+        "route": "FL2VA",
+        "route_reason": "同轴多张姿势逐点控制，交给同一次连续生成补足发梢、水流与关节过渡。",
+        "risk": "body",
+        "weight_bearing": true,
+        "pilot": "S40",
+        "justification": "弓竿回弹把人带离台沿，须看到蹬离。"
+      },
+      "first_prompt": "原分镜侧拍，左手指尖离柄半掌，额镜沿用 S38，达妮卡右前。",
+      "key_review": "沿用低位扣柄与离板两端，在 F13 补画臂弯约在胸前、脚尖仍触板的中间态。脚尖蹬离时竿与肩先上提。右臂由后向浪尖伸，落手接下一镜。",
+      "blocking": {
+        "approved": true,
+        "silhouette": "两个持竿肘分开，蓝竿在前，先让黑手套离开衣摆再落到浪上。",
+        "camera_match": "沿原腰高正侧跟，台沿退向左侧，保留鞋尖和浪花。",
+        "joints": "双腕紧柄，肘先屈后伸。抬肩不折腕。髋向前走，膝踝向后展开。",
+        "support": "脚前掌先压板，绷线接手后鞋尖卸力，直到下一镜接刃。",
+        "recovery": "双臂高位承牵引，身体斜向前，前手压低掠水。",
+        "previz_match": "保留先蹬后滑及离板后两道浅白浪，腕部过渡依据 F7 与 F20 补画。",
+        "art_prompt": "原任务两端原画和新补 F13。中间态手柄从板面带至胸前，背景保持原透视。",
+        "pose_choice": "选保留脚尖支点的低位到高位中间态，弃用原先已把手抬过头顶的 F14。",
+        "prompt_log": "drafts/key-prompts.json",
+        "events": [
+          {
+            "frame": 0,
+            "file": "inputs/keys/v003/S39-00c.png",
+            "action": "手指接近竿柄。"
+          },
+          {
+            "frame": 7,
+            "file": "inputs/keys/v004/S39-09.png",
+            "action": "低位握牢，两人前脚掌踩板。"
+          },
+          {
+            "frame": 13,
+            "file": "inputs/keys/v315/S39-13.png",
+            "action": "竿回弹，腕与肘先起，脚尖尚蹬着木板。"
+          },
+          {
+            "frame": 20,
+            "file": "inputs/keys/v004/S39-20.png",
+            "action": "竿抬起，肩与后脚向右离板。"
+          },
+          {
+            "frame": 30,
+            "file": "inputs/keys/v003/S39-29b.png",
+            "action": "滑向右方，黑手套扫向浪面。"
+          },
+          {
+            "frame": 40,
+            "file": "inputs/keys/v004/S39-40.png",
+            "action": "右手掠水，鞋尖在水上拉出白浪。"
+          }
+        ]
+      },
+      "guides": [
+        {
+          "frame": 7,
+          "file": "inputs/keys/v004/S39-09.png"
+        },
+        {
+          "frame": 13,
+          "file": "inputs/keys/v315/S39-13.png"
+        },
+        {
+          "frame": 20,
+          "file": "inputs/keys/v004/S39-20.png"
+        },
+        {
+          "frame": 30,
+          "file": "inputs/keys/v003/S39-29b.png"
+        },
+        {
+          "frame": 40,
+          "file": "inputs/keys/v004/S39-40.png"
+        }
+      ],
+      "last": "inputs/keys/v004/S39-40.png",
+      "poses": [
+        {
+          "frame": 0,
+          "pose": "手指接近竿柄。"
+        },
+        {
+          "frame": 7,
+          "pose": "低位握牢，两人前脚掌踩板。"
+        },
+        {
+          "frame": 13,
+          "pose": "竿回弹，腕与肘先起，脚尖尚蹬着木板。"
+        },
+        {
+          "frame": 20,
+          "pose": "竿抬起，肩与后脚向右离板。"
+        },
+        {
+          "frame": 30,
+          "pose": "滑向右方，黑手套扫向浪面。"
+        },
+        {
+          "frame": 40,
+          "pose": "右手掠水，鞋尖在水上拉出白浪。"
+        }
+      ]
+    },
+    {
+      "id": "S40",
+      "storyboard_id": "SHOT-EP001-040",
+      "purpose": "让锚接住双脚，给冲上水墙一个受力面。",
+      "layout": "低机位中全景，从水面侧前方看，预留锚刃横展宽度。",
+      "camera": "贴浪平移，跟冰蓝刃口上抬到两人膝下。",
+      "action": "达妮卡右手攥索猛提，巨锚破水横起。薇斯纳右掌反压，风从刃底灌入，刃面托住两双鞋底，膝盖一同压低。",
+      "assets": [
+        "人物·薇斯纳",
+        "人物·达妮卡",
+        "地点·湖面",
+        "道具·潜水镜",
+        "道具·双竿钓组",
+        "道具·小抄网",
+        "道具·巨锚与锚索"
+      ],
+      "start": "两人左手各执一竿被拖向画右，薇斯纳在后，达妮卡空出的右腕翻向浪面。 → 切至 两人各用左手持竿。达妮卡贴水领先，右腕外翻，锚索自腕下没入白浪。",
+      "end": "锚刃平托两人，达妮卡右手留一弯松索，前方浪头陡起。 → 切至 两人压低重心，薇斯纳在锚刃左后，达妮卡在右前。",
+      "use": [
+        0,
+        52
+      ],
+      "lines": [],
+      "keys_ok": false,
+      "soundscape": "A breaking wave and two blunt impacts of soles against iron. No intelligible dialogue or score.",
+      "refs": {
+        "layout": {
+          "use": "低机位中全景，从水面侧前方看，预留锚刃横展宽度。 以达妮卡三视图核对比例和朝向。",
+          "file": "inputs/art/v002/lead-d3.png"
+        },
+        "action": {
+          "file": "inputs/art/v002/prop-tackle.png",
+          "use": "核对潜水镜（镜框位置与反光）、双竿钓组（蓝金归属与线位）、小抄网（网圈尺度与腰扣）、巨锚与锚索（刃面方位与索弧）。",
+          "files_by_asset": {
+            "道具·潜水镜": "inputs/art/v002/prop-tackle.png",
+            "道具·双竿钓组": "inputs/art/v002/prop-tackle.png",
+            "道具·小抄网": "inputs/art/v002/prop-tackle.png",
+            "道具·巨锚与锚索": "inputs/art/v002/prop-rigging.png"
+          }
+        },
+        "identity": {
+          "file": "inputs/art/v002/lead-v.png",
+          "use": "核对薇斯纳（金发分束与白手套）、达妮卡（深青发与黑手套）。",
+          "files_by_asset": {
+            "人物·薇斯纳": "inputs/art/v002/lead-v.png",
+            "人物·达妮卡": "inputs/art/v002/lead-d3.png"
+          }
+        },
+        "space": {
+          "file": "inputs/art/v002/bg-lake.png",
+          "use": "核对湖面（水纹与天光）。",
+          "files_by_asset": {
+            "地点·湖面": "inputs/art/v002/bg-lake.png"
+          }
+        },
+        "state": {
+          "file": "inputs/art/v002/lead-dive3.png",
+          "use": "潜镜留在额头，发色透过镜片。"
+        }
+      },
+      "frames": 56,
+      "engine": {
+        "mode": "FL2VA",
+        "sampler": "standard",
+        "steps": 20
+      },
+      "seed": 12190340,
+      "description": "Modern 2D cel-shaded TV anime, fine colored outlines, flat shadows, soft painted background. Keep action in the central 64:27 safe area, no lettering. Track just above the waves. With rods held in left hands, the leading angler hauls a cable with her right hand. Tilt to the broad ice-blue anchor blade rising sideways under their feet. The blonde presses air beneath it with her right palm. Both pairs of knees compress on contact.",
+      "sound_note": "接一记破浪声，接着两声鞋底落铁的钝响。",
+      "overlay": "",
+      "edit_span": [
+        92,
+        144
+      ],
+      "animatic": {
+        "file": "inputs/previz/v001/S40.mp4",
+        "method": "分层动作预演 · 低机位中全景 / FL2VA"
+      },
+      "first": "inputs/keys/v315/S40-00.png",
+      "direction": {
+        "intensity": "D",
+        "focus": "脚底接刃、膝踝缓冲、重心回稳",
+        "camera_reason": "稳定侧跟，保留足下落点与地平线，避免突变景别。",
+        "route": "FL2VA",
+        "route_reason": "同轴多张姿势逐点控制，交给同一次连续生成补足发梢、水流与关节过渡。",
+        "risk": "body",
+        "weight_bearing": true,
+        "pilot": "S40",
+        "justification": "两人被拖行，需上刃接住体重，先接触后减速。"
+      }
+    }
+  ],
+  "fps": 24,
+  "look": {
+    "model": "以 v006 选图为准。薇斯纳浅金高马尾、白手套、两对薄翼，粉结在本人右胯。达妮卡深青低束发、两鬓小白饰、黑手套、白袜黑鞋。两人同地面时达妮卡眼位略高。",
+    "line": "细彩线，外轮廓略重。眼睑与指尖收细，湿发分大束，远景只留剪影和辨识色。",
+    "palette": "依作者样帧。暖白皮肤和浅金木台，冷青湖水压后。金结竿归薇斯纳，蓝结竿归达妮卡。红绳、白流苏和空白浅黄尾签单独辨色。",
+    "shadow": "人物平涂，硬边一层主影，接触点少量深影。背景用低对比色块，不让栏杆、枝叶或波光压脸。",
+    "light": "水下左上漏光。早晨木台低光，正午篷下短影，傍晚画左逆光，入夜小灯在右后。花园明亮，叶隙内保持暗部。"
+  },
+  "pilot": "S38",
+  "pilot_reason": "先验破水时双人、额镜和双柄的交互。承重组另试 S40。",
+  "delivery": {
+    "canvas": [
+      1920,
+      810
+    ],
+    "crop_xywh": [
+      0,
+      100,
+      1344,
+      567
+    ],
+    "note": "原生画布顶部去 100 像素，底部去 101 像素，等比放大。后期另叠画面字。"
+  },
+  "storyboard": "revisions/plan/v001/plan.json",
+  "art": "revisions/plan/v001/plan.json",
+  "dub": [],
+  "dub_timing": "三镜无对白，沿用原版同段混音。",
+  "animatic_audio": [
+    {
+      "file": "inputs/audio/mix.wav",
+      "frames": [
+        0,
+        144
+      ],
+      "gain_db": 0
+    }
+  ],
+  "mix": {
+    "mode": "replace",
+    "file": "inputs/audio/mix.wav",
+    "source": "原任务 v002 混音样本 [3244000,3532000)，无对白。"
+  },
+  "cut_plan": {
+    "through": "S40",
+    "reason": "单独重制第 38 到 40 镜。",
+    "canvas": [
+      1920,
+      810
+    ],
+    "crop_xywh": [
+      0,
+      100,
+      1344,
+      567
+    ]
+  }
+}

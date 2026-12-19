@@ -1,0 +1,64 @@
+{
+  "sha256": "019f5ce33635acc61adc4a81bb640ccb792335b6d430cbeb3322514a408f9100",
+  "watched": false,
+  "listened": false,
+  "verdict": "pending",
+  "checks": {
+    "identity": "",
+    "line_shadow": "",
+    "acting": "",
+    "contact": "",
+    "space": "",
+    "speech": "",
+    "sound": ""
+  },
+  "evidence": [],
+  "repair": "",
+  "use": [
+    0,
+    50
+  ],
+  "playback": {
+    "speed": null,
+    "continuous": false,
+    "range": [],
+    "method": "",
+    "observation": ""
+  },
+  "supervision": {
+    "drawing": "",
+    "motion": "",
+    "direction": ""
+  },
+  "events": [
+    {
+      "frame": 0,
+      "file": "inputs/keys/v003/S38-00.png",
+      "action": "竿梢绷弯，铃下垂，水尚未破。"
+    },
+    {
+      "frame": 13,
+      "file": "inputs/keys/v004/S38-16.png",
+      "action": "额头和镜片一起出水，镜带还在眼前。"
+    },
+    {
+      "frame": 24,
+      "file": "inputs/keys/v004/S38-24.png",
+      "action": "水从两侧排开，闭眼护目，镜框到额。"
+    },
+    {
+      "frame": 39,
+      "file": "inputs/keys/v005/S38-40.png",
+      "action": "双肩顺势前送，两手分开扑向柄。"
+    },
+    {
+      "frame": 48,
+      "file": "inputs/keys/v004/S38-46.png",
+      "action": "指尖接近各自竿柄，仍在台沿上方。"
+    }
+  ],
+  "return_to": "",
+  "risks": [],
+  "comparison": "",
+  "risk_review": []
+}

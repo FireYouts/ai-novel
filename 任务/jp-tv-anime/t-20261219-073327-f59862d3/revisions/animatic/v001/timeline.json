@@ -1,0 +1,121 @@
+{
+  "board_hash": "0105c1aa1af67feb8394c0f3b6d318c522957b3af8f9dc145e553da25b0172cf",
+  "fps": 24,
+  "frames": 144,
+  "shots": [
+    {
+      "id": "S38",
+      "edit": [
+        0,
+        50
+      ],
+      "use": [
+        0,
+        50
+      ],
+      "mode": "FL2VA",
+      "method": "分层动作预演 · 中全景 / FL2VA",
+      "parts": [
+        {
+          "file": "inputs/previz/v001/S38.mp4",
+          "source": [
+            0,
+            50
+          ],
+          "kind": "video",
+          "edit": [
+            0,
+            50
+          ]
+        }
+      ],
+      "action": "铃舌撞响，双翼卷着一束水破出，水流把两副潜水镜冲翻到额头。达妮卡松开左臂，两人借风分扑各自的竿柄。",
+      "purpose": "从双线的力道切回钓台，两个人赶在竿弹走前冲出水。"
+    },
+    {
+      "id": "S39",
+      "edit": [
+        50,
+        92
+      ],
+      "use": [
+        0,
+        42
+      ],
+      "mode": "FL2VA",
+      "method": "分层动作预演 · 双人全景 / FL2VA",
+      "parts": [
+        {
+          "file": "inputs/previz/v001/S39.mp4",
+          "source": [
+            0,
+            42
+          ],
+          "kind": "video",
+          "edit": [
+            50,
+            92
+          ]
+        }
+      ],
+      "action": "两只左手抓实，各有一只前脚掌踩上木板。竿弓先加深再弹起，手臂、肩、后脚相继被带出，鞋尖犁开水面。",
+      "purpose": "让竿先绷、手再吃力，脚刚着地就被拔空。"
+    },
+    {
+      "id": "S40",
+      "edit": [
+        92,
+        144
+      ],
+      "use": [
+        0,
+        52
+      ],
+      "mode": "FL2VA",
+      "method": "分层动作预演 · 低机位中全景 / FL2VA",
+      "parts": [
+        {
+          "file": "inputs/previz/v001/S40.mp4",
+          "source": [
+            0,
+            52
+          ],
+          "kind": "video",
+          "edit": [
+            92,
+            144
+          ]
+        }
+      ],
+      "action": "达妮卡右手攥索猛提，巨锚破水横起。薇斯纳右掌反压，风从刃底灌入，刃面托住两双鞋底，膝盖一同压低。",
+      "purpose": "让锚接住双脚，给冲上水墙一个受力面。"
+    }
+  ],
+  "audio": [
+    {
+      "file": "inputs/audio/mix.wav",
+      "frames": [
+        0,
+        144
+      ],
+      "gain_db": 0
+    }
+  ],
+  "sha256": {
+    "inputs/previz/v001/S38.mp4": "e239845a3b20a1afa061a5924c87997bd4f2a0c49ce416d788163cf71d958c55",
+    "inputs/previz/v001/S39.mp4": "4a60b68ce034fcfa17f1766ebf6f26088e24b58eeb24e39789b95a22178add20",
+    "inputs/previz/v001/S40.mp4": "202f5a537e683b098ef63131fcc879b028cf7c280e64ec166498413942faa1c8",
+    "inputs/audio/mix.wav": "caedcf6b984538d81e7e60a37e68ccf3a5e35394a2c77542f34a838abdd5c3a9"
+  },
+  "media": {
+    "frames": 144,
+    "fps": 24,
+    "canvas": [
+      1280,
+      784
+    ],
+    "audio_hz": 48000,
+    "channels": 2,
+    "sha256": "08e4f812a4f600ef093fdf8e3bfa4cf870f5eb3ec28657949d8ae4ed1cedd77f"
+  }
+}

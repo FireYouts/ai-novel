@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "t-20261219-073327-f59862d3",
+  "title": "《钓一条就走》V3.15 · S38–40 重制试映与原版对照",
+  "scene_id": "jp-tv-anime",
+  "created_at": "2026-12-19T07:33:27+00:00",
+  "updated_at": "2026-12-19T07:40:57+00:00",
+  "workflow_manifest": "workflow.snapshot.json",
+  "steps": {
+    "intake": {
+      "status": "completed",
+      "output": "inputs/S38-S40/镜号对照.json",
+      "note": "按原片 F1622–1765 取三镜。从原任务已选 v004 摘录原分镜，保留原剧本、小说、镜号及画幅。",
+      "updated_at": "2026-12-19T07:34:37+00:00"
+    },
+    "storyboard": {
+      "status": "completed",
+      "output": "inputs/S38-S40/分镜.md",
+      "note": "沿用 EP001-SC003 原始 S38–S40，选段为 50、42、52 格，无台词。",
+      "updated_at": "2026-12-19T07:34:37+00:00"
+    },
+    "assets": {
+      "status": "completed",
+      "output": "revisions/plan/v001/plan.json",
+      "note": "按旧任务 v006 选定素材核对 8 项设定、9 张原图。保留原编号、镜号和相对路径，逐项复查角色、潜镜、持竿手、钓台、湖面和锚索。",
+      "updated_at": "2026-12-19T07:35:48+00:00"
+    },
+    "acting": {
+      "status": "completed",
+      "output": "results/acting.json",
+      "note": "三镜无对白，按原混音的翻镜、离板与踏刃安排视线。",
+      "updated_at": "2026-12-19T07:40:14+00:00"
+    },
+    "animatic": {
+      "status": "completed",
+      "output": "revisions/animatic/v001/timeline.json",
+      "note": "预演和同期声复听，三镜的原画补足点见同目录 review.md。",
+      "updated_at": "2026-12-19T07:40:57+00:00"
+    },
+    "keys": {
+      "status": "pending"
+    },
+    "pilot": {
+      "status": "pending"
+    },
+    "takes": {
+      "status": "pending"
+    },
+    "cut": {
+      "status": "pending"
+    },
+    "finish": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    }
+  }
+}
